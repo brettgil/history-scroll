@@ -1,0 +1,78 @@
+{
+  "id": "space-apollo-13",
+  "type": "video",
+  "category": "Space",
+  "title": "Apollo 13: The Bang That Ended the Moon Trip",
+  "hook": "Three astronauts, a failing ship, and a fix built from duct tape.",
+  "year": "1970",
+  "tags": [
+    "apollo",
+    "nasa",
+    "rescue",
+    "engineering",
+    "moon"
+  ],
+  "style": "Rich saturated NASA-documentary film color with 1970s grain, dim mission control rooms and cramped spacecraft interiors, deep space blacks.",
+  "sources": [
+    {
+      "title": "NASA History: 'Houston, We've Had a Problem'",
+      "url": "https://www.nasa.gov/history/houston-weve-had-a-problem/"
+    },
+    {
+      "title": "NASA: 50 Years Ago, 'Houston, We've Had a Problem'",
+      "url": "https://www.nasa.gov/feature/50-years-ago-houston-we-ve-had-a-problem"
+    },
+    {
+      "title": "NASA NSSDC: Apollo 13 mission summary (PDF)",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo13.pdf"
+    },
+    {
+      "title": "NASA: Apollo 13",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-13/"
+    }
+  ],
+  "claims": [
+    "Apollo 13 launched on April 11, 1970 with Jim Lovell, Jack Swigert and Fred Haise aboard (https://www.nasa.gov/missions/apollo/apollo-13/)",
+    "The bang came on the evening of April 13, 1970, about 55 hours 55 minutes into the flight (https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo13.pdf; https://www.nasa.gov/history/houston-weve-had-a-problem/)",
+    "Swigert's first call was: 'Okay, Houston, we've had a problem here.' Capcom Jack Lousma replied 'This is Houston. Say again, please.' and Commander Lovell repeated the report: 'Ah, Houston, we've had a problem here. We've had a Main B Bus Undervolt.' (https://www.nasa.gov/history/houston-weve-had-a-problem/)",
+    "Oxygen was venting into space; the Main B bus dropped to zero volts and fuel cells 1 and 3 went offline (https://www.nasa.gov/history/houston-weve-had-a-problem/)",
+    "The lunar module Aquarius was undamaged and served as the lifeboat; it was built to support two crewmembers for two days and now had to support three for four days (https://www.nasa.gov/history/houston-weve-had-a-problem/)",
+    "After the LM and command module were powered down, cabin temperatures dropped to uncomfortable levels (https://www.nasa.gov/history/houston-weve-had-a-problem/)",
+    "The command module used square lithium hydroxide canisters, the lunar module round ones; engineers built an adapter from a spacesuit hose, plastic bags, a flight-plan cue card and duct tape, and CO2 levels dropped significantly after installation (https://www.nasa.gov/feature/50-years-ago-houston-we-ve-had-a-problem)",
+    "Splashdown came at 1:08 p.m. EST on April 17, 1970, 142 hours 54 minutes 41 seconds after launch (https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo13.pdf)"
+  ],
+  "scenes": [
+    {
+      "narration": "April 13th, 1970. Three astronauts are heading for the Moon when a loud bang shakes their spacecraft. The most famous rescue in space history begins.",
+      "image": "Interior of a cramped 1970s Apollo command module seen over the shoulders of two astronauts in pale pressure garments, instrument panel glowing with small amber warning lights, round window showing the black of space, tense dim lighting."
+    },
+    {
+      "narration": "Jack Swigert radioed Houston: 'Okay, Houston, we've had a problem here.' Houston asked him to say it again. Commander Jim Lovell then reported a main bus undervolt.",
+      "image": "1970s NASA mission control room from behind and above, rows of men in white short-sleeved shirts and thin ties at consoles with green-lit monitors, cigarette-haze atmosphere, large blank projection screens at the front, tense mood."
+    },
+    {
+      "narration": "An oxygen tank had failed. Oxygen was venting into space, two of the three fuel cells went offline, and the command module was losing power. The Moon landing was over.",
+      "image": "Exterior view of an Apollo spacecraft stack drifting in deep space, a faint glittering cloud of vented gas trailing from the service module, Earth distant as a small blue crescent, hard sunlight on silver and white surfaces."
+    },
+    {
+      "narration": "So they moved into the lunar module, Aquarius. It was built to keep two men alive for two days. Now it had to carry three for about four.",
+      "image": "Tiny angular gold-foil-wrapped Apollo lunar module floating in space with a gray cratered Moon behind it, long shadows, quiet eerie light, no markings or text visible."
+    },
+    {
+      "narration": "To save power, almost everything was switched off. The cabin grew cold, and carbon dioxide was building in the air.",
+      "image": "Two astronauts in cold, dim lunar module cabin seen from behind, a faint frost-blue light, breath barely visible, bundled in layers, silhouetted against a single small triangular window with stars."
+    },
+    {
+      "narration": "The command module's air filters were square. The lunar module's were round. Engineers on the ground had to make one fit the other, using only what was aboard.",
+      "image": "Close-up of a workbench in a 1970s NASA engineering lab: a square filter canister, a round canister, a coiled flexible hose, plastic bags, a stiff paper card and a roll of silver duct tape laid out under a hanging work lamp, no text."
+    },
+    {
+      "narration": "Their adapter used a spacesuit hose, plastic bags, a cue card from the flight plan, and duct tape. Swigert and Lovell built two units aboard, and carbon dioxide levels dropped.",
+      "image": "Bare hands of an astronaut seen from behind, taping a makeshift hose-and-card adapter onto a round air filter inside a dim spacecraft cabin, warm work-light glow, floating items drifting in weightlessness."
+    },
+    {
+      "narration": "On April 17th, parachutes bloomed over the Pacific. After nearly six days, all three astronauts were home, saved by a lifeboat, a team, and duct tape.",
+      "image": "Apollo command module hanging beneath three large red-and-white parachutes over a calm blue Pacific Ocean at midday, a recovery ship small on the horizon, bright documentary-film color, viewed from a distant helicopter."
+    }
+  ]
+}

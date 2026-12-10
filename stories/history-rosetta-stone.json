@@ -1,0 +1,79 @@
+{
+  "id": "history-rosetta-stone",
+  "type": "text",
+  "category": "History",
+  "title": "The Slab That Cracked Egypt's Code",
+  "hook": "Soldiers found a dark stone in 1799. It took 23 years to read its secret.",
+  "year": "1799–1822",
+  "tags": [
+    "egypt",
+    "rosetta stone",
+    "hieroglyphs",
+    "champollion",
+    "archaeology"
+  ],
+  "style": "Warm museum-lit realism with soft spotlighting, ancient Egyptian painterly backdrops in ochre, turquoise and gold",
+  "body": [
+    "In 1799, French soldiers from Napoleon's army in Egypt were strengthening a fort near the town of Rashid, which Europeans called Rosetta. During the building work they uncovered a dark slab covered in carved writing. Their officer, Pierre-François Bouchard, saw that it might matter.",
+    "The stone was a broken piece of a larger monument. Its inscription carried one decree in three kinds of writing: hieroglyphs in 14 lines, demotic script in 32, and Greek in 54. The decree dated to 196 BC, when priests issued it to mark the first anniversary of the coronation of Ptolemy V, who was then 13.",
+    "Greek was the key. Scholars could read it, and they suspected the other two scripts said the same thing. If so, the Greek could unlock the Egyptian writing that nobody had understood for centuries.",
+    "The French did not keep it. After their defeat in Egypt, the stone became British property under the Treaty of Alexandria in 1801. It reached London in 1802 and has been at the British Museum ever since, apart from one wartime interruption.",
+    "The first real progress came from an Englishman. Thomas Young, a polymath, showed that some hieroglyphs spelled out sounds, including those in the name Ptolemy. In 1819 he published an encyclopedia article that defined 218 demotic words and linked them to about 200 hieroglyphs. But he believed that only names and foreign words used sounds.",
+    "Jean-François Champollion, a Frenchman fluent in Coptic, went further. He saw that hieroglyphic signs could be alphabetic, syllabic or used as extra markers for meaning. On 27 September 1822, he announced in Paris that he had deciphered the text of the Rosetta Stone.",
+    "That breakthrough laid the foundations for modern knowledge of ancient Egyptian language and culture. The stone itself had one wartime scare. In 1917, with bombing a worry, it was moved to safety and spent two years in a postal railway station deep underground at Holborn.",
+    "Young and Champollion each moved the puzzle forward, and historians still weigh their credit. What is certain is that a building job at a fort led, 23 years later, to the reading of Egypt's lost writing."
+  ],
+  "gallery": [
+    {
+      "image": "A group of anonymous French soldiers in 1799 uniforms seen from behind, standing at the crumbling wall of a sunbaked Egyptian fort near the Nile delta, one crouching by a dark stone slab half-uncovered in the sand, warm golden late-afternoon light",
+      "caption": "The stone was found in 1799 during building work at a fort near Rashid"
+    },
+    {
+      "image": "A dark granite slab on a museum plinth under soft warm spotlights, its surface carved with three horizontal bands of abstract, unreadable marks, deep shadow and gentle glow, no legible text",
+      "caption": "One decree, three scripts: hieroglyphic, demotic and Greek"
+    },
+    {
+      "image": "Painterly ancient Egyptian wall scene in ochre, turquoise and gold showing priests in white linen in procession before a young pharaoh seen at a distance, columns and a river behind, no hieroglyph text",
+      "caption": "The decree of 196 BC honored the young king Ptolemy V"
+    },
+    {
+      "image": "A candlelit 1820s study seen from behind: a scholar at a desk covered with sheets of papers and ink pens, a plaster cast of a carved stone on the desk, warm amber light, books stacked high",
+      "caption": "Thomas Young and Jean-François Champollion worked on decipherment in the 1810s and 1820s"
+    },
+    {
+      "image": "A grand museum gallery with tall stone columns and visitors as anonymous silhouettes gathered around a glass case holding a dark carved slab, warm museum lighting",
+      "caption": "The stone has been at the British Museum since 1802, apart from a wartime move"
+    }
+  ],
+  "sources": [
+    {
+      "title": "British Museum: Rosetta Stone",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA24"
+    },
+    {
+      "title": "Britannica: Rosetta Stone",
+      "url": "https://www.britannica.com/print/article/509988"
+    },
+    {
+      "title": "Live Science: Rosetta Stone deciphered, Sept. 27, 1822",
+      "url": "https://www.livescience.com/archaeology/science-history-rosetta-stone-is-deciphered-opening-a-window-into-ancient-egyptian-civilization-sept-27-1822"
+    },
+    {
+      "title": "National Geographic: How the Rosetta Stone unlocked the secrets of ancient civilizations",
+      "url": "https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations"
+    }
+  ],
+  "claims": [
+    "French soldiers found the stone in 1799 while working on a fort near el-Rashid (Rosetta); Pierre-François Bouchard is credited (https://www.britishmuseum.org/collection/object/Y_EA24; https://www.livescience.com/archaeology/science-history-rosetta-stone-is-deciphered-opening-a-window-into-ancient-egyptian-civilization-sept-27-1822; https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations)",
+    "Exact month varies by source (19 July per National Geographic; August per Britannica); text says only 1799",
+    "The decree appears in hieroglyphic (14 lines), demotic (32) and Greek (54) (https://www.britishmuseum.org/collection/object/Y_EA24)",
+    "The decree dates to 196 BC, marking the first anniversary of the coronation of the 13-year-old Ptolemy V (https://www.britishmuseum.org/collection/object/Y_EA24)",
+    "The stone is a fragment of a larger stele (https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations)",
+    "It became British property under the Treaty of Alexandria (1801) and has been exhibited at the British Museum since 1802 (https://www.britishmuseum.org/collection/object/Y_EA24)",
+    "Thomas Young was first to show some hieroglyphs spelled the sounds of Ptolemy's name (https://www.britishmuseum.org/collection/object/Y_EA24)",
+    "In 1819 Young's encyclopedia article defined 218 demotic words, linked to about 200 hieroglyphs; he thought only names and foreign words were phonetic (https://www.livescience.com/archaeology/science-history-rosetta-stone-is-deciphered-opening-a-window-into-ancient-egyptian-civilization-sept-27-1822)",
+    "Champollion, fluent in Coptic, recognized alphabetic, syllabic and determinative signs (https://www.britannica.com/print/article/509988; https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations)",
+    "On 27 Sept 1822 Champollion announced in Paris he had deciphered the Rosetta Stone text (https://www.livescience.com/archaeology/science-history-rosetta-stone-is-deciphered-opening-a-window-into-ancient-egyptian-civilization-sept-27-1822)",
+    "In 1917 the stone was moved to safety in WWI and spent two years in a Postal Tube Railway station at Holborn (https://www.britishmuseum.org/collection/object/Y_EA24)"
+  ]
+}

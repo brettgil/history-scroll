@@ -1,0 +1,79 @@
+{
+  "id": "space-hubble-mirror",
+  "type": "video",
+  "category": "Space",
+  "title": "Hubble's Blurry Start, and the Fix",
+  "hook": "A flaw thinner than a hair nearly crippled the Hubble Space Telescope.",
+  "year": "1990–1993",
+  "tags": [
+    "hubble",
+    "telescope",
+    "nasa",
+    "servicing",
+    "optics"
+  ],
+  "style": "Crisp realistic space photography, sunlit Earth limb and deep black sky, astronauts in white suits with reflective gold visors (no visible faces).",
+  "sources": [
+    {
+      "title": "NASA: Hubble Servicing Mission 1",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1"
+    },
+    {
+      "title": "NASA JPL: The Camera That Saved Hubble",
+      "url": "https://www.jpl.nasa.gov/news/the-camera-that-saved-hubble"
+    },
+    {
+      "title": "NASA Goddard archive: Hubble Servicing Mission 1 (STS-61)",
+      "url": "https://asd.gsfc.nasa.gov/archive/hubble/missions/sm1.html"
+    },
+    {
+      "title": "ESA/Hubble: The Spherical Aberration Problem",
+      "url": "https://esahubble.org/about/history/aberration_problem/"
+    }
+  ],
+  "claims": [
+    "Hubble was launched on April 24, 1990 and deployed April 25, 1990; its first images were blurry (https://www.jpl.nasa.gov/news/the-camera-that-saved-hubble)",
+    "NASA publicly acknowledged the problem in June 1990 (https://www.jpl.nasa.gov/news/the-camera-that-saved-hubble)",
+    "The primary mirror is 8 feet (2.4 meters) across and had been polished slightly too flat (https://www.jpl.nasa.gov/news/the-camera-that-saved-hubble)",
+    "The outer edge was flattened by about 2.2 microns, roughly one-fiftieth the thickness of a human hair, causing spherical aberration (https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1)",
+    "The defect came from a malfunctioning measuring device used while polishing the mirror (https://esahubble.org/about/history/aberration_problem/)",
+    "Servicing Mission 1 flew on shuttle Endeavour (STS-61), December 2-13, 1993 (https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1; https://asd.gsfc.nasa.gov/archive/hubble/missions/sm1.html)",
+    "Astronauts made five back-to-back spacewalks totaling 35 hours 28 minutes (https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1)",
+    "COSTAR, about the size of a telephone booth, held five pairs of corrective mirrors placed in front of three instruments (https://asd.gsfc.nasa.gov/archive/hubble/missions/sm1.html)",
+    "WFPC2 carried four small mirrors with the opposite error, which cancelled the flaw; it made more than 135,000 observations (https://www.jpl.nasa.gov/news/the-camera-that-saved-hubble)"
+  ],
+  "scenes": [
+    {
+      "narration": "On April 24th, 1990, NASA launched Hubble, a telescope meant to see farther than any before it. Then the first pictures came back blurry.",
+      "image": "A large cylindrical space telescope with open aperture door and two blue solar wings, floating above the bright curve of Earth's limb with a thin glowing blue atmosphere, black sky, crisp realistic space photography, no text."
+    },
+    {
+      "narration": "The cause was the main mirror, nearly eight feet across. It had been polished into the wrong shape, with its edge slightly too flat.",
+      "image": "Macro view of a huge polished circular telescope mirror in a spotless 1980s optics cleanroom, reflecting soft overhead lights, technicians in white bunny suits and hoods standing tiny and anonymous in the background."
+    },
+    {
+      "narration": "How slightly? About two microns, roughly one-fiftieth the thickness of a human hair. A measuring device used during polishing had malfunctioned.",
+      "image": "Extreme macro of a single human hair across a surface of mirror-smooth glass, a razor-thin curved reflection highlighting a microscopic edge, cool studio lighting, shallow depth of field."
+    },
+    {
+      "narration": "A tiny flaw blurred every image, a problem called spherical aberration. Fixing it meant sending astronauts to rebuild Hubble in orbit.",
+      "image": "A space shuttle orbiter with open payload bay flying above a blue Earth, the telescope held in its bay, sunlight glinting on white thermal tiles and black sky beyond, crisp realistic photography."
+    },
+    {
+      "narration": "In December 1993, shuttle Endeavour reached Hubble. Over ten days, astronauts made five back-to-back spacewalks, totaling more than thirty-five hours.",
+      "image": "Two astronauts in bulky white spacesuits with gold visors, seen from behind, working at the open bay of a space telescope with a robotic arm overhead, Earth curving below, harsh clear sunlight."
+    },
+    {
+      "narration": "They installed COSTAR, an instrument the size of a phone booth. It carried pairs of small corrective mirrors, like glasses placed in front of Hubble's other instruments.",
+      "image": "An astronaut in a white suit, seen from behind, guiding a large boxy telephone-booth-sized instrument into the open side of a space telescope, bright Earth limb reflected in his gold visor, no face visible."
+    },
+    {
+      "narration": "They also replaced the main camera. The new Wide Field and Planetary Camera 2 held four small mirrors with the opposite error, cancelling the flaw.",
+      "image": "A compact boxy camera instrument with small angled mirrors visible inside, held in an astronaut's gloved hands, seen from behind, in front of a dark sky and a sunlit Earth edge, crisp detail."
+    },
+    {
+      "narration": "Hubble could finally see sharp. That camera alone went on to make more than one hundred thirty-five thousand observations, proving a space telescope could be repaired.",
+      "image": "A glowing deep field of countless distant galaxies in spirals and ellipticals against the black, in rich blues and golds, with the faint silhouette of a space telescope in the lower foreground, painterly realistic."
+    }
+  ]
+}

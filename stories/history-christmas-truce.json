@@ -1,0 +1,76 @@
+{
+  "id": "history-christmas-truce",
+  "type": "text",
+  "category": "History",
+  "title": "Christmas 1914: The Truce That Wasn't Ordered",
+  "hook": "Soldiers on both sides put down their rifles for a day. Here's what's proven.",
+  "year": "1914",
+  "tags": [
+    "world war i",
+    "western front",
+    "christmas",
+    "truce",
+    "trenches"
+  ],
+  "style": "Muted winter WWI painterly realism, cold greys and faded browns, frost, soft lantern glow, oil-painting texture.",
+  "sources": [
+    {
+      "title": "National Geographic: The Christmas Truce of 1914, what historians say really happened",
+      "url": "https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i"
+    },
+    {
+      "title": "HistoryNet: The WWI Christmas Truce and the football myth",
+      "url": "https://www.historynet.com/wwi-christmas-truce-myth/"
+    },
+    {
+      "title": "Wikipedia: Christmas truce",
+      "url": "https://en.wikipedia.org/wiki/Christmas_truce"
+    },
+    {
+      "title": "Football and the First World War: The Christmas Truce and football",
+      "url": "https://footballandthefirstworldwar.org/the-christmas-truce-and-football/"
+    }
+  ],
+  "claims": [
+    "Roughly 100,000 British and German troops took part in informal lulls in late December 1914, mainly Christmas Eve and Day (https://en.wikipedia.org/wiki/Christmas_truce)",
+    "The truces were spontaneous, not ordered, and not universal along the front (https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i; https://en.wikipedia.org/wiki/Christmas_truce)",
+    "Pope Benedict XV asked for an official truce on 7 December 1914; both sides refused (https://en.wikipedia.org/wiki/Christmas_truce)",
+    "On Christmas Eve Germans decorated trenches and sang carols; the British sang in reply (https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i; https://www.historynet.com/wwi-christmas-truce-myth/)",
+    "Men met in no man's land and swapped small gifts such as rum, cigars, buttons and helmets (https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i; https://en.wikipedia.org/wiki/Christmas_truce)",
+    "A brigade war diary records joint burials of the dead, with Germans helping to dig (https://www.historynet.com/wwi-christmas-truce-myth/)",
+    "Football: a mass kickabout at Wulverghem is attested (Frank Naden, Ernie Williams; footballandthefirstworldwar.org); Albert Wyatt letter could not be verified and was removed; St. Yvon match lacks evidence; Frelinghien match rests on German officer Niemann (https://www.historynet.com/wwi-christmas-truce-myth/; https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i; https://footballandthefirstworldwar.org/the-christmas-truce-and-football/)",
+    "Commander Smith-Dorrien sought details on Boxing Day and urged discouraging 'friendly intercourse' on 27 December; no one was reprimanded at the unit studied (https://www.historynet.com/wwi-christmas-truce-myth/)",
+    "Truces were rarer after 1914 because of strict orders (https://en.wikipedia.org/wiki/Christmas_truce)"
+  ],
+  "body": [
+    "By December 1914, the war that was supposed to end by Christmas had settled into mud and trenches. In the weeks before the holiday, Pope Benedict XV asked for an official pause in the fighting. Both sides refused.",
+    "Yet on the night of Christmas Eve, something unplanned happened in places along the Western Front. In some sectors, German soldiers decorated their trenches with small fir trees and sang carols. British troops answered with songs of their own, and one soldier recalled that the two sides traded carols in turn.",
+    "On Christmas morning, men climbed out and met in no man's land. They shook hands, and swapped small gifts such as rum, cigars, buttons and even helmets. Estimates suggest around 100,000 troops took part in informal pauses, mostly British and German, with some French and Belgian units involved as well.",
+    "Burial is among the best-documented acts. A British brigade war diary records that men of several units were buried, and that Germans helped dig.",
+    "The famous football match is murkier. Accounts describe a large, unruly kickabout near Wulverghem, in Belgium, with no referee or score. The claimed match at St. Yvon, the subject of memorials, has no solid evidence behind it. A match at Frelinghien rests mainly on one German officer's recollection, with no British account to confirm it. Informal kicking of a ball is well supported. Organized games with teams and scores are not proven.",
+    "The truce was also far from universal. Many stretches of the line saw ordinary fighting, and it was never an official event. Senior commanders disapproved. General Smith-Dorrien asked for details on Boxing Day and then urged his units to discourage friendly contact. The lull faded, and strict orders made similar truces much rarer in later years.",
+    "The truce did not end the war, but it left a rare, well-attested glimpse of ordinary soldiers choosing, briefly, to treat one another as people."
+  ],
+  "gallery": [
+    {
+      "image": "A frozen Western Front trench at night with a small decorated fir tree on the parapet and a faint lantern glow, anonymous soldiers in greatcoats and spiked and peaked caps seen from behind.",
+      "caption": "Germans decorated trenches and sang carols on Christmas Eve 1914."
+    },
+    {
+      "image": "A wide snowy no man's land at dawn with tiny anonymous British and German soldiers meeting in the distance among barbed wire and shell craters, pale pink-grey sky.",
+      "caption": "On Christmas morning, men met between the lines to talk and trade."
+    },
+    {
+      "image": "A group of anonymous soldiers in period greatcoats digging graves together in a frosted field, seen from behind and at a distance, grey overcast light.",
+      "caption": "A brigade war diary records joint burials, with Germans helping to dig."
+    },
+    {
+      "image": "A worn leather football lying in frozen mud beside a trench, a few anonymous soldiers watching from afar, muted winter light, no signage.",
+      "caption": "Kickabouts are documented; organized matches are far less certain."
+    },
+    {
+      "image": "Soldiers in 1914 uniforms returning to their trenches at dusk across frozen ground, a faint flare rising in the far sky, cold blue-grey tones.",
+      "caption": "The truces faded after Christmas and later ones were discouraged by orders."
+    }
+  ]
+}

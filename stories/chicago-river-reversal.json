@@ -1,0 +1,91 @@
+{
+  "id": "chicago-river-reversal",
+  "type": "video",
+  "category": "Chicago",
+  "title": "The Day Chicago Made a River Run Backward",
+  "hook": "In 1900, engineers flipped a river's flow to save their drinking water.",
+  "year": "1885–1906",
+  "tags": [
+    "engineering",
+    "river",
+    "sanitation",
+    "canal",
+    "supreme-court"
+  ],
+  "style": "Photoreal turn-of-the-century 1900 scene, cool blue-grey river tones, overcast light, subtle film grain, vertical 9:16.",
+  "sources": [
+    {
+      "title": "WTTW: Reversal of the Chicago River",
+      "url": "https://www.wttw.com/ten/modern-marvels/reversal-chicago-river"
+    },
+    {
+      "title": "Encyclopedia of Chicago: Sanitary and Ship Canal opening",
+      "url": "https://encyclopedia.chicagohistory.org/pages/300054.html"
+    },
+    {
+      "title": "Britannica: Chicago Sanitary and Ship Canal",
+      "url": "https://www.britannica.com/topic/Chicago-Sanitary-and-Ship-Canal"
+    },
+    {
+      "title": "Wikipedia: Chicago Sanitary and Ship Canal",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal"
+    },
+    {
+      "title": "Missouri v. Illinois, 200 U.S. 496 (1906)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/200/496"
+    },
+    {
+      "title": "Cambridge JGAPE: Chicago, the Great Lakes, and federal urban environmental policy",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-gilded-age-and-progressive-era/article/chicago-the-great-lakes-and-the-origins-of-federal-urban-environmental-policy/AD4B5D5DD22C7A1DC9B45876F0373513"
+    }
+  ],
+  "claims": [
+    "Typhoid, dysentery and cholera threatened Chicagoans; more than 1,400 died of cholera in 1854 (https://www.wttw.com/ten/modern-marvels/reversal-chicago-river)",
+    "The canal's purpose was to reverse the river so it no longer carried the city's sewage into Lake Michigan (https://www.britannica.com/topic/Chicago-Sanitary-and-Ship-Canal)",
+    "A major 1885 storm washed refuse from the river into the lake, sparking epidemic fears; reports of an 1885 cholera epidemic are untrue (https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal)",
+    "The Sanitary District of Chicago was created in 1889 by the Illinois General Assembly (https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal)",
+    "Digging began in 1892; about 42 million cubic yards were excavated (https://www.wttw.com/ten/modern-marvels/reversal-chicago-river)",
+    "The canal is roughly 30 miles long (sources give 28 to 32) and was the largest earth-moving operation in North America to that time (https://www.britannica.com/topic/Chicago-Sanitary-and-Ship-Canal; https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal)",
+    "On January 2, 1900, trustees broke the last temporary dam; full flow came when the Lockport controlling works opened on January 17 (https://encyclopedia.chicagohistory.org/pages/300054.html; https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal)",
+    "The canal reverses the main stem and South Branch of the Chicago River (https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal)",
+    "Missouri petitioned the Supreme Court in January 1900 to stop the sewage; Sanitary District officials hurried the opening ahead of an expected injunction (https://encyclopedia.chicagohistory.org/pages/300054.html; https://www.cambridge.org/core/journals/journal-of-the-gilded-age-and-progressive-era/article/chicago-the-great-lakes-and-the-origins-of-federal-urban-environmental-policy/AD4B5D5DD22C7A1DC9B45876F0373513)",
+    "Missouri alleged about 1,500 tons of sewage a day would poison the water supply of its Mississippi-drawing towns; the Court let the case proceed on January 28, 1901 (https://www.govinfo.gov/content/pkg/USREPORTS-180/pdf/USREPORTS-180-208.pdf)",
+    "The reversed river still diverts an estimated 23,000 gallons of fresh water per second toward the Mississippi and the Gulf (https://www.wttw.com/ten/modern-marvels/reversal-chicago-river)",
+    "The 1871 reversal via the Illinois and Michigan Canal lasted only one season, so 1900 was the lasting reversal (https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal)",
+    "Missouri v. Illinois, 200 U.S. 496 (Feb 19, 1906), opinion by Holmes: bill dismissed because proof fell short of the allegations; Holmes noted sewage discharge into the Mississippi was general, some above St. Louis's intake (https://www.law.cornell.edu/supremecourt/text/200/496)"
+  ],
+  "scenes": [
+    {
+      "narration": "In 1900, Chicago did something audacious. It made a river flow backward.",
+      "image": "Wide misty shot of a grey-blue river lined with brick warehouses and wooden docks, a steam tug pushing against the current, long-exposure feel, overcast dawn."
+    },
+    {
+      "narration": "For decades, the city's sewage poured into the Chicago River, and the river emptied into Lake Michigan, the same lake people drank from. Typhoid and cholera were constant threats.",
+      "image": "Murky grey-green river water with floating debris beside a smoky industrial bank, a water intake crib out in the cold lake in the hazy distance, anonymous dockworkers in 1890s caps."
+    },
+    {
+      "narration": "A violent storm in 1885 flushed filth far into the lake. No epidemic followed, but the fear was real. In 1889, Illinois created the Sanitary District of Chicago.",
+      "image": "Storm clouds over a churning grey lake and river mouth, waves pushing brownish water outward, 1880s sailing ships and a lighthouse in silhouette, dramatic blue-grey light."
+    },
+    {
+      "narration": "Digging began in 1892. Workers removed about forty-two million cubic yards of earth and rock to carve a canal of roughly thirty miles.",
+      "image": "Vast excavation pit with steam shovels, cable derricks and narrow railway carts, hundreds of tiny anonymous workers on terraced limestone walls, blue-grey haze and steam."
+    },
+    {
+      "narration": "On January 2, 1900, trustees broke the last dam and water filled the new canal. On January 17, the Lockport gates opened, and the river's flow turned away from the lake, toward the Mississippi.",
+      "image": "Rush of water through a freshly cut stone-walled channel as a timber dam gives way, a small group of men in dark overcoats and bowler hats standing back on the bank, foam and cold mist."
+    },
+    {
+      "narration": "Missouri was furious. Its leaders warned that Chicago's sewage would foul Mississippi drinking water, and sought help from the Supreme Court. Chicago's officials hurried to open the gates before an injunction could arrive.",
+      "image": "Interior of a solemn 1900s courtroom seen from a distance, rows of anonymous men in dark suits at long tables, cool blue-grey daylight from tall windows, quiet and formal."
+    },
+    {
+      "narration": "In 1906, the Court dismissed Missouri's case, finding the proof too weak. Justice Holmes noted that many river towns, some upstream of St. Louis, also dumped sewage into the Mississippi.",
+      "image": "Aerial-style view of a wide muddy river with several smokestacked towns along its banks, barges moving, faint haze, cool blue-grey tones, turn-of-the-century atmosphere."
+    },
+    {
+      "narration": "The river still runs backward today. An estimated twenty-three thousand gallons of lake water flow toward the Mississippi every second.",
+      "image": "Elevated view of the Chicago River at dusk with 1900s iron bridges and brick buildings, water flowing away from a distant lake horizon, calm blue-grey reflection, cinematic stillness."
+    }
+  ]
+}

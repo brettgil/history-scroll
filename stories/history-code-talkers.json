@@ -1,0 +1,74 @@
+{
+  "id": "history-code-talkers",
+  "type": "text",
+  "category": "History",
+  "title": "The Code Nobody Could Break",
+  "hook": "In WWII, Navajo Marines turned their own language into a code the enemy never cracked.",
+  "year": "1942–2001",
+  "tags": [
+    "wwii",
+    "navajo",
+    "cryptography",
+    "iwo-jima",
+    "marines",
+    "pacific"
+  ],
+  "style": "Respectful WWII Pacific-theater painterly realism, muted jungle greens and sand tones, soft dramatic light, anonymous figures with faces turned away or in shadow",
+  "sources": [
+    {
+      "title": "National Archives Prologue: Navajo Code Talkers",
+      "url": "https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html"
+    },
+    {
+      "title": "CIA: Navajo Code Talkers and the Unbreakable Code",
+      "url": "https://cia.gov/stories/story/navajo-code-talkers-and-the-unbreakable-code"
+    },
+    {
+      "title": "Intelligence.gov: Navajo Nation, Inventors of the Unbreakable Code",
+      "url": "https://www.intelligence.gov/publics-daily-brief/publics-daily-brief-articles/navajo-nation-inventors-of-the-unbreakable-code"
+    }
+  ],
+  "claims": [
+    "Philip Johnston, a missionary's son raised on a Navajo reservation, proposed using Navajo as a code in early 1942 after reading a news story (https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html; https://cia.gov/stories/story/navajo-code-talkers-and-the-unbreakable-code)",
+    "On February 28, 1942, Navajos at Camp Elliott transmitted six typical combat messages in a demonstration (https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html)",
+    "The first 29 recruits reached the San Diego recruit depot on May 5, 1942 (https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html)",
+    "The initial code had 211 terms, growing to 411; an alphabet spelled out other words (https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html)",
+    "At Iwo Jima six code talkers sent more than 800 messages without error; Major Howard Connor said: 'Were it not for the Navajos, the Marines would never have taken Iwo Jima.' (https://cia.gov/stories/story/navajo-code-talkers-and-the-unbreakable-code)",
+    "The program was declassified in 1968 (https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html)",
+    "A law signed Dec 21, 2000 authorized gold medals for the original 29; President Bush presented them at a Capitol Rotunda ceremony on July 26, 2001 (https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html)",
+    "About 400 Navajos took part in the program during the war (CIA); other sources say more than 375 (intelligence.gov) (https://cia.gov/stories/story/navajo-code-talkers-and-the-unbreakable-code)",
+    "Fighter plane = hummingbird, submarine = iron fish (intelligence.gov; archives.gov)",
+    "Four original code talkers alive at the 2001 ceremony (CIA)"
+  ],
+  "body": [
+    "In early 1942, a man named Philip Johnston had an idea. He was the son of missionaries and had grown up on a Navajo reservation, where he learned the language. After reading about an Army effort in Louisiana to build a code from Native American languages, he proposed that the Marine Corps use Navajo as a battlefield code.",
+    "On February 28, 1942, at Camp Elliott, a group of Navajos put it to the test. They sent six typical combat messages in their language, and the Marines were convinced. A pilot program followed.",
+    "The first 29 recruits arrived at the San Diego recruit depot on May 5, 1942, for basic training before moving on to radio and message training. Together they built a code. Its first vocabulary held 211 terms, mostly ordinary Navajo words given military meanings. A fighter plane became a hummingbird, and a submarine became an iron fish.",
+    "For words outside the vocabulary, they spelled letter by letter with a Navajo-word alphabet. As the code was tested, it was expanded, and the vocabulary eventually grew to 411 terms. Everything had to be memorized. Nothing was written down.",
+    "The code talkers served across the Pacific. At Iwo Jima, six of them worked nonstop through the battle and sent more than 800 messages without an error. Major Howard Connor, their signal officer, later said, \"Were it not for the Navajos, the Marines would never have taken Iwo Jima.\" By most counts, somewhere between 375 and 400 Navajos took part in the program over the course of the war.",
+    "When the war ended, the program stayed secret. It was not declassified until 1968, so for more than two decades the men could not speak publicly about their service.",
+    "Recognition came late. A law signed in December 2000 awarded Congressional Gold Medals to the original 29 code talkers. On July 26, 2001, President George W. Bush presented them in the Capitol Rotunda, to the four who were still living."
+  ],
+  "gallery": [
+    {
+      "image": "Two Marines in WWII-era helmets and fatigues crouched in a shell crater on a volcanic black-sand beach, seen from behind, one holding a field radio handset, smoke on the horizon, hazy dawn light.",
+      "caption": "Code talkers sent messages by radio and field telephone."
+    },
+    {
+      "image": "A row of young Marine recruits in 1940s uniforms seen from behind, standing at attention on a dusty parade ground in southern California, long evening shadows, mountains in the distance.",
+      "caption": "The first 29 recruits reached San Diego on May 5, 1942."
+    },
+    {
+      "image": "A desert mesa landscape of the Navajo homeland at sunrise, red rock buttes, a lone hogan in the distance, warm golden light, painterly sky.",
+      "caption": "The code was built on the Navajo language."
+    },
+    {
+      "image": "WWII landing craft approaching a steep volcanic island under a smoke-filled sky, small anonymous silhouettes of Marines on the shore, grey sea, dramatic clouds.",
+      "caption": "Six code talkers sent over 800 messages at Iwo Jima."
+    },
+    {
+      "image": "Elderly Native American veterans in dark suits and caps seen from behind, standing in a grand domed marble rotunda, soft light from above, solemn and respectful mood.",
+      "caption": "Gold medals honored the original 29 in a 2001 ceremony."
+    }
+  ]
+}

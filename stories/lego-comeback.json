@@ -1,0 +1,88 @@
+{
+  "id": "lego-comeback",
+  "type": "text",
+  "category": "LEGO",
+  "title": "How LEGO Rebuilt Itself From the Brink",
+  "hook": "In 2003 the toy giant lost a record sum and sales fell 25%. Then came a rebuild.",
+  "year": "2003–2005",
+  "tags": [
+    "lego",
+    "business",
+    "turnaround",
+    "denmark",
+    "toys"
+  ],
+  "style": "Bright clean product-style toy photography, white seamless backdrop, soft studio light, crisp saturated colors",
+  "body": [
+    "In 2003, the company behind the world's best-known building toy was in serious trouble. In January 2004 LEGO warned of a record pre-tax loss of about 1.4 billion Danish kroner for the year (later accounts put it nearer 1.5 billion), and its global sales fell 25% compared with 2002.",
+    "The company's own explanation was blunt. The toy market had nearly stalled, LEGO had lost market share in key countries, and a growth strategy built on totally new products had not given the results it expected.",
+    "Over the preceding years the firm had wandered far from the brick. Around 2000 it pushed into electronics, theme parks, video games, jewelry and education centers. One former designer later said the number of different parts had climbed from about 6,000 to more than 12,000 between 1999 and 2003.",
+    "In January 2004 LEGO announced that its top management team would shrink from 14 people to 9. In September 2004 Jørgen Vig Knudstorp, a former McKinsey consultant who had moved into LEGO's strategy work, became chief executive. He was the first CEO from outside the founding family.",
+    "His plan was to shrink back to the core. LEGO sold control of its four Legoland parks, shut down the money-losing video games business, and trimmed the range of parts to roughly 6,000. In 2005 it also announced the closure of a Swiss production site and five distribution centers, shifting operations to the Czech Republic.",
+    "The pain did not end at once. For 2004, LEGO still reported a pre-tax loss of about 1.2 billion kroner, even though costs were about 20% below the 2003 level.",
+    "Then the numbers turned. In 2005 LEGO returned to profit, earning a net profit of 505 million kroner, about 81 million US dollars. Revenue rose 12% to 7.05 billion kroner, led by the Bionicle line, with help from Duplo, LEGO City and Star Wars sets.",
+    "The recovery gathered pace. By 2012, one business school account said sales had grown an average of 24% a year for three years. The lesson from the rebuild was a simple one: LEGO did best when it focused on what it did best."
+  ],
+  "gallery": [
+    {
+      "image": "Neat studio arrangement of generic colorful plastic interlocking toy bricks in orderly rows on a white seamless background, soft shadows, top-down view",
+      "caption": "Plastic toy bricks: the core product LEGO returned to after 2004"
+    },
+    {
+      "image": "A single towering, wobbly sprawl of mismatched odd-shaped generic toy pieces and gadgets in many colors, overcrowded, on a white background, hinting at too many products",
+      "caption": "By the early 2000s LEGO's range had expanded far beyond its core bricks"
+    },
+    {
+      "image": "A neat stack of generic plastic toy bricks next to a small hand-drawn-style chart of rising bars built entirely from colorful bricks, no text or numbers, white background, studio light",
+      "caption": "LEGO returned to profit in 2005 after record losses in 2003"
+    },
+    {
+      "image": "Anonymous toy figure standing on a small tidy brick-built platform, holding a tiny brick-built blueprint, bright clean studio lighting, white background",
+      "caption": "Jørgen Vig Knudstorp became CEO in September 2004"
+    },
+    {
+      "image": "Overhead view of a clean workbench with sorted bins of colorful generic plastic interlocking bricks and a half-built brick model, bright even light",
+      "caption": "Cutting parts from over 12,000 to about 6,000 simplified production"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LEGO release: Loss of DKK 1.4bn in 2003",
+      "url": "https://tech-insider.org/lego-mindstorms/research/2004/0108.html"
+    },
+    {
+      "title": "LEGO release: Annual Report 2004",
+      "url": "https://tech-insider.org/lego-mindstorms/research/2005/0406.html"
+    },
+    {
+      "title": "NBC News: Lego reports return to profitability in 2005",
+      "url": "https://www.nbcnews.com/id/wbna11367083"
+    },
+    {
+      "title": "Britannica: Jørgen Vig Knudstorp",
+      "url": "https://www.britannica.com/print/article/2028353"
+    },
+    {
+      "title": "Wharton: Innovation almost bankrupted LEGO",
+      "url": "https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/"
+    },
+    {
+      "title": "Entrepreneur: How Lego came back from the brink",
+      "url": "https://www.entrepreneur.com/article/231447"
+    }
+  ],
+  "claims": [
+    "LEGO expected a record pre-tax loss of about DKK 1.4bn for 2003 (announced 8 Jan 2004) and global sales fell 25% vs 2002; the 2004 annual report shows 2003 pre-tax at DKK -1,498m (https://tech-insider.org/lego-mindstorms/research/2004/0108.html; https://tech-insider.org/lego-mindstorms/research/2005/0406.html)",
+    "Reasons: toy market near standstill, lost share, and the new-products growth strategy 'did not give the expected results' (https://tech-insider.org/lego-mindstorms/research/2004/0108.html)",
+    "In 2000 LEGO expanded into electronics, amusement parks, video games, jewelry, education centers (https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/)",
+    "Part count grew from roughly 6,000 to over 12,000 in 1999-2003 (https://www.entrepreneur.com/article/231447)",
+    "Top management reduced from 14 to 9, announced 8 Jan 2004 (https://tech-insider.org/lego-mindstorms/research/2004/0108.html)",
+    "Knudstorp CEO from September 2004, first from outside the family; McKinsey 1998-2000 then LEGO strategic development (https://www.britannica.com/print/article/2028353)",
+    "LEGO sold control of the four Legoland parks (https://www.britannica.com/print/article/2028353; https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/)",
+    "Games business shut, part count cut to about 6,000 (https://www.entrepreneur.com/article/231447)",
+    "2005: announced closure of Swiss production facility and five distribution centers, moving to Czech Republic (https://www.nbcnews.com/id/wbna11367083)",
+    "2004 pre-tax loss DKK 1,237m; costs DKK 1,523m or 20% below 2003 (https://tech-insider.org/lego-mindstorms/research/2005/0406.html)",
+    "2005 net profit DKK 505m (~$81m), revenue +12% to 7.05bn, led by Bionicle (https://www.nbcnews.com/id/wbna11367083)",
+    "Wharton piece reports sales rose an average 24% a year over the prior three years (https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/)"
+  ]
+}

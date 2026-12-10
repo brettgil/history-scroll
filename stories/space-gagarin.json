@@ -1,0 +1,69 @@
+{
+  "id": "space-gagarin",
+  "type": "video",
+  "category": "Space",
+  "title": "Gagarin: 108 Minutes That Changed Everything",
+  "hook": "The first human in space never landed in his spaceship.",
+  "year": "1961",
+  "tags": [
+    "gagarin",
+    "vostok",
+    "soviet",
+    "firsts",
+    "orbit"
+  ],
+  "style": "Soviet-era 1960s cinematic color film look, slightly faded saturated tones, vast steppe landscapes, retro rocket hardware, soft grain.",
+  "sources": [
+    {
+      "title": "ESA: The flight of Vostok 1",
+      "url": "https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1"
+    },
+    {
+      "title": "NASA: April 1961, First Human Entered Space",
+      "url": "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/"
+    },
+    {
+      "title": "Smithsonian Magazine: 50 Facts for the 50th Anniversary of the First Man in Space",
+      "url": "https://www.smithsonianmag.com/science-nature/50-facts-for-the-50th-anniversary-of-the-first-man-in-space-176780802/"
+    }
+  ],
+  "claims": [
+    "Vostok 1 launched on April 12, 1961 at 06:07 UTC from Baikonur Cosmodrome (https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1)",
+    "At liftoff Gagarin said 'Poyekhali!' (Off we go!) (https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1)",
+    "NASA gives the flight as 108 minutes and one orbit (ESA's launch 06:07 and landing 08:05 UTC times imply about 118 minutes to touchdown) (https://www.nasa.gov/image-article/april-1961-first-human-entered-space/; https://www.smithsonianmag.com/science-nature/50-facts-for-the-50th-anniversary-of-the-first-man-in-space-176780802/; https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1)",
+    "Gagarin ejected at about 7 km altitude and landed by his own parachute rather than inside the capsule; his chute opened at about 2.5 km (https://www.smithsonianmag.com/science-nature/50-facts-for-the-50th-anniversary-of-the-first-man-in-space-176780802/)",
+    "He landed near Engels in the Saratov region, with the spacecraft coming down nearby (https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1)",
+    "Gagarin was 27 and a military pilot (https://www.smithsonianmag.com/science-nature/50-facts-for-the-50th-anniversary-of-the-first-man-in-space-176780802/)",
+    "Vostok 1 carried a single occupant; the flight was a first test that a human could orbit and return (https://www.nasa.gov/image-article/april-1961-first-human-entered-space/)"
+  ],
+  "scenes": [
+    {
+      "narration": "April 12th, 1961. A twenty-seven-year-old air force pilot lies strapped inside a tiny sphere, on top of a rocket. No human has ever done what he is about to do.",
+      "image": "Soviet 1960s cinematic color: a slender retro multi-stage rocket on a launch pad at dawn on a flat steppe, gantry arms swung back, pale orange sky, steam venting, a lone small figure in an orange suit seen far away from behind."
+    },
+    {
+      "narration": "Yuri Gagarin's launch from Baikonur began with a single word. As the rocket lifted off, he said 'Poyekhali', which means 'Off we go'.",
+      "image": "A rocket lifting off from the Kazakh steppe in a billowing cloud of fire and smoke, wide cinematic shot, 1960s film-grain color, dust and flame lighting the flat horizon, tiny silhouettes of engineers watching from a concrete bunker."
+    },
+    {
+      "narration": "Within minutes he was in orbit, aboard a ship called Vostok 1, circling the planet far above the steppe he had left behind.",
+      "image": "View from inside a small spherical 1960s spacecraft with a round porthole showing the curved blue Earth, a gloved hand in an orange suit resting on a simple metal panel in foreground, seen from behind, no face."
+    },
+    {
+      "narration": "Vostok 1 was a small spacecraft with a single seat. Its mission was to prove that a human being could leave Earth and come back alive.",
+      "image": "A small round metal-and-white capsule with a long antenna orbiting above Earth's bright cloud-streaked limb, sun glinting on its hull, black sky, vintage film color."
+    },
+    {
+      "narration": "He circled Earth once. NASA lists the flight at about one hundred eight minutes, shorter than most movies, and it opened the door to the space age.",
+      "image": "Overhead view of Earth with a sunrise terminator across the oceans and continents, a small capsule trail of light curving over the planet, painterly 1960s cinematic color, rich blues and golden light."
+    },
+    {
+      "narration": "Then came the surprise. Gagarin did not land in his spaceship. At about seven kilometers up, he ejected from the capsule.",
+      "image": "A spherical charred reentry capsule streaking down through the sky with a bright trail, a tiny ejected figure in an orange suit beneath a rising parachute canopy, seen from far below against a pale blue sky."
+    },
+    {
+      "narration": "He opened his own parachute and floated down on his own, while the capsule landed separately close by. He came down near Engels, in the Saratov region.",
+      "image": "A man in an orange spacesuit and plain white helmet with no lettering drifting down under a big orange-and-white parachute over a green and gold farm field in the Russian steppe, seen from behind and far away, soft 1960s color film."
+    }
+  ]
+}

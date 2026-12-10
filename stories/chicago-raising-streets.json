@@ -1,0 +1,90 @@
+{
+  "id": "chicago-raising-streets",
+  "type": "video",
+  "category": "Chicago",
+  "title": "How Chicago Jacked Itself Up",
+  "hook": "Engineers lifted whole brick blocks on screws while the shops stayed open.",
+  "year": "1855–1870s",
+  "tags": [
+    "engineering",
+    "sewers",
+    "pullman",
+    "jackscrews",
+    "19th-century"
+  ],
+  "style": "Dark sepia cinematic photoreal scene that looks like an authentic 1860s photograph, heavy film grain, deep shadows, vignette, vertical 9:16.",
+  "sources": [
+    {
+      "title": "Wikipedia: Raising of Chicago",
+      "url": "https://en.wikipedia.org/wiki/Raising_of_Chicago"
+    },
+    {
+      "title": "ASCE: Ellis Sylvester Chesbrough",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough"
+    },
+    {
+      "title": "Enjoy Illinois: Raising Chicago",
+      "url": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/raising-chicago"
+    },
+    {
+      "title": "Gapers Block: How Chicago Raised Itself Out of the Mud",
+      "url": "https://gapersblock.com/airbags/archives/how_chicago_raised_itself_out_of_the_mud_and_astonished_the_world/"
+    },
+    {
+      "title": "WTTW: Reversal of the Chicago River",
+      "url": "https://www.wttw.com/ten/modern-marvels/reversal-chicago-river"
+    },
+    {
+      "title": "NPS: George M. Pullman",
+      "url": "https://www.nps.gov/people/george-m-pullman.htm"
+    }
+  ],
+  "claims": [
+    "Chicago sat flat, swampy and barely above Lake Michigan, with streets that were mud for much of the year (https://www.enjoyillinois.com:443/plan-your-trip/travel-inspiration/raising-chicago; https://gapersblock.com/airbags/archives/city_streets_how_chicago_raised_itself_out_of_the_mud_and_astonished_the_world/)",
+    "More than 1,400 Chicagoans died of cholera in 1854 alone (https://www.wttw.com/ten/modern-marvels/reversal-chicago-river)",
+    "Ellis Chesbrough joined the Board of Sewerage Commissioners as engineer in 1855 and drafted a citywide sewer plan that the Common Council adopted (1856) (https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough; https://en.wikipedia.org/wiki/Raising_of_Chicago)",
+    "Chicago's flatness meant sewers had to drain by gravity, so the city raised its street level (https://encyclopedia.chicagohistory.org/pages/641.html)",
+    "Chesbrough judged the streets too low to drain the new sewers (https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough)",
+    "January 1858: a four-story brick building at Randolph and Dearborn was raised 6 ft 2 in on 200 jackscrews (https://en.wikipedia.org/wiki/Raising_of_Chicago)",
+    "More than 50 comparably large masonry buildings were raised in 1858 (https://en.wikipedia.org/wiki/Raising_of_Chicago)",
+    "1860: six engineers including George Pullman raised a roughly 320-foot half-block of Lake Street 4 ft 8 in, using about 6,000 jackscrews and about 600 workers over five days, with businesses staying open (https://en.wikipedia.org/wiki/Raising_of_Chicago)",
+    "Ordinances of 1855-56 raised street grades by four to fourteen feet, and the work took on the order of twenty years (https://www.enjoyillinois.com:443/plan-your-trip/travel-inspiration/raising-chicago; https://gapersblock.com/airbags/archives/city_streets_how_chicago_raised_itself_out_of_the_mud_and_astonished_the_world/)",
+    "Business owners who bore the cost complained and filed lawsuits (https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough)",
+    "Pullman developed his first railroad sleeping car in 1864 (https://www.nps.gov/people/george-m-pullman.htm)",
+    "1861: the Tremont House hotel (described as five-and-a-half to six stories) was raised about 6 feet by a team including Pullman, with guests and business continuing; jackscrew counts differ by source (1,000 vs 5,000) so omitted (https://en.wikipedia.org/wiki/Raising_of_Chicago; https://en.wikipedia.org/wiki/Tremont_House_(Chicago); https://gapersblock.com/airbags/archives/how_chicago_raised_itself_out_of_the_mud_and_astonished_the_world/)"
+  ],
+  "scenes": [
+    {
+      "narration": "Imagine staying in a six-story hotel while the whole building is lifted about six feet into the air. In 1861 Chicago, that really happened.",
+      "image": "Dusty street view of a tall six-story brick hotel on a forest of timber cribbing and screw jacks, its ground floor half-lifted, anonymous workers in caps and vests tending the jacks, gaslight glowing in upper windows."
+    },
+    {
+      "narration": "Chicago sat on flat, swampy ground barely above Lake Michigan. Streets turned to mud, and cholera was deadly. In 1854 alone, it killed over fourteen hundred people.",
+      "image": "Muddy 1850s Chicago street with wagons stuck in deep ruts, planks laid over puddles, low wooden buildings, an anonymous pedestrian crossing carefully, overcast flat light."
+    },
+    {
+      "narration": "Engineer Ellis Chesbrough planned a citywide sewer system. But sewers drain by gravity, and Chicago had no slope. So the city decided to raise the streets instead.",
+      "image": "Anonymous 1850s engineers in frock coats and top hats seen from behind, gathered around a large unrolled drawing on a table beside a muddy trench, surveying tripod, soft overcast light."
+    },
+    {
+      "narration": "In January 1858, a four-story brick building rose six feet on two hundred jackscrews. By year's end, more than fifty large buildings had been lifted.",
+      "image": "Close view of a row of heavy iron screw jacks beneath a brick building's foundation, workers' hands and arms turning long wooden levers in unison, lantern light, brick dust in the air."
+    },
+    {
+      "narration": "In 1860, six engineers, including George Pullman, lifted half a block of Lake Street nearly five feet. About six hundred men turned six thousand screws, and the shops stayed open.",
+      "image": "Wide elevated view of a long city block of brick storefronts raised on thousands of screw jacks, a swarm of tiny anonymous workers along the base, customers in period clothes entering shops by temporary wooden steps."
+    },
+    {
+      "narration": "The next year, the Tremont House hotel went up about six feet. Guests stayed inside, and business carried on the entire time.",
+      "image": "Dramatic low-angle view of a grand six-story 1860s brick hotel standing on timber supports above the street, shadowy figures at its windows, sepia haze, workers silhouetted below."
+    },
+    {
+      "narration": "Streets and buildings across the city rose between four and fourteen feet over roughly two decades. Not everyone cheered. Some owners who paid for it took the engineer to court.",
+      "image": "Street with a dramatic height difference: new raised roadway of fresh fill and wooden sidewalk beside old low buildings with steps leading down to their entrances, anonymous people in 1860s clothing standing at the edge."
+    },
+    {
+      "narration": "Pullman soon turned to railroad sleeping cars. But first, he helped lift a city out of the mud, while its shops stayed open.",
+      "image": "Elegant dusk view of a dry, raised, bustling 1860s Chicago street with horse-drawn carriages, gas lamps lit, brick buildings standing tall, a steam locomotive's smoke visible far off, soft vignette."
+    }
+  ]
+}

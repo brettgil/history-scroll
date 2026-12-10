@@ -1,0 +1,80 @@
+{
+  "id": "history-endurance",
+  "type": "video",
+  "category": "History",
+  "title": "The Ship Ice Swallowed, Then Returned",
+  "hook": "Shackleton lost his ship to the ice. Every man still came home.",
+  "year": "1914–1917, found 2022",
+  "tags": [
+    "antarctica",
+    "shackleton",
+    "exploration",
+    "shipwreck",
+    "survival"
+  ],
+  "style": "Cold blue-white Antarctic cinematic realism, pale polar light, deep blue shadows, fine ice crystals, subtle film grain.",
+  "sources": [
+    {
+      "title": "National Oceanography Centre: Sir Ernest Shackleton's ship Endurance discovered",
+      "url": "https://noc.ac.uk/news/sir-ernest-shackletons-ship-endurance-discovered"
+    },
+    {
+      "title": "National Geographic: Shackleton's legendary ship is finally found off the Antarctic coast",
+      "url": "https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast"
+    },
+    {
+      "title": "Wikipedia: Endurance (1912 ship)",
+      "url": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
+    },
+    {
+      "title": "Wikipedia: James Caird (boat)",
+      "url": "https://en.wikipedia.org/wiki/James_Caird_(boat)"
+    }
+  ],
+  "claims": [
+    "Endurance left South Georgia on 5 December 1914 bound for the Weddell Sea (https://en.wikipedia.org/wiki/Endurance_(1912_ship))",
+    "She became trapped in thick pack ice on 18 January 1915 (https://en.wikipedia.org/wiki/Endurance_(1912_ship))",
+    "The ice crushed her and Shackleton ordered abandonment on 27 October 1915; she sank on 21 November 1915 (https://en.wikipedia.org/wiki/Endurance_(1912_ship); https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast)",
+    "The men camped on the drifting ice, then reached Elephant Island in the ship's boats in April 1916 (https://en.wikipedia.org/wiki/Endurance_(1912_ship))",
+    "Shackleton and five men left Elephant Island in the James Caird on 24 April 1916 and landed on South Georgia on 10 May 1916 (https://en.wikipedia.org/wiki/James_Caird_(boat))",
+    "The journey was roughly 800 miles (about 700 nautical miles, 1,300 km) in a boat about 22.5 feet long (https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast; https://en.wikipedia.org/wiki/James_Caird_(boat))",
+    "Shackleton, Worsley and Crean then crossed South Georgia's mountains in about 36 hours to reach Stromness whaling station (https://en.wikipedia.org/wiki/James_Caird_(boat))",
+    "The 22 men left on Elephant Island were rescued on 30 August 1916 by the Chilean ship Yelcho, and no one in the Weddell Sea party died (https://en.wikipedia.org/wiki/Endurance_(1912_ship))",
+    "The wreck was found on 5 March 2022 at 3,008 m by the Endurance22 expedition, announced 9 March, about 4 to 5 nautical miles south of Worsley's recorded position (announcement said about 4 miles; Wikipedia gives about 5.4 nmi total offset) (https://en.wikipedia.org/wiki/Endurance_(1912_ship); https://noc.ac.uk/news/sir-ernest-shackletons-ship-endurance-discovered; https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast)",
+    "The wreck was reported as extremely well preserved (https://noc.ac.uk/news/sir-ernest-shackletons-ship-endurance-discovered)"
+  ],
+  "scenes": [
+    {
+      "narration": "In 1915, a wooden ship was crushed by sea ice in Antarctica. Its crew was stranded on a drifting floe, far from anyone who could help.",
+      "image": "Wide aerial view of a wooden three-masted polar ship tilted and half-buried in jagged pressure ridges of pack ice, pale blue twilight, tiny anonymous men in heavy coats at a distance, vertical 9:16 composition."
+    },
+    {
+      "narration": "The ship was Endurance. She left South Georgia in December 1914, and by January the Weddell Sea ice had closed around her and held her fast.",
+      "image": "A wooden polar steamship with sails furled, locked in flat white pack ice under a low pale sun, long blue shadows, frost on rigging, vertical composition from the ice surface."
+    },
+    {
+      "narration": "For months the ice squeezed her. In late October 1915 the hull gave way and Shackleton ordered everyone off. The men camped on the floe, and the ship sank about three weeks later.",
+      "image": "Anonymous men in heavy wool and canvas clothing seen from behind, standing on drifting ice near tents and stacked supplies, a broken ship's masts leaning in the background, cold blue dusk."
+    },
+    {
+      "narration": "When the ice broke up, they sailed three small boats to Elephant Island in April 1916. It was a barren, remote shore, far from any shipping route.",
+      "image": "Three small wooden lifeboats pulled up on a narrow stony beach beneath steep black cliffs and glaciers, tiny silhouettes of men, grey-blue sky, stormy sea behind."
+    },
+    {
+      "narration": "So Shackleton and five men set out in a 22-foot boat, the James Caird. They sailed roughly 800 miles through savage seas and reached South Georgia in about sixteen days.",
+      "image": "A small open wooden boat with a patched deck riding a huge dark swell under a low grey sky, spray flying, six tiny anonymous figures hunched aboard, seen from a distance."
+    },
+    {
+      "narration": "They landed on the island's south coast. Three of them then crossed its mountains on foot, and after about thirty-six hours they reached a whaling station.",
+      "image": "Three tiny silhouetted figures roped together crossing a steep snow ridge in jagged mountains at dawn, pale blue-white light, a distant dark bay far below."
+    },
+    {
+      "narration": "In August 1916 a Chilean ship rescued the men on Elephant Island. Not one man from the Weddell Sea party had died.",
+      "image": "A small steamship approaching an icy rocky shore in calm cold light, anonymous figures on the beach waving from a distance, brash ice on dark water."
+    },
+    {
+      "narration": "In March 2022, a robot submarine found Endurance, about three kilometers down. She was extremely well preserved, with her name still readable on the stern.",
+      "image": "Underwater view in deep blue darkness of the intact wooden stern of a sunken polar ship lit by submersible lights, fine silt drifting, no text or lettering visible."
+    }
+  ]
+}

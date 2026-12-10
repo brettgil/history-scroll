@@ -1,0 +1,71 @@
+{
+  "id": "lego-sea-spill",
+  "type": "video",
+  "category": "LEGO",
+  "title": "The Day Millions of LEGO Pieces Hit the Sea",
+  "hook": "A 1997 wave dumped millions of toy pieces off Cornwall. They're still washing up.",
+  "year": "1997–today",
+  "tags": [
+    "lego",
+    "cornwall",
+    "ocean",
+    "plastic",
+    "shipping",
+    "beachcombing"
+  ],
+  "style": "Bright coastal macro photography, saturated colorful plastic pieces on wet sand, seaweed and rockpools, crisp natural daylight",
+  "scenes": [
+    {
+      "narration": "On 13 February 1997, a huge wave struck a cargo ship off the coast of Cornwall. Its cargo is still arriving on beaches today.",
+      "image": "Dramatic wide shot of a large container ship leaning in rough grey-green seas under stormy skies near a rugged Cornish coastline, spray and foam, distant, no text on hull"
+    },
+    {
+      "narration": "The Tokio Express was sailing from Rotterdam to New York when a rogue wave hit about twenty miles off Land's End. The ship tilted, and 62 containers fell overboard.",
+      "image": "Aerial view of colorful steel shipping containers tumbling into churning dark water beside a tilted container ship, white foam, overcast daylight, no markings or lettering"
+    },
+    {
+      "narration": "One container held about 4.8 million LEGO pieces. Many had a sea theme: octopuses, scuba tanks, diving flippers, and even dragons and pirate cutlasses.",
+      "image": "Macro on wet sand of small generic colorful plastic toy pieces: a tiny octopus, scuba tanks, a diving flipper and a dragon figure, shiny with seawater, bright daylight"
+    },
+    {
+      "narration": "Pieces that floated drifted ashore, and some that sank turned up later. Beachcombers still find them in the sand and seaweed on dozens of Cornish beaches.",
+      "image": "Close-up of a small plastic toy octopus tangled in green seaweed on a pebbly Cornish beach, waves softly blurred behind, bright morning light"
+    },
+    {
+      "narration": "Cornwall beachcomber Tracey Williams launched the Lego Lost at Sea project to record the finds, and later wrote a book about the spill, called Adrift.",
+      "image": "Anonymous beachcomber seen from behind crouching on a sandy beach at low tide, hands gently holding a small colorful plastic toy piece, bright coastal light, rocks and tide pools beyond"
+    },
+    {
+      "narration": "Williams says the finds now include pieces that sank as well as pieces that floated. A toy spill became a long-running record of how ocean plastic travels.",
+      "image": "Macro of a rockpool with a tiny bright plastic toy flipper resting among barnacles, anemones and clear water, sparkling sunlight, vivid colors"
+    },
+    {
+      "narration": "A 2020 study estimated the plastic pieces could take up to about 1,300 years to break down in the sea. One lost cargo became a lasting lesson about plastic.",
+      "image": "Wide golden-hour shot of a Cornish shoreline with a scattering of tiny colorful plastic toy pieces along the tideline in the foreground, gentle waves, calm hopeful mood"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Science: Great LEGO spill 25th anniversary",
+      "url": "https://www.livescience.com/great-lego-spill-25th-anniversary"
+    },
+    {
+      "title": "Smithsonian Magazine: Whimsical LEGOs are still washing ashore",
+      "url": "https://www.smithsonianmag.com/smart-news/whimsical-legos-are-still-washing-ashore-decades-after-they-were-lost-at-sea-180979580/"
+    },
+    {
+      "title": "Wikipedia: 1997 Lego spill",
+      "url": "https://www.wikiwand.com/en/articles/1997_Lego_spill"
+    }
+  ],
+  "claims": [
+    "The Tokio Express spill happened on 13 February 1997 on a voyage from Rotterdam to New York (https://www.livescience.com/great-lego-spill-25th-anniversary; https://www.wikiwand.com/en/articles/1997_Lego_spill)",
+    "A rogue wave about 20 miles off Land's End tilted the ship and dislodged 62 containers (https://www.wikiwand.com/en/articles/1997_Lego_spill; https://www.smithsonianmag.com/smart-news/whimsical-legos-are-still-washing-ashore-decades-after-they-were-lost-at-sea-180979580/)",
+    "The LEGO container held 4,756,940 pieces, roughly 4.8 million (https://www.wikiwand.com/en/articles/1997_Lego_spill; https://www.livescience.com/great-lego-spill-25th-anniversary)",
+    "Sea-themed pieces included octopuses, scuba tanks, diving fins and pirate cutlasses; dragons also wash ashore (https://www.livescience.com/great-lego-spill-25th-anniversary; https://www.smithsonianmag.com/smart-news/whimsical-legos-are-still-washing-ashore-decades-after-they-were-lost-at-sea-180979580/)",
+    "Williams told Live Science the finds now include pieces that sank as well as pieces that floated (https://www.livescience.com/great-lego-spill-25th-anniversary)",
+    "The BBC mapped more than 40 Cornish beach locations where pieces were found, in 2015 (https://www.livescience.com/great-lego-spill-25th-anniversary)",
+    "Tracey Williams runs the Lego Lost at Sea project and wrote Adrift: The Curious Tale of the Lego Lost at Sea (2022) (https://www.wikiwand.com/en/articles/1997_Lego_spill; https://www.livescience.com/great-lego-spill-25th-anniversary)",
+    "A July 2020 Environmental Pollution study estimated about 1,300 years to degrade (https://www.livescience.com/great-lego-spill-25th-anniversary; https://www.wikiwand.com/en/articles/1997_Lego_spill)"
+  ]
+}

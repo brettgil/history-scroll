@@ -1,0 +1,87 @@
+{
+  "id": "history-pompeii",
+  "type": "text",
+  "category": "History",
+  "title": "Pompeii: Buried, Dated, Rediscovered",
+  "hook": "A letter, a lost date and a trick with plaster brought the city back.",
+  "year": "79 AD",
+  "tags": [
+    "pompeii",
+    "vesuvius",
+    "rome",
+    "archaeology",
+    "pliny"
+  ],
+  "style": "Roman fresco-inspired painterly realism, warm ochre, terracotta red and deep blue pigments, soft plaster texture.",
+  "sources": [
+    {
+      "title": "Getty: When Did Vesuvius Erupt? The Evidence for and against August 24",
+      "url": "https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/"
+    },
+    {
+      "title": "History.com: The date of Pompeii's destruction",
+      "url": "https://www.history.com/articles/pompeii-vesuvius-destruction-date"
+    },
+    {
+      "title": "Britannica: Pompeii",
+      "url": "https://www.britannica.com/place/Pompeii"
+    },
+    {
+      "title": "Wikipedia: Pompeii",
+      "url": "https://en.wikipedia.org/wiki/Pompeii"
+    },
+    {
+      "title": "Wikipedia: Giuseppe Fiorelli",
+      "url": "https://en.wikipedia.org/wiki/Giuseppe_Fiorelli"
+    },
+    {
+      "title": "Archaeology magazine: New Thoughts on Pompeii's Last Day",
+      "url": "https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/"
+    }
+  ],
+  "claims": [
+    "Pompeii had roughly 10,000 to 20,000 inhabitants when it was destroyed (https://www.britannica.com/place/Pompeii)",
+    "Pliny the Younger wrote two letters to Tacitus, around 107–108 AD, about his uncle's death and his own escape (https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/; https://www.history.com/articles/pompeii-vesuvius-destruction-date)",
+    "Pliny the Elder died while trying to investigate and rescue people; he died at Stabiae (https://www.britannica.com/place/Pompeii; https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/)",
+    "Pliny the Younger, about 17, watched from across the Bay of Naples (https://www.history.com/articles/pompeii-vesuvius-destruction-date)",
+    "The traditional date is 24 August, from the earliest surviving manuscript of Pliny; copies vary and other dates appear (https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/)",
+    "A charcoal graffito corresponding to 17 October was found in 2018; autumn fruit, braziers, heavier clothing and a coin are cited for autumn; garum fish evidence and other arguments are cited for August (https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/; https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/; https://www.history.com/articles/pompeii-vesuvius-destruction-date)",
+    "The question is unresolved; a November 2025 conference reached no consensus (https://www.history.com/articles/pompeii-vesuvius-destruction-date)",
+    "A pumice fall lasted about 18 hours; pyroclastic flows then came during the night or next morning (https://en.wikipedia.org/wiki/Pompeii)",
+    "The city lay under up to about 6 m of ash and pumice (https://en.wikipedia.org/wiki/Pompeii)",
+    "About 1,150 bodies have been found, suggesting most residents escaped; a 2010 study found heat was the main cause of death in the flows (https://en.wikipedia.org/wiki/Pompeii)",
+    "Digging at Pompeii began in 1748 but the city was identified only in 1763 by an inscription (https://en.wikipedia.org/wiki/Pompeii)",
+    "Fiorelli took charge in 1860 (Wikipedia Fiorelli, Britannica; Wikipedia Pompeii says 1863, which is the year he also headed the Naples museum), casts date to the 1860s and poured plaster into voids left by decayed bodies (https://en.wikipedia.org/wiki/Pompeii; https://en.wikipedia.org/wiki/Giuseppe_Fiorelli)"
+  ],
+  "body": [
+    "In the year 79 AD, Pompeii was a busy Roman town on the Bay of Naples, in the shadow of Mount Vesuvius. Estimates of its population run from roughly 10,000 to 20,000.",
+    "Much of what we know comes from two letters by Pliny the Younger, written to the historian Tacitus about three decades later. At roughly 17, he watched the eruption from across the bay. His uncle, Pliny the Elder, sailed toward it to study it and help people, and died at Stabiae.",
+    "The eruption began with a long fall of pumice that lasted about 18 hours. That slow start gave most people time to flee. Then came pyroclastic flows, fast avalanches of hot gas and ash, that swept through the night or early morning and buried what was left.",
+    "The date is still argued. The oldest complete copy of Pliny's letter points to 24 August, but other manuscripts disagree. Evidence from the site, such as autumn fruits, braziers, heavier clothing, and a charcoal scrawl that matches 17 October, suggests autumn. Defenders of August point to fish sauce remains and other clues. A 2025 conference reached no consensus.",
+    "About 1,150 bodies have been found, far fewer than the town's population. A 2010 study concluded that heat from the flows, rather than ash alone, was the main killer for those who stayed.",
+    "Pompeii lay under as much as about 6 metres of ash and pumice. Digging began in 1748, but the town was not identified until an inscription settled the matter in 1763.",
+    "In 1860, Giuseppe Fiorelli took charge of the excavations. During the 1860s he developed a way of finding the shapes of vanished bodies: hollows in the hardened ash were filled with plaster. The casts that emerged preserve people and animals in their last moments, and they still shape how the world imagines the city."
+  ],
+  "gallery": [
+    {
+      "image": "A sunlit Roman street with a raised stone crossing and shop fronts, anonymous townspeople in tunics seen from behind, Mount Vesuvius rising in the hazy distance, warm afternoon light.",
+      "caption": "Pompeii was a busy town of perhaps 10,000 to 20,000 people."
+    },
+    {
+      "image": "A dark towering column of ash and pumice rising from a volcano over a calm bay at dusk, tiny Roman ships on the water, glowing orange underlit clouds.",
+      "caption": "Pliny the Younger described the eruption from across the Bay of Naples."
+    },
+    {
+      "image": "A Roman street half-filled with grey pumice and ash, a few anonymous figures with cloths over their heads fleeing in the distance, hazy dim light, no gore.",
+      "caption": "A pumice fall lasted about 18 hours before the pyroclastic flows."
+    },
+    {
+      "image": "A small excavated Roman room with faded painted walls and a basket of pomegranates and walnuts on a table, a brazier in the corner, soft shaft of light.",
+      "caption": "Autumn fruit and braziers fuel the debate over an October date."
+    },
+    {
+      "image": "An 1860s excavation with workers in period clothes and hats pouring white liquid plaster into a hollow in a wall of hardened ash, seen from behind, soft daylight.",
+      "caption": "Fiorelli's method filled voids in the ash with plaster to reveal victims' shapes."
+    }
+  ]
+}

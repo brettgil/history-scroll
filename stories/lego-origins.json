@@ -1,0 +1,82 @@
+{
+  "id": "lego-origins",
+  "type": "video",
+  "category": "LEGO",
+  "title": "The Carpenter Who Named a Toy Empire",
+  "hook": "A Danish carpenter's wooden toys became the world's most famous brick.",
+  "year": "1932–1958",
+  "tags": [
+    "lego",
+    "toys",
+    "denmark",
+    "patent",
+    "invention"
+  ],
+  "style": "Bright warm toy-photography macro, shallow depth of field; workshop wood tones gradually turning into saturated colorful plastic",
+  "scenes": [
+    {
+      "narration": "In 1932, in the middle of the Great Depression, a Danish carpenter began making wooden toys and small household items to keep his business going.",
+      "image": "Macro shot of a small wooden toy car and carved wooden yo-yo on a worn pine workbench, curls of wood shavings, a hand plane blurred behind, warm window light, 1930s Danish workshop"
+    },
+    {
+      "narration": "His name was Ole Kirk Kristiansen, and his workshop stood in the small town of Billund. His early products included wooden cars, airplanes and yo-yos.",
+      "image": "Low-angle view of a modest 1930s wooden workshop on a quiet Danish village street, anonymous carpenter silhouetted in the doorway, stacked planks outside, soft golden afternoon light"
+    },
+    {
+      "narration": "Company lore says he ran a naming contest in late 1935 and won it himself, joining two Danish words, leg godt, meaning play well. LEGO became the official name in January 1936.",
+      "image": "Close-up of a hand-painted pale wooden toy duck on a workbench beside a few plain wooden blocks, warm lamplight, sawdust in the air, nostalgic mood, no letters on anything"
+    },
+    {
+      "narration": "Later he discovered that lego also means I gather in Latin. It was a coincidence, since the company did not yet make building toys.",
+      "image": "Macro of a scattering of small wooden blocks and wooden toys being gathered into a pile by an anonymous pair of hands, warm tones, shallow depth of field"
+    },
+    {
+      "narration": "In 1949 the company produced its first plastic building bricks, sold as Automatic Binding Bricks. They had studs on top and snapped together, though only loosely.",
+      "image": "Macro of a small stack of early generic colorful plastic interlocking toy bricks with studs on top, red and yellow, sitting beside a wooden block on a pale wooden table, warm light"
+    },
+    {
+      "narration": "Then, on 28 January 1958, the company filed a Danish patent for an improved design. Hollow tubes under the bricks gripped the studs firmly.",
+      "image": "Extreme macro of the underside of a generic plastic toy brick showing hollow tubes, a studded brick hovering just above it about to snap on, bright clean light, crisp colors"
+    },
+    {
+      "narration": "Bricks made under that design still fit with bricks made today. A wooden workshop's toy became a system built to last.",
+      "image": "Vibrant macro of a tall tower of colorful generic plastic interlocking toy bricks, a small wooden toy duck in soft focus beside it, bright warm tabletop light, joyful mood"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The LEGO Group history: the beginning of the LEGO Group",
+      "url": "https://www.lego.com/en-gb/history/articles/b-the-beginning-of-the-lego-group"
+    },
+    {
+      "title": "LEGO: 90 year history of the LEGO name",
+      "url": "https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name"
+    },
+    {
+      "title": "Britannica: LEGO",
+      "url": "https://www.britannica.com/topic/LEGO"
+    },
+    {
+      "title": "The LEGO Group history: the stud and tube principle",
+      "url": "https://www.lego.com/en-gb/history/articles/d-the-stud-and-tube-principle"
+    },
+    {
+      "title": "The Brothers Brick: The day the LEGO brick was born, January 28, 1958",
+      "url": "https://www.brothers-brick.com/2021/01/28/the-day-the-lego-brick-was-born-january-28-1958-feature/"
+    },
+    {
+      "title": "Wikipedia: History of Lego",
+      "url": "https://en.wikipedia.org/wiki/History_of_Lego"
+    }
+  ],
+  "claims": [
+    "Ole Kirk Kristiansen turned to making wooden toys and small household items in 1932, during the Great Depression, in Billund (https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name; https://www.britannica.com/topic/LEGO)",
+    "Early products included wooden cars, airplanes and yo-yos (https://www.lego.com/en-gb/history/articles/b-the-beginning-of-the-lego-group)",
+    "Per company lore he held a naming contest (late 1935 per LEGO) and won it himself; LEGO from Danish leg godt; official name from January 1936. Some sources, e.g. Wikipedia, say 1934 (https://www.lego.com/en-gb/history/articles/b-the-beginning-of-the-lego-group; https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name)",
+    "Ole later discovered lego means 'I gather' in Latin, a coincidence (https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name)",
+    "First plastic bricks 1949, Automatic Binding Bricks (https://www.britannica.com/topic/LEGO)",
+    "Early bricks stuck together loosely (https://en.wikipedia.org/wiki/History_of_Lego)",
+    "Patent application filed 28 January 1958 (https://www.lego.com/en-gb/history/articles/d-the-stud-and-tube-principle; https://www.brothers-brick.com/2021/01/28/the-day-the-lego-brick-was-born-january-28-1958-feature/)",
+    "Tubes added in 1958 design; bricks from that design fit with bricks made today (https://www.britannica.com/topic/LEGO; https://en.wikipedia.org/wiki/History_of_Lego)"
+  ]
+}

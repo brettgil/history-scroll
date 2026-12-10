@@ -1,0 +1,61 @@
+# Story spec for the history scroller
+
+The app is a personal "learn instead of doomscroll" feed, like Instagram Reels / Deepstash.
+Topics: history, space, Chicago history, LEGO company history, recent events. No pop culture.
+
+## Absolute rule: everything must be TRUE
+- Every factual claim (dates, numbers, names, quotes, causes) must be supported by a source you actually
+  opened with WebFetch or saw in WebSearch results. Prefer primary/authoritative sources: NASA, Library of
+  Congress, Smithsonian, Britannica, Encyclopedia of Chicago (encyclopedia.chicagohistory.org), National Park
+  Service, university/museum sites, the LEGO Group's own history pages, major newspapers.
+- Where sources disagree on a number, use the hedged or most-cited figure and say "about"/"roughly".
+- No invented dialogue. Direct quotes only if a source gives the exact wording.
+- No legends presented as fact. If a famous story is a myth (e.g. Mrs. O'Leary's cow), say so.
+- Write everything in your own words. Do not copy sentences from sources.
+
+## Output: one JSON file per story at /home/claude/hs/stories/<id>.json
+
+Common fields:
+```json
+{
+  "id": "chicago-raising-streets",          // kebab-case, matches filename
+  "type": "video" | "text",
+  "category": "Chicago" | "Space" | "History" | "LEGO" | "Recent",
+  "title": "The Year Chicago Jacked Itself Up",   // short, punchy, max ~45 chars
+  "hook": "One-line teaser shown on the card (max ~90 chars)",
+  "year": "1858–1860s",                     // display string
+  "tags": ["engineering","sewers"],          // 3-6 lowercase search tags
+  "style": "Visual style for ALL images in this story, one sentence. e.g. 'Cinematic photoreal 1860s scene, warm sepia tones, film grain, dramatic gaslight' ",
+  "sources": [ {"title": "...", "url": "https://..."} ],   // 3-6 real URLs you opened
+  "claims": [ "Each key factual claim as a short sentence, with the source URL that supports it in parentheses" ]
+}
+```
+
+### type "video" (narrated reel, 60–90 seconds)
+Modeled on the Instagram account "The Chicago Cipher": a gripping hook in the first sentence, calm
+documentary narration, short plain sentences, a satisfying payoff at the end. ~150–210 words total.
+```json
+"scenes": [
+  { "narration": "1–3 sentences spoken over this image (15–35 words).",
+    "image": "Image prompt for this shot: subject, setting, camera angle, lighting, mood." }
+]
+```
+6–8 scenes. The narration of all scenes read in order is the full script.
+
+### type "text" (article + image gallery)
+```json
+"body": [ "Paragraph 1", "Paragraph 2", ... ],   // 5-8 short paragraphs, 280-450 words total, vivid but factual
+"gallery": [ { "image": "image prompt", "caption": "short factual caption (max ~100 chars)" } ]  // 4-5 images
+```
+
+## Image prompt rules (images are AI-generated with Google's Nano Banana and labeled "AI illustration")
+- Vertical 9:16 composition. NEVER ask for any text, letters, signs with words, logos or watermarks.
+- Do not show close-up recognizable faces of real named people. Show real people from behind, in silhouette,
+  at a distance, or as anonymous crowds/workers. Generic anonymous people are fine.
+- LEGO stories: say "generic colorful plastic interlocking toy bricks" and "anonymous toy figures";
+  no LEGO logo, no licensed characters.
+- Keep every prompt period-accurate (clothes, tech, architecture) so pictures don't mislead.
+- Each prompt should stand alone (the style line is prepended automatically, don't repeat it).
+- No gore, no graphic death; disasters shown through scale, smoke, ruins, aftermath.
+
+When done, run: python3 -c "import json;json.load(open('<file>'))" on each file to check it parses.

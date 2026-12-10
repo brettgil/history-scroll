@@ -1,0 +1,75 @@
+{
+  "id": "history-molasses-flood",
+  "type": "video",
+  "category": "History",
+  "title": "The Day Boston Drowned in Molasses",
+  "hook": "A tank burst on a January afternoon and sent a sticky wave down the street.",
+  "year": "1919",
+  "tags": [
+    "boston",
+    "disaster",
+    "engineering",
+    "regulation",
+    "north end"
+  ],
+  "style": "Early-1900s documentary photograph look, muted desaturated sepia-grey tones, soft focus, visible grain, slightly faded edges.",
+  "sources": [
+    {
+      "title": "Britannica: Great Molasses Flood",
+      "url": "https://www.britannica.com/topic/Great-Molasses-Flood"
+    },
+    {
+      "title": "History.com: The Great Molasses Flood of 1919",
+      "url": "https://www.history.com/articles/the-great-molasses-flood-of-1919"
+    },
+    {
+      "title": "NPR: After 100 years, a look back at Boston's Great Molasses Flood",
+      "url": "https://www.npr.org/2019/01/13/684894921/after-100-years-a-look-back-at-bostons-great-molasses-flood-of-1919"
+    },
+    {
+      "title": "Wikipedia: Great Molasses Flood",
+      "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+    }
+  ],
+  "claims": [
+    "The flood happened on 15 January 1919 at about 12:30 p.m. in Boston's North End (https://www.britannica.com/topic/Great-Molasses-Flood)",
+    "The steel tank was about 50 feet tall and about 90 feet in diameter, holding roughly 2.3 million gallons (Britannica says up to 2.5 million) (https://en.wikipedia.org/wiki/Great_Molasses_Flood; https://www.britannica.com/topic/Great-Molasses-Flood)",
+    "Wave height is reported variously from about 15 to 40 feet; speed about 35 mph (https://www.britannica.com/topic/Great-Molasses-Flood; https://en.wikipedia.org/wiki/Great_Molasses_Flood)",
+    "21 people died and about 150 were injured (https://www.britannica.com/topic/Great-Molasses-Flood; https://www.history.com/articles/the-great-molasses-flood-of-1919)",
+    "The tank leaked from early on and groaned when full (Britannica, NPR); 'built quickly' dropped as unsupported by NPR (https://www.britannica.com/topic/Great-Molasses-Flood; https://www.npr.org/2019/01/13/684894921/after-100-years-a-look-back-at-bostons-great-molasses-flood-of-1919)",
+    "Victims filed 119 lawsuits against United States Industrial Alcohol, combined into one proceeding lasting about five years (https://www.history.com/articles/the-great-molasses-flood-of-1919)",
+    "The company blamed anarchist sabotage; auditor Hugh Ogden ruled against it in April 1925, citing poor planning and lack of oversight (https://www.history.com/articles/the-great-molasses-flood-of-1919; https://en.wikipedia.org/wiki/Great_Molasses_Flood)",
+    "The company paid about $628,000 in damages (https://www.history.com/articles/the-great-molasses-flood-of-1919)",
+    "Afterward, rules changed so architects show their work and engineers sign and seal plans (NPR/Puleo); Wikipedia: licensed architect and civil engineer oversight (https://en.wikipedia.org/wiki/Great_Molasses_Flood; https://www.npr.org/2019/01/13/684894921/after-100-years-a-look-back-at-bostons-great-molasses-flood-of-1919)"
+  ],
+  "scenes": [
+    {
+      "narration": "On January 15th, 1919, a quiet lunchtime in Boston's North End turned deadly. A giant tank of molasses burst, and a wave of syrup swept down the street.",
+      "image": "Early-1900s Boston North End street at midday, brick tenements, horse-drawn wagons, a huge riveted steel tank in the background beside the harbor, anonymous workers and children, overcast winter light."
+    },
+    {
+      "narration": "The tank stood about fifty feet tall and ninety feet across. It held more than two million gallons of molasses, and it had been leaking since it was filled.",
+      "image": "A massive riveted steel storage tank beside a waterfront street, seen from a low angle, small anonymous men beside it for scale, flat grey winter sky, period horse carts."
+    },
+    {
+      "narration": "Neighbors knew something was wrong. The tank groaned when it was full and leaked syrup down its sides. Those warning signs were ignored.",
+      "image": "An anonymous workman in a wool coat and cap, seen from behind, looking up at a dark streak running down the side of a large riveted steel tank, muted winter light."
+    },
+    {
+      "narration": "Then the steel gave way. A wave, reported at anywhere from fifteen to forty feet, rushed out at about thirty-five miles an hour, crushing wagons and buildings in its path.",
+      "image": "A thick dark wave of syrup surging between brick buildings on a narrow street, wagons and crates tossed, anonymous figures fleeing in the distance, soft grainy documentary look, no gore."
+    },
+    {
+      "narration": "Twenty-one people died and about a hundred and fifty were hurt. Rescuers waded into the sticky wreckage, and the cleanup took a long time.",
+      "image": "Aftermath scene of a flattened wooden building and twisted steel in a sea of dark sludge, anonymous rescuers in period coats and caps at a distance, grey misty light."
+    },
+    {
+      "narration": "The company blamed anarchists. But after years of hearings, an auditor ruled the tank was poorly designed and inspected. The company paid damages.",
+      "image": "Interior of an early-1900s courtroom with wooden benches and a long table stacked with papers, anonymous men in dark suits seen from behind, dim window light."
+    },
+    {
+      "narration": "Afterward, building rules changed. Architects had to show their work, and engineers had to sign and seal plans, so that someone stood behind a design before it rose.",
+      "image": "Early-1900s drafting room with an anonymous engineer seen from behind, bent over large blueprints on a slanted table, a stamp and ink pad nearby, muted window light."
+    }
+  ]
+}

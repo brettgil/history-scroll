@@ -1,0 +1,89 @@
+{
+  "id": "space-voyager-record",
+  "type": "text",
+  "category": "Space",
+  "title": "The Golden Records Sailing to the Stars",
+  "hook": "Two gold-plated discs carry Earth's greetings, music and a how-to-play guide into deep space.",
+  "year": "1977–present",
+  "tags": [
+    "voyager",
+    "golden record",
+    "carl sagan",
+    "interstellar",
+    "nasa"
+  ],
+  "style": "Glowing gold and deep-space painterly realism, luminous highlights against velvety black, rich amber and midnight-blue palette.",
+  "sources": [
+    {
+      "title": "NASA Science: Golden Record Contents",
+      "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/"
+    },
+    {
+      "title": "NASA: Instructions for Aliens (record cover)",
+      "url": "https://www.nasa.gov/image-article/instructions-for-aliens"
+    },
+    {
+      "title": "Wikipedia: Voyager Golden Record (committee, cover details)",
+      "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+    },
+    {
+      "title": "The Planetary Society: The Voyager Golden Records",
+      "url": "https://www.planetary.org/articles/the-voyager-golden-records"
+    },
+    {
+      "title": "NASA Science: Voyager launch dates and status page",
+      "url": "https://science.nasa.gov/mission/voyager/where-are-they-now"
+    },
+    {
+      "title": "NASA Science Voyager blog: Voyager 1 Engineers Analyze Data Issue, Ready to Confirm Light-day (Nov. 18, 2026)",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
+    }
+  ],
+  "claims": [
+    "Voyager 2 launched August 20, 1977 and Voyager 1 on September 5, 1977; each carries a Golden Record (https://science.nasa.gov/mission/voyager/where-are-they-now)",
+    "Carl Sagan of Cornell chaired the committee that chose the contents (https://science.nasa.gov/mission/voyager/golden-record-contents/)",
+    "The committee/music team included Sagan, Linda Salzman, Frank Drake, Ann Druyan, Jon Lomberg, Robert E. Brown, Alan Lomax, Timothy Ferris and Jimmy Iovine (https://en.wikipedia.org/wiki/Voyager_Golden_Record)",
+    "The record holds about 115 analog-encoded images (116 counting one used for calibration) (https://science.nasa.gov/mission/voyager/golden-record-contents/; https://en.wikipedia.org/wiki/Voyager_Golden_Record)",
+    "Spoken greetings in 55 languages, from ancient Akkadian to modern Wu Chinese, plus messages from President Carter and U.N. Secretary-General Waldheim (https://science.nasa.gov/mission/voyager/golden-record-contents/)",
+    "Natural sounds such as surf, wind, thunder, birds and whales, and a roughly 90-minute selection of music (https://science.nasa.gov/mission/voyager/golden-record-contents/)",
+    "Music ranges from a Beethoven symphony to Peruvian panpipes, an Indian raga and Louis Armstrong (https://www.planetary.org/articles/the-voyager-golden-records)",
+    "Ann Druyan's brain waves were recorded and included (https://www.planetary.org/articles/the-voyager-golden-records)",
+    "Each record is gold-plated copper sealed in an aluminum jacket with a cartridge and stylus, designed to play at 16 2/3 rpm (https://science.nasa.gov/mission/voyager/golden-record-contents/; https://www.planetary.org/articles/the-voyager-golden-records)",
+    "Cover etchings show the stylus on the record, play-from-the-outside-in direction and one rotation (3.6 s) in binary (https://www.nasa.gov/image-article/instructions-for-aliens)",
+    "The cover also has a pulsar map using 14 pulsars, a hydrogen-atom diagram, and a sample of uranium-238 (half-life 4.468 billion years) (https://en.wikipedia.org/wiki/Voyager_Golden_Record)",
+    "Voyager 1 reached one light-day (about 25.9 billion km) from Earth on Nov. 18, 2026 (https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)",
+    "On Nov. 14, 2026 Voyager 1 stopped sending science and engineering data but still transmitted a carrier signal; NASA's last blog update (Nov. 18, page updated Nov. 20) said engineers were investigating (same URL)",
+    "As of Dec. 10, 2026 no data has resumed and NASA says a fix could take months (https://weather.com/2026/12/10/science/space/voyager-1-nasa-data-glitch-light-day; secondary report, not a NASA post)"
+  ],
+  "body": [
+    "In the summer of 1977, NASA launched two probes toward the outer planets. Each carried an unusual passenger: a gold-plated copper disc meant to tell any finder about Earth. Voyager 2 left on August 20, and Voyager 1 followed on September 5.",
+    "Astronomer Carl Sagan of Cornell University chaired the committee that chose what went on the discs. His team included Frank Drake, Ann Druyan, Jon Lomberg, Timothy Ferris, Alan Lomax and others, and they had to squeeze a planet into a few hours of sound and pictures.",
+    "The records hold about 115 images, plus one more used for calibration, all encoded in analog form. There are greetings in 55 languages, from ancient Akkadian to a modern Chinese dialect, and written messages from President Jimmy Carter and U.N. Secretary-General Kurt Waldheim.",
+    "Then there is the sound of Earth itself: surf, wind, thunder, birdsong and whales. The music runs for about 90 minutes and jumps from a Beethoven symphony to Peruvian panpipes, an Indian raga and Louis Armstrong. Ann Druyan even had her brain waves recorded and added.",
+    "Each disc sits in an aluminum jacket with a cartridge and stylus. Etched drawings on the cover show how to place the needle, which direction to play, and the correct speed, 16 2/3 turns per minute, using binary numbers for the timing.",
+    "The cover also tries to say where the record came from. A map points to the Sun using the rhythm of 14 pulsars, a diagram shows the hydrogen atom, and a speck of uranium-238 with a half-life of about 4.5 billion years works as a clock for estimating the record's age.",
+    "As of December 10, 2026, both probes are still flying in interstellar space, but Voyager 1 has gone quiet. It passed one light-day from Earth, about 25.9 billion kilometers, on November 18. Four days earlier, on November 14, it stopped sending science and engineering data, though it still sends a basic carrier signal. NASA's last official update, on November 18, said engineers were investigating, and as of December 10 news reports say no data has returned and a fix could take months."
+  ],
+  "gallery": [
+    {
+      "image": "A gleaming gold-plated phonograph record in a brushed aluminum cover floating in deep space, soft golden rim light, a faint spiral of engraved grooves, bright stars behind it, no text or symbols visible.",
+      "caption": "Each Voyager carries a gold-plated copper disc in an aluminum jacket."
+    },
+    {
+      "image": "A small 1970s deep-space probe with a large white dish antenna and a long boom, flying in the black with a golden disc mounted on its side, sunlight glittering on foil panels, Jupiter's bands glowing far behind.",
+      "caption": "The two Voyager probes launched in August and September 1977."
+    },
+    {
+      "image": "A circle of anonymous scientists in 1970s clothes seen from behind, gathered around a table covered with reel-to-reel tape recorders, photographs and records under warm lamplight, a window showing a starry night, painterly realism.",
+      "caption": "A committee chaired by Carl Sagan chose the sounds and images."
+    },
+    {
+      "image": "A glowing abstract web of golden lines radiating from a bright point out to fourteen distant pulsar stars across a midnight-blue sky, as if drawn in light, painterly realism, no letters or numerals.",
+      "caption": "The cover's pulsar map uses 14 pulsars to locate the Sun."
+    },
+    {
+      "image": "A tiny golden-lit spacecraft shrinking into an immense dark star field far from a small bright yellow Sun, vast emptiness, soft amber glow along its edges, cinematic wide composition.",
+      "caption": "Voyager 1 reached one light-day from Earth on Nov. 18, 2026."
+    }
+  ]
+}

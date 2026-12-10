@@ -1,0 +1,80 @@
+{
+  "id": "recent-notre-dame",
+  "type": "text",
+  "category": "Recent",
+  "title": "Notre-Dame Rises Again",
+  "hook": "Five years after a fire nearly destroyed it, Notre-Dame opened its doors once more.",
+  "year": "2019–2025",
+  "tags": [
+    "paris",
+    "cathedral",
+    "fire",
+    "restoration",
+    "architecture",
+    "france"
+  ],
+  "style": "Modern photojournalism, natural documentary light, warm limestone tones and glowing stained-glass colors, sharp detail",
+  "sources": [
+    {
+      "title": "Artnet: Notre-Dame Rises Again, the Stats",
+      "url": "https://news.artnet.com/art-world/notre-dame-restoration-stats-2578291"
+    },
+    {
+      "title": "National Geographic: Notre Dame reopening",
+      "url": "https://www.nationalgeographic.com/travel/article/notre-dame-cathedral-reopening"
+    },
+    {
+      "title": "Notre-Dame de Paris: Reopening ceremonies, December 7-8",
+      "url": "https://www.notredamedeparis.fr/en/?p=6093"
+    },
+    {
+      "title": "CBS News: Notre-Dame towers reopen",
+      "url": "https://www.cbsnews.com/news/notre-dame-cathedral-towers-reopen-fire"
+    },
+    {
+      "title": "Malay Mail/AFP: Notre-Dame draws 11 million visitors a year after reopening",
+      "url": "https://www.malaymail.com/news/world/2025/12/07/notre-dame-draws-11-million-visitors-a-year-after-paris-blaze-restoration/200990"
+    }
+  ],
+  "claims": [
+    "Fire began 6:50 p.m. April 15, 2019; spire fell 7:53; roof 8:07; under control 3:40 a.m. April 16; cause unknown, believed accidental (artnet)",
+    "Fire destroyed spire and about two-thirds of the roof; also damaged vaults/interior (National Geographic; artnet)",
+    "About 846 million euros from 340,000 donors in 150 countries (artnet; AFP says 843 million, so 'about 840 million')",
+    "About 2,000 workers; about 1,500 trees for the roof frame (artnet; NPR says about 1,400 oaks for nave and choir)",
+    "Limestone cleaned, vaults repainted in original ochre, bells restored at the Norman foundry (National Geographic)",
+    "Reopening ceremonies Dec 7-8, 2024; Archbishop Ulrich presided Dec 7, organ reawakened; first Mass and altar consecration with relics of five saints Dec 8 (notredamedeparis.fr)",
+    "Macron inaugurated towers Sept 19, 2025; roughly 30,000 visitors a day; apse next (CBS)",
+    "About 11 million visitors since reopening, up from an estimated 8-9 million a year before the fire (AFP via Malay Mail)"
+  ],
+  "body": [
+    "On the evening of April 15, 2019, fire broke out in the roof of Notre-Dame de Paris at about 6:50 p.m. Flames spread through the cathedral's old timber roof. At 7:53 p.m., the spire collapsed. The roof followed at 8:07 p.m.",
+    "Firefighters declared the blaze under control at 3:40 the next morning. The cause has not been established with certainty, though it is believed to have been accidental. The fire destroyed the spire and about two-thirds of the roof, and it damaged the vaults and interior.",
+    "Money poured in. Donations reached about 840 million euros from some 340,000 donors in 150 countries. The question was whether the cathedral could be rebuilt in five years, as President Emmanuel Macron had promised.",
+    "Around 2,000 craftspeople went to work. The roof's timber frame alone needed about 1,500 trees, mostly oak. Inside, the limestone was cleaned of centuries of grime, the vaults were repainted in their original ochre, and the bells were restored at the Norman foundry where they were first cast.",
+    "The cathedral reopened with ceremonies on December 7 and 8, 2024, about five and a half years after the fire. On the 7th, Archbishop Laurent Ulrich led the inaugural service with the President of the Republic and other heads of state present, and the great organ sounded again. On the 8th, the first Mass was celebrated, and the high altar was consecrated, with relics of five saints sealed inside it.",
+    "The story did not end there. On September 19, 2025, Macron inaugurated the restored towers, and they opened to visitors that same weekend. Since the December 2024 reopening, roughly 30,000 people a day have come through the cathedral. About 11 million visited in the first year, well above the estimated 8 to 9 million a year before the fire.",
+    "Work continues. The apse at the eastern end is next on the list of renovations."
+  ],
+  "gallery": [
+    {
+      "image": "Night view of a great Gothic cathedral on a river island with flames and thick smoke rising from its roof, firefighters' lights and anonymous crowds along the riverbank in silhouette, orange glow reflected in the water.",
+      "caption": "The fire began at about 6:50 p.m. on April 15, 2019."
+    },
+    {
+      "image": "Interior of a vast Gothic cathedral nave after a fire, daylight falling through a hole in the vault onto a pile of charred debris on the stone floor, dust in the air, anonymous workers in hard hats at a distance.",
+      "caption": "The fire destroyed the spire and about two-thirds of the roof."
+    },
+    {
+      "image": "Carpenters in hard hats and work clothes seen from behind, assembling a huge freshly cut oak roof truss on scaffolding high above Paris, rooftops and a river in the background, morning light.",
+      "caption": "About 1,500 trees went into the new roof frame."
+    },
+    {
+      "image": "The restored Gothic nave glowing in warm light, clean pale limestone, ochre painted vaults, colorful stained-glass light patches on the floor, anonymous visitors in small groups walking up the aisle.",
+      "caption": "The cleaned interior reopened in December 2024."
+    },
+    {
+      "image": "Evening exterior of a restored Gothic cathedral with twin towers and a slender spire, warm golden light on clean stone, a crowd of anonymous visitors on the plaza in front, a clear dusk sky.",
+      "caption": "The restored towers were inaugurated on September 19, 2025."
+    }
+  ]
+}

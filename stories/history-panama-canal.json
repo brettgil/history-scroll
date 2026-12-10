@@ -1,0 +1,86 @@
+{
+  "id": "history-panama-canal",
+  "type": "text",
+  "category": "History",
+  "title": "The Ditch That Beat the Mosquito",
+  "hook": "A French failure, a deadly isthmus, and the mosquito campaign that made the canal possible.",
+  "year": "1881–1914",
+  "tags": [
+    "engineering",
+    "disease",
+    "panama",
+    "canal",
+    "gorgas"
+  ],
+  "style": "Early-1900s hand-tinted photograph look, soft film grain, lush tropical greens and warm earth tones, documentary composition",
+  "sources": [
+    {
+      "title": "Panama Canal Authority: End of the Construction",
+      "url": "https://pancanal.com/en/end-of-the-construction/"
+    },
+    {
+      "title": "HISTORY: Panama Canal (topic page)",
+      "url": "https://www.history.com/topics/landmarks/panama-canal"
+    },
+    {
+      "title": "HISTORY: Panama Canal opens to traffic",
+      "url": "https://www.history.com/this-day-in-history/august-15/panama-canal-open-to-traffic"
+    },
+    {
+      "title": "Smithsonian Libraries: Make the Dirt Fly, The Bug War",
+      "url": "https://www.sil.si.edu/Exhibitions/Make-the-Dirt-Fly/bugwar.html"
+    },
+    {
+      "title": "PBS American Experience: Panama Canal chief engineers",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/panama-canal-chief-engineers-panama-canal"
+    },
+    {
+      "title": "Smithsonian Magazine: Panama Canal toll on contract workers",
+      "url": "https://www.smithsonianmag.com/history/how-panama-canal-took-huge-toll-on-contract-workers-who-built-it-180968822/"
+    }
+  ],
+  "claims": [
+    "French company under de Lesseps began a sea-level canal in 1881 (HISTORY says 1881; HISTORY topic page says 1880, so 'early 1880s')",
+    "Company bankrupt in 1889 after disease, poor planning and money problems (HISTORY this-day)",
+    "US paid $40M to the French company and $10M to Panama; total US cost about $375M (pancanal.com)",
+    "US construction formally began with a May 4, 1904 dedication (HISTORY topic)",
+    "Gorgas campaign: fumigation, removing standing water, screens; last reported yellow fever case Nov 1905; malaria deaths fell (HISTORY topic; Smithsonian Libraries)",
+    "Stevens took over in 1905, backed a lock canal, resigned Feb 1907; Goethals appointed Feb 26, 1907 (PBS)",
+    "Gatun locks: chambers 110 ft x 1,000 ft; ships lifted 85 ft; concrete began Aug 1909 (HISTORY topic)",
+    "Culebra Cut nearly 9 miles, up to 6,000 men, steam shovels met May 1913 (HISTORY topic)",
+    "5,609 deaths in hospital records for American era; Gorgas estimated about 25,000 overall; others say ~20,000 for both eras; real US-era toll likely higher (pancanal.com; Smithsonian Mag; Smithsonian Libraries)",
+    "Opened Aug 15, 1914 with the Ancon making first transit; modest ceremony because of WWI (pancanal.com; HISTORY this-day)"
+  ],
+  "body": [
+    "Panama is a narrow neck of land with an ocean on each side, and for centuries that looked like an invitation. In 1881, a French company led by Ferdinand de Lesseps, the entrepreneur who had finished the Suez Canal, began digging a sea-level channel across it.",
+    "The isthmus fought back. Heavy rain, landslides and, above all, disease overwhelmed the workers. Money ran out too, and by 1889 the company was bankrupt. The French effort left behind machinery, a partly dug trench and a grim reputation.",
+    "The United States bought the French assets for $40 million and paid Panama another $10 million. American construction formally began with a ceremony on May 4, 1904. But the first job was not digging. It was staying alive.",
+    "Chief sanitary officer William Gorgas was convinced that mosquitoes spread the killer diseases. His crews fumigated buildings, screened them and cleared or drained standing water. The last reported case of yellow fever on the isthmus came in November 1905, and malaria deaths dropped in the years that followed.",
+    "Engineer John Stevens, in charge from 1905, concluded that a sea-level canal was unrealistic and pushed for locks and an artificial lake. When he resigned in early 1907, Army engineer George Goethals took over and drove the work to the finish.",
+    "The scale was immense. The Culebra Cut, a stretch of almost nine miles through the continental divide, had up to 6,000 men working at once, battling landslides and dynamite blasts. Two steam shovels finally met in its middle in May 1913. At Gatun, concrete lock chambers 110 feet wide and 1,000 feet long were built to raise ships 85 feet to the lake.",
+    "The human cost was heavy. Hospital records count 5,609 deaths during the American years, and historians think the real number was higher. Gorgas estimated about 25,000 deaths across the French and American efforts, while other accounts say roughly 20,000. The true total is unknown.",
+    "On August 15, 1914, the canal officially opened. The cement boat Ancon made the first official transit. With World War I underway, the planned international celebration was cancelled and the ceremony was modest."
+  ],
+  "gallery": [
+    {
+      "image": "Wide view of a vast tropical excavation in 1900s Panama, terraced red-earth walls, steam shovels and railway tracks, hundreds of tiny anonymous workers, humid haze, jungle on the ridges, late-afternoon light.",
+      "caption": "The Culebra Cut carved through the continental divide."
+    },
+    {
+      "image": "A 1900s sanitation crew seen from behind, wearing wide-brimmed hats and carrying fumigation equipment and buckets, walking toward a row of wooden tropical houses beside a drainage ditch, morning mist, lush green vegetation.",
+      "caption": "Sanitation crews fumigated homes and cleared standing water."
+    },
+    {
+      "image": "Enormous concrete lock chambers under construction, wooden forms and steel scaffolding, cranes on cables, anonymous workers as small figures, tropical hills in the background, dramatic cloud-filled sky.",
+      "caption": "Gatun Locks: chambers 110 ft wide and 1,000 ft long."
+    },
+    {
+      "image": "A rusting abandoned French-era steam locomotive and excavator overgrown with jungle vines beside a half-flooded trench, silent, golden hour light, early 1900s feel.",
+      "caption": "The French effort ended in bankruptcy in 1889."
+    },
+    {
+      "image": "A small cargo steamship of 1914 gliding through a freshly completed lock, anonymous crowd of onlookers at a distance on the lock wall, flags unmarked, bright tropical sky, calm water reflections.",
+      "caption": "The Ancon made the first official transit, 15 August 1914."
+    }
+  ]
+}

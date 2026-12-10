@@ -1,0 +1,85 @@
+{
+  "id": "chicago-great-fire",
+  "type": "video",
+  "category": "Chicago",
+  "title": "The Night Chicago Burned",
+  "hook": "A third of a city vanished in two days, and nobody knows what lit the match.",
+  "year": "1871",
+  "tags": [
+    "fire",
+    "disaster",
+    "rebuilding",
+    "myth",
+    "1870s"
+  ],
+  "style": "Cinematic photoreal 1870s Chicago scene, sepia and amber firelight, drifting smoke and embers, film grain, vertical 9:16.",
+  "sources": [
+    {
+      "title": "Britannica: Great Chicago Fire (1871)",
+      "url": "https://www.britannica.com/event/Chicago-fire-of-1871"
+    },
+    {
+      "title": "Encyclopedia of Chicago: Great Chicago Fire",
+      "url": "https://encyclopedia.chicagohistory.org/pages/1740.html"
+    },
+    {
+      "title": "Smithsonian Magazine: What (or Who) Caused the Great Chicago Fire?",
+      "url": "https://www.smithsonianmag.com/history/what-or-who-caused-the-great-chicago-fire-61481977/"
+    },
+    {
+      "title": "Library of Congress Maps blog: The City Which Would Not Be Cowed",
+      "url": "https://blogs.loc.gov/maps/2021/10/the-city-which-would-not-be-cowed-the-great-chicago-fire-of-1871/"
+    },
+    {
+      "title": "History.com: Great Chicago Fire begins",
+      "url": "https://www.history.com/this-day-in-history/great-chicago-fire-begins"
+    }
+  ],
+  "claims": [
+    "The fire began on the evening of October 8, 1871, in the O'Leary barn on the West Side and burned until October 10 (https://blogs.loc.gov/maps/2021/10/the-city-which-would-not-be-cowed-the-great-chicago-fire-of-1871/; https://www.britannica.com/event/Chicago-fire-of-1871)",
+    "The exact cause is unknown, and the cow-and-lantern story is considered legend (https://www.britannica.com/event/Chicago-fire-of-1871)",
+    "After questioning about 50 people, the fire commissioners said they were unable to determine the cause (https://www.smithsonianmag.com/history/what-or-who-caused-the-great-chicago-fire-61481977/)",
+    "The city had been in a dry spell since about Independence Day and its streets and sidewalks were largely wood (https://blogs.loc.gov/maps/2021/10/the-city-which-would-not-be-cowed-the-great-chicago-fire-of-1871/)",
+    "Firefighters were exhausted from a major fire the previous night (https://www.britannica.com/event/Chicago-fire-of-1871)",
+    "A strong southwest wind carried flames and debris, and even brick and stone downtown buildings burned (https://www.britannica.com/event/Chicago-fire-of-1871)",
+    "Rain, the lake and unbuilt lots on the North Side stopped the fire on the morning of October 10 (https://www.britannica.com/event/Chicago-fire-of-1871)",
+    "About 300 people died, nearly 100,000 (about a third of the population) were left homeless, about 17,450 buildings were destroyed, about 3.5 square miles burned, damage about $200 million (https://www.britannica.com/event/Chicago-fire-of-1871; https://blogs.loc.gov/maps/2021/10/the-city-which-would-not-be-cowed-the-great-chicago-fire-of-1871/)",
+    "Stockyards and lumberyards survived; the population topped 500,000 by 1880, about 200,000 more than at the time of the fire (https://www.britannica.com/event/Chicago-fire-of-1871; https://blogs.loc.gov/maps/2021/10/the-city-which-would-not-be-cowed-the-great-chicago-fire-of-1871/)",
+    "Architects including Louis Sullivan and Daniel Burnham designed taller downtown buildings in the 1880s (https://www.britannica.com/event/Chicago-fire-of-1871)",
+    "In 1997 the Chicago City Council formally exonerated Catherine O'Leary and her cow (https://www.history.com/this-day-in-history/great-chicago-fire-begins; https://www.smithsonianmag.com/history/what-or-who-caused-the-great-chicago-fire-61481977/)"
+  ],
+  "scenes": [
+    {
+      "narration": "On the evening of October 8, 1871, a fire broke out in a barn on Chicago's West Side. Within two days, it would leave nearly a third of the city in ruins.",
+      "image": "Wide shot from a low rooftop angle of a wooden 1870s Chicago neighborhood at dusk, a single orange glow rising from a distant barn, thin smoke against a darkening sky, ominous calm."
+    },
+    {
+      "narration": "The city was a tinderbox. Little rain had fallen since early July, and most streets and sidewalks were wood. Firefighters were already worn out from a big blaze the night before.",
+      "image": "Street-level view of a dry wooden plank sidewalk and rows of clapboard houses with lumber stacked nearby, dusty air, tired anonymous firefighters with a horse-drawn steam pumper seen from behind, amber dusk light."
+    },
+    {
+      "narration": "You may know the story: Mrs. O'Leary's cow kicked over a lantern. It is almost certainly a legend. An inquiry questioned about fifty people and still could not say what started it.",
+      "image": "Interior of a dim wooden barn with hay and an old dairy cow in silhouette, a lantern hanging unlit from a post, warm amber light through gaps in the boards, moody and quiet."
+    },
+    {
+      "narration": "A strong wind drove burning debris from block to block. The flames reached downtown, where even brick and stone buildings burned.",
+      "image": "Dramatic wide view of a row of tall 1870s brick and stone commercial buildings with flames roaring from their windows, a gale blowing embers sideways, tiny silhouetted figures fleeing along the street."
+    },
+    {
+      "narration": "By the morning of October 10, rain, the lake and bare ground had stopped the flames. About three hundred people had died. Nearly one hundred thousand, a third of the city, were homeless.",
+      "image": "A long line of anonymous refugees seen from behind, carrying bundles and pulling handcarts along a lakeshore at dawn, smoke hanging over the city in the distance, soft rain beginning."
+    },
+    {
+      "narration": "More than seventeen thousand buildings were gone, across about three and a half square miles. Damage was estimated near two hundred million dollars.",
+      "image": "High elevated view over a vast landscape of blackened ruins, chimneys and scorched walls standing alone, smoke rising, the lake glinting at the horizon in dim amber light."
+    },
+    {
+      "narration": "But many lumberyards, stockyards and much of the rail system survived, so business restarted. By 1880, the population had passed half a million.",
+      "image": "Busy 1870s scene of carpenters and laborers raising fresh timber frames of new buildings among ruins, wagons stacked with lumber, a railroad locomotive steaming in the background, hopeful golden light."
+    },
+    {
+      "narration": "Architects drawn by the rebuilding designed taller downtown buildings. In 1997, the city council officially cleared Mrs. O'Leary and her cow. The true cause remains unknown.",
+      "image": "Low-angle view of a freshly built multi-story brick commercial building rising above a busy 1870s Chicago street at golden hour, workers as small silhouettes, warm glowing sky with fading smoke."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "recent-artemis-2",
+  "type": "text",
+  "category": "Recent",
+  "title": "Artemis II: Humans Return to the Moon",
+  "hook": "In April 2026, four astronauts looped around the Moon and set a new distance record.",
+  "year": "2026",
+  "tags": [
+    "nasa",
+    "artemis",
+    "moon",
+    "spaceflight",
+    "orion",
+    "sls"
+  ],
+  "style": "Modern crisp realistic space and news photography, clean natural lighting, high detail, cool blacks and deep blues with warm sunlit highlights",
+  "sources": [
+    {
+      "title": "NASA: NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "title": "NASA: Artemis II mission page",
+      "url": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "title": "CBS News: Artemis II mission highlights",
+      "url": "https://www.cbsnews.com/news/artemis-ii-moon-mission-highlights/"
+    },
+    {
+      "title": "OPB: Artemis II astronauts return from moon with a splashdown",
+      "url": "https://www.opb.org/article/2026/04/10/artemis-ii-astronauts-return-from-moon-with-a-splashdown-to-close-out-a-record-breaking-lunar-voyage"
+    },
+    {
+      "title": "Al Jazeera: Artemis II splashdown",
+      "url": "https://www.aljazeera.com/news/2026/4/11/artemis-ii-splashdown-astronauts-return-to-earth-after-lunar-mission"
+    }
+  ],
+  "claims": [
+    "Launched April 1, 2026, 6:35 p.m. ET, from Pad 39B at Kennedy Space Center on the SLS (NASA release; CBS)",
+    "Crew: Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen of the Canadian Space Agency (NASA mission page; OPB; Al Jazeera)",
+    "Lunar flyby April 6, 2026, about 40 minutes without radio contact on the far side (CBS)",
+    "Farthest distance from Earth 252,756 miles (406,771 km), just after 7 p.m. ET April 6, beating Apollo 13 (1970) by more than 4,000 miles (CBS, citing NASA; NASA release; OPB)",
+    "Splashdown April 10, 2026 at 5:07 p.m. PDT (8:07 p.m. ET) in the Pacific off San Diego (NASA release; Al Jazeera)",
+    "USS John P. Murtha recovered the crew (NASA release; OPB)",
+    "Nearly 10-day mission; about 695,000 miles traveled (NASA release says 695,081; an industry source says 694,481)",
+    "About six minutes of communication loss during peak re-entry heating, ending when parachutes deployed (OPB; Al Jazeera)",
+    "First crewed lunar-distance flight since Apollo 17 (December 1972), over 50 years earlier (general record; NASA)"
+  ],
+  "body": [
+    "Artemis II left the ground on April 1, 2026, at 6:35 p.m. Eastern. NASA's Space Launch System climbed from Pad 39B at Kennedy Space Center in Florida, carrying the Orion capsule and a crew of four toward the Moon.",
+    "Aboard were commander Reid Wiseman, pilot Victor Glover, mission specialist Christina Koch and Jeremy Hansen of the Canadian Space Agency. Hansen was the one non-American on the flight. It was the first trip toward the Moon with a crew in more than fifty years, since the Apollo program ended.",
+    "This was a test drive, not a landing. The goal was to check Orion's systems with people inside, using a route that curves around the Moon and falls back toward Earth. No one walked on the lunar surface.",
+    "On Monday, April 6, the capsule swung behind the Moon. For about 40 minutes the far side blocked radio signals, so the crew was silent to Earth, as expected. Shortly after 7 p.m. Eastern they hit their farthest point, 252,756 miles from home. No humans had ever been farther. The mark topped Apollo 13's 1970 record by upwards of 4,000 miles.",
+    "Four days later, on Friday, April 10, Orion came down in the Pacific off San Diego at 5:07 p.m. Pacific time, or 8:07 p.m. Eastern. The capsule's heat shield met searing temperatures on the way in, and the glowing plasma around it cut off radio for roughly six minutes. Contact returned once the parachutes opened.",
+    "The USS John P. Murtha picked up the astronauts, who received their first medical checks aboard the ship.",
+    "From liftoff to splashdown the trip lasted almost ten days and covered about 695,000 miles, roughly 1.1 million kilometers. Sources differ slightly on the exact distance."
+  ],
+  "gallery": [
+    {
+      "image": "A towering NASA Space Launch System rocket with orange core stage and white boosters lifting off at dusk from a Florida launch pad, enormous glowing exhaust plume, long-exposure photo style, palm trees and water in the foreground.",
+      "caption": "Launch from Pad 39B, April 1, 2026."
+    },
+    {
+      "image": "Interior view of a crew capsule with four astronauts in orange flight suits seen from behind, floating near a small round window showing the grey cratered Moon, soft cabin lighting.",
+      "caption": "Four astronauts flew inside the Orion spacecraft."
+    },
+    {
+      "image": "The cratered grey far side of the Moon in sharp detail with a small spacecraft with solar panels in the foreground, black sky, the blue Earth as a tiny crescent in the distance.",
+      "caption": "Orion passed behind the Moon on April 6, 2026."
+    },
+    {
+      "image": "A conical space capsule descending under three large orange and white parachutes over the blue Pacific Ocean at sunset, clear sky, photographed from a recovery helicopter.",
+      "caption": "Orion splashed down off San Diego on April 10, 2026."
+    },
+    {
+      "image": "A grey Navy amphibious ship with a small inflatable boat and divers near a floating capsule on calm ocean waves, bright afternoon light, anonymous crew in orange suits at a distance.",
+      "caption": "The USS John P. Murtha recovered the crew."
+    }
+  ]
+}

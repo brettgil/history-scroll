@@ -1,0 +1,85 @@
+{
+  "id": "chicago-white-city",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The White City and the Great Wheel",
+  "hook": "In 1893, Chicago built a gleaming fantasy city and a wheel to rival the Eiffel Tower.",
+  "year": "1893",
+  "tags": [
+    "worlds-fair",
+    "ferris-wheel",
+    "architecture",
+    "1890s",
+    "jackson-park"
+  ],
+  "style": "Luminous painterly 1890s scene, golden-hour light on gleaming white neoclassical architecture, soft impressionistic brushwork, vertical 9:16.",
+  "sources": [
+    {
+      "title": "PBS American Experience: Chicago, City of the Century (World's Columbian Exposition)",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/"
+    },
+    {
+      "title": "Field Museum: Fun Facts About the World's Columbian Exposition",
+      "url": "https://www.fieldmuseum.org/fun-facts-about-the-world-s-columbian-exposition"
+    },
+    {
+      "title": "Britannica: World's Columbian Exposition",
+      "url": "https://britannica.com/print/article/649070"
+    },
+    {
+      "title": "Wikipedia: Ferris Wheel (1893)",
+      "url": "https://en.wikipedia.org/wiki/Ferris_Wheel_(1893)"
+    },
+    {
+      "title": "History.com: 7 things you may not know about the 1893 Chicago World's Fair",
+      "url": "https://www.history.com/news/7-things-you-may-not-know-about-the-1893-chicago-worlds-fair"
+    }
+  ],
+  "claims": [
+    "The fair marked the 400th anniversary of Columbus's voyage but opened a year late, running May 1 to October 31, 1893 (https://www.fieldmuseum.org/fun-facts-about-the-world-s-columbian-exposition)",
+    "Chicago won the right to host over New York, St. Louis and Washington, D.C. (https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/)",
+    "Olmsted designed the Jackson Park grounds with lagoons, canals and terraces; Burnham was chief of construction and recruited Hunt, McKim, Post and Sullivan (https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/)",
+    "Neoclassical buildings of uniform height surrounded the Court of Honor; their plaster facades had little functional relationship to the halls behind them (https://britannica.com/print/article/649070; https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/)",
+    "The White City got its name from white stucco buildings and electric lighting (https://www.history.com/news/7-things-you-may-not-know-about-the-1893-chicago-worlds-fair)",
+    "Sullivan's multicolored Transportation Building stood to one side of the Court of Honor (https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/)",
+    "President Cleveland opened the fair by pushing a button that started an engine; Westinghouse displayed an alternating-current generator (https://britannica.com/print/article/649070)",
+    "Exhibits included electric appliances, an early fax machine (https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/)",
+    "The Ferris wheel was meant to rival the Eiffel Tower, opened June 21, 1893, was about 264 ft tall (Field Museum says 250 ft), had 36 cars holding up to 60 people each (2,160 total), cost 50 cents, and almost 1.5 million people paid to ride (https://en.wikipedia.org/wiki/Ferris_Wheel_(1893); https://www.fieldmuseum.org/fun-facts-about-the-world-s-columbian-exposition; https://www.history.com/news/7-things-you-may-not-know-about-the-1893-chicago-worlds-fair)",
+    "About 21.5 million paid admissions; total over 25.8 million; some tallies of 27-28 million double-count visitors; first American international exposition to close with a profit (https://britannica.com/print/article/649070)",
+    "The fair excluded African Americans from the exhibits aside from the Dahomey villagers displayed; Frederick Douglass organized a Colored People's Day and criticized the exhibits (https://www.pbs.org/wgbh/americanexperience/features/chicago-worlds-columbian-exposition-1893/)",
+    "The wheel moved to Lincoln Park in 1895, then St. Louis for 1904, and was demolished by dynamite on May 11, 1906 (https://en.wikipedia.org/wiki/Ferris_Wheel_(1893))",
+    "Over 50,000 fair objects became the Anthropology collections of the Field Columbian Museum, now the Field Museum (https://www.fieldmuseum.org/fun-facts-about-the-world-s-columbian-exposition)"
+  ],
+  "body": [
+    "In 1893, twenty-two years after the Great Fire, Chicago invited the world to a party. The World's Columbian Exposition honored the 400th anniversary of Columbus's voyage, though it opened a year late. Chicago had beaten New York, St. Louis and Washington to host it.",
+    "The fair ran from May 1 to October 31 at Jackson Park on the lakefront. Landscape architect Frederick Law Olmsted shaped it into lagoons, canals and terraces. Daniel Burnham led construction and recruited top architects, including Richard Morris Hunt, Charles McKim and Louis Sullivan.",
+    "Around the Court of Honor rose grand classical buildings of matching height, finished in white. At night, electric lights made them glow, and visitors called the place the White City. It was also stagecraft: the plaster fronts had little to do with the exhibition halls behind them, and Sullivan's colorful Transportation Building stood off to one side of the white halls.",
+    "Electricity was a star attraction. President Grover Cleveland opened the fair by pushing a button that started the great engine. Visitors saw electric household appliances and an early fax machine, while George Westinghouse showed an alternating-current generator that later became a basic tool of the power industry.",
+    "Then there was the wheel. Engineer George Ferris built it on the Midway as an answer to the Eiffel Tower, which had starred at Paris in 1889. It opened on June 21, 1893, stood about 264 feet tall (some sources say 250), and carried 36 cars of up to 60 people each, 2,160 riders at once. A ride cost fifty cents, and almost 1.5 million people paid for one.",
+    "The crowds were enormous. The fair logged about 21.5 million paid admissions and more than 25.8 million in all; some tallies that double-count visitors reach 27 million or more. It became the first American international exposition to finish with a profit.",
+    "Yet the dream city did not treat everyone as an equal. The fair gave little recognition to African Americans, and the only African culture on display was a village of Dahomeyan people. Frederick Douglass criticized this and organized a Colored People's Day.",
+    "Afterward, the wheel moved to Lincoln Park in 1895, then to St. Louis for the 1904 fair, and was blown up with dynamite on May 11, 1906. More than 50,000 objects from the fair became part of the Field Museum's anthropology collections."
+  ],
+  "gallery": [
+    {
+      "image": "Wide view across a calm lagoon toward a grand Court of Honor of matching white neoclassical palaces with columns and domes, reflected in the water, gondola-like boats, tiny anonymous strollers in 1890s long dresses and straw boaters on the terrace, golden-hour sun.",
+      "caption": "The Court of Honor: classical white buildings around a lagoon at Jackson Park."
+    },
+    {
+      "image": "Dusk view of the white palaces glowing with hundreds of electric lights outlined along rooflines, reflected in dark water, a small electric launch gliding past, crowds as small silhouettes, deep blue sky fading to gold at the horizon.",
+      "caption": "At night, electric lighting made the White City glow."
+    },
+    {
+      "image": "A towering 1890s steel Ferris wheel with many enclosed cars rising above a fairground midway, seen from below at golden hour, anonymous crowd in period dress at the base, soft clouds, painterly light.",
+      "caption": "Ferris's wheel: about 264 ft tall, 36 cars, up to 2,160 riders."
+    },
+    {
+      "image": "A colorful ornate arched building with painterly warm tones standing beside the white classical halls, anonymous visitors in 1890s hats walking past in afternoon sun, no text or signs.",
+      "caption": "Louis Sullivan's colorful Transportation Building stood apart from the white palaces."
+    },
+    {
+      "image": "Panoramic dawn view of the fairgrounds along Lake Michigan, white domes and a distant Ferris wheel on the horizon, a steamship on the water, long soft shadows, luminous golden haze.",
+      "caption": "The fair ran May 1 to October 31, 1893, on Chicago's lakefront."
+    }
+  ]
+}
