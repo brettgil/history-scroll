@@ -23,6 +23,7 @@ const icons = {
   mute: '<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>',
   play: '<svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg>',
   pause: '<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg>',
+  back: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 108-8H8"/><path d="M11 1L8 4l3 3"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">10</text></svg>',
   book: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg>'
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -37,13 +38,26 @@ function shuffle(a) {
   return a;
 }
 
-function markRead(id) {
-  if (read.has(id)) return;
-  read.add(id); store.set(READ_KEY, [...read]);
+const hold = new Set();   // ids the user just marked unread: don't auto-mark again until reopened
+function paintRead(id) {
+  const on = read.has(id);
   document.querySelectorAll(`.card[data-id="${id}"] .kicker`).forEach(k => {
-    if (!k.querySelector('.read')) k.insertAdjacentHTML('beforeend', '<span class="read">✓ Read</span>');
+    const b = k.querySelector('.read');
+    if (on && !b) k.insertAdjacentHTML('beforeend', readBadge());
+    if (!on && b) b.remove();
   });
+  document.querySelectorAll(`[data-toggle-read="${id}"]`).forEach(b => b.textContent = on ? 'Mark as unread' : 'Mark as read');
+}
+function readBadge() { return '<button class="read" data-act="unread" aria-label="Marked read. Tap to mark unread">✓ Read</button>'; }
+function markRead(id) {
+  if (read.has(id) || hold.has(id)) return;
+  read.add(id); store.set(READ_KEY, [...read]); paintRead(id);
   toast('Marked as read');
+}
+function setRead(id, on) {
+  if (on) { hold.delete(id); read.add(id); } else { read.delete(id); hold.add(id); }
+  store.set(READ_KEY, [...read]); paintRead(id);
+  toast(on ? 'Marked as read' : 'Marked unread');
 }
 
 function matches(s) {
@@ -64,7 +78,7 @@ function renderCats() {
 
 function cardHTML(s) {
   const isRead = read.has(s.id);
-  const kicker = `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}${isRead ? '<span class="read">✓ Read</span>' : ''}</div>`;
+  const kicker = `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}${isRead ? readBadge() : ''}</div>`;
   if (s.type === 'video') {
     return `<article class="card" data-id="${esc(s.id)}" data-type="video">
       <img class="bg" src="${esc(s.video.poster)}" alt="" loading="lazy" decoding="async">
@@ -73,10 +87,11 @@ function cardHTML(s) {
       <div class="playstate"><span>${icons.play}</span></div>
       <div class="meta">${kicker}<h2 class="title">${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p></div>
       <div class="rail">
+        <button data-act="back" aria-label="Back 10 seconds">${icons.back}</button>
         <button data-act="mute" aria-label="Sound">${muted ? icons.mute : icons.sound}</button>
         <button data-act="info" aria-label="Transcript and sources">${icons.info}</button>
       </div>
-      <div class="progress"><i></i></div>
+      <div class="progress" data-act="seek"><i></i></div>
     </article>`;
   }
   return `<article class="card" data-id="${esc(s.id)}" data-type="text">
@@ -122,6 +137,7 @@ function activate(card) {
   if (active === card) return;
   detachVideo();
   active = card;
+  hold.delete(card.dataset.id);
   const s = all.find(x => x.id === card.dataset.id);
   if (s.type !== 'video') return;
   if (video.getAttribute('src') !== s.video.src) { video.src = s.video.src; }
@@ -149,11 +165,31 @@ video.addEventListener('timeupdate', () => {
 });
 video.addEventListener('play', () => active && active.querySelector('.playstate')?.classList.remove('show'));
 
+// ---- scrubbing: drag along the bottom bar
+feed.addEventListener('pointerdown', e => {
+  const bar = e.target.closest('.progress'); if (!bar || !active || !active.contains(bar) || !video.duration) return;
+  e.preventDefault();
+  const seek = ev => {
+    const r = bar.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
+    video.currentTime = p * video.duration; bar.querySelector('i').style.width = (p * 100) + '%';
+  };
+  seek(e); bar.classList.add('drag');
+  const up = () => { bar.classList.remove('drag'); window.removeEventListener('pointermove', seek); window.removeEventListener('pointerup', up); };
+  window.addEventListener('pointermove', seek); window.addEventListener('pointerup', up);
+});
+
 // ---- interactions
 feed.addEventListener('click', e => {
   const card = e.target.closest('.card'); if (!card) return;
   const s = all.find(x => x.id === card.dataset.id);
   const act = e.target.closest('[data-act]')?.dataset.act;
+  if (act === 'unread') return setRead(s.id, false);
+  if (act === 'seek') return;
+  if (act === 'back') {
+    if (active === card) { video.currentTime = Math.max(0, video.currentTime - 10); if (video.paused) video.play().catch(() => {}); }
+    return;
+  }
   if (act === 'mute') {
     muted = !muted; video.muted = muted;
     feed.querySelectorAll('[data-act=mute]').forEach(b => b.innerHTML = muted ? icons.mute : icons.sound);
@@ -202,12 +238,20 @@ document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click
   if (resumeAfter && active) video.play().catch(() => {});
 }));
 
+function toggleBtn(s) {
+  return `<button class="pill" data-toggle-read="${esc(s.id)}" style="margin-top:18px">${read.has(s.id) ? 'Mark as unread' : 'Mark as read'}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-toggle-read]'); if (!b) return;
+  const id = b.dataset.toggleRead; setRead(id, !read.has(id));
+});
 function sourcesHTML(s, ai) {
-  return `<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
+  return `${toggleBtn(s)}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
     <p class="note">${ai} Facts are from the sources above and were checked by a separate review.</p></div>`;
 }
 
 function openReader(s) {
+  hold.delete(s.id);
   const sc = $('#readerScroll');
   sc.innerHTML = `<div class="gallery">${s.gallery.map(g => `<figure><img src="${esc(g.src)}" alt="" loading="lazy"><span class="ai">AI illustration</span><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
     <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>

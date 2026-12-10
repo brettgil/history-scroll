@@ -18,7 +18,10 @@ def tts(text,out,voice="Charon",model="gemini-3.8-flash-tts",style=""):
     r=call(model,{"contents":[{"parts":[{"text":(style+"\n\n" if style else "")+text}]}],
         "generationConfig":{"responseModalities":["AUDIO"],"speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":voice}}}}})
     p=r["candidates"][0]["content"]["parts"][0]["inlineData"]
-    open(out+".pcm","wb").write(base64.b64decode(p["data"]))
+    raw=base64.b64decode(p["data"])
+    if raw[:4]==b"RIFF":            # some models return a full WAV: keep only the PCM data chunk
+        i=raw.find(b"data"); n=int.from_bytes(raw[i+4:i+8],"little"); raw=raw[i+8:i+8+n]
+    open(out+".pcm","wb").write(raw)
     os.system(f"ffmpeg -v error -y -f s16le -ar 24000 -ac 1 -i {out}.pcm {out} && rm {out}.pcm")
     return p.get("mimeType")
 if __name__=="__main__":
