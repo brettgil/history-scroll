@@ -389,17 +389,17 @@ $('#voiceTest').addEventListener('click', () => speak('test', ['This is how true
 
 // ---- story details: popover + copy to clipboard for feedback
 function detailsText(s) {
-  return ['Lore story feedback', ...Object.entries(s.meta).map(([k, v]) => `${k}: ${v}`), 'My notes: '].join('\n');
+  return ['Lore story details', ...Object.entries(s.meta).map(([k, v]) => `${k}: ${v}`)].join('\n');
 }
 function showDetails(s) {
   const txt = detailsText(s);
-  const done = ok => toast(ok ? 'Details copied: paste them to Claude' : 'Select the text to copy');
-  (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(txt).then(() => done(true), () => done(false)) : done(false));
   const pop = $('#details');
   pop.querySelector('.pop-body').innerHTML = `<h3>${esc(s.title)}</h3>` +
     Object.entries(s.meta).slice(1).map(([k, v]) => `<div class="kv"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('') +
-    `<button class="pill" id="copyAgain">Copy again</button>`;
-  pop.querySelector('#copyAgain').onclick = () => navigator.clipboard.writeText(txt).then(() => done(true), () => done(false));
+    `<button class="pill" id="copyDetails">Copy</button>`;
+  pop.querySelector('#copyDetails').onclick = () => (navigator.clipboard && navigator.clipboard.writeText
+    ? navigator.clipboard.writeText(txt).then(() => toast('Copied'), () => toast('Copy failed'))
+    : toast('Copy not supported'));
   pop.hidden = false;
 }
 $('#details').addEventListener('click', e => { if (e.target.id === 'details' || e.target.closest('[data-pop-close]')) $('#details').hidden = true; });

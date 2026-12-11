@@ -746,8 +746,10 @@
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Respectful WWII Pacific-theater painterly realism, muted jungle greens and sand tones, soft dramatic light, anonymous figures with faces turned away or in shadow",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/history-code-talkers.m4a",
    "gallery": [
     {
      "src": "media/history-code-talkers-0.jpg",
@@ -1012,8 +1014,10 @@
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Early-1900s hand-tinted photograph look, soft film grain, lush tropical greens and warm earth tones, documentary composition",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/history-panama-canal.m4a",
    "gallery": [
     {
      "src": "media/history-panama-canal-0.jpg",
@@ -1095,8 +1099,10 @@
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Roman fresco-inspired painterly realism, warm ochre, terracotta red and deep blue pigments, soft plaster texture.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/history-pompeii.m4a",
    "gallery": [
     {
      "src": "media/history-pompeii-0.jpg",
@@ -1169,8 +1175,10 @@
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Warm museum-lit realism with soft spotlighting, ancient Egyptian painterly backdrops in ochre, turquoise and gold",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/history-rosetta-stone.m4a",
    "gallery": [
     {
      "src": "media/history-rosetta-stone-0.jpg",
@@ -1244,8 +1252,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Gritty documentary photoreal, factory floor, warm overhead industrial lighting, slight film grain.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-andon-cord.m4a",
    "image": "media/idea-andon-cord.jpg",
    "idea": "The Andon Cord",
    "story": "Toyota's system includes a rule that sounds backwards: a worker who spots a problem can pull a cord to call for help. A board lights up the workstation number, so the team leader can go straight there. If the fix fits within that station's time window, production keeps rolling. If not, the whole line pauses. Toyota traces the idea to Sakichi Toyoda's looms, which stopped by themselves when a thread broke.",
@@ -1282,8 +1292,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Soft watercolor illustration, misty English countryside, muted greens and warm grays, loose brushwork.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-chestertons-fence.m4a",
    "image": "media/idea-chestertons-fence.jpg",
    "idea": "Chesterton's Fence",
    "story": "In his 1929 book The Thing, G.K. Chesterton pictured a fence or gate standing across a road. A modern-minded reformer says he sees no use for it and wants it cleared away. The wiser reformer replies that if he cannot see the use of it, he will not be allowed to clear it. Go away and think, he says. Come back when you do see its use, and then it may be torn down.",
@@ -1332,8 +1344,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Vintage scientific-plate illustration, muted sepia and navy ink, delicate line work on aged paper.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-forgetting-curve.m4a",
    "image": "media/idea-forgetting-curve.jpg",
    "idea": "The Forgetting Curve",
    "story": "In the 1880s, German psychologist Hermann Ebbinghaus memorized lists of nonsense syllables, with himself as the only subject, then measured how much time relearning saved. His 1885 results showed steep early forgetting: savings of roughly 58% after 20 minutes, 44% after an hour, 34% after a day, and 21% after a month. He also found that spreading repetitions over days beat cramming: 38 versus 68 repetitions for one 12-syllable series.",
@@ -1374,8 +1388,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "18th century engraved-print aesthetic with sepia ink wash and aged parchment texture.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-franklin-compounding.m4a",
    "image": "media/idea-franklin-compounding.jpg",
    "idea": "Compounding",
    "story": "When Benjamin Franklin died in 1790, he left \u00a31,000 each to Boston and Philadelphia, to be lent to young craftsmen and mostly left to grow for 200 years. His plan projected about \u00a34 million per city by 1990. Reality fell far short, as loans faded and money was spent along the way. Still, by 1990 Boston's fund was roughly $4.5 to $5 million and Philadelphia's about $2 million (sources differ on exact splits).",
@@ -1420,8 +1436,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Warm hand-inked 18th century manuscript look, ruled ledger grid, black ink spots, sepia paper.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-franklin-virtues.m4a",
    "image": "media/idea-franklin-virtues.jpg",
    "idea": "Franklin's Virtue Chart",
    "story": "In his autobiography, written in 1784, Benjamin Franklin described a 'bold and arduous Project' of moral perfection. He picked thirteen virtues and gave one a week of strict attention, so a full round took thirteen weeks and he could do four a year. In a little book, he marked a black spot for each lapse. He never reached perfection, but said the effort made him a better and happier man.",
@@ -1466,8 +1484,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Retro mid-century graphic illustration, flat shapes, limited palette of navy, cream and orange, subtle paper grain.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-inversion.m4a",
    "image": "media/idea-inversion.jpg",
    "idea": "Inversion",
    "story": "At a June 13, 1986 commencement talk at the Harvard School, Charlie Munger said the mathematician Carl Jacobi was known for repeating, 'Invert, always invert,' and that many hard problems are best attacked backward. But the quote's pedigree is thin. The earliest source found is a 1916 address saying Jacobi 'is said to have' said it, with no citation. Treat it as a useful maxim, not a verified Jacobi original.",
@@ -1508,8 +1528,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Faded 1970s snapshot-photo look, warm color cast, soft focus, white border, film grain.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-kodak-digital.m4a",
    "image": "media/idea-kodak-digital.jpg",
    "idea": "Kodak and the Digital Camera",
    "story": "By 1975, Kodak engineer Steve Sasson had built a toaster-sized, 8-pound camera that saved a 0.01-megapixel image to tape. Kodak later led U.S. digital camera sales, but filed for bankruptcy on January 19, 2012. Accounts differ on why: protecting its film business, Fujifilm's pricing, thin digital margins and costly diversification all get blamed. The tidy myth that Kodak ignored digital doesn't match the record.",
@@ -1546,8 +1568,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Painterly 19th century oil-portrait look, dark umber and candlelight glow, visible brushstrokes.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-lincoln-hot-letter.m4a",
    "image": "media/idea-lincoln-hot-letter.jpg",
    "idea": "The Unsent Letter",
    "story": "On July 14, 1863, days after the Union victory at Gettysburg, Abraham Lincoln drafted a sharp letter to General George Meade. He felt Meade had let Lee's army escape, and wrote that his 'golden opportunity' was gone. Lincoln then set the letter aside, marking the envelope 'To Gen. Meade, never sent, or signed.' It survives in his papers at the Library of Congress.",
@@ -1592,8 +1616,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Bright playful flat illustration, Italian kitchen palette of tomato red, cream and olive green.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-pomodoro.m4a",
    "image": "media/idea-pomodoro.jpg",
    "idea": "The Pomodoro Technique",
    "story": "In the late 1980s, Italian university student Francesco Cirillo struggled with distraction. He started working in short sprints timed by a tomato-shaped kitchen timer. The method became the Pomodoro Technique: 25 minutes of focus, a 5-minute break, and a longer break after four rounds. Research is modest. In one small 2023 study, students choosing their own breaks studied longer and reported more fatigue, but task completion didn't differ.",
@@ -1634,8 +1660,10 @@
     "Type": "Lesson card \u00b7 Lessons",
     "Image style": "Clean flat vector illustration, cool teal and coral palette, soft shadows, modern editorial look.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/idea-premortem.m4a",
    "image": "media/idea-premortem.jpg",
    "idea": "The Pre-Mortem",
    "story": "In a September 2007 Harvard Business Review article, psychologist Gary Klein described a simple meeting. After the team has seen the plan, the leader announces the project has failed spectacularly. Everyone privately writes down why, then shares reasons one at a time. Klein cites 1989 research on 'prospective hindsight' finding that picturing an outcome as already happened raises people's ability to name its reasons by about 30%. It also lets doubters speak.",
@@ -1688,8 +1716,10 @@
     "Type": "Article + gallery \u00b7 LEGO",
     "Image style": "Bright clean product-style toy photography, white seamless backdrop, soft studio light, crisp saturated colors",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/lego-comeback.m4a",
    "gallery": [
     {
      "src": "media/lego-comeback-0.jpg",
@@ -2080,8 +2110,10 @@
     "Type": "Article + gallery \u00b7 Prehistoric",
     "Image style": "Warm documentary photo realism, golden Ethiopian desert light, rugged Afar landscape, detailed fossil close-ups, natural color.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/prehistoric-lucy.m4a",
    "gallery": [
     {
      "src": "media/prehistoric-lucy-0.jpg",
@@ -2152,8 +2184,10 @@
     "Type": "Article + gallery \u00b7 Prehistoric",
     "Image style": "Regency-era painterly realism, oil-painting texture, stormy gray-green Dorset cliffs and sea, muted period palette, no close-up faces.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/prehistoric-mary-anning.m4a",
    "gallery": [
     {
      "src": "media/prehistoric-mary-anning-0.jpg",
@@ -2292,8 +2326,10 @@
     "Type": "Article + gallery \u00b7 Recent",
     "Image style": "Modern crisp realistic space and news photography, clean natural lighting, high detail, cool blacks and deep blues with warm sunlit highlights",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/recent-artemis-2.m4a",
    "gallery": [
     {
      "src": "media/recent-artemis-2-0.jpg",
@@ -2371,8 +2407,10 @@
     "Type": "Article + gallery \u00b7 Recent",
     "Image style": "Modern photojournalism, natural documentary light, warm limestone tones and glowing stained-glass colors, sharp detail",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/recent-notre-dame.m4a",
    "gallery": [
     {
      "src": "media/recent-notre-dame-0.jpg",
@@ -2625,8 +2663,10 @@
     "Type": "Article + gallery \u00b7 Space",
     "Image style": "Glowing gold and deep-space painterly realism, luminous highlights against velvety black, rich amber and midnight-blue palette.",
     "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
+   "audio": "media/space-voyager-record.m4a",
    "gallery": [
     {
      "src": "media/space-voyager-record-0.jpg",
