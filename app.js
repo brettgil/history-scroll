@@ -116,15 +116,12 @@ function cardHTML(s) {
     </article>`;
   }
   if (s.type === 'idea') {
-    return `<article class="card idea" data-id="${esc(s.id)}" data-type="idea">
-      <div class="idea-img"><img src="${esc(s.image)}" alt="" loading="lazy" decoding="async">${imgTag({ credit: s.imageCredit })}</div>
-      <div class="idea-body">${kicker}
-        <h2 class="title">${esc(s.idea)}</h2>
-        <div class="row-btns"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
-        <p class="idea-story">${esc(s.story)}</p>
-        ${lessonBox(s)}
-        <div class="box try"><b>Try this</b>${esc(s.try)}</div>
-        <button class="srcs" data-act="info">Sources</button>
+    return `<article class="card" data-id="${esc(s.id)}" data-type="idea">
+      <img class="bg" src="${esc(s.image)}" alt="" loading="lazy" decoding="async">
+      <div class="shade"></div>
+      ${imgTag({ credit: s.imageCredit })}
+      <div class="meta">${kicker}<h2 class="title">${esc(s.idea)}</h2><p class="hook">${esc(s.hook)}</p>
+        <button class="pill readbtn" data-act="read">${icons.book.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"')}Read the lesson</button> ${saveBtn(s, 'pill')}
       </div>
     </article>`;
   }
@@ -172,7 +169,7 @@ function detachVideo() {
 function activate(card) {
   if (active === card) return;
   // a lesson card counts as read once you've spent a few seconds on it and swiped past
-  if (active && active.dataset.type === 'idea' && Date.now() - activeSince >= 3000) markRead(active.dataset.id);
+
   activeSince = Date.now();
   if (speakingId && speakingId !== 'test' && $('#reader').hidden) stopSpeaking();
   detachVideo();
@@ -245,7 +242,6 @@ feed.addEventListener('click', e => {
     return;
   }
   if (act === 'info') return openInfo(s);
-  if (s.type === 'idea') return;
   if (act === 'read') return openReader(s);
   if (s.type === 'video' && active === card) {
     if (video.paused) { if (video.ended) video.currentTime = 0; video.play(); showState(card, false); } else { video.pause(); showState(card, true); }
@@ -284,7 +280,9 @@ $('#startBtn').addEventListener('click', () => {
 let resumeAfter = false;
 function openSheet(id) {
   resumeAfter = !video.paused; video.pause();
-  $(id).hidden = false;
+  const sh = $(id); sh.hidden = false;
+  const sc = sh.querySelector('.sheet-scroll');
+  if (sc) { sc.scrollTop = 0; requestAnimationFrame(() => { sc.scrollTop = 0; }); }   // always open at the top
   pushBack();
 }
 function closeSheet(sh) {
@@ -321,6 +319,21 @@ function sourcesHTML(s, ai) {
 function openReader(s) {
   hold.delete(s.id);
   const sc = $('#readerScroll');
+  if (s.type === 'idea') {
+    sc.innerHTML = `<div class="gallery"><figure><img src="${esc(s.image)}" alt="">${imgTag({ credit: s.imageCredit })}</figure></div>
+      <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
+      <h1>${esc(s.idea)}</h1>
+      <div class="row-btns" style="margin:6px 0 14px"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
+      <p>${esc(s.story)}</p>
+      ${lessonBox(s)}
+      <div class="box try"><b>Try this</b>${esc(s.try)}</div>
+      <div class="endmark" id="endmark">— End —</div>
+      ${sourcesHTML(s, 'The picture is an AI illustration.')}</div>`;
+    openSheet('#reader');
+    const end = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { markRead(s.id); end.disconnect(); } }, { root: sc, threshold: 0.5 });
+    end.observe(sc.querySelector('#endmark'));
+    return;
+  }
   sc.innerHTML = `<div class="gallery">${s.gallery.map(g => `<figure><img src="${esc(g.src)}" alt="" loading="lazy">${imgTag(g)}<figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
     <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
     <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
@@ -329,7 +342,6 @@ function openReader(s) {
     ${s.body.map(p => `<p>${esc(p)}</p>`).join('')}
     <div class="endmark" id="endmark">— End —</div>
     ${sourcesHTML(s, s.gallery.every(g => g.credit) ? 'Photos link to their sources.' : s.gallery.some(g => g.credit) ? 'Some pictures are real photos (linked to their source); the rest are AI illustrations.' : 'Pictures are AI illustrations, not historical photographs.')}</div>`;
-  sc.scrollTop = 0;
   openSheet('#reader');
   const gal = sc.querySelector('.gallery'), dots = sc.querySelectorAll('.dots i');
   gal.addEventListener('scroll', () => {
