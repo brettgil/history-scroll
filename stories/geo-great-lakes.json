@@ -1,0 +1,93 @@
+{
+  "id": "geo-great-lakes",
+  "type": "text",
+  "category": "Geography",
+  "title": "How Ice Carved the Great Lakes",
+  "hook": "Mile-thick glaciers scooped out basins that now hold about a fifth of Earth's surface fresh water",
+  "year": "Ice Age to today",
+  "tags": [
+    "great lakes",
+    "glaciers",
+    "geography",
+    "fresh water",
+    "michigan"
+  ],
+  "style": "Cinematic photoreal landscape, clear natural light, sweeping aerial and ground-level views, rich blues and greens",
+  "sources": [
+    {
+      "title": "U.S. EPA: Great Lakes Facts and Figures",
+      "url": "https://19january2017snapshot.epa.gov/greatlakes/great-lakes-facts-and-figures_.html"
+    },
+    {
+      "title": "U.S. EPA: Physical Features of the Great Lakes",
+      "url": "https://www.epa.gov/greatlakes/physical-features-great-lakes"
+    },
+    {
+      "title": "NOAA GLERL: About Our Great Lakes, lake by lake profiles",
+      "url": "https://www.glerl.noaa.gov/education/ourlakes/lakes.html"
+    },
+    {
+      "title": "NOAA GLERL: Predicting Currents in the Straits of Mackinac",
+      "url": "https://www.glerl.noaa.gov/res/straits/"
+    },
+    {
+      "title": "Britannica: Great Lakes",
+      "url": "https://www.britannica.com/place/Great-Lakes"
+    },
+    {
+      "title": "Wisconsin Sea Grant: How the Great Lakes were made",
+      "url": "https://seagrant.wisc.edu/resources/the-formation-of-the-great-lakes/how-they-were-made"
+    },
+    {
+      "title": "Michigan Public: Are Michigan and Huron actually one large Great Lake?",
+      "url": "https://www.michiganpublic.org/podcast/on-hand/2026-07-03/are-michigan-and-huron-actually-one-large-great-lake"
+    }
+  ],
+  "lesson": "Check how a statistic is worded before you repeat it. The Great Lakes' famous 21 percent figure is stated by the EPA for surface fresh water, while other sources say just fresh water, a small difference that changes the claim.",
+  "body": [
+    "The Great Lakes were shaped by ice. During the last glaciation, sheets of ice about a mile thick moved across the region, scouring and deepening old river valleys into huge basins. As the ice melted back, meltwater began filling those basins roughly 14,000 years ago.",
+    "The lakes did not appear all at once. Glacial lakes grew, drained, and shifted for thousands of years. The lakes took roughly their present shapes only about 3,000 years ago, when Lake Michigan stopped draining out through the Illinois River. The stair-step arrangement of the basins comes from the land slowly rising after the weight of the ice was gone.",
+    "Together the five lakes cover about 94,250 square miles and hold about 5,439 cubic miles of water. The EPA says they hold about 21 percent of the world's supply of surface fresh water and 84 percent of North America's. NOAA's coastal office words the 21 percent more loosely, as the world's freshwater, so the wording matters.",
+    "They are connected like a staircase. Lake Superior drains through the St. Marys River into Lake Huron. Lake Michigan joins Huron through the Straits of Mackinac. Huron flows through the St. Clair River, Lake St. Clair, and the Detroit River to Lake Erie. Erie reaches Lake Ontario by the Niagara River, and Ontario empties into the St. Lawrence River and the Atlantic.",
+    "Depths vary enormously. Superior plunges to about 1,330 feet, Michigan to about 925, Huron to 750, and Ontario to 802. Erie is the shallow one, at just 210 feet at its deepest.",
+    "Michigan and Huron look like two lakes on a map, but they can be treated as one, Lake Michigan-Huron, and NOAA's lake researchers do so. The Straits of Mackinac between them are only about five miles wide, and water flows both ways, so the two share one level and tend to rise and fall together. In most other ways, such as circulation and weather, they act like separate lakes. Combined, their area of roughly 45,300 square miles would top Superior's 31,700."
+  ],
+  "gallery": [
+    {
+      "image": "Aerial view of a mile-thick ice sheet edge at the end of the last Ice Age, bluish ice cliffs meeting a huge meltwater lake in a flat northern North American landscape, no people, dramatic overcast light.",
+      "caption": "Ice about a mile thick scoured the basins during the last glaciation."
+    },
+    {
+      "image": "A broad glacial meltwater lake surrounded by bare gravel ridges, boulders and sparse tundra, with a retreating ice wall on the far horizon, cold crisp morning light.",
+      "caption": "Meltwater began filling the basins roughly 14,000 years ago."
+    },
+    {
+      "image": "Aerial view of a vast freshwater lake with clear turquoise shallows and deep blue water, forested shoreline and sandy beaches, summer afternoon, no text.",
+      "caption": "The five lakes cover about 94,250 square miles."
+    },
+    {
+      "image": "A modern suspension bridge spanning a narrow strait between two huge lakes, aerial view, small cargo ship passing beneath, calm blue water on both sides, clear day.",
+      "caption": "The Straits of Mackinac, about five miles wide, link Michigan and Huron."
+    },
+    {
+      "image": "Cross-section illustration style photoreal view of lake beds stepping down from a very deep lake to a shallow lake, translucent water layers showing different depths, clean scientific look, no labels or text.",
+      "caption": "Superior reaches about 1,330 feet deep; Erie only 210 feet."
+    }
+  ],
+  "claims": [
+    "Glaciers scoured the basins and water began filling them about 14,000 years ago (https://www.britannica.com/place/Great-Lakes)",
+    "Mile-thick glaciers shaped the lakes; lakes took present shapes about 3,000 years ago when Lake Michigan stopped draining through the Illinois River; stair-step basins resulted from land rebound (https://seagrant.wisc.edu/resources/the-formation-of-the-great-lakes/how-they-were-made)",
+    "Total area 94,250 sq mi and volume 5,439 cubic miles; max depths Superior 1,332 ft, Michigan 925 ft, Huron 750 ft, Erie 210 ft, Ontario 802 ft; Superior area 31,700, Michigan 22,300, Huron 23,000 (https://www.epa.gov/greatlakes/physical-features-great-lakes)",
+    "NOAA lists Superior 1,333 ft and Michigan 923 ft, so depths are given as about (https://www.glerl.noaa.gov/education/ourlakes/lakes.html)",
+    "EPA: 84% of North America's surface fresh water and about 21% of the world's supply of surface fresh water (https://19january2017snapshot.epa.gov/greatlakes/great-lakes-facts-and-figures_.html); the EPA physical-features page gives area/volume/depths but no share",
+    "NOAA Office for Coastal Management says 21 percent of the world's freshwater (https://coast.noaa.gov/states/fast-facts/great-lakes.html)",
+    "Lake outlets: St. Marys River, Straits of Mackinac, St. Clair River/Lake St. Clair/Detroit River, Niagara River and Welland Canal, St. Lawrence River (https://www.glerl.noaa.gov/education/ourlakes/lakes.html)",
+    "Because of the flow through the Straits, the two lakes are treated as one hydrological lake, Lake Michigan-Huron (https://www.glerl.noaa.gov/res/straits/)",
+    "Straits about five miles wide, water flows both ways, lakes share a level; but they differ in circulation, water quality and weather (https://www.michiganpublic.org/podcast/on-hand/2026-07-03/are-michigan-and-huron-actually-one-large-great-lake)",
+    "Combined Michigan plus Huron area about 45,300 sq mi is my own sum of EPA figures (22,300 + 23,000)"
+  ],
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)"
+  },
+  "_version": "v3 · Dec 11, 2026"
+}

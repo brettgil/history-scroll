@@ -441,6 +441,92 @@
    "minutes": 1
   },
   {
+   "id": "geo-great-lakes",
+   "type": "text",
+   "category": "Geography",
+   "title": "How Ice Carved the Great Lakes",
+   "hook": "Mile-thick glaciers scooped out basins that now hold about a fifth of Earth's surface fresh water",
+   "year": "Ice Age to today",
+   "tags": [
+    "great lakes",
+    "glaciers",
+    "geography",
+    "fresh water",
+    "michigan"
+   ],
+   "sources": [
+    {
+     "title": "U.S. EPA: Great Lakes Facts and Figures",
+     "url": "https://19january2017snapshot.epa.gov/greatlakes/great-lakes-facts-and-figures_.html"
+    },
+    {
+     "title": "U.S. EPA: Physical Features of the Great Lakes",
+     "url": "https://www.epa.gov/greatlakes/physical-features-great-lakes"
+    },
+    {
+     "title": "NOAA GLERL: About Our Great Lakes, lake by lake profiles",
+     "url": "https://www.glerl.noaa.gov/education/ourlakes/lakes.html"
+    },
+    {
+     "title": "NOAA GLERL: Predicting Currents in the Straits of Mackinac",
+     "url": "https://www.glerl.noaa.gov/res/straits/"
+    },
+    {
+     "title": "Britannica: Great Lakes",
+     "url": "https://www.britannica.com/place/Great-Lakes"
+    },
+    {
+     "title": "Wisconsin Sea Grant: How the Great Lakes were made",
+     "url": "https://seagrant.wisc.edu/resources/the-formation-of-the-great-lakes/how-they-were-made"
+    },
+    {
+     "title": "Michigan Public: Are Michigan and Huron actually one large Great Lake?",
+     "url": "https://www.michiganpublic.org/podcast/on-hand/2026-07-03/are-michigan-and-huron-actually-one-large-great-lake"
+    }
+   ],
+   "lesson": "Check how a statistic is worded before you repeat it. The Great Lakes' famous 21 percent figure is stated by the EPA for surface fresh water, while other sources say just fresh water, a small difference that changes the claim.",
+   "meta": {
+    "Story": "How Ice Carved the Great Lakes",
+    "ID": "geo-great-lakes",
+    "Version": "v3 \u00b7 Dec 11, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Cinematic photoreal landscape, clear natural light, sweeping aerial and ground-level views, rich blues and greens",
+    "Images": "gemini-nano-banana-2.1 (batch), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-great-lakes-0.jpg",
+     "caption": "Ice about a mile thick scoured the basins during the last glaciation."
+    },
+    {
+     "src": "media/geo-great-lakes-1.jpg",
+     "caption": "Meltwater began filling the basins roughly 14,000 years ago."
+    },
+    {
+     "src": "media/geo-great-lakes-2.jpg",
+     "caption": "The five lakes cover about 94,250 square miles."
+    },
+    {
+     "src": "media/geo-great-lakes-3.jpg",
+     "caption": "The Straits of Mackinac, about five miles wide, link Michigan and Huron."
+    },
+    {
+     "src": "media/geo-great-lakes-4.jpg",
+     "caption": "Superior reaches about 1,330 feet deep; Erie only 210 feet."
+    }
+   ],
+   "body": [
+    "The Great Lakes were shaped by ice. During the last glaciation, sheets of ice about a mile thick moved across the region, scouring and deepening old river valleys into huge basins. As the ice melted back, meltwater began filling those basins roughly 14,000 years ago.",
+    "The lakes did not appear all at once. Glacial lakes grew, drained, and shifted for thousands of years. The lakes took roughly their present shapes only about 3,000 years ago, when Lake Michigan stopped draining out through the Illinois River. The stair-step arrangement of the basins comes from the land slowly rising after the weight of the ice was gone.",
+    "Together the five lakes cover about 94,250 square miles and hold about 5,439 cubic miles of water. The EPA says they hold about 21 percent of the world's supply of surface fresh water and 84 percent of North America's. NOAA's coastal office words the 21 percent more loosely, as the world's freshwater, so the wording matters.",
+    "They are connected like a staircase. Lake Superior drains through the St. Marys River into Lake Huron. Lake Michigan joins Huron through the Straits of Mackinac. Huron flows through the St. Clair River, Lake St. Clair, and the Detroit River to Lake Erie. Erie reaches Lake Ontario by the Niagara River, and Ontario empties into the St. Lawrence River and the Atlantic.",
+    "Depths vary enormously. Superior plunges to about 1,330 feet, Michigan to about 925, Huron to 750, and Ontario to 802. Erie is the shallow one, at just 210 feet at its deepest.",
+    "Michigan and Huron look like two lakes on a map, but they can be treated as one, Lake Michigan-Huron, and NOAA's lake researchers do so. The Straits of Mackinac between them are only about five miles wide, and water flows both ways, so the two share one level and tend to rise and fall together. In most other ways, such as circulation and weather, they act like separate lakes. Combined, their area of roughly 45,300 square miles would top Superior's 31,700."
+   ],
+   "minutes": 2
+  },
+  {
    "id": "geo-new-madrid",
    "type": "video",
    "category": "Geography",
@@ -2136,6 +2222,88 @@
     "About three out of four species disappeared, including every non-bird dinosaur. Birds, small mammals and others survived, and the world they inherited was ours."
    ],
    "transcript": "In Italy, geologists found a thin band of clay marking the end of the dinosaur age. In 1980, Luis and Walter Alvarez and colleagues reported it was rich in iridium, a metal rare at Earth's surface. Their idea: a giant asteroid hit Earth, and iridium rained down worldwide. Many scientists doubted it. It would need proof, and the crime scene had to be a crater. The proof was already buried in Mexico. Oil geophysicist Glen Penfield had spotted a giant ring in 1978. In 1991, researchers confirmed it was the Chicxulub impact crater. The rock was over six miles wide. When it struck the Yucat\u00e1n, it carved a crater more than 110 miles across. Within hours, a huge tsunami raced across the Gulf. Melted rock thrown into the sky rained back down, heating the air. Scientists found charcoal in the crater, which suggests wildfires. Forests likely burned across wide areas. Then came the dark. Dust and soot may have blocked sunlight for a year or so. Plants and plankton failed, and food chains collapsed from the bottom up. About three out of four species disappeared, including every non-bird dinosaur. Birds, small mammals and others survived, and the world they inherited was ours."
+  },
+  {
+   "id": "prehistoric-la-brea",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "The Tar Pits in the Middle of Los Angeles",
+   "hook": "Sticky asphalt in L.A. has trapped Ice Age animals for tens of thousands of years",
+   "year": "Ice Age to today",
+   "tags": [
+    "ice age",
+    "fossils",
+    "los angeles",
+    "paleontology",
+    "asphalt"
+   ],
+   "sources": [
+    {
+     "title": "La Brea Tar Pits history (La Brea Tar Pits and Museum / NHM Los Angeles)",
+     "url": "https://tarpits.org/la-brea-tar-pits-history"
+    },
+    {
+     "title": "La Brea Tar Pits virtual field trip (La Brea Tar Pits and Museum)",
+     "url": "https://tarpits.org/virtual-field-trip"
+    },
+    {
+     "title": "Smithsonian Magazine: La Brea Tar Pits and what is still being found",
+     "url": "https://www.smithsonianmag.com/science-nature/la-brea-tar-pits-sucking-visitors-millennia-paleontologits-still-finding-out-what-lies-within-ooze-180988404/"
+    },
+    {
+     "title": "UC Museum of Paleontology: Pleistocene Epoch, Rancho La Brea",
+     "url": "https://ucmp.berkeley.edu/quaternary/labrea.php"
+    },
+    {
+     "title": "Los Angeles Almanac: The La Brea Woman",
+     "url": "https://www.laalmanac.com/history/hi02v.php"
+    },
+    {
+     "title": "La Brea Woman (Wikipedia, citing Fuller et al. 2016, PaleoAmerica)",
+     "url": "https://en.wikipedia.org/wiki/La_Brea_Woman"
+    }
+   ],
+   "lesson": "Big discoveries can be hiding in plain sight. A construction project next to a famous site turned into one of the largest digs in the tar pits' history, so it pays to look closely at the ground you walk past every day.",
+   "meta": {
+    "Story": "The Tar Pits in the Middle of Los Angeles",
+    "ID": "prehistoric-la-brea",
+    "Version": "v3 \u00b7 Dec 11, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Cinematic photoreal Ice Age California scene, warm golden-hour light, soft haze, naturalistic wildlife documentary look",
+    "Images": "gemini-nano-banana-2.1 (batch), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
+   "gallery": [
+    {
+     "src": "media/prehistoric-la-brea-0.jpg",
+     "caption": "Asphalt seeps have trapped animals for tens of thousands of years."
+    },
+    {
+     "src": "media/prehistoric-la-brea-1.jpg",
+     "caption": "Predators were common in the tar; about 90% of mammal fossils are carnivores."
+    },
+    {
+     "src": "media/prehistoric-la-brea-2.jpg",
+     "caption": "A display holds about 400 dire wolf skulls, with about 430 more in storage."
+    },
+    {
+     "src": "media/prehistoric-la-brea-3.jpg",
+     "caption": "La Brea Woman, found in 1914, is the only human found at the site."
+    },
+    {
+     "src": "media/prehistoric-la-brea-4.jpg",
+     "caption": "Project 23 crates hold 16 deposits found during 2006 garage construction."
+    }
+   ],
+   "body": [
+    "In the middle of Los Angeles, black asphalt bubbles up beside museums and office towers. These are asphalt seeps. Crude oil slowly rises through cracks from deposits deep underground, its lighter parts evaporate, and a thick, sticky tar is left behind.",
+    "For tens of thousands of years, that tar has been collecting bones. The museum's collections cover roughly the last 50,000 years, though some sources date the main deposits to about 40,000 to 8,000 years ago. Animals that wandered into shallow seeps could not pull free. They died of exposure or hunger, or were killed by predators that then got stuck themselves. The asphalt did not suck anything down; it simply held on.",
+    "That is why the pits hold so many meat-eaters. About 90 percent of the mammal fossils are carnivores, and the sabertooth cat Smilodon is represented by hundreds of thousands of bones. One museum display holds 400 dire wolf skulls, with another 430 in storage for research.",
+    "The seeps also trapped Columbian mammoths, American mastodons, giant ground sloths, camels, western horses, and short-faced bears. Researchers count more than 660 species of plants and animals, including tiny insects and rodents that tell scientists how the region's climate changed.",
+    "Only one human has been found. Known as La Brea Woman, she was uncovered in 1914 and was probably in her late teens or twenties. Radiocarbon dating puts her at roughly 10,200 years old, far younger than the mammoths and sabertooths. A dog found nearby was dated to about 3,300 years old, so the two were not buried together.",
+    "Digging goes on today. In 2006, construction of an underground parking garage for the neighboring art museum uncovered 16 fossil deposits. Crews boxed them into 23 large crates and moved them elsewhere in the park. That effort, called Project 23, has been excavating since 2008, and its finds may roughly double the size of the existing collection, which already holds more than 2 million specimens."
+   ],
+   "minutes": 1
   },
   {
    "id": "prehistoric-lucy",

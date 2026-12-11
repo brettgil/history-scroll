@@ -1,0 +1,90 @@
+{
+  "id": "mkt-edsel",
+  "type": "text",
+  "category": "Marketing",
+  "title": "The Edsel: Ford's $250 Million Lesson",
+  "hook": "Years of research and hype could not save a car buyers did not want.",
+  "year": "1957–1959",
+  "tags": [
+    "automobiles",
+    "product launch",
+    "market research",
+    "branding",
+    "business failure"
+  ],
+  "style": "1950s American magazine-advertising illustration, saturated two-tone paint colors, chrome highlights, slightly retro Technicolor palette",
+  "sources": [
+    {
+      "title": "Edsel (Encyclopaedia Britannica)",
+      "url": "https://britannica.com/print/article/179398"
+    },
+    {
+      "title": "Autos: The $250 Million Flop (TIME, November 30, 1959)",
+      "url": "https://time.com/archive/6888827/autos-the-250-million-flop"
+    },
+    {
+      "title": "TBT: Edsel (Ford Motor Company)",
+      "url": "https://at.ford.com/us/en/home/news-media/news/2024/11/tbt-11-21.html"
+    },
+    {
+      "title": "Edsel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Edsel"
+    },
+    {
+      "title": "Ford's Edsel: The Titanic of Dearborn (Old Cars Weekly)",
+      "url": "https://www.oldcarsweekly.com/old-cars/fords-edsel-the-titanic-of-dearborn"
+    },
+    {
+      "title": "The Rise and Fall of the Edsel (Foundation for Economic Education)",
+      "url": "https://fee.org/articles/the-rise-and-fall-of-the-edsel/"
+    }
+  ],
+  "lesson": "Research tells you what people wanted when you asked, not what they will want when you launch years later. Hype raises expectations your product has to meet.",
+  "claims": [
+    "Ford formally introduced the Edsel on September 4, 1957, as a new division competing with mid-priced brands such as Oldsmobile (https://britannica.com/print/article/179398)",
+    "Marketing research and development began in 1955 under the code name 'E car' (https://en.wikipedia.org/wiki/Edsel)",
+    "TIME reported in 1959 that Ford's studies showed the medium-priced field already holding 60% of sales and projected sales up to 400,000 cars a year (https://time.com/archive/6888827/autos-the-250-million-flop)",
+    "TIME put the total cost of research, design, tooling and expanded production at $250 million; Britannica says Ford lost upward of $350 million (https://time.com/archive/6888827/autos-the-250-million-flop; https://britannica.com/print/article/179398)",
+    "More than 6,000 possible names were considered, and Ford executive Ernest Breech steered the choice of 'Edsel', honoring Edsel Ford, announced November 1956 (https://www.oldcarsweekly.com/old-cars/fords-edsel-the-titanic-of-dearborn; https://fee.org/articles/the-rise-and-fall-of-the-edsel/)",
+    "Poet Marianne Moore was invited, unofficially, to suggest names and offered ideas such as 'Utopian Turtletop' (https://en.wikipedia.org/wiki/Edsel)",
+    "Ford's public relations office leaked stories for about two years before launch (https://fee.org/articles/the-rise-and-fall-of-the-edsel/)",
+    "A recession began in late 1957 and buyers shifted toward economy and compact cars (https://britannica.com/print/article/179398; https://en.wikipedia.org/wiki/Edsel)",
+    "Ford ended the program on November 19, 1959, and about 110,000 Edsels were built, per Ford; Wikipedia gives 118,287 (https://at.ford.com/us/en/home/news-media/news/2024/11/tbt-11-21.html; https://en.wikipedia.org/wiki/Edsel)",
+    "Britannica lists causes including bad timing, an overhyped launch, styling, high price, poor workmanship, and a muddled identity (https://britannica.com/print/article/179398)",
+    "A 1959 TIME article said the research had missed an approaching compact-car boom and called motivational research unreliable (https://time.com/archive/6888827/autos-the-250-million-flop)",
+    "About $100 million of the investment went into plants reused for a compact car line (https://time.com/archive/6888827/autos-the-250-million-flop)"
+  ],
+  "body": [
+    "The Edsel is the standard example of a famous business flop. It is also more complicated than the usual story.",
+    "Ford began market research and development in 1955 under the code name \"E car.\" The company saw a gap in the mid-priced market, the space occupied by brands like Oldsmobile, and planned a whole new division. TIME later reported that the studies Ford relied on showed that field already holding 60 percent of U.S. sales, and projected Edsel sales of up to 400,000 cars a year.",
+    "Naming it took a year. More than 6,000 names were considered. Poet Marianne Moore was unofficially invited to contribute and suggested things like \"Utopian Turtletop.\" In the end, executive Ernest Breech steered the company to \"Edsel,\" after Henry Ford's late son, and the name was announced in November 1956.",
+    "Then came the hype. Ford's publicity team leaked stories for roughly two years. \"E Day,\" September 4, 1957, arrived with huge expectations, but the long lines of buyers never showed up.",
+    "Buyers did not follow. A recession hit in late 1957, and shoppers moved toward smaller, cheaper cars. The research had assumed the medium-priced market would keep growing, but a compact-car boom was underway.",
+    "The car itself did not help. The tall \"horse collar\" grille drew mockery. Owners complained about poor workmanship, and the cars were seen as pricey, so buyers could not tell where the Edsel fit. Britannica adds that it had an indistinct brand identity across many variants.",
+    "Ford announced the end of Edsel production on November 19, 1959. About 110,000 were built, according to Ford, though other sources give counts up to about 118,000. Reported losses range from over $250 million to $350 million or more, depending on what is counted. Some of the plants were reused for a new compact line.",
+    "Britannica and TIME point to several causes together: timing, execution, overpromising, and research that looked backward. Robert McNamara, who directed the end of the line, was blamed by Barry Goldwater in 1964, though Breech wrote that McNamara had nothing to do with the car's original plans."
+  ],
+  "gallery": [
+    {
+      "image": "1955 corporate design studio at a large American automaker, anonymous designers seen from behind around a full-size clay car model with no badges, sketches pinned to walls, bright overhead lights, no text",
+      "caption": "Research and development of the 'E car' began in 1955."
+    },
+    {
+      "image": "Stack of papers and a hand-drawn chart with no numbers on a conference table in a 1950s office, men in suits seen from behind pointing at a large map of the United States with no labels, cigarette smoke",
+      "caption": "Ford considered more than 6,000 names before choosing 'Edsel' in November 1956."
+    },
+    {
+      "image": "September 1957 American car dealership showroom, a few anonymous families in 1950s clothing seen from behind looking at a two-tone sedan with a tall vertical grille and no badges, balloons and bunting, plenty of empty floor, no signs",
+      "caption": "'E Day' was September 4, 1957, after about two years of pre-launch publicity."
+    },
+    {
+      "image": "Close view of the front of a fictional 1958 sedan with a tall vertical oval center grille and no emblems or lettering, two-tone turquoise and cream paint, parked on a suburban street at dusk",
+      "caption": "The tall 'horse collar' grille drew mockery from critics."
+    },
+    {
+      "image": "Abandoned-looking 1959 car lot in late afternoon, rows of unsold two-tone sedans with no badges, a lone anonymous salesman in a suit seen in the distance, long shadows, muted autumn color",
+      "caption": "Ford ended production on November 19, 1959; about 110,000 were built, by Ford's count."
+    }
+  ],
+  "_version": "v3 · Dec 11, 2026"
+}

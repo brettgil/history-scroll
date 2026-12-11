@@ -1,0 +1,42 @@
+{
+  "id": "idea-hotel-towels",
+  "type": "idea",
+  "category": "Marketing",
+  "title": "The Towel Card That Cited Your Neighbors",
+  "hook": "Telling guests what others do beat asking them to save the planet, once.",
+  "year": "2008",
+  "tags": [
+    "social proof",
+    "norms",
+    "hospitality",
+    "replication"
+  ],
+  "style": "Bright clean hotel-interior photography, soft white and sea-green palette, gentle morning light",
+  "sources": [
+    {
+      "title": "ScienceDaily: A Room With A Viewpoint (2008)",
+      "url": "https://www.sciencedaily.com/releases/2008/08/080822160338.htm"
+    },
+    {
+      "title": "Bohner & Schlüter (2014), PLoS ONE, replication attempt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982"
+    },
+    {
+      "title": "Bohner & Schlüter (2014), full-text PDF",
+      "url": "https://core.ac.uk/download/211832085.pdf"
+    }
+  ],
+  "claims": [
+    "In Goldstein, Cialdini and Griskevicius's first study, a card inviting guests to join other guests raised towel reuse from 35.1% to 44.1% versus a standard environmental card (https://www.sciencedaily.com/releases/2008/08/080822160338.htm)",
+    "In the second study, a sign saying 75 percent of guests in that room reused towels worked best; Bohner and Schlüter summarize the results as 49.3% for the same-room norm versus 37.2% for the standard message (https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982)",
+    "Bohner and Schlüter's German hotel replications did not confirm the advantage: in a 162-room four-star hotel the same-room message got 78.0% reuse versus 85.6% for the hotel-guest message (https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982)",
+    "In their three-star hotel the standard environmental message scored 93.3% versus 76.5% for norm messages combined (https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982)",
+    "Bohner and Schlüter concluded the evidence on descriptive norms and towel reuse is mixed (https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982)"
+  ],
+  "idea": "Social Proof",
+  "story": "In 2008, Noah Goldstein, Robert Cialdini and Vladas Griskevicius tested towel cards in a hotel. A card saying fellow guests reuse towels lifted reuse from 35.1 to 44.1 percent over a standard environmental plea. A second study found a sign citing guests of that very room did even better. But when two German hotels tried to replicate it in 2014, the norm messages did not beat the standard one.",
+  "lesson": "Telling people what others do can nudge behavior, but it is not guaranteed to outperform a plain appeal in every place and culture.",
+  "try": "Test a truthful 'most customers do this' line against your current wording, and keep whichever wins in your own audience.",
+  "image": "A neatly folded white bath towel resting on a hotel bathroom towel rail beside a plain blank cardboard table tent, soft morning light through frosted glass, no people, no text",
+  "_version": "v3 · Dec 11, 2026"
+}

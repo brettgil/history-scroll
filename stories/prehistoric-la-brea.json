@@ -1,0 +1,87 @@
+{
+  "id": "prehistoric-la-brea",
+  "type": "text",
+  "category": "Prehistoric",
+  "title": "The Tar Pits in the Middle of Los Angeles",
+  "hook": "Sticky asphalt in L.A. has trapped Ice Age animals for tens of thousands of years",
+  "year": "Ice Age to today",
+  "tags": [
+    "ice age",
+    "fossils",
+    "los angeles",
+    "paleontology",
+    "asphalt"
+  ],
+  "style": "Cinematic photoreal Ice Age California scene, warm golden-hour light, soft haze, naturalistic wildlife documentary look",
+  "sources": [
+    {
+      "title": "La Brea Tar Pits history (La Brea Tar Pits and Museum / NHM Los Angeles)",
+      "url": "https://tarpits.org/la-brea-tar-pits-history"
+    },
+    {
+      "title": "La Brea Tar Pits virtual field trip (La Brea Tar Pits and Museum)",
+      "url": "https://tarpits.org/virtual-field-trip"
+    },
+    {
+      "title": "Smithsonian Magazine: La Brea Tar Pits and what is still being found",
+      "url": "https://www.smithsonianmag.com/science-nature/la-brea-tar-pits-sucking-visitors-millennia-paleontologits-still-finding-out-what-lies-within-ooze-180988404/"
+    },
+    {
+      "title": "UC Museum of Paleontology: Pleistocene Epoch, Rancho La Brea",
+      "url": "https://ucmp.berkeley.edu/quaternary/labrea.php"
+    },
+    {
+      "title": "Los Angeles Almanac: The La Brea Woman",
+      "url": "https://www.laalmanac.com/history/hi02v.php"
+    },
+    {
+      "title": "La Brea Woman (Wikipedia, citing Fuller et al. 2016, PaleoAmerica)",
+      "url": "https://en.wikipedia.org/wiki/La_Brea_Woman"
+    }
+  ],
+  "lesson": "Big discoveries can be hiding in plain sight. A construction project next to a famous site turned into one of the largest digs in the tar pits' history, so it pays to look closely at the ground you walk past every day.",
+  "body": [
+    "In the middle of Los Angeles, black asphalt bubbles up beside museums and office towers. These are asphalt seeps. Crude oil slowly rises through cracks from deposits deep underground, its lighter parts evaporate, and a thick, sticky tar is left behind.",
+    "For tens of thousands of years, that tar has been collecting bones. The museum's collections cover roughly the last 50,000 years, though some sources date the main deposits to about 40,000 to 8,000 years ago. Animals that wandered into shallow seeps could not pull free. They died of exposure or hunger, or were killed by predators that then got stuck themselves. The asphalt did not suck anything down; it simply held on.",
+    "That is why the pits hold so many meat-eaters. About 90 percent of the mammal fossils are carnivores, and the sabertooth cat Smilodon is represented by hundreds of thousands of bones. One museum display holds 400 dire wolf skulls, with another 430 in storage for research.",
+    "The seeps also trapped Columbian mammoths, American mastodons, giant ground sloths, camels, western horses, and short-faced bears. Researchers count more than 660 species of plants and animals, including tiny insects and rodents that tell scientists how the region's climate changed.",
+    "Only one human has been found. Known as La Brea Woman, she was uncovered in 1914 and was probably in her late teens or twenties. Radiocarbon dating puts her at roughly 10,200 years old, far younger than the mammoths and sabertooths. A dog found nearby was dated to about 3,300 years old, so the two were not buried together.",
+    "Digging goes on today. In 2006, construction of an underground parking garage for the neighboring art museum uncovered 16 fossil deposits. Crews boxed them into 23 large crates and moved them elsewhere in the park. That effort, called Project 23, has been excavating since 2008, and its finds may roughly double the size of the existing collection, which already holds more than 2 million specimens."
+  ],
+  "gallery": [
+    {
+      "image": "A shallow black asphalt pool shimmering under warm Ice Age sunlight in a Southern California valley, a Columbian mammoth standing at a distance near the shore, grassland and distant mountains behind, wide vertical composition.",
+      "caption": "Asphalt seeps have trapped animals for tens of thousands of years."
+    },
+    {
+      "image": "Two saber-toothed cats and a pack of dire wolves at the edge of a sticky black tar pool at dusk, low camera angle, dramatic backlight, animals seen from a distance and in profile.",
+      "caption": "Predators were common in the tar; about 90% of mammal fossils are carnivores."
+    },
+    {
+      "image": "A museum laboratory shelf wall packed with rows of fossil skulls, many nearly identical wolf-like skulls arranged in a grid, soft overhead light, no people in frame.",
+      "caption": "A display holds about 400 dire wolf skulls, with about 430 more in storage."
+    },
+    {
+      "image": "A single young woman of about 10,000 years ago seen from behind and far away, walking alone along the brushy edge of a tar seep in dry coastal California, hide clothing, early morning light, quiet mood.",
+      "caption": "La Brea Woman, found in 1914, is the only human found at the site."
+    },
+    {
+      "image": "Anonymous paleontologists in hard hats and work clothes, seen from behind, carefully excavating a large wooden crate of dark fossil-filled asphalt beside a modern museum building and a parking lot, bright daylight.",
+      "caption": "Project 23 crates hold 16 deposits found during 2006 garage construction."
+    }
+  ],
+  "claims": [
+    "Crude oil rises through cracks from deposits roughly 500 to 1,000 feet underground; trapped animals died of exposure or starvation or were killed by predators that then also got trapped, and the asphalt did not pull victims underground (https://www.smithsonianmag.com/science-nature/la-brea-tar-pits-sucking-visitors-millennia-paleontologits-still-finding-out-what-lies-within-ooze-180988404/)",
+    "Light fractions of the oil evaporate leaving heavy asphalt; about 90% of mammal fossils are carnivores; Smilodon is represented by hundreds of thousands of bones; more than 660 species overall (https://ucmp.berkeley.edu/quaternary/labrea.php)",
+    "The collections cover about the last 50,000 years; the Page Museum collection has more than 2 million specimens (https://tarpits.org/la-brea-tar-pits-history); UCMP gives about 40,000 to 8,000 years ago for the main deposits (https://ucmp.berkeley.edu/quaternary/labrea.php)",
+    "A public display has 400 dire wolf skulls and 430 more are stored for research (https://www.smithsonianmag.com/science-nature/la-brea-tar-pits-sucking-visitors-millennia-paleontologits-still-finding-out-what-lies-within-ooze-180988404/)",
+    "Animals found include Columbian mammoths, American mastodons, saber-toothed cats, dire wolves, camels, short-faced bears and western horses (https://tarpits.org/virtual-field-trip)",
+    "La Brea Woman was found in 1914, is the only prehistoric human remains from Rancho La Brea, was about 18 to 24 at death by one estimate, and radiocarbon dating gives about 10,220 to 10,250 years ago (https://www.laalmanac.com/history/hi02v.php)",
+    "A dog found near her was dated in a 2016 study to about 3,325 years old, so they could not have been buried together (https://en.wikipedia.org/wiki/La_Brea_Woman)",
+    "In 2006 LACMA parking garage construction found 16 deposits, moved in 23 boxes; excavation has run since summer 2008 and may double the collections (https://tarpits.org/la-brea-tar-pits-history; https://tarpits.org/virtual-field-trip)"
+  ],
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)"
+  },
+  "_version": "v3 · Dec 11, 2026"
+}

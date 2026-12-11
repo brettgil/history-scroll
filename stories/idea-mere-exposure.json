@@ -1,0 +1,42 @@
+{
+  "id": "idea-mere-exposure",
+  "type": "idea",
+  "category": "Marketing",
+  "title": "Familiar Feels Good",
+  "hook": "Just seeing something more often made people like it more.",
+  "year": "1965–1968",
+  "tags": [
+    "mere exposure",
+    "branding",
+    "familiarity",
+    "advertising"
+  ],
+  "style": "Soft pastel gouache illustration, repeating patterns, gentle gradients, calm dreamlike mood",
+  "sources": [
+    {
+      "title": "Zajonc, Technical Report No. 34 (1965), University of Michigan ISR",
+      "url": "https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF"
+    },
+    {
+      "title": "Mere-exposure effect (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mere-exposure_effect"
+    },
+    {
+      "title": "Montoya et al. (2017) meta-analysis abstract, Psychological Bulletin",
+      "url": "https://www.pubmed.gov/28263645/"
+    }
+  ],
+  "claims": [
+    "Zajonc's early studies used Turkish-like nonsense words, Chinese-like characters and yearbook photographs of men, shown 0, 1, 2, 5, 10 or 25 times for the words and characters (https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF)",
+    "Good-bad ratings rose with exposure, roughly in step with the log of frequency; the effect was weaker for faces (9 of 12) (https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF)",
+    "This line of work was published as Zajonc (1968), Attitudinal Effects of Mere Exposure (https://en.wikipedia.org/wiki/Mere-exposure_effect)",
+    "Bornstein's 1989 meta-analysis of 208 experiments found a reliable effect (r = 0.26), strongest with brief exposure to unfamiliar stimuli and peaking within about 10 to 20 presentations (https://en.wikipedia.org/wiki/Mere-exposure_effect)",
+    "A 2017 meta-analysis of 268 curve estimates from 81 articles found liking followed an inverted-U with repetition (https://www.pubmed.gov/28263645/)"
+  ],
+  "idea": "Mere Exposure Effect",
+  "story": "In the 1960s, Robert Zajonc showed people made-up Turkish-sounding words, Chinese-style characters and face photos, some repeated up to 25 times. The more often a word or character appeared, the more positively people rated it, even though they knew nothing about it. Faces showed the effect less consistently. Later meta-analyses found it real but not endless: liking tends to peak after a modest number of repeats, then can fade.",
+  "lesson": "Familiarity breeds comfort, especially for new things, but repetition has a ceiling. After that it can turn into annoyance.",
+  "try": "Show a new product or brand consistently in a few places, then vary the creative before the audience gets tired of it.",
+  "image": "A row of small identical abstract geometric tiles on a pale wall, gradually becoming brighter and warmer from left to right, soft diffuse light, no people, no text or symbols resembling letters",
+  "_version": "v3 · Dec 11, 2026"
+}

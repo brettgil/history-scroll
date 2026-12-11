@@ -14,7 +14,7 @@ POOL = ['bm_fable', 'bm_george', 'bf_emma', 'am_michael', 'bf_isabella', 'af_hea
 def meta_for(s):
     sid = s['id']; r1 = sid in ROUND1
     m = {'Story': s['title'], 'ID': sid,
-         'Version': 'v1 · Dec 10, 2026' if r1 else 'v2 · Dec 11, 2026',
+         'Version': s.get('_version') or ('v1 · Dec 10, 2026' if r1 else 'v2 · Dec 11, 2026'),
          'Type': f"{KINDS[s['type']]} · {s['category']}",
          'Image style': s.get('style', ''),
          'Images': f"Nano Banana 2 (gemini-3.1-flash-image), " + (
@@ -23,7 +23,12 @@ def meta_for(s):
     if nreal:
         m['Images'] += f"; {nreal} replaced with real photos (credited)"
         m['Photo sources'] = '; '.join(f"{g['credit']['label']} ({g['credit']['url']})" for g in s['gallery'] if g.get('photo'))
-    if s['type'] == 'video':
+    if s.get('_media', {}).get('images'):
+        m['Images'] = m['Images'].replace('Nano Banana 2 (gemini-3.1-flash-image)', s['_media']['images'])
+    if s['type'] == 'video' and s.get('_media', {}).get('narration'):
+        m['Narration'] = s['_media']['narration']
+        m['Video'] = 'Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720×1280'
+    elif s['type'] == 'video':
         m['Narration'] = 'Gemini TTS, voice Charon (' + ('gemini-3.8-flash-tts' if r1 and sid not in TTS25 else 'gemini-2.5-flash-preview-tts') + ')'
         m['Video'] = 'Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720×1280'
     else:

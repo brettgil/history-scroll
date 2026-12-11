@@ -1,0 +1,38 @@
+{
+  "id": "idea-anchoring",
+  "type": "idea",
+  "category": "Marketing",
+  "title": "The Rigged Wheel and the Wrong Guess",
+  "hook": "A spin of a wheel nudged people's answers about Africa and the UN.",
+  "year": "1974",
+  "tags": [
+    "anchoring",
+    "pricing",
+    "cognitive bias",
+    "negotiation"
+  ],
+  "style": "Mid-century laboratory realism, muted teal and mustard palette, soft studio lighting, slight film grain",
+  "sources": [
+    {
+      "title": "Tversky & Kahneman, Judgment under Uncertainty: Heuristics and Biases (Science, 1974), PDF copy",
+      "url": "https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf"
+    },
+    {
+      "title": "Anchoring effect (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anchoring_effect"
+    }
+  ],
+  "claims": [
+    "Participants watched a wheel of fortune spin to a number from 0 to 100, said whether the true value was higher or lower, then gave an estimate by adjusting up or down (https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf)",
+    "Median estimates of the percentage of African countries in the United Nations were 25 for the group given 10 and 45 for the group given 65 (https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf)",
+    "Payoffs for accuracy did not reduce the anchoring effect (https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf)",
+    "The wheel was set to stop at 10 or 65 (https://en.wikipedia.org/wiki/Anchoring_effect)",
+    "Some studies using clearly random anchors such as dice or a random-number button failed to replicate anchoring (https://en.wikipedia.org/wiki/Anchoring_effect)"
+  ],
+  "idea": "Anchoring",
+  "story": "In a 1974 experiment, Amos Tversky and Daniel Kahneman spun a wheel of fortune in front of people. It stopped on 10 for some groups and 65 for others. Everyone then estimated the share of African countries in the United Nations. Groups that saw 10 guessed a median of 25 percent. Groups that saw 65 guessed 45. The number was plainly random, and offering rewards for accuracy did not remove the pull.",
+  "lesson": "The first number you hear tugs on every estimate that follows, even when it is obviously irrelevant. Results do vary: a few studies using clearly random anchors found no effect.",
+  "try": "Before a negotiation or price quote, write down your own number first, then compare it with the other side's opening figure.",
+  "image": "A vintage carnival-style prize wheel with blank colored wedges and a leather pointer, standing alone on a plain wooden table in a quiet 1970s university lab, soft side light, no people, no text or numbers anywhere",
+  "_version": "v3 · Dec 11, 2026"
+}

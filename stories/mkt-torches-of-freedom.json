@@ -1,0 +1,85 @@
+{
+  "id": "mkt-torches-of-freedom",
+  "type": "video",
+  "category": "Marketing",
+  "title": "Torches of Freedom: A Staged Parade",
+  "hook": "A 1929 Easter Parade 'protest' was a tobacco company stunt. What really happened?",
+  "year": "1929",
+  "tags": [
+    "public-relations",
+    "bernays",
+    "ethics",
+    "persuasion",
+    "health"
+  ],
+  "style": "1920s black-and-white news photography, grainy archival look, Fifth Avenue crowds seen at a distance or from behind, no recognizable faces, vertical 9:16.",
+  "sources": [
+    {
+      "title": "History Today: Edward Bernays, The Original Influencer",
+      "url": "https://www.historytoday.com/miscellanies/original-influencer"
+    },
+    {
+      "title": "University of Southern Mississippi (Aquila): Edward Bernays's 1929 'Torches of Freedom' march: Myths and historical significance",
+      "url": "https://aquila.usm.edu/fac_pubs/18673"
+    },
+    {
+      "title": "Science Comma (University of Kent): Torches of Freedom",
+      "url": "https://blogs.kent.ac.uk/sciencecomma/?p=125"
+    },
+    {
+      "title": "Wikipedia: Public relations campaigns of Edward Bernays",
+      "url": "https://en.wikipedia.org/wiki/Public_relations_campaigns_of_Edward_Bernays"
+    },
+    {
+      "title": "Britannica: Edward Bernays",
+      "url": "https://www.britannica.com/biography/Edward-Bernays"
+    },
+    {
+      "title": "CDC: Health Effects of Cigarette Smoking",
+      "url": "https://www.cdc.gov/tobacco/about/index.html"
+    }
+  ],
+  "lesson": "Be wary of persuasion that hides who is paying for it. Before sharing a feel-good cause, ask who benefits, and what the product costs the people it targets.",
+  "claims": [
+    "The stunt took place at New York's Easter Parade on Fifth Avenue on March 31, 1929 (https://www.historytoday.com/miscellanies/original-influencer)",
+    "American Tobacco president George W. Hill asked Bernays how to get women to smoke outdoors (https://www.historytoday.com/miscellanies/original-influencer; https://en.wikipedia.org/wiki/Public_relations_campaigns_of_Edward_Bernays)",
+    "Psychoanalyst A. A. Brill told Bernays cigarettes could symbolize freedom for women, as 'torches of freedom' (https://www.historytoday.com/miscellanies/original-influencer)",
+    "Bernays's secretary Bertha Hunt posed as a women's rights advocate and sent telegrams to debutantes; the tobacco company was not to be mentioned (https://www.historytoday.com/miscellanies/original-influencer)",
+    "Bernays's memoir says ten women took part; period newspapers varied (the Chicago Tribune said five; the NYT gave no count) (https://blogs.kent.ac.uk/sciencecomma/?p=125)",
+    "The New York Times ran a brief report on April 1, 1929, headlined as girls smoking as a gesture of freedom (https://en.wikipedia.org/wiki/Public_relations_campaigns_of_Edward_Bernays; https://blogs.kent.ac.uk/sciencecomma/?p=125)",
+    "The event was carefully staged, but the idea that the media fell for it in a big way is a Bernays-driven myth, and its impact has probably been overstated (https://aquila.usm.edu/fac_pubs/18673)",
+    "Cigarette smoking and secondhand smoke together cause more than 480,000 US deaths a year (https://www.cdc.gov/tobacco/about/index.html)",
+    "Late in life Bernays supported anti-smoking efforts (https://en.wikipedia.org/wiki/Public_relations_campaigns_of_Edward_Bernays)"
+  ],
+  "scenes": [
+    {
+      "narration": "Easter Sunday, March 31, 1929. Well-dressed crowds filled New York's Fifth Avenue, and a small group of young women lit cigarettes in public. It looked spontaneous. It wasn't.",
+      "image": "Wide view of a 1920s Fifth Avenue Easter Sunday promenade, crowds in long coats and cloche hats seen from far away and from behind, tall stone buildings, overcast morning light, faces indistinct."
+    },
+    {
+      "narration": "The American Tobacco Company's president wanted women smoking outdoors. He turned to publicist Edward Bernays, who consulted a psychoanalyst about what cigarettes could symbolize.",
+      "image": "A 1920s wood-paneled office, two men in suits seen from behind or in silhouette across a large desk, dim lamp, window with city skyline, no readable documents or text."
+    },
+    {
+      "narration": "The analyst suggested that, for women challenging men's privileges, cigarettes could be 'torches of freedom.' Bernays turned that idea into a media event.",
+      "image": "A 1920s man in silhouette at a window of a New York office, holding a lit match toward the glow of the city, dramatic black-and-white contrast, no faces visible."
+    },
+    {
+      "narration": "His secretary, Bertha Hunt, was presented as a women's rights advocate and invited debutantes to march. The tobacco company's name was kept out of it.",
+      "image": "A 1920s secretary in a cloche hat seen from behind, typing at a desk with a telegraph form, stack of blank envelopes, black-and-white news photograph, no legible writing."
+    },
+    {
+      "narration": "By Bernays's own account, ten women took part. Newspaper reports varied, with some counting as few as five. They walked Fifth Avenue smoking as reporters looked on.",
+      "image": "A small group of young women in 1920s spring coats and hats walking along a crowded avenue, photographed from behind and at a distance, press photographers with box cameras crouched ahead, faces not visible."
+    },
+    {
+      "narration": "Newspapers did cover it, but less glowingly than Bernays later claimed. One study calls the idea that the press fell for it a myth, so the stunt's power was likely exaggerated.",
+      "image": "A 1929 newspaper stand on a city sidewalk with folded blank newsprint stacked high, an anonymous man in a fedora reading from behind, black-and-white street photography, no headlines or text."
+    },
+    {
+      "narration": "But the method was real, and the harm is documented: the CDC says smoking and secondhand smoke together cause over 480,000 U.S. deaths a year. Ask who is paying before you trust a cause.",
+      "image": "A quiet empty Fifth Avenue sidewalk at dusk in black and white, one lone figure in silhouette at a distance, street lamps just lighting, no signs, contemplative mood."
+    }
+  ],
+  "_version": "v3 · Dec 11, 2026"
+}

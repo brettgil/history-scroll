@@ -1,0 +1,38 @@
+{
+  "id": "idea-jam-study",
+  "type": "idea",
+  "category": "Marketing",
+  "title": "24 Jams, 3 Percent Bought",
+  "hook": "A famous jam table suggested choice overload, but replication is mixed.",
+  "year": "2000",
+  "tags": [
+    "choice overload",
+    "retail",
+    "assortment",
+    "replication"
+  ],
+  "style": "Cozy farmers-market watercolor, jewel-toned jars, warm light, loose brush strokes",
+  "sources": [
+    {
+      "title": "Iyengar & Lepper (2000), When Choice is Demotivating, PDF",
+      "url": "https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf"
+    },
+    {
+      "title": "ScienceDaily on Scheibehenne et al. (2010) meta-analysis",
+      "url": "https://www.sciencedaily.com/releases/2010/01/100119121425.htm"
+    }
+  ],
+  "claims": [
+    "The jam study ran at Draeger's Supermarket in Menlo Park, California, on two consecutive Saturdays (https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf)",
+    "A 24-jam display drew 60% of passersby to stop (145 of 242) versus 40% (104 of 260) for 6 jams (https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf)",
+    "Of stoppers, nearly 30% bought from the 6-jam table (31 of 104) versus 3% from the 24-jam table (4 of 145) (https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf)",
+    "Scheibehenne and colleagues' meta-analysis of 50 experiments and 5,036 participants found the overall choice overload effect virtually zero (https://www.sciencedaily.com/releases/2010/01/100119121425.htm)",
+    "They could not identify conditions that reliably predict when larger assortments hurt, and food showed a more-is-better effect (https://www.sciencedaily.com/releases/2010/01/100119121425.htm)"
+  ],
+  "idea": "Choice Overload",
+  "story": "In 2000, Sheena Iyengar and Mark Lepper set up jam tastings at a California supermarket. A 24-jam table attracted more stoppers, 60 percent versus 40, but only 3 percent of them bought, compared with nearly 30 percent at a table of six. A 2010 meta-analysis of 50 experiments found the overall effect of too many options was virtually zero, with no reliable conditions that predict it.",
+  "lesson": "More choice can sometimes overwhelm people, but it is not a universal rule, and a single dramatic study can overstate it.",
+  "try": "Test a shorter, curated product list against your full catalog on one page, and keep the version that actually sells.",
+  "image": "A farmers-market tasting table covered with many small jars of colorful jam and a small paper-free tray of tasting spoons, warm morning light, anonymous shoppers seen from behind, no text or labels",
+  "_version": "v3 · Dec 11, 2026"
+}

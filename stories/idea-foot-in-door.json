@@ -1,0 +1,43 @@
+{
+  "id": "idea-foot-in-door",
+  "type": "idea",
+  "category": "Marketing",
+  "title": "The Little Yes That Led to a Big One",
+  "hook": "Agree to a tiny favor, and a huge one gets much easier to accept.",
+  "year": "1966",
+  "tags": [
+    "foot-in-the-door",
+    "commitment",
+    "persuasion",
+    "compliance"
+  ],
+  "style": "Warm 1960s suburban California photography, Kodachrome colors, golden hour light",
+  "sources": [
+    {
+      "title": "Freedman & Fraser (1966), Journal of Personality and Social Psychology, record",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5969145/"
+    },
+    {
+      "title": "Freedman & Fraser (1966), full paper PDF",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf"
+    },
+    {
+      "title": "Foot-in-the-door technique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique"
+    }
+  ],
+  "claims": [
+    "Published as Freedman & Fraser, Compliance without pressure: the foot-in-the-door technique, J Pers Soc Psychol 4(2):195-202, 1966 (https://pubmed.ncbi.nlm.nih.gov/5969145/)",
+    "Experiment 2 took place in Palo Alto, California; residents were first asked to display a small sign or sign a petition (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
+    "About two weeks later a different experimenter asked them to put a very large Drive Carefully sign on their front lawn (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
+    "Under 20% of controls agreed (16.7%); more than half of the experimental subjects agreed overall (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
+    "Those who had agreed to display a small safe-driver sign agreed about 76% of the time versus about 17% of controls (https://en.wikipedia.org/wiki/Foot-in-the-door_technique)",
+    "Later findings are mixed, and some donation studies found no significant effect (https://en.wikipedia.org/wiki/Foot-in-the-door_technique)"
+  ],
+  "idea": "Foot-in-the-Door",
+  "story": "In 1966, Jonathan Freedman and Scott Fraser asked homeowners in Palo Alto, California, to display a small safe-driving sign. Two weeks later, a different person asked them to plant a huge Drive Carefully sign on their lawn. Only about 17 percent of people who were not asked first agreed. Among those who had agreed to the small sign, about 76 percent did. Not every later study found such a strong effect.",
+  "lesson": "A small yes can change how people see themselves, making a bigger request feel consistent. But results vary, and pressure can backfire.",
+  "try": "Start with a small, genuinely useful ask, like a free sample or short survey, and respect a no at every step.",
+  "image": "A suburban 1960s California front lawn at golden hour with a very large blank rectangular yard sign leaning against a low hedge, a small blank window placard in the background, no people, no text or lettering",
+  "_version": "v3 · Dec 11, 2026"
+}

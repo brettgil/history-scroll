@@ -1,0 +1,78 @@
+{
+  "id": "space-pale-blue-dot",
+  "type": "video",
+  "category": "Space",
+  "title": "Pale Blue Dot: Earth From 3.7 Billion Miles",
+  "hook": "On Valentine's Day 1990, a spacecraft turned around and photographed home as a speck.",
+  "year": "1990",
+  "tags": [
+    "voyager",
+    "nasa",
+    "carl-sagan",
+    "earth",
+    "photography"
+  ],
+  "style": "Deep-space realism, inky black void, soft golden sunbeams scattered across the frame, a single tiny point of light, cinematic and quiet, vertical 9:16.",
+  "sources": [
+    {
+      "title": "NASA Science: Voyager 1's Pale Blue Dot",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot"
+    },
+    {
+      "title": "NASA Science Visualization Studio: Revisiting the Pale Blue Dot at 30",
+      "url": "https://science.nasa.gov/svs/revisiting-the-pale-blue-dot-at-30/"
+    },
+    {
+      "title": "The Planetary Society: A Pale Blue Dot",
+      "url": "https://www.planetary.org/worlds/pale-blue-dot"
+    },
+    {
+      "title": "Wikipedia: Pale Blue Dot",
+      "url": "https://en.wikipedia.org/wiki/Pale_Blue_Dot"
+    }
+  ],
+  "lesson": "Changing your vantage point can change your priorities. Zooming out from daily conflicts is a useful habit.",
+  "claims": [
+    "Voyager 1 took the image on February 14, 1990, from about 3.7 billion miles (6 billion km) away; one NASA page rounds it to about 4 billion miles (https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot; https://science.nasa.gov/svs/revisiting-the-pale-blue-dot-at-30/)",
+    "Carl Sagan proposed using a Voyager camera to image Earth, around 1980-81 (NASA says 1981; Wikipedia dates the Saturn flyby idea to 1980), so the story says early 1980s, after the Saturn encounter (https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot; https://en.wikipedia.org/wiki/Pale_Blue_Dot)",
+    "Sagan acknowledged the picture had little scientific value (https://en.wikipedia.org/wiki/Pale_Blue_Dot)",
+    "Concerns about pointing the camera near the Sun delayed it, and NASA Administrator Richard Truly intervened to make sure it was taken (https://en.wikipedia.org/wiki/Pale_Blue_Dot)",
+    "Carolyn Porco and Candice Hansen designed the command sequence (https://en.wikipedia.org/wiki/Pale_Blue_Dot)",
+    "Voyager 1 captured 60 frames as a family portrait of the solar system (https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot)",
+    "Earth occupies roughly 0.12 of a pixel in the image; NASA also describes it as about a pixel in size (https://science.nasa.gov/svs/revisiting-the-pale-blue-dot-at-30/; https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot)",
+    "Earth sits in a band of scattered sunlight (https://science.nasa.gov/svs/revisiting-the-pale-blue-dot-at-30/)",
+    "After the family portrait, Voyager 1's cameras were powered off, reportedly to save power for other instruments (https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot; https://en.wikipedia.org/wiki/Pale_Blue_Dot)",
+    "Sagan's 1994 book Pale Blue Dot reflected on the image, urging humility and kindness toward each other and care for the planet (https://www.planetary.org/worlds/pale-blue-dot)"
+  ],
+  "scenes": [
+    {
+      "narration": "On February 14, 1990, a small spacecraft about 3.7 billion miles from the Sun did something odd. It turned its camera around and looked back at Earth.",
+      "image": "A small 1970s-era robotic space probe with a dish antenna and a long boom, seen in silhouette against black space, tiny distant sun glowing far behind it, realistic."
+    },
+    {
+      "narration": "The idea came from astronomer Carl Sagan, who pushed for it in the early 1980s. He admitted the picture would have little scientific value.",
+      "image": "A 1980s planetary scientist in a tweed jacket seen from behind, standing before a wall of planetary photographs in a dim mission-control office, contemplative mood, no readable text."
+    },
+    {
+      "narration": "Worries about pointing the camera near the Sun, plus other delays, held it up. Then NASA's administrator, Richard Truly, stepped in to make sure the picture was taken.",
+      "image": "A 1989 mission-control room with rows of engineers at consoles seen from behind, green-glowing monitors with abstract data, a large wall display showing a blank star field, dim blue light."
+    },
+    {
+      "narration": "Voyager 1 captured 60 frames, a family portrait of the solar system. Imaging specialists Carolyn Porco and Candy Hansen designed the commands to point and expose each shot.",
+      "image": "A grid of dark square space photographs on a control-room wall, each showing a tiny point of light against black, engineers in silhouette in the foreground, no text."
+    },
+    {
+      "narration": "In the Earth frame, our whole planet covers about a tenth of a single pixel. It is just a faint speck, hanging in a streak of scattered sunlight.",
+      "image": "A deep-space view of dark empty void crossed by soft golden diagonal sunbeams, with one tiny pale blue point of light hanging in a beam at the center, extreme minimalism, realistic."
+    },
+    {
+      "narration": "Soon afterward, the cameras were switched off for good, to save power for other instruments. That portrait was their last job.",
+      "image": "The small robotic space probe drifting away into the black void, its camera platform dark, a faint distant glow of the sun behind, wide shot, quiet and lonely mood."
+    },
+    {
+      "narration": "In his 1994 book Pale Blue Dot, Sagan wrote that everyone we know lives on that speck. His takeaway: be humbler, be kinder, and protect it.",
+      "image": "A single tiny pale blue point of light centered in a vast black frame, a faint warm sunbeam passing beside it, nothing else, serene and awe-inspiring, realistic."
+    }
+  ],
+  "_version": "v3 · Dec 11, 2026"
+}

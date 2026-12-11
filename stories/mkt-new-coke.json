@@ -1,0 +1,74 @@
+{
+  "id": "mkt-new-coke",
+  "type": "video",
+  "category": "Marketing",
+  "title": "79 Days: The New Coke Disaster",
+  "hook": "Coke won the taste tests, lost the public, and brought back the original in 79 days.",
+  "year": "1985",
+  "tags": [
+    "branding",
+    "coca-cola",
+    "market-research",
+    "backlash",
+    "1980s"
+  ],
+  "style": "1980s color photojournalism, slightly grainy film stock, warm saturated tones, natural light and fluorescent office glow, vertical 9:16.",
+  "sources": [
+    {
+      "title": "The Coca-Cola Company: New Coke, the most memorable marketing blunder ever?",
+      "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+    },
+    {
+      "title": "Britannica: New Coke",
+      "url": "https://www.britannica.com/topic/New-Coke"
+    },
+    {
+      "title": "ABC7: Beverage Backlash: History of New Coke",
+      "url": "https://abc7chicago.com/new-coke-ii-coca-cola-classic-history-of/5266029/"
+    }
+  ],
+  "lesson": "Data can measure preference for a product but miss what it means to people. Test the emotional stakes of a change, not just the taste or the features.",
+  "claims": [
+    "Coca-Cola announced the new formula on April 23, 1985, its first formula change in 99 years (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever; https://abc7chicago.com/new-coke-ii-coca-cola-classic-history-of/5266029/)",
+    "Pepsi's blind taste-test ads and a sweeter rival were the pressure behind the change (https://www.britannica.com/topic/New-Coke)",
+    "The new formula won taste tests with nearly 200,000 consumers (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever)",
+    "The consumer hotline got about 1,500 calls a day by June 1985, up from about 400 before the change (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever)",
+    "Protesters appeared in downtown Atlanta in May 1985, and some people hoarded the old formula (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever)",
+    "Old Cola Drinkers of America claimed 100,000 members (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever)",
+    "The original returned as Coca-Cola Classic on July 11, 1985, 79 days after the announcement (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever)",
+    "Two days after Classic was announced the hotline received 31,600 calls (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever)",
+    "CEO Roberto Goizueta denied conspiracy theories that it was a secret plan to strengthen Coke (https://www.britannica.com/topic/New-Coke)",
+    "The new formula was later renamed Coke II and eventually left US stores (https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever)"
+  ],
+  "scenes": [
+    {
+      "narration": "On April 23, 1985, Coca-Cola changed its secret formula for the first time in 99 years. Within weeks, the company had a national uproar on its hands.",
+      "image": "A 1985 television news studio desk with a plain unlabeled cola can and a bottle sitting beside a monitor, anonymous anchor seen from behind, warm studio lighting, no text or logos."
+    },
+    {
+      "narration": "Pepsi's blind taste challenges had suggested many drinkers preferred the sweeter rival. So Coke developed a sweeter formula of its own.",
+      "image": "A 1980s shopping-mall folding table with two plain unlabeled paper cups of dark soda, a few anonymous shoppers in 1980s casual clothes seen from behind, bright fluorescent light, no signs or logos."
+    },
+    {
+      "narration": "In taste tests with nearly 200,000 consumers, the new formula won. But the tests measured sips, not the emotional bond people had with the original.",
+      "image": "A 1980s market-research room with a row of anonymous participants seated at small tables sipping from plain cups, clipboards and rating sheets with no readable writing, beige walls and fluorescent lights."
+    },
+    {
+      "narration": "Then came the backlash. The company's hotline jumped from about 400 calls a day to roughly 1,500 by June, and protesters gathered in Atlanta in May.",
+      "image": "A 1985 corporate call center with rows of operators in headsets at desks with beige push-button phones, seen from behind, stacks of notes, warm office light, no logos or text."
+    },
+    {
+      "narration": "Some people hoarded bottles of the old formula. A group called Old Cola Drinkers of America claimed 100,000 members. The episode became one of marketing's most famous blunders.",
+      "image": "A 1980s suburban garage with shelves and stacked cases of plain unlabeled glass cola bottles, an anonymous man in a 1980s windbreaker seen from behind, hand-held protest placards leaning against the wall, completely blank."
+    },
+    {
+      "narration": "On July 11, 1985, just 79 days after the launch, the original returned as Coca-Cola Classic. Two days after the announcement, the hotline logged 31,600 calls.",
+      "image": "A 1985 newsroom at night, reporters at desks with typewriters and early computer terminals, a wall of television monitors glowing, a plain unlabeled cola can on a desk, blank papers, no text."
+    },
+    {
+      "narration": "The company's CEO denied it was a clever master plan. The real lesson: research can measure taste, but not what a brand means to people.",
+      "image": "A 1980s grocery store aisle with shelves of plain unlabeled cola cans and bottles, an anonymous shopper in 1980s clothes reaching for one, seen from behind, warm color photojournalism, no logos or text."
+    }
+  ],
+  "_version": "v3 · Dec 11, 2026"
+}

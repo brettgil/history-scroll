@@ -1,0 +1,81 @@
+{
+  "id": "mkt-think-small",
+  "type": "video",
+  "category": "Marketing",
+  "title": "The Ad That Told You to Think Small",
+  "hook": "A car with a Nazi-era past, two US sales in year one, and an ad that admitted its flaws.",
+  "year": "1959",
+  "tags": [
+    "advertising",
+    "volkswagen",
+    "ddb",
+    "creative-revolution",
+    "honesty"
+  ],
+  "style": "Clean late-1950s print-ad photography, black and white, crisp studio lighting, vast white space with one small subject, vertical 9:16.",
+  "sources": [
+    {
+      "title": "Wikipedia: Think Small",
+      "url": "https://en.wikipedia.org/wiki/Think_Small"
+    },
+    {
+      "title": "CNBC: Top Ad Campaigns of the 20th Century (from Advertising Age)",
+      "url": "https://www.cnbc.com/2011/07/07/Top-Ad-Campaigns-of-the-20th-Century.html"
+    },
+    {
+      "title": "Mental Floss: How Hitler's Volkswagen Beetle Conquered America",
+      "url": "https://www.mentalfloss.com/history/how-hitlers-volkswagen-beetle-conquered-america"
+    },
+    {
+      "title": "Volkswagen Group archive: 1960 'Lemon' ad",
+      "url": "https://www.volkswagen-group.com/en/images/detail/chronicle-1960-ad-lemon-78559"
+    },
+    {
+      "title": "Hagerty: Watershed VW campaign turns 50",
+      "url": "https://www.hagerty.com/media/?p=682"
+    }
+  ],
+  "lesson": "Admitting a weakness up front can build more trust than hiding it. Clear, honest, uncluttered messages can beat louder ones.",
+  "claims": [
+    "Doyle Dane Bernbach (DDB) created the Volkswagen Beetle print campaign in 1959 under William Bernbach (https://en.wikipedia.org/wiki/Think_Small)",
+    "Art director Helmut Krone and copywriter Julian Koenig made the original Think Small ad (https://www.mentalfloss.com/history/how-hitlers-volkswagen-beetle-conquered-america; https://en.wikipedia.org/wiki/Think_Small)",
+    "The Beetle sold only two units in the US in 1949, its first year here (https://www.mentalfloss.com/history/how-hitlers-volkswagen-beetle-conquered-america; https://www.hagerty.com/media/?p=682)",
+    "The ads were mostly white space with a small car image in a corner, in black and white with sans-serif type (https://en.wikipedia.org/wiki/Think_Small)",
+    "Car ads of the era leaned on fantasy and packed in as much information as possible (https://en.wikipedia.org/wiki/Think_Small)",
+    "The ads joked about the car's flaws, such as its size, then explained why they were advantages (https://www.mentalfloss.com/history/how-hitlers-volkswagen-beetle-conquered-america)",
+    "In 1999 Advertising Age named the campaign the best of the 20th century (https://en.wikipedia.org/wiki/Think_Small; https://www.cnbc.com/2011/07/07/Top-Ad-Campaigns-of-the-20th-Century.html)",
+    "The 'Lemon' ad ran around 1959-1960 (VW Group archive dates it 1960, Hagerty says 1959, so the story gives no year) and showed a car rejected for a minor defect to stress strict quality control (https://www.volkswagen-group.com/en/images/detail/chronicle-1960-ad-lemon-78559; https://www.hagerty.com/media/?p=682)",
+    "The Beetle was designed in Nazi Germany and built at a plant the Nazis constructed, which made it harder to sell; the team made fun of the car's looks before critics could (https://en.wikipedia.org/wiki/Think_Small; https://www.mentalfloss.com/history/how-hitlers-volkswagen-beetle-conquered-america)"
+  ],
+  "scenes": [
+    {
+      "narration": "In 1959, American car ads shouted about size, power, and glamour. Then one New York agency ran a page that told readers to think small.",
+      "image": "A glossy 1950s magazine page lying flat on a plain white surface, almost entirely empty white space, with a single small rounded compact car photographed in the upper corner, soft studio light, no text or lettering anywhere."
+    },
+    {
+      "narration": "The client was Volkswagen, whose odd little Beetle had sold only two cars in the United States in 1949. The agency was Doyle Dane Bernbach.",
+      "image": "A small rounded 1950s compact car with no badges or logos parked alone on a vast empty white studio floor, seen from a slight three-quarter angle, soft even shadow beneath it, minimalist composition."
+    },
+    {
+      "narration": "Art director Helmut Krone and writer Julian Koenig built ads that were mostly white space, with a small photo of the car in one corner and plain black type.",
+      "image": "Overhead view of a 1950s advertising art department desk: blank layout boards, a ruler, pencils, and a printed photo of a small rounded car pinned to a mostly empty white board, black and white, no readable text."
+    },
+    {
+      "narration": "Rival ads sold fantasy and crammed in details. These ads admitted the car's flaws, then explained why each one was really a strength.",
+      "image": "Split composition in black and white: on one side a crowded, busy 1950s showroom with huge chrome-finned cars, on the other a single small plain rounded car in empty white space, no logos or lettering."
+    },
+    {
+      "narration": "A companion ad called 'Lemon' went further. It featured a car rejected over a minor defect, to show how strict quality control was. Honesty became the pitch.",
+      "image": "A 1950s factory inspector in a white coat seen from behind, examining a small rounded compact car under bright overhead lights on an otherwise empty white-floored inspection bay, black and white, no signage."
+    },
+    {
+      "narration": "There was risk too. The Beetle was designed in Nazi Germany and built in a plant the Nazis constructed, which made it a tough sell. The team leaned on humor, poking fun at the car's looks first.",
+      "image": "A lone small rounded compact car on a quiet American suburban street of the late 1950s, early morning light, large empty sky above it, anonymous pedestrians at a distance, black and white, no signs or badges."
+    },
+    {
+      "narration": "In 1999, Advertising Age ranked the campaign the best of the twentieth century. Its lesson still holds: admit your flaws, leave room to breathe, and trust the reader.",
+      "image": "A single small rounded compact car in the exact center of a vast pure white frame, tiny against the empty space, crisp black and white print-ad photography, long soft shadow, no text."
+    }
+  ],
+  "_version": "v3 · Dec 11, 2026"
+}
