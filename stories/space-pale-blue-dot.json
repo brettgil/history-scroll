@@ -74,5 +74,9 @@
       "image": "A single tiny pale blue point of light centered in a vast black frame, a faint warm sunbeam passing beside it, nothing else, serene and awe-inspiring, realistic."
     }
   ],
-  "_version": "v3 · Dec 11, 2026"
+  "_version": "v3 · Dec 11, 2026",
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)",
+    "narration": "Kokoro-82M (free), voice am_puck"
+  }
 }

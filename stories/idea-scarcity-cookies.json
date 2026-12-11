@@ -2,8 +2,8 @@
   "id": "idea-scarcity-cookies",
   "type": "idea",
   "category": "Marketing",
-  "title": "Two Cookies Taste Better Than Ten",
-  "hook": "The same cookie, rated higher just because the jar was nearly empty.",
+  "title": "Two Cookies Beat Ten in a Jar",
+  "hook": "The same cookie was rated more desirable just because the jar was nearly empty.",
   "year": "1975",
   "tags": [
     "scarcity",
@@ -11,7 +11,7 @@
     "psychology",
     "demand"
   ],
-  "style": "Warm retro 1970s kitchen photography, amber tones, shallow depth of field, soft grain",
+  "style": "Warm retro 1970s photography, amber tones, shallow depth of field, soft grain",
   "sources": [
     {
       "title": "Worchel, Lee & Adewole (1975), full paper PDF",
@@ -23,16 +23,19 @@
     }
   ],
   "claims": [
-    "Experiment 1 used female introductory psychology students at UNC Chapel Hill; 134 were analyzed (https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf)",
-    "A jar held either 2 or 10 chocolate chip cookies; some jars were swapped mid-study (https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf)",
-    "Scarce-jar cookies were liked and rated more attractive than abundant-jar cookies, and cookies that became scarce because of demand were rated highest (https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf)",
+    "Experiment 1 used female introductory psychology students at UNC Chapel Hill; 146 took part and 12 were dropped, leaving 134 (https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf)",
+    "A jar held either 2 or 10 chocolate chip cookies; in change conditions a second experimenter swapped jars (https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf)",
+    "Cookies in scarce supply were rated more desirable (liking, attractiveness) than abundant ones; a change from abundant to scarce raised ratings more than constant scarcity; cookies scarce due to demand (the other experimenter's subjects had eaten more than expected) were rated higher than those scarce by accident (https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf)",
     "Taste ratings showed no significant effects (https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf)",
-    "Published in the Journal of Personality and Social Psychology, volume 32, issue 5, November 1975 (https://experts.llu.edu/en/publications/effects-of-supply-and-demand-on-ratings-of-object-value-2/)"
+    "Published in the Journal of Personality and Social Psychology, volume 32, issue 5, pages 906-914, November 1975 (https://experts.llu.edu/en/publications/effects-of-supply-and-demand-on-ratings-of-object-value-2/)"
   ],
   "idea": "Scarcity Effect",
-  "story": "In a 1975 study by Stephen Worchel, Jerry Lee and Akanbi Adewole, female college students rated chocolate chip cookies from a jar holding either 2 or 10. The cookies from the nearly empty jar were liked more and judged more attractive, though not tastier. Ratings climbed highest when a full jar was swapped for a sparse one and the reason given was that other people had been eating them.",
+  "story": "In a 1975 study by Stephen Worchel, Jerry Lee and Akanbi Adewole, female college students rated chocolate chip cookies from a jar holding either 2 or 10. The cookies from the nearly empty jar were liked more and judged more attractive, though not tastier. Ratings were highest when a full jar was swapped for a sparse one and the students were told other people had been eating the cookies.",
   "lesson": "We read scarcity as a sign of value, especially when it comes from others wanting something. The sample was small and all female students, so treat it as a clue, not a law.",
   "try": "If your stock or seats really are limited, say so plainly and truthfully; never invent a countdown or a fake low-stock banner.",
-  "image": "A clear glass cookie jar on a kitchen table holding just two chocolate chip cookies, warm afternoon window light, a second identical jar overflowing in the soft-focus background, no people, no text",
-  "_version": "v3 · Dec 11, 2026"
+  "image": "A clear glass cookie jar holding just two chocolate chip cookies on a plain wooden table in a 1970s university psychology lab room, warm window light, a second identical jar overflowing in the soft-focus background, no people, no text",
+  "_version": "v3 · Dec 11, 2026",
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)"
+  }
 }

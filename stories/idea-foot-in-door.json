@@ -28,16 +28,19 @@
   ],
   "claims": [
     "Published as Freedman & Fraser, Compliance without pressure: the foot-in-the-door technique, J Pers Soc Psychol 4(2):195-202, 1966 (https://pubmed.ncbi.nlm.nih.gov/5969145/)",
-    "Experiment 2 took place in Palo Alto, California; residents were first asked to display a small sign or sign a petition (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
-    "About two weeks later a different experimenter asked them to put a very large Drive Carefully sign on their front lawn (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
-    "Under 20% of controls agreed (16.7%); more than half of the experimental subjects agreed overall (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
-    "Those who had agreed to display a small safe-driver sign agreed about 76% of the time versus about 17% of controls (https://en.wikipedia.org/wiki/Foot-in-the-door_technique)",
+    "Experiment 2 took place in Palo Alto, California, with 112 residents analyzed; the first request was a small sign or a petition on safe driving or keeping California beautiful (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
+    "About 2 weeks after the first contact, a different experimenter asked all subjects to install a very large Drive Carefully sign on their front lawn (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
+    "Fewer than 20% of controls agreed (16.7%, N = 24); over 55% of experimental subjects agreed, with at least 45% in every experimental condition (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf)",
+    "The 76.0% (N = 25) figure is for the group first asked to take a small safe-driving sign; figures for experimental groups include everyone approached the first time, whether or not they agreed to the small request (https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf ; https://en.wikipedia.org/wiki/Foot-in-the-door_technique)",
     "Later findings are mixed, and some donation studies found no significant effect (https://en.wikipedia.org/wiki/Foot-in-the-door_technique)"
   ],
   "idea": "Foot-in-the-Door",
-  "story": "In 1966, Jonathan Freedman and Scott Fraser asked homeowners in Palo Alto, California, to display a small safe-driving sign. Two weeks later, a different person asked them to plant a huge Drive Carefully sign on their lawn. Only about 17 percent of people who were not asked first agreed. Among those who had agreed to the small sign, about 76 percent did. Not every later study found such a strong effect.",
+  "story": "In 1966, Jonathan Freedman and Scott Fraser visited homes in Palo Alto, California. Some residents were first asked to take a small \"Be a safe driver\" sign. About two weeks later, a different person asked everyone to put a very large Drive Carefully sign on their lawn. Only 16.7 percent of residents not approached before agreed, versus 76 percent of the small-sign group. Each group was small, about 20 to 25 people, and later results have been mixed.",
   "lesson": "A small yes can change how people see themselves, making a bigger request feel consistent. But results vary, and pressure can backfire.",
   "try": "Start with a small, genuinely useful ask, like a free sample or short survey, and respect a no at every step.",
   "image": "A suburban 1960s California front lawn at golden hour with a very large blank rectangular yard sign leaning against a low hedge, a small blank window placard in the background, no people, no text or lettering",
-  "_version": "v3 · Dec 11, 2026"
+  "_version": "v3 · Dec 11, 2026",
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)"
+  }
 }

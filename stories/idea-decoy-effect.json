@@ -31,17 +31,20 @@
     }
   ],
   "claims": [
-    "Huber, Payne and Puto (Journal of Consumer Research, 1982) found that adding an asymmetrically dominated alternative can raise the chance consumers pick the item that dominates it (https://academic.oup.com/jcr/article-abstract/9/1/90/1832495)",
+    "Huber, Payne and Puto (Journal of Consumer Research, June 1982) reported that adding an asymmetrically dominated alternative (dominated by one item in the set but not another) can increase the chance of choosing the item that dominates it (https://academic.oup.com/jcr/article-abstract/9/1/90/1832495)",
     "In Predictably Irrational, Ariely reported that with the decoy, 84 students chose the print-plus-web subscription and 16 chose web-only; without it, 32 chose the bundle and 68 web-only (https://docs.google.com/document/d/1TuHTjNXrU8A8bwQy9sn9Or_SHxm4sJva64632Ym9clg/pub)",
-    "The three tiers were web-only $59, print-only $125 and print-plus-web $125, with print-only as the decoy (https://atticusli.com/replication-crisis/decoy-effect-asymmetric-dominance/)",
-    "Frederick, Lee and Baskin (2014) found attraction effects mainly with numerically described options; none appeared in 27 cases where an attribute was seen, tasted or otherwise experienced, and some reversed (https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/The-Limits-of-Attraction.pdf)",
-    "They could not replicate the Ariely-style example (https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/The-Limits-of-Attraction.pdf)",
-    "A secondary source reports Yang and Lynn found reliable effects in 11 of 91 attempts and that The Economist never published conversion data (https://atticusli.com/replication-crisis/decoy-effect-asymmetric-dominance/)"
+    "The tiers were web-only $59, print-only $125 and print-plus-web $125, with print-only as the decoy (https://atticusli.com/replication-crisis/decoy-effect-asymmetric-dominance/)",
+    "Frederick, Lee and Baskin (2014) found attraction effects mainly with numerically described options; in 27 studies where at least one attribute could be directly experienced they found no significant attraction effect (and one repulsion effect) (https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/The-Limits-of-Attraction.pdf)",
+    "They note Ariely's featured example is identical to one in Kivetz, Netzer and Srinivasan (2004) (43% to 72%), and their two large replications of that subscription design found no attraction effect (https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/The-Limits-of-Attraction.pdf)",
+    "A secondary source reports Yang and Lynn found reliable effects in only 11 of 91 attempts, and says The Economist has not published conversion data from its actual subscription page (https://atticusli.com/replication-crisis/decoy-effect-asymmetric-dominance/)"
   ],
   "idea": "The Decoy Effect",
-  "story": "In 1982, researchers Joel Huber, John Payne and Christopher Puto showed that adding an option that is clearly worse than one rival, but not the other, can push shoppers toward the better one. Dan Ariely later reported a magazine-subscription version: with a decoy, 84 of his students chose the bundle; without it, 32 did. But a 2014 study found the effect mostly appears when options are listed as numbers, and failed to replicate his example.",
-  "lesson": "Context shapes choices, but the decoy effect is fragile in realistic settings. Treat it as a hypothesis to test, not a guaranteed trick.",
+  "story": "In 1982, researchers Joel Huber, John Payne and Christopher Puto showed that adding an option that is worse than one rival, but not the other, can push shoppers toward the rival that beats it. Dan Ariely later reported a magazine-subscription version: with a decoy, 84 of his students chose the bundle; without it, 32 did. But a 2014 study found the effect mostly appears when options are listed as numbers, and it failed to reproduce that subscription example.",
+  "lesson": "Context shapes choices, but the decoy effect looks fragile in realistic settings. Treat it as a hypothesis to test, not a guaranteed trick.",
   "try": "If you present tiers, run a simple A/B test with and without the middle option before trusting that it nudges buyers.",
   "image": "Three identical-looking gift boxes of different sizes on a clean white shelf, the middle one slightly dented and set apart, soft overhead light, no people, no text or labels",
-  "_version": "v3 · Dec 11, 2026"
+  "_version": "v3 · Dec 11, 2026",
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)"
+  }
 }

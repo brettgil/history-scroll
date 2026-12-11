@@ -63,11 +63,25 @@
     },
     {
       "image": "Aerial view of a vast freshwater lake with clear turquoise shallows and deep blue water, forested shoreline and sandy beaches, summer afternoon, no text.",
-      "caption": "The five lakes cover about 94,250 square miles."
+      "caption": "A NASA satellite view of all five Great Lakes on a nearly cloud-free day.",
+      "photo": "/home/claude/hs/photos/geo-great-lakes-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://commons.wikimedia.org/wiki/File:Great_Lakes,_No_Clouds_(4968915002)_Brighter.jpg"
+      },
+      "license": "Public domain",
+      "author": "NASA"
     },
     {
       "image": "A modern suspension bridge spanning a narrow strait between two huge lakes, aerial view, small cargo ship passing beneath, calm blue water on both sides, clear day.",
-      "caption": "The Straits of Mackinac, about five miles wide, link Michigan and Huron."
+      "caption": "The Mackinac Bridge spans the Straits of Mackinac between Lakes Michigan and Huron.",
+      "photo": "/home/claude/hs/photos/geo-great-lakes-2.jpg",
+      "credit": {
+        "label": "rboed* · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Mackinac_Bridge,_Michigan1.jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "rboed*"
     },
     {
       "image": "Cross-section illustration style photoreal view of lake beds stepping down from a very deep lake to a shallow lake, translucent water layers showing different depths, clean scientific look, no labels or text.",

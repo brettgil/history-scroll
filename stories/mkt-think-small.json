@@ -77,5 +77,9 @@
       "image": "A single small rounded compact car in the exact center of a vast pure white frame, tiny against the empty space, crisp black and white print-ad photography, long soft shadow, no text."
     }
   ],
-  "_version": "v3 · Dec 11, 2026"
+  "_version": "v3 · Dec 11, 2026",
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)",
+    "narration": "Kokoro-82M (free), voice bm_fable"
+  }
 }

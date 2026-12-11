@@ -51,7 +51,14 @@
   "gallery": [
     {
       "image": "A shallow black asphalt pool shimmering under warm Ice Age sunlight in a Southern California valley, a Columbian mammoth standing at a distance near the shore, grassland and distant mountains behind, wide vertical composition.",
-      "caption": "Asphalt seeps have trapped animals for tens of thousands of years."
+      "caption": "A life-size mammoth statue sinks into the asphalt of the Lake Pit at the La Brea Tar Pits.",
+      "photo": "/home/claude/hs/photos/prehistoric-la-brea-1.jpg",
+      "credit": {
+        "label": "Jerrye and Roy Klotz MD · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:LA_BREA_TAR_PITS,_LOS_ANGELES.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Jerrye and Roy Klotz MD"
     },
     {
       "image": "Two saber-toothed cats and a pack of dire wolves at the edge of a sticky black tar pool at dusk, low camera angle, dramatic backlight, animals seen from a distance and in profile.",
@@ -59,7 +66,14 @@
     },
     {
       "image": "A museum laboratory shelf wall packed with rows of fossil skulls, many nearly identical wolf-like skulls arranged in a grid, soft overhead light, no people in frame.",
-      "caption": "A display holds about 400 dire wolf skulls, with about 430 more in storage."
+      "caption": "Rows of dire wolf skulls fill a wall display at the Page Museum.",
+      "photo": "/home/claude/hs/photos/prehistoric-la-brea-2.jpg",
+      "credit": {
+        "label": "Maarten Heerlien · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wall_of_Dire_Wolf_Skulls_(7434590662).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Maarten Heerlien"
     },
     {
       "image": "A single young woman of about 10,000 years ago seen from behind and far away, walking alone along the brushy edge of a tar seep in dry coastal California, hide clothing, early morning light, quiet mood.",

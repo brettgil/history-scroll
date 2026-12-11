@@ -31,16 +31,19 @@
     }
   ],
   "claims": [
-    "Prospect theory values gains and losses relative to a reference point, with a value function concave for gains, convex for losses and steeper for losses (https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk)",
-    "The paper states that losses loom larger than gains and that symmetric 50-50 bets are distinctly unattractive (https://econreadinggroup.github.io/assets/Kahneman & Tversky (1979, ECTA).pdf)",
+    "Prospect theory values gains and losses relative to a reference point, with a value function concave for gains, convex for losses and generally steeper for losses (https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk)",
+    "The paper states that losses loom larger than gains and that most people find symmetric 50-50 bets distinctly unattractive (https://econreadinggroup.github.io/assets/Kahneman & Tversky (1979, ECTA).pdf)",
     "The 1979 paper gives no exact ratio; the figure of about 2 to 1 is attributed to Kahneman and Tversky (1992) (https://en.wikipedia.org/wiki/Loss_aversion)",
-    "Trial periods and rebates aim to exploit the tendency to value a good more once it is part of the status quo (https://en.wikipedia.org/wiki/Loss_aversion)",
-    "Gal and Rucker (2018) argue loss aversion is overgeneralized, while Mrkva et al. (2019) replicated it in five samples (https://www.kitces.com/blog/loss-aversion-pain-loom-larger-than-gain-gal-rucker-journal-psychology/ ; https://en.wikipedia.org/wiki/Loss_aversion)"
+    "Trial periods and rebates exploit the tendency to value a good more once it is part of the status quo (https://en.wikipedia.org/wiki/Loss_aversion)",
+    "Gal and Rucker (2018) argue loss aversion is overgeneralized, while Mrkva et al. (2020) replicated it in five samples and showed its size varies predictably (https://www.kitces.com/blog/loss-aversion-pain-loom-larger-than-gain-gal-rucker-journal-psychology/ ; https://en.wikipedia.org/wiki/Loss_aversion)"
   ],
   "idea": "Loss Aversion",
-  "story": "In their 1979 paper on prospect theory, Daniel Kahneman and Amos Tversky argued people judge outcomes as gains or losses from a reference point, and that losses loom larger than gains. Most people found an even-odds bet to win or lose the same amount distinctly unattractive. Marketers lean on this with free trials, since giving something up feels worse once it is yours. Critics such as Gal and Rucker (2018) say the effect is overgeneralized, while others have replicated it.",
+  "story": "In their 1979 paper on prospect theory, Daniel Kahneman and Amos Tversky argued people judge outcomes as gains or losses from a reference point, and that losses loom larger than gains. Most people found an even-odds bet to win or lose the same amount distinctly unattractive. Marketers use free trials partly because giving something up feels worse once it is yours. Critics such as Gal and Rucker (2018) say the effect is overstated, while others have replicated it.",
   "lesson": "Framing something as a loss tends to grab attention, but the strength of loss aversion depends on context and is still debated.",
   "try": "Offer a clear free trial or return window, and describe what customers keep or lose honestly, without exaggerating the downside.",
   "image": "A balance scale on a polished table with a small glowing gold coin on one pan and a visibly heavier dark stone on the other, dramatic soft spotlight against deep indigo, no people, no text",
-  "_version": "v3 · Dec 11, 2026"
+  "_version": "v3 · Dec 11, 2026",
+  "_media": {
+    "images": "gemini-nano-banana-2.1 (batch)"
+  }
 }
