@@ -2,17 +2,25 @@
 'use strict';
 const $ = s => document.querySelector(s);
 const feed = $('#feed'), cats = $('#cats'), q = $('#q');
-const READ_KEY = 'lore.read.v1';
+const READ_KEY = 'trueline.read.v1';
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
+// one-time migration from the app's old name: copy every old-prefix key to trueline.* so read history, saves and settings survive
+try {
+  for (const k of Object.keys(localStorage)) if (k.startsWith('lore.')) {
+    const nk = 'trueline.' + k.slice(5);
+    if (localStorage.getItem(nk) === null) localStorage.setItem(nk, localStorage.getItem(k));
+    localStorage.removeItem(k);
+  }
+} catch {}
 let read = new Set(store.get(READ_KEY, []));
-let saved = store.get('lore.saved', {});      // id -> time saved
-let lessons = store.get('lore.lessons', {});  // id -> time a story's lesson was saved
+let saved = store.get('trueline.saved', {});      // id -> time saved
+let lessons = store.get('trueline.lessons', {});  // id -> time a story's lesson was saved
 let all = [], order = [], view = [];
-let state = { cat: 'All', q: '', hideRead: store.get('lore.hideRead', false) };
-let started = false, active = null, muted = store.get('lore.muted', false), activeSince = 0;
+let state = { cat: 'All', q: '', hideRead: store.get('trueline.hideRead', false) };
+let started = false, active = null, muted = store.get('trueline.muted', false), activeSince = 0;
 const positions = {};   // where each reel was left, so it resumes there
 
 // one shared <video>: after the first tap iOS lets this element play with sound
@@ -79,7 +87,7 @@ function setRead(id, on) {
 // ---- owner read report (one way, owner only): when the owner's private report link is set in Settings > Debug,
 // send the whole read list to it so Duet can see what's left. Empty for everyone else, so nothing is sent.
 // Never reads anything back; failures are silent and covered by the next send.
-const REPORT_KEY = 'lore.reportUrl';
+const REPORT_KEY = 'trueline.reportUrl';
 function report(delay = 4000) {
   const url = store.get(REPORT_KEY, '');
   if (!/^https:\/\//.test(url)) return;
@@ -257,7 +265,7 @@ feed.addEventListener('click', e => {
     return;
   }
   if (act === 'mute') {
-    muted = !muted; video.muted = muted; store.set('lore.muted', muted);
+    muted = !muted; video.muted = muted; store.set('trueline.muted', muted);
     feed.querySelectorAll('[data-act=mute]').forEach(b => b.innerHTML = muted ? icons.mute : icons.sound);
     return;
   }
@@ -277,7 +285,7 @@ cats.addEventListener('click', e => {
 });
 
 $('#readToggle').addEventListener('click', e => {
-  state.hideRead = !state.hideRead; store.set('lore.hideRead', state.hideRead);
+  state.hideRead = !state.hideRead; store.set('trueline.hideRead', state.hideRead);
   e.currentTarget.setAttribute('aria-pressed', state.hideRead); render();
 });
 $('#searchBtn').addEventListener('click', () => {
@@ -310,7 +318,7 @@ function closeSheet(sh) {
   if (resumeAfter && active) video.play().catch(() => {});
 }
 // Android back button / back swipe closes the open panel instead of leaving the app
-function pushBack() { try { history.pushState({ lore: 1 }, ''); } catch {} }
+function pushBack() { try { history.pushState({ tl: 1 }, ''); } catch {} }
 function closeTop() {
   if (!$('#details').hidden) { $('#details').hidden = true; return true; }
   const open = [...document.querySelectorAll('.sheet')].filter(x => !x.hidden);
@@ -319,7 +327,7 @@ function closeTop() {
 }
 window.addEventListener('popstate', () => closeTop());
 document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => {
-  if (history.state && history.state.lore) history.back(); else closeSheet(b.closest('.sheet'));
+  if (history.state && history.state.tl) history.back(); else closeSheet(b.closest('.sheet'));
 }));
 
 function toggleBtn(s) {
@@ -385,7 +393,7 @@ function openInfo(s) {
 // ---- read aloud (free, on-device voices)
 const tts = window.speechSynthesis;
 let voices = [], speakingId = null;
-const voicePref = () => store.get('lore.voice', '');
+const voicePref = () => store.get('trueline.voice', '');
 function englishVoices() {
   return (tts ? tts.getVoices() : []).filter(v => /^en(-|_|$)/i.test(v.lang));
 }
@@ -422,7 +430,7 @@ function speak(id, parts) {
   video.pause();
   speakingId = id;
   document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
-  const v = pickVoice(), rate = +store.get('lore.rate', 1);
+  const v = pickVoice(), rate = +store.get('trueline.rate', 1);
   parts.filter(Boolean).forEach((t, i, arr) => {        // one utterance per paragraph: iOS cuts off long ones
     const u = new SpeechSynthesisUtterance(t);
     if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
@@ -438,10 +446,10 @@ document.addEventListener('click', e => {
   if (speakingId === id) return stopSpeaking();
   const s = all.find(x => x.id === id);
   if (s.type === 'idea') markRead(s.id);
-  if (s.audio && store.get('lore.narrator', 'recorded') === 'recorded') {
+  if (s.audio && store.get('trueline.narrator', 'recorded') === 'recorded') {
     stopSpeaking(); video.pause(); speakingId = id;
     document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
-    narr.src = s.audio; narr.playbackRate = +store.get('lore.rate', 1);
+    narr.src = s.audio; narr.playbackRate = +store.get('trueline.rate', 1);
     narr.play().catch(() => { stopSpeaking(); toast('Could not play audio'); });
     return;
   }
@@ -454,18 +462,18 @@ document.addEventListener('click', e => {
 if (/android/i.test(navigator.userAgent)) $('#androidTts').hidden = false;
 $('#menuBtn').addEventListener('click', () => { fillVoices(); openSheet('#settings'); });
 document.querySelectorAll('input[name=narrator]').forEach(r => {
-  r.checked = r.value === store.get('lore.narrator', 'recorded');
-  r.addEventListener('change', () => store.set('lore.narrator', r.value));
+  r.checked = r.value === store.get('trueline.narrator', 'recorded');
+  r.addEventListener('change', () => store.set('trueline.narrator', r.value));
 });
-$('#voiceSel').addEventListener('change', e => store.set('lore.voice', e.target.value));
-$('#rateSel').value = store.get('lore.rate', 1);
+$('#voiceSel').addEventListener('change', e => store.set('trueline.voice', e.target.value));
+$('#rateSel').value = store.get('trueline.rate', 1);
 $('#rateVal').textContent = (+$('#rateSel').value).toFixed(2).replace(/0$/, '') + '×';
-$('#rateSel').addEventListener('input', e => { store.set('lore.rate', +e.target.value); $('#rateVal').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + '×'; });
-$('#voiceTest').addEventListener('click', () => speak('test', ['This is how true stories will sound when Lore reads them to you.']));
+$('#rateSel').addEventListener('input', e => { store.set('trueline.rate', +e.target.value); $('#rateVal').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + '×'; });
+$('#voiceTest').addEventListener('click', () => speak('test', ['This is how true stories will sound when Trueline reads them to you.']));
 
 // ---- story details: popover + copy to clipboard for feedback
 function detailsText(s) {
-  return ['Lore story details', ...Object.entries(s.meta).map(([k, v]) => `${k}: ${v}`)].join('\n');
+  return ['Trueline story details', ...Object.entries(s.meta).map(([k, v]) => `${k}: ${v}`)].join('\n');
 }
 function showDetails(s) {
   const txt = detailsText(s);
@@ -480,13 +488,13 @@ function showDetails(s) {
   pushBack();
 }
 $('#details').addEventListener('click', e => {
-  if (e.target.id === 'details' || e.target.closest('[data-pop-close]')) { if (history.state && history.state.lore) history.back(); else $('#details').hidden = true; }
+  if (e.target.id === 'details' || e.target.closest('[data-pop-close]')) { if (history.state && history.state.tl) history.back(); else $('#details').hidden = true; }
 });
 // story details are a debug aid: a Settings switch (on for now; off by default before any public release)
-const applyDebug = () => document.body.classList.toggle('no-details', !store.get('lore.details', true));
+const applyDebug = () => document.body.classList.toggle('no-details', !store.get('trueline.details', true));
 applyDebug();
-$('#detailsToggle').checked = store.get('lore.details', true);
-$('#detailsToggle').addEventListener('change', e => { store.set('lore.details', e.target.checked); applyDebug(); });
+$('#detailsToggle').checked = store.get('trueline.details', true);
+$('#detailsToggle').addEventListener('change', e => { store.set('trueline.details', e.target.checked); applyDebug(); });
 $('#reportUrl').value = store.get(REPORT_KEY, '');
 $('#reportUrl').addEventListener('change', e => { store.set(REPORT_KEY, e.target.value.trim()); report(0); });
 document.addEventListener('click', e => {           // details button inside the reader / info sheets
@@ -507,7 +515,7 @@ document.addEventListener('click', e => {
     e.stopPropagation();
     const id = b.dataset.save;
     if (saved[id]) delete saved[id]; else saved[id] = Date.now();
-    store.set('lore.saved', saved); paintSaved(id);
+    store.set('trueline.saved', saved); paintSaved(id);
     return;
   }
   const k = e.target.closest('[data-keep]');
@@ -515,7 +523,7 @@ document.addEventListener('click', e => {
     e.stopPropagation();
     const id = k.dataset.keep;
     if (lessons[id]) delete lessons[id]; else lessons[id] = Date.now();
-    store.set('lore.lessons', lessons);
+    store.set('trueline.lessons', lessons);
     document.querySelectorAll(`[data-keep="${id}"]`).forEach(x => { x.setAttribute('aria-pressed', !!lessons[id]); x.textContent = lessons[id] ? '✓ Lesson saved' : '＋ Save lesson'; });
     if (state.cat === 'Saved') { const h = feed.querySelector('.saved-head'); if (h) h.outerHTML = savedHeader(); }
     return;
@@ -567,7 +575,7 @@ function openLessons() {
 function exportSaved() {
   const st = Object.entries(saved).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);
   const ls = Object.entries(lessons).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);
-  const txt = ['My Lore list', '', 'Saved stories:', ...(st.length ? st.map(s => `- ${s.title} (${s.category}, ${s.year})`) : ['- none']),
+  const txt = ['My Trueline list', '', 'Saved stories:', ...(st.length ? st.map(s => `- ${s.title} (${s.category}, ${s.year})`) : ['- none']),
     '', 'Saved lessons:', ...(ls.length ? ls.map(s => `- ${s.type === 'idea' ? s.idea : s.title}: ${s.lesson}`) : ['- none'])].join('\n');
   (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(txt).then(() => toast('List copied'), () => toast('Copy failed')) : toast('Copy not supported'));
 }
