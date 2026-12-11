@@ -91,7 +91,7 @@ function cardHTML(s) {
       <img class="bg" src="${esc(s.video.poster)}" alt="" loading="lazy" decoding="async">
       <div class="shade"></div>
       <span class="ai">AI illustration</span>
-      <div class="playstate"><span>${icons.play}</span></div>
+      <div class="playstate"><span>${icons.play}</span><em>Tap to play</em></div>
       <div class="meta">${kicker}<h2 class="title">${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p></div>
       <div class="rail">
         <button data-act="back" aria-label="Back 10 seconds">${icons.back}</button>
@@ -180,6 +180,7 @@ function showState(card, paused) {
   const ps = card.querySelector('.playstate');
   if (!ps) return;
   ps.querySelector('span').innerHTML = paused ? icons.play : icons.pause;
+  ps.classList.toggle('paused', paused);
   ps.classList.add('show');
   clearTimeout(ps._t);
   if (!paused) ps._t = setTimeout(() => ps.classList.remove('show'), 500);
@@ -191,7 +192,8 @@ video.addEventListener('timeupdate', () => {
   const bar = active.querySelector('.progress i'); if (bar) bar.style.width = (p * 100) + '%';
   if (p >= 0.5) markRead(active.dataset.id);
 });
-video.addEventListener('play', () => active && active.querySelector('.playstate')?.classList.remove('show'));
+let unlocking = false;
+video.addEventListener('play', () => { if (!unlocking && active) active.querySelector('.playstate')?.classList.remove('show'); });
 video.addEventListener('ended', () => { if (active) showState(active, true); });
 
 // ---- scrubbing: drag along the bottom bar
@@ -257,7 +259,8 @@ $('#startBtn').addEventListener('click', () => {
   $('#start').classList.add('hide');
   // unlock audio on the shared element inside this tap
   // unlock the shared player silently (iPhone needs one tap first); nothing starts playing
-  video.muted = true; video.play().then(() => { video.pause(); video.muted = muted; }).catch(() => { video.muted = muted; });
+  unlocking = true; video.muted = true;
+  video.play().then(() => { video.pause(); }).catch(() => {}).finally(() => { video.muted = muted; unlocking = false; if (active && active.dataset.type === 'video') showState(active, true); });
   if (active && active.dataset.type === 'video') showState(active, true);
 });
 
