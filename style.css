@@ -122,3 +122,15 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .set-row input[type=range]{width:100%;accent-color:var(--gold)}
 .set-guide p,.set-guide li{font-size:15px!important;line-height:1.5!important;margin:0 0 6px!important;color:#e4e0d6}
 .set-guide ol{padding-left:20px;margin:0 0 14px}
+.set-radio{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45;margin:0 0 12px;color:#e4e0d6}
+.set-radio input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px;flex:none}
+.tag{font:inherit;font-size:11px;letter-spacing:.04em;text-transform:none;font-weight:600;color:var(--ink);background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:1px 7px}
+.pop{position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center;padding:12px 12px calc(12px + var(--safe-b))}
+.pop-card{position:relative;width:100%;max-width:520px;max-height:78dvh;overflow-y:auto;background:#161921;border:1px solid var(--line);border-radius:20px;padding:18px 18px 14px;animation:up .2s ease-out}
+.pop-card .close{position:absolute;top:8px;right:8px}
+.pop-body h3{font-family:Georgia,serif;font-size:21px;margin:2px 40px 12px 0}
+.kv{display:flex;flex-direction:column;gap:1px;padding:7px 0;border-top:1px solid var(--line)}
+.kv span{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.kv b{font-weight:500;font-size:14.5px;line-height:1.4}
+.pop-body .pill{margin-top:10px}
+.pop-hint{font-size:12.5px;color:var(--dim);margin:10px 0 0}

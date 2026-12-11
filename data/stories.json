@@ -36,6 +36,17 @@
      "url": "https://www.history.com/this-day-in-history/great-chicago-fire-begins"
     }
    ],
+   "meta": {
+    "Story": "The Night Chicago Burned",
+    "ID": "chicago-great-fire",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 Chicago",
+    "Image style": "Cinematic photoreal 1870s Chicago scene, sepia and amber firelight, drifting smoke and embers, film grain, vertical 9:16.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 8 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-3.8-flash-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/chicago-great-fire.mp4",
     "poster": "media/chicago-great-fire.jpg"
@@ -85,6 +96,17 @@
     }
    ],
    "lesson": "Old, unglamorous documents can carry real power. A persistent person who knows the paperwork and keeps showing up can help protect something shared for generations.",
+   "meta": {
+    "Story": "The Man Who Saved Chicago's Lakefront",
+    "ID": "chicago-lakefront-ward",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 Chicago",
+    "Image style": "Turn-of-the-century photoreal scene, early 1900s Chicago, sparkling Lake Michigan blues, crisp natural daylight, fine detail, slight vintage color grading",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/chicago-lakefront-ward.mp4",
     "poster": "media/chicago-lakefront-ward.jpg"
@@ -140,6 +162,17 @@
      "url": "https://www.nps.gov/people/george-m-pullman.htm"
     }
    ],
+   "meta": {
+    "Story": "How Chicago Jacked Itself Up",
+    "ID": "chicago-raising-streets",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 Chicago",
+    "Image style": "Dark sepia cinematic photoreal scene that looks like an authentic 1860s photograph, heavy film grain, deep shadows, vignette, vertical 9:16.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 8 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-3.8-flash-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/chicago-raising-streets.mp4",
     "poster": "media/chicago-raising-streets.jpg"
@@ -196,6 +229,17 @@
      "url": "https://www.cambridge.org/core/journals/journal-of-the-gilded-age-and-progressive-era/article/chicago-the-great-lakes-and-the-origins-of-federal-urban-environmental-policy/AD4B5D5DD22C7A1DC9B45876F0373513"
     }
    ],
+   "meta": {
+    "Story": "The Day Chicago Made a River Run Backward",
+    "ID": "chicago-river-reversal",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 Chicago",
+    "Image style": "Photoreal turn-of-the-century 1900 scene, cool blue-grey river tones, overcast light, subtle film grain, vertical 9:16.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 8 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-3.8-flash-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/chicago-river-reversal.mp4",
     "poster": "media/chicago-river-reversal.jpg"
@@ -248,6 +292,17 @@
      "url": "https://www.history.com/news/7-things-you-may-not-know-about-the-1893-chicago-worlds-fair"
     }
    ],
+   "meta": {
+    "Story": "The White City and the Great Wheel",
+    "ID": "chicago-white-city",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Luminous painterly 1890s scene, golden-hour light on gleaming white neoclassical architecture, soft impressionistic brushwork, vertical 9:16.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
+   "audio": "media/chicago-white-city.m4a",
    "gallery": [
     {
      "src": "media/chicago-white-city-0.jpg",
@@ -323,6 +378,17 @@
     }
    ],
    "lesson": "Famous 'everyone laughed at first' stories are often tidied up later. Before repeating a punchline from history, check whether contemporaries really said it.",
+   "meta": {
+    "Story": "Seward's Folly? Not So Fast",
+    "ID": "geo-alaska-purchase",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "1860s engraving-inspired painterly realism, icy mountains, fine crosshatch linework with muted blue-gray and sepia washes, soft winter light",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
+   "audio": "media/geo-alaska-purchase.m4a",
    "gallery": [
     {
      "src": "media/geo-alaska-purchase-0.jpg",
@@ -393,6 +459,17 @@
     }
    ],
    "lesson": "A quiet stretch of history is not the same as safety. Planning for rare, big events (backups, insurance, building codes) is worth doing precisely because they feel unlikely.",
+   "meta": {
+    "Story": "When the Mississippi Seemed to Run Backward",
+    "ID": "geo-new-madrid",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 Geography",
+    "Image style": "Early-1800s American frontier painterly realism, a dark river at night, deep indigo and ember-orange tones, visible oil brushwork, moonlight and lantern glow",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/geo-new-madrid.mp4",
     "poster": "media/geo-new-madrid.jpg"
@@ -453,6 +530,17 @@
     }
    ],
    "lesson": "Recovery rarely follows the master plan exactly. Tokyo rebuilt through a mix of ambitious public works, scaled-back budgets and ordinary people returning, so aim for resilient basics (fire safety, open space, good infrastructure) over perfect designs.",
+   "meta": {
+    "Story": "The City That Rebuilt Itself Twice",
+    "ID": "geo-tokyo-rebuilt",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Modern and archival-photo realism, neon-lit Tokyo at night contrasted with grainy black-and-white ruins, high contrast, respectful and quiet",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
+   "audio": "media/geo-tokyo-rebuilt.m4a",
    "gallery": [
     {
      "src": "media/geo-tokyo-rebuilt-0.jpg",
@@ -520,6 +608,17 @@
     }
    ],
    "lesson": "Durable things often work because of conditions, not just materials. Wood lasts in Venice because of where it sits, so check the environment before trusting (or blaming) the material.",
+   "meta": {
+    "Story": "The Forest Under Venice",
+    "ID": "geo-venice-piles",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 Geography",
+    "Image style": "Luminous Venetian painting realism, turquoise lagoon water, warm golden light, soft glowing haze, rich detail and gentle reflections",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/geo-venice-piles.mp4",
     "poster": "media/geo-venice-piles.jpg"
@@ -567,6 +666,17 @@
      "url": "https://footballandthefirstworldwar.org/the-christmas-truce-and-football/"
     }
    ],
+   "meta": {
+    "Story": "Christmas 1914: The Truce That Wasn't Ordered",
+    "ID": "history-christmas-truce",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Muted winter WWI painterly realism, cold greys and faded browns, frost, soft lantern glow, oil-painting texture.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
+   "audio": "media/history-christmas-truce.m4a",
    "gallery": [
     {
      "src": "media/history-christmas-truce-0.jpg",
@@ -629,6 +739,15 @@
      "url": "https://www.intelligence.gov/publics-daily-brief/publics-daily-brief-articles/navajo-nation-inventors-of-the-unbreakable-code"
     }
    ],
+   "meta": {
+    "Story": "The Code Nobody Could Break",
+    "ID": "history-code-talkers",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Respectful WWII Pacific-theater painterly realism, muted jungle greens and sand tones, soft dramatic light, anonymous figures with faces turned away or in shadow",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/history-code-talkers-0.jpg",
@@ -694,6 +813,17 @@
      "url": "https://en.wikipedia.org/wiki/James_Caird_(boat)"
     }
    ],
+   "meta": {
+    "Story": "The Ship Ice Swallowed, Then Returned",
+    "ID": "history-endurance",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 History",
+    "Image style": "Cold blue-white Antarctic cinematic realism, pale polar light, deep blue shadows, fine ice crystals, subtle film grain.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 8 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-3.8-flash-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/history-endurance.mp4",
     "poster": "media/history-endurance.jpg"
@@ -751,6 +881,17 @@
     }
    ],
    "lesson": "People often act on a problem only when it becomes personally unbearable. And a fix built on a wrong theory can still work if it happens to address the real cause, so it is worth checking what actually causes a problem.",
+   "meta": {
+    "Story": "The Summer London Couldn't Breathe",
+    "ID": "history-great-stink",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 History",
+    "Image style": "Victorian painterly realism, 1850s London, hazy green-gold Thames light, soft coal-smoke atmosphere, rich oil-painting textures",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/history-great-stink.mp4",
     "poster": "media/history-great-stink.jpg"
@@ -798,6 +939,17 @@
      "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
     }
    ],
+   "meta": {
+    "Story": "The Day Boston Drowned in Molasses",
+    "ID": "history-molasses-flood",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 History",
+    "Image style": "Early-1900s documentary photograph look, muted desaturated sepia-grey tones, soft focus, visible grain, slightly faded edges.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-3.8-flash-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/history-molasses-flood.mp4",
     "poster": "media/history-molasses-flood.jpg"
@@ -853,6 +1005,15 @@
      "url": "https://www.smithsonianmag.com/history/how-panama-canal-took-huge-toll-on-contract-workers-who-built-it-180968822/"
     }
    ],
+   "meta": {
+    "Story": "The Ditch That Beat the Mosquito",
+    "ID": "history-panama-canal",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Early-1900s hand-tinted photograph look, soft film grain, lush tropical greens and warm earth tones, documentary composition",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/history-panama-canal-0.jpg",
@@ -927,6 +1088,15 @@
      "url": "https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/"
     }
    ],
+   "meta": {
+    "Story": "Pompeii: Buried, Dated, Rediscovered",
+    "ID": "history-pompeii",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Roman fresco-inspired painterly realism, warm ochre, terracotta red and deep blue pigments, soft plaster texture.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/history-pompeii-0.jpg",
@@ -992,6 +1162,15 @@
      "url": "https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations"
     }
    ],
+   "meta": {
+    "Story": "The Slab That Cracked Egypt's Code",
+    "ID": "history-rosetta-stone",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Warm museum-lit realism with soft spotlighting, ancient Egyptian painterly backdrops in ochre, turquoise and gold",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/history-rosetta-stone-0.jpg",
@@ -1058,6 +1237,15 @@
     }
    ],
    "lesson": "Quality improves when the person closest to a problem is trusted to raise it. Catching a defect early is usually cheaper than fixing it later.",
+   "meta": {
+    "Story": "The Andon Cord",
+    "ID": "idea-andon-cord",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Gritty documentary photoreal, factory floor, warm overhead industrial lighting, slight film grain.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-andon-cord.jpg",
    "idea": "The Andon Cord",
    "story": "Toyota's system includes a rule that sounds backwards: a worker who spots a problem can pull a cord to call for help. A board lights up the workstation number, so the team leader can go straight there. If the fix fits within that station's time window, production keeps rolling. If not, the whole line pauses. Toyota traces the idea to Sakichi Toyoda's looms, which stopped by themselves when a thread broke.",
@@ -1087,6 +1275,15 @@
     }
    ],
    "lesson": "Not seeing the reason for something is not a reason to remove it. Find out its purpose first, then decide, and sometimes you will still take it down.",
+   "meta": {
+    "Story": "Chesterton's Fence",
+    "ID": "idea-chestertons-fence",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Soft watercolor illustration, misty English countryside, muted greens and warm grays, loose brushwork.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-chestertons-fence.jpg",
    "idea": "Chesterton's Fence",
    "story": "In his 1929 book The Thing, G.K. Chesterton pictured a fence or gate standing across a road. A modern-minded reformer says he sees no use for it and wants it cleared away. The wiser reformer replies that if he cannot see the use of it, he will not be allowed to clear it. Go away and think, he says. Come back when you do see its use, and then it may be torn down.",
@@ -1128,6 +1325,15 @@
     }
    ],
    "lesson": "Forgetting is fastest soon after learning, and spaced review tends to beat cramming. One person's study has limits, but later research supports the spacing effect.",
+   "meta": {
+    "Story": "The Forgetting Curve",
+    "ID": "idea-forgetting-curve",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Vintage scientific-plate illustration, muted sepia and navy ink, delicate line work on aged paper.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-forgetting-curve.jpg",
    "idea": "The Forgetting Curve",
    "story": "In the 1880s, German psychologist Hermann Ebbinghaus memorized lists of nonsense syllables, with himself as the only subject, then measured how much time relearning saved. His 1885 results showed steep early forgetting: savings of roughly 58% after 20 minutes, 44% after an hour, 34% after a day, and 21% after a month. He also found that spreading repetitions over days beat cramming: 38 versus 68 repetitions for one 12-syllable series.",
@@ -1161,6 +1367,15 @@
     }
    ],
    "lesson": "Time can multiply money, but only if the plan survives. Franklin's projection was optimistic; changing conditions and withdrawals shrank the result.",
+   "meta": {
+    "Story": "Franklin's 200-Year Gift",
+    "ID": "idea-franklin-compounding",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "18th century engraved-print aesthetic with sepia ink wash and aged parchment texture.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-franklin-compounding.jpg",
    "idea": "Compounding",
    "story": "When Benjamin Franklin died in 1790, he left \u00a31,000 each to Boston and Philadelphia, to be lent to young craftsmen and mostly left to grow for 200 years. His plan projected about \u00a34 million per city by 1990. Reality fell far short, as loans faded and money was spent along the way. Still, by 1990 Boston's fund was roughly $4.5 to $5 million and Philadelphia's about $2 million (sources differ on exact splits).",
@@ -1198,6 +1413,15 @@
     }
    ],
    "lesson": "Tracking one habit at a time is manageable, and effort counts even when the record is imperfect. Franklin said order was his hardest virtue.",
+   "meta": {
+    "Story": "Franklin's 13-Week Virtue Chart",
+    "ID": "idea-franklin-virtues",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Warm hand-inked 18th century manuscript look, ruled ledger grid, black ink spots, sepia paper.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-franklin-virtues.jpg",
    "idea": "Franklin's Virtue Chart",
    "story": "In his autobiography, written in 1784, Benjamin Franklin described a 'bold and arduous Project' of moral perfection. He picked thirteen virtues and gave one a week of strict attention, so a full round took thirteen weeks and he could do four a year. In a little book, he marked a black spot for each lapse. He never reached perfection, but said the effort made him a better and happier man.",
@@ -1235,6 +1459,15 @@
     }
    ],
    "lesson": "Asking how you could guarantee failure can expose risks that asking how to succeed hides. Use the maxim freely, but don't lean on its pedigree.",
+   "meta": {
+    "Story": "Invert, Always Invert",
+    "ID": "idea-inversion",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Retro mid-century graphic illustration, flat shapes, limited palette of navy, cream and orange, subtle paper grain.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-inversion.jpg",
    "idea": "Inversion",
    "story": "At a June 13, 1986 commencement talk at the Harvard School, Charlie Munger said the mathematician Carl Jacobi was known for repeating, 'Invert, always invert,' and that many hard problems are best attacked backward. But the quote's pedigree is thin. The earliest source found is a 1916 address saying Jacobi 'is said to have' said it, with no citation. Treat it as a useful maxim, not a verified Jacobi original.",
@@ -1268,6 +1501,15 @@
     }
    ],
    "lesson": "Having the invention isn't enough; a company also needs a business model for it. Be wary of any single, tidy explanation for why a company failed.",
+   "meta": {
+    "Story": "Kodak Invented the Digital Camera",
+    "ID": "idea-kodak-digital",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Faded 1970s snapshot-photo look, warm color cast, soft focus, white border, film grain.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-kodak-digital.jpg",
    "idea": "Kodak and the Digital Camera",
    "story": "By 1975, Kodak engineer Steve Sasson had built a toaster-sized, 8-pound camera that saved a 0.01-megapixel image to tape. Kodak later led U.S. digital camera sales, but filed for bankruptcy on January 19, 2012. Accounts differ on why: protecting its film business, Fujifilm's pricing, thin digital margins and costly diversification all get blamed. The tidy myth that Kodak ignored digital doesn't match the record.",
@@ -1297,6 +1539,15 @@
     }
    ],
    "lesson": "Writing out your anger can let it out without aiming it at someone. After a night's rest, you can decide whether the message deserves to exist.",
+   "meta": {
+    "Story": "Lincoln's Unsent Letter",
+    "ID": "idea-lincoln-hot-letter",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Painterly 19th century oil-portrait look, dark umber and candlelight glow, visible brushstrokes.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-lincoln-hot-letter.jpg",
    "idea": "The Unsent Letter",
    "story": "On July 14, 1863, days after the Union victory at Gettysburg, Abraham Lincoln drafted a sharp letter to General George Meade. He felt Meade had let Lee's army escape, and wrote that his 'golden opportunity' was gone. Lincoln then set the letter aside, marking the envelope 'To Gen. Meade, never sent, or signed.' It survives in his papers at the Library of Congress.",
@@ -1334,6 +1585,15 @@
     }
    ],
    "lesson": "A small, time-boxed commitment can make starting easier. The evidence is thin, so treat it as a handy tool, not a proven method.",
+   "meta": {
+    "Story": "The Tomato Timer Trick",
+    "ID": "idea-pomodoro",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Bright playful flat illustration, Italian kitchen palette of tomato red, cream and olive green.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-pomodoro.jpg",
    "idea": "The Pomodoro Technique",
    "story": "In the late 1980s, Italian university student Francesco Cirillo struggled with distraction. He started working in short sprints timed by a tomato-shaped kitchen timer. The method became the Pomodoro Technique: 25 minutes of focus, a 5-minute break, and a longer break after four rounds. Research is modest. In one small 2023 study, students choosing their own breaks studied longer and reported more fatigue, but task completion didn't differ.",
@@ -1367,6 +1627,15 @@
     }
    ],
    "lesson": "Imagining failure as a done deal can loosen the grip of optimism and make it safer to voice concerns while the plan can still change.",
+   "meta": {
+    "Story": "The Pre-Mortem",
+    "ID": "idea-premortem",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Lesson card \u00b7 Lessons",
+    "Image style": "Clean flat vector illustration, cool teal and coral palette, soft shadows, modern editorial look.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 1 AI image",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "image": "media/idea-premortem.jpg",
    "idea": "The Pre-Mortem",
    "story": "In a September 2007 Harvard Business Review article, psychologist Gary Klein described a simple meeting. After the team has seen the plan, the leader announces the project has failed spectacularly. Everyone privately writes down why, then shares reasons one at a time. Klein cites 1989 research on 'prospective hindsight' finding that picturing an outcome as already happened raises people's ability to name its reasons by about 30%. It also lets doubters speak.",
@@ -1412,6 +1681,15 @@
      "url": "https://www.entrepreneur.com/article/231447"
     }
    ],
+   "meta": {
+    "Story": "How LEGO Rebuilt Itself From the Brink",
+    "ID": "lego-comeback",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 LEGO",
+    "Image style": "Bright clean product-style toy photography, white seamless backdrop, soft studio light, crisp saturated colors",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/lego-comeback-0.jpg",
@@ -1486,6 +1764,17 @@
      "url": "https://en.wikipedia.org/wiki/History_of_Lego"
     }
    ],
+   "meta": {
+    "Story": "The Carpenter Who Named a Toy Empire",
+    "ID": "lego-origins",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 LEGO",
+    "Image style": "Bright warm toy-photography macro, shallow depth of field; workshop wood tones gradually turning into saturated colorful plastic",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-3.8-flash-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/lego-origins.mp4",
     "poster": "media/lego-origins.jpg"
@@ -1530,6 +1819,17 @@
      "url": "https://www.wikiwand.com/en/articles/1997_Lego_spill"
     }
    ],
+   "meta": {
+    "Story": "The Day Millions of LEGO Pieces Hit the Sea",
+    "ID": "lego-sea-spill",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 LEGO",
+    "Image style": "Bright coastal macro photography, saturated colorful plastic pieces on wet sand, seaweed and rockpools, crisp natural daylight",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/lego-sea-spill.mp4",
     "poster": "media/lego-sea-spill.jpg"
@@ -1582,6 +1882,17 @@
     }
    ],
    "lesson": "The data you can see is often a filtered sample. Before learning from winners, ask who or what is missing, such as the failures, the dropouts, or the planes that never returned.",
+   "meta": {
+    "Story": "The Bombers That Never Came Back",
+    "ID": "lesson-survivorship-bias",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 Lessons",
+    "Image style": "WWII-era documentary realism, 1940s black-and-white-leaning muted film photography, soft grain, heavy bombers on an airfield, chalkboards covered only in abstract dots and curves with no writing",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/lesson-survivorship-bias.mp4",
     "poster": "media/lesson-survivorship-bias.jpg"
@@ -1638,6 +1949,17 @@
     }
    ],
    "lesson": "When trust is your most valuable asset, putting people first and communicating openly can be worth a large short-term cost. Tylenol recovered, but one success story, partly told by its own leader, guarantees nothing.",
+   "meta": {
+    "Story": "Tylenol's 31-Million-Bottle Recall",
+    "ID": "lesson-tylenol-1982",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 Lessons",
+    "Image style": "Early-1980s documentary color photography, slightly grainy film look, fluorescent pharmacy lighting, muted period colors, no brand logos or readable labels anywhere",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/lesson-tylenol-1982.mp4",
     "poster": "media/lesson-tylenol-1982.jpg"
@@ -1695,6 +2017,17 @@
     }
    ],
    "lesson": "A bold idea earns trust slowly: it took about a decade of independent evidence, including the crater itself, to make the case.",
+   "meta": {
+    "Story": "The Rock That Ended the Dinosaurs",
+    "ID": "prehistoric-chicxulub",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 Prehistoric",
+    "Image style": "Epic realistic prehistoric and space art, fiery orange sky, volumetric smoke, dramatic scale, painterly cinematic lighting.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/prehistoric-chicxulub.mp4",
     "poster": "media/prehistoric-chicxulub.jpg"
@@ -1740,6 +2073,15 @@
     }
    ],
    "lesson": "Big breakthroughs often come from patient, systematic searching, and from noticing one small thing that doesn't fit.",
+   "meta": {
+    "Story": "Lucy: The 3.2-Million-Year-Old Walker",
+    "ID": "prehistoric-lucy",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Warm documentary photo realism, golden Ethiopian desert light, rugged Afar landscape, detailed fossil close-ups, natural color.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/prehistoric-lucy-0.jpg",
@@ -1803,6 +2145,15 @@
     }
    ],
    "lesson": "Credit tends to follow status, not effort, so document your own work and credit others generously.",
+   "meta": {
+    "Story": "Mary Anning: The Fossil Hunter Left Out",
+    "ID": "prehistoric-mary-anning",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Regency-era painterly realism, oil-painting texture, stormy gray-green Dorset cliffs and sea, muted period palette, no close-up faces.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/prehistoric-mary-anning-0.jpg",
@@ -1871,6 +2222,17 @@
     }
    ],
    "lesson": "Unclear ownership can turn a great find into a years-long fight, so settle who owns what in writing before the work begins.",
+   "meta": {
+    "Story": "Sue: The T. Rex Worth $8.4 Million",
+    "ID": "prehistoric-sue-trex",
+    "Version": "v2 \u00b7 Dec 11, 2026",
+    "Type": "Narrated reel \u00b7 Prehistoric",
+    "Image style": "Cinematic natural-history photoreal, warm golden badlands light, dusty textures, grand museum halls, shallow depth of field.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/prehistoric-sue-trex.mp4",
     "poster": "media/prehistoric-sue-trex.jpg"
@@ -1923,6 +2285,15 @@
      "url": "https://www.aljazeera.com/news/2026/4/11/artemis-ii-splashdown-astronauts-return-to-earth-after-lunar-mission"
     }
    ],
+   "meta": {
+    "Story": "Artemis II: Humans Return to the Moon",
+    "ID": "recent-artemis-2",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 Recent",
+    "Image style": "Modern crisp realistic space and news photography, clean natural lighting, high detail, cool blacks and deep blues with warm sunlit highlights",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/recent-artemis-2-0.jpg",
@@ -1993,6 +2364,15 @@
      "url": "https://www.malaymail.com/news/world/2025/12/07/notre-dame-draws-11-million-visitors-a-year-after-paris-blaze-restoration/200990"
     }
    ],
+   "meta": {
+    "Story": "Notre-Dame Rises Again",
+    "ID": "recent-notre-dame",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 Recent",
+    "Image style": "Modern photojournalism, natural documentary light, warm limestone tones and glowing stained-glass colors, sharp detail",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/recent-notre-dame-0.jpg",
@@ -2058,6 +2438,17 @@
      "url": "https://www.nasa.gov/missions/apollo/apollo-13/"
     }
    ],
+   "meta": {
+    "Story": "Apollo 13: The Bang That Ended the Moon Trip",
+    "ID": "space-apollo-13",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 Space",
+    "Image style": "Rich saturated NASA-documentary film color with 1970s grain, dim mission control rooms and cramped spacecraft interiors, deep space blacks.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 8 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/space-apollo-13.mp4",
     "poster": "media/space-apollo-13.jpg"
@@ -2102,6 +2493,17 @@
      "url": "https://www.smithsonianmag.com/science-nature/50-facts-for-the-50th-anniversary-of-the-first-man-in-space-176780802/"
     }
    ],
+   "meta": {
+    "Story": "Gagarin: 108 Minutes That Changed Everything",
+    "ID": "space-gagarin",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 Space",
+    "Image style": "Soviet-era 1960s cinematic color film look, slightly faded saturated tones, vast steppe landscapes, retro rocket hardware, soft grain.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 7 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/space-gagarin.mp4",
     "poster": "media/space-gagarin.jpg"
@@ -2149,6 +2551,17 @@
      "url": "https://esahubble.org/about/history/aberration_problem/"
     }
    ],
+   "meta": {
+    "Story": "Hubble's Blurry Start, and the Fix",
+    "ID": "space-hubble-mirror",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Narrated reel \u00b7 Space",
+    "Image style": "Crisp realistic space photography, sunlit Earth limb and deep black sky, astronauts in white suits with reflective gold visors (no visible faces).",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 8 AI stills",
+    "Narration": "Gemini TTS, voice Charon (gemini-2.5-flash-preview-tts)",
+    "Video": "Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720\u00d71280",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "video": {
     "src": "media/space-hubble-mirror.mp4",
     "poster": "media/space-hubble-mirror.jpg"
@@ -2205,6 +2618,15 @@
      "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
     }
    ],
+   "meta": {
+    "Story": "The Golden Records Sailing to the Stars",
+    "ID": "space-voyager-record",
+    "Version": "v1 \u00b7 Dec 10, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Glowing gold and deep-space painterly realism, luminous highlights against velvety black, rich amber and midnight-blue palette.",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Research": "Written by Claude research agents; independently fact-checked"
+   },
    "gallery": [
     {
      "src": "media/space-voyager-record-0.jpg",

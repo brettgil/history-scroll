@@ -63,7 +63,11 @@
   <div class="sheet-scroll">
     <div class="article info-pad">
       <h1>Settings</h1>
-      <h3 class="set-h">Read-aloud voice</h3>
+      <h3 class="set-h">Narrator</h3>
+      <label class="set-radio"><input type="radio" name="narrator" value="recorded"> <span><b>Recorded voice</b> (default): a natural British narrator recorded for each article and lesson card. Free, needs a connection the first time.</span></label>
+      <label class="set-radio"><input type="radio" name="narrator" value="phone"> <span><b>Phone voice</b>: your phone reads the text live, using the voice below. Works offline.</span></label>
+      <p class="set-note">Speed applies to both.</p>
+      <h3 class="set-h">Phone voice</h3>
       <p class="set-note">Default voice: Daniel (British English) when your phone has it. Used by the Listen button on articles and lesson cards. It uses your phone's built-in voices, which are free and work offline.</p>
       <label class="set-row">Voice
         <select id="voiceSel"></select>
@@ -89,6 +93,13 @@
   </div>
 </section>
 
+<div id="details" class="pop" hidden>
+  <div class="pop-card" role="dialog" aria-label="Story details">
+    <button class="close icon" data-pop-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="pop-body"></div>
+    <p class="pop-hint">Copied to your clipboard. Paste it into Claude with what you'd change.</p>
+  </div>
+</div>
 <div id="toast" role="status"></div>
 <script src="app.js"></script>
 </body>

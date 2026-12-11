@@ -2,11 +2,38 @@
 import json, glob, os, cv2
 ROOT = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.join(ROOT, 'app')
+ROUND1 = set("""chicago-great-fire chicago-raising-streets chicago-river-reversal chicago-white-city space-apollo-13
+space-hubble-mirror space-gagarin space-voyager-record lego-origins lego-sea-spill lego-comeback history-rosetta-stone
+history-endurance history-molasses-flood history-pompeii history-christmas-truce history-panama-canal history-code-talkers
+recent-artemis-2 recent-notre-dame""".split())
+FABLE = set(json.load(open(os.path.join(ROOT, 'fable_ids.json')))) if os.path.exists(os.path.join(ROOT, 'fable_ids.json')) else set()
+TTS25 = {'space-apollo-13', 'space-hubble-mirror', 'space-gagarin', 'lego-sea-spill'}
+KINDS = {'video': 'Narrated reel', 'text': 'Article + gallery', 'idea': 'Lesson card'}
+import zlib
+POOL = ['bm_fable', 'bm_george', 'bf_emma', 'am_michael', 'bf_isabella', 'af_heart', 'bm_daniel', 'af_bella', 'bm_lewis', 'am_puck']
+def meta_for(s):
+    sid = s['id']; r1 = sid in ROUND1
+    m = {'Story': s['title'], 'ID': sid,
+         'Version': 'v1 · Dec 10, 2026' if r1 else 'v2 · Dec 11, 2026',
+         'Type': f"{KINDS[s['type']]} · {s['category']}",
+         'Image style': s.get('style', ''),
+         'Images': f"Nano Banana 2 (gemini-3.1-flash-image), " + (
+             f"{len(s['scenes'])} AI stills" if s['type'] == 'video' else f"{len(s['gallery'])} AI images" if s['type'] == 'text' else '1 AI image')}
+    if s['type'] == 'video':
+        m['Narration'] = 'Gemini TTS, voice Charon (' + ('gemini-3.8-flash-tts' if r1 and sid not in TTS25 else 'gemini-2.5-flash-preview-tts') + ')'
+        m['Video'] = 'Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720×1280'
+    else:
+        if os.path.exists(os.path.join(APP, 'media', sid + '.m4a')):
+            m['Recorded audio'] = 'Kokoro-82M (free, open source), voice ' + ('bm_fable' if sid in FABLE else POOL[zlib.crc32(sid.encode()) % len(POOL)])
+    m['Research'] = 'Written by Claude research agents; independently fact-checked'
+    return m
 out = []
 for f in sorted(glob.glob(os.path.join(ROOT, 'stories', '*.json'))):
     s = json.load(open(f)); sid = s['id']
     item = {k: s[k] for k in ('id', 'type', 'category', 'title', 'hook', 'year', 'tags', 'sources')}
     if s.get('lesson'): item['lesson'] = s['lesson']
+    item['meta'] = meta_for(s)
+    if os.path.exists(os.path.join(APP, 'media', sid + '.m4a')): item['audio'] = f'media/{sid}.m4a'
     if s['type'] == 'video':
         mp4 = os.path.join(APP, 'media', sid + '.mp4')
         if not os.path.exists(mp4): print('missing video', sid); continue

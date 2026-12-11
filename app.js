@@ -80,7 +80,8 @@ function renderCats() {
 
 function cardHTML(s) {
   const isRead = read.has(s.id);
-  const kicker = `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}${isRead ? readBadge() : ''}</div>`;
+  const tag = `<button class="tag" data-act="details" aria-label="Story details">ⓘ ${esc(s.meta.Version.split(' ')[0])}</button>`;
+  const kicker = `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}${tag}${isRead ? readBadge() : ''}</div>`;
   if (s.type === 'video') {
     return `<article class="card" data-id="${esc(s.id)}" data-type="video">
       <img class="bg" src="${esc(s.video.poster)}" alt="" loading="lazy" decoding="async">
@@ -206,6 +207,7 @@ feed.addEventListener('click', e => {
   const s = all.find(x => x.id === card.dataset.id);
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (act === 'unread') return setRead(s.id, false);
+  if (act === 'details') return showDetails(s);
   if (act === 'seek') return;
   if (act === 'back') {
     if (active === card) { video.currentTime = Math.max(0, video.currentTime - 10); if (video.paused) video.play().catch(() => {}); }
@@ -268,8 +270,9 @@ document.addEventListener('click', e => {
   const id = b.dataset.toggleRead; setRead(id, !read.has(id));
 });
 function sourcesHTML(s, ai) {
+  const det = `<button class="pill" data-details="${esc(s.id)}" style="margin:18px 0 0 8px">ⓘ Story details</button>`;
   const lesson = s.lesson && s.type !== 'idea' ? `<div class="box"><b>The lesson</b>${esc(s.lesson)}</div>` : '';
-  return `${lesson}${toggleBtn(s)}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
+  return `${lesson}${toggleBtn(s)}${det}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
     <p class="note">${ai} Facts are from the sources above and were checked by a separate review.</p></div>`;
 }
 
@@ -331,8 +334,11 @@ function fillVoices() {
   if (!tts) sel.outerHTML = '<p class="set-note">This browser has no built-in voices.</p>';
 }
 if (tts) { tts.onvoiceschanged = fillVoices; tts.getVoices(); }
+const narr = new Audio(); narr.preload = 'none';
+narr.addEventListener('ended', () => stopSpeaking());
 function stopSpeaking() {
   if (tts) tts.cancel();
+  narr.pause();
   if (speakingId) document.querySelectorAll(`[data-listen="${speakingId}"]`).forEach(b => b.innerHTML = icons.speak + ' Listen');
   speakingId = null;
 }
@@ -357,6 +363,13 @@ document.addEventListener('click', e => {
   const id = b.dataset.listen;
   if (speakingId === id) return stopSpeaking();
   const s = all.find(x => x.id === id);
+  if (s.audio && store.get('lore.narrator', 'recorded') === 'recorded') {
+    stopSpeaking(); video.pause(); speakingId = id;
+    document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
+    narr.src = s.audio; narr.playbackRate = +store.get('lore.rate', 1);
+    narr.play().catch(() => { stopSpeaking(); toast('Could not play audio'); });
+    return;
+  }
   const parts = s.type === 'idea'
     ? [s.idea + '.', s.story, 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
     : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
@@ -364,11 +377,36 @@ document.addEventListener('click', e => {
 }, true);
 if (/android/i.test(navigator.userAgent)) $('#androidTts').hidden = false;
 $('#menuBtn').addEventListener('click', () => { fillVoices(); openSheet('#settings'); });
+document.querySelectorAll('input[name=narrator]').forEach(r => {
+  r.checked = r.value === store.get('lore.narrator', 'recorded');
+  r.addEventListener('change', () => store.set('lore.narrator', r.value));
+});
 $('#voiceSel').addEventListener('change', e => store.set('lore.voice', e.target.value));
 $('#rateSel').value = store.get('lore.rate', 1);
 $('#rateVal').textContent = (+$('#rateSel').value).toFixed(2).replace(/0$/, '') + '×';
 $('#rateSel').addEventListener('input', e => { store.set('lore.rate', +e.target.value); $('#rateVal').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + '×'; });
 $('#voiceTest').addEventListener('click', () => speak('test', ['This is how true stories will sound when Lore reads them to you.']));
+
+// ---- story details: popover + copy to clipboard for feedback
+function detailsText(s) {
+  return ['Lore story feedback', ...Object.entries(s.meta).map(([k, v]) => `${k}: ${v}`), 'My notes: '].join('\n');
+}
+function showDetails(s) {
+  const txt = detailsText(s);
+  const done = ok => toast(ok ? 'Details copied: paste them to Claude' : 'Select the text to copy');
+  (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(txt).then(() => done(true), () => done(false)) : done(false));
+  const pop = $('#details');
+  pop.querySelector('.pop-body').innerHTML = `<h3>${esc(s.title)}</h3>` +
+    Object.entries(s.meta).slice(1).map(([k, v]) => `<div class="kv"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('') +
+    `<button class="pill" id="copyAgain">Copy again</button>`;
+  pop.querySelector('#copyAgain').onclick = () => navigator.clipboard.writeText(txt).then(() => done(true), () => done(false));
+  pop.hidden = false;
+}
+$('#details').addEventListener('click', e => { if (e.target.id === 'details' || e.target.closest('[data-pop-close]')) $('#details').hidden = true; });
+document.addEventListener('click', e => {           // details button inside the reader / info sheets
+  const b = e.target.closest('[data-details]'); if (!b) return;
+  showDetails(all.find(x => x.id === b.dataset.details));
+});
 
 function reshuffle() {
   const unread = shuffle(all.filter(s => !read.has(s.id)));
