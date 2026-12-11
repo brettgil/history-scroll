@@ -10,7 +10,8 @@ const store = {
 let read = new Set(store.get(READ_KEY, []));
 let all = [], order = [], view = [];
 let state = { cat: 'All', q: '', hideRead: store.get('lore.hideRead', false) };
-let started = false, active = null, muted = false;
+let started = false, active = null, muted = store.get('lore.muted', false), activeSince = 0;
+const positions = {};   // where each reel was left, so it resumes there
 
 // one shared <video>: after the first tap iOS lets this element play with sound
 const video = document.createElement('video');
@@ -147,6 +148,7 @@ function observe() {
 }
 
 function detachVideo() {
+  if (active && active.dataset.type === 'video' && video.currentTime && !video.ended) positions[active.dataset.id] = video.currentTime;
   video.pause();
   if (video.parentNode) video.parentNode.removeChild(video);
   active = null;
@@ -154,23 +156,24 @@ function detachVideo() {
 
 function activate(card) {
   if (active === card) return;
+  // a lesson card counts as read once you've spent a few seconds on it and swiped past
+  if (active && active.dataset.type === 'idea' && Date.now() - activeSince >= 3000) markRead(active.dataset.id);
+  activeSince = Date.now();
   if (speakingId && speakingId !== 'test' && $('#reader').hidden) stopSpeaking();
   detachVideo();
   active = card;
   hold.delete(card.dataset.id);
   const s = all.find(x => x.id === card.dataset.id);
-  if (s.type === 'idea') {
-    clearTimeout(activate._t);
-    activate._t = setTimeout(() => { if (active === card) markRead(s.id); }, 4000);
-    return;
-  }
+  if (s.type === 'idea') return;
   if (s.type !== 'video') return;
   if (video.getAttribute('src') !== s.video.src) { video.src = s.video.src; }
   video.poster = s.video.poster;
   video.muted = muted;
   card.insertBefore(video, card.querySelector('.shade'));
-  try { video.currentTime = 0; } catch {}
-  if (started) video.play().catch(() => showState(card, true));
+  const resumeAt = positions[s.id] || 0;
+  if (resumeAt) video.addEventListener('loadedmetadata', function f() { video.removeEventListener('loadedmetadata', f); if (active === card) video.currentTime = resumeAt; });
+  try { video.currentTime = resumeAt; } catch {}
+  showState(card, true);          // reels wait for a tap: no autoplay
 }
 
 function showState(card, paused) {
@@ -219,13 +222,13 @@ feed.addEventListener('click', e => {
     return;
   }
   if (act === 'mute') {
-    muted = !muted; video.muted = muted;
+    muted = !muted; video.muted = muted; store.set('lore.muted', muted);
     feed.querySelectorAll('[data-act=mute]').forEach(b => b.innerHTML = muted ? icons.mute : icons.sound);
     return;
   }
   if (act === 'info') return openInfo(s);
   if (s.type === 'idea') return;
-  if (act === 'read' || (s.type === 'text' && !e.target.closest('.rail'))) return openReader(s);
+  if (act === 'read') return openReader(s);
   if (s.type === 'video' && active === card) {
     if (video.paused) { if (video.ended) video.currentTime = 0; video.play(); showState(card, false); } else { video.pause(); showState(card, true); }
   }
@@ -236,6 +239,7 @@ cats.addEventListener('click', e => {
   const c = b.dataset.cat;
   if (c === 'All' && state.cat === 'All') reshuffle();
   state.cat = c; renderCats(); render();
+  cats.querySelector('.on')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
 });
 
 $('#readToggle').addEventListener('click', e => {
@@ -252,8 +256,9 @@ $('#startBtn').addEventListener('click', () => {
   started = true;
   $('#start').classList.add('hide');
   // unlock audio on the shared element inside this tap
-  if (active && active.dataset.type === 'video') { video.muted = muted; video.play().catch(() => {}); }
-  else { video.muted = true; video.play().then(() => { video.pause(); video.muted = muted; }).catch(() => {}); }
+  // unlock the shared player silently (iPhone needs one tap first); nothing starts playing
+  video.muted = true; video.play().then(() => { video.pause(); video.muted = muted; }).catch(() => { video.muted = muted; });
+  if (active && active.dataset.type === 'video') showState(active, true);
 });
 
 // ---- sheets
@@ -261,10 +266,23 @@ let resumeAfter = false;
 function openSheet(id) {
   resumeAfter = !video.paused; video.pause();
   $(id).hidden = false;
+  pushBack();
 }
-document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => {
-  const sh = b.closest('.sheet'); sh.hidden = true; stopSpeaking();
+function closeSheet(sh) {
+  sh.hidden = true; stopSpeaking();
   if (resumeAfter && active) video.play().catch(() => {});
+}
+// Android back button / back swipe closes the open panel instead of leaving the app
+function pushBack() { try { history.pushState({ lore: 1 }, ''); } catch {} }
+function closeTop() {
+  if (!$('#details').hidden) { $('#details').hidden = true; return true; }
+  const open = [...document.querySelectorAll('.sheet')].filter(x => !x.hidden);
+  if (open.length) { closeSheet(open[open.length - 1]); return true; }
+  return false;
+}
+window.addEventListener('popstate', () => closeTop());
+document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => {
+  if (history.state && history.state.lore) history.back(); else closeSheet(b.closest('.sheet'));
 }));
 
 function toggleBtn(s) {
@@ -368,6 +386,7 @@ document.addEventListener('click', e => {
   const id = b.dataset.listen;
   if (speakingId === id) return stopSpeaking();
   const s = all.find(x => x.id === id);
+  if (s.type === 'idea') markRead(s.id);
   if (s.audio && store.get('lore.narrator', 'recorded') === 'recorded') {
     stopSpeaking(); video.pause(); speakingId = id;
     document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
@@ -375,6 +394,7 @@ document.addEventListener('click', e => {
     narr.play().catch(() => { stopSpeaking(); toast('Could not play audio'); });
     return;
   }
+  if (s.type === 'idea') markRead(s.id);
   const parts = s.type === 'idea'
     ? [s.idea + '.', s.story, 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
     : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
@@ -406,8 +426,16 @@ function showDetails(s) {
     ? navigator.clipboard.writeText(txt).then(() => toast('Copied'), () => toast('Copy failed'))
     : toast('Copy not supported'));
   pop.hidden = false;
+  pushBack();
 }
-$('#details').addEventListener('click', e => { if (e.target.id === 'details' || e.target.closest('[data-pop-close]')) $('#details').hidden = true; });
+$('#details').addEventListener('click', e => {
+  if (e.target.id === 'details' || e.target.closest('[data-pop-close]')) { if (history.state && history.state.lore) history.back(); else $('#details').hidden = true; }
+});
+// story details are a debug aid: a Settings switch (on for now; off by default before any public release)
+const applyDebug = () => document.body.classList.toggle('no-details', !store.get('lore.details', true));
+applyDebug();
+$('#detailsToggle').checked = store.get('lore.details', true);
+$('#detailsToggle').addEventListener('change', e => { store.set('lore.details', e.target.checked); applyDebug(); });
 document.addEventListener('click', e => {           // details button inside the reader / info sheets
   const b = e.target.closest('[data-details]'); if (!b) return;
   showDetails(all.find(x => x.id === b.dataset.details));
