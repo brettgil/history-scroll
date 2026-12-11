@@ -190,3 +190,5 @@ body.no-details .tag, body.no-details [data-details]{display:none!important}
   .idea .box{font-size:13px;padding:7px 11px}
   .idea .title{font-size:21px}
 }
+.kicker .new{color:#1a1205;background:var(--gold);border-radius:6px;padding:1px 7px;letter-spacing:.04em;text-transform:none;font-weight:700;font-size:11.5px}
+.set-row input[type=url]{font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;background:#1a1d25;color:var(--ink);border:1px solid var(--line)}

@@ -56,18 +56,38 @@ function paintRead(id) {
     const b = k.querySelector('.read');
     if (on && !b) k.insertAdjacentHTML('beforeend', readBadge());
     if (!on && b) b.remove();
+    const n = k.querySelector('.new'); if (on && n) n.remove();
   });
   document.querySelectorAll(`[data-toggle-read="${id}"]`).forEach(b => b.textContent = on ? 'Mark as unread' : 'Mark as read');
 }
+const NEW_DAYS = 7;              // unread stories added in the last week get a "New" tag
+const NEW_SINCE = '2026-12-12';  // the original 60 (backfilled dates) never show it
+function isNew(s) { return !!s.added && s.added >= NEW_SINCE && !read.has(s.id) && (Date.now() - Date.parse(s.added + 'T00:00:00')) < NEW_DAYS * 864e5; }
 function readBadge() { return '<button class="read" data-act="unread" aria-label="Marked read. Tap to mark unread">✓ Read</button>'; }
 function markRead(id) {
   if (read.has(id) || hold.has(id)) return;
   read.add(id); store.set(READ_KEY, [...read]); paintRead(id);   // silent: no toast mid-story
+  report();
 }
 function setRead(id, on) {
   if (on) { hold.delete(id); read.add(id); } else { read.delete(id); hold.add(id); }
   store.set(READ_KEY, [...read]); paintRead(id);
   toast(on ? 'Marked as read' : 'Marked unread');
+  report();
+}
+
+// ---- owner read report (one way, owner only): when the owner's private report link is set in Settings > Debug,
+// send the whole read list to it so Duet can see what's left. Empty for everyone else, so nothing is sent.
+// Never reads anything back; failures are silent and covered by the next send.
+const REPORT_KEY = 'lore.reportUrl';
+function report(delay = 4000) {
+  const url = store.get(REPORT_KEY, '');
+  if (!/^https:\/\//.test(url)) return;
+  clearTimeout(report._t);
+  report._t = setTimeout(() => {
+    const body = JSON.stringify({ read: [...read], at: new Date().toISOString(), total: all.length });
+    fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body, keepalive: true }).catch(() => {});
+  }, delay);
 }
 
 function matches(s) {
@@ -98,7 +118,7 @@ function lessonBox(s) {
 function cardHTML(s) {
   const isRead = read.has(s.id);
   const tag = `<button class="tag" data-act="details" aria-label="Story details">ⓘ ${esc(s.meta.Version.split(' ')[0])}</button>`;
-  const kicker = `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}${tag}${isRead ? readBadge() : ''}</div>`;
+  const kicker = `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}${tag}${isNew(s) ? '<span class="new">New</span>' : ''}${isRead ? readBadge() : ''}</div>`;
   if (s.type === 'video') {
     return `<article class="card" data-id="${esc(s.id)}" data-type="video">
       <img class="bg" src="${esc(s.video.poster)}" alt="" loading="lazy" decoding="async">
@@ -467,6 +487,8 @@ const applyDebug = () => document.body.classList.toggle('no-details', !store.get
 applyDebug();
 $('#detailsToggle').checked = store.get('lore.details', true);
 $('#detailsToggle').addEventListener('change', e => { store.set('lore.details', e.target.checked); applyDebug(); });
+$('#reportUrl').value = store.get(REPORT_KEY, '');
+$('#reportUrl').addEventListener('change', e => { store.set(REPORT_KEY, e.target.value.trim()); report(0); });
 document.addEventListener('click', e => {           // details button inside the reader / info sheets
   const b = e.target.closest('[data-details]'); if (!b) return;
   showDetails(all.find(x => x.id === b.dataset.details));
@@ -561,6 +583,7 @@ fetch('data/stories.json').then(r => r.json()).then(d => {
   reshuffle();
   $('#readToggle').setAttribute('aria-pressed', state.hideRead);
   renderCats(); render();
+  report(1500);   // owner only: catch up on marks made while offline
 });
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
