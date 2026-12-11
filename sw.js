@@ -1,4 +1,4 @@
-const V = 'lore-v16';
+const V = 'lore-v17';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'data/stories.json', 'icons/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
@@ -11,7 +11,7 @@ self.addEventListener('fetch', e => {
   if (u.pathname.endsWith('.mp4')) return;              // let the browser stream video (range requests)
   const shell = /\.(html|css|js|json|webmanifest)$/.test(u.pathname) || u.pathname.endsWith('/');
   if (shell) {                                          // network first, cache fallback
-    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); return r; })
+    e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); return r; })
       .catch(() => caches.match(e.request)));
   } else {                                              // images: cache first
     e.respondWith(caches.match(e.request).then(m => m || fetch(e.request).then(r => {
