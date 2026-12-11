@@ -8,6 +8,8 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
 let read = new Set(store.get(READ_KEY, []));
+let saved = store.get('lore.saved', {});      // id -> time saved
+let lessons = store.get('lore.lessons', {});  // id -> time a story's lesson was saved
 let all = [], order = [], view = [];
 let state = { cat: 'All', q: '', hideRead: store.get('lore.hideRead', false) };
 let started = false, active = null, muted = store.get('lore.muted', false), activeSince = 0;
@@ -27,6 +29,8 @@ const icons = {
   back: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 108-8H8"/><path d="M11 1L8 4l3 3"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">10</text></svg>',
   speak: '<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7"/></svg>',
   stop: '<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+  mark: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  markOn: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor"/></svg>',
   book: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg>'
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -67,7 +71,8 @@ function setRead(id, on) {
 }
 
 function matches(s) {
-  if (state.cat !== 'All' && s.category !== state.cat) return false;
+  if (state.cat === 'Saved') { if (!saved[s.id]) return false; }
+  else if (state.cat !== 'All' && s.category !== state.cat) return false;
   if (state.hideRead && read.has(s.id)) return false;
   if (!state.q) return true;
   const hay = [s.title, s.hook, s.category, s.year, ...(s.tags || []), s.transcript || '', s.story || '', s.lesson || '', s.idea || '', ...(s.body || [])].join(' ').toLowerCase();
@@ -75,13 +80,21 @@ function matches(s) {
 }
 
 function renderCats() {
-  const names = ['All', ...[...new Set(all.map(s => s.category))].sort()];
+  const names = ['Saved', 'All', ...[...new Set(all.map(s => s.category))].sort()];
   cats.innerHTML = names.map(n => {
-    const label = n === 'All' ? 'Random' : n;
+    const label = n === 'All' ? 'Random' : n === 'Saved' ? `🔖 Saved${Object.keys(saved).length ? ' ' + Object.keys(saved).length : ''}` : n;
     return `<button class="pill${state.cat === n ? ' on' : ''}" data-cat="${esc(n)}">${esc(label)}</button>`;
   }).join('');
 }
 
+function saveBtn(s, cls = '') {
+  const on = !!saved[s.id];
+  return `<button class="${cls}" data-save="${esc(s.id)}" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save'}">${on ? icons.markOn : icons.mark}${cls.includes('pill') ? (on ? ' Saved' : ' Save') : ''}</button>`;
+}
+function lessonBox(s) {
+  const on = !!lessons[s.id];
+  return `<div class="box"><b>The lesson</b>${esc(s.lesson)}<button class="keep" data-keep="${esc(s.id)}" aria-pressed="${on}">${on ? '✓ Lesson saved' : '＋ Save lesson'}</button></div>`;
+}
 function cardHTML(s) {
   const isRead = read.has(s.id);
   const tag = `<button class="tag" data-act="details" aria-label="Story details">ⓘ ${esc(s.meta.Version.split(' ')[0])}</button>`;
@@ -97,6 +110,7 @@ function cardHTML(s) {
         <button data-act="back" aria-label="Back 10 seconds">${icons.back}</button>
         <button data-act="mute" aria-label="Sound">${muted ? icons.mute : icons.sound}</button>
         <button data-act="info" aria-label="Transcript and sources">${icons.info}</button>
+        ${saveBtn(s)}
       </div>
       <div class="progress" data-act="seek"><i></i></div>
     </article>`;
@@ -106,11 +120,11 @@ function cardHTML(s) {
       <div class="idea-img"><img src="${esc(s.image)}" alt="" loading="lazy" decoding="async">${imgTag({ credit: s.imageCredit })}</div>
       <div class="idea-body">${kicker}
         <h2 class="title">${esc(s.idea)}</h2>
+        <div class="row-btns"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
         <p class="idea-story">${esc(s.story)}</p>
-        <div class="box"><b>The lesson</b>${esc(s.lesson)}</div>
+        ${lessonBox(s)}
         <div class="box try"><b>Try this</b>${esc(s.try)}</div>
-        <div class="row-btns"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>
-        <button class="srcs" data-act="info">Sources</button></div>
+        <button class="srcs" data-act="info">Sources</button>
       </div>
     </article>`;
   }
@@ -119,7 +133,7 @@ function cardHTML(s) {
     <div class="shade"></div>
     ${imgTag(s.gallery[0])}
     <div class="meta">${kicker}<h2 class="title">${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p>
-      <button class="pill readbtn" data-act="read">${icons.book.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"')}Read the story · ${s.minutes} min</button>
+      <button class="pill readbtn" data-act="read">${icons.book.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"')}Read the story · ${s.minutes} min</button> ${saveBtn(s, 'pill')}
     </div>
   </article>`;
 }
@@ -127,11 +141,12 @@ function cardHTML(s) {
 function render() {
   detachVideo();
   view = order.filter(matches);
+  if (state.cat === 'Saved') view.sort((a, b) => saved[b.id] - saved[a.id]);
   if (!view.length) {
-    feed.innerHTML = `<div class="empty"><div><p style="font-size:20px;color:var(--ink)">Nothing here yet.</p>
+    feed.innerHTML = state.cat === 'Saved' ? savedHeader(true) : `<div class="empty"><div><p style="font-size:20px;color:var(--ink)">Nothing here yet.</p>
       <p>${state.hideRead ? 'You have read everything that matches. Turn off “Hide read” to see them again.' : 'Try another search or category.'}</p></div></div>`;
   } else {
-    feed.innerHTML = view.map(cardHTML).join('');
+    feed.innerHTML = (state.cat === 'Saved' ? savedHeader() : '') + view.map(cardHTML).join('');
   }
   feed.scrollTop = 0;
   observe();
@@ -164,6 +179,7 @@ function activate(card) {
   active = card;
   hold.delete(card.dataset.id);
   const s = all.find(x => x.id === card.dataset.id);
+  if (!s) return;
   if (s.type === 'idea') return;
   if (s.type !== 'video') return;
   if (video.getAttribute('src') !== s.video.src) { video.src = s.video.src; }
@@ -214,7 +230,7 @@ feed.addEventListener('pointerdown', e => {
 feed.addEventListener('click', e => {
   if (e.target.closest('a')) return;          // source links open on their own
   const card = e.target.closest('.card'); if (!card) return;
-  const s = all.find(x => x.id === card.dataset.id);
+  const s = all.find(x => x.id === card.dataset.id); if (!s) return;
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (act === 'unread') return setRead(s.id, false);
   if (act === 'details') return showDetails(s);
@@ -297,8 +313,8 @@ document.addEventListener('click', e => {
 });
 function sourcesHTML(s, ai) {
   const det = `<button class="pill" data-details="${esc(s.id)}" style="margin:18px 0 0 8px">ⓘ Story details</button>`;
-  const lesson = s.lesson && s.type !== 'idea' ? `<div class="box"><b>The lesson</b>${esc(s.lesson)}</div>` : '';
-  return `${lesson}${toggleBtn(s)}${det}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
+  const lesson = s.lesson && s.type !== 'idea' ? lessonBox(s) : '';
+  return `${lesson}${toggleBtn(s)} ${saveBtn(s, 'pill')}${det}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
     <p class="note">${ai} Facts are from the sources above and were checked by a separate review.</p></div>`;
 }
 
@@ -309,7 +325,7 @@ function openReader(s) {
     <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
     <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
     <h1>${esc(s.title)}</h1>
-    <button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>
+    <div class="row-btns" style="margin:6px 0 14px"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
     ${s.body.map(p => `<p>${esc(p)}</p>`).join('')}
     <div class="endmark" id="endmark">— End —</div>
     ${sourcesHTML(s, s.gallery.every(g => g.credit) ? 'Photos link to their sources.' : s.gallery.some(g => g.credit) ? 'Some pictures are real photos (linked to their source); the rest are AI illustrations.' : 'Pictures are AI illustrations, not historical photographs.')}</div>`;
@@ -443,6 +459,63 @@ document.addEventListener('click', e => {           // details button inside the
   const b = e.target.closest('[data-details]'); if (!b) return;
   showDetails(all.find(x => x.id === b.dataset.details));
 });
+
+// ---- saved stories and saved lessons
+function paintSaved(id) {
+  document.querySelectorAll(`[data-save="${id}"]`).forEach(b => { const s = all.find(x => x.id === id); b.outerHTML = saveBtn(s, b.className); });
+  const chip = cats.querySelector('[data-cat=Saved]');
+  if (chip) chip.textContent = `🔖 Saved${Object.keys(saved).length ? ' ' + Object.keys(saved).length : ''}`;
+  if (state.cat === 'Saved') { const h = feed.querySelector('.saved-head'); if (h) h.outerHTML = savedHeader(); }
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-save]');
+  if (b) {
+    e.stopPropagation();
+    const id = b.dataset.save;
+    if (saved[id]) delete saved[id]; else saved[id] = Date.now();
+    store.set('lore.saved', saved); paintSaved(id);
+    return;
+  }
+  const k = e.target.closest('[data-keep]');
+  if (k) {
+    e.stopPropagation();
+    const id = k.dataset.keep;
+    if (lessons[id]) delete lessons[id]; else lessons[id] = Date.now();
+    store.set('lore.lessons', lessons);
+    document.querySelectorAll(`[data-keep="${id}"]`).forEach(x => { x.setAttribute('aria-pressed', !!lessons[id]); x.textContent = lessons[id] ? '✓ Lesson saved' : '＋ Save lesson'; });
+    if (state.cat === 'Saved') { const h = feed.querySelector('.saved-head'); if (h) h.outerHTML = savedHeader(); }
+    return;
+  }
+  const a = e.target.closest('[data-saved-act]');
+  if (a) { e.stopPropagation(); a.dataset.savedAct === 'lessons' ? openLessons() : exportSaved(); }
+}, true);
+function savedHeader(empty) {
+  const n = Object.keys(saved).length, m = Object.keys(lessons).length;
+  return `<div class="card saved-head"><div class="saved-inner">
+    <div class="brand big" style="font-size:34px">Saved</div>
+    <p>${n} ${n === 1 ? 'story' : 'stories'} · ${m} ${m === 1 ? 'lesson' : 'lessons'}</p>
+    ${empty ? '<p class="set-note">Tap 🔖 on any story to save it here, or “＋ Save lesson” under a lesson.</p>' : '<p class="set-note">Swipe up for your saved stories, newest first.</p>'}
+    <div class="row-btns" style="justify-content:center;flex-wrap:wrap">
+      <button class="pill" data-saved-act="lessons">My lessons (${m})</button>
+      <button class="pill" data-saved-act="export">Copy list</button>
+    </div></div></div>`;
+}
+function openLessons() {
+  const list = Object.entries(lessons).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);
+  $('#lessonsScroll').innerHTML = `<div class="article info-pad"><h1>My lessons</h1>` +
+    (list.length ? list.map(s => `<div class="box"><b>${esc(s.type === 'idea' ? s.idea : s.title)}</b>${esc(s.lesson)}
+      <button class="keep" data-keep="${esc(s.id)}" aria-pressed="true">✓ Lesson saved</button></div>`).join('')
+      : '<p class="set-note">No lessons saved yet. Tap “＋ Save lesson” under any lesson.</p>') +
+    `<button class="pill" data-saved-act="export" style="margin-top:10px">Copy list</button></div>`;
+  openSheet('#lessons');
+}
+function exportSaved() {
+  const st = Object.entries(saved).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);
+  const ls = Object.entries(lessons).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);
+  const txt = ['My Lore list', '', 'Saved stories:', ...(st.length ? st.map(s => `- ${s.title} (${s.category}, ${s.year})`) : ['- none']),
+    '', 'Saved lessons:', ...(ls.length ? ls.map(s => `- ${s.type === 'idea' ? s.idea : s.title}: ${s.lesson}`) : ['- none'])].join('\n');
+  (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(txt).then(() => toast('List copied'), () => toast('Copy failed')) : toast('Copy not supported'));
+}
 
 function reshuffle() {
   const unread = shuffle(all.filter(s => !read.has(s.id)));

@@ -146,3 +146,13 @@ body.no-details .tag, body.no-details [data-details]{display:none!important}
 .playstate svg{fill:#1a1205!important;width:40px!important;height:40px!important;margin-left:4px}
 .playstate em{font-style:normal;font-weight:700;font-size:14px;letter-spacing:.04em;color:#fff;background:rgba(0,0,0,.55);padding:5px 12px;border-radius:999px;display:none}
 .playstate.paused em{display:block}
+.keep{display:block;margin-top:8px;font:inherit;font-size:13px;font-weight:600;color:var(--gold);padding:2px 0}
+.keep[aria-pressed=true]{color:var(--cat-Recent)}
+[data-save].pill{display:inline-flex;align-items:center;gap:6px}
+[data-save] svg{width:18px;height:18px}
+[data-save][aria-pressed=true]{color:var(--gold)}
+.meta .readbtn,.meta [data-save].pill{margin-right:6px;vertical-align:middle}
+.saved-head{display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 35%,#2a2216,#0b0d12 70%)}
+.saved-inner{padding:30px}
+.saved-inner p{color:var(--dim);margin:6px 0 14px}
+[data-save].pill[aria-pressed=true]{background:rgba(232,178,90,.15);color:var(--gold);border-color:rgba(232,178,90,.5)}
