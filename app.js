@@ -24,6 +24,8 @@ const icons = {
   play: '<svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg>',
   pause: '<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg>',
   back: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 108-8H8"/><path d="M11 1L8 4l3 3"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">10</text></svg>',
+  speak: '<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7"/></svg>',
+  stop: '<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
   book: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg>'
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -102,7 +104,8 @@ function cardHTML(s) {
         <p class="idea-story">${esc(s.story)}</p>
         <div class="box"><b>The lesson</b>${esc(s.lesson)}</div>
         <div class="box try"><b>Try this</b>${esc(s.try)}</div>
-        <button class="srcs" data-act="info">Sources</button>
+        <div class="row-btns"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>
+        <button class="srcs" data-act="info">Sources</button></div>
       </div>
     </article>`;
   }
@@ -147,6 +150,7 @@ function detachVideo() {
 
 function activate(card) {
   if (active === card) return;
+  if (speakingId && speakingId !== 'test' && $('#reader').hidden) stopSpeaking();
   detachVideo();
   active = card;
   hold.delete(card.dataset.id);
@@ -252,7 +256,7 @@ function openSheet(id) {
   $(id).hidden = false;
 }
 document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => {
-  const sh = b.closest('.sheet'); sh.hidden = true;
+  const sh = b.closest('.sheet'); sh.hidden = true; stopSpeaking();
   if (resumeAfter && active) video.play().catch(() => {});
 }));
 
@@ -275,7 +279,9 @@ function openReader(s) {
   sc.innerHTML = `<div class="gallery">${s.gallery.map(g => `<figure><img src="${esc(g.src)}" alt="" loading="lazy"><span class="ai">AI illustration</span><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
     <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
     <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
-    <h1>${esc(s.title)}</h1>${s.body.map(p => `<p>${esc(p)}</p>`).join('')}
+    <h1>${esc(s.title)}</h1>
+    <button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>
+    ${s.body.map(p => `<p>${esc(p)}</p>`).join('')}
     <div class="endmark" id="endmark">— End —</div>
     ${sourcesHTML(s, 'Pictures are AI illustrations, not historical photographs.')}</div>`;
   sc.scrollTop = 0;
@@ -298,6 +304,70 @@ function openInfo(s) {
     ${sourcesHTML(s, s.type === 'idea' ? 'The picture is an AI illustration.' : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
   openSheet('#info');
 }
+
+// ---- read aloud (free, on-device voices)
+const tts = window.speechSynthesis;
+let voices = [], speakingId = null;
+const voicePref = () => store.get('lore.voice', '');
+function englishVoices() {
+  return (tts ? tts.getVoices() : []).filter(v => /^en(-|_|$)/i.test(v.lang));
+}
+function pickVoice() {
+  const list = englishVoices(), want = voicePref();
+  if (want) { const v = list.find(x => x.voiceURI === want); if (v) return v; }
+  // default: best available — prefer Premium/Enhanced/natural voices, then US English, then the system default
+  const score = v => (/premium/i.test(v.name) ? 40 : 0) + (/enhanced|natural|neural/i.test(v.name) ? 30 : 0)
+    + (/en[-_]US/i.test(v.lang) ? 10 : 0) + (v.localService ? 5 : 0) + (v.default ? 3 : 0)
+    - (/novelty|bells|bubbles|whisper|zarvox|trinoids|bad news|good news|organ|jester|cellos|wobble|albert|boing|superstar|bahh/i.test(v.name) ? 100 : 0);
+  return list.sort((a, b) => score(b) - score(a))[0] || null;
+}
+function fillVoices() {
+  const sel = $('#voiceSel'); if (!sel) return;
+  const list = englishVoices().filter(v => !/novelty|bells|bubbles|whisper|zarvox|trinoids|bad news|good news|organ|jester|cellos|wobble|albert|boing|superstar|bahh/i.test(v.name));
+  const best = pickVoice();
+  sel.innerHTML = `<option value="">Automatic (best available${best ? ': ' + esc(best.name) : ''})</option>` +
+    list.map(v => `<option value="${esc(v.voiceURI)}">${esc(v.name)} · ${esc(v.lang)}</option>`).join('');
+  sel.value = voicePref();
+  if (!tts) sel.outerHTML = '<p class="set-note">This browser has no built-in voices.</p>';
+}
+if (tts) { tts.onvoiceschanged = fillVoices; tts.getVoices(); }
+function stopSpeaking() {
+  if (tts) tts.cancel();
+  if (speakingId) document.querySelectorAll(`[data-listen="${speakingId}"]`).forEach(b => b.innerHTML = icons.speak + ' Listen');
+  speakingId = null;
+}
+function speak(id, parts) {
+  stopSpeaking();
+  if (!tts) return toast('No voices on this device');
+  video.pause();
+  speakingId = id;
+  document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
+  const v = pickVoice(), rate = +store.get('lore.rate', 1);
+  parts.filter(Boolean).forEach((t, i, arr) => {        // one utterance per paragraph: iOS cuts off long ones
+    const u = new SpeechSynthesisUtterance(t);
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
+    u.rate = rate;
+    if (i === arr.length - 1) u.onend = () => { if (speakingId === id) stopSpeaking(); };
+    tts.speak(u);
+  });
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-listen]'); if (!b) return;
+  e.stopPropagation();
+  const id = b.dataset.listen;
+  if (speakingId === id) return stopSpeaking();
+  const s = all.find(x => x.id === id);
+  const parts = s.type === 'idea'
+    ? [s.idea + '.', s.story, 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
+    : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
+  speak(id, parts);
+}, true);
+$('#menuBtn').addEventListener('click', () => { fillVoices(); openSheet('#settings'); });
+$('#voiceSel').addEventListener('change', e => store.set('lore.voice', e.target.value));
+$('#rateSel').value = store.get('lore.rate', 1);
+$('#rateVal').textContent = (+$('#rateSel').value).toFixed(2).replace(/0$/, '') + '×';
+$('#rateSel').addEventListener('input', e => { store.set('lore.rate', +e.target.value); $('#rateVal').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + '×'; });
+$('#voiceTest').addEventListener('click', () => speak('test', ['This is how true stories will sound when Lore reads them to you.']));
 
 function reshuffle() {
   const unread = shuffle(all.filter(s => !read.has(s.id)));

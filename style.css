@@ -110,3 +110,15 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .box.try b{color:var(--cat-Recent)}
 .article .box{margin-top:18px}
 .srcs{color:var(--dim);font-size:13px;text-decoration:underline;padding:4px 0}
+.bar .icon#menuBtn{margin-left:-8px}
+.listen{display:inline-flex;align-items:center;gap:6px;margin:6px 0 14px}
+.listen svg{width:16px;height:16px}
+.row-btns{display:flex;align-items:center;gap:14px}
+.row-btns .listen{margin:0}
+.set-h{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:26px 0 8px}
+.set-note{font-size:14px!important;color:var(--dim)!important;line-height:1.45!important}
+.set-row{display:flex;flex-direction:column;gap:6px;font-size:15px;margin:0 0 16px}
+.set-row select{font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;background:#1a1d25;color:var(--ink);border:1px solid var(--line)}
+.set-row input[type=range]{width:100%;accent-color:var(--gold)}
+.set-guide p,.set-guide li{font-size:15px!important;line-height:1.5!important;margin:0 0 6px!important;color:#e4e0d6}
+.set-guide ol{padding-left:20px;margin:0 0 14px}
