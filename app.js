@@ -30,6 +30,10 @@ const icons = {
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+function imgTag(img) {   // img: {credit:{label,url}} for real photos, otherwise AI illustration
+  const c = img && img.credit;
+  return c ? `<a class="ai src" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.label)} ↗</a>` : '<span class="ai">AI illustration</span>';
+}
 function toast(msg) {
   const t = $('#toast'); t.textContent = msg; t.classList.add('show');
   clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 1600);
@@ -53,8 +57,7 @@ function paintRead(id) {
 function readBadge() { return '<button class="read" data-act="unread" aria-label="Marked read. Tap to mark unread">✓ Read</button>'; }
 function markRead(id) {
   if (read.has(id) || hold.has(id)) return;
-  read.add(id); store.set(READ_KEY, [...read]); paintRead(id);
-  toast('Marked as read');
+  read.add(id); store.set(READ_KEY, [...read]); paintRead(id);   // silent: no toast mid-story
 }
 function setRead(id, on) {
   if (on) { hold.delete(id); read.add(id); } else { read.delete(id); hold.add(id); }
@@ -99,7 +102,7 @@ function cardHTML(s) {
   }
   if (s.type === 'idea') {
     return `<article class="card idea" data-id="${esc(s.id)}" data-type="idea">
-      <div class="idea-img"><img src="${esc(s.image)}" alt="" loading="lazy" decoding="async"><span class="ai">AI illustration</span></div>
+      <div class="idea-img"><img src="${esc(s.image)}" alt="" loading="lazy" decoding="async">${imgTag({ credit: s.imageCredit })}</div>
       <div class="idea-body">${kicker}
         <h2 class="title">${esc(s.idea)}</h2>
         <p class="idea-story">${esc(s.story)}</p>
@@ -113,7 +116,7 @@ function cardHTML(s) {
   return `<article class="card" data-id="${esc(s.id)}" data-type="text">
     <img class="bg" src="${esc(s.gallery[0].src)}" alt="" loading="lazy" decoding="async">
     <div class="shade"></div>
-    <span class="ai">AI illustration</span>
+    ${imgTag(s.gallery[0])}
     <div class="meta">${kicker}<h2 class="title">${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p>
       <button class="pill readbtn" data-act="read">${icons.book.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"')}Read the story · ${s.minutes} min</button>
     </div>
@@ -203,6 +206,7 @@ feed.addEventListener('pointerdown', e => {
 
 // ---- interactions
 feed.addEventListener('click', e => {
+  if (e.target.closest('a')) return;          // source links open on their own
   const card = e.target.closest('.card'); if (!card) return;
   const s = all.find(x => x.id === card.dataset.id);
   const act = e.target.closest('[data-act]')?.dataset.act;
@@ -279,14 +283,14 @@ function sourcesHTML(s, ai) {
 function openReader(s) {
   hold.delete(s.id);
   const sc = $('#readerScroll');
-  sc.innerHTML = `<div class="gallery">${s.gallery.map(g => `<figure><img src="${esc(g.src)}" alt="" loading="lazy"><span class="ai">AI illustration</span><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
+  sc.innerHTML = `<div class="gallery">${s.gallery.map(g => `<figure><img src="${esc(g.src)}" alt="" loading="lazy">${imgTag(g)}<figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
     <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
     <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
     <h1>${esc(s.title)}</h1>
     <button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>
     ${s.body.map(p => `<p>${esc(p)}</p>`).join('')}
     <div class="endmark" id="endmark">— End —</div>
-    ${sourcesHTML(s, 'Pictures are AI illustrations, not historical photographs.')}</div>`;
+    ${sourcesHTML(s, s.gallery.every(g => g.credit) ? 'Photos link to their sources.' : s.gallery.some(g => g.credit) ? 'Some pictures are real photos (linked to their source); the rest are AI illustrations.' : 'Pictures are AI illustrations, not historical photographs.')}</div>`;
   sc.scrollTop = 0;
   openSheet('#reader');
   const gal = sc.querySelector('.gallery'), dots = sc.querySelectorAll('.dots i');

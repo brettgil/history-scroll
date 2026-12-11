@@ -57,7 +57,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'stories', '*.json'))):
             im = cv2.imread(src); h, w = im.shape[:2]
             if w > 900: im = cv2.resize(im, (900, int(h * 900 / w)), interpolation=cv2.INTER_AREA)
             cv2.imwrite(os.path.join(APP, dst), im, [cv2.IMWRITE_JPEG_QUALITY, 80])
-            gal.append({'src': dst, 'caption': g['caption']})
+            gal.append({'src': dst, 'caption': g['caption'], **({'credit': g['credit']} if g.get('credit') else {})})
         if not gal: print('missing images', sid); continue
         item['gallery'] = gal
         item['body'] = s['body']
