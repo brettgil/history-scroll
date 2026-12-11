@@ -1,4 +1,4 @@
-# Lore — project brief (for new Claude chats)
+# Trueline — project brief (for new Claude chats)
 
 **What it is:** Brett's personal "learn instead of doomscroll" app, modeled on Deepstash/Paladin. A vertical,
 Reels-style feed of TRUE stories: narrated reels, articles with image galleries, and one-screen lesson cards.

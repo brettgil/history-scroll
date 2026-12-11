@@ -40,6 +40,7 @@ out = []
 for f in sorted(glob.glob(os.path.join(ROOT, 'stories', '*.json'))):
     s = json.load(open(f)); sid = s['id']
     item = {k: s[k] for k in ('id', 'type', 'category', 'title', 'hook', 'year', 'tags', 'sources')}
+    item['added'] = s.get('added') or __import__('datetime').date.today().isoformat()   # YYYY-MM-DD; drives the New badge and Duet's report
     if s.get('lesson'): item['lesson'] = s['lesson']
     item['meta'] = meta_for(s)
     if os.path.exists(os.path.join(APP, 'media', sid + '.m4a')): item['audio'] = f'media/{sid}.m4a'

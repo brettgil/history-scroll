@@ -28,6 +28,7 @@ Common fields:
   "title": "The Year Chicago Jacked Itself Up",   // short, punchy, max ~45 chars
   "hook": "One-line teaser shown on the card (max ~90 chars)",
   "year": "1858–1860s",                     // display string
+  "added": "2026-12-12",                    // YYYY-MM-DD the story joined the app (set once, never changed); drives the New tag and Duet's report
   "tags": ["engineering","sewers"],          // 3-6 lowercase search tags
   "style": "Visual style for ALL images in this story, one sentence. e.g. 'Cinematic photoreal 1860s scene, warm sepia tones, film grain, dramatic gaslight' ",
   "sources": [ {"title": "...", "url": "https://..."} ],   // 3-6 real URLs you opened

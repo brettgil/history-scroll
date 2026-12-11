@@ -39,7 +39,7 @@ PEND = pathlib.Path(f'{ROOT}/batches_pending.json')
 batches = json.loads(PEND.read_text()) if PEND.exists() else []
 for c in (range(0, len(jobs), 20) if not batches else []):
     chunk = jobs[c:c + 20]
-    body = {'batch': {'display_name': f'lore-{int(time.time())}-{c}', 'input_config': {'requests': {'requests': [
+    body = {'batch': {'display_name': f'trueline-{int(time.time())}-{c}', 'input_config': {'requests': {'requests': [
         {'request': {'contents': [{'parts': [{'text': p}]}], 'generationConfig': {'responseModalities': ['IMAGE'], 'imageConfig': {'aspectRatio': '9:16'}}},
          'metadata': {'key': k}} for k, p, _ in chunk]}}}}
     r = req('POST', f'{API}/models/{model}:batchGenerateContent', body)

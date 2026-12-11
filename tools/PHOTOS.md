@@ -9,7 +9,7 @@ Allowed sources and licenses ONLY:
 - Library of Congress (www.loc.gov ?fo=json APIs, tile.loc.gov files): only items marked "No known restrictions" / public domain.
 - Wikimedia Commons (commons.wikimedia.org API, upload.wikimedia.org files): Public domain, CC0, CC BY, or CC BY-SA only.
   NEVER NC, ND, "fair use", or unclear licenses. Record author + license for attribution.
-  Use a User-Agent header like "LoreApp/1.0 (personal project; brettgil@users.noreply.github.com)" and pause ~1 s between
+  Use a User-Agent header like "TruelineApp/1.0 (personal project; brettgil@users.noreply.github.com)" and pause ~1 s between
   Wikimedia requests (it rate-limits with HTTP 429).
 Rules:
 - Do NOT use photos whose main subject is an identifiable real person (portraits, crew photos, officials, named

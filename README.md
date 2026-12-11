@@ -1,4 +1,4 @@
-# Lore
+# Trueline
 
 A personal "learn instead of doomscroll" feed: true stories from history, space, Chicago and LEGO,
 as narrated reels and illustrated articles. Installable web app (Add to Home Screen on iPhone/Android).
