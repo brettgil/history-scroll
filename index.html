@@ -64,7 +64,7 @@
     <div class="article info-pad">
       <h1>Settings</h1>
       <h3 class="set-h">Read-aloud voice</h3>
-      <p class="set-note">Used by the Listen button on articles and lesson cards. It uses your phone's built-in voices, which are free and work offline.</p>
+      <p class="set-note">Default voice: Daniel (British English) when your phone has it. Used by the Listen button on articles and lesson cards. It uses your phone's built-in voices, which are free and work offline.</p>
       <label class="set-row">Voice
         <select id="voiceSel"></select>
       </label>
@@ -86,6 +86,7 @@
           <li>Tap the gear next to <b>Speech Services by Google</b> → <b>Install voice data</b> → <b>English</b>, and download a voice.</li>
           <li>Reopen Lore and choose it above.</li>
         </ol>
+        <a id="androidTts" class="pill" hidden href="intent:#Intent;action=com.android.settings.TTS_SETTINGS;end">Open Android voice settings</a>
         <p class="set-note">Siri's own voices are not available to web apps; the Enhanced and Premium voices are the best free option.</p>
       </div>
     </div>

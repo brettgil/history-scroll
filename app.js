@@ -316,7 +316,7 @@ function pickVoice() {
   const list = englishVoices(), want = voicePref();
   if (want) { const v = list.find(x => x.voiceURI === want); if (v) return v; }
   // default: best available — prefer Premium/Enhanced/natural voices, then US English, then the system default
-  const score = v => (/premium/i.test(v.name) ? 40 : 0) + (/enhanced|natural|neural/i.test(v.name) ? 30 : 0)
+  const score = v => (/^daniel\b/i.test(v.name) && /en[-_]GB/i.test(v.lang) ? 100 : 0) + (/premium/i.test(v.name) ? 40 : 0) + (/enhanced|natural|neural/i.test(v.name) ? 30 : 0)
     + (/en[-_]US/i.test(v.lang) ? 10 : 0) + (v.localService ? 5 : 0) + (v.default ? 3 : 0)
     - (/novelty|bells|bubbles|whisper|zarvox|trinoids|bad news|good news|organ|jester|cellos|wobble|albert|boing|superstar|bahh/i.test(v.name) ? 100 : 0);
   return list.sort((a, b) => score(b) - score(a))[0] || null;
@@ -362,6 +362,7 @@ document.addEventListener('click', e => {
     : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
   speak(id, parts);
 }, true);
+if (/android/i.test(navigator.userAgent)) $('#androidTts').hidden = false;
 $('#menuBtn').addEventListener('click', () => { fillVoices(); openSheet('#settings'); });
 $('#voiceSel').addEventListener('change', e => store.set('lore.voice', e.target.value));
 $('#rateSel').value = store.get('lore.rate', 1);
