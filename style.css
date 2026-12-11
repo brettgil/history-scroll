@@ -163,3 +163,13 @@ body.no-details .tag, body.no-details [data-details]{display:none!important}
 #top .pill{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(12,14,19,.78)}
 #top .pill.on,#top .pill[aria-pressed=true]{background:var(--ink)}
 #top{background:linear-gradient(to bottom,rgba(8,9,12,.92),rgba(8,9,12,.6) 65%,transparent)}
+.saved-head{place-items:start center!important}
+.saved-inner{width:100%;max-width:520px;height:100%;overflow-y:auto;padding:calc(var(--safe-t) + 130px) 18px calc(30px + var(--safe-b))!important}
+.saved-list{list-style:none;margin:0;padding:0;text-align:left}
+.saved-list li{border-top:1px solid var(--line)}
+.saved-list button{display:flex;gap:12px;align-items:center;width:100%;padding:12px 4px;text-align:left}
+.saved-list .si{flex:none;width:38px;height:38px;border-radius:50%;background:rgba(232,178,90,.15);color:var(--gold);display:grid;place-items:center}
+.saved-list .si svg{width:18px;height:18px}
+.saved-list .st{display:flex;flex-direction:column;gap:2px}
+.saved-list b{font-family:Georgia,serif;font-size:17px;font-weight:700;color:var(--ink)}
+.saved-list small{font-size:12.5px;color:var(--dim)}

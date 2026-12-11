@@ -491,15 +491,36 @@ document.addEventListener('click', e => {
 }, true);
 function savedHeader(empty) {
   const n = Object.keys(saved).length, m = Object.keys(lessons).length;
+  const list = Object.entries(saved).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);
+  const kind = { video: 'Reel', text: 'Article', idea: 'Lesson card' };
+  const ico = { video: icons.play,
+    text: '<svg viewBox="0 0 24 24"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13.5"/></svg>',
+    idea: '<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg>' };
   return `<div class="card saved-head"><div class="saved-inner">
     <div class="brand big" style="font-size:34px">Saved</div>
     <p>${n} ${n === 1 ? 'story' : 'stories'} · ${m} ${m === 1 ? 'lesson' : 'lessons'}</p>
-    ${empty ? '<p class="set-note">Tap the ribbon on any story to save it here, or “＋ Save lesson” under a lesson.</p>' : '<p class="set-note">Swipe up for your saved stories, newest first.</p>'}
-    <div class="row-btns" style="justify-content:center;flex-wrap:wrap">
+    <div class="row-btns" style="justify-content:center;flex-wrap:wrap;margin-bottom:14px">
       <button class="pill" data-saved-act="lessons">My lessons (${m})</button>
       <button class="pill" data-saved-act="export">Copy list</button>
-    </div></div></div>`;
+    </div>
+    ${empty || !list.length ? '<p class="set-note">Tap the ribbon on any story to save it here, or “＋ Save lesson” under a lesson.</p>' :
+      `<ul class="saved-list">${list.map(x => `<li><button data-open="${esc(x.id)}">
+        <span class="si">${ico[x.type]}</span>
+        <span class="st"><b>${esc(x.type === 'idea' ? x.idea : x.title)}</b><small>${kind[x.type]} · ${esc(x.category)} · ${esc(x.year)}${read.has(x.id) ? ' · ✓ Read' : ''}</small></span>
+      </button></li>`).join('')}</ul>`}
+  </div></div>`;
 }
+// tap a saved item: jump to its card and play it (reel), open it (article), or show it (lesson card)
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-open]'); if (!b) return;
+  e.stopPropagation();
+  const id = b.dataset.open, s = all.find(x => x.id === id);
+  const card = feed.querySelector(`.card[data-id="${id}"]`); if (!card) return;
+  card.scrollIntoView({ behavior: 'instant', block: 'start' });
+  activate(card);
+  if (s.type === 'video') { video.muted = muted; if (video.ended) video.currentTime = 0; video.play().catch(() => showState(card, true)); }
+  else if (s.type === 'text') openReader(s);
+}, true);
 function openLessons() {
   const list = Object.entries(lessons).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);
   $('#lessonsScroll').innerHTML = `<div class="article info-pad"><h1>My lessons</h1>` +
