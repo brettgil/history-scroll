@@ -67,11 +67,25 @@
   "gallery": [
     {
       "image": "A gleaming gold-plated phonograph record in a brushed aluminum cover floating in deep space, soft golden rim light, a faint spiral of engraved grooves, bright stars behind it, no text or symbols visible.",
-      "caption": "Each Voyager carries a gold-plated copper disc in an aluminum jacket."
+      "caption": "A technician handles a Voyager Golden Record beside its aluminum cover in 1977.",
+      "photo": "/home/claude/hs/photos/space-voyager-record-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA21741"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
     },
     {
       "image": "A small 1970s deep-space probe with a large white dish antenna and a long boom, flying in the black with a golden disc mounted on its side, sunlight glittering on foil panels, Jupiter's bands glowing far behind.",
-      "caption": "The two Voyager probes launched in August and September 1977."
+      "caption": "JPL rendering of a Voyager probe, twin craft launched in August and September 1977 (illustration).",
+      "photo": "/home/claude/hs/photos/space-voyager-record-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA14111"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
     },
     {
       "image": "A circle of anonymous scientists in 1970s clothes seen from behind, gathered around a table covered with reel-to-reel tape recorders, photographs and records under warm lamplight, a window showing a starry night, painterly realism.",

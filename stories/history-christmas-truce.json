@@ -58,11 +58,25 @@
     },
     {
       "image": "A wide snowy no man's land at dawn with tiny anonymous British and German soldiers meeting in the distance among barbed wire and shell craters, pale pink-grey sky.",
-      "caption": "On Christmas morning, men met between the lines to talk and trade."
+      "caption": "British and German soldiers meeting in no man's land during the 1914 truce",
+      "photo": "/home/claude/hs/photos/history-christmas-truce-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg"
+      },
+      "license": "Public domain",
+      "author": "Harold Burge Robson (Imperial War Museum Q 50719)"
     },
     {
       "image": "A group of anonymous soldiers in period greatcoats digging graves together in a frosted field, seen from behind and at a distance, grey overcast light.",
-      "caption": "A brigade war diary records joint burials, with Germans helping to dig."
+      "caption": "Soldiers burying the dead of the December 18 attack in the open ground between the lines",
+      "photo": "/home/claude/hs/photos/history-christmas-truce-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Christmas_Truce_on_the_Western_Front,_1914_Q50720.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown (Imperial War Museum Q 50720)"
     },
     {
       "image": "A worn leather football lying in frozen mud beside a trench, a few anonymous soldiers watching from afar, muted winter light, no signage.",

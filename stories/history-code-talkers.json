@@ -60,7 +60,14 @@
     },
     {
       "image": "A desert mesa landscape of the Navajo homeland at sunrise, red rock buttes, a lone hogan in the distance, warm golden light, painterly sky.",
-      "caption": "The code was built on the Navajo language."
+      "caption": "A sandstone monolith in Canyon de Chelly, in the Navajo homeland of Arizona (1904).",
+      "photo": "/home/claude/hs/photos/history-code-talkers-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2025162606/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Unknown photographer"
     },
     {
       "image": "WWII landing craft approaching a steep volcanic island under a smoke-filled sky, small anonymous silhouettes of Marines on the shore, grey sea, dramatic clouds.",

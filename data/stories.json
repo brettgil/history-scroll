@@ -298,7 +298,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 Chicago",
     "Image style": "Luminous painterly 1890s scene, golden-hour light on gleaming white neoclassical architecture, soft impressionistic brushwork, vertical 9:16.",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 3 replaced with real photos (credited)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_Court_Of_Honor_\u2014_Official_Views_Of_The_World's_Columbian_Exposition_\u2014_15.jpg); Library of Congress (https://www.loc.gov/pictures/item/90713957/); Library of Congress (https://www.loc.gov/pictures/item/2006680018/)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -306,15 +307,27 @@
    "gallery": [
     {
      "src": "media/chicago-white-city-0.jpg",
-     "caption": "The Court of Honor: classical white buildings around a lagoon at Jackson Park."
+     "caption": "The Court of Honor in 1893: white palaces around the Grand Basin, with the domed Administration Building.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Court_Of_Honor_\u2014_Official_Views_Of_The_World's_Columbian_Exposition_\u2014_15.jpg"
+     }
     },
     {
      "src": "media/chicago-white-city-1.jpg",
-     "caption": "At night, electric lighting made the White City glow."
+     "caption": "Period illustration: the Grand Court lit by electric lights at night, with MacMonnies's fountain.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/90713957/"
+     }
     },
     {
      "src": "media/chicago-white-city-2.jpg",
-     "caption": "Ferris's wheel: about 264 ft tall, 36 cars, up to 2,160 riders."
+     "caption": "Cars of the Ferris wheel towering over fairgoers at the 1893 exposition.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2006680018/"
+     }
     },
     {
      "src": "media/chicago-white-city-3.jpg",
@@ -384,7 +397,8 @@
     "Version": "v2 \u00b7 Dec 11, 2026",
     "Type": "Article + gallery \u00b7 Geography",
     "Image style": "1860s engraving-inspired painterly realism, icy mountains, fine crosshatch linework with muted blue-gray and sepia washes, soft winter light",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:View_of_Sitka_from_the_Governor's_Garden,_1868.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Alaska_Purchase_(hi-res).jpg)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -392,11 +406,19 @@
    "gallery": [
     {
      "src": "media/geo-alaska-purchase-0.jpg",
-     "caption": "Russian America in the 1860s: a remote colony with a small, fur-trade economy."
+     "caption": "Sitka, the Russian colonial capital, with its church and harbor, photographed in 1868.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Sitka_from_the_Governor's_Garden,_1868.jpg"
+     }
     },
     {
      "src": "media/geo-alaska-purchase-1.jpg",
-     "caption": "Seward and Russia's minister reached agreement on March 30, 1867."
+     "caption": "The $7.2 million Treasury warrant paying Russia's envoy, dated August 1, 1868.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Alaska_Purchase_(hi-res).jpg"
+     }
     },
     {
      "src": "media/geo-alaska-purchase-2.jpg",
@@ -536,7 +558,8 @@
     "Version": "v2 \u00b7 Dec 11, 2026",
     "Type": "Article + gallery \u00b7 Geography",
     "Image style": "Modern and archival-photo realism, neon-lit Tokyo at night contrasted with grainy black-and-white ruins, high contrast, respectful and quiet",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Aardbeving_Japan_1923_Totale_verwoesting_na_vernietigende_aardbeving_in_Tokyo,_SFA022814191.jpg); Olivier Van Aken \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Tokyo_Shinjuku_Skyline_View_(149709057).jpeg)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -544,7 +567,11 @@
    "gallery": [
     {
      "src": "media/geo-tokyo-rebuilt-0.jpg",
-     "caption": "Fires after the September 1, 1923 earthquake burned about 44% of Tokyo City."
+     "caption": "Tokyo's burned-out districts after the September 1923 earthquake and fires.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Aardbeving_Japan_1923_Totale_verwoesting_na_vernietigende_aardbeving_in_Tokyo,_SFA022814191.jpg"
+     }
     },
     {
      "src": "media/geo-tokyo-rebuilt-1.jpg",
@@ -556,7 +583,11 @@
     },
     {
      "src": "media/geo-tokyo-rebuilt-3.jpg",
-     "caption": "Today the Tokyo area is home to roughly 33 million people (UN, 2025)."
+     "caption": "Tokyo today: towers of Shinjuku glowing at night, with Tokyo Tower in the distance.",
+     "credit": {
+      "label": "Olivier Van Aken \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Shinjuku_Skyline_View_(149709057).jpeg"
+     }
     }
    ],
    "body": [
@@ -672,7 +703,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Muted winter WWI painterly realism, cold greys and faded browns, frost, soft lantern glow, oil-painting texture.",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_Christmas_Truce_on_the_Western_Front,_1914_Q50720.jpg)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -684,11 +716,19 @@
     },
     {
      "src": "media/history-christmas-truce-1.jpg",
-     "caption": "On Christmas morning, men met between the lines to talk and trade."
+     "caption": "British and German soldiers meeting in no man's land during the 1914 truce",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg"
+     }
     },
     {
      "src": "media/history-christmas-truce-2.jpg",
-     "caption": "A brigade war diary records joint burials, with Germans helping to dig."
+     "caption": "Soldiers burying the dead of the December 18 attack in the open ground between the lines",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Christmas_Truce_on_the_Western_Front,_1914_Q50720.jpg"
+     }
     },
     {
      "src": "media/history-christmas-truce-3.jpg",
@@ -745,7 +785,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Respectful WWII Pacific-theater painterly realism, muted jungle greens and sand tones, soft dramatic light, anonymous figures with faces turned away or in shadow",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 1 replaced with real photos (credited)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/2025162606/)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -761,7 +802,11 @@
     },
     {
      "src": "media/history-code-talkers-2.jpg",
-     "caption": "The code was built on the Navajo language."
+     "caption": "A sandstone monolith in Canyon de Chelly, in the Navajo homeland of Arizona (1904).",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2025162606/"
+     }
     },
     {
      "src": "media/history-code-talkers-3.jpg",
@@ -1013,7 +1058,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Early-1900s hand-tinted photograph look, soft film grain, lush tropical greens and warm earth tones, documentary composition",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/99403558/); Library of Congress (https://www.loc.gov/pictures/item/2016814120/)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -1021,7 +1067,11 @@
    "gallery": [
     {
      "src": "media/history-panama-canal-0.jpg",
-     "caption": "The Culebra Cut carved through the continental divide."
+     "caption": "Culebra Cut in 1912, its terraced walls and railway tracks cut through the continental divide.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/99403558/"
+     }
     },
     {
      "src": "media/history-panama-canal-1.jpg",
@@ -1029,7 +1079,11 @@
     },
     {
      "src": "media/history-panama-canal-2.jpg",
-     "caption": "Gatun Locks: chambers 110 ft wide and 1,000 ft long."
+     "caption": "Workers on scaffolding build steel lock gates at Gatun Locks, c. 1910-1914.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2016814120/"
+     }
     },
     {
      "src": "media/history-panama-canal-3.jpg",
@@ -1098,7 +1152,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Roman fresco-inspired painterly realism, warm ochre, terracotta red and deep blue pigments, soft plaster texture.",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 1 replaced with real photos (credited)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Forum_(City_Business_Center)_%26_Mt._Vesuvius_(48440709246).jpg)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -1106,7 +1161,11 @@
    "gallery": [
     {
      "src": "media/history-pompeii-0.jpg",
-     "caption": "Pompeii was a busy town of perhaps 10,000 to 20,000 people."
+     "caption": "Pompeii's Forum today, with Vesuvius rising behind the ruins",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Forum_(City_Business_Center)_%26_Mt._Vesuvius_(48440709246).jpg"
+     }
     },
     {
      "src": "media/history-pompeii-1.jpg",
@@ -1174,7 +1233,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Warm museum-lit realism with soft spotlighting, ancient Egyptian painterly backdrops in ochre, turquoise and gold",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 1 replaced with real photos (credited)",
+    "Photo sources": "Hans Hillewaert \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -1186,7 +1246,11 @@
     },
     {
      "src": "media/history-rosetta-stone-1.jpg",
-     "caption": "One decree, three scripts: hieroglyphic, demotic and Greek"
+     "caption": "The Rosetta Stone in the British Museum, with its three bands of script",
+     "credit": {
+      "label": "Hans Hillewaert \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
+     }
     },
     {
      "src": "media/history-rosetta-stone-2.jpg",
@@ -2109,7 +2173,8 @@
     "Version": "v2 \u00b7 Dec 11, 2026",
     "Type": "Article + gallery \u00b7 Prehistoric",
     "Image style": "Warm documentary photo realism, golden Ethiopian desert light, rugged Afar landscape, detailed fossil close-ups, natural color.",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "Sailko \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Replica_dei_resti_di_australopithecus_afarensis_detto_lucy_o_dinknesh,_da_hadar_(afar),_3,2_milioni_di_anni_fa_02.jpg); Andrew from Cleveland \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -2125,11 +2190,19 @@
     },
     {
      "src": "media/prehistoric-lucy-2.jpg",
-     "caption": "Her pelvis and leg bones show she walked upright."
+     "caption": "Replica of Lucy's bones, including pelvis and leg bones, National Museum of Ethiopia",
+     "credit": {
+      "label": "Sailko \u00b7 CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Replica_dei_resti_di_australopithecus_afarensis_detto_lucy_o_dinknesh,_da_hadar_(afar),_3,2_milioni_di_anni_fa_02.jpg"
+     }
     },
     {
      "src": "media/prehistoric-lucy-3.jpg",
-     "caption": "An artist's view of Lucy's species, about 3.2 million years ago."
+     "caption": "A reconstructed Lucy skeleton; brown parts mark real fossil bone, white parts are filled in",
+     "credit": {
+      "label": "Andrew from Cleveland \u00b7 CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg"
+     }
     }
    ],
    "body": [
@@ -2183,7 +2256,8 @@
     "Version": "v2 \u00b7 Dec 11, 2026",
     "Type": "Article + gallery \u00b7 Prehistoric",
     "Image style": "Regency-era painterly realism, oil-painting texture, stormy gray-green Dorset cliffs and sea, muted period palette, no close-up faces.",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 4 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "James St. John \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Ichthyosaurus_communis_(fossil_ichthyosaur)_(Lower_Jurassic;_Lyme_Regis,_England)_1_(34978157203).jpg); the paleobear \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Plesiosaurus_dolichodeirus_NHM.jpg)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -2195,11 +2269,19 @@
     },
     {
      "src": "media/prehistoric-mary-anning-1.jpg",
-     "caption": "Joseph found the skull in 1811 (Mary was 12); Mary found the rest in 1812."
+     "caption": "Ichthyosaur skull from Lyme Regis, the kind of fossil the Annings dug from the cliffs",
+     "credit": {
+      "label": "James St. John \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_communis_(fossil_ichthyosaur)_(Lower_Jurassic;_Lyme_Regis,_England)_1_(34978157203).jpg"
+     }
     },
     {
      "src": "media/prehistoric-mary-anning-2.jpg",
-     "caption": "In December 1823 Mary found the first complete plesiosaur skeleton."
+     "caption": "A Plesiosaurus dolichodeirus skeleton from Lyme Regis, Natural History Museum, London",
+     "credit": {
+      "label": "the paleobear \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_dolichodeirus_NHM.jpg"
+     }
     },
     {
      "src": "media/prehistoric-mary-anning-3.jpg",
@@ -2325,7 +2407,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 Recent",
     "Image style": "Modern crisp realistic space and news photography, clean natural lighting, high detail, cool blacks and deep blues with warm sunlit highlights",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 3 replaced with real photos (credited)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/KSC%20-%20SLS_03302026_Artemis%20II%20Launch%20wide_5); NASA (https://images.nasa.gov/details/art002e021278); NASA (https://images.nasa.gov/details/KSC-20260411-KED01-0061)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -2333,7 +2416,11 @@
    "gallery": [
     {
      "src": "media/recent-artemis-2-0.jpg",
-     "caption": "Launch from Pad 39B, April 1, 2026."
+     "caption": "Artemis II's SLS rocket climbs from Launch Complex 39B on April 1, 2026.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC%20-%20SLS_03302026_Artemis%20II%20Launch%20wide_5"
+     }
     },
     {
      "src": "media/recent-artemis-2-1.jpg",
@@ -2341,11 +2428,19 @@
     },
     {
      "src": "media/recent-artemis-2-2.jpg",
-     "caption": "Orion passed behind the Moon on April 6, 2026."
+     "caption": "Earth sets behind the cratered lunar horizon, seen from Orion during the April 6 flyby.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/art002e021278"
+     }
     },
     {
      "src": "media/recent-artemis-2-3.jpg",
-     "caption": "Orion splashed down off San Diego on April 10, 2026."
+     "caption": "Orion descends under its parachutes toward the Pacific on April 10, 2026.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-20260411-KED01-0061"
+     }
     },
     {
      "src": "media/recent-artemis-2-4.jpg",
@@ -2406,7 +2501,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 Recent",
     "Image style": "Modern photojournalism, natural documentary light, warm limestone tones and glowing stained-glass colors, sharp detail",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "Guillaume Levrier \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Fl%C3%A8che_en_feu_-_Spire_on_Fire.jpeg); Ibex73 \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Chancel_of_Notre-Dame_de_Paris,_2024_(3).jpg)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -2414,7 +2510,11 @@
    "gallery": [
     {
      "src": "media/recent-notre-dame-0.jpg",
-     "caption": "The fire began at about 6:50 p.m. on April 15, 2019."
+     "caption": "The burning spire, seen from the Pont Saint-Louis during the fire of April 15, 2019.",
+     "credit": {
+      "label": "Guillaume Levrier \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fl%C3%A8che_en_feu_-_Spire_on_Fire.jpeg"
+     }
     },
     {
      "src": "media/recent-notre-dame-1.jpg",
@@ -2426,7 +2526,11 @@
     },
     {
      "src": "media/recent-notre-dame-3.jpg",
-     "caption": "The cleaned interior reopened in December 2024."
+     "caption": "The restored choir and altar after the cathedral reopened in December 2024.",
+     "credit": {
+      "label": "Ibex73 \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chancel_of_Notre-Dame_de_Paris,_2024_(3).jpg"
+     }
     },
     {
      "src": "media/recent-notre-dame-4.jpg",
@@ -2662,7 +2766,8 @@
     "Version": "v1 \u00b7 Dec 10, 2026",
     "Type": "Article + gallery \u00b7 Space",
     "Image style": "Glowing gold and deep-space painterly realism, luminous highlights against velvety black, rich amber and midnight-blue palette.",
-    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images",
+    "Images": "Nano Banana 2 (gemini-3.1-flash-image), 5 AI images; 2 replaced with real photos (credited)",
+    "Photo sources": "NASA (https://photojournal.jpl.nasa.gov/catalog/PIA21741); NASA (https://photojournal.jpl.nasa.gov/catalog/PIA14111)",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable",
     "Research": "Written by Claude research agents; independently fact-checked"
    },
@@ -2670,11 +2775,19 @@
    "gallery": [
     {
      "src": "media/space-voyager-record-0.jpg",
-     "caption": "Each Voyager carries a gold-plated copper disc in an aluminum jacket."
+     "caption": "A technician handles a Voyager Golden Record beside its aluminum cover in 1977.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA21741"
+     }
     },
     {
      "src": "media/space-voyager-record-1.jpg",
-     "caption": "The two Voyager probes launched in August and September 1977."
+     "caption": "JPL rendering of a Voyager probe, twin craft launched in August and September 1977 (illustration).",
+     "credit": {
+      "label": "NASA",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA14111"
+     }
     },
     {
      "src": "media/space-voyager-record-2.jpg",

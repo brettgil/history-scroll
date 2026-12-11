@@ -58,7 +58,14 @@
   "gallery": [
     {
       "image": "Night view of a great Gothic cathedral on a river island with flames and thick smoke rising from its roof, firefighters' lights and anonymous crowds along the riverbank in silhouette, orange glow reflected in the water.",
-      "caption": "The fire began at about 6:50 p.m. on April 15, 2019."
+      "caption": "The burning spire, seen from the Pont Saint-Louis during the fire of April 15, 2019.",
+      "photo": "/home/claude/hs/photos/recent-notre-dame-1.jpg",
+      "credit": {
+        "label": "Guillaume Levrier · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Fl%C3%A8che_en_feu_-_Spire_on_Fire.jpeg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Guillaume Levrier"
     },
     {
       "image": "Interior of a vast Gothic cathedral nave after a fire, daylight falling through a hole in the vault onto a pile of charred debris on the stone floor, dust in the air, anonymous workers in hard hats at a distance.",
@@ -70,7 +77,14 @@
     },
     {
       "image": "The restored Gothic nave glowing in warm light, clean pale limestone, ochre painted vaults, colorful stained-glass light patches on the floor, anonymous visitors in small groups walking up the aisle.",
-      "caption": "The cleaned interior reopened in December 2024."
+      "caption": "The restored choir and altar after the cathedral reopened in December 2024.",
+      "photo": "/home/claude/hs/photos/recent-notre-dame-2.jpg",
+      "credit": {
+        "label": "Ibex73 · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Chancel_of_Notre-Dame_de_Paris,_2024_(3).jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Ibex73"
     },
     {
       "image": "Evening exterior of a restored Gothic cathedral with twin towers and a slender spire, warm golden light on clean stone, a crowd of anonymous visitors on the plaza in front, a clear dusk sky.",

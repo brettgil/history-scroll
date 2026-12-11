@@ -19,6 +19,10 @@ def meta_for(s):
          'Image style': s.get('style', ''),
          'Images': f"Nano Banana 2 (gemini-3.1-flash-image), " + (
              f"{len(s['scenes'])} AI stills" if s['type'] == 'video' else f"{len(s['gallery'])} AI images" if s['type'] == 'text' else '1 AI image')}
+    nreal = sum(1 for g in s.get('gallery', []) if g.get('photo'))
+    if nreal:
+        m['Images'] += f"; {nreal} replaced with real photos (credited)"
+        m['Photo sources'] = '; '.join(f"{g['credit']['label']} ({g['credit']['url']})" for g in s['gallery'] if g.get('photo'))
     if s['type'] == 'video':
         m['Narration'] = 'Gemini TTS, voice Charon (' + ('gemini-3.8-flash-tts' if r1 and sid not in TTS25 else 'gemini-2.5-flash-preview-tts') + ')'
         m['Video'] = 'Ken Burns pan/zoom, film grain, Roboto Condensed captions, 720×1280'
@@ -51,7 +55,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'stories', '*.json'))):
     else:
         gal = []
         for i, g in enumerate(s['gallery']):
-            src = os.path.join(ROOT, 'media', sid, f'img{i}.png')
+            src = g.get('photo') or os.path.join(ROOT, 'media', sid, f'img{i}.png')
             if not os.path.exists(src): continue
             dst = f'media/{sid}-{i}.jpg'
             im = cv2.imread(src); h, w = im.shape[:2]

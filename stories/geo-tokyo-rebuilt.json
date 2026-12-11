@@ -71,7 +71,14 @@
   "gallery": [
     {
       "image": "Vertical 9:16 grainy black-and-white archival-style view from a hillside over a vast burned and smoking 1923 Tokyo, rows of ruined wooden neighborhoods, a few surviving brick shells, tall smoke columns, anonymous survivors far in the distance, somber and respectful, no gore.",
-      "caption": "Fires after the September 1, 1923 earthquake burned about 44% of Tokyo City."
+      "caption": "Tokyo's burned-out districts after the September 1923 earthquake and fires.",
+      "photo": "/home/claude/hs/photos/geo-tokyo-rebuilt-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Aardbeving_Japan_1923_Totale_verwoesting_na_vernietigende_aardbeving_in_Tokyo,_SFA022814191.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown author (Spaarnestad Photo collection)"
     },
     {
       "image": "Vertical 9:16 archival-photo realism of a 1920s steel arch bridge under construction over the Sumida River, anonymous workers in period work clothes on scaffolding, steam and cranes, new wide avenue taking shape, hazy morning light, sepia tint.",
@@ -83,7 +90,14 @@
     },
     {
       "image": "Vertical 9:16 modern Tokyo at night, dense neon-lit skyscrapers and a crowded pedestrian crossing seen from above with glowing signs reduced to abstract light, a bullet train gliding past, wet pavement reflections, vivid magenta and cyan, no readable text or logos.",
-      "caption": "Today the Tokyo area is home to roughly 33 million people (UN, 2025)."
+      "caption": "Tokyo today: towers of Shinjuku glowing at night, with Tokyo Tower in the distance.",
+      "photo": "/home/claude/hs/photos/geo-tokyo-rebuilt-2.jpg",
+      "credit": {
+        "label": "Olivier Van Aken · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Shinjuku_Skyline_View_(149709057).jpeg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Olivier Van Aken"
     }
   ]
 }

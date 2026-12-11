@@ -65,7 +65,14 @@
   "gallery": [
     {
       "image": "A sunlit Roman street with a raised stone crossing and shop fronts, anonymous townspeople in tunics seen from behind, Mount Vesuvius rising in the hazy distance, warm afternoon light.",
-      "caption": "Pompeii was a busy town of perhaps 10,000 to 20,000 people."
+      "caption": "Pompeii's Forum today, with Vesuvius rising behind the ruins",
+      "photo": "/home/claude/hs/photos/history-pompeii-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Forum_(City_Business_Center)_%26_Mt._Vesuvius_(48440709246).jpg"
+      },
+      "license": "Public domain",
+      "author": "Gary Todd"
     },
     {
       "image": "A dark towering column of ash and pumice rising from a volcano over a calm bay at dusk, tiny Roman ships on the water, glowing orange underlit clouds.",

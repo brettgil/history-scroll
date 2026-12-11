@@ -63,15 +63,36 @@
   "gallery": [
     {
       "image": "Wide view across a calm lagoon toward a grand Court of Honor of matching white neoclassical palaces with columns and domes, reflected in the water, gondola-like boats, tiny anonymous strollers in 1890s long dresses and straw boaters on the terrace, golden-hour sun.",
-      "caption": "The Court of Honor: classical white buildings around a lagoon at Jackson Park."
+      "caption": "The Court of Honor in 1893: white palaces around the Grand Basin, with the domed Administration Building.",
+      "photo": "/home/claude/hs/photos/chicago-white-city-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Court_Of_Honor_—_Official_Views_Of_The_World's_Columbian_Exposition_—_15.jpg"
+      },
+      "license": "Public domain",
+      "author": "C. D. Arnold and H. D. Higinbotham (Official Views of the World's Columbian Exposition)"
     },
     {
       "image": "Dusk view of the white palaces glowing with hundreds of electric lights outlined along rooflines, reflected in dark water, a small electric launch gliding past, crowds as small silhouettes, deep blue sky fading to gold at the horizon.",
-      "caption": "At night, electric lighting made the White City glow."
+      "caption": "Period illustration: the Grand Court lit by electric lights at night, with MacMonnies's fountain.",
+      "photo": "/home/claude/hs/photos/chicago-white-city-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/90713957/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Charles Graham (drawing, 1893)"
     },
     {
       "image": "A towering 1890s steel Ferris wheel with many enclosed cars rising above a fairground midway, seen from below at golden hour, anonymous crowd in period dress at the base, soft clouds, painterly light.",
-      "caption": "Ferris's wheel: about 264 ft tall, 36 cars, up to 2,160 riders."
+      "caption": "Cars of the Ferris wheel towering over fairgoers at the 1893 exposition.",
+      "photo": "/home/claude/hs/photos/chicago-white-city-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2006680018/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Unknown photographer"
     },
     {
       "image": "A colorful ornate arched building with painterly warm tones standing beside the white classical halls, anonymous visitors in 1890s hats walking past in afternoon sun, no text or signs.",

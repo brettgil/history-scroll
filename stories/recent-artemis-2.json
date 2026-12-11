@@ -59,7 +59,14 @@
   "gallery": [
     {
       "image": "A towering NASA Space Launch System rocket with orange core stage and white boosters lifting off at dusk from a Florida launch pad, enormous glowing exhaust plume, long-exposure photo style, palm trees and water in the foreground.",
-      "caption": "Launch from Pad 39B, April 1, 2026."
+      "caption": "Artemis II's SLS rocket climbs from Launch Complex 39B on April 1, 2026.",
+      "photo": "/home/claude/hs/photos/recent-artemis-2-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC%20-%20SLS_03302026_Artemis%20II%20Launch%20wide_5"
+      },
+      "license": "Public domain",
+      "author": "NASA/Sam Lott"
     },
     {
       "image": "Interior view of a crew capsule with four astronauts in orange flight suits seen from behind, floating near a small round window showing the grey cratered Moon, soft cabin lighting.",
@@ -67,11 +74,25 @@
     },
     {
       "image": "The cratered grey far side of the Moon in sharp detail with a small spacecraft with solar panels in the foreground, black sky, the blue Earth as a tiny crescent in the distance.",
-      "caption": "Orion passed behind the Moon on April 6, 2026."
+      "caption": "Earth sets behind the cratered lunar horizon, seen from Orion during the April 6 flyby.",
+      "photo": "/home/claude/hs/photos/recent-artemis-2-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/art002e021278"
+      },
+      "license": "Public domain",
+      "author": "NASA"
     },
     {
       "image": "A conical space capsule descending under three large orange and white parachutes over the blue Pacific Ocean at sunset, clear sky, photographed from a recovery helicopter.",
-      "caption": "Orion splashed down off San Diego on April 10, 2026."
+      "caption": "Orion descends under its parachutes toward the Pacific on April 10, 2026.",
+      "photo": "/home/claude/hs/photos/recent-artemis-2-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-20260411-KED01-0061"
+      },
+      "license": "Public domain",
+      "author": "NASA/Kevin Davis"
     },
     {
       "image": "A grey Navy amphibious ship with a small inflatable boat and divers near a floating capsule on calm ocean waves, bright afternoon light, anonymous crew in orange suits at a distance.",

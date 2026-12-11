@@ -64,7 +64,14 @@
   "gallery": [
     {
       "image": "Wide view of a vast tropical excavation in 1900s Panama, terraced red-earth walls, steam shovels and railway tracks, hundreds of tiny anonymous workers, humid haze, jungle on the ridges, late-afternoon light.",
-      "caption": "The Culebra Cut carved through the continental divide."
+      "caption": "Culebra Cut in 1912, its terraced walls and railway tracks cut through the continental divide.",
+      "photo": "/home/claude/hs/photos/history-panama-canal-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/99403558/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Unknown photographer"
     },
     {
       "image": "A 1900s sanitation crew seen from behind, wearing wide-brimmed hats and carrying fumigation equipment and buckets, walking toward a row of wooden tropical houses beside a drainage ditch, morning mist, lush green vegetation.",
@@ -72,7 +79,14 @@
     },
     {
       "image": "Enormous concrete lock chambers under construction, wooden forms and steel scaffolding, cranes on cables, anonymous workers as small figures, tropical hills in the background, dramatic cloud-filled sky.",
-      "caption": "Gatun Locks: chambers 110 ft wide and 1,000 ft long."
+      "caption": "Workers on scaffolding build steel lock gates at Gatun Locks, c. 1910-1914.",
+      "photo": "/home/claude/hs/photos/history-panama-canal-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2016814120/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Detroit Publishing Co."
     },
     {
       "image": "A rusting abandoned French-era steam locomotive and excavator overgrown with jungle vines beside a half-flooded trench, silent, golden hour light, early 1900s feel.",

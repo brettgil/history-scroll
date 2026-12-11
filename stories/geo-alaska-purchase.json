@@ -63,11 +63,25 @@
   "gallery": [
     {
       "image": "Vertical 9:16 painterly engraving-style view of a Russian colonial harbor town in the 1860s, a wooden fortified hilltop with an onion-domed church, tall sailing ships at anchor, snow-capped mountains rising behind, cold blue-gray light, no flags with symbols and no text.",
-      "caption": "Russian America in the 1860s: a remote colony with a small, fur-trade economy."
+      "caption": "Sitka, the Russian colonial capital, with its church and harbor, photographed in 1868.",
+      "photo": "/home/claude/hs/photos/geo-alaska-purchase-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:View_of_Sitka_from_the_Governor's_Garden,_1868.jpg"
+      },
+      "license": "Public domain",
+      "author": "Eadweard J. Muybridge"
     },
     {
       "image": "Vertical 9:16 1860s diplomatic chamber in Washington, several men in dark frock coats seen from behind leaning over a large table with an unmarked map and an unmarked document, gaslight and tall windows, sepia crosshatch engraving look, no readable writing.",
-      "caption": "Seward and Russia's minister reached agreement on March 30, 1867."
+      "caption": "The $7.2 million Treasury warrant paying Russia's envoy, dated August 1, 1868.",
+      "photo": "/home/claude/hs/photos/geo-alaska-purchase-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Alaska_Purchase_(hi-res).jpg"
+      },
+      "license": "Public domain",
+      "author": "U.S. Treasury (document held by the National Archives)"
     },
     {
       "image": "Vertical 9:16 engraving-style scene of a long line of anonymous prospectors in heavy 1890s winter clothing climbing a steep snowy mountain pass with packs and sleds, jagged icy peaks, pale arctic sky, seen at a distance and from behind.",

@@ -30,7 +30,14 @@
     },
     {
       "image": "A dark granite slab on a museum plinth under soft warm spotlights, its surface carved with three horizontal bands of abstract, unreadable marks, deep shadow and gentle glow, no legible text",
-      "caption": "One decree, three scripts: hieroglyphic, demotic and Greek"
+      "caption": "The Rosetta Stone in the British Museum, with its three bands of script",
+      "photo": "/home/claude/hs/photos/history-rosetta-stone-1.jpg",
+      "credit": {
+        "label": "Hans Hillewaert · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Hans Hillewaert"
     },
     {
       "image": "Painterly ancient Egyptian wall scene in ochre, turquoise and gold showing priests in white linen in procession before a young pharaoh seen at a distance, columns and a river behind, no hieroglyph text",

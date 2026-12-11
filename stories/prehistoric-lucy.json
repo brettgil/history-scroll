@@ -64,11 +64,25 @@
     },
     {
       "image": "Close-up macro of an ancient fossil pelvis and thigh bone on dark cloth, museum lighting, rich brown mineralized texture, shallow depth of field.",
-      "caption": "Her pelvis and leg bones show she walked upright."
+      "caption": "Replica of Lucy's bones, including pelvis and leg bones, National Museum of Ethiopia",
+      "photo": "/home/claude/hs/photos/prehistoric-lucy-1.jpg",
+      "credit": {
+        "label": "Sailko · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Replica_dei_resti_di_australopithecus_afarensis_detto_lucy_o_dinknesh,_da_hadar_(afar),_3,2_milioni_di_anni_fa_02.jpg"
+      },
+      "license": "CC BY 3.0",
+      "author": "Sailko"
     },
     {
       "image": "Documentary-style scene of a small ape-like early hominin silhouetted walking upright across a sunlit savanna with trees behind, warm backlight, seen from behind at a distance, natural colors.",
-      "caption": "An artist's view of Lucy's species, about 3.2 million years ago."
+      "caption": "A reconstructed Lucy skeleton; brown parts mark real fossil bone, white parts are filled in",
+      "photo": "/home/claude/hs/photos/prehistoric-lucy-2.jpg",
+      "credit": {
+        "label": "Andrew from Cleveland · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg"
+      },
+      "license": "CC BY-SA 2.0",
+      "author": "Andrew from Cleveland, Ohio, USA"
     }
   ]
 }
