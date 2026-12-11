@@ -1,0 +1,46 @@
+{
+  "id": "idea-franklin-virtues",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "Franklin's 13-Week Virtue Chart",
+  "hook": "Franklin tracked one virtue a week with black spots in a notebook.",
+  "year": "1784",
+  "tags": [
+    "habits",
+    "franklin",
+    "self-improvement",
+    "tracking"
+  ],
+  "style": "Warm hand-inked 18th century manuscript look, ruled ledger grid, black ink spots, sepia paper.",
+  "sources": [
+    {
+      "title": "Fordham Sourcebook: Franklin on Virtue (Autobiography excerpt)",
+      "url": "https://sourcebooks.web.fordham.edu/mod/franklin-virtue.asp"
+    },
+    {
+      "title": "Standard Ebooks: Autobiography of Benjamin Franklin, chapter 9",
+      "url": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin/text/chapter-9"
+    },
+    {
+      "title": "Wikipedia: Benjamin Franklin",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    },
+    {
+      "title": "Wikipedia: The Autobiography of Benjamin Franklin",
+      "url": "https://en.wikipedia.org/wiki/The_Autobiography_of_Benjamin_Franklin"
+    }
+  ],
+  "claims": [
+    "Franklin described a 'bold and arduous Project of arriving at moral Perfection' in his Autobiography (https://sourcebooks.web.fordham.edu/mod/franklin-virtue.asp)",
+    "He listed thirteen virtues, including temperance, silence, order, resolution, frugality, industry, sincerity, justice, moderation, cleanliness, tranquillity, chastity and humility (https://en.wikipedia.org/wiki/The_Autobiography_of_Benjamin_Franklin)",
+    "He focused on one virtue per week; a full course took thirteen weeks, and he could run four courses a year (https://sourcebooks.web.fordham.edu/mod/franklin-virtue.asp)",
+    "In a small book, each virtue had a page ruled into seven day columns, and each evening he marked a black spot for each fault (https://sourcebooks.web.fordham.edu/mod/franklin-virtue.asp)",
+    "He found Order the hardest virtue, and said he never reached perfection but felt better and happier for trying (https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin/text/chapter-9)",
+    "The Autobiography was begun in 1771; the virtues section was written in 1784 at Passy (https://en.wikipedia.org/wiki/The_Autobiography_of_Benjamin_Franklin)"
+  ],
+  "idea": "Franklin's Virtue Chart",
+  "story": "In his autobiography, written in 1784, Benjamin Franklin described a 'bold and arduous Project' of moral perfection. He picked thirteen virtues and gave one a week of strict attention, so a full round took thirteen weeks and he could do four a year. In a little book, he marked a black spot for each lapse. He never reached perfection, but said the effort made him a better and happier man.",
+  "lesson": "Tracking one habit at a time is manageable, and effort counts even when the record is imperfect. Franklin said order was his hardest virtue.",
+  "try": "Choose one habit, make a simple weekly grid, and mark each evening whether you kept it.",
+  "image": "An open leather-bound notebook on a candlelit wooden desk, a ruled grid with small black ink dots, a quill and inkwell beside it, 18th century room softly glowing, no people, vertical composition, no text."
+}

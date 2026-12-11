@@ -1,0 +1,46 @@
+{
+  "id": "idea-inversion",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "Invert, Always Invert",
+  "hook": "Charlie Munger's favorite trick: solve problems by thinking backward.",
+  "year": "1986",
+  "tags": [
+    "thinking",
+    "munger",
+    "mental models",
+    "problem solving"
+  ],
+  "style": "Retro mid-century graphic illustration, flat shapes, limited palette of navy, cream and orange, subtle paper grain.",
+  "sources": [
+    {
+      "title": "Farnam Street: Inversion",
+      "url": "https://fs.blog/inversion"
+    },
+    {
+      "title": "Farnam Street: How to Guarantee a Life of Misery (Munger, 1986)",
+      "url": "https://fs.blog/great-talks/guarantee-life-misery-charlie-munger/"
+    },
+    {
+      "title": "MAA Convergence: Quotations in Context, Jacobi",
+      "url": "https://old.maa.org/press/periodicals/convergence/quotations-in-context-jacobi"
+    },
+    {
+      "title": "Wikipedia: Carl Gustav Jacob Jacobi",
+      "url": "https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi"
+    }
+  ],
+  "claims": [
+    "Charlie Munger gave a talk to the Harvard School on June 13, 1986, in which he credited the mathematician Jacobi with the habit of repeating 'Invert, always invert' (https://fs.blog/great-talks/guarantee-life-misery-charlie-munger/)",
+    "Munger argued many hard problems are best solved when approached backward (https://fs.blog/inversion)",
+    "The German form is 'man muss immer umkehren' (https://fs.blog/inversion)",
+    "The earliest source found for the saying is Edward Van Vleck's 1916 address, which says only that Jacobi 'is said to have' said it, without citing any Jacobi writing (https://old.maa.org/press/periodicals/convergence/quotations-in-context-jacobi)",
+    "No earlier source before 1916 turned up in that search, so the attribution to Jacobi may be secondhand or even wrong, though the search was not exhaustive (https://old.maa.org/press/periodicals/convergence/quotations-in-context-jacobi)",
+    "Jacobi lived 1804 to 1851 and is known for work on elliptic functions (https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi)"
+  ],
+  "idea": "Inversion",
+  "story": "At a June 13, 1986 commencement talk at the Harvard School, Charlie Munger said the mathematician Carl Jacobi was known for repeating, 'Invert, always invert,' and that many hard problems are best attacked backward. But the quote's pedigree is thin. The earliest source found is a 1916 address saying Jacobi 'is said to have' said it, with no citation. Treat it as a useful maxim, not a verified Jacobi original.",
+  "lesson": "Asking how you could guarantee failure can expose risks that asking how to succeed hides. Use the maxim freely, but don't lean on its pedigree.",
+  "try": "Pick one goal and list five ways you could ruin it on purpose. Then avoid or fix each one.",
+  "image": "A mathematician's chalkboard scene from behind, a figure in 19th century Prussian clothing standing before a board of abstract curves and arrows that fold back on themselves, warm lamplight, vertical composition, no text."
+}

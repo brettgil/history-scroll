@@ -1,0 +1,46 @@
+{
+  "id": "idea-pomodoro",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "The Tomato Timer Trick",
+  "hook": "A student, a kitchen timer and 25 minutes of focus.",
+  "year": "Late 1980s",
+  "tags": [
+    "productivity",
+    "focus",
+    "time management",
+    "study"
+  ],
+  "style": "Bright playful flat illustration, Italian kitchen palette of tomato red, cream and olive green.",
+  "sources": [
+    {
+      "title": "Wikipedia: Pomodoro Technique",
+      "url": "https://en.wikipedia.org/wiki/Pomodoro_Technique"
+    },
+    {
+      "title": "Duke Academic Resource Center: Pomodoro Technique",
+      "url": "https://arc.duke.edu/pomodoro-technique"
+    },
+    {
+      "title": "Penguin Random House: The Pomodoro Technique",
+      "url": "https://www.penguinrandomhouse.com/books/555557/the-pomodoro-technique-by-francesco-cirillo/9781524760700/"
+    },
+    {
+      "title": "World Economic Forum: Could the Pomodoro Technique make you more productive?",
+      "url": "https://www.weforum.org/stories/jobs-and-the-future-of-work/could-the-pomodoro-technique-make-you-more-productive/"
+    }
+  ],
+  "claims": [
+    "Francesco Cirillo developed the Pomodoro Technique in the late 1980s as a university student (https://arc.duke.edu/pomodoro-technique)",
+    "He used a tomato-shaped kitchen timer; 'pomodoro' is Italian for tomato (https://en.wikipedia.org/wiki/Pomodoro_Technique)",
+    "The classic method is a 25-minute focused interval, a 5-minute break, and a longer 15 to 30 minute break after four rounds (https://arc.duke.edu/pomodoro-technique)",
+    "Cirillo's book on the method was published later; the Penguin edition is from 2018 (https://www.penguinrandomhouse.com/books/555557/the-pomodoro-technique-by-francesco-cirillo/9781524760700/)",
+    "Evidence is limited: one study of 25 students using it versus 35 taking self-regulated breaks found no difference in effort or task completion, though self-paced sessions ran longer with more fatigue (https://en.wikipedia.org/wiki/Pomodoro_Technique)",
+    "The World Economic Forum notes popularity is not itself evidence of effectiveness (https://www.weforum.org/stories/jobs-and-the-future-of-work/could-the-pomodoro-technique-make-you-more-productive/)"
+  ],
+  "idea": "The Pomodoro Technique",
+  "story": "In the late 1980s, Italian university student Francesco Cirillo struggled with distraction. He started working in short sprints timed by a tomato-shaped kitchen timer. The method became the Pomodoro Technique: 25 minutes of focus, a 5-minute break, and a longer break after four rounds. Research is modest. In one small 2023 study, students choosing their own breaks studied longer and reported more fatigue, but task completion didn't differ.",
+  "lesson": "A small, time-boxed commitment can make starting easier. The evidence is thin, so treat it as a handy tool, not a proven method.",
+  "try": "Set a timer for 25 minutes, work on one task with nothing else open, then take a real 5-minute break.",
+  "image": "A kitchen table with a red tomato-shaped wind-up timer, an open textbook and a cup of coffee, bright morning light from a window of an Italian apartment, no people, vertical composition, no text."
+}

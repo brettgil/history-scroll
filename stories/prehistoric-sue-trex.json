@@ -1,0 +1,86 @@
+{
+  "id": "prehistoric-sue-trex",
+  "type": "video",
+  "category": "Prehistoric",
+  "title": "Sue: The T. Rex Worth $8.4 Million",
+  "hook": "A flat tire led to the best T. rex ever found. Then came a raid, a trial, and an auction.",
+  "year": "1990–1997",
+  "tags": [
+    "t-rex",
+    "fossils",
+    "field museum",
+    "chicago",
+    "dinosaurs",
+    "auction"
+  ],
+  "style": "Cinematic natural-history photoreal, warm golden badlands light, dusty textures, grand museum halls, shallow depth of field.",
+  "sources": [
+    {
+      "title": "Britannica: Sue (dinosaur skeleton)",
+      "url": "https://www.britannica.com/topic/Sue"
+    },
+    {
+      "title": "Field Museum: SUE the T. rex",
+      "url": "https://www.fieldmuseum.org/blog/sue-t-rex"
+    },
+    {
+      "title": "Discover Wildlife: Sue's discovery, the FBI and the court case",
+      "url": "https://www.discoverwildlife.com/prehistoric-life/sue-trex-discovery"
+    },
+    {
+      "title": "Christian Science Monitor, May 20, 1992: FBI seizes dinosaur skeleton",
+      "url": "https://m.csmonitor.com/1992/0520/20082.html"
+    },
+    {
+      "title": "Wikipedia: Sue (dinosaur)",
+      "url": "https://en.wikipedia.org/wiki/Sue_(dinosaur)"
+    }
+  ],
+  "lesson": "Unclear ownership can turn a great find into a years-long fight, so settle who owns what in writing before the work begins.",
+  "claims": [
+    "Sue was found August 12, 1990 on a ranch on the Cheyenne River Sioux reservation in South Dakota owned by Maurice Williams (https://www.britannica.com/topic/Sue)",
+    "Sue Hendrickson spotted the first bones while her crew was stranded by a flat truck tire (https://en.wikipedia.org/wiki/Sue_(dinosaur))",
+    "Peter Larson's Black Hills Institute paid Williams $5,000 for the right to dig (https://www.britannica.com/topic/Sue)",
+    "The land was held in trust by the federal government, so the sale needed permission that was not obtained (https://www.discoverwildlife.com/prehistoric-life/sue-trex-discovery)",
+    "On May 14, 1992 about 30 FBI agents, with the South Dakota National Guard, seized the bones in Hill City (https://m.csmonitor.com/1992/0520/20082.html; https://www.discoverwildlife.com/prehistoric-life/sue-trex-discovery; https://en.wikipedia.org/wiki/Sue_(dinosaur); https://www.britannica.com/topic/Sue says only 'federal agents')",
+    "A federal court ruled in April 1993 that the fossil remained trust property, upheld by the Supreme Court in October 1994 (https://www.britannica.com/topic/Sue)",
+    "Sotheby's auctioned Sue on October 4, 1997; the Field Museum won at $8,362,500, a record for a fossil at that time (https://en.wikipedia.org/wiki/Sue_(dinosaur); https://www.fieldmuseum.org/blog/sue-t-rex)",
+    "Funding came from McDonald's, Walt Disney World Resort, California State University system and donors (https://www.fieldmuseum.org/blog/sue-t-rex; https://www.britannica.com/topic/Sue)",
+    "Sue is about 67 million years old, roughly 42 feet long, with a skull of about 600 pounds (https://www.britannica.com/topic/Sue)",
+    "About 250 bones, roughly 90 percent complete (https://www.fieldmuseum.org/blog/sue-t-rex)",
+    "Sue lived to about 28 per the Field Museum; Wikipedia says 27-33 with 33 best supported, so the story says roughly thirty years (https://www.fieldmuseum.org/blog/sue-t-rex; https://en.wikipedia.org/wiki/Sue_(dinosaur))",
+    "Jaw holes once blamed on bites are now more widely attributed to infection (https://www.fieldmuseum.org/blog/sue-t-rex)",
+    "Healed injuries include broken ribs and a torn arm tendon (https://en.wikipedia.org/wiki/Sue_(dinosaur))",
+    "Sue went on display at the Field Museum May 17, 2000 (https://www.fieldmuseum.org/blog/sue-t-rex)"
+  ],
+  "scenes": [
+    {
+      "narration": "In August 1990, a flat tire stranded a fossil crew in South Dakota. That bad luck led Sue Hendrickson to the most complete Tyrannosaurus rex ever found.",
+      "image": "Wide shot of a pickup truck with a flat tire parked beside eroded South Dakota badlands cliffs at golden hour, a lone anonymous woman in work clothes seen from behind walking toward a bluff, warm dust haze."
+    },
+    {
+      "narration": "Bones stuck out of the cliff. The team dug for about seventeen days. The skeleton was named Sue, after its finder, and it was about sixty-seven million years old.",
+      "image": "Anonymous fossil crew in hats kneeling at a cliff dig site with brushes and plaster jackets, large dark vertebrae half-exposed in tan rock, warm late-afternoon light, seen from a distance."
+    },
+    {
+      "narration": "But whose bones were they? The land belonged to a rancher, and it was held in trust by the federal government. The $5,000 deal had never gotten federal approval.",
+      "image": "A weathered ranch gate and fence on open South Dakota prairie at dusk, long shadows, a distant pickup truck, dramatic sky, no people in focus."
+    },
+    {
+      "narration": "On May 14, 1992, federal agents and the National Guard seized the skeleton. Courts later ruled that the rancher, Maurice Williams, kept ownership. He put Sue up for auction.",
+      "image": "Anonymous agents in dark jackets and National Guard soldiers seen from behind near a fossil lab building with wooden crates being carried out, early 1990s vehicles, overcast cool light."
+    },
+    {
+      "narration": "On October 4, 1997, bidding at Sotheby's in New York ended in about eight minutes. Chicago's Field Museum won at $8,362,500, helped by McDonald's, Disney and donors.",
+      "image": "Elegant 1990s auction room in New York with rows of anonymous seated bidders seen from behind, a glowing spotlight on a podium, warm chandelier light, tense atmosphere."
+    },
+    {
+      "narration": "Sue's bones tell a hard life. Ribs broke and healed. A tendon tore. Holes in the jaw were once blamed on bites, but infection is now the favored cause.",
+      "image": "Close macro photograph of a fossil T. rex lower jaw with rough pitted holes, museum lighting, dark background, amber tones."
+    },
+    {
+      "narration": "Since May 17, 2000, visitors in Chicago have come to see Sue, a T. rex that lived roughly thirty years. Even after sixty-seven million years, she still draws a crowd.",
+      "image": "Vast marble museum hall with a towering T. rex skeleton mounted in a striding pose, anonymous visitors as small silhouettes, golden light from tall windows, grand scale."
+    }
+  ]
+}

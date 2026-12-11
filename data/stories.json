@@ -53,6 +53,54 @@
    "transcript": "On the evening of October 8, 1871, a fire broke out in a barn on Chicago's West Side. Within two days, it would leave nearly a third of the city in ruins. The city was a tinderbox. Little rain had fallen since early July, and most streets and sidewalks were wood. Firefighters were already worn out from a big blaze the night before. You may know the story: Mrs. O'Leary's cow kicked over a lantern. It is almost certainly a legend. An inquiry questioned about fifty people and still could not say what started it. A strong wind drove burning debris from block to block. The flames reached downtown, where even brick and stone buildings burned. By the morning of October 10, rain, the lake and bare ground had stopped the flames. About three hundred people had died. Nearly one hundred thousand, a third of the city, were homeless. More than seventeen thousand buildings were gone, across about three and a half square miles. Damage was estimated near two hundred million dollars. But many lumberyards, stockyards and much of the rail system survived, so business restarted. By 1880, the population had passed half a million. Architects drawn by the rebuilding designed taller downtown buildings. In 1997, the city council officially cleared Mrs. O'Leary and her cow. The true cause remains unknown."
   },
   {
+   "id": "chicago-lakefront-ward",
+   "type": "video",
+   "category": "Chicago",
+   "title": "The Man Who Saved Chicago's Lakefront",
+   "hook": "A mail-order merchant, an 1836 map, and four Supreme Court wins kept downtown open.",
+   "year": "1836\u20131910",
+   "tags": [
+    "chicago",
+    "grant park",
+    "lakefront",
+    "law",
+    "montgomery ward"
+   ],
+   "sources": [
+    {
+     "title": "Illinois Supreme Court Historical Preservation: Montgomery Ward and the Chicago Lake Front",
+     "url": "https://www.illinoiscourts.gov/News/681/Illinois-Supreme-Court-History-Montgomery-Ward-and-the-Chicago-Lake-Front/news-detail/"
+    },
+    {
+     "title": "WBEZ Chicago: December 21, 1910: Open, clear, and free",
+     "url": "https://www.wbez.org/stories/december-21-1910-open-clear-and-free/167d11f5-c377-453d-a62f-9cb4a684f977"
+    },
+    {
+     "title": "Encyclopedia of Chicago: Grant Park",
+     "url": "https://encyclopedia.chicagohistory.org/pages/300063.html"
+    },
+    {
+     "title": "Wikipedia: Aaron Montgomery Ward",
+     "url": "https://en.wikipedia.org/wiki/Aaron_Montgomery_Ward"
+    }
+   ],
+   "lesson": "Old, unglamorous documents can carry real power. A persistent person who knows the paperwork and keeps showing up can help protect something shared for generations.",
+   "video": {
+    "src": "media/chicago-lakefront-ward.mp4",
+    "poster": "media/chicago-lakefront-ward.jpg"
+   },
+   "paragraphs": [
+    "Chicago's downtown lakefront is open lawn, not a wall of buildings. That is no accident. It exists thanks to a notation on a map from 1836, and one stubborn businessman.",
+    "That year, a map made while Illinois sold land to help fund a canal marked the shore east of Michigan Avenue as public ground, to stay forever open, clear and free.",
+    "By the 1880s, the land was a mess. Fire rubble, railroad tracks and sheds covered it. Mail-order merchant Aaron Montgomery Ward, whose office faced the park, decided to act.",
+    "Ward sued in 1890, citing the old map. In 1897, the Illinois Supreme Court sided with him, allowing exceptions such as the Art Institute, whose construction all landowners had approved.",
+    "Ward kept winning. The court blocked a National Guard armory in 1902, then a Field Museum in the park in 1909. A 1910 ruling sided with Ward again. Each time, the old map held.",
+    "The museum went on new landfill farther south instead, as Grant Park was extended in that direction. The Field Museum opened on that new ground in 1921.",
+    "Ward died in 1913, but the principle he defended still shapes Grant Park. One determined citizen, armed with an old document, helped keep Chicago's front yard public."
+   ],
+   "transcript": "Chicago's downtown lakefront is open lawn, not a wall of buildings. That is no accident. It exists thanks to a notation on a map from 1836, and one stubborn businessman. That year, a map made while Illinois sold land to help fund a canal marked the shore east of Michigan Avenue as public ground, to stay forever open, clear and free. By the 1880s, the land was a mess. Fire rubble, railroad tracks and sheds covered it. Mail-order merchant Aaron Montgomery Ward, whose office faced the park, decided to act. Ward sued in 1890, citing the old map. In 1897, the Illinois Supreme Court sided with him, allowing exceptions such as the Art Institute, whose construction all landowners had approved. Ward kept winning. The court blocked a National Guard armory in 1902, then a Field Museum in the park in 1909. A 1910 ruling sided with Ward again. Each time, the old map held. The museum went on new landfill farther south instead, as Grant Park was extended in that direction. The Field Museum opened on that new ground in 1921. Ward died in 1913, but the principle he defended still shapes Grant Park. One determined citizen, armed with an old document, helped keep Chicago's front yard public."
+  },
+  {
    "id": "chicago-raising-streets",
    "type": "video",
    "category": "Chicago",
@@ -235,6 +283,259 @@
    "minutes": 2
   },
   {
+   "id": "geo-alaska-purchase",
+   "type": "text",
+   "category": "Geography",
+   "title": "Seward's Folly? Not So Fast",
+   "hook": "Two cents an acre, and the famous mockery was less widespread than the legend says.",
+   "year": "1867",
+   "tags": [
+    "alaska",
+    "russia",
+    "seward",
+    "purchase",
+    "myth"
+   ],
+   "sources": [
+    {
+     "title": "U.S. State Department, Office of the Historian: Purchase of Alaska, 1867",
+     "url": "https://history.state.gov/milestones/1866-1898/alaska-purchase"
+    },
+    {
+     "title": "Library of Congress: Today in History, Seward's Folly (March 30)",
+     "url": "https://www.loc.gov/item/today-in-history/march-30/"
+    },
+    {
+     "title": "Library of Congress: The Alaska Purchase (Meeting of Frontiers)",
+     "url": "https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/alaska/the-alaska-purchase/"
+    },
+    {
+     "title": "HISTORY: Why the Purchase of Alaska Was Far From Folly",
+     "url": "https://www.history.com/articles/why-the-purchase-of-alaska-was-far-from-folly"
+    },
+    {
+     "title": "Anchorage Daily News: 'Seward's Folly' is a myth (cites historians)",
+     "url": "https://www.adn.com/alaska-life/2025/01/12/sewards-folly-is-a-myth-please-tell-a-friend/"
+    },
+    {
+     "title": "U.S. Department of Energy: Oil discovered on Alaska's North Slope",
+     "url": "https://www.energy.gov/management/march-13-1968-oil-discovered-alaskas-north-slope"
+    }
+   ],
+   "lesson": "Famous 'everyone laughed at first' stories are often tidied up later. Before repeating a punchline from history, check whether contemporaries really said it.",
+   "gallery": [
+    {
+     "src": "media/geo-alaska-purchase-0.jpg",
+     "caption": "Russian America in the 1860s: a remote colony with a small, fur-trade economy."
+    },
+    {
+     "src": "media/geo-alaska-purchase-1.jpg",
+     "caption": "Seward and Russia's minister reached agreement on March 30, 1867."
+    },
+    {
+     "src": "media/geo-alaska-purchase-2.jpg",
+     "caption": "Gold fever of the late 1890s made Alaska the gateway to the Klondike."
+    },
+    {
+     "src": "media/geo-alaska-purchase-3.jpg",
+     "caption": "Oil at Prudhoe Bay, announced March 13, 1968, added a later payoff."
+    }
+   ],
+   "body": [
+    "In the spring of 1867, the United States agreed to buy a huge, remote territory for $7.2 million. It covered roughly 586,000 square miles, which works out to about two cents an acre.",
+    "The seller was Russia, and it had its own reasons. Profits from sea otter fur were shrinking, and Russian leaders worried that Britain might grab the colony if war came again. The tsar's side reportedly set $5 million as its lowest acceptable price before the number crept up to $7.2 million.",
+    "On the American side, Secretary of State William Seward pushed hard. He agreed to the deal with Russia's minister, Edouard de Stoeckl, on March 30, 1867. The Senate approved the treaty on April 9 by a vote of 37 to 2. Alaska was formally transferred on October 18, 1867, though the House did not approve the money until July 1868.",
+    "Then comes the famous part: supposedly the whole country laughed and called it \"Seward's Folly.\" Historians say that is overstated. Most newspapers of the time supported the purchase. A vocal minority mocked it, led by Horace Greeley's New York Tribune, and critics did coin jokes like \"Walrussia\" and \"Johnson's Polar Bear Garden.\"",
+    "The \"folly\" label did float around as a joke in 1867, but it became the standard story years later, helped along by popular histories and textbooks. Scholars have been pushing back on that story since at least 1934. So the mockery existed, but the idea of a nation united in ridicule is mostly legend.",
+    "Seward's critics did have one fair point: in 1867, nobody had a clear picture of what the land was worth. Payoffs came later. A big gold strike in the Yukon in 1896 turned Alaska into the gateway to the Klondike, and oil was announced at Prudhoe Bay on March 13, 1968.",
+    "Not a bad return on two cents an acre."
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "geo-new-madrid",
+   "type": "video",
+   "category": "Geography",
+   "title": "When the Mississippi Seemed to Run Backward",
+   "hook": "Three huge quakes in 1811\u201312 shook half a continent. The danger is not over.",
+   "year": "1811\u20131812",
+   "tags": [
+    "earthquake",
+    "mississippi",
+    "new madrid",
+    "reelfoot lake",
+    "geology"
+   ],
+   "sources": [
+    {
+     "title": "USGS: Summary of the 1811-1812 New Madrid Earthquakes Sequence",
+     "url": "https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence"
+    },
+    {
+     "title": "USGS: New Madrid Seismic Zone",
+     "url": "https://www.usgs.gov/programs/earthquake-hazards/new-madrid-seismic-zone"
+    },
+    {
+     "title": "NASA Earth Observatory: A Lake Born out of an Earthquake",
+     "url": "https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/"
+    },
+    {
+     "title": "Britannica: New Madrid earthquakes of 1811\u20131812",
+     "url": "https://www.britannica.com/event/New-Madrid-earthquakes-of-1811-1812"
+    },
+    {
+     "title": "Smithsonian: The Great Midwest Earthquake of 1811",
+     "url": "https://www.smithsonianmag.com/science-nature/the-great-midwest-earthquake-of-1811-46342/"
+    },
+    {
+     "title": "USGS: The Severity of an Earthquake (GIP 118)",
+     "url": "https://pubs.usgs.gov/gip/118/pdf/GIP118.pdf"
+    }
+   ],
+   "lesson": "A quiet stretch of history is not the same as safety. Planning for rare, big events (backups, insurance, building codes) is worth doing precisely because they feel unlikely.",
+   "video": {
+    "src": "media/geo-new-madrid.mp4",
+    "poster": "media/geo-new-madrid.jpg"
+   },
+   "paragraphs": [
+    "At 2:15 a.m. on December 16, 1811, the ground beside the Mississippi River began to heave. Nobody in the dark river country knew the worst was still coming.",
+    "A strong aftershock hit that dawn, then more big shocks came on January 23 and February 7, 1812. Scientists estimate the main shocks at roughly magnitude 7.3 to 7.5, though no instruments recorded them.",
+    "Shaking was felt as far away as New York City and Charleston, and chimneys fell in Cincinnati and St. Louis. The area near the center was thinly settled, so the known death toll was low.",
+    "Boatmen swore the Mississippi ran backward. Scientists say it was an illusion. Uplifted ground and surging waves made the current seem to reverse, while riverbanks collapsed and boats were swamped.",
+    "The February 7 quake sank land in northwest Tennessee and dammed a small river. Water filled the low ground, creating Reelfoot Lake, which is still there.",
+    "Why here? Buried below is an ancient rift, about 600 million years old. Its old faults may still slip under stress, though USGS says no one knows exactly why.",
+    "Soil evidence shows similar sequences around the years 900 and 1450. USGS gives a 25 to 40 percent chance of a magnitude 6 or larger quake within 50 years."
+   ],
+   "transcript": "At 2:15 a.m. on December 16, 1811, the ground beside the Mississippi River began to heave. Nobody in the dark river country knew the worst was still coming. A strong aftershock hit that dawn, then more big shocks came on January 23 and February 7, 1812. Scientists estimate the main shocks at roughly magnitude 7.3 to 7.5, though no instruments recorded them. Shaking was felt as far away as New York City and Charleston, and chimneys fell in Cincinnati and St. Louis. The area near the center was thinly settled, so the known death toll was low. Boatmen swore the Mississippi ran backward. Scientists say it was an illusion. Uplifted ground and surging waves made the current seem to reverse, while riverbanks collapsed and boats were swamped. The February 7 quake sank land in northwest Tennessee and dammed a small river. Water filled the low ground, creating Reelfoot Lake, which is still there. Why here? Buried below is an ancient rift, about 600 million years old. Its old faults may still slip under stress, though USGS says no one knows exactly why. Soil evidence shows similar sequences around the years 900 and 1450. USGS gives a 25 to 40 percent chance of a magnitude 6 or larger quake within 50 years."
+  },
+  {
+   "id": "geo-tokyo-rebuilt",
+   "type": "text",
+   "category": "Geography",
+   "title": "The City That Rebuilt Itself Twice",
+   "hook": "An earthquake in 1923, firebombing in 1945, and Tokyo still rose to megacity scale.",
+   "year": "1923\u20131964",
+   "tags": [
+    "tokyo",
+    "earthquake",
+    "wwii",
+    "reconstruction",
+    "urban planning"
+   ],
+   "sources": [
+    {
+     "title": "nippon.com: Looking Back on the 1923 Great Kant\u014d Earthquake",
+     "url": "https://www.nippon.com/en/japan-data/h00526/looking-back-on-the-1923-great-kanto-earthquake.html"
+    },
+    {
+     "title": "Tokyo Metropolitan Government: Recovery from the Great Kanto Earthquake",
+     "url": "https://tokyo-resilience.metro.tokyo.lg.jp/en/kanto-daishinsai/"
+    },
+    {
+     "title": "Britannica: Bombing of Tokyo",
+     "url": "https://www.britannica.com/event/Bombing-of-Tokyo"
+    },
+    {
+     "title": "Tokyo Metropolitan Government: Postwar reconstruction of Tokyo",
+     "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_2_08.pdf"
+    },
+    {
+     "title": "Tokyo Metropolitan Government: Tokyo's History, Geography, and Population",
+     "url": "https://www.metro.tokyo.jp/ENGLISH/ABOUT/HISTORY/history01.htm"
+    },
+    {
+     "title": "nippon.com: Tokyo's postwar rebuilding and the 1964 Olympics",
+     "url": "https://www.nippon.com/en/views/b08803"
+    },
+    {
+     "title": "UN DESA: Latest urbanization data reveal the world's most populous cities",
+     "url": "https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities"
+    }
+   ],
+   "lesson": "Recovery rarely follows the master plan exactly. Tokyo rebuilt through a mix of ambitious public works, scaled-back budgets and ordinary people returning, so aim for resilient basics (fire safety, open space, good infrastructure) over perfect designs.",
+   "gallery": [
+    {
+     "src": "media/geo-tokyo-rebuilt-0.jpg",
+     "caption": "Fires after the September 1, 1923 earthquake burned about 44% of Tokyo City."
+    },
+    {
+     "src": "media/geo-tokyo-rebuilt-1.jpg",
+     "caption": "Nine new iron bridges across the Sumida were part of the 1920s rebuilding."
+    },
+    {
+     "src": "media/geo-tokyo-rebuilt-2.jpg",
+     "caption": "The March 9\u201310, 1945 raid burned nearly 16 square miles of the city."
+    },
+    {
+     "src": "media/geo-tokyo-rebuilt-3.jpg",
+     "caption": "Today the Tokyo area is home to roughly 33 million people (UN, 2025)."
+    }
+   ],
+   "body": [
+    "At 11:58 a.m. on September 1, 1923, a magnitude 7.9 earthquake hit the Tokyo and Yokohama region. The shaking was only the beginning: fires spread through dense neighborhoods of wooden houses.",
+    "Counts of the dead and missing vary. One Japanese tally gives a little over 105,000, while other estimates run to about 140,000, and most deaths came from fire. Flames destroyed about 44 percent of Tokyo City's area, although parks such as Ueno, Hibiya and Shiba helped halt the fire's advance in the center.",
+    "The response was fast. A reconstruction bureau was created the very next day, led by Got\u014d Shinpei, a former mayor and the Home Minister. His plan called for 1.5 billion yen; politicians cut it to roughly 468 million. Even so, the city reshaped itself.",
+    "Land was reorganized across about 90 percent of the burned area. Wide avenues such as Sh\u014dwa-d\u014dri appeared, nine new iron bridges crossed the Sumida River, new parks opened, and fireproof concrete \"recovery elementary schools\" were built with small parks beside them as places to gather in an emergency.",
+    "Then came a second disaster. On the night of March 9 to 10, 1945, a large force of U.S. B-29 bombers (334 aircraft took part) dropped incendiaries on crowded districts. About 16 square miles burned. The exact toll is unknown; careful estimates start around 80,000 and likely exceed 100,000, and roughly a million people lost their homes.",
+    "By October 1945, Tokyo's population had dropped to about 3.5 million, half its 1940 level. A 1946 plan aimed to cap the city's size and move millions of residents to satellite towns, but money tightened after 1949 and the plan was largely scaled back. People kept coming back anyway.",
+    "Recovery gathered speed. Tokyo passed 10 million people in 1962, and for the 1964 Olympics the Shinkansen bullet train and a new expressway network were rushed to completion. Economic activity had returned to prewar levels in a little over a decade.",
+    "A note on the title: for years Tokyo was ranked the world's largest metro area. In late 2025, the UN's updated report, using a new method, put it third at about 33 million, behind Jakarta and Dhaka. Its real story is still the rebuilding."
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "geo-venice-piles",
+   "type": "video",
+   "category": "Geography",
+   "title": "The Forest Under Venice",
+   "hook": "Marble palaces stand on tree trunks pushed into mud. Why hasn't the wood rotted?",
+   "year": "5th century\u20132020",
+   "tags": [
+    "venice",
+    "engineering",
+    "flooding",
+    "mose",
+    "foundations"
+   ],
+   "sources": [
+    {
+     "title": "Britannica: How Was Venice Built on Water?",
+     "url": "https://www.britannica.com/technology/How-Was-Venice-Built-on-Water"
+    },
+    {
+     "title": "idealista: How Venice was built, the Italian masterpiece of lagoon engineering",
+     "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering"
+    },
+    {
+     "title": "ABC News/GMA: Venice flooded by highest tide in 50 years",
+     "url": "https://www.goodmorningamerica.com/news/story/venice-flooded-highest-tide-50-years-66968754"
+    },
+    {
+     "title": "Smithsonian: Venice's new floodgates deployed a second time",
+     "url": "https://www.smithsonianmag.com/smart-news/venices-new-floodgates-deployed-second-time-shielding-city-potentially-destructive-floods-180976087/"
+    },
+    {
+     "title": "World Economic Forum: MOSE flood barrier and Venice",
+     "url": "https://weforum.org/stories/2020/10/mose-flood-barrier-defence-venice-italy-climate-change"
+    }
+   ],
+   "lesson": "Durable things often work because of conditions, not just materials. Wood lasts in Venice because of where it sits, so check the environment before trusting (or blaming) the material.",
+   "video": {
+    "src": "media/geo-venice-piles.mp4",
+    "poster": "media/geo-venice-piles.jpg"
+   },
+   "paragraphs": [
+    "Venice looks like it floats, but it actually stands on a hidden forest. Under its palaces are wooden piles driven into lagoon mud. Popular accounts say millions, but nobody has an exact count.",
+    "Builders hammered trunks of alder, oak and larch through soft clay until they hit firmer ground. Wooden platforms went on top, then brick and stone.",
+    "Wood in open air rots fast. Down in the mud and water, there is very little oxygen, and that slows the fungi that normally destroy timber.",
+    "Over time, minerals also build up in the wood, making it stiffer and tougher. Some of those piles have carried buildings for centuries.",
+    "The real threat is rising water. In November 2019, a tide of about six feet flooded the city, the highest since 1966.",
+    "The answer is MOSE, 78 gates resting on the lagoon floor. When a high tide is forecast, they fill with air and rise, sealing the lagoon's three inlets.",
+    "On October 3, 2020, MOSE was raised against a real high tide for the first time. A forest of buried trees and a wall of gates now guard Venice."
+   ],
+   "transcript": "Venice looks like it floats, but it actually stands on a hidden forest. Under its palaces are wooden piles driven into lagoon mud. Popular accounts say millions, but nobody has an exact count. Builders hammered trunks of alder, oak and larch through soft clay until they hit firmer ground. Wooden platforms went on top, then brick and stone. Wood in open air rots fast. Down in the mud and water, there is very little oxygen, and that slows the fungi that normally destroy timber. Over time, minerals also build up in the wood, making it stiffer and tougher. Some of those piles have carried buildings for centuries. The real threat is rising water. In November 2019, a tide of about six feet flooded the city, the highest since 1966. The answer is MOSE, 78 gates resting on the lagoon floor. When a high tide is forecast, they fill with air and rise, sealing the lagoon's three inlets. On October 3, 2020, MOSE was raised against a real high tide for the first time. A forest of buried trees and a wall of gates now guard Venice."
+  },
+  {
    "id": "history-christmas-truce",
    "type": "text",
    "category": "History",
@@ -408,6 +709,62 @@
     "In March 2022, a robot submarine found Endurance, about three kilometers down. She was extremely well preserved, with her name still readable on the stern."
    ],
    "transcript": "In 1915, a wooden ship was crushed by sea ice in Antarctica. Its crew was stranded on a drifting floe, far from anyone who could help. The ship was Endurance. She left South Georgia in December 1914, and by January the Weddell Sea ice had closed around her and held her fast. For months the ice squeezed her. In late October 1915 the hull gave way and Shackleton ordered everyone off. The men camped on the floe, and the ship sank about three weeks later. When the ice broke up, they sailed three small boats to Elephant Island in April 1916. It was a barren, remote shore, far from any shipping route. So Shackleton and five men set out in a 22-foot boat, the James Caird. They sailed roughly 800 miles through savage seas and reached South Georgia in about sixteen days. They landed on the island's south coast. Three of them then crossed its mountains on foot, and after about thirty-six hours they reached a whaling station. In August 1916 a Chilean ship rescued the men on Elephant Island. Not one man from the Weddell Sea party had died. In March 2022, a robot submarine found Endurance, about three kilometers down. She was extremely well preserved, with her name still readable on the stern."
+  },
+  {
+   "id": "history-great-stink",
+   "type": "video",
+   "category": "History",
+   "title": "The Summer London Couldn't Breathe",
+   "hook": "In 1858 the Thames smelled so awful that Parliament discussed fleeing London.",
+   "year": "1854\u20131865",
+   "tags": [
+    "london",
+    "sewers",
+    "cholera",
+    "engineering",
+    "public health"
+   ],
+   "sources": [
+    {
+     "title": "London Museum: A very smelly summer in the city (Great Stink of 1858)",
+     "url": "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858"
+    },
+    {
+     "title": "London Museum: How Bazalgette built London's first super sewer",
+     "url": "https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
+    },
+    {
+     "title": "UK Parliament Hansard: Commons, July 15, 1858 (Metropolis Local Management Act Amendment Bill, first reading)",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1858/jul/15/first-reading"
+    },
+    {
+     "title": "UK Parliament Hansard: Lords, August 2, 1858 (Royal Assent list)",
+     "url": "https://api.parliament.uk/historic-hansard/lords/1858/aug/02/minutes"
+    },
+    {
+     "title": "Wikipedia: Great Stink",
+     "url": "https://en.wikipedia.org/wiki/Great_Stink"
+    },
+    {
+     "title": "UCLA Fielding School of Public Health: John Snow and the Broad Street pump",
+     "url": "https://www.ph.ucla.edu/epi/snow/snowcricketarticle.html"
+    }
+   ],
+   "lesson": "People often act on a problem only when it becomes personally unbearable. And a fix built on a wrong theory can still work if it happens to address the real cause, so it is worth checking what actually causes a problem.",
+   "video": {
+    "src": "media/history-great-stink.mp4",
+    "poster": "media/history-great-stink.jpg"
+   },
+   "paragraphs": [
+    "In the summer of 1858, the River Thames smelled so foul that members of Parliament talked about moving the government out of London.",
+    "London had grown past two and a half million people, and much of its waste flowed into the river. A hot, dry summer left sewage baking along the banks.",
+    "Lawmakers soaked the riverside curtains in chloride of lime, but it barely helped. In the Commons, Chancellor Benjamin Disraeli called the Thames a Stygian pool, reeking with intolerable horrors.",
+    "Many people then blamed disease on foul air, called miasma. But in 1854, physician John Snow had charted a deadly Soho cholera outbreak and pointed to one contaminated water pump.",
+    "Fear finally moved Parliament. A bill to pay for a new sewer system was introduced on July 15th and became law in just eighteen days, on August 2nd, 1858.",
+    "Engineer Joseph Bazalgette designed about 82 miles of main brick sewers, fed by roughly 1,100 miles of street drains. They carried waste downstream, some beneath new riverside embankments.",
+    "London has had no major cholera outbreak since 1866, and the sewers get much of the credit. They worked largely because they kept sewage away from drinking water, not because they cleared the air."
+   ],
+   "transcript": "In the summer of 1858, the River Thames smelled so foul that members of Parliament talked about moving the government out of London. London had grown past two and a half million people, and much of its waste flowed into the river. A hot, dry summer left sewage baking along the banks. Lawmakers soaked the riverside curtains in chloride of lime, but it barely helped. In the Commons, Chancellor Benjamin Disraeli called the Thames a Stygian pool, reeking with intolerable horrors. Many people then blamed disease on foul air, called miasma. But in 1854, physician John Snow had charted a deadly Soho cholera outbreak and pointed to one contaminated water pump. Fear finally moved Parliament. A bill to pay for a new sewer system was introduced on July 15th and became law in just eighteen days, on August 2nd, 1858. Engineer Joseph Bazalgette designed about 82 miles of main brick sewers, fed by roughly 1,100 miles of street drains. They carried waste downstream, some beneath new riverside embankments. London has had no major cholera outbreak since 1866, and the sewers get much of the credit. They worked largely because they kept sewage away from drinking water, not because they cleared the air."
   },
   {
    "id": "history-molasses-flood",
@@ -670,6 +1027,352 @@
    "minutes": 2
   },
   {
+   "id": "idea-andon-cord",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "The Andon Cord",
+   "hook": "At Toyota, any worker can stop the whole line.",
+   "year": "1950s onward",
+   "tags": [
+    "leadership",
+    "toyota",
+    "quality",
+    "lean"
+   ],
+   "sources": [
+    {
+     "title": "Toyota UK: Andon cord",
+     "url": "https://mag.toyota.co.uk/toyota-manufacturing-25-objects-andon-cord"
+    },
+    {
+     "title": "Toyota UK: Andon in the Toyota Production System",
+     "url": "https://mag.toyota.co.uk/andon-toyota-production-system/"
+    },
+    {
+     "title": "Lean Blog: Where Was Toyota's First Andon Cord?",
+     "url": "https://www.leanblog.org/2026/08/where-was-the-first-andon-cord/"
+    },
+    {
+     "title": "Wikipedia: Andon (manufacturing)",
+     "url": "https://en.wikipedia.org/wiki/Andon_(manufacturing)"
+    }
+   ],
+   "lesson": "Quality improves when the person closest to a problem is trusted to raise it. Catching a defect early is usually cheaper than fixing it later.",
+   "image": "media/idea-andon-cord.jpg",
+   "idea": "The Andon Cord",
+   "story": "Toyota's system includes a rule that sounds backwards: a worker who spots a problem can pull a cord to call for help. A board lights up the workstation number, so the team leader can go straight there. If the fix fits within that station's time window, production keeps rolling. If not, the whole line pauses. Toyota traces the idea to Sakichi Toyoda's looms, which stopped by themselves when a thread broke.",
+   "try": "Tell your team today that anyone can flag a problem or pause work, and thank the next person who does."
+  },
+  {
+   "id": "idea-chestertons-fence",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "Chesterton's Fence",
+   "hook": "Before you tear something down, find out why it was put up.",
+   "year": "1929",
+   "tags": [
+    "thinking",
+    "reform",
+    "decisions",
+    "chesterton"
+   ],
+   "sources": [
+    {
+     "title": "Chesterton.org: Taking a Fence Down",
+     "url": "https://www.chesterton.org/taking-a-fence-down/"
+    },
+    {
+     "title": "Wikipedia: Chesterton's fence (project page)",
+     "url": "https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence"
+    }
+   ],
+   "lesson": "Not seeing the reason for something is not a reason to remove it. Find out its purpose first, then decide, and sometimes you will still take it down.",
+   "image": "media/idea-chestertons-fence.jpg",
+   "idea": "Chesterton's Fence",
+   "story": "In his 1929 book The Thing, G.K. Chesterton pictured a fence or gate standing across a road. A modern-minded reformer says he sees no use for it and wants it cleared away. The wiser reformer replies that if he cannot see the use of it, he will not be allowed to clear it. Go away and think, he says. Come back when you do see its use, and then it may be torn down.",
+   "try": "Before cutting a rule, process or recurring meeting this week, ask someone who knows its history why it exists."
+  },
+  {
+   "id": "idea-forgetting-curve",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "The Forgetting Curve",
+   "hook": "Ebbinghaus tested his own memory and found how fast we forget.",
+   "year": "1885",
+   "tags": [
+    "learning",
+    "memory",
+    "spaced repetition",
+    "psychology"
+   ],
+   "sources": [
+    {
+     "title": "PMC: Murre & Dros, Replication and Analysis of Ebbinghaus' Forgetting Curve (2015)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928"
+    },
+    {
+     "title": "Wikipedia: Forgetting curve",
+     "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+    },
+    {
+     "title": "Wikipedia: Hermann Ebbinghaus",
+     "url": "https://en.wikipedia.org/wiki/Hermann_Ebbinghaus"
+    },
+    {
+     "title": "Association for Psychological Science: Will That Be on the Test?",
+     "url": "https://www.psychologicalscience.org/observer/will-that-be-on-the-test"
+    },
+    {
+     "title": "Wikipedia: Spacing effect",
+     "url": "https://en.wikipedia.org/wiki/Spacing_effect"
+    }
+   ],
+   "lesson": "Forgetting is fastest soon after learning, and spaced review tends to beat cramming. One person's study has limits, but later research supports the spacing effect.",
+   "image": "media/idea-forgetting-curve.jpg",
+   "idea": "The Forgetting Curve",
+   "story": "In the 1880s, German psychologist Hermann Ebbinghaus memorized lists of nonsense syllables, with himself as the only subject, then measured how much time relearning saved. His 1885 results showed steep early forgetting: savings of roughly 58% after 20 minutes, 44% after an hour, 34% after a day, and 21% after a month. He also found that spreading repetitions over days beat cramming: 38 versus 68 repetitions for one 12-syllable series.",
+   "try": "Review something you learned today again tomorrow, then again in a week, for five minutes each."
+  },
+  {
+   "id": "idea-franklin-compounding",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "Franklin's 200-Year Gift",
+   "hook": "Franklin left two cities \u00a31,000 each and told them to wait.",
+   "year": "1790\u20131990",
+   "tags": [
+    "money",
+    "compounding",
+    "franklin",
+    "philanthropy"
+   ],
+   "sources": [
+    {
+     "title": "Philanthropy Roundtable: What 'Miracle of Compound Interest'?",
+     "url": "https://www.philanthropyroundtable.org/magazine/what-miracle-of-compound-interest/"
+    },
+    {
+     "title": "Education Week: Franklin's Penny Saved (1990)",
+     "url": "https://www.edweek.org/education/benjamin-franklins-penny-saved-means-training-dollars-for-2-cities/1990/04"
+    },
+    {
+     "title": "Franklin Institute: Benjamin Franklin's Donor Story",
+     "url": "https://fi.edu/en/support/benjamin-franklins-donor-story"
+    }
+   ],
+   "lesson": "Time can multiply money, but only if the plan survives. Franklin's projection was optimistic; changing conditions and withdrawals shrank the result.",
+   "image": "media/idea-franklin-compounding.jpg",
+   "idea": "Compounding",
+   "story": "When Benjamin Franklin died in 1790, he left \u00a31,000 each to Boston and Philadelphia, to be lent to young craftsmen and mostly left to grow for 200 years. His plan projected about \u00a34 million per city by 1990. Reality fell far short, as loans faded and money was spent along the way. Still, by 1990 Boston's fund was roughly $4.5 to $5 million and Philadelphia's about $2 million (sources differ on exact splits).",
+   "try": "Set up or raise one automatic monthly contribution to savings today, then leave it alone."
+  },
+  {
+   "id": "idea-franklin-virtues",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "Franklin's 13-Week Virtue Chart",
+   "hook": "Franklin tracked one virtue a week with black spots in a notebook.",
+   "year": "1784",
+   "tags": [
+    "habits",
+    "franklin",
+    "self-improvement",
+    "tracking"
+   ],
+   "sources": [
+    {
+     "title": "Fordham Sourcebook: Franklin on Virtue (Autobiography excerpt)",
+     "url": "https://sourcebooks.web.fordham.edu/mod/franklin-virtue.asp"
+    },
+    {
+     "title": "Standard Ebooks: Autobiography of Benjamin Franklin, chapter 9",
+     "url": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin/text/chapter-9"
+    },
+    {
+     "title": "Wikipedia: Benjamin Franklin",
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    },
+    {
+     "title": "Wikipedia: The Autobiography of Benjamin Franklin",
+     "url": "https://en.wikipedia.org/wiki/The_Autobiography_of_Benjamin_Franklin"
+    }
+   ],
+   "lesson": "Tracking one habit at a time is manageable, and effort counts even when the record is imperfect. Franklin said order was his hardest virtue.",
+   "image": "media/idea-franklin-virtues.jpg",
+   "idea": "Franklin's Virtue Chart",
+   "story": "In his autobiography, written in 1784, Benjamin Franklin described a 'bold and arduous Project' of moral perfection. He picked thirteen virtues and gave one a week of strict attention, so a full round took thirteen weeks and he could do four a year. In a little book, he marked a black spot for each lapse. He never reached perfection, but said the effort made him a better and happier man.",
+   "try": "Choose one habit, make a simple weekly grid, and mark each evening whether you kept it."
+  },
+  {
+   "id": "idea-inversion",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "Invert, Always Invert",
+   "hook": "Charlie Munger's favorite trick: solve problems by thinking backward.",
+   "year": "1986",
+   "tags": [
+    "thinking",
+    "munger",
+    "mental models",
+    "problem solving"
+   ],
+   "sources": [
+    {
+     "title": "Farnam Street: Inversion",
+     "url": "https://fs.blog/inversion"
+    },
+    {
+     "title": "Farnam Street: How to Guarantee a Life of Misery (Munger, 1986)",
+     "url": "https://fs.blog/great-talks/guarantee-life-misery-charlie-munger/"
+    },
+    {
+     "title": "MAA Convergence: Quotations in Context, Jacobi",
+     "url": "https://old.maa.org/press/periodicals/convergence/quotations-in-context-jacobi"
+    },
+    {
+     "title": "Wikipedia: Carl Gustav Jacob Jacobi",
+     "url": "https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi"
+    }
+   ],
+   "lesson": "Asking how you could guarantee failure can expose risks that asking how to succeed hides. Use the maxim freely, but don't lean on its pedigree.",
+   "image": "media/idea-inversion.jpg",
+   "idea": "Inversion",
+   "story": "At a June 13, 1986 commencement talk at the Harvard School, Charlie Munger said the mathematician Carl Jacobi was known for repeating, 'Invert, always invert,' and that many hard problems are best attacked backward. But the quote's pedigree is thin. The earliest source found is a 1916 address saying Jacobi 'is said to have' said it, with no citation. Treat it as a useful maxim, not a verified Jacobi original.",
+   "try": "Pick one goal and list five ways you could ruin it on purpose. Then avoid or fix each one."
+  },
+  {
+   "id": "idea-kodak-digital",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "Kodak Invented the Digital Camera",
+   "hook": "Kodak built one in 1975. Why did it still go bankrupt?",
+   "year": "1975\u20132012",
+   "tags": [
+    "business",
+    "kodak",
+    "disruption",
+    "innovation"
+   ],
+   "sources": [
+    {
+     "title": "NBC News: Digital camera turns 30",
+     "url": "https://www.nbcnews.com/id/wbna9261340"
+    },
+    {
+     "title": "IEEE Spectrum: How the digital camera transformed our concept of history",
+     "url": "https://spectrum.ieee.org/amp/how-the-digital-camera-transformed-our-concept-of-history-2650280188"
+    },
+    {
+     "title": "Wikipedia: Eastman Kodak",
+     "url": "https://en.wikipedia.org/wiki/Eastman_Kodak"
+    }
+   ],
+   "lesson": "Having the invention isn't enough; a company also needs a business model for it. Be wary of any single, tidy explanation for why a company failed.",
+   "image": "media/idea-kodak-digital.jpg",
+   "idea": "Kodak and the Digital Camera",
+   "story": "By 1975, Kodak engineer Steve Sasson had built a toaster-sized, 8-pound camera that saved a 0.01-megapixel image to tape. Kodak later led U.S. digital camera sales, but filed for bankruptcy on January 19, 2012. Accounts differ on why: protecting its film business, Fujifilm's pricing, thin digital margins and costly diversification all get blamed. The tidy myth that Kodak ignored digital doesn't match the record.",
+   "try": "Name one product of yours that could be undercut by something new, and sketch how you'd earn money from the replacement."
+  },
+  {
+   "id": "idea-lincoln-hot-letter",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "Lincoln's Unsent Letter",
+   "hook": "Frustrated after Gettysburg, Lincoln wrote it all down, then never sent it.",
+   "year": "July 14, 1863",
+   "tags": [
+    "leadership",
+    "self-control",
+    "lincoln",
+    "civil war"
+   ],
+   "sources": [
+    {
+     "title": "Library of Congress: Lincoln to Meade, July 14, 1863",
+     "url": "https://www.loc.gov/item/mal2480600/"
+    },
+    {
+     "title": "American Battlefield Trust: Lincoln's Unsent Letter to George Meade",
+     "url": "https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade"
+    }
+   ],
+   "lesson": "Writing out your anger can let it out without aiming it at someone. After a night's rest, you can decide whether the message deserves to exist.",
+   "image": "media/idea-lincoln-hot-letter.jpg",
+   "idea": "The Unsent Letter",
+   "story": "On July 14, 1863, days after the Union victory at Gettysburg, Abraham Lincoln drafted a sharp letter to General George Meade. He felt Meade had let Lee's army escape, and wrote that his 'golden opportunity' was gone. Lincoln then set the letter aside, marking the envelope 'To Gen. Meade, never sent, or signed.' It survives in his papers at the Library of Congress.",
+   "try": "Next time you're furious at someone, write the full angry message somewhere it can't send, and reread it tomorrow."
+  },
+  {
+   "id": "idea-pomodoro",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "The Tomato Timer Trick",
+   "hook": "A student, a kitchen timer and 25 minutes of focus.",
+   "year": "Late 1980s",
+   "tags": [
+    "productivity",
+    "focus",
+    "time management",
+    "study"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pomodoro Technique",
+     "url": "https://en.wikipedia.org/wiki/Pomodoro_Technique"
+    },
+    {
+     "title": "Duke Academic Resource Center: Pomodoro Technique",
+     "url": "https://arc.duke.edu/pomodoro-technique"
+    },
+    {
+     "title": "Penguin Random House: The Pomodoro Technique",
+     "url": "https://www.penguinrandomhouse.com/books/555557/the-pomodoro-technique-by-francesco-cirillo/9781524760700/"
+    },
+    {
+     "title": "World Economic Forum: Could the Pomodoro Technique make you more productive?",
+     "url": "https://www.weforum.org/stories/jobs-and-the-future-of-work/could-the-pomodoro-technique-make-you-more-productive/"
+    }
+   ],
+   "lesson": "A small, time-boxed commitment can make starting easier. The evidence is thin, so treat it as a handy tool, not a proven method.",
+   "image": "media/idea-pomodoro.jpg",
+   "idea": "The Pomodoro Technique",
+   "story": "In the late 1980s, Italian university student Francesco Cirillo struggled with distraction. He started working in short sprints timed by a tomato-shaped kitchen timer. The method became the Pomodoro Technique: 25 minutes of focus, a 5-minute break, and a longer break after four rounds. Research is modest. In one small 2023 study, students choosing their own breaks studied longer and reported more fatigue, but task completion didn't differ.",
+   "try": "Set a timer for 25 minutes, work on one task with nothing else open, then take a real 5-minute break."
+  },
+  {
+   "id": "idea-premortem",
+   "type": "idea",
+   "category": "Lessons",
+   "title": "The Pre-Mortem",
+   "hook": "Imagine the project already failed. Now explain why.",
+   "year": "2007",
+   "tags": [
+    "decisions",
+    "planning",
+    "risk",
+    "teams"
+   ],
+   "sources": [
+    {
+     "title": "Harvard Business Review: Performing a Project Premortem (Klein, 2007)",
+     "url": "https://hbr.org/2007/09/performing-a-project-premortem"
+    },
+    {
+     "title": "Klein's HBR article, full text copy",
+     "url": "https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf"
+    },
+    {
+     "title": "Wikipedia: Pre-mortem",
+     "url": "https://en.wikipedia.org/wiki/Pre-mortem"
+    }
+   ],
+   "lesson": "Imagining failure as a done deal can loosen the grip of optimism and make it safer to voice concerns while the plan can still change.",
+   "image": "media/idea-premortem.jpg",
+   "idea": "The Pre-Mortem",
+   "story": "In a September 2007 Harvard Business Review article, psychologist Gary Klein described a simple meeting. After the team has seen the plan, the leader announces the project has failed spectacularly. Everyone privately writes down why, then shares reasons one at a time. Klein cites 1989 research on 'prospective hindsight' finding that picturing an outcome as already happened raises people's ability to name its reasons by about 30%. It also lets doubters speak.",
+   "try": "Before your next big decision, write: 'It's a year from now and this failed. Here's why,' and list five reasons."
+  },
+  {
    "id": "lego-comeback",
    "type": "text",
    "category": "LEGO",
@@ -841,6 +1544,347 @@
     "A 2020 study estimated the plastic pieces could take up to about 1,300 years to break down in the sea. One lost cargo became a lasting lesson about plastic."
    ],
    "transcript": "On 13 February 1997, a huge wave struck a cargo ship off the coast of Cornwall. Its cargo is still arriving on beaches today. The Tokio Express was sailing from Rotterdam to New York when a rogue wave hit about twenty miles off Land's End. The ship tilted, and 62 containers fell overboard. One container held about 4.8 million LEGO pieces. Many had a sea theme: octopuses, scuba tanks, diving flippers, and even dragons and pirate cutlasses. Pieces that floated drifted ashore, and some that sank turned up later. Beachcombers still find them in the sand and seaweed on dozens of Cornish beaches. Cornwall beachcomber Tracey Williams launched the Lego Lost at Sea project to record the finds, and later wrote a book about the spill, called Adrift. Williams says the finds now include pieces that sank as well as pieces that floated. A toy spill became a long-running record of how ocean plastic travels. A 2020 study estimated the plastic pieces could take up to about 1,300 years to break down in the sea. One lost cargo became a lasting lesson about plastic."
+  },
+  {
+   "id": "lesson-survivorship-bias",
+   "type": "video",
+   "category": "Lessons",
+   "title": "The Bombers That Never Came Back",
+   "hook": "Abraham Wald, WWII bombers, and what the famous story gets right and wrong.",
+   "year": "1942\u20131945",
+   "tags": [
+    "survivorship bias",
+    "statistics",
+    "wwii",
+    "abraham wald",
+    "decision making"
+   ],
+   "sources": [
+    {
+     "title": "American Mathematical Society Feature Column: The Legend of Abraham Wald",
+     "url": "https://www.ams.org/samplings/feature-column/fc-2016-06"
+    },
+    {
+     "title": "CNA: A Reprint of 'A Method of Estimating Plane Vulnerability Based on Damage of Survivors' by Abraham Wald (1980)",
+     "url": "https://www.cna.org/analyses/1980/a-method-of-estimating-plane-vulnerability"
+    },
+    {
+     "title": "Spektrum der Wissenschaft: Der Mythos um den Survivorship Bias und Abraham Wald",
+     "url": "https://www.spektrum.de/kolumne/der-mythos-um-den-survivorship-bias-und-abraham-wald/2251185"
+    },
+    {
+     "title": "Wikipedia: Abraham Wald",
+     "url": "https://en.wikipedia.org/wiki/Abraham_Wald"
+    },
+    {
+     "title": "Wikipedia: Survivorship bias",
+     "url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+    }
+   ],
+   "lesson": "The data you can see is often a filtered sample. Before learning from winners, ask who or what is missing, such as the failures, the dropouts, or the planes that never returned.",
+   "video": {
+    "src": "media/lesson-survivorship-bias.mp4",
+    "poster": "media/lesson-survivorship-bias.jpg"
+   },
+   "paragraphs": [
+    "The famous story says World War II bombers came back full of holes, and one statistician spotted what everyone missed. Parts of it are true. Other parts were added later.",
+    "Abraham Wald, born in 1902 in what is now Romania, left Austria and ended up at Columbia University. In 1942, the Statistical Research Group was founded there to tackle military problems.",
+    "Around 1943, Wald wrote eight memos on aircraft survival. Only returning planes could be inspected, so he built methods to estimate what hits did to all planes, including the ones that were lost.",
+    "The idea behind it is that missing planes are evidence too. Damage on returning planes shows hits that planes survived. Sections that look cleaner may be where hits were fatal.",
+    "What is not documented: the red-dot plane picture is a modern illustration, and the neat armor-the-engines tale has little paper trail. The memos are mostly mathematics, not armor orders.",
+    "Today the same trap hides everywhere. Studying only successful companies, or only funds still operating, ignores the many that failed and disappeared, and makes success look easier than it is.",
+    "So before copying the winners, ask who is missing from the data. The lesson: the evidence you can see is often filtered, and what is absent may matter most."
+   ],
+   "transcript": "The famous story says World War II bombers came back full of holes, and one statistician spotted what everyone missed. Parts of it are true. Other parts were added later. Abraham Wald, born in 1902 in what is now Romania, left Austria and ended up at Columbia University. In 1942, the Statistical Research Group was founded there to tackle military problems. Around 1943, Wald wrote eight memos on aircraft survival. Only returning planes could be inspected, so he built methods to estimate what hits did to all planes, including the ones that were lost. The idea behind it is that missing planes are evidence too. Damage on returning planes shows hits that planes survived. Sections that look cleaner may be where hits were fatal. What is not documented: the red-dot plane picture is a modern illustration, and the neat armor-the-engines tale has little paper trail. The memos are mostly mathematics, not armor orders. Today the same trap hides everywhere. Studying only successful companies, or only funds still operating, ignores the many that failed and disappeared, and makes success look easier than it is. So before copying the winners, ask who is missing from the data. The lesson: the evidence you can see is often filtered, and what is absent may matter most."
+  },
+  {
+   "id": "lesson-tylenol-1982",
+   "type": "video",
+   "category": "Lessons",
+   "title": "Tylenol's 31-Million-Bottle Recall",
+   "hook": "A deadly 1982 mystery, a case never solved, and a company that put safety ahead of sales.",
+   "year": "1982",
+   "tags": [
+    "crisis management",
+    "leadership",
+    "chicago",
+    "recall",
+    "trust"
+   ],
+   "sources": [
+    {
+     "title": "PBS NewsHour: Tylenol murders, 1982",
+     "url": "https://www.pbs.org/newshour/health/tylenol-murders-1982."
+    },
+    {
+     "title": "HISTORY: Extra-Strength Tylenol poisonings, 1982",
+     "url": "https://history.com/news/extra-strength-tylenol-poisonings-1982"
+    },
+    {
+     "title": "Wikipedia: Chicago Tylenol murders",
+     "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
+    },
+    {
+     "title": "Knowledge at Wharton: Tylenol and the legacy of J&J's James Burke",
+     "url": "https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/"
+    },
+    {
+     "title": "Ronald Reagan Presidential statement signing the Federal Anti-Tampering Act (October 1983)",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-signing-the-federal-anti-tampering-act"
+    },
+    {
+     "title": "EBSCO Research Starters: Seven people die after taking cyanide-laced Tylenol",
+     "url": "https://ebsco.com/research-starters/history/seven-people-die-after-taking-cyanide-laced-tylenol"
+    }
+   ],
+   "lesson": "When trust is your most valuable asset, putting people first and communicating openly can be worth a large short-term cost. Tylenol recovered, but one success story, partly told by its own leader, guarantees nothing.",
+   "video": {
+    "src": "media/lesson-tylenol-1982.mp4",
+    "poster": "media/lesson-tylenol-1982.jpg"
+   },
+   "paragraphs": [
+    "Starting on September 29th, 1982, seven people in the Chicago area died after taking Extra-Strength Tylenol capsules that someone had laced with cyanide.",
+    "Investigators found the poison was added after the bottles left the factory, and only a few were involved. But nobody could tell which shelves were safe, and fear spread nationwide.",
+    "Johnson and Johnson's chairman, James Burke, put safety first. The company warned hospitals and the public, halted production and advertising, and on October 5th announced a nationwide recall.",
+    "The recall covered about 31 million bottles, at a cost of roughly one hundred million dollars or more. Burke also kept network news chiefs informed, guided by the company's written credo.",
+    "Within a few months, Tylenol returned in sealed, tamper-resistant packaging. Many makers switched to solid caplets. In 1983, Congress made product tampering a federal crime, and new federal rules followed.",
+    "The case was never solved. No one has been charged with the poisonings. We remember the seven victims, and their families, who lost them without answers.",
+    "Tylenol's market share rebounded within about a year. Business schools often teach it as a model: in a crisis, put people first and accept the cost. Much of that story comes from Burke himself."
+   ],
+   "transcript": "Starting on September 29th, 1982, seven people in the Chicago area died after taking Extra-Strength Tylenol capsules that someone had laced with cyanide. Investigators found the poison was added after the bottles left the factory, and only a few were involved. But nobody could tell which shelves were safe, and fear spread nationwide. Johnson and Johnson's chairman, James Burke, put safety first. The company warned hospitals and the public, halted production and advertising, and on October 5th announced a nationwide recall. The recall covered about 31 million bottles, at a cost of roughly one hundred million dollars or more. Burke also kept network news chiefs informed, guided by the company's written credo. Within a few months, Tylenol returned in sealed, tamper-resistant packaging. Many makers switched to solid caplets. In 1983, Congress made product tampering a federal crime, and new federal rules followed. The case was never solved. No one has been charged with the poisonings. We remember the seven victims, and their families, who lost them without answers. Tylenol's market share rebounded within about a year. Business schools often teach it as a model: in a crisis, put people first and accept the cost. Much of that story comes from Burke himself."
+  },
+  {
+   "id": "prehistoric-chicxulub",
+   "type": "video",
+   "category": "Prehistoric",
+   "title": "The Rock That Ended the Dinosaurs",
+   "hook": "A thin layer of clay in Italy exposed a 66-million-year-old disaster.",
+   "year": "66 million years ago",
+   "tags": [
+    "asteroid",
+    "extinction",
+    "chicxulub",
+    "alvarez",
+    "dinosaurs",
+    "impact"
+   ],
+   "sources": [
+    {
+     "title": "UC Berkeley Understanding Science: The eye of the storm",
+     "url": "https://undsci.berkeley.edu/asteroids-and-dinosaurs-unexpected-twists-and-an-unfinished-story/the-eye-of-the-storm/"
+    },
+    {
+     "title": "Wikipedia: Chicxulub crater",
+     "url": "https://en.wikipedia.org/wiki/Chicxulub_crater"
+    },
+    {
+     "title": "AAPG Explorer: Penfield's account of finding the crater",
+     "url": "https://explorer.aapg.org/story/articleid/55293"
+    },
+    {
+     "title": "Hildebrand et al. 1991, Geology (University of Arizona record)",
+     "url": "https://experts.arizona.edu/en/publications/chicxulub-crater-a-possible-cretaceoustertiary-boundary-impact-cr/"
+    },
+    {
+     "title": "Smithsonian Magazine: What happened seconds, hours, weeks after the asteroid hit",
+     "url": "https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/"
+    },
+    {
+     "title": "National Geographic: The last day of the dinosaurs' reign",
+     "url": "https://www.nationalgeographic.com/science/article/last-day-dinosaurs-reign-captured-stunning-detail"
+    }
+   ],
+   "lesson": "A bold idea earns trust slowly: it took about a decade of independent evidence, including the crater itself, to make the case.",
+   "video": {
+    "src": "media/prehistoric-chicxulub.mp4",
+    "poster": "media/prehistoric-chicxulub.jpg"
+   },
+   "paragraphs": [
+    "In Italy, geologists found a thin band of clay marking the end of the dinosaur age. In 1980, Luis and Walter Alvarez and colleagues reported it was rich in iridium, a metal rare at Earth's surface.",
+    "Their idea: a giant asteroid hit Earth, and iridium rained down worldwide. Many scientists doubted it. It would need proof, and the crime scene had to be a crater.",
+    "The proof was already buried in Mexico. Oil geophysicist Glen Penfield had spotted a giant ring in 1978. In 1991, researchers confirmed it was the Chicxulub impact crater.",
+    "The rock was over six miles wide. When it struck the Yucat\u00e1n, it carved a crater more than 110 miles across. Within hours, a huge tsunami raced across the Gulf.",
+    "Melted rock thrown into the sky rained back down, heating the air. Scientists found charcoal in the crater, which suggests wildfires. Forests likely burned across wide areas.",
+    "Then came the dark. Dust and soot may have blocked sunlight for a year or so. Plants and plankton failed, and food chains collapsed from the bottom up.",
+    "About three out of four species disappeared, including every non-bird dinosaur. Birds, small mammals and others survived, and the world they inherited was ours."
+   ],
+   "transcript": "In Italy, geologists found a thin band of clay marking the end of the dinosaur age. In 1980, Luis and Walter Alvarez and colleagues reported it was rich in iridium, a metal rare at Earth's surface. Their idea: a giant asteroid hit Earth, and iridium rained down worldwide. Many scientists doubted it. It would need proof, and the crime scene had to be a crater. The proof was already buried in Mexico. Oil geophysicist Glen Penfield had spotted a giant ring in 1978. In 1991, researchers confirmed it was the Chicxulub impact crater. The rock was over six miles wide. When it struck the Yucat\u00e1n, it carved a crater more than 110 miles across. Within hours, a huge tsunami raced across the Gulf. Melted rock thrown into the sky rained back down, heating the air. Scientists found charcoal in the crater, which suggests wildfires. Forests likely burned across wide areas. Then came the dark. Dust and soot may have blocked sunlight for a year or so. Plants and plankton failed, and food chains collapsed from the bottom up. About three out of four species disappeared, including every non-bird dinosaur. Birds, small mammals and others survived, and the world they inherited was ours."
+  },
+  {
+   "id": "prehistoric-lucy",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "Lucy: The 3.2-Million-Year-Old Walker",
+   "hook": "A small arm bone in Ethiopia revealed an ancestor that walked upright long before big brains.",
+   "year": "November 24, 1974",
+   "tags": [
+    "lucy",
+    "australopithecus",
+    "human evolution",
+    "ethiopia",
+    "hadar",
+    "fossils"
+   ],
+   "sources": [
+    {
+     "title": "History.com: Lucy fossil discovered",
+     "url": "https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered"
+    },
+    {
+     "title": "ASU Institute of Human Origins: Lucy's Story",
+     "url": "https://iho.asu.edu/node/15"
+    },
+    {
+     "title": "Smithsonian Human Origins: Australopithecus afarensis",
+     "url": "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis"
+    }
+   ],
+   "lesson": "Big breakthroughs often come from patient, systematic searching, and from noticing one small thing that doesn't fit.",
+   "gallery": [
+    {
+     "src": "media/prehistoric-lucy-0.jpg",
+     "caption": "Hadar, in Ethiopia's Afar region, where Lucy was found."
+    },
+    {
+     "src": "media/prehistoric-lucy-1.jpg",
+     "caption": "Donald Johanson and Tom Gray found the first bones on November 24, 1974."
+    },
+    {
+     "src": "media/prehistoric-lucy-2.jpg",
+     "caption": "Her pelvis and leg bones show she walked upright."
+    },
+    {
+     "src": "media/prehistoric-lucy-3.jpg",
+     "caption": "An artist's view of Lucy's species, about 3.2 million years ago."
+    }
+   ],
+   "body": [
+    "On the morning of November 24, 1974, anthropologist Donald Johanson and Tom Gray, his research assistant, were surveying a gully at Hadar, in the Afar region of northeastern Ethiopia. Johanson spotted a small piece of an arm bone and recognized it as hominin. Nearby were more fragments, and they kept finding more.",
+    "That night the team celebrated, and the Beatles' song \"Lucy in the Sky with Diamonds\" played over and over. The skeleton got the name Lucy. According to ASU's Institute of Human Origins, no one remembers who suggested it. In Ethiopia she is called Dinkinesh, which means \"you are marvelous.\"",
+    "The bones came from a layer about 3.2 million years old. Lucy was an adult female, and about 40 percent of her skeleton was recovered, which is very rare for a fossil that old. She stood about 3.5 feet tall and weighed an estimated 60 to 65 pounds.",
+    "Her real importance is how she moved. Her pelvis, thigh bone, knee joint, ankle and spine all point to regular walking on two legs. The knee shape is built for balancing on one leg at a time, as in walking. This was surprising because her brain was small, a fraction of the size of ours. Walking upright seems to have come well before big brains.",
+    "Lucy was no modern human, though. Her species had long, strong arms and curved fingers, which fit tree climbing. Many researchers think she spent time in both trees and open ground. How exactly her walk worked is still debated.",
+    "Lucy also belonged to a new species. In 1978 it was named Australopithecus afarensis, and fossils from over 300 individuals have since been placed in it. These hominins lived in eastern Africa roughly 3.85 to 2.95 million years ago. Footprints at Laetoli, Tanzania, are widely attributed to her species and show upright walking.",
+    "Lucy has become one of the best-known fossils on Earth. She lives at the National Museum of Ethiopia in Addis Ababa, and she is still a reminder that a few good bones can rewrite our family story."
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "prehistoric-mary-anning",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "Mary Anning: The Fossil Hunter Left Out",
+   "hook": "She dug up sea monsters as a teenager, but the scientific world kept her at arm's length.",
+   "year": "1811\u20131847",
+   "tags": [
+    "mary anning",
+    "ichthyosaur",
+    "plesiosaur",
+    "lyme regis",
+    "women in science",
+    "fossils"
+   ],
+   "sources": [
+    {
+     "title": "Natural History Museum: Mary Anning, unsung hero",
+     "url": "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html"
+    },
+    {
+     "title": "Geological Society: Temnodontosaurus found 1811-1812",
+     "url": "https://geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/first-discoveries/temmodontosaurus"
+    },
+    {
+     "title": "Geological Society: Mary Anning (1799-1847)",
+     "url": "https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning"
+    },
+    {
+     "title": "Smithsonian Magazine: Mary Anning, an Amazing Fossil Hunter",
+     "url": "https://www.smithsonianmag.com/science-nature/mary-anning-an-amazing-fossil-hunter-60691902/"
+    }
+   ],
+   "lesson": "Credit tends to follow status, not effort, so document your own work and credit others generously.",
+   "gallery": [
+    {
+     "src": "media/prehistoric-mary-anning-0.jpg",
+     "caption": "Lyme Regis, whose crumbling cliffs hold Jurassic marine fossils."
+    },
+    {
+     "src": "media/prehistoric-mary-anning-1.jpg",
+     "caption": "Joseph found the skull in 1811 (Mary was 12); Mary found the rest in 1812."
+    },
+    {
+     "src": "media/prehistoric-mary-anning-2.jpg",
+     "caption": "In December 1823 Mary found the first complete plesiosaur skeleton."
+    },
+    {
+     "src": "media/prehistoric-mary-anning-3.jpg",
+     "caption": "Men presented her finds; the Geological Society did not admit women then."
+    }
+   ],
+   "body": [
+    "Lyme Regis, on England's Dorset coast, has cliffs that crumble after storms and reveal ancient creatures. Mary Anning was born there on May 21, 1799, into a poor family. Her father, Richard, sold fossils to tourists and taught Mary and her brother Joseph to hunt for them.",
+    "Richard died in 1810, leaving the family in debt and dependent on parish relief. Fossils went from a sideline to a way to eat.",
+    "In autumn 1811, when Mary was 12, her brother Joseph found a skull about four feet long. In November 1812, at 13, Mary found the rest of the creature, including the backbone and ribs, and dug it out. It was an ichthyosaur, a marine reptile that looked a bit like a dolphin. A local landowner paid \u00a323 for it, and it later reached the Natural History Museum in London.",
+    "Experts studied the specimen, and Everard Home described it to the Royal Society in 1814. By about 1820 the animal had been named Ichthyosaurus. The people who published on it were gentlemen of science, not the girl who found it.",
+    "In December 1823, Mary found something even stranger: the first complete skeleton of a Plesiosaurus, with a long neck and small head. The great French anatomist Georges Cuvier doubted it was real. Mary was not invited to the Geological Society of London's special meeting about it. The find was described to the Society in February 1824.",
+    "Her list of finds kept growing. She found a flying reptile in December 1828, the first pterosaur found outside Germany, and she worked out that odd stones called coprolites were fossilized droppings. Her shop and her knowledge drew visitors interested in fossils.",
+    "Still, she never published a scientific paper under her own name, and the Geological Society did not admit women in her time. Late in life, scientists raised money for annuities to support her. She died of breast cancer in 1847, at 47, and the Society's president marked her death in an address a year later, a rare honor for someone who was never a member.",
+    "Her story shows how much science depends on people who never get the title. Today the Natural History Museum and Lyme Regis both honor her, and a statue of Mary and her dog was unveiled there in 2022."
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "prehistoric-sue-trex",
+   "type": "video",
+   "category": "Prehistoric",
+   "title": "Sue: The T. Rex Worth $8.4 Million",
+   "hook": "A flat tire led to the best T. rex ever found. Then came a raid, a trial, and an auction.",
+   "year": "1990\u20131997",
+   "tags": [
+    "t-rex",
+    "fossils",
+    "field museum",
+    "chicago",
+    "dinosaurs",
+    "auction"
+   ],
+   "sources": [
+    {
+     "title": "Britannica: Sue (dinosaur skeleton)",
+     "url": "https://www.britannica.com/topic/Sue"
+    },
+    {
+     "title": "Field Museum: SUE the T. rex",
+     "url": "https://www.fieldmuseum.org/blog/sue-t-rex"
+    },
+    {
+     "title": "Discover Wildlife: Sue's discovery, the FBI and the court case",
+     "url": "https://www.discoverwildlife.com/prehistoric-life/sue-trex-discovery"
+    },
+    {
+     "title": "Christian Science Monitor, May 20, 1992: FBI seizes dinosaur skeleton",
+     "url": "https://m.csmonitor.com/1992/0520/20082.html"
+    },
+    {
+     "title": "Wikipedia: Sue (dinosaur)",
+     "url": "https://en.wikipedia.org/wiki/Sue_(dinosaur)"
+    }
+   ],
+   "lesson": "Unclear ownership can turn a great find into a years-long fight, so settle who owns what in writing before the work begins.",
+   "video": {
+    "src": "media/prehistoric-sue-trex.mp4",
+    "poster": "media/prehistoric-sue-trex.jpg"
+   },
+   "paragraphs": [
+    "In August 1990, a flat tire stranded a fossil crew in South Dakota. That bad luck led Sue Hendrickson to the most complete Tyrannosaurus rex ever found.",
+    "Bones stuck out of the cliff. The team dug for about seventeen days. The skeleton was named Sue, after its finder, and it was about sixty-seven million years old.",
+    "But whose bones were they? The land belonged to a rancher, and it was held in trust by the federal government. The $5,000 deal had never gotten federal approval.",
+    "On May 14, 1992, federal agents and the National Guard seized the skeleton. Courts later ruled that the rancher, Maurice Williams, kept ownership. He put Sue up for auction.",
+    "On October 4, 1997, bidding at Sotheby's in New York ended in about eight minutes. Chicago's Field Museum won at $8,362,500, helped by McDonald's, Disney and donors.",
+    "Sue's bones tell a hard life. Ribs broke and healed. A tendon tore. Holes in the jaw were once blamed on bites, but infection is now the favored cause.",
+    "Since May 17, 2000, visitors in Chicago have come to see Sue, a T. rex that lived roughly thirty years. Even after sixty-seven million years, she still draws a crowd."
+   ],
+   "transcript": "In August 1990, a flat tire stranded a fossil crew in South Dakota. That bad luck led Sue Hendrickson to the most complete Tyrannosaurus rex ever found. Bones stuck out of the cliff. The team dug for about seventeen days. The skeleton was named Sue, after its finder, and it was about sixty-seven million years old. But whose bones were they? The land belonged to a rancher, and it was held in trust by the federal government. The $5,000 deal had never gotten federal approval. On May 14, 1992, federal agents and the National Guard seized the skeleton. Courts later ruled that the rancher, Maurice Williams, kept ownership. He put Sue up for auction. On October 4, 1997, bidding at Sotheby's in New York ended in about eight minutes. Chicago's Field Museum won at $8,362,500, helped by McDonald's, Disney and donors. Sue's bones tell a hard life. Ribs broke and healed. A tendon tore. Holes in the jaw were once blamed on bites, but infection is now the favored cause. Since May 17, 2000, visitors in Chicago have come to see Sue, a T. rex that lived roughly thirty years. Even after sixty-seven million years, she still draws a crowd."
   },
   {
    "id": "recent-artemis-2",

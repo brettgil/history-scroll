@@ -4,8 +4,8 @@ You are an independent fact-checker. You did NOT write these stories. Assume not
 reliable source. Today is 2026-12-10. Read /home/claude/hs/SPEC.md for the story format.
 
 For each story file you are given (/home/claude/hs/stories/<id>.json):
-1. List every factual statement in the spoken/visible text: `scenes[].narration` (video) or `body[]` and
-   `gallery[].caption` (text), plus `title`, `hook`, `year`.
+1. List every factual statement in the spoken/visible text: `scenes[].narration` (video), `body[]` and
+   `gallery[].caption` (text), or `story`/`lesson`/`try` (idea), plus `title`, `hook`, `year`, `lesson`.
 2. Verify each against reliable sources with WebSearch/WebFetch. Use the story's `sources` but also look for an
    independent second source for numbers, dates, names and quotes. Prefer primary/authoritative sources.
 3. Fix the JSON in place:
@@ -14,6 +14,8 @@ For each story file you are given (/home/claude/hs/stories/<id>.json):
    - Any sentence that closely mirrors a source's wording -> rewrite it in fresh words.
    - Image prompts: fix anything anachronistic or misleading (wrong era clothing/tech, wrong place); make sure no
      prompt asks for text/logos or a close-up recognizable face of a real named person.
+   - Dates must be US style ("January 12, 1961"), never "12 January 1961". Fix any you find.
+   - The `lesson` must follow honestly from the facts; no overclaiming (e.g. 'this proves...').
    - Keep the style, length limits and JSON structure. Keep narration flowing naturally when read aloud.
    - Update `sources` to the URLs that actually support the final text (3-6).
 4. Check the file still parses: python3 -c "import json;json.load(open('<file>'))"

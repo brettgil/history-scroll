@@ -1,0 +1,86 @@
+{
+  "id": "lesson-tylenol-1982",
+  "type": "video",
+  "category": "Lessons",
+  "title": "Tylenol's 31-Million-Bottle Recall",
+  "hook": "A deadly 1982 mystery, a case never solved, and a company that put safety ahead of sales.",
+  "year": "1982",
+  "tags": [
+    "crisis management",
+    "leadership",
+    "chicago",
+    "recall",
+    "trust"
+  ],
+  "style": "Early-1980s documentary color photography, slightly grainy film look, fluorescent pharmacy lighting, muted period colors, no brand logos or readable labels anywhere",
+  "sources": [
+    {
+      "title": "PBS NewsHour: Tylenol murders, 1982",
+      "url": "https://www.pbs.org/newshour/health/tylenol-murders-1982."
+    },
+    {
+      "title": "HISTORY: Extra-Strength Tylenol poisonings, 1982",
+      "url": "https://history.com/news/extra-strength-tylenol-poisonings-1982"
+    },
+    {
+      "title": "Wikipedia: Chicago Tylenol murders",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
+    },
+    {
+      "title": "Knowledge at Wharton: Tylenol and the legacy of J&J's James Burke",
+      "url": "https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/"
+    },
+    {
+      "title": "Ronald Reagan Presidential statement signing the Federal Anti-Tampering Act (October 1983)",
+      "url": "https://www.presidency.ucsb.edu/documents/statement-signing-the-federal-anti-tampering-act"
+    },
+    {
+      "title": "EBSCO Research Starters: Seven people die after taking cyanide-laced Tylenol",
+      "url": "https://ebsco.com/research-starters/history/seven-people-die-after-taking-cyanide-laced-tylenol"
+    }
+  ],
+  "lesson": "When trust is your most valuable asset, putting people first and communicating openly can be worth a large short-term cost. Tylenol recovered, but one success story, partly told by its own leader, guarantees nothing.",
+  "claims": [
+    "Seven people in the Chicago area died after taking cyanide-laced Extra-Strength Tylenol capsules; the first deaths were on September 29, 1982 and the last victims died within days (PBS lists the seventh death in early October). (https://www.pbs.org/newshour/health/tylenol-murders-1982. ; https://history.com/news/extra-strength-tylenol-poisonings-1982)",
+    "The poison was added after the product left the factory; Wikipedia counts five bottles linked to the deaths. (https://en.wikipedia.org/wiki/Chicago_Tylenol_murders)",
+    "J&J warned hospitals and distributors, halted production and advertising, and announced a nationwide recall on October 5, 1982. (https://en.wikipedia.org/wiki/Chicago_Tylenol_murders)",
+    "The recall covered about 31 million bottles (sources describe this as bottles in circulation) - called the largest consumer product recall in U.S. history at the time. (https://history.com/news/extra-strength-tylenol-poisonings-1982 ; https://en.wikipedia.org/wiki/Chicago_Tylenol_murders)",
+    "Cost: Wharton says J&J spent $100 million; EBSCO says $240 million; Wikipedia gives over $100 million retail value. Hedged as roughly $100 million or more. (https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/ ; https://ebsco.com/research-starters/history/seven-people-die-after-taking-cyanide-laced-tylenol)",
+    "Burke contacted the heads of the network news divisions, met the FBI and FDA directors, and credited the company credo (customers first), according to his own 2004 recollection. (https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/)",
+    "Tylenol returned in tamper-resistant triple-sealed packaging within about two to three months (Wikipedia: November 1982; Wharton: two months after recall; EBSCO: January 1983); many drug makers replaced capsules with solid caplets. (https://en.wikipedia.org/wiki/Chicago_Tylenol_murders ; https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/ ; https://ebsco.com/research-starters/history/seven-people-die-after-taking-cyanide-laced-tylenol)",
+    "President Reagan approved the Federal Anti-Tampering Act on October 13, 1983, making consumer product tampering a federal crime; the FDA also adopted tamper-resistant packaging rules for many OTC drugs. (https://www.presidency.ucsb.edu/documents/statement-signing-the-federal-anti-tampering-act ; https://history.com/news/extra-strength-tylenol-poisonings-1982)",
+    "The case was never solved; James Lewis was convicted of extortion over a ransom letter but never charged with the poisonings. (https://en.wikipedia.org/wiki/Chicago_Tylenol_murders ; https://www.pbs.org/newshour/health/tylenol-murders-1982.)",
+    "Market share fell from about 35% to under 8% (Wharton: 7%) and rebounded to about 30% by mid-1983 and 35% by the end of 1983. (https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/)",
+    "Wharton notes much of the account of Burke's actions rests on his own recollections. (https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/)"
+  ],
+  "scenes": [
+    {
+      "narration": "Starting on September 29th, 1982, seven people in the Chicago area died after taking Extra-Strength Tylenol capsules that someone had laced with cyanide.",
+      "image": "Quiet suburban Chicago neighborhood at dusk in 1982, modest brick homes and parked station wagons, one lit kitchen window glowing warmly, bare autumn trees, still and somber atmosphere, no people visible."
+    },
+    {
+      "narration": "Investigators found the poison was added after the bottles left the factory, and only a few were involved. But nobody could tell which shelves were safe, and fear spread nationwide.",
+      "image": "1982 pharmacy aisle under fluorescent light, shelves of plain white unlabeled medicine bottles, an anonymous shopper seen from behind hesitating before the shelf, tense quiet mood, no brand names or readable labels."
+    },
+    {
+      "narration": "Johnson and Johnson's chairman, James Burke, put safety first. The company warned hospitals and the public, halted production and advertising, and on October 5th announced a nationwide recall.",
+      "image": "Early-1980s corporate boardroom, executives in wide-lapel suits around a long wooden table seen from behind, a speakerphone and ashtrays, venetian blinds with striped light, tense urgent mood."
+    },
+    {
+      "narration": "The recall covered about 31 million bottles, at a cost of roughly one hundred million dollars or more. Burke also kept network news chiefs informed, guided by the company's written credo.",
+      "image": "1982 warehouse loading dock, anonymous workers in work shirts stacking plain cardboard cartons onto pallets and trucks, fluorescent lights, forklift, long rows of boxes with no markings, documentary realism."
+    },
+    {
+      "narration": "Within a few months, Tylenol returned in sealed, tamper-resistant packaging. Many makers switched to solid caplets. In 1983, Congress made product tampering a federal crime, and new federal rules followed.",
+      "image": "1980s packaging factory line, anonymous workers in hairnets watching plain unmarked bottles receive foil seals on a conveyor belt, bright industrial lighting, clean precise atmosphere, no logos or text."
+    },
+    {
+      "narration": "The case was never solved. No one has been charged with the poisonings. We remember the seven victims, and their families, who lost them without answers.",
+      "image": "Dim 1980s police investigation office at night, a desk lamp, stacked blank evidence boxes and a corkboard with indistinct abstract shapes and no writing, rain on the window, quiet respectful mood, no people."
+    },
+    {
+      "narration": "Tylenol's market share rebounded within about a year. Business schools often teach it as a model: in a crisis, put people first and accept the cost. Much of that story comes from Burke himself.",
+      "image": "Bright early-1980s pharmacy shelf stocked with neat rows of sealed, plain white boxes, an anonymous customer seen from behind calmly taking one, warm clean light, hopeful and reassuring mood, no brand names."
+    }
+  ]
+}

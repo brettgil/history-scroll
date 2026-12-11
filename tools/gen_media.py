@@ -24,7 +24,7 @@ def jobs_for(s):
     d = os.path.join(ROOT, "media", s["id"])
     os.makedirs(d, exist_ok=True)
     jobs = []
-    shots = s["scenes"] if s["type"] == "video" else s["gallery"]
+    shots = s["scenes"] if s["type"] == "video" else s["gallery"] if s["type"] == "text" else [{"image": s["image"]}]
     for i, sc in enumerate(shots):
         out = os.path.join(d, f"img{i}.png")
         if not os.path.exists(out):
@@ -41,7 +41,7 @@ def run(job):
     if kind == "img":
         retry(image, payload, out)
     else:
-        retry(tts, payload, out, voice="Charon", style="", model=os.environ.get("TTS_MODEL", "gemini-3.8-flash-tts"))
+        retry(tts, payload, out, voice="Charon", style="", model=os.environ.get("TTS_MODEL", "gemini-2.5-flash-preview-tts"))
     print("  done", os.path.relpath(out, ROOT), flush=True)
 
 if __name__ == "__main__":

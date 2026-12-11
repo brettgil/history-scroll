@@ -1,0 +1,44 @@
+{
+  "id": "idea-kodak-digital",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "Kodak Invented the Digital Camera",
+  "hook": "Kodak built one in 1975. Why did it still go bankrupt?",
+  "year": "1975–2012",
+  "tags": [
+    "business",
+    "kodak",
+    "disruption",
+    "innovation"
+  ],
+  "style": "Faded 1970s snapshot-photo look, warm color cast, soft focus, white border, film grain.",
+  "sources": [
+    {
+      "title": "NBC News: Digital camera turns 30",
+      "url": "https://www.nbcnews.com/id/wbna9261340"
+    },
+    {
+      "title": "IEEE Spectrum: How the digital camera transformed our concept of history",
+      "url": "https://spectrum.ieee.org/amp/how-the-digital-camera-transformed-our-concept-of-history-2650280188"
+    },
+    {
+      "title": "Wikipedia: Eastman Kodak",
+      "url": "https://en.wikipedia.org/wiki/Eastman_Kodak"
+    }
+  ],
+  "claims": [
+    "In 1975 Kodak engineer Steven Sasson built a toaster-sized prototype digital camera weighing about 8 pounds (https://www.nbcnews.com/id/wbna9261340)",
+    "It captured 0.01 megapixel black-and-white images onto cassette tape, taking about 23 seconds (https://www.nbcnews.com/id/wbna9261340)",
+    "Sasson estimated image quality would not compete with film until roughly 1990 to 1995 (https://spectrum.ieee.org/amp/how-the-digital-camera-transformed-our-concept-of-history-2650280188)",
+    "Sasson recalled executives doubting people would want to view pictures on a television, a recollection that is his own account (https://petapixel.com/2017/09/21/kodak-said-digital-photography-1975/)",
+    "Kodak amassed over 1,000 digital-imaging patents and became the leading U.S. digital camera seller by 2004 (https://www.nbcnews.com/id/wbna9261340)",
+    "Kodak filed for Chapter 11 on January 19, 2012 (https://en.wikipedia.org/wiki/Eastman_Kodak)",
+    "Explanations for its decline include reluctance to undercut profitable film, price pressure from Fujifilm, thin digital margins, failed diversification and a poorly regarded inkjet printer strategy; the claim Kodak refused to invest in digital is called a misconception (https://en.wikipedia.org/wiki/Eastman_Kodak)",
+    "Kodak sold many patents for about $525 million during bankruptcy and emerged on September 3, 2013 (https://en.wikipedia.org/wiki/Eastman_Kodak)"
+  ],
+  "idea": "Kodak and the Digital Camera",
+  "story": "By 1975, Kodak engineer Steve Sasson had built a toaster-sized, 8-pound camera that saved a 0.01-megapixel image to tape. Kodak later led U.S. digital camera sales, but filed for bankruptcy on January 19, 2012. Accounts differ on why: protecting its film business, Fujifilm's pricing, thin digital margins and costly diversification all get blamed. The tidy myth that Kodak ignored digital doesn't match the record.",
+  "lesson": "Having the invention isn't enough; a company also needs a business model for it. Be wary of any single, tidy explanation for why a company failed.",
+  "try": "Name one product of yours that could be undercut by something new, and sketch how you'd earn money from the replacement.",
+  "image": "A vintage 1970s laboratory bench with a bulky handmade camera prototype wired to a cassette recorder and a small television, a technician seen from behind, warm tungsten light, period-accurate equipment, vertical composition, no text."
+}

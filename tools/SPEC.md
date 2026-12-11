@@ -13,6 +13,10 @@ Topics: history, space, Chicago history, LEGO company history, recent events. No
 - No legends presented as fact. If a famous story is a myth (e.g. Mrs. O'Leary's cow), say so.
 - Write everything in your own words. Do not copy sentences from sources.
 
+## Style rules (US audience)
+- Write dates the American way: "January 12, 1961" or "January 12th" — never "12 January 1961".
+- Use US spelling and US units first (miles, feet, °F), metric in parentheses only if useful.
+
 ## Output: one JSON file per story at /home/claude/hs/stories/<id>.json
 
 Common fields:
@@ -20,13 +24,14 @@ Common fields:
 {
   "id": "chicago-raising-streets",          // kebab-case, matches filename
   "type": "video" | "text",
-  "category": "Chicago" | "Space" | "History" | "LEGO" | "Recent",
+  "category": "Chicago" | "Space" | "History" | "LEGO" | "Recent" | "Prehistoric" | "Geography" | "Lessons",
   "title": "The Year Chicago Jacked Itself Up",   // short, punchy, max ~45 chars
   "hook": "One-line teaser shown on the card (max ~90 chars)",
   "year": "1858–1860s",                     // display string
   "tags": ["engineering","sewers"],          // 3-6 lowercase search tags
   "style": "Visual style for ALL images in this story, one sentence. e.g. 'Cinematic photoreal 1860s scene, warm sepia tones, film grain, dramatic gaslight' ",
   "sources": [ {"title": "...", "url": "https://..."} ],   // 3-6 real URLs you opened
+  "lesson": "One or two sentences: a practical, honest takeaway a reader can apply in life or work. No preaching, no invented facts.",
   "claims": [ "Each key factual claim as a short sentence, with the source URL that supports it in parentheses" ]
 }
 ```
@@ -59,3 +64,15 @@ documentary narration, short plain sentences, a satisfying payoff at the end. ~1
 - No gore, no graphic death; disasters shown through scale, smoke, ruins, aftermath.
 
 When done, run: python3 -c "import json;json.load(open('<file>'))" on each file to check it parses.
+
+### type "idea" (micro-lesson card, Deepstash style; category "Lessons")
+A single screen the reader absorbs in ~30 seconds. A true, sourced story or research finding that teaches one idea.
+```json
+"idea": "Name of the idea, e.g. 'Chesterton's Fence'",
+"story": "2-4 sentences: the true anecdote or finding behind it (55-90 words).",
+"lesson": "1-2 sentences: what it teaches.",
+"try": "One concrete thing to do today (max ~25 words).",
+"image": "image prompt (one picture)"
+```
+Common fields still apply (title can equal the idea name; hook is a one-line teaser). If an origin story is
+disputed or embellished (many are), say so plainly or choose a better-documented example.

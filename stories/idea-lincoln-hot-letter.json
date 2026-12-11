@@ -1,0 +1,38 @@
+{
+  "id": "idea-lincoln-hot-letter",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "Lincoln's Unsent Letter",
+  "hook": "Frustrated after Gettysburg, Lincoln wrote it all down, then never sent it.",
+  "year": "July 14, 1863",
+  "tags": [
+    "leadership",
+    "self-control",
+    "lincoln",
+    "civil war"
+  ],
+  "style": "Painterly 19th century oil-portrait look, dark umber and candlelight glow, visible brushstrokes.",
+  "sources": [
+    {
+      "title": "Library of Congress: Lincoln to Meade, July 14, 1863",
+      "url": "https://www.loc.gov/item/mal2480600/"
+    },
+    {
+      "title": "American Battlefield Trust: Lincoln's Unsent Letter to George Meade",
+      "url": "https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade"
+    }
+  ],
+  "claims": [
+    "The draft letter from Abraham Lincoln to Gen. George G. Meade is dated July 14, 1863, a little after Gettysburg (https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade)",
+    "Lincoln believed Meade had let Lee's army escape across the river and wrote that Meade's 'golden opportunity' was gone (https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade)",
+    "The letter responds to Meade asking Halleck to relieve him of command after feeling censured (https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade)",
+    "Lincoln endorsed the envelope 'To Gen. Meade, never sent, or signed' (https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade)",
+    "The Abraham Lincoln Papers at the Library of Congress hold the item, catalogued as 'Meade's failure to pursue Lee' (https://www.loc.gov/item/mal2480600/)",
+    "The Trust describes writing and shelving such letters as a habit Lincoln used to cope with frustration (https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade)"
+  ],
+  "idea": "The Unsent Letter",
+  "story": "On July 14, 1863, days after the Union victory at Gettysburg, Abraham Lincoln drafted a sharp letter to General George Meade. He felt Meade had let Lee's army escape, and wrote that his 'golden opportunity' was gone. Lincoln then set the letter aside, marking the envelope 'To Gen. Meade, never sent, or signed.' It survives in his papers at the Library of Congress.",
+  "lesson": "Writing out your anger can let it out without aiming it at someone. After a night's rest, you can decide whether the message deserves to exist.",
+  "try": "Next time you're furious at someone, write the full angry message somewhere it can't send, and reread it tomorrow.",
+  "image": "A tall man in a dark 1860s frock coat seen from behind, writing at a cluttered desk by oil lamp in a Washington office, an unsent folded letter set aside, a window showing night, vertical composition, no text."
+}

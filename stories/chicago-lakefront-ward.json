@@ -1,0 +1,77 @@
+{
+  "id": "chicago-lakefront-ward",
+  "type": "video",
+  "category": "Chicago",
+  "title": "The Man Who Saved Chicago's Lakefront",
+  "hook": "A mail-order merchant, an 1836 map, and four Supreme Court wins kept downtown open.",
+  "year": "1836–1910",
+  "tags": [
+    "chicago",
+    "grant park",
+    "lakefront",
+    "law",
+    "montgomery ward"
+  ],
+  "style": "Turn-of-the-century photoreal scene, early 1900s Chicago, sparkling Lake Michigan blues, crisp natural daylight, fine detail, slight vintage color grading",
+  "sources": [
+    {
+      "title": "Illinois Supreme Court Historical Preservation: Montgomery Ward and the Chicago Lake Front",
+      "url": "https://www.illinoiscourts.gov/News/681/Illinois-Supreme-Court-History-Montgomery-Ward-and-the-Chicago-Lake-Front/news-detail/"
+    },
+    {
+      "title": "WBEZ Chicago: December 21, 1910: Open, clear, and free",
+      "url": "https://www.wbez.org/stories/december-21-1910-open-clear-and-free/167d11f5-c377-453d-a62f-9cb4a684f977"
+    },
+    {
+      "title": "Encyclopedia of Chicago: Grant Park",
+      "url": "https://encyclopedia.chicagohistory.org/pages/300063.html"
+    },
+    {
+      "title": "Wikipedia: Aaron Montgomery Ward",
+      "url": "https://en.wikipedia.org/wiki/Aaron_Montgomery_Ward"
+    }
+  ],
+  "lesson": "Old, unglamorous documents can carry real power. A persistent person who knows the paperwork and keeps showing up can help protect something shared for generations.",
+  "claims": [
+    "In 1836, as unsold land was being sold to help pay for the Illinois and Michigan Canal, a map marked the land east of Michigan Avenue 'Public Ground - A Common to remain forever Open, Clear & free of any buildings or other Obstructions Whatever.' (https://www.illinoiscourts.gov/News/681/Illinois-Supreme-Court-History-Montgomery-Ward-and-the-Chicago-Lake-Front/news-detail/ ; WBEZ credits the canal commissioners)",
+    "The area was first called Lake Park and later renamed Grant Park; sources differ on the year (1899 vs. 1901). (https://www.illinoiscourts.gov/News/681/Illinois-Supreme-Court-History-Montgomery-Ward-and-the-Chicago-Lake-Front/news-detail/ ; https://en.wikipedia.org/wiki/Grant_Park_(Chicago))",
+    "For much of the 1800s the city neglected the land; after the 1871 fire it held debris, Illinois Central Railroad cars and a shed. (https://encyclopedia.chicagohistory.org/pages/300063.html)",
+    "Ward, a mail-order merchant whose office faced the park, cited the 1836 designation and sued in 1890. (https://www.wbez.org/stories/december-21-1910-open-clear-and-free/167d11f5-c377-453d-a62f-9cb4a684f977 ; https://encyclopedia.chicagohistory.org/pages/300063.html)",
+    "In City of Chicago v. Ward (1897), the Illinois Supreme Court granted Ward's injunction against future construction but exempted the Art Institute, since all landowners had consented. (https://www.illinoiscourts.gov/News/681/Illinois-Supreme-Court-History-Montgomery-Ward-and-the-Chicago-Lake-Front/news-detail/)",
+    "Later Illinois Supreme Court wins: Bliss v. Ward (1902, no National Guard armory), Ward v. Field Museum (1909, no Field museum in the park) and South Park Commissioners v. Montgomery Ward & Co. (1910). (https://www.illinoiscourts.gov/News/681/Illinois-Supreme-Court-History-Montgomery-Ward-and-the-Chicago-Lake-Front/news-detail/)",
+    "WBEZ reports the court upheld Ward again on December 21, 1910, and the Field Museum was later built on new landfill south of 12th Street. (https://www.wbez.org/stories/december-21-1910-open-clear-and-free/167d11f5-c377-453d-a62f-9cb4a684f977)",
+    "The new Field Museum opened in 1921. (https://encyclopedia.chicagohistory.org/pages/300063.html)",
+    "Ward died on December 7, 1913. (https://en.wikipedia.org/wiki/Aaron_Montgomery_Ward)",
+    "Four Illinois Supreme Court decisions involving Ward, 1897 to 1910; sources differ on exact boundaries of the 1836 public ground and on how many separate suits Ward filed; Ward's 1890 suit took until 1897 to reach the state Supreme Court. (https://www.illinoiscourts.gov/News/681/Illinois-Supreme-Court-History-Montgomery-Ward-and-the-Chicago-Lake-Front/news-detail/ ; https://encyclopedia.chicagohistory.org/pages/300063.html)"
+  ],
+  "scenes": [
+    {
+      "narration": "Chicago's downtown lakefront is open lawn, not a wall of buildings. That is no accident. It exists thanks to a notation on a map from 1836, and one stubborn businessman.",
+      "image": "Wide early-1900s view of Chicago's lakefront from above the shoreline, broad green lawns beside brilliant blue Lake Michigan, the downtown skyline of tall masonry buildings in the distance, strolling anonymous people in Edwardian clothing, clear daylight."
+    },
+    {
+      "narration": "That year, a map made while Illinois sold land to help fund a canal marked the shore east of Michigan Avenue as public ground, to stay forever open, clear and free.",
+      "image": "1836 frontier Chicago surveying scene, a wooden table by a window with a large hand-drawn map showing only lines and shading and no writing, men in 1830s coats seen from behind, a quill, soft lamplight, Lake Michigan visible outside."
+    },
+    {
+      "narration": "By the 1880s, the land was a mess. Fire rubble, railroad tracks and sheds covered it. Mail-order merchant Aaron Montgomery Ward, whose office faced the park, decided to act.",
+      "image": "1880s Chicago Lake Front scene, piles of rubble, railroad tracks with a steam locomotive and drifting smoke, wooden sheds, horse-drawn wagons, tall Michigan Avenue buildings behind, dusty hazy light, anonymous workers in the distance."
+    },
+    {
+      "narration": "Ward sued in 1890, citing the old map. In 1897, the Illinois Supreme Court sided with him, allowing exceptions such as the Art Institute, whose construction all landowners had approved.",
+      "image": "1890s state supreme court courtroom, dark carved wood paneling, black-robed judges at a raised bench in the distance, a gentleman in a dark suit and bowler hat standing seen from behind before them, shafts of daylight through tall windows."
+    },
+    {
+      "narration": "Ward kept winning. The court blocked a National Guard armory in 1902, then a Field Museum in the park in 1909. A 1910 ruling sided with Ward again. Each time, the old map held.",
+      "image": "Early 1900s Chicago, a fenced open green lawn along Michigan Avenue with surveying stakes and rope marking an empty building site, horse-drawn carriages and anonymous pedestrians in Edwardian dress passing, tall buildings behind, bright daylight."
+    },
+    {
+      "narration": "The museum went on new landfill farther south instead, as Grant Park was extended in that direction. The Field Museum opened on that new ground in 1921.",
+      "image": "1910s lakefront landfill operation, steam shovels and horse-drawn carts dumping fill along a new shoreline, anonymous workers in caps, sparkling blue Lake Michigan with a breakwater, early skyline in the haze."
+    },
+    {
+      "narration": "Ward died in 1913, but the principle he defended still shapes Grant Park. One determined citizen, armed with an old document, helped keep Chicago's front yard public.",
+      "image": "Golden-hour view of anonymous Edwardian families strolling and picnicking on the wide lawns of Grant Park, Lake Michigan glittering behind, Michigan Avenue skyline in the distance, warm light, peaceful mood."
+    }
+  ]
+}

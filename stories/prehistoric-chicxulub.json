@@ -1,0 +1,88 @@
+{
+  "id": "prehistoric-chicxulub",
+  "type": "video",
+  "category": "Prehistoric",
+  "title": "The Rock That Ended the Dinosaurs",
+  "hook": "A thin layer of clay in Italy exposed a 66-million-year-old disaster.",
+  "year": "66 million years ago",
+  "tags": [
+    "asteroid",
+    "extinction",
+    "chicxulub",
+    "alvarez",
+    "dinosaurs",
+    "impact"
+  ],
+  "style": "Epic realistic prehistoric and space art, fiery orange sky, volumetric smoke, dramatic scale, painterly cinematic lighting.",
+  "sources": [
+    {
+      "title": "UC Berkeley Understanding Science: The eye of the storm",
+      "url": "https://undsci.berkeley.edu/asteroids-and-dinosaurs-unexpected-twists-and-an-unfinished-story/the-eye-of-the-storm/"
+    },
+    {
+      "title": "Wikipedia: Chicxulub crater",
+      "url": "https://en.wikipedia.org/wiki/Chicxulub_crater"
+    },
+    {
+      "title": "AAPG Explorer: Penfield's account of finding the crater",
+      "url": "https://explorer.aapg.org/story/articleid/55293"
+    },
+    {
+      "title": "Hildebrand et al. 1991, Geology (University of Arizona record)",
+      "url": "https://experts.arizona.edu/en/publications/chicxulub-crater-a-possible-cretaceoustertiary-boundary-impact-cr/"
+    },
+    {
+      "title": "Smithsonian Magazine: What happened seconds, hours, weeks after the asteroid hit",
+      "url": "https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/"
+    },
+    {
+      "title": "National Geographic: The last day of the dinosaurs' reign",
+      "url": "https://www.nationalgeographic.com/science/article/last-day-dinosaurs-reign-captured-stunning-detail"
+    }
+  ],
+  "lesson": "A bold idea earns trust slowly: it took about a decade of independent evidence, including the crater itself, to make the case.",
+  "claims": [
+    "In 1980 Luis and Walter Alvarez and colleagues reported a worldwide iridium spike at the K-Pg boundary and proposed an asteroid impact caused the extinction (https://undsci.berkeley.edu/asteroids-and-dinosaurs-unexpected-twists-and-an-unfinished-story/the-eye-of-the-storm/; https://en.wikipedia.org/wiki/Chicxulub_crater)",
+    "Many paleontologists rejected the idea at first (https://en.wikipedia.org/wiki/Chicxulub_crater)",
+    "Geophysicist Glen Penfield found a roughly 112-mile (180 km) circular feature in Pemex data in 1978; it was not accepted as an impact structure then (https://en.wikipedia.org/wiki/Chicxulub_crater)",
+    "Hildebrand, Penfield and colleagues published the crater identification in Geology in September 1991 after finding shock-metamorphosed rock in drill samples (https://en.wikipedia.org/wiki/Chicxulub_crater)",
+    "The crater is about 110+ miles across, roughly half under the Gulf of Mexico (https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/)",
+    "The impactor was over 6 miles wide (https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/)",
+    "The impact was about 66 million years ago (66.043 million years in a 2013 study) (https://en.wikipedia.org/wiki/Chicxulub_crater)",
+    "About 40 minutes after impact, ejected spherules began falling back, heating the air; tsunami reached the Gulf coast within about 10 hours (https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/)",
+    "Wildfires occurred; charcoal found in crater core (https://www.nationalgeographic.com/science/article/last-day-dinosaurs-reign-captured-stunning-detail)",
+    "Dust and soot may have blocked sunlight for a year or so; photosynthesis collapsed (https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/)",
+    "About 75 percent of species vanished, including all non-avian dinosaurs (https://www.smithsonianmag.com/science-nature/what-happened-seconds-hours-weeks-after-dino-killing-asteroid-hit-earth-180960032/; https://en.wikipedia.org/wiki/Chicxulub_crater)",
+    "A 2016 drilling expedition recovered a core from the crater's peak ring (https://en.wikipedia.org/wiki/Chicxulub_crater; https://www.nationalgeographic.com/science/article/last-day-dinosaurs-reign-captured-stunning-detail)"
+  ],
+  "scenes": [
+    {
+      "narration": "In Italy, geologists found a thin band of clay marking the end of the dinosaur age. In 1980, Luis and Walter Alvarez and colleagues reported it was rich in iridium, a metal rare at Earth's surface.",
+      "image": "Geologist team as small anonymous figures in 1970s clothing examining a layered gray-and-tan cliff in a rocky Italian gorge, a thin pale clay band across the rock face, soft morning light."
+    },
+    {
+      "narration": "Their idea: a giant asteroid hit Earth, and iridium rained down worldwide. Many scientists doubted it. It would need proof, and the crime scene had to be a crater.",
+      "image": "View from low orbit: the whole curved blue Earth fills most of the frame, and a tiny bright meteor streak with a glowing trail enters the atmosphere above the Gulf of Mexico region, the asteroid itself only a small speck, true to scale"
+    },
+    {
+      "narration": "The proof was already buried in Mexico. Oil geophysicist Glen Penfield had spotted a giant ring in 1978. In 1991, researchers confirmed it was the Chicxulub impact crater.",
+      "image": "Vintage-style geophysical map room with a large anonymous scientist silhouette studying a huge circular magnetic and gravity pattern on a table, warm lamp light, rolled charts, no readable text."
+    },
+    {
+      "narration": "The rock was over six miles wide. When it struck the Yucatán, it carved a crater more than 110 miles across. Within hours, a huge tsunami raced across the Gulf.",
+      "image": "Prehistoric Yucatán coastline at impact moment, blinding fireball and rising shock-wave column over shallow sea, enormous wave racing outward, fiery orange sky."
+    },
+    {
+      "narration": "Melted rock thrown into the sky rained back down, heating the air. Scientists found charcoal in the crater, which suggests wildfires. Forests likely burned across wide areas.",
+      "image": "Late Cretaceous forest with ferns and conifers burning under a glowing red-orange sky, falling glowing debris trails, distant silhouettes of large dinosaurs fleeing, smoke."
+    },
+    {
+      "narration": "Then came the dark. Dust and soot may have blocked sunlight for a year or so. Plants and plankton failed, and food chains collapsed from the bottom up.",
+      "image": "Dim gray-brown twilight Cretaceous landscape under thick smoke clouds, withered ferns, a lone silhouetted Triceratops in murky haze, eerie muted light."
+    },
+    {
+      "narration": "About three out of four species disappeared, including every non-bird dinosaur. Birds, small mammals and others survived, and the world they inherited was ours.",
+      "image": "Dawn light breaking through thinning clouds over a green recovering landscape, small furry mammals and a small bird perched on a fern, hopeful warm glow, distant crater rim."
+    }
+  ]
+}

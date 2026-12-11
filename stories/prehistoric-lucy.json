@@ -1,0 +1,74 @@
+{
+  "id": "prehistoric-lucy",
+  "type": "text",
+  "category": "Prehistoric",
+  "title": "Lucy: The 3.2-Million-Year-Old Walker",
+  "hook": "A small arm bone in Ethiopia revealed an ancestor that walked upright long before big brains.",
+  "year": "November 24, 1974",
+  "tags": [
+    "lucy",
+    "australopithecus",
+    "human evolution",
+    "ethiopia",
+    "hadar",
+    "fossils"
+  ],
+  "style": "Warm documentary photo realism, golden Ethiopian desert light, rugged Afar landscape, detailed fossil close-ups, natural color.",
+  "sources": [
+    {
+      "title": "History.com: Lucy fossil discovered",
+      "url": "https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered"
+    },
+    {
+      "title": "ASU Institute of Human Origins: Lucy's Story",
+      "url": "https://iho.asu.edu/node/15"
+    },
+    {
+      "title": "Smithsonian Human Origins: Australopithecus afarensis",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis"
+    }
+  ],
+  "lesson": "Big breakthroughs often come from patient, systematic searching, and from noticing one small thing that doesn't fit.",
+  "claims": [
+    "Johanson and Tom Gray found Lucy on November 24, 1974 at Hadar, Ethiopia (https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered; https://iho.asu.edu/node/15)",
+    "Johanson first spotted a forearm bone (https://iho.asu.edu/node/15)",
+    "Sediments are about 3.2 million years old (ASU gives just under 3.18 million) (https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered; https://iho.asu.edu/node/15)",
+    "About 40 percent of one skeleton was recovered (https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered; https://iho.asu.edu/node/15)",
+    "Name came from the Beatles song playing during the celebration; nobody remembers who chose it (https://iho.asu.edu/node/15)",
+    "Ethiopian name Dinkinesh means 'you are marvelous' (https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered)",
+    "About 3.5 feet tall and 60-65 pounds (https://iho.asu.edu/node/15)",
+    "Femur, pelvis, ankle and vertebrae show adaptations for upright walking, including a knee suited to balancing on one leg (https://iho.asu.edu/node/15)",
+    "Species named in 1978; remains of over 300 individuals; lived about 3.85-2.95 million years ago (https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis)",
+    "Brain usually under 500 cc, about a third of a modern human's (https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis)",
+    "Long strong arms and curved fingers suited to climbing; gait details remain an open question (https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis)",
+    "Laetoli footprints in Tanzania attributed to the species (https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis)",
+    "Lucy is held at the National Museum of Ethiopia in Addis Ababa (https://www.history.com/this-day-in-history/november-24/lucy-fossil-discovered)"
+  ],
+  "body": [
+    "On the morning of November 24, 1974, anthropologist Donald Johanson and Tom Gray, his research assistant, were surveying a gully at Hadar, in the Afar region of northeastern Ethiopia. Johanson spotted a small piece of an arm bone and recognized it as hominin. Nearby were more fragments, and they kept finding more.",
+    "That night the team celebrated, and the Beatles' song \"Lucy in the Sky with Diamonds\" played over and over. The skeleton got the name Lucy. According to ASU's Institute of Human Origins, no one remembers who suggested it. In Ethiopia she is called Dinkinesh, which means \"you are marvelous.\"",
+    "The bones came from a layer about 3.2 million years old. Lucy was an adult female, and about 40 percent of her skeleton was recovered, which is very rare for a fossil that old. She stood about 3.5 feet tall and weighed an estimated 60 to 65 pounds.",
+    "Her real importance is how she moved. Her pelvis, thigh bone, knee joint, ankle and spine all point to regular walking on two legs. The knee shape is built for balancing on one leg at a time, as in walking. This was surprising because her brain was small, a fraction of the size of ours. Walking upright seems to have come well before big brains.",
+    "Lucy was no modern human, though. Her species had long, strong arms and curved fingers, which fit tree climbing. Many researchers think she spent time in both trees and open ground. How exactly her walk worked is still debated.",
+    "Lucy also belonged to a new species. In 1978 it was named Australopithecus afarensis, and fossils from over 300 individuals have since been placed in it. These hominins lived in eastern Africa roughly 3.85 to 2.95 million years ago. Footprints at Laetoli, Tanzania, are widely attributed to her species and show upright walking.",
+    "Lucy has become one of the best-known fossils on Earth. She lives at the National Museum of Ethiopia in Addis Ababa, and she is still a reminder that a few good bones can rewrite our family story."
+  ],
+  "gallery": [
+    {
+      "image": "Wide golden-hour view of the arid Hadar badlands in Ethiopia's Afar region, eroded gullies, sparse thorn scrub, a small anonymous research camp with tents, warm dusty light.",
+      "caption": "Hadar, in Ethiopia's Afar region, where Lucy was found."
+    },
+    {
+      "image": "Two anonymous field researchers in 1970s khaki clothing seen from behind crouching in a dry gully, one pointing at a small bone fragment on the ground, harsh warm morning light.",
+      "caption": "Donald Johanson and Tom Gray found the first bones on November 24, 1974."
+    },
+    {
+      "image": "Close-up macro of an ancient fossil pelvis and thigh bone on dark cloth, museum lighting, rich brown mineralized texture, shallow depth of field.",
+      "caption": "Her pelvis and leg bones show she walked upright."
+    },
+    {
+      "image": "Documentary-style scene of a small ape-like early hominin silhouetted walking upright across a sunlit savanna with trees behind, warm backlight, seen from behind at a distance, natural colors.",
+      "caption": "An artist's view of Lucy's species, about 3.2 million years ago."
+    }
+  ]
+}

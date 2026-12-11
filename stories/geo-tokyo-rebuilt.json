@@ -1,0 +1,89 @@
+{
+  "id": "geo-tokyo-rebuilt",
+  "type": "text",
+  "category": "Geography",
+  "title": "The City That Rebuilt Itself Twice",
+  "hook": "An earthquake in 1923, firebombing in 1945, and Tokyo still rose to megacity scale.",
+  "year": "1923–1964",
+  "tags": [
+    "tokyo",
+    "earthquake",
+    "wwii",
+    "reconstruction",
+    "urban planning"
+  ],
+  "style": "Modern and archival-photo realism, neon-lit Tokyo at night contrasted with grainy black-and-white ruins, high contrast, respectful and quiet",
+  "sources": [
+    {
+      "title": "nippon.com: Looking Back on the 1923 Great Kantō Earthquake",
+      "url": "https://www.nippon.com/en/japan-data/h00526/looking-back-on-the-1923-great-kanto-earthquake.html"
+    },
+    {
+      "title": "Tokyo Metropolitan Government: Recovery from the Great Kanto Earthquake",
+      "url": "https://tokyo-resilience.metro.tokyo.lg.jp/en/kanto-daishinsai/"
+    },
+    {
+      "title": "Britannica: Bombing of Tokyo",
+      "url": "https://www.britannica.com/event/Bombing-of-Tokyo"
+    },
+    {
+      "title": "Tokyo Metropolitan Government: Postwar reconstruction of Tokyo",
+      "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_2_08.pdf"
+    },
+    {
+      "title": "Tokyo Metropolitan Government: Tokyo's History, Geography, and Population",
+      "url": "https://www.metro.tokyo.jp/ENGLISH/ABOUT/HISTORY/history01.htm"
+    },
+    {
+      "title": "nippon.com: Tokyo's postwar rebuilding and the 1964 Olympics",
+      "url": "https://www.nippon.com/en/views/b08803"
+    },
+    {
+      "title": "UN DESA: Latest urbanization data reveal the world's most populous cities",
+      "url": "https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities"
+    }
+  ],
+  "lesson": "Recovery rarely follows the master plan exactly. Tokyo rebuilt through a mix of ambitious public works, scaled-back budgets and ordinary people returning, so aim for resilient basics (fire safety, open space, good infrastructure) over perfect designs.",
+  "claims": [
+    "The Great Kantō earthquake struck at 11:58 a.m. on September 1, 1923, with magnitude 7.9 (https://www.nippon.com/en/japan-data/h00526/looking-back-on-the-1923-great-kanto-earthquake.html)",
+    "Death toll depends on the count: about 105,000 dead or missing in one Japanese tally, and around 140,000 in other estimates; roughly 90 percent of deaths were from fire in the tally (https://www.nippon.com/en/japan-data/h00526/looking-back-on-the-1923-great-kanto-earthquake.html; https://www.metro.tokyo.jp/ENGLISH/ABOUT/HISTORY/history01.htm)",
+    "Fires destroyed about 3,465 hectares, around 44 percent of Tokyo City's area (https://tokyo-resilience.metro.tokyo.lg.jp/en/kanto-daishinsai/)",
+    "Shiba, Hibiya and Ueno parks helped stop fires in the city center (https://www.nippon.com/en/japan-data/h00526/looking-back-on-the-1923-great-kanto-earthquake.html)",
+    "A reconstruction bureau was set up September 2, 1923, led by Gotō Shinpei; the plan was cut from 1.5 billion yen to about 468 million yen (https://tokyo-resilience.metro.tokyo.lg.jp/en/kanto-daishinsai/)",
+    "Reconstruction included land readjustment over about 90 percent of the burned area, Shōwa-dōri, nine iron bridges over the Sumida River, new parks, and fireproof concrete 'recovery elementary schools' (https://tokyo-resilience.metro.tokyo.lg.jp/en/kanto-daishinsai/)",
+    "On March 9–10, 1945, 334 B-29s took part in the raid; 279 dropped about 1,665 tons of incendiaries; nearly 16 square miles burned; deaths were at least 80,000 and probably over 100,000; about a million people lost homes (https://www.britannica.com/event/Bombing-of-Tokyo)",
+    "By October 1945 Tokyo's population had fallen to 3.49 million, about half of its 1940 level (https://www.metro.tokyo.jp/ENGLISH/ABOUT/HISTORY/history01.htm)",
+    "War damage covered about 195 square kilometers (28 percent of the ward area) and about 710,000 buildings; a 1946 plan was scaled back after 1949 and only 1,440 hectares of land readjustment were done by 1965 (https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_2_08.pdf)",
+    "Tokyo's population passed 10 million in 1962 and the 1964 Olympics were held there (https://www.metro.tokyo.jp/ENGLISH/ABOUT/HISTORY/history01.htm)",
+    "The Tokaido Shinkansen and Metropolitan Expressway were rushed for the 1964 Games; the economy returned to prewar levels in a little over a decade (https://www.nippon.com/en/views/b08803)",
+    "The UN's 2025 World Urbanization Prospects, using a new method, ranks Jakarta first (nearly 42 million), Dhaka second (almost 40 million) and Tokyo third (33 million) (https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities)"
+  ],
+  "body": [
+    "At 11:58 a.m. on September 1, 1923, a magnitude 7.9 earthquake hit the Tokyo and Yokohama region. The shaking was only the beginning: fires spread through dense neighborhoods of wooden houses.",
+    "Counts of the dead and missing vary. One Japanese tally gives a little over 105,000, while other estimates run to about 140,000, and most deaths came from fire. Flames destroyed about 44 percent of Tokyo City's area, although parks such as Ueno, Hibiya and Shiba helped halt the fire's advance in the center.",
+    "The response was fast. A reconstruction bureau was created the very next day, led by Gotō Shinpei, a former mayor and the Home Minister. His plan called for 1.5 billion yen; politicians cut it to roughly 468 million. Even so, the city reshaped itself.",
+    "Land was reorganized across about 90 percent of the burned area. Wide avenues such as Shōwa-dōri appeared, nine new iron bridges crossed the Sumida River, new parks opened, and fireproof concrete \"recovery elementary schools\" were built with small parks beside them as places to gather in an emergency.",
+    "Then came a second disaster. On the night of March 9 to 10, 1945, a large force of U.S. B-29 bombers (334 aircraft took part) dropped incendiaries on crowded districts. About 16 square miles burned. The exact toll is unknown; careful estimates start around 80,000 and likely exceed 100,000, and roughly a million people lost their homes.",
+    "By October 1945, Tokyo's population had dropped to about 3.5 million, half its 1940 level. A 1946 plan aimed to cap the city's size and move millions of residents to satellite towns, but money tightened after 1949 and the plan was largely scaled back. People kept coming back anyway.",
+    "Recovery gathered speed. Tokyo passed 10 million people in 1962, and for the 1964 Olympics the Shinkansen bullet train and a new expressway network were rushed to completion. Economic activity had returned to prewar levels in a little over a decade.",
+    "A note on the title: for years Tokyo was ranked the world's largest metro area. In late 2025, the UN's updated report, using a new method, put it third at about 33 million, behind Jakarta and Dhaka. Its real story is still the rebuilding."
+  ],
+  "gallery": [
+    {
+      "image": "Vertical 9:16 grainy black-and-white archival-style view from a hillside over a vast burned and smoking 1923 Tokyo, rows of ruined wooden neighborhoods, a few surviving brick shells, tall smoke columns, anonymous survivors far in the distance, somber and respectful, no gore.",
+      "caption": "Fires after the September 1, 1923 earthquake burned about 44% of Tokyo City."
+    },
+    {
+      "image": "Vertical 9:16 archival-photo realism of a 1920s steel arch bridge under construction over the Sumida River, anonymous workers in period work clothes on scaffolding, steam and cranes, new wide avenue taking shape, hazy morning light, sepia tint.",
+      "caption": "Nine new iron bridges across the Sumida were part of the 1920s rebuilding."
+    },
+    {
+      "image": "Vertical 9:16 grainy black-and-white 1945 aftermath of a flattened Tokyo district, a few lone chimneys and concrete building shells in an ash-gray plain, anonymous residents seen small and from behind rebuilding makeshift shelters, quiet overcast light, no gore.",
+      "caption": "The March 9–10, 1945 raid burned nearly 16 square miles of the city."
+    },
+    {
+      "image": "Vertical 9:16 modern Tokyo at night, dense neon-lit skyscrapers and a crowded pedestrian crossing seen from above with glowing signs reduced to abstract light, a bullet train gliding past, wet pavement reflections, vivid magenta and cyan, no readable text or logos.",
+      "caption": "Today the Tokyo area is home to roughly 33 million people (UN, 2025)."
+    }
+  ]
+}

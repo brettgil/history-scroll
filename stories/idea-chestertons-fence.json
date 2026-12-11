@@ -1,0 +1,36 @@
+{
+  "id": "idea-chestertons-fence",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "Chesterton's Fence",
+  "hook": "Before you tear something down, find out why it was put up.",
+  "year": "1929",
+  "tags": [
+    "thinking",
+    "reform",
+    "decisions",
+    "chesterton"
+  ],
+  "style": "Soft watercolor illustration, misty English countryside, muted greens and warm grays, loose brushwork.",
+  "sources": [
+    {
+      "title": "Chesterton.org: Taking a Fence Down",
+      "url": "https://www.chesterton.org/taking-a-fence-down/"
+    },
+    {
+      "title": "Wikipedia: Chesterton's fence (project page)",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence"
+    }
+  ],
+  "claims": [
+    "The parable appears in G.K. Chesterton's 1929 book The Thing, in the chapter 'The Drift from Domesticity' (https://www.chesterton.org/taking-a-fence-down/)",
+    "In it, a reformer sees a fence or gate across a road and wants it cleared away because he sees no use for it (https://www.chesterton.org/taking-a-fence-down/)",
+    "The more thoughtful reply is that the reformer may remove it only after he can explain what it is for (https://www.chesterton.org/taking-a-fence-down/)",
+    "The 'Chesterton's Fence' label is a later name for this principle; the page notes a differently worded version credited to Chesterton in Bartlett's is considered an unreliable citation (https://www.chesterton.org/taking-a-fence-down/)"
+  ],
+  "idea": "Chesterton's Fence",
+  "story": "In his 1929 book The Thing, G.K. Chesterton pictured a fence or gate standing across a road. A modern-minded reformer says he sees no use for it and wants it cleared away. The wiser reformer replies that if he cannot see the use of it, he will not be allowed to clear it. Go away and think, he says. Come back when you do see its use, and then it may be torn down.",
+  "lesson": "Not seeing the reason for something is not a reason to remove it. Find out its purpose first, then decide, and sometimes you will still take it down.",
+  "try": "Before cutting a rule, process or recurring meeting this week, ask someone who knows its history why it exists.",
+  "image": "A lone weathered wooden fence crossing a quiet country lane at dawn, seen from behind a walking figure in 1920s tweed clothing, soft mist, rolling English hills, contemplative mood, vertical composition, no text."
+}

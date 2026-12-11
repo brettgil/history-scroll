@@ -1,0 +1,84 @@
+{
+  "id": "history-great-stink",
+  "type": "video",
+  "category": "History",
+  "title": "The Summer London Couldn't Breathe",
+  "hook": "In 1858 the Thames smelled so awful that Parliament discussed fleeing London.",
+  "year": "1854–1865",
+  "tags": [
+    "london",
+    "sewers",
+    "cholera",
+    "engineering",
+    "public health"
+  ],
+  "style": "Victorian painterly realism, 1850s London, hazy green-gold Thames light, soft coal-smoke atmosphere, rich oil-painting textures",
+  "sources": [
+    {
+      "title": "London Museum: A very smelly summer in the city (Great Stink of 1858)",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858"
+    },
+    {
+      "title": "London Museum: How Bazalgette built London's first super sewer",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
+    },
+    {
+      "title": "UK Parliament Hansard: Commons, July 15, 1858 (Metropolis Local Management Act Amendment Bill, first reading)",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1858/jul/15/first-reading"
+    },
+    {
+      "title": "UK Parliament Hansard: Lords, August 2, 1858 (Royal Assent list)",
+      "url": "https://api.parliament.uk/historic-hansard/lords/1858/aug/02/minutes"
+    },
+    {
+      "title": "Wikipedia: Great Stink",
+      "url": "https://en.wikipedia.org/wiki/Great_Stink"
+    },
+    {
+      "title": "UCLA Fielding School of Public Health: John Snow and the Broad Street pump",
+      "url": "https://www.ph.ucla.edu/epi/snow/snowcricketarticle.html"
+    }
+  ],
+  "lesson": "People often act on a problem only when it becomes personally unbearable. And a fix built on a wrong theory can still work if it happens to address the real cause, so it is worth checking what actually causes a problem.",
+  "claims": [
+    "London's population was over 2.5 million in the 1850s, the largest city in the world then. (https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858)",
+    "Curtains and blinds were soaked in chloride of lime to block the smell; discussions were held about moving government business to Oxford or St Albans. (https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858 ; https://en.wikipedia.org/wiki/Great_Stink)",
+    "On July 15, 1858 the Chancellor of the Exchequer (Disraeli) told the Commons the Thames had become 'a Stygian pool, reeking with ineffable and intolerable horrors' (Hansard; Wikipedia's text says June 15 but Hansard's record is July 15). (https://api.parliament.uk/historic-hansard/commons/1858/jul/15/first-reading)",
+    "Most Victorians believed cholera spread by foul air (miasma). (https://en.wikipedia.org/wiki/Great_Stink)",
+    "John Snow charted the 1854 Soho cholera deaths and the Broad Street pump handle was removed September 7, 1854. (https://www.ph.ucla.edu/epi/snow/snowcricketarticle.html)",
+    "The bill became law about 18 days after introduction: Royal Assent to the Metropolis Local Management Act Amendment is recorded in the Lords on August 2, 1858 (July 15 to August 2 = 18 days). (https://api.parliament.uk/historic-hansard/lords/1858/aug/02/minutes ; https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858)",
+    "Bazalgette's system: 82 miles of brick main sewers fed by 1,100 miles of street sewers, 318 million bricks, about 22 acres reclaimed; opened 1865, completed 1875. (https://londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/)",
+    "London has had no major cholera outbreak since 1866, which the Museum of London credits largely to the sewer works. (https://virtualexhibitions.museumoflondon.org.uk/disease-x/cholera/)",
+    "Sewers helped because they removed sewage from the water supply; the miasma premise was wrong. (https://en.wikipedia.org/wiki/Joseph_Bazalgette)"
+  ],
+  "scenes": [
+    {
+      "narration": "In the summer of 1858, the River Thames smelled so foul that members of Parliament talked about moving the government out of London.",
+      "image": "Vertical shot of the Gothic Revival Palace of Westminster beside the Thames at dusk in 1858, a sickly green-yellow haze rising off the water, anonymous silhouetted figures on a bridge pressing handkerchiefs to their faces, gaslights glowing, heavy mood."
+    },
+    {
+      "narration": "London had grown past two and a half million people, and much of its waste flowed into the river. A hot, dry summer left sewage baking along the banks.",
+      "image": "Low-tide Thames in 1858, wide mud banks streaked with dark sludge, wooden piers and moored sailing barges, a hazy hot sun, coal smoke, anonymous dock workers in rough clothes in the distance, crowded brick-and-chimney skyline."
+    },
+    {
+      "narration": "Lawmakers soaked the riverside curtains in chloride of lime, but it barely helped. In the Commons, Chancellor Benjamin Disraeli called the Thames a Stygian pool, reeking with intolerable horrors.",
+      "image": "Interior of a grand Victorian parliamentary corridor in 1858, tall arched windows with heavy dark curtains, men in frock coats and top hats seen from behind holding handkerchiefs to their noses, dusty shafts of hazy light."
+    },
+    {
+      "narration": "Many people then blamed disease on foul air, called miasma. But in 1854, physician John Snow had charted a deadly Soho cholera outbreak and pointed to one contaminated water pump.",
+      "image": "Crowded narrow Soho street in 1854, a cast-iron hand water pump at the center, anonymous residents with wooden buckets, a lone gentleman in a dark frock coat and top hat seen from behind studying the scene, overcast gray light."
+    },
+    {
+      "narration": "Fear finally moved Parliament. A bill to pay for a new sewer system was introduced on July 15th and became law in just eighteen days, on August 2nd, 1858.",
+      "image": "View from the gallery down into a Victorian legislative chamber in 1858, rows of anonymous men in frock coats seated on green leather benches, candle and gaslight glow, sheaves of blank papers, urgent hurried atmosphere."
+    },
+    {
+      "narration": "Engineer Joseph Bazalgette designed about 82 miles of main brick sewers, fed by roughly 1,100 miles of street drains. They carried waste downstream, some beneath new riverside embankments.",
+      "image": "Inside a vast curved brick sewer tunnel under construction in the 1860s, lantern-lit workers in flat caps with wheelbarrows and timber scaffolding seen from a distance, warm amber light on thousands of red bricks, damp atmosphere."
+    },
+    {
+      "narration": "London has had no major cholera outbreak since 1866, and the sewers get much of the credit. They worked largely because they kept sewage away from drinking water, not because they cleared the air.",
+      "image": "Newly built granite-walled Thames embankment in the 1870s on a clear morning, cast-iron gas lamps along the promenade, anonymous Victorian families strolling, steamboats on a clearer river, soft golden light and open sky."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "idea-premortem",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "The Pre-Mortem",
+  "hook": "Imagine the project already failed. Now explain why.",
+  "year": "2007",
+  "tags": [
+    "decisions",
+    "planning",
+    "risk",
+    "teams"
+  ],
+  "style": "Clean flat vector illustration, cool teal and coral palette, soft shadows, modern editorial look.",
+  "sources": [
+    {
+      "title": "Harvard Business Review: Performing a Project Premortem (Klein, 2007)",
+      "url": "https://hbr.org/2007/09/performing-a-project-premortem"
+    },
+    {
+      "title": "Klein's HBR article, full text copy",
+      "url": "https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf"
+    },
+    {
+      "title": "Wikipedia: Pre-mortem",
+      "url": "https://en.wikipedia.org/wiki/Pre-mortem"
+    }
+  ],
+  "claims": [
+    "Gary Klein described the project premortem in Harvard Business Review's September 2007 issue (https://hbr.org/2007/09/performing-a-project-premortem)",
+    "Teams are told to assume the project has failed spectacularly, then each member privately writes down reasons it failed (https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf)",
+    "People then share one reason each in turn, and the manager revises the plan to address the risks (https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf)",
+    "Klein cites a 1989 study by Mitchell, Russo and Pennington finding that imagining an event has already happened (prospective hindsight) improves people's ability to identify reasons for outcomes by about 30% (https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf)",
+    "The Muse similarly describes the finding as about 30% more reasons generated (https://www.themuse.com/advice/the-powerful-premortem-that-you-wont-regret)",
+    "The technique aims to counter groupthink and overconfidence by letting doubters speak up early (https://en.wikipedia.org/wiki/Pre-mortem)"
+  ],
+  "idea": "The Pre-Mortem",
+  "story": "In a September 2007 Harvard Business Review article, psychologist Gary Klein described a simple meeting. After the team has seen the plan, the leader announces the project has failed spectacularly. Everyone privately writes down why, then shares reasons one at a time. Klein cites 1989 research on 'prospective hindsight' finding that picturing an outcome as already happened raises people's ability to name its reasons by about 30%. It also lets doubters speak.",
+  "lesson": "Imagining failure as a done deal can loosen the grip of optimism and make it safer to voice concerns while the plan can still change.",
+  "try": "Before your next big decision, write: 'It's a year from now and this failed. Here's why,' and list five reasons.",
+  "image": "A team of anonymous office workers in silhouette around a table at dusk, a cracked glass model of a bridge in the center and a notebook open beside it, cool teal light through large windows, vertical composition, no text."
+}

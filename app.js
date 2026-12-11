@@ -64,7 +64,7 @@ function matches(s) {
   if (state.cat !== 'All' && s.category !== state.cat) return false;
   if (state.hideRead && read.has(s.id)) return false;
   if (!state.q) return true;
-  const hay = [s.title, s.hook, s.category, s.year, ...(s.tags || []), s.transcript || '', ...(s.body || [])].join(' ').toLowerCase();
+  const hay = [s.title, s.hook, s.category, s.year, ...(s.tags || []), s.transcript || '', s.story || '', s.lesson || '', s.idea || '', ...(s.body || [])].join(' ').toLowerCase();
   return state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
 }
 
@@ -92,6 +92,18 @@ function cardHTML(s) {
         <button data-act="info" aria-label="Transcript and sources">${icons.info}</button>
       </div>
       <div class="progress" data-act="seek"><i></i></div>
+    </article>`;
+  }
+  if (s.type === 'idea') {
+    return `<article class="card idea" data-id="${esc(s.id)}" data-type="idea">
+      <div class="idea-img"><img src="${esc(s.image)}" alt="" loading="lazy" decoding="async"><span class="ai">AI illustration</span></div>
+      <div class="idea-body">${kicker}
+        <h2 class="title">${esc(s.idea)}</h2>
+        <p class="idea-story">${esc(s.story)}</p>
+        <div class="box"><b>The lesson</b>${esc(s.lesson)}</div>
+        <div class="box try"><b>Try this</b>${esc(s.try)}</div>
+        <button class="srcs" data-act="info">Sources</button>
+      </div>
     </article>`;
   }
   return `<article class="card" data-id="${esc(s.id)}" data-type="text">
@@ -139,6 +151,11 @@ function activate(card) {
   active = card;
   hold.delete(card.dataset.id);
   const s = all.find(x => x.id === card.dataset.id);
+  if (s.type === 'idea') {
+    clearTimeout(activate._t);
+    activate._t = setTimeout(() => { if (active === card) markRead(s.id); }, 4000);
+    return;
+  }
   if (s.type !== 'video') return;
   if (video.getAttribute('src') !== s.video.src) { video.src = s.video.src; }
   video.poster = s.video.poster;
@@ -196,6 +213,7 @@ feed.addEventListener('click', e => {
     return;
   }
   if (act === 'info') return openInfo(s);
+  if (s.type === 'idea') return;
   if (act === 'read' || (s.type === 'text' && !e.target.closest('.rail'))) return openReader(s);
   if (s.type === 'video' && active === card) {
     if (video.paused) { video.play(); showState(card, false); } else { video.pause(); showState(card, true); }
@@ -246,7 +264,8 @@ document.addEventListener('click', e => {
   const id = b.dataset.toggleRead; setRead(id, !read.has(id));
 });
 function sourcesHTML(s, ai) {
-  return `${toggleBtn(s)}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
+  const lesson = s.lesson && s.type !== 'idea' ? `<div class="box"><b>The lesson</b>${esc(s.lesson)}</div>` : '';
+  return `${lesson}${toggleBtn(s)}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
     <p class="note">${ai} Facts are from the sources above and were checked by a separate review.</p></div>`;
 }
 
@@ -274,9 +293,9 @@ function openReader(s) {
 
 function openInfo(s) {
   $('#infoScroll').innerHTML = `<div class="article info-pad"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
-    <h1>${esc(s.title)}</h1><p style="color:var(--dim);font-size:13px;letter-spacing:.1em;text-transform:uppercase">Transcript</p>
-    ${s.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
-    ${sourcesHTML(s, 'Video pictures are AI illustrations, not historical footage.')}</div>`;
+    <h1>${esc(s.title)}</h1><p style="color:var(--dim);font-size:13px;letter-spacing:.1em;text-transform:uppercase">${s.type === 'idea' ? 'The story' : 'Transcript'}</p>
+    ${(s.paragraphs || [s.story]).map(p => `<p>${esc(p)}</p>`).join('')}
+    ${sourcesHTML(s, s.type === 'idea' ? 'The picture is an AI illustration.' : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
   openSheet('#info');
 }
 

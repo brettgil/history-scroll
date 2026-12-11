@@ -1,0 +1,78 @@
+{
+  "id": "geo-venice-piles",
+  "type": "video",
+  "category": "Geography",
+  "title": "The Forest Under Venice",
+  "hook": "Marble palaces stand on tree trunks pushed into mud. Why hasn't the wood rotted?",
+  "year": "5th century–2020",
+  "tags": [
+    "venice",
+    "engineering",
+    "flooding",
+    "mose",
+    "foundations"
+  ],
+  "style": "Luminous Venetian painting realism, turquoise lagoon water, warm golden light, soft glowing haze, rich detail and gentle reflections",
+  "sources": [
+    {
+      "title": "Britannica: How Was Venice Built on Water?",
+      "url": "https://www.britannica.com/technology/How-Was-Venice-Built-on-Water"
+    },
+    {
+      "title": "idealista: How Venice was built, the Italian masterpiece of lagoon engineering",
+      "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering"
+    },
+    {
+      "title": "ABC News/GMA: Venice flooded by highest tide in 50 years",
+      "url": "https://www.goodmorningamerica.com/news/story/venice-flooded-highest-tide-50-years-66968754"
+    },
+    {
+      "title": "Smithsonian: Venice's new floodgates deployed a second time",
+      "url": "https://www.smithsonianmag.com/smart-news/venices-new-floodgates-deployed-second-time-shielding-city-potentially-destructive-floods-180976087/"
+    },
+    {
+      "title": "World Economic Forum: MOSE flood barrier and Venice",
+      "url": "https://weforum.org/stories/2020/10/mose-flood-barrier-defence-venice-italy-climate-change"
+    }
+  ],
+  "lesson": "Durable things often work because of conditions, not just materials. Wood lasts in Venice because of where it sits, so check the environment before trusting (or blaming) the material.",
+  "claims": [
+    "Venice stands on wooden piles driven into the soft lagoon mud and clay; wooden planks laid on top form platforms under brick and stone buildings (https://www.britannica.com/technology/How-Was-Venice-Built-on-Water)",
+    "No source gives an exact pile count; Britannica says only 'a vast number', while the 'millions' figure appears in popular articles without attribution (https://www.britannica.com/technology/How-Was-Venice-Built-on-Water; https://www.aol.com/venice-isn-t-floating-city-201241303.html)",
+    "Piles of oak, larch and alder are driven through clay and silt until they reach a firmer layer called caranto (https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering)",
+    "Low oxygen in the water slows decay by inhibiting fungal growth, and minerals that build up in the wood make it more rigid and durable (https://www.britannica.com/technology/How-Was-Venice-Built-on-Water)",
+    "In November 2019 Venice's high water reached 1.87 meters (about 6 feet), the highest since 1966 (https://www.goodmorningamerica.com/news/story/venice-flooded-highest-tide-50-years-66968754)",
+    "MOSE consists of 78 barrier gates that rest on the lagoon floor, fill with air and rise to seal three lagoon inlets (https://www.smithsonianmag.com/smart-news/venices-new-floodgates-deployed-second-time-shielding-city-potentially-destructive-floods-180976087/)",
+    "MOSE was first raised against a real high tide on October 3, 2020 (https://weforum.org/stories/2020/10/mose-flood-barrier-defence-venice-italy-climate-change; https://www.smithsonianmag.com/smart-news/venices-new-floodgates-deployed-second-time-shielding-city-potentially-destructive-floods-180976087/)"
+  ],
+  "scenes": [
+    {
+      "narration": "Venice looks like it floats, but it actually stands on a hidden forest. Under its palaces are wooden piles driven into lagoon mud. Popular accounts say millions, but nobody has an exact count.",
+      "image": "Vertical 9:16 luminous view of the Venice Grand Canal at golden hour, turquoise water with rippling reflections of ornate pastel palaces, a few gondolas, warm glowing haze, painterly detail, no signs or text."
+    },
+    {
+      "narration": "Builders hammered trunks of alder, oak and larch through soft clay until they hit firmer ground. Wooden platforms went on top, then brick and stone.",
+      "image": "Vertical 9:16 medieval Venetian lagoon construction scene, anonymous workers in simple tunics driving tall timber piles into shallow turquoise water with a heavy wooden pile driver from a barge, stacks of tree trunks, golden morning light and mist."
+    },
+    {
+      "narration": "Wood in open air rots fast. Down in the mud and water, there is very little oxygen, and that slows the fungi that normally destroy timber.",
+      "image": "Vertical 9:16 underwater cross-section painting of a Venetian lagoon bed: dense rows of dark timber posts standing in thick silty mud under turquoise water, shafts of golden light filtering down, a stone building base resting on top, serene and glowing."
+    },
+    {
+      "narration": "Over time, minerals also build up in the wood, making it stiffer and tougher. Some of those piles have carried buildings for centuries.",
+      "image": "Vertical 9:16 close painterly study of ancient dark wooden piles in clear turquoise water, their grain hardened and mineral-streaked, beneath the weathered white stone base of a Venetian palace, soft golden reflections on the surface."
+    },
+    {
+      "narration": "The real threat is rising water. In November 2019, a tide of about six feet flooded the city, the highest since 1966.",
+      "image": "Vertical 9:16 flooded Piazza San Marco at dusk after an exceptional high tide, shallow water covering the square, anonymous people in tall rubber boots walking on raised wooden walkways far in the distance, basilica glowing gold, moody turquoise-gray sky."
+    },
+    {
+      "narration": "The answer is MOSE, 78 gates resting on the lagoon floor. When a high tide is forecast, they fill with air and rise, sealing the lagoon's three inlets.",
+      "image": "Vertical 9:16 aerial view of a Venetian lagoon inlet with a row of large yellow-orange floodgates rising from turquoise water in a long line, white spray, a few small boats, golden sunlight, wide sweeping composition, no text."
+    },
+    {
+      "narration": "On October 3, 2020, MOSE was raised against a real high tide for the first time. A forest of buried trees and a wall of gates now guard Venice.",
+      "image": "Vertical 9:16 serene Venice at sunrise with a calm turquoise canal reflecting golden palaces, dry stone walkways, in the far distance the gates of the barrier glinting at the lagoon mouth, hopeful luminous mood."
+    }
+  ]
+}

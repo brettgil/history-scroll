@@ -1,0 +1,81 @@
+{
+  "id": "prehistoric-mary-anning",
+  "type": "text",
+  "category": "Prehistoric",
+  "title": "Mary Anning: The Fossil Hunter Left Out",
+  "hook": "She dug up sea monsters as a teenager, but the scientific world kept her at arm's length.",
+  "year": "1811–1847",
+  "tags": [
+    "mary anning",
+    "ichthyosaur",
+    "plesiosaur",
+    "lyme regis",
+    "women in science",
+    "fossils"
+  ],
+  "style": "Regency-era painterly realism, oil-painting texture, stormy gray-green Dorset cliffs and sea, muted period palette, no close-up faces.",
+  "sources": [
+    {
+      "title": "Natural History Museum: Mary Anning, unsung hero",
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html"
+    },
+    {
+      "title": "Geological Society: Temnodontosaurus found 1811-1812",
+      "url": "https://geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/first-discoveries/temmodontosaurus"
+    },
+    {
+      "title": "Geological Society: Mary Anning (1799-1847)",
+      "url": "https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning"
+    },
+    {
+      "title": "Smithsonian Magazine: Mary Anning, an Amazing Fossil Hunter",
+      "url": "https://www.smithsonianmag.com/science-nature/mary-anning-an-amazing-fossil-hunter-60691902/"
+    }
+  ],
+  "lesson": "Credit tends to follow status, not effort, so document your own work and credit others generously.",
+  "claims": [
+    "Mary Anning was born May 21, 1799 in Lyme Regis; her father Richard sold fossils and taught her and Joseph to collect (https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning)",
+    "Her father died in 1810, leaving the family in debt and on parish relief (https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning; https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html)",
+    "Joseph found a four-foot skull in autumn 1811; Mary found the vertebrae and ribs in November 1812 (https://geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/first-discoveries/temmodontosaurus)",
+    "Henry Hoste Henley bought it for £23; it is now at the Natural History Museum (https://geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/first-discoveries/temmodontosaurus)",
+    "Everard Home described it to the Royal Society in 1814 (https://geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/first-discoveries/temmodontosaurus; https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning)",
+    "By 1820 it was recognized as an extinct marine reptile named Ichthyosaurus (https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html)",
+    "In December 1823 she found the first complete Plesiosaurus; Cuvier disputed it and she was not invited to the Geological Society meeting (https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html)",
+    "It was described to the Geological Society in February 1824 (https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning)",
+    "December 1828 pterosaur, first found outside Germany (https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html)",
+    "She identified coprolites by 1824 (https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning)",
+    "She never published a scientific paper; men wrote up her finds (https://www.smithsonianmag.com/science-nature/mary-anning-an-amazing-fossil-hunter-60691902/)",
+    "Women were not admitted to the Geological Society in her lifetime; first woman admitted in the early 1900s (sources give 1904 and 1908) (https://www.smithsonianmag.com/science-nature/mary-anning-an-amazing-fossil-hunter-60691902/; https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html)",
+    "The scientific community raised annuities for her in her last decade (https://www.geolsoc.org.uk/the-library/online-exhibitions/women-and-geology/mary-anning)",
+    "She died of breast cancer in 1847 at 47; the Society's president noted her death a year later (https://www.smithsonianmag.com/science-nature/mary-anning-an-amazing-fossil-hunter-60691902/; https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html)",
+    "A statue of Mary and her dog was unveiled in Lyme Regis in 2022 (https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html)"
+  ],
+  "body": [
+    "Lyme Regis, on England's Dorset coast, has cliffs that crumble after storms and reveal ancient creatures. Mary Anning was born there on May 21, 1799, into a poor family. Her father, Richard, sold fossils to tourists and taught Mary and her brother Joseph to hunt for them.",
+    "Richard died in 1810, leaving the family in debt and dependent on parish relief. Fossils went from a sideline to a way to eat.",
+    "In autumn 1811, when Mary was 12, her brother Joseph found a skull about four feet long. In November 1812, at 13, Mary found the rest of the creature, including the backbone and ribs, and dug it out. It was an ichthyosaur, a marine reptile that looked a bit like a dolphin. A local landowner paid £23 for it, and it later reached the Natural History Museum in London.",
+    "Experts studied the specimen, and Everard Home described it to the Royal Society in 1814. By about 1820 the animal had been named Ichthyosaurus. The people who published on it were gentlemen of science, not the girl who found it.",
+    "In December 1823, Mary found something even stranger: the first complete skeleton of a Plesiosaurus, with a long neck and small head. The great French anatomist Georges Cuvier doubted it was real. Mary was not invited to the Geological Society of London's special meeting about it. The find was described to the Society in February 1824.",
+    "Her list of finds kept growing. She found a flying reptile in December 1828, the first pterosaur found outside Germany, and she worked out that odd stones called coprolites were fossilized droppings. Her shop and her knowledge drew visitors interested in fossils.",
+    "Still, she never published a scientific paper under her own name, and the Geological Society did not admit women in her time. Late in life, scientists raised money for annuities to support her. She died of breast cancer in 1847, at 47, and the Society's president marked her death in an address a year later, a rare honor for someone who was never a member.",
+    "Her story shows how much science depends on people who never get the title. Today the Natural History Museum and Lyme Regis both honor her, and a statue of Mary and her dog was unveiled there in 2022."
+  ],
+  "gallery": [
+    {
+      "image": "Stormy Dorset coastline at Lyme Regis in 1810s, crumbling gray blue-lias cliffs, heavy waves, dark clouds breaking with pale light, tiny anonymous fossil collector in bonnet and long skirt seen from far behind carrying a basket.",
+      "caption": "Lyme Regis, whose crumbling cliffs hold Jurassic marine fossils."
+    },
+    {
+      "image": "Regency-era cliff-base fossil dig, a teenage boy and a younger girl in plain period clothes crouched seen from behind chiseling a huge fossil skull from rock, tools and basket, wet sand, stormy sky.",
+      "caption": "Joseph found the skull in 1811 (Mary was 12); Mary found the rest in 1812."
+    },
+    {
+      "image": "Painterly still life in a modest Regency fossil shop in Lyme, shelves of ammonites and bones, a long-necked skeleton laid out on a table, candlelight, rain on a window, no people faces.",
+      "caption": "In December 1823 Mary found the first complete plesiosaur skeleton."
+    },
+    {
+      "image": "Gentlemen in 1820s dark coats and top hats gathered in a candlelit lecture hall facing a fossil displayed on a stand, seen from behind, an empty chair at the back, dim moody palette.",
+      "caption": "Men presented her finds; the Geological Society did not admit women then."
+    }
+  ]
+}

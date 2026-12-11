@@ -1,0 +1,41 @@
+{
+  "id": "idea-franklin-compounding",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "Franklin's 200-Year Gift",
+  "hook": "Franklin left two cities £1,000 each and told them to wait.",
+  "year": "1790–1990",
+  "tags": [
+    "money",
+    "compounding",
+    "franklin",
+    "philanthropy"
+  ],
+  "style": "18th century engraved-print aesthetic with sepia ink wash and aged parchment texture.",
+  "sources": [
+    {
+      "title": "Philanthropy Roundtable: What 'Miracle of Compound Interest'?",
+      "url": "https://www.philanthropyroundtable.org/magazine/what-miracle-of-compound-interest/"
+    },
+    {
+      "title": "Education Week: Franklin's Penny Saved (1990)",
+      "url": "https://www.edweek.org/education/benjamin-franklins-penny-saved-means-training-dollars-for-2-cities/1990/04"
+    },
+    {
+      "title": "Franklin Institute: Benjamin Franklin's Donor Story",
+      "url": "https://fi.edu/en/support/benjamin-franklins-donor-story"
+    }
+  ],
+  "claims": [
+    "When Franklin died in 1790 he left £1,000 each to Boston and Philadelphia, held in trust for 200 years (https://www.philanthropyroundtable.org/magazine/what-miracle-of-compound-interest/)",
+    "The money was to be lent at 5% to young married apprentices-turned-craftsmen and repaid over ten years (https://www.philanthropyroundtable.org/magazine/what-miracle-of-compound-interest/)",
+    "After 100 years, part could fund public works; after 200 years the rest was to be spent (https://www.philanthropyroundtable.org/magazine/what-miracle-of-compound-interest/)",
+    "Franklin's plan projected about £4,061,000 per bequest by 1990, but actual results were far smaller as the loan system faded and money was withdrawn (https://www.philanthropyroundtable.org/magazine/what-miracle-of-compound-interest/)",
+    "In 1990 Boston's fund was about $4.5 to $5 million and Philadelphia's about $2 million, with the city's share about $520,000 (https://www.edweek.org/education/benjamin-franklins-penny-saved-means-training-dollars-for-2-cities/1990/04)"
+  ],
+  "idea": "Compounding",
+  "story": "When Benjamin Franklin died in 1790, he left £1,000 each to Boston and Philadelphia, to be lent to young craftsmen and mostly left to grow for 200 years. His plan projected about £4 million per city by 1990. Reality fell far short, as loans faded and money was spent along the way. Still, by 1990 Boston's fund was roughly $4.5 to $5 million and Philadelphia's about $2 million (sources differ on exact splits).",
+  "lesson": "Time can multiply money, but only if the plan survives. Franklin's projection was optimistic; changing conditions and withdrawals shrank the result.",
+  "try": "Set up or raise one automatic monthly contribution to savings today, then leave it alone.",
+  "image": "A candlelit 1780s study with a quill, an open ledger and a sealed will on a wooden desk, a seated figure seen from behind in a powdered-wig silhouette, window view of Philadelphia rooftops, vertical composition, no text."
+}

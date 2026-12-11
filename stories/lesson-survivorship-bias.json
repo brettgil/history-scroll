@@ -1,0 +1,80 @@
+{
+  "id": "lesson-survivorship-bias",
+  "type": "video",
+  "category": "Lessons",
+  "title": "The Bombers That Never Came Back",
+  "hook": "Abraham Wald, WWII bombers, and what the famous story gets right and wrong.",
+  "year": "1942–1945",
+  "tags": [
+    "survivorship bias",
+    "statistics",
+    "wwii",
+    "abraham wald",
+    "decision making"
+  ],
+  "style": "WWII-era documentary realism, 1940s black-and-white-leaning muted film photography, soft grain, heavy bombers on an airfield, chalkboards covered only in abstract dots and curves with no writing",
+  "sources": [
+    {
+      "title": "American Mathematical Society Feature Column: The Legend of Abraham Wald",
+      "url": "https://www.ams.org/samplings/feature-column/fc-2016-06"
+    },
+    {
+      "title": "CNA: A Reprint of 'A Method of Estimating Plane Vulnerability Based on Damage of Survivors' by Abraham Wald (1980)",
+      "url": "https://www.cna.org/analyses/1980/a-method-of-estimating-plane-vulnerability"
+    },
+    {
+      "title": "Spektrum der Wissenschaft: Der Mythos um den Survivorship Bias und Abraham Wald",
+      "url": "https://www.spektrum.de/kolumne/der-mythos-um-den-survivorship-bias-und-abraham-wald/2251185"
+    },
+    {
+      "title": "Wikipedia: Abraham Wald",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Wald"
+    },
+    {
+      "title": "Wikipedia: Survivorship bias",
+      "url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+    }
+  ],
+  "lesson": "The data you can see is often a filtered sample. Before learning from winners, ask who or what is missing, such as the failures, the dropouts, or the planes that never returned.",
+  "claims": [
+    "Wald was born in 1902 in Cluj (then Austria-Hungary, now Romania), lost his academic prospects in Austria as a Jew, emigrated to the U.S., and was on the Columbia faculty when the SRG was founded in 1942. (https://www.ams.org/samplings/feature-column/fc-2016-06 ; https://en.wikipedia.org/wiki/Abraham_Wald)",
+    "Wald wrote eight memoranda on aircraft survivability around 1943; five concern estimating the probability that a plane survives a given number of hits and one concerns the vulnerability of different aircraft sections. (https://www.ams.org/samplings/feature-column/fc-2016-06)",
+    "Because only returning planes could be inspected, his methods estimated the effect of hits on all planes, including those lost. (https://en.wikipedia.org/wiki/Abraham_Wald ; https://en.wikipedia.org/wiki/Survivorship_bias)",
+    "Wald's memoranda are the documented record; they do not themselves recommend any military action, and the 'armor where there are no holes' story is largely reconstruction. Wallis's later rejoinder says Wald assumed, on good evidence, that combat hits were uniformly distributed over planes. (https://www.ams.org/samplings/feature-column/fc-2016-06)",
+    "Wald's model assumed hits were equally risky and independent, used practice-ammunition data for hit distributions, and estimated per-section survival; the Spektrum column also notes the Army likely already knew its data excluded downed planes. (https://www.spektrum.de/kolumne/der-mythos-um-den-survivorship-bias-und-abraham-wald/2251185)",
+    "The popular picture of a plane covered in red dots is a modern illustration (credited to McGeddon on Wikimedia Commons, via Spektrum), not Wald's data; many online pictures are unrelated, and the AMS author found no evidence that Wald made sketches. (https://www.spektrum.de/kolumne/der-mythos-um-den-survivorship-bias-und-abraham-wald/2251185 ; https://www.ams.org/samplings/feature-column/fc-2016-06)",
+    "Wald died in a plane crash in southern India on December 13, 1950. (https://en.wikipedia.org/wiki/Abraham_Wald)",
+    "One 1996 study estimated survivorship bias inflates average risk-adjusted U.S. mutual fund returns by about 0.9% per year. (https://en.wikipedia.org/wiki/Survivorship_bias)",
+    "Some authors argue success advice that studies only successful companies ignores failures. (https://en.wikipedia.org/wiki/Survivorship_bias)"
+  ],
+  "scenes": [
+    {
+      "narration": "The famous story says World War II bombers came back full of holes, and one statistician spotted what everyone missed. Parts of it are true. Other parts were added later.",
+      "image": "Dawn on a 1940s military airfield, rows of four-engine heavy bombers parked on the tarmac in morning mist, ground crew silhouettes in the distance, soft low sunlight, no markings or numbers."
+    },
+    {
+      "narration": "Abraham Wald, born in 1902 in what is now Romania, left Austria and ended up at Columbia University. In 1942, the Statistical Research Group was founded there to tackle military problems.",
+      "image": "1940s university classroom in a brick building, men in suits and ties seen from behind at large chalkboards filled with abstract dots and curved lines, no writing, tall windows, dust in sunbeams."
+    },
+    {
+      "narration": "Around 1943, Wald wrote eight memos on aircraft survival. Only returning planes could be inspected, so he built methods to estimate what hits did to all planes, including the ones that were lost.",
+      "image": "Returning heavy bomber on an airfield, ground crew in coveralls seen from a distance inspecting patched bullet holes in the wing and fuselage, ladders and tools, dusty golden afternoon light."
+    },
+    {
+      "narration": "The idea behind it is that missing planes are evidence too. Damage on returning planes shows hits that planes survived. Sections that look cleaner may be where hits were fatal.",
+      "image": "Close view of a chalkboard filled with a loose cluster of abstract chalk dots and curves with one conspicuously empty region, a hand holding chalk seen from behind, soft documentary light, no writing."
+    },
+    {
+      "narration": "What is not documented: the red-dot plane picture is a modern illustration, and the neat armor-the-engines tale has little paper trail. The memos are mostly mathematics, not armor orders.",
+      "image": "1940s office desk with a stack of bound blank typed reports and a pencil beside a chalkboard with abstract dots in the background, a green banker's lamp, warm shadows, quiet archival mood."
+    },
+    {
+      "narration": "Today the same trap hides everywhere. Studying only successful companies, or only funds still operating, ignores the many that failed and disappeared, and makes success look easier than it is.",
+      "image": "A shelf of polished trophies in sharp focus in the foreground with many empty dim pedestals fading into shadow behind them, 1940s documentary photo style, soft side lighting, no text or inscriptions."
+    },
+    {
+      "narration": "So before copying the winners, ask who is missing from the data. The lesson: the evidence you can see is often filtered, and what is absent may matter most.",
+      "image": "Chalkboard with a large cluster of abstract dots and a single empty area outlined by a loose chalk circle, soft window light, a distant bomber visible through the window at dusk, thoughtful calm mood, no writing."
+    }
+  ]
+}

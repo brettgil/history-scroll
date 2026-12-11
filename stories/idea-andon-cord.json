@@ -1,0 +1,43 @@
+{
+  "id": "idea-andon-cord",
+  "type": "idea",
+  "category": "Lessons",
+  "title": "The Andon Cord",
+  "hook": "At Toyota, any worker can stop the whole line.",
+  "year": "1950s onward",
+  "tags": [
+    "leadership",
+    "toyota",
+    "quality",
+    "lean"
+  ],
+  "style": "Gritty documentary photoreal, factory floor, warm overhead industrial lighting, slight film grain.",
+  "sources": [
+    {
+      "title": "Toyota UK: Andon cord",
+      "url": "https://mag.toyota.co.uk/toyota-manufacturing-25-objects-andon-cord"
+    },
+    {
+      "title": "Toyota UK: Andon in the Toyota Production System",
+      "url": "https://mag.toyota.co.uk/andon-toyota-production-system/"
+    },
+    {
+      "title": "Lean Blog: Where Was Toyota's First Andon Cord?",
+      "url": "https://www.leanblog.org/2026/08/where-was-the-first-andon-cord/"
+    },
+    {
+      "title": "Wikipedia: Andon (manufacturing)",
+      "url": "https://en.wikipedia.org/wiki/Andon_(manufacturing)"
+    }
+  ],
+  "claims": [
+    "Toyota says any team member on the production line may pull the andon cord when they see a problem (https://mag.toyota.co.uk/toyota-manufacturing-25-objects-andon-cord)",
+    "A board shows the workstation, so the team leader can go straight there; if the fix happens within that station's cycle, production continues, otherwise the line pauses (https://mag.toyota.co.uk/toyota-manufacturing-25-objects-andon-cord)",
+    "The idea comes from the jidoka principle, rooted in Sakichi Toyoda's looms that stopped when a thread broke (https://www.leanblog.org/2026/08/where-was-the-first-andon-cord/)"
+  ],
+  "idea": "The Andon Cord",
+  "story": "Toyota's system includes a rule that sounds backwards: a worker who spots a problem can pull a cord to call for help. A board lights up the workstation number, so the team leader can go straight there. If the fix fits within that station's time window, production keeps rolling. If not, the whole line pauses. Toyota traces the idea to Sakichi Toyoda's looms, which stopped by themselves when a thread broke.",
+  "lesson": "Quality improves when the person closest to a problem is trusted to raise it. Catching a defect early is usually cheaper than fixing it later.",
+  "try": "Tell your team today that anyone can flag a problem or pause work, and thank the next person who does.",
+  "image": "A modern car assembly line seen from a side aisle, anonymous workers in uniforms and caps, one hand reaching up toward a hanging pull cord beneath a glowing overhead signal board, warm industrial lighting, vertical composition, no text."
+}

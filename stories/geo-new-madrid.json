@@ -1,0 +1,83 @@
+{
+  "id": "geo-new-madrid",
+  "type": "video",
+  "category": "Geography",
+  "title": "When the Mississippi Seemed to Run Backward",
+  "hook": "Three huge quakes in 1811–12 shook half a continent. The danger is not over.",
+  "year": "1811–1812",
+  "tags": [
+    "earthquake",
+    "mississippi",
+    "new madrid",
+    "reelfoot lake",
+    "geology"
+  ],
+  "style": "Early-1800s American frontier painterly realism, a dark river at night, deep indigo and ember-orange tones, visible oil brushwork, moonlight and lantern glow",
+  "sources": [
+    {
+      "title": "USGS: Summary of the 1811-1812 New Madrid Earthquakes Sequence",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence"
+    },
+    {
+      "title": "USGS: New Madrid Seismic Zone",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/new-madrid-seismic-zone"
+    },
+    {
+      "title": "NASA Earth Observatory: A Lake Born out of an Earthquake",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/"
+    },
+    {
+      "title": "Britannica: New Madrid earthquakes of 1811–1812",
+      "url": "https://www.britannica.com/event/New-Madrid-earthquakes-of-1811-1812"
+    },
+    {
+      "title": "Smithsonian: The Great Midwest Earthquake of 1811",
+      "url": "https://www.smithsonianmag.com/science-nature/the-great-midwest-earthquake-of-1811-46342/"
+    },
+    {
+      "title": "USGS: The Severity of an Earthquake (GIP 118)",
+      "url": "https://pubs.usgs.gov/gip/118/pdf/GIP118.pdf"
+    }
+  ],
+  "lesson": "A quiet stretch of history is not the same as safety. Planning for rare, big events (backups, insurance, building codes) is worth doing precisely because they feel unlikely.",
+  "claims": [
+    "The first main shock struck at 2:15 a.m. local time on December 16, 1811, with a preferred magnitude of about 7.5; a second large shock followed around 7:15 a.m. (https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence)",
+    "Further main shocks came on January 23, 1812 (about M7.3) and February 7, 1812 (about M7.5); magnitudes are estimates because no seismographs existed (https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence)",
+    "Shaking was felt across the eastern U.S., including reports from New York, Washington, D.C., and Charleston; chimneys fell as far away as Cincinnati and St. Louis (https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence; https://pubs.usgs.gov/gip/118/pdf/GIP118.pdf)",
+    "The region was sparsely populated and the death toll is uncertain but believed low; USGS says one life was lost in falling buildings at New Madrid (https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence; https://www.britannica.com/event/New-Madrid-earthquakes-of-1811-1812)",
+    "Reports of the Mississippi flowing upstream are explained as an illusion from uplifted ground and waves moving upriver; seiches swamped boats and collapsed banks (https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence; https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/)",
+    "The February 7, 1812 quake dammed the Reelfoot River and water filled low ground, forming Reelfoot Lake in northwest Tennessee (https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/)",
+    "A rift about 600 million years old lies beneath the zone; New Madrid quakes may come from movement on old faults, and USGS says no one knows exactly what causes them (https://www.usgs.gov/programs/earthquake-hazards/new-madrid-seismic-zone)",
+    "Similar sequences occurred around A.D. 900 and 1450; USGS estimates a 25 to 40 percent chance of a magnitude 6 or larger quake in the next 50 years (https://www.usgs.gov/programs/earthquake-hazards/new-madrid-seismic-zone)"
+  ],
+  "scenes": [
+    {
+      "narration": "At 2:15 a.m. on December 16, 1811, the ground beside the Mississippi River began to heave. Nobody in the dark river country knew the worst was still coming.",
+      "image": "Vertical 9:16 painterly scene of a wide, dark Mississippi River at night in 1811, a few log cabins and a flatboat tied at the bank, trees swaying violently, a faint orange glow from a cabin window, ripples shivering across the black water, low moon behind drifting cloud, tense and eerie mood."
+    },
+    {
+      "narration": "A strong aftershock hit that dawn, then more big shocks came on January 23 and February 7, 1812. Scientists estimate the main shocks at roughly magnitude 7.3 to 7.5, though no instruments recorded them.",
+      "image": "Vertical 9:16 early-1800s frontier clearing at dawn, a split-rail fence and a log cabin tilting, cracks opening in the muddy ground, a small group of anonymous settlers in homespun clothing seen from behind huddled together, gray dust hanging in the air, cold blue light."
+    },
+    {
+      "narration": "Shaking was felt as far away as New York City and Charleston, and chimneys fell in Cincinnati and St. Louis. The area near the center was thinly settled, so the known death toll was low.",
+      "image": "Vertical 9:16 view over an early-1800s river town's brick rooftops at first light, a few chimneys toppled and scattered bricks in the street, anonymous townspeople in period coats gathered at a distance, pale morning haze, painterly and calm after the shock."
+    },
+    {
+      "narration": "Boatmen swore the Mississippi ran backward. Scientists say it was an illusion. Uplifted ground and surging waves made the current seem to reverse, while riverbanks collapsed and boats were swamped.",
+      "image": "Vertical 9:16 night scene on the Mississippi in 1811, a flatboat tossed on steep waves that roll against the current, a crumbling muddy bank slumping into the water, a lantern swinging on the boat's bow, silhouetted boatmen bracing with poles, dark river with moonlit crests."
+    },
+    {
+      "narration": "The February 7 quake sank land in northwest Tennessee and dammed a small river. Water filled the low ground, creating Reelfoot Lake, which is still there.",
+      "image": "Vertical 9:16 painterly landscape of a newly flooded forest in 1812, drowned cypress and tree trunks standing in still dark water, mist rising, a pale dawn sky reflecting on the surface, a lone dugout canoe in the distance with a silhouetted paddler, quiet and haunting."
+    },
+    {
+      "narration": "Why here? Buried below is an ancient rift, about 600 million years old. Its old faults may still slip under stress, though USGS says no one knows exactly why.",
+      "image": "Vertical 9:16 painterly cutaway of the earth beneath a river valley: layered soil and rock in deep browns, a glowing ember-orange fault line running through ancient buried strata, the dark Mississippi and a small cabin silhouette on the surface above, dramatic chiaroscuro, no text or labels."
+    },
+    {
+      "narration": "Soil evidence shows similar sequences around the years 900 and 1450. USGS gives a 25 to 40 percent chance of a magnitude 6 or larger quake within 50 years.",
+      "image": "Vertical 9:16 calm moonlit Mississippi River at night, wide and silvery, low wooded banks along the horizon, a thin crack in the foreground riverbank glowing faintly ember-orange as a quiet warning, still water, contemplative mood."
+    }
+  ]
+}
