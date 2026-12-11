@@ -156,3 +156,10 @@ body.no-details .tag, body.no-details [data-details]{display:none!important}
 .saved-inner{padding:30px}
 .saved-inner p{color:var(--dim);margin:6px 0 14px}
 [data-save].pill[aria-pressed=true]{background:rgba(232,178,90,.15);color:var(--gold);border-color:rgba(232,178,90,.5)}
+[data-cat=Saved]{display:inline-flex;align-items:center;gap:5px}
+[data-cat=Saved] svg{width:15px;height:15px;color:var(--gold)}
+[data-cat=Saved].on svg{color:#111}
+/* sharper top bar: no frosted blur behind the header controls */
+#top .pill{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(12,14,19,.78)}
+#top .pill.on,#top .pill[aria-pressed=true]{background:var(--ink)}
+#top{background:linear-gradient(to bottom,rgba(8,9,12,.92),rgba(8,9,12,.6) 65%,transparent)}

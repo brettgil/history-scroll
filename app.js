@@ -29,8 +29,8 @@ const icons = {
   back: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 108-8H8"/><path d="M11 1L8 4l3 3"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">10</text></svg>',
   speak: '<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7"/></svg>',
   stop: '<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
-  mark: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
-  markOn: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor"/></svg>',
+  mark: '<svg viewBox="0 0 24 24"><path d="M7 2.5h10a1 1 0 011 1v18l-6-4.6-6 4.6v-18a1 1 0 011-1z" stroke-linejoin="round"/></svg>',
+  markOn: '<svg viewBox="0 0 24 24"><path d="M7 2.5h10a1 1 0 011 1v18l-6-4.6-6 4.6v-18a1 1 0 011-1z" fill="currentColor" stroke-linejoin="round"/></svg>',
   book: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg>'
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -82,8 +82,8 @@ function matches(s) {
 function renderCats() {
   const names = ['Saved', 'All', ...[...new Set(all.map(s => s.category))].sort()];
   cats.innerHTML = names.map(n => {
-    const label = n === 'All' ? 'Random' : n === 'Saved' ? `🔖 Saved${Object.keys(saved).length ? ' ' + Object.keys(saved).length : ''}` : n;
-    return `<button class="pill${state.cat === n ? ' on' : ''}" data-cat="${esc(n)}">${esc(label)}</button>`;
+    const label = n === 'All' ? 'Random' : n === 'Saved' ? `${icons.markOn}Saved${Object.keys(saved).length ? ' ' + Object.keys(saved).length : ''}` : n;
+    return `<button class="pill${state.cat === n ? ' on' : ''}" data-cat="${esc(n)}">${n === 'Saved' ? label : esc(label)}</button>`;
   }).join('');
 }
 
@@ -464,7 +464,7 @@ document.addEventListener('click', e => {           // details button inside the
 function paintSaved(id) {
   document.querySelectorAll(`[data-save="${id}"]`).forEach(b => { const s = all.find(x => x.id === id); b.outerHTML = saveBtn(s, b.className); });
   const chip = cats.querySelector('[data-cat=Saved]');
-  if (chip) chip.textContent = `🔖 Saved${Object.keys(saved).length ? ' ' + Object.keys(saved).length : ''}`;
+  if (chip) chip.innerHTML = `${icons.markOn}Saved${Object.keys(saved).length ? ' ' + Object.keys(saved).length : ''}`;
   if (state.cat === 'Saved') { const h = feed.querySelector('.saved-head'); if (h) h.outerHTML = savedHeader(); }
 }
 document.addEventListener('click', e => {
@@ -494,7 +494,7 @@ function savedHeader(empty) {
   return `<div class="card saved-head"><div class="saved-inner">
     <div class="brand big" style="font-size:34px">Saved</div>
     <p>${n} ${n === 1 ? 'story' : 'stories'} · ${m} ${m === 1 ? 'lesson' : 'lessons'}</p>
-    ${empty ? '<p class="set-note">Tap 🔖 on any story to save it here, or “＋ Save lesson” under a lesson.</p>' : '<p class="set-note">Swipe up for your saved stories, newest first.</p>'}
+    ${empty ? '<p class="set-note">Tap the ribbon on any story to save it here, or “＋ Save lesson” under a lesson.</p>' : '<p class="set-note">Swipe up for your saved stories, newest first.</p>'}
     <div class="row-btns" style="justify-content:center;flex-wrap:wrap">
       <button class="pill" data-saved-act="lessons">My lessons (${m})</button>
       <button class="pill" data-saved-act="export">Copy list</button>
