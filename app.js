@@ -15,7 +15,7 @@ let started = false, active = null, muted = false;
 // one shared <video>: after the first tap iOS lets this element play with sound
 const video = document.createElement('video');
 video.playsInline = true; video.setAttribute('playsinline', ''); video.setAttribute('webkit-playsinline', '');
-video.preload = 'auto'; video.loop = true;
+video.preload = 'auto'; video.loop = false;   // play once; tap to replay
 
 const icons = {
   info: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>',
@@ -189,6 +189,7 @@ video.addEventListener('timeupdate', () => {
   if (p >= 0.5) markRead(active.dataset.id);
 });
 video.addEventListener('play', () => active && active.querySelector('.playstate')?.classList.remove('show'));
+video.addEventListener('ended', () => { if (active) showState(active, true); });
 
 // ---- scrubbing: drag along the bottom bar
 feed.addEventListener('pointerdown', e => {
@@ -226,7 +227,7 @@ feed.addEventListener('click', e => {
   if (s.type === 'idea') return;
   if (act === 'read' || (s.type === 'text' && !e.target.closest('.rail'))) return openReader(s);
   if (s.type === 'video' && active === card) {
-    if (video.paused) { video.play(); showState(card, false); } else { video.pause(); showState(card, true); }
+    if (video.paused) { if (video.ended) video.currentTime = 0; video.play(); showState(card, false); } else { video.pause(); showState(card, true); }
   }
 });
 
