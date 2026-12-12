@@ -7,7 +7,7 @@
  *  1. Open the sheet > Extensions > Apps Script, paste this file, Save.
  *  2. Run makeKey() once (approve the prompts). It stores a random owner key.
  *  3. Deploy > New deployment > Web app. Execute as: Me. Who has access: Anyone. Deploy.
- *  4. Run showLink(), copy the link from the log, and paste it into Lore > Settings > Debug > Owner report link.
+ *  4. Run showLink(). It logs the link and puts it on the sheet's Setup tab; paste it into Lore > Settings > Debug.
  * Keep the link private: it contains the key. To revoke, run makeKey() again and paste the new link.
  */
 const SHEET = 'Report';
@@ -37,5 +37,9 @@ function showLink() {
   const url = ScriptApp.getService().getUrl();
   const key = PropertiesService.getScriptProperties().getProperty('OWNER_KEY');
   if (!url || !key) { Logger.log('Run makeKey() and deploy the web app first.'); return; }
-  Logger.log(url + '?k=' + key);
+  const link = url + '?k=' + key;
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const sh = ss.getSheetByName('Setup') || ss.insertSheet('Setup');
+  sh.getRange('A1:A2').setValues([['Owner report link (private: paste into Lore > Settings > Debug)'], [link]]);
+  Logger.log(link);
 }
