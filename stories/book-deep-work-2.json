@@ -1,0 +1,43 @@
+{
+  "id": "book-deep-work-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Attention Residue",
+  "hook": "That \"quick check\" of your inbox costs more than you think.",
+  "year": "2016",
+  "added": "2026-12-12",
+  "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "multitasking",
+    "email",
+    "deep work"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Deep Work (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+      "title": "Deep Work book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+  ],
+  "claims": [
+    "Attention residue: after switching tasks, attention lingers on the previous task (https://grahammann.net/book-notes/deep-work-cal-newport)"
+  ],
+  "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Attention Residue",
+  "story": "When you switch from one task to another, part of your mind stays stuck on the first one. Researchers call this attention residue, and Newport uses it to explain why constant checking is so costly. A glance at email in the middle of a hard task doesn't just take a minute. It leaves you thinking less clearly for a while afterward.",
+  "lesson": "Every switch has a hidden cost, so batch the small stuff instead of sprinkling it through the day.",
+  "try": "Pick one 60-minute block, close email and chat, and don't check anything until it ends.",
+  "art": "deep-work/attention-residue"
+}

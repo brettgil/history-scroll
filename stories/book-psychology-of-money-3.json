@@ -1,0 +1,43 @@
+{
+  "id": "book-psychology-of-money-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Know What's Enough",
+  "hook": "The goalposts keep moving, unless you nail them down.",
+  "year": "2020",
+  "added": "2026-12-12",
+  "tags": [
+    "money",
+    "investing",
+    "saving",
+    "contentment",
+    "risk",
+    "the psychology of money"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+      "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+      "title": "The Psychology of Money book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+  ],
+  "claims": [
+    "Social comparison has no ceiling; knowing what is enough protects reputation, freedom and relationships (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)"
+  ],
+  "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Know What's Enough",
+  "story": "Housel warns that the hardest financial skill is getting the goalpost to stop moving. Comparing yourself with others has no ceiling, because someone always has more. People who forget this take risks with money they have and need, to chase money they don't have and don't need. Knowing what's enough protects things money can't buy back: freedom, reputation and relationships.",
+  "lesson": "Decide what enough looks like before you're tempted to risk what matters for more.",
+  "try": "Write one sentence describing \"enough\" for you, in numbers or in a lifestyle.",
+  "art": "psychology-of-money/enough"
+}

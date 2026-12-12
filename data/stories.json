@@ -3990,6 +3990,620 @@
     "As of December 10, 2026, both probes are still flying in interstellar space, but Voyager 1 has gone quiet. It passed one light-day from Earth, about 25.9 billion kilometers, on November 18. Four days earlier, on November 14, it stopped sending science and engineering data, though it still sends a basic carrier signal. NASA's last official update, on November 18, said engineers were investigating, and as of December 10 news reports say no data has returned and a fix could take months."
    ],
    "minutes": 2
+  },
+  {
+   "id": "book-atomic-habits-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "1% Better Every Day",
+   "hook": "Tiny changes look like nothing. Then they look like everything.",
+   "year": "2018",
+   "added": "2026-12-12",
+   "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "compounding",
+    "atomic habits"
+   ],
+   "sources": [
+    {
+     "title": "Atomic Habits Summary (James Clear)",
+     "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+     "title": "Atomic Habits (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+     "title": "Atomic Habits book notes (Graham Mann)",
+     "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+   ],
+   "lesson": "Judge a habit by the direction it points, not by what it did for you today.",
+   "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "1% Better Every Day",
+   "story": "Clear's core math: get 1% better each day for a year and you end up about 37 times better. Get 1% worse each day and you slide to nearly zero. Day to day, the difference is invisible, which is why most people quit before the results show up. He calls habits the compound interest of self-improvement.",
+   "try": "Pick one habit and shrink it to a version you could repeat every day for a year.",
+   "image": "media/book-atomic-habits-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "1% Better Every Day",
+    "ID": "book-atomic-habits-1",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Atomic Habits by James Clear (2018), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-atomic-habits-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Systems Beat Goals",
+   "hook": "Winners and losers often want the exact same thing.",
+   "year": "2018",
+   "added": "2026-12-12",
+   "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "goals",
+    "systems",
+    "atomic habits"
+   ],
+   "sources": [
+    {
+     "title": "Atomic Habits Summary (James Clear)",
+     "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+     "title": "Atomic Habits (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+     "title": "Atomic Habits book notes (Graham Mann)",
+     "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+   ],
+   "lesson": "Spend less energy on the finish line and more on the routine you repeat.",
+   "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Systems Beat Goals",
+   "story": "Clear points out that people who succeed and people who fail often share the same goal, so the goal can't be what separates them. The difference is the system: the small process repeated every day. A goal is a single moment of arrival. A system keeps paying off after you get there. In his view, you don't rise to your goals, you fall to the level of your systems.",
+   "try": "Write down one goal, then the single daily action that moves it, and put that action on your calendar.",
+   "image": "media/book-atomic-habits-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Systems Beat Goals",
+    "ID": "book-atomic-habits-2",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Atomic Habits by James Clear (2018), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-atomic-habits-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Every Action Is a Vote",
+   "hook": "Stop chasing the result. Start acting like the person who gets it.",
+   "year": "2018",
+   "added": "2026-12-12",
+   "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "identity",
+    "atomic habits"
+   ],
+   "sources": [
+    {
+     "title": "Atomic Habits Summary (James Clear)",
+     "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+     "title": "Atomic Habits (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+     "title": "Atomic Habits book notes (Graham Mann)",
+     "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+   ],
+   "lesson": "Habits last when they become part of who you are, not just something you're trying to do.",
+   "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Every Action Is a Vote",
+   "story": "Most people build habits around outcomes, such as losing 20 pounds. Clear suggests starting with identity instead: become someone who moves every day. Each time you act, you cast a small vote for the kind of person you are. You don't need every vote, just a majority. Over time the evidence adds up and the habit stops feeling like effort.",
+   "try": "Finish the sentence \"I'm the type of person who\u2026\" and do one two-minute thing today that proves it.",
+   "image": "media/book-atomic-habits-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Every Action Is a Vote",
+    "ID": "book-atomic-habits-3",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Atomic Habits by James Clear (2018), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-atomic-habits-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Make It Easy",
+   "hook": "Four simple dials turn any habit up or down.",
+   "year": "2018",
+   "added": "2026-12-12",
+   "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "two-minute rule",
+    "habit stacking",
+    "atomic habits"
+   ],
+   "sources": [
+    {
+     "title": "Atomic Habits Summary (James Clear)",
+     "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+     "title": "Atomic Habits (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+     "title": "Atomic Habits book notes (Graham Mann)",
+     "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+   ],
+   "lesson": "Willpower is unreliable. Design your surroundings so the good choice is the easy one.",
+   "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Make It Easy",
+   "story": "Clear splits every habit into a cue, a craving, a response and a reward, and gives each a law: make it obvious, attractive, easy and satisfying. To break a bad habit, flip them: invisible, unattractive, hard, unsatisfying. Two tools help most. The Two-Minute Rule shrinks a new habit to a starter version, like reading one page. Habit stacking links it to something you already do.",
+   "try": "Write one habit stack: \"After I pour my coffee, I will\u2026\" and keep the new part under two minutes.",
+   "image": "media/book-atomic-habits-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Make It Easy",
+    "ID": "book-atomic-habits-4",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Atomic Habits by James Clear (2018), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-deep-work-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Deep Work Is Rare and Valuable",
+   "hook": "The skill everyone needs and almost nobody protects.",
+   "year": "2016",
+   "added": "2026-12-12",
+   "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "deep work",
+    "career",
+    "deep work"
+   ],
+   "sources": [
+    {
+     "title": "Deep Work (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+     "title": "Deep Work book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+   ],
+   "lesson": "Focus is an advantage precisely because so few people guard it.",
+   "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Deep Work Is Rare and Valuable",
+   "story": "Newport splits work into two kinds. Deep work is focused, distraction-free effort that stretches your ability and produces something hard to copy. Shallow work is logistics: email, scheduling and tasks almost anyone could do, often while distracted. His bet is that deep work is getting rarer at the same moment it's getting more valuable, so people who build the habit will stand out.",
+   "try": "Look back at today: how many hours were deep, and how many were shallow?",
+   "image": "media/book-deep-work-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Deep Work Is Rare and Valuable",
+    "ID": "book-deep-work-1",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Deep Work by Cal Newport (2016), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-deep-work-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Attention Residue",
+   "hook": "That \"quick check\" of your inbox costs more than you think.",
+   "year": "2016",
+   "added": "2026-12-12",
+   "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "multitasking",
+    "email",
+    "deep work"
+   ],
+   "sources": [
+    {
+     "title": "Deep Work (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+     "title": "Deep Work book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+   ],
+   "lesson": "Every switch has a hidden cost, so batch the small stuff instead of sprinkling it through the day.",
+   "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Attention Residue",
+   "story": "When you switch from one task to another, part of your mind stays stuck on the first one. Researchers call this attention residue, and Newport uses it to explain why constant checking is so costly. A glance at email in the middle of a hard task doesn't just take a minute. It leaves you thinking less clearly for a while afterward.",
+   "try": "Pick one 60-minute block, close email and chat, and don't check anything until it ends.",
+   "image": "media/book-deep-work-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Attention Residue",
+    "ID": "book-deep-work-2",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Deep Work by Cal Newport (2016), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-deep-work-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Embrace Boredom",
+   "hook": "If you reach for your phone in every pause, focus gets harder.",
+   "year": "2016",
+   "added": "2026-12-12",
+   "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "boredom",
+    "phone",
+    "deep work"
+   ],
+   "sources": [
+    {
+     "title": "Deep Work (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+     "title": "Deep Work book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+   ],
+   "lesson": "Being able to sit with boredom is what makes long stretches of concentration possible.",
+   "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Embrace Boredom",
+   "story": "Newport argues that focus is a skill you train, and that grabbing your phone at every idle moment trains the opposite. His fix is to schedule in advance when you'll use the internet and stay offline in between, even outside work. The point isn't to take breaks from distraction. It's to take breaks from focus, and to keep them planned.",
+   "try": "Next time you wait in line, leave your phone in your pocket the whole time.",
+   "image": "media/book-deep-work-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Embrace Boredom",
+    "ID": "book-deep-work-3",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Deep Work by Cal Newport (2016), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-deep-work-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Shutdown Ritual",
+   "hook": "End the workday on purpose, so work stops following you home.",
+   "year": "2016",
+   "added": "2026-12-12",
+   "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "rest",
+    "routine",
+    "deep work"
+   ],
+   "sources": [
+    {
+     "title": "Deep Work (Mind Tools book insight)",
+     "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+     "title": "Deep Work book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+   ],
+   "lesson": "A clear stopping point protects tomorrow's focus as much as today's evening.",
+   "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "The Shutdown Ritual",
+   "story": "Newport ends each workday with a short, fixed routine. He reviews loose ends and makes a plan for what comes next, so nothing is left hanging in his head. Then he's done thinking about work until morning. Rest isn't a reward for finishing everything. It recharges the attention that deep work depends on.",
+   "try": "Before you stop today, write tomorrow's first task on paper, then call the day finished.",
+   "image": "media/book-deep-work-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Shutdown Ritual",
+    "ID": "book-deep-work-4",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Deep Work by Cal Newport (2016), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-psychology-of-money-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Time Is the Secret Ingredient",
+   "hook": "Most of the world's most famous fortune came after its owner turned 65.",
+   "year": "2020",
+   "added": "2026-12-12",
+   "tags": [
+    "money",
+    "investing",
+    "saving",
+    "compounding",
+    "Warren Buffett",
+    "the psychology of money"
+   ],
+   "sources": [
+    {
+     "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+     "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+     "title": "The Psychology of Money book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+   ],
+   "lesson": "How long you stay invested can matter more than how clever your picks are.",
+   "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Time Is the Secret Ingredient",
+   "story": "Warren Buffett is a famous investor, but Housel points to his real edge: time. Buffett started investing seriously as a boy of about 10 and never stopped. When the book was written, about $81.5 billion of his $84.5 billion net worth had come after his 65th birthday. Good returns mattered. Decades of letting them compound mattered more.",
+   "try": "Set up one small automatic monthly transfer into savings or investments, and leave it alone.",
+   "image": "media/book-psychology-of-money-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Time Is the Secret Ingredient",
+    "ID": "book-psychology-of-money-1",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Psychology of Money by Morgan Housel (2020), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-psychology-of-money-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Wealth Is What You Don't See",
+   "hook": "The fancy car shows what someone spent, not what they have.",
+   "year": "2020",
+   "added": "2026-12-12",
+   "tags": [
+    "money",
+    "investing",
+    "saving",
+    "saving",
+    "spending",
+    "the psychology of money"
+   ],
+   "sources": [
+    {
+     "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+     "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+     "title": "The Psychology of Money book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+   ],
+   "lesson": "Wealth is the money you keep, not the things people can see.",
+   "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Wealth Is What You Don't See",
+   "story": "When you see someone driving an expensive car, the only thing you actually know is that they had less money after buying it. Housel's point is that real wealth is invisible: it's the money not spent, the purchase skipped. That's why a high savings rate does more than a high income, and why keeping spending below your ego is the quiet way to get rich.",
+   "try": "Move a fixed amount into savings on payday, before you have a chance to spend it.",
+   "image": "media/book-psychology-of-money-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Wealth Is What You Don't See",
+    "ID": "book-psychology-of-money-2",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Psychology of Money by Morgan Housel (2020), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-psychology-of-money-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Know What's Enough",
+   "hook": "The goalposts keep moving, unless you nail them down.",
+   "year": "2020",
+   "added": "2026-12-12",
+   "tags": [
+    "money",
+    "investing",
+    "saving",
+    "contentment",
+    "risk",
+    "the psychology of money"
+   ],
+   "sources": [
+    {
+     "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+     "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+     "title": "The Psychology of Money book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+   ],
+   "lesson": "Decide what enough looks like before you're tempted to risk what matters for more.",
+   "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Know What's Enough",
+   "story": "Housel warns that the hardest financial skill is getting the goalpost to stop moving. Comparing yourself with others has no ceiling, because someone always has more. People who forget this take risks with money they have and need, to chase money they don't have and don't need. Knowing what's enough protects things money can't buy back: freedom, reputation and relationships.",
+   "try": "Write one sentence describing \"enough\" for you, in numbers or in a lifestyle.",
+   "image": "media/book-psychology-of-money-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Know What's Enough",
+    "ID": "book-psychology-of-money-3",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Psychology of Money by Morgan Housel (2020), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
+  },
+  {
+   "id": "book-psychology-of-money-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Leave Room for Error",
+   "hook": "Plan for being wrong, because sometimes you will be.",
+   "year": "2020",
+   "added": "2026-12-12",
+   "tags": [
+    "money",
+    "investing",
+    "saving",
+    "emergency fund",
+    "margin of safety",
+    "the psychology of money"
+   ],
+   "sources": [
+    {
+     "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+     "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+     "title": "The Psychology of Money book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+   ],
+   "lesson": "A margin of safety turns surprises into setbacks instead of disasters.",
+   "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Leave Room for Error",
+   "story": "No forecast is reliable, so Housel says the best plan is one that expects things to go wrong. A cash cushion, modest debt and realistic expectations let you survive the bad years and stay in the game long enough for compounding to work. He also prefers being reasonable over being perfectly rational: a plan you can stick with beats a perfect one you abandon.",
+   "try": "Count how many months of expenses your cash would cover, and set a target to grow it.",
+   "image": "media/book-psychology-of-money-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Leave Room for Error",
+    "ID": "book-psychology-of-money-4",
+    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Psychology of Money by Morgan Housel (2020), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources"
+   }
   }
  ]
 }

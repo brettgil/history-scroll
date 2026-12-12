@@ -1,0 +1,44 @@
+{
+  "id": "book-psychology-of-money-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Leave Room for Error",
+  "hook": "Plan for being wrong, because sometimes you will be.",
+  "year": "2020",
+  "added": "2026-12-12",
+  "tags": [
+    "money",
+    "investing",
+    "saving",
+    "emergency fund",
+    "margin of safety",
+    "the psychology of money"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+      "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+      "title": "The Psychology of Money book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+  ],
+  "claims": [
+    "Plan for things to go wrong; a margin of safety makes precise forecasts unnecessary; leverage can turn risk into ruin (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)",
+    "Aim to be reasonable rather than coldly rational (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)"
+  ],
+  "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Leave Room for Error",
+  "story": "No forecast is reliable, so Housel says the best plan is one that expects things to go wrong. A cash cushion, modest debt and realistic expectations let you survive the bad years and stay in the game long enough for compounding to work. He also prefers being reasonable over being perfectly rational: a plan you can stick with beats a perfect one you abandon.",
+  "lesson": "A margin of safety turns surprises into setbacks instead of disasters.",
+  "try": "Count how many months of expenses your cash would cover, and set a target to grow it.",
+  "art": "psychology-of-money/room-for-error"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "book-atomic-habits-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "1% Better Every Day",
+  "hook": "Tiny changes look like nothing. Then they look like everything.",
+  "year": "2018",
+  "added": "2026-12-12",
+  "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "compounding",
+    "atomic habits"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Atomic Habits Summary (James Clear)",
+      "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+      "title": "Atomic Habits (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+      "title": "Atomic Habits book notes (Graham Mann)",
+      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+  ],
+  "claims": [
+    "Clear writes that getting 1 percent better each day for a year leaves you about thirty-seven times better (https://jamesclear.com/atomic-habits-summary)",
+    "1.01^365 is about 37.8 and 0.99^365 is about 0.03 (arithmetic)"
+  ],
+  "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "1% Better Every Day",
+  "story": "Clear's core math: get 1% better each day for a year and you end up about 37 times better. Get 1% worse each day and you slide to nearly zero. Day to day, the difference is invisible, which is why most people quit before the results show up. He calls habits the compound interest of self-improvement.",
+  "lesson": "Judge a habit by the direction it points, not by what it did for you today.",
+  "try": "Pick one habit and shrink it to a version you could repeat every day for a year.",
+  "art": "atomic-habits/one-percent"
+}

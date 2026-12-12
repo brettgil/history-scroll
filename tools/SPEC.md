@@ -77,3 +77,10 @@ A single screen the reader absorbs in ~30 seconds. A true, sourced story or rese
 ```
 Common fields still apply (title can equal the idea name; hook is a one-line teaser). If an origin story is
 disputed or embellished (many are), say so plainly or choose a better-documented example.
+
+### Books (category "Books", type "idea")
+One book = 3-5 lesson cards, one idea each, read in order with a "Next lesson" button. Same fields as a lesson card plus
+`"book": {"id": "atomic-habits", "title": "Atomic Habits", "author": "James Clear", "n": 1, "of": 4}`; `year` = publication year;
+id `book-<book id>-<n>`. Rules (Blinkist-style): summarize the book's ideas in your own words; no copied sentences, no quotes
+longer than a short phrase, no cover art; sources = author/publisher pages and reputable notes. Art: original SVG drawings
+(`tools/art/book_art.js`, labeled "Illustration"); merge with `python3 tools/add_books.py`.

@@ -1,0 +1,49 @@
+{
+  "id": "book-atomic-habits-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Make It Easy",
+  "hook": "Four simple dials turn any habit up or down.",
+  "year": "2018",
+  "added": "2026-12-12",
+  "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "two-minute rule",
+    "habit stacking",
+    "atomic habits"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Atomic Habits Summary (James Clear)",
+      "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+      "title": "Atomic Habits (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+      "title": "Atomic Habits book notes (Graham Mann)",
+      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+  ],
+  "claims": [
+    "The four laws are make it obvious, attractive, easy and satisfying, tied to cue, craving, response and reward; for bad habits they are inverted (https://jamesclear.com/atomic-habits-summary)",
+    "The Two-Minute Rule: a new habit should take less than two minutes, e.g. read one page; habit stacking formula 'After [current habit], I will [new habit]' (https://www.grahammann.net/book-notes/atomic-habits-james-clear)",
+    "Clear suggests designing your environment for success (https://www.mindtools.com/ab057uy/atomic-habits)"
+  ],
+  "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Make It Easy",
+  "story": "Clear splits every habit into a cue, a craving, a response and a reward, and gives each a law: make it obvious, attractive, easy and satisfying. To break a bad habit, flip them: invisible, unattractive, hard, unsatisfying. Two tools help most. The Two-Minute Rule shrinks a new habit to a starter version, like reading one page. Habit stacking links it to something you already do.",
+  "lesson": "Willpower is unreliable. Design your surroundings so the good choice is the easy one.",
+  "try": "Write one habit stack: \"After I pour my coffee, I will…\" and keep the new part under two minutes.",
+  "art": "atomic-habits/four-laws"
+}
