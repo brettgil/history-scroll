@@ -50,6 +50,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'stories', '*.json'))):
         item['video'] = {'src': f'media/{sid}.mp4', 'poster': f'media/{sid}.jpg'}
         item['paragraphs'] = [sc['narration'] for sc in s['scenes']]
         item['transcript'] = ' '.join(item['paragraphs'])
+    elif s['type'] == 'idea' and s.get('book'):   # Books: original SVG art already in media/ (tools/art/book_art.js); see tools/add_books.py
+        item.update({'image': f'media/{sid}.jpg', 'imageLabel': 'Illustration', 'book': s['book'], 'idea': s['idea'], 'story': s['story'], 'try': s['try']})
     elif s['type'] == 'idea':
         src = os.path.join(ROOT, 'media', sid, 'img0.png')
         if not os.path.exists(src): print('missing image', sid); continue

@@ -1,0 +1,44 @@
+{
+  "id": "book-deep-work-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Embrace Boredom",
+  "hook": "If you reach for your phone in every pause, focus gets harder.",
+  "year": "2016",
+  "added": "2026-12-12",
+  "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "boredom",
+    "phone",
+    "deep work"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Deep Work (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+      "title": "Deep Work book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+  ],
+  "claims": [
+    "Rule 2 is to embrace boredom so the brain does not crave distraction (https://www.mindtools.com/adoguzc/deep-work/)",
+    "Schedule in advance when you will use the internet; take breaks from focus rather than from distraction (https://grahammann.net/book-notes/deep-work-cal-newport)"
+  ],
+  "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Embrace Boredom",
+  "story": "Newport argues that focus is a skill you train, and that grabbing your phone at every idle moment trains the opposite. His fix is to schedule in advance when you'll use the internet and stay offline in between, even outside work. The point isn't to take breaks from distraction. It's to take breaks from focus, and to keep them planned.",
+  "lesson": "Being able to sit with boredom is what makes long stretches of concentration possible.",
+  "try": "Next time you wait in line, leave your phone in your pocket the whole time.",
+  "art": "deep-work/boredom"
+}

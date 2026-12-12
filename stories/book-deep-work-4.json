@@ -1,0 +1,44 @@
+{
+  "id": "book-deep-work-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Shutdown Ritual",
+  "hook": "End the workday on purpose, so work stops following you home.",
+  "year": "2016",
+  "added": "2026-12-12",
+  "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "rest",
+    "routine",
+    "deep work"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Deep Work (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+      "title": "Deep Work book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+  ],
+  "claims": [
+    "At the end of the workday, shut down work thinking until the next morning, tied to a plan for the next steps (https://grahammann.net/book-notes/deep-work-cal-newport)",
+    "The book includes a strategy for unwinding so you don't exhaust your capacity for deep work (https://www.mindtools.com/adoguzc/deep-work/)"
+  ],
+  "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "The Shutdown Ritual",
+  "story": "Newport ends each workday with a short, fixed routine. He reviews loose ends and makes a plan for what comes next, so nothing is left hanging in his head. Then he's done thinking about work until morning. Rest isn't a reward for finishing everything. It recharges the attention that deep work depends on.",
+  "lesson": "A clear stopping point protects tomorrow's focus as much as today's evening.",
+  "try": "Before you stop today, write tomorrow's first task on paper, then call the day finished.",
+  "art": "deep-work/shutdown"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "book-atomic-habits-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Systems Beat Goals",
+  "hook": "Winners and losers often want the exact same thing.",
+  "year": "2018",
+  "added": "2026-12-12",
+  "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "goals",
+    "systems",
+    "atomic habits"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Atomic Habits Summary (James Clear)",
+      "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+      "title": "Atomic Habits (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+      "title": "Atomic Habits book notes (Graham Mann)",
+      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+  ],
+  "claims": [
+    "Clear argues 'You do not rise to the level of your goals. You fall to the level of your systems' (https://www.grahammann.net/book-notes/atomic-habits-james-clear)"
+  ],
+  "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Systems Beat Goals",
+  "story": "Clear points out that people who succeed and people who fail often share the same goal, so the goal can't be what separates them. The difference is the system: the small process repeated every day. A goal is a single moment of arrival. A system keeps paying off after you get there. In his view, you don't rise to your goals, you fall to the level of your systems.",
+  "lesson": "Spend less energy on the finish line and more on the routine you repeat.",
+  "try": "Write down one goal, then the single daily action that moves it, and put that action on your calendar.",
+  "art": "atomic-habits/systems"
+}

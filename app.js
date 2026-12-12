@@ -43,9 +43,19 @@ const icons = {
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-function imgTag(img) {   // img: {credit:{label,url}} for real photos, otherwise AI illustration
+function imgTag(img) {   // img: {credit:{label,url}} for real photos, {label} for hand-made art, otherwise AI illustration
   const c = img && img.credit;
-  return c ? `<a class="ai src" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.label)} ↗</a>` : '<span class="ai">AI illustration</span>';
+  return c ? `<a class="ai src" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.label)} ↗</a>` : `<span class="ai">${esc((img && img.label) || 'AI illustration')}</span>`;
+}
+// Books: each lesson card carries book {id,title,author,n,of}; cards of one book read in order with "Next lesson".
+function bookLine(s) {
+  return s.book ? `<p class="bookline">${esc(s.book.title)} · ${esc(s.book.author)} · Lesson ${s.book.n} of ${s.book.of}</p>` : '';
+}
+function nextInBook(s) {
+  return s.book && all.find(x => x.book && x.book.id === s.book.id && x.book.n === s.book.n + 1);
+}
+function picNote(s) {
+  return s.book ? 'The picture is an original illustration. This card sums up one of the book’s ideas in our own words; read the book for the full argument.' : 'The picture is an AI illustration.';
 }
 function toast(msg) {
   const t = $('#toast'); t.textContent = msg; t.classList.add('show');
@@ -103,7 +113,7 @@ function matches(s) {
   else if (state.cat !== 'All' && s.category !== state.cat) return false;
   if (state.hideRead && read.has(s.id)) return false;
   if (!state.q) return true;
-  const hay = [s.title, s.hook, s.category, s.year, ...(s.tags || []), s.transcript || '', s.story || '', s.lesson || '', s.idea || '', ...(s.body || [])].join(' ').toLowerCase();
+  const hay = [s.title, s.hook, s.category, s.year, ...(s.tags || []), s.transcript || '', s.story || '', s.lesson || '', s.idea || '', s.book ? s.book.title + ' ' + s.book.author : '', ...(s.body || [])].join(' ').toLowerCase();
   return state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
 }
 
@@ -147,8 +157,8 @@ function cardHTML(s) {
     return `<article class="card" data-id="${esc(s.id)}" data-type="idea">
       <img class="bg" src="${esc(s.image)}" alt="" loading="lazy" decoding="async">
       <div class="shade"></div>
-      ${imgTag({ credit: s.imageCredit })}
-      <div class="meta">${kicker}<h2 class="title">${esc(s.idea)}</h2><p class="hook">${esc(s.hook)}</p>
+      ${imgTag({ credit: s.imageCredit, label: s.imageLabel })}
+      <div class="meta">${kicker}<h2 class="title">${esc(s.idea)}</h2>${bookLine(s)}<p class="hook">${esc(s.hook)}</p>
         <button class="pill readbtn" data-act="read">${icons.book.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"')}Read the lesson</button> ${saveBtn(s, 'pill')}
       </div>
     </article>`;
@@ -308,10 +318,10 @@ $('#startBtn').addEventListener('click', () => {
 let resumeAfter = false;
 function openSheet(id) {
   resumeAfter = !video.paused; video.pause();
-  const sh = $(id); sh.hidden = false;
+  const sh = $(id); const wasOpen = !sh.hidden; sh.hidden = false;
   const sc = sh.querySelector('.sheet-scroll');
   if (sc) { sc.scrollTop = 0; requestAnimationFrame(() => { sc.scrollTop = 0; }); }   // always open at the top
-  pushBack();
+  if (!wasOpen) pushBack();   // "Next lesson" swaps content in an open panel: one back press still closes it
 }
 function closeSheet(sh) {
   sh.hidden = true; stopSpeaking();
@@ -334,6 +344,10 @@ function toggleBtn(s) {
   return `<button class="pill" data-toggle-read="${esc(s.id)}" style="margin-top:18px">${read.has(s.id) ? 'Mark as unread' : 'Mark as read'}</button>`;
 }
 document.addEventListener('click', e => {
+  const n = e.target.closest('[data-next]'); if (!n) return;
+  const s = all.find(x => x.id === n.dataset.next); if (s) { stopSpeaking(); openReader(s); }
+});
+document.addEventListener('click', e => {
   const b = e.target.closest('[data-toggle-read]'); if (!b) return;
   const id = b.dataset.toggleRead; setRead(id, !read.has(id));
 });
@@ -341,22 +355,23 @@ function sourcesHTML(s, ai) {
   const det = `<button class="pill" data-details="${esc(s.id)}" style="margin:18px 0 0 8px">ⓘ Story details</button>`;
   const lesson = s.lesson && s.type !== 'idea' ? lessonBox(s) : '';
   return `${lesson}${toggleBtn(s)} ${saveBtn(s, 'pill')}${det}<div class="sources"><h3>Sources</h3>${s.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('')}
-    <p class="note">${ai} Facts are from the sources above and were checked by a separate review.</p></div>`;
+    <p class="note">${ai} ${s.book ? 'Checked against the sources above.' : 'Facts are from the sources above and were checked by a separate review.'}</p></div>`;
 }
 
 function openReader(s) {
   hold.delete(s.id);
   const sc = $('#readerScroll');
   if (s.type === 'idea') {
-    sc.innerHTML = `<div class="gallery"><figure><img src="${esc(s.image)}" alt="">${imgTag({ credit: s.imageCredit })}</figure></div>
+    sc.innerHTML = `<div class="gallery"><figure><img src="${esc(s.image)}" alt="">${imgTag({ credit: s.imageCredit, label: s.imageLabel })}</figure></div>
       <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
-      <h1>${esc(s.idea)}</h1>
+      <h1>${esc(s.idea)}</h1>${bookLine(s)}
       <div class="row-btns" style="margin:6px 0 14px"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
       <p>${esc(s.story)}</p>
       ${lessonBox(s)}
       <div class="box try"><b>Try this</b>${esc(s.try)}</div>
       <div class="endmark" id="endmark">— End —</div>
-      ${sourcesHTML(s, 'The picture is an AI illustration.')}</div>`;
+      ${nextInBook(s) ? `<button class="pill nextles" data-next="${esc(nextInBook(s).id)}">Next lesson: ${esc(nextInBook(s).idea)} →</button>` : s.book ? `<p class="bookline">You finished ${esc(s.book.title)}.</p>` : ''}
+      ${sourcesHTML(s, picNote(s))}</div>`;
     openSheet('#reader');
     const end = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { markRead(s.id); end.disconnect(); } }, { root: sc, threshold: 0.5 });
     end.observe(sc.querySelector('#endmark'));
@@ -386,7 +401,7 @@ function openInfo(s) {
   $('#infoScroll').innerHTML = `<div class="article info-pad"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
     <h1>${esc(s.title)}</h1><p style="color:var(--dim);font-size:13px;letter-spacing:.1em;text-transform:uppercase">${s.type === 'idea' ? 'The story' : 'Transcript'}</p>
     ${(s.paragraphs || [s.story]).map(p => `<p>${esc(p)}</p>`).join('')}
-    ${sourcesHTML(s, s.type === 'idea' ? 'The picture is an AI illustration.' : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
+    ${sourcesHTML(s, s.type === 'idea' ? picNote(s) : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
   openSheet('#info');
 }
 
@@ -455,7 +470,7 @@ document.addEventListener('click', e => {
   }
   if (s.type === 'idea') markRead(s.id);
   const parts = s.type === 'idea'
-    ? [s.idea + '.', s.story, 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
+    ? [s.idea + '.', ...(s.book ? [`From ${s.book.title}, by ${s.book.author}.`] : []), s.story, 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
     : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
   speak(id, parts);
 }, true);

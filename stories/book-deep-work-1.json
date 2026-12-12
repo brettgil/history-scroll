@@ -1,0 +1,44 @@
+{
+  "id": "book-deep-work-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Deep Work Is Rare and Valuable",
+  "hook": "The skill everyone needs and almost nobody protects.",
+  "year": "2016",
+  "added": "2026-12-12",
+  "tags": [
+    "focus",
+    "productivity",
+    "attention",
+    "deep work",
+    "career",
+    "deep work"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Deep Work (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/adoguzc/deep-work/"
+    },
+    {
+      "title": "Deep Work book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    }
+  ],
+  "claims": [
+    "Deep work is distraction-free concentration that pushes cognitive limits and creates value; shallow work is logistical and easy to replicate (https://www.mindtools.com/adoguzc/deep-work/)",
+    "The deep work hypothesis: it is becoming rarer exactly as it becomes more valuable (https://grahammann.net/book-notes/deep-work-cal-newport)"
+  ],
+  "book": {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Deep Work Is Rare and Valuable",
+  "story": "Newport splits work into two kinds. Deep work is focused, distraction-free effort that stretches your ability and produces something hard to copy. Shallow work is logistics: email, scheduling and tasks almost anyone could do, often while distracted. His bet is that deep work is getting rarer at the same moment it's getting more valuable, so people who build the habit will stand out.",
+  "lesson": "Focus is an advantage precisely because so few people guard it.",
+  "try": "Look back at today: how many hours were deep, and how many were shallow?",
+  "art": "deep-work/rare-valuable"
+}

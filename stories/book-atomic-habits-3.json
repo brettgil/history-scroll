@@ -1,0 +1,47 @@
+{
+  "id": "book-atomic-habits-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Every Action Is a Vote",
+  "hook": "Stop chasing the result. Start acting like the person who gets it.",
+  "year": "2018",
+  "added": "2026-12-12",
+  "tags": [
+    "habits",
+    "self-improvement",
+    "behavior change",
+    "identity",
+    "atomic habits"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Atomic Habits Summary (James Clear)",
+      "url": "https://jamesclear.com/atomic-habits-summary"
+    },
+    {
+      "title": "Atomic Habits (Mind Tools book insight)",
+      "url": "https://www.mindtools.com/ab057uy/atomic-habits"
+    },
+    {
+      "title": "Atomic Habits book notes (Graham Mann)",
+      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    }
+  ],
+  "claims": [
+    "Clear recommends identity-based habits and describes each action as a vote for the type of person you wish to become (https://jamesclear.com/atomic-habits-summary)",
+    "Mind Tools: the book frames lasting change as a change of identity (https://www.mindtools.com/ab057uy/atomic-habits)"
+  ],
+  "book": {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Every Action Is a Vote",
+  "story": "Most people build habits around outcomes, such as losing 20 pounds. Clear suggests starting with identity instead: become someone who moves every day. Each time you act, you cast a small vote for the kind of person you are. You don't need every vote, just a majority. Over time the evidence adds up and the habit stops feeling like effort.",
+  "lesson": "Habits last when they become part of who you are, not just something you're trying to do.",
+  "try": "Finish the sentence \"I'm the type of person who…\" and do one two-minute thing today that proves it.",
+  "art": "atomic-habits/identity"
+}

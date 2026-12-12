@@ -1,0 +1,43 @@
+{
+  "id": "book-psychology-of-money-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Wealth Is What You Don't See",
+  "hook": "The fancy car shows what someone spent, not what they have.",
+  "year": "2020",
+  "added": "2026-12-12",
+  "tags": [
+    "money",
+    "investing",
+    "saving",
+    "saving",
+    "spending",
+    "the psychology of money"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+      "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+      "title": "The Psychology of Money book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+  ],
+  "claims": [
+    "Wealth is unspent money; savings rate matters more than income or returns (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)"
+  ],
+  "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Wealth Is What You Don't See",
+  "story": "When you see someone driving an expensive car, the only thing you actually know is that they had less money after buying it. Housel's point is that real wealth is invisible: it's the money not spent, the purchase skipped. That's why a high savings rate does more than a high income, and why keeping spending below your ego is the quiet way to get rich.",
+  "lesson": "Wealth is the money you keep, not the things people can see.",
+  "try": "Move a fixed amount into savings on payday, before you have a chance to spend it.",
+  "art": "psychology-of-money/invisible"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "book-psychology-of-money-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Time Is the Secret Ingredient",
+  "hook": "Most of the world's most famous fortune came after its owner turned 65.",
+  "year": "2020",
+  "added": "2026-12-12",
+  "tags": [
+    "money",
+    "investing",
+    "saving",
+    "compounding",
+    "Warren Buffett",
+    "the psychology of money"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How Warren Buffett amassed his fortune, excerpt by Morgan Housel (CSQ)",
+      "url": "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/"
+    },
+    {
+      "title": "The Psychology of Money book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    }
+  ],
+  "claims": [
+    "Buffett began serious investing at about age 10 (https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/)",
+    "About $81.5B of his $84.5B net worth came after his 65th birthday, per the book (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)",
+    "The earlier CSQ excerpt gives an $80B net worth with $70B after he qualified for Social Security (https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/)"
+  ],
+  "book": {
+    "id": "psychology-of-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Time Is the Secret Ingredient",
+  "story": "Warren Buffett is a famous investor, but Housel points to his real edge: time. Buffett started investing seriously as a boy of about 10 and never stopped. When the book was written, about $81.5 billion of his $84.5 billion net worth had come after his 65th birthday. Good returns mattered. Decades of letting them compound mattered more.",
+  "lesson": "How long you stay invested can matter more than how clever your picks are.",
+  "try": "Set up one small automatic monthly transfer into savings or investments, and leave it alone.",
+  "art": "psychology-of-money/time"
+}
