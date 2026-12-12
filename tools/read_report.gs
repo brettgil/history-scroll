@@ -7,7 +7,9 @@
  *  1. Open the sheet > Extensions > Apps Script, paste this file, Save.
  *  2. Run makeKey() once (approve the prompts). It stores a random owner key.
  *  3. Deploy > New deployment > Web app. Execute as: Me. Who has access: Anyone. Deploy.
- *  4. Run showLink(). It logs the link and puts it on the sheet's Setup tab; paste it into Lore > Settings > Debug.
+ *  4. Run showLink(). It puts the link on the sheet's Setup tab. Run from the editor it gives the /dev URL, which only
+ *     works while signed in: swap in the /exec URL from Deploy > Manage deployments, keeping ?k=..., then paste it
+ *     into Lore > Settings > Debug.
  * Keep the link private: it contains the key. To revoke, run makeKey() again and paste the new link.
  */
 const SHEET = 'Report';
