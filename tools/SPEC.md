@@ -83,4 +83,10 @@ One book = 3-5 lesson cards, one idea each, read in order with a "Next lesson" b
 `"book": {"id": "atomic-habits", "title": "Atomic Habits", "author": "James Clear", "n": 1, "of": 4}`; `year` = publication year;
 id `book-<book id>-<n>`. Rules (Blinkist-style): summarize the book's ideas in your own words; no copied sentences, no quotes
 longer than a short phrase, no cover art; sources = author/publisher pages and reputable notes. Art: original SVG drawings
-(`tools/art/book_art.js`, labeled "Illustration"); merge with `python3 tools/add_books.py`.
+(`tools/art/book_art.js`, labeled "Illustration"); narrate (see Narration below), then merge with `python3 tools/add_books.py`.
+
+## Narration (default: free Kokoro, always)
+Every new story ships with recorded audio made with Kokoro-82M (free, open source, Apache 2.0: OK for commercial use).
+Never ship a card that relies on the phone voice. Articles and lesson cards: `cd tools && KOKORO_DIR=<model dir> python3
+narrate.py rotate <ids>` -> `media/<id>.m4a`; reels: `vo_kokoro.py`. Voices rotate (never am_fenrir). Paid voices (Google,
+ElevenLabs, Gemini TTS) only with Brett's approval and a cost plan first.

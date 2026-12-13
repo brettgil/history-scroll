@@ -9,6 +9,6 @@
 ## Next content round (cost plan)
 - Images: Nano Banana 2.1 (`gemini-nano-banana-2.1`) or 2 Lite in batch mode, ~5 images per reel;
   use real public-domain photos (Library of Congress, NASA, Wikimedia) where they exist.
-- Narration: free Kokoro voices, rotation pool (no am_fenrir): bm_fable, bm_george, bf_emma, am_michael,
+- Narration (DEFAULT for every new story, Brett 2026-12-13; no story without audio): free Kokoro voices, rotation pool (no am_fenrir): bm_fable, bm_george, bf_emma, am_michael,
   bf_isabella, af_heart, bm_daniel, af_bella, bm_lewis, am_puck. Existing articles stay on bm_fable.
 - Later: try free local image generation on Brett's new computer.
