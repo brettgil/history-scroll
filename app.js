@@ -475,6 +475,61 @@ $('#detailsToggle').checked = store.get('trueline.details', true);
 $('#detailsToggle').addEventListener('change', e => { store.set('trueline.details', e.target.checked); applyDebug(); });
 $('#reportUrl').value = store.get(REPORT_KEY, '');
 $('#reportUrl').addEventListener('change', e => { store.set(REPORT_KEY, e.target.value.trim()); report(0); });
+// ---- backup code: copy reads, saves and settings as one text code, paste it on another phone to restore.
+// No server: the code is the data (base64 JSON with a short checksum). Restoring merges: reads and saves are a union.
+const B_PREFIX = 'TL1:';
+function b64enc(str) { return btoa(unescape(encodeURIComponent(str))); }
+function b64dec(str) { return decodeURIComponent(escape(atob(str))); }
+function sum(str) { let h = 5381; for (let i = 0; i < str.length; i++) h = (h * 33 + str.charCodeAt(i)) >>> 0; return h.toString(36); }
+function backupCode() {
+  const data = { v: 1, at: new Date().toISOString(), read: [...read], saved, lessons,
+    settings: { rate: store.get('trueline.rate', 1), hideRead: state.hideRead, details: store.get('trueline.details', true), reportUrl: store.get(REPORT_KEY, '') } };
+  const body = b64enc(JSON.stringify(data));
+  return B_PREFIX + body + '.' + sum(body);
+}
+function parseBackup(raw) {
+  const c = String(raw || '').replace(/\s+/g, '');
+  if (!c) throw new Error('Paste a backup code first.');
+  if (!c.startsWith(B_PREFIX)) throw new Error('That isn’t a Trueline backup code. It should start with TL1:');
+  const [body, chk] = c.slice(B_PREFIX.length).split('.');
+  if (!body || !chk || sum(body) !== chk) throw new Error('This code is incomplete or changed. Copy the whole code again.');
+  let d; try { d = JSON.parse(b64dec(body)); } catch { throw new Error('This code can’t be read. Copy the whole code again.'); }
+  const isMap = o => o && typeof o === 'object' && !Array.isArray(o) && Object.values(o).every(t => typeof t === 'number');
+  if (!d || d.v !== 1 || !Array.isArray(d.read) || !d.read.every(x => typeof x === 'string') || !isMap(d.saved || {}) || !isMap(d.lessons || {}))
+    throw new Error('This code can’t be read. Copy the whole code again.');
+  return d;
+}
+function applyBackup(d) {
+  const before = { r: read.size, s: Object.keys(saved).length, l: Object.keys(lessons).length };
+  d.read.forEach(id => read.add(id));
+  for (const [id, t] of Object.entries(d.saved || {})) saved[id] = Math.max(saved[id] || 0, t);
+  for (const [id, t] of Object.entries(d.lessons || {})) lessons[id] = Math.max(lessons[id] || 0, t);
+  store.set(READ_KEY, [...read]); store.set('trueline.saved', saved); store.set('trueline.lessons', lessons);
+  const st = d.settings || {};
+  if (typeof st.rate === 'number' && st.rate >= 0.7 && st.rate <= 1.4) store.set('trueline.rate', st.rate);
+  if (typeof st.hideRead === 'boolean') store.set('trueline.hideRead', st.hideRead);
+  if (typeof st.details === 'boolean') store.set('trueline.details', st.details);
+  if (typeof st.reportUrl === 'string' && /^https:\/\//.test(st.reportUrl) && !store.get(REPORT_KEY, '')) store.set(REPORT_KEY, st.reportUrl);
+  return { r: read.size - before.r, s: Object.keys(saved).length - before.s, l: Object.keys(lessons).length - before.l };
+}
+function showBackupMsg(t) { const m = $('#backupMsg'); m.textContent = t; m.hidden = false; }
+$('#backupCopy').addEventListener('click', () => {
+  const code = backupCode(), out = $('#backupOut');
+  out.value = code; out.hidden = false;
+  const fallback = () => { out.focus(); out.setSelectionRange(0, code.length); showBackupMsg('Select all the code above and copy it.'); };
+  if (navigator.clipboard && navigator.clipboard.writeText)
+    navigator.clipboard.writeText(code).then(() => { toast('Backup code copied'); showBackupMsg(`Copied: ${read.size} read, ${Object.keys(saved).length} saved. Paste it into Settings > Backup on the other phone.`); }, fallback);
+  else fallback();
+});
+$('#backupOut').addEventListener('focus', e => e.target.select());
+$('#backupRestore').addEventListener('click', () => {
+  let d; try { d = parseBackup($('#backupIn').value); } catch (err) { showBackupMsg(err.message); return; }
+  const n = applyBackup(d);
+  report(0);
+  showBackupMsg(`Restored: ${n.r} new read, ${n.s} new saved, ${n.l} new lessons. Reloading…`);
+  toast('Backup restored');
+  setTimeout(() => location.reload(), 1200);
+});
 document.addEventListener('click', e => {           // details button inside the reader / info sheets
   const b = e.target.closest('[data-details]'); if (!b) return;
   showDetails(all.find(x => x.id === b.dataset.details));
