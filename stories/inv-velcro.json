@@ -1,0 +1,48 @@
+{
+  "id": "inv-velcro",
+  "type": "idea",
+  "category": "Inventions",
+  "title": "Burrs, Hooks and Velcro",
+  "hook": "A walk with his dog taught an engineer how to make a fastener.",
+  "year": "1941–1955",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "biomimicry",
+    "velcro",
+    "invention",
+    "nature",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "WIPO: The Velcro IP Story",
+      "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story"
+    },
+    {
+      "title": "Lemelson-MIT: George de Mestral",
+      "url": "https://lemelson.mit.edu/resources/george-de-mestral"
+    },
+    {
+      "title": "Wikipedia: George de Mestral",
+      "url": "https://en.wikipedia.org/wiki/George_de_Mestral"
+    }
+  ],
+  "lesson": "Nature is a vast library of tested designs, but an observation only becomes an invention after years of engineering to make it work in the real world.",
+  "claims": [
+    "In 1941 de Mestral returned from a hunting trip with his dog, found burdock burrs stuck to clothes and fur, and saw hundreds of tiny hooks under a microscope; sources name the Jura mountains (WIPO) or the Alps (Wikipedia) (https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story; https://en.wikipedia.org/wiki/George_de_Mestral)",
+    "Development took many years (about eight per WIPO, about ten per Wikipedia) and early cotton prototypes gave way to nylon (https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story; https://en.wikipedia.org/wiki/George_de_Mestral)",
+    "Swiss patent filed 1951; patents elsewhere in 1954-1955 depending on source; the name blends French velours and crochet (https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story; https://lemelson.mit.edu/resources/george-de-mestral)"
+  ],
+  "idea": "Borrow Designs from Nature",
+  "story": "In 1941, Swiss engineer George de Mestral came home from a hunting trip in the mountains with his dog, both covered in burdock burrs. Instead of just picking them off, he looked at one under a microscope and saw hundreds of tiny hooks catching on loops in fabric. He spent eight to ten years (sources differ) turning that observation into a product, switching from cotton, which wore out, to nylon. The patent came in the 1950s, and he named the result Velcro.",
+  "try": "Next time something annoying sticks, grips or clings to you, look closely and ask why it works so well.",
+  "photo": "/home/user/work/photos/inv-velcro-1.jpg",
+  "imageCredit": {
+    "label": "Wikimedia · CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Burdock_burrs_-_detail_of_hooks_-_geograph.org.uk_-_6577174.jpg"
+  },
+  "license": "CC BY-SA 2.0",
+  "author": "M J Richardson"
+}

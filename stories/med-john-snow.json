@@ -1,0 +1,127 @@
+{
+  "id": "med-john-snow",
+  "type": "video",
+  "category": "Medicine",
+  "title": "The Map That Found a Killer Pump",
+  "hook": "In 1854, a doctor counted cholera deaths street by street. The trail led to one pump.",
+  "year": "1854",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "cholera",
+    "epidemiology",
+    "maps",
+    "london",
+    "public-health"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "London Museum: John Snow, cholera and the Broad Street pump",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+    },
+    {
+      "title": "CDC MMWR: John Snow, MD (2004)",
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm"
+    },
+    {
+      "title": "UCLA Department of Epidemiology: The Broad Street Pump Outbreak (Snow's account)",
+      "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html"
+    },
+    {
+      "title": "Wikipedia: 1854 Broad Street cholera outbreak",
+      "url": "https://en.wikipedia.org/wiki/Broad_Street_Pump"
+    },
+    {
+      "title": "JSTOR Daily: John Snow and the Birth of Epidemiology",
+      "url": "https://daily.jstor.org/john-snow-and-the-birth-of-epidemiology"
+    },
+    {
+      "title": "National Geographic: Robert Koch, the 'bacteria hunter'",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/robert-koch-bacteria-tuberculosis-anthrax-cholera"
+    }
+  ],
+  "lesson": "Careful counting can beat the reigning theory. But be honest about what an intervention actually did: a dramatic fix can get credit for a decline that was already underway.",
+  "claims": [
+    "The outbreak began August 31, 1854, and about 500 people died in ten days (https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/; Snow: over 500 fatal attacks within 250 yards in ten days, https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html)",
+    "Doctors widely blamed miasma (bad air); Snow argued cholera spread through contaminated water (https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/; https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm)",
+    "Snow reviewed death records and interviewed households; deaths clustered near the Broad Street pump (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm; https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/)",
+    "The Poland Street workhouse (535 inmates) had its own well and only five cholera deaths; about 70 brewery workers given malt liquor had no severe cases (https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html; https://en.wikipedia.org/wiki/Broad_Street_Pump)",
+    "Snow presented to the St James's Board of Guardians on September 7 and the handle was removed the next day, September 8, 1854 (https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html; https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm)",
+    "Snow wrote that attacks had diminished before the water was stopped and many residents had fled, so it was impossible to decide the pump's role at that point (https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html; https://en.wikipedia.org/wiki/Broad_Street_Pump; https://daily.jstor.org/john-snow-and-the-birth-of-epidemiology)",
+    "Rev. Henry Whitehead traced the start to an infected baby whose diapers were washed into a leaking cesspool about 3 feet from the well (https://en.wikipedia.org/wiki/Broad_Street_Pump; https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html)",
+    "Snow's second edition of On the Mode of Communication of Cholera (1855) covered the Soho outbreak (https://en.wikipedia.org/wiki/Broad_Street_Pump)",
+    "Snow lived 1813-1858; Vibrio cholerae was isolated in 1883 (Robert Koch) (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm; https://www.nationalgeographic.com/history/history-magazine/article/robert-koch-bacteria-tuberculosis-anthrax-cholera)"
+  ],
+  "scenes": [
+    {
+      "narration": "Starting on August 31, 1854, cholera killed about 500 people in ten days, almost all of them packed into a few streets of London's Soho. One doctor went looking for the reason.",
+      "photo": "/home/user/work/photos/med-john-snow-4.jpg",
+      "caption": "Snow's map of the 1854 Soho outbreak, as printed in his 1855 book.",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Map_showing_deaths_from_Cholera_in_Broad_Street..._Wellcome_L0063431.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "John Snow (map); Wellcome Collection (scan)"
+    },
+    {
+      "narration": "Most experts blamed miasma, a poisonous bad air rising from filth. Physician John Snow had a different idea. He believed cholera spread through drinking water fouled by sewage.",
+      "photo": "/home/user/work/photos/med-john-snow-3.jpg",
+      "caption": "\"Death's Dispensary,\" an 1866 cartoon of a deadly parish water pump.",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Death%27s_Dispensary.jpg"
+      },
+      "license": "Public domain",
+      "author": "George John Pinwell (Fun magazine, August 18, 1866)"
+    },
+    {
+      "narration": "Snow studied the death records and questioned families door to door. On his map, each death became a small black bar. The bars stacked up around one public pump on Broad Street.",
+      "photo": "/home/user/work/photos/med-john-snow-1.jpg",
+      "caption": "Each black bar is one death. The tallest stacks surround the Broad Street pump.",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg"
+      },
+      "license": "Public domain",
+      "author": "John Snow"
+    },
+    {
+      "narration": "The exceptions fit too. A nearby workhouse with its own well had few deaths. Brewery workers, who were given beer, did not drink the pump water and escaped serious illness.",
+      "photo": "/home/user/work/photos/med-john-snow-2.jpg",
+      "caption": "Broad Street, later Broadwick Street, with a white marker where the pump stood.",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Broad_Street_(latterly_Broadwick_Street),_Soho,_with_a_white_Wellcome_L0028567.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Wellcome Collection (unknown photographer)"
+    },
+    {
+      "narration": "On September 7, Snow took his evidence to the parish board. The next day, the pump's handle came off. But Snow himself noted that new cases had already dropped sharply, and many residents had fled.",
+      "photo": "/home/user/work/photos/med-john-snow-5.jpg",
+      "caption": "A handle-less replica of the pump outside the John Snow pub, photographed in 2005.",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:John_Snow_memorial_and_pub.jpg"
+      },
+      "license": "CC BY-SA 2.0",
+      "author": "Justinc"
+    },
+    {
+      "narration": "The handle alone didn't end the outbreak. The evidence was the breakthrough. A local curate later traced the likely source: a sick baby's diapers rinsed into a cesspool about three feet from the well.",
+      "photo": "/home/user/work/photos/med-john-snow-6.jpg",
+      "caption": "The cholera bacterium, Vibrio cholerae, was isolated in 1883, after Snow died.",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Vibrio_cholerae.jpg"
+      },
+      "license": "Public domain",
+      "author": "Tom Kirn, Ron Taylor, Louisa Howard (Dartmouth Electron Microscope Facility)"
+    }
+  ],
+  "_media": {
+    "narration": "Kokoro-82M (free), voice am_michael"
+  }
+}

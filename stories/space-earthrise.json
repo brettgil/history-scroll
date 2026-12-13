@@ -1,0 +1,120 @@
+{
+  "id": "space-earthrise",
+  "type": "text",
+  "category": "Space",
+  "title": "Earthrise: The Photo Nobody Planned",
+  "hook": "On Christmas Eve 1968, three men circling the Moon looked up and saw home.",
+  "year": "1968",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "apollo-8",
+    "earthrise",
+    "moon",
+    "nasa",
+    "photography"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: Apollo 8, Christmas at the Moon",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon"
+    },
+    {
+      "title": "NASA Science: Apollo 8's Iconic Earthrise",
+      "url": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/"
+    },
+    {
+      "title": "NASA: Earthrise by NASA Astronaut Bill Anders",
+      "url": "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/"
+    },
+    {
+      "title": "National Geographic: Earthrise at 50, how it changed the world",
+      "url": "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"
+    },
+    {
+      "title": "Wikipedia: Earthrise",
+      "url": "https://en.wikipedia.org/wiki/Earthrise"
+    },
+    {
+      "title": "NASA Image Library: S68-56050, Launch of Apollo 8",
+      "url": "https://images.nasa.gov/details/S68-56050"
+    }
+  ],
+  "lesson": "The most valuable thing you bring back from a trip, or a project, may not be on the plan. Leave a little room to notice, and be ready to capture it when it happens.",
+  "claims": [
+    "Apollo 8 launched December 21, 1968, at 7:51 a.m. EST from Launch Complex 39A; it was the first crewed Saturn V launch (https://images.nasa.gov/details/S68-56050; https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon)",
+    "The crew were Frank Borman, Jim Lovell and Bill Anders, the first humans to orbit the Moon (https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/)",
+    "Apollo 8 entered lunar orbit on December 24, 1968, and circled the Moon 10 times (https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon; https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world)",
+    "The photos came from about 90 seconds of activity (https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world)",
+    "The Earth view appeared on the fourth orbit (https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world)",
+    "Anders exclaimed 'Oh my God! Look at that picture over there!' (https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world; https://en.wikipedia.org/wiki/Earthrise)",
+    "A black-and-white frame came first; the crew scrambled for color film, and Anders then took the color pictures with a Hasselblad (https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world; https://en.wikipedia.org/wiki/Earthrise)",
+    "The color photo was taken around 10:40 a.m. Houston time on December 24; Earth was about five degrees above the horizon and about 240,000 miles away (https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/)",
+    "The famous version is usually shown rotated roughly 90 degrees from the original (https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world; https://en.wikipedia.org/wiki/Earthrise)",
+    "On Christmas Eve the crew read the first ten verses of Genesis; Borman recalled being told it would be the largest audience ever to hear a human voice (https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon)",
+    "Apollo 8 splashed down in the Pacific on December 27, 1968, and was recovered by the USS Yorktown (https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon; https://images.nasa.gov/details/S68-56310)",
+    "The photo is often credited with helping launch the environmental movement; Galen Rowell called it 'the most influential environmental photograph ever taken' (https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world; https://en.wikipedia.org/wiki/Earthrise)"
+  ],
+  "body": [
+    "At 7:51 a.m. on December 21, 1968, a Saturn V rocket lifted off from Florida carrying Frank Borman, Jim Lovell and Bill Anders. It was the first time that giant rocket had flown with people aboard, and their goal was bold: to be the first humans to travel to the Moon and circle it.",
+    "Three days later, on Christmas Eve, Apollo 8 slipped into lunar orbit. The mission was about the Moon: the crew studied and photographed its gray, cratered surface as they looped around it, ten times in all.",
+    "Then, on the fourth pass according to National Geographic's account, something new appeared in the window: a blue and white Earth climbing over the stark lunar horizon. No human had ever watched it happen. \"Oh my God! Look at that picture over there!\" Anders called out.",
+    "What followed was about 90 seconds of scrambling. Anders snapped a black-and-white frame first. The crew hunted for a roll of color film, and Anders, using a Hasselblad camera, shot color views as Earth hung about five degrees above the horizon, some 240,000 miles away. NASA dates the famous frame to about 10:40 a.m. Houston time.",
+    "The picture most people know is turned roughly a quarter turn from how it was shot, so the Moon looks like ground and Earth looks like it is rising. In the original, the lunar horizon runs up one side.",
+    "That evening the crew read the first ten verses of Genesis on live television. Borman later recalled being told it would be the largest audience that had ever heard a human voice. On December 27, Apollo 8 splashed down in the Pacific and was hauled aboard the USS Yorktown.",
+    "The photo outlived the mission. It is often credited with helping spark the environmental movement, and nature photographer Galen Rowell called it \"the most influential environmental photograph ever taken.\" Men flew a quarter million miles to study the Moon, and the picture that stuck was of home."
+  ],
+  "gallery": [
+    {
+      "caption": "Earthrise: Earth above the lunar horizon, photographed by Bill Anders on December 24, 1968.",
+      "photo": "/home/user/work/photos/space-earthrise-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/as08-14-2383"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/Bill Anders"
+    },
+    {
+      "caption": "The black-and-white Earthrise frame, taken moments before the color shots.",
+      "photo": "/home/user/work/photos/space-earthrise-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/as08-13-2329"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/Apollo 8 crew"
+    },
+    {
+      "caption": "Apollo 8 lifts off on December 21, 1968, the first crewed Saturn V launch.",
+      "photo": "/home/user/work/photos/space-earthrise-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/S68-56050"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA"
+    },
+    {
+      "caption": "The crater Tsiolkovsky, about 93 miles wide, seen from Apollo 8 in lunar orbit.",
+      "photo": "/home/user/work/photos/space-earthrise-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/as08-12-2196"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/Apollo 8 crew"
+    },
+    {
+      "caption": "The scorched Apollo 8 command module aboard the recovery ship USS Yorktown.",
+      "photo": "/home/user/work/photos/space-earthrise-5.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/S68-56310"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA"
+    }
+  ]
+}

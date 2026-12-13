@@ -1,0 +1,60 @@
+{
+  "id": "med-semmelweis",
+  "type": "idea",
+  "category": "Medicine",
+  "title": "The Doctor Who Said: Wash Your Hands",
+  "hook": "In 1847, one rule cut deaths in a Vienna maternity ward by about 90%. Doctors balked.",
+  "year": "1847",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "handwashing",
+    "childbed-fever",
+    "vienna",
+    "evidence",
+    "public-health"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Science History Institute: Ignaz Semmelweis",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/"
+    },
+    {
+      "title": "Best & Neuhauser / Loudon (PMC3807776): Ignaz Semmelweis and the birth of infection control",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776"
+    },
+    {
+      "title": "Wikipedia: Ignaz Semmelweis",
+      "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+    },
+    {
+      "title": "Wikipedia: Semmelweis reflex",
+      "url": "https://en.wikipedia.org/wiki/Semmelweis_reflex"
+    }
+  ],
+  "lesson": "Strong results can be ignored when no one can yet explain them, or when they make experts look bad. (The label 'Semmelweis reflex' for this came much later and is informal.) Judge evidence on its merits, and present it well: his slow publishing and harsh manner hurt his cause too.",
+  "claims": [
+    "Vienna's maternity hospital had two clinics: the first trained doctors and medical students, the second trained midwives; patients were admitted on alternate days (https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776)",
+    "In 1840-1846 the doctors' clinic had about 98 maternal deaths per 1,000 births versus about 36 in the midwives' clinic, roughly three times higher (https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776; https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/)",
+    "Colleague Jakob Kolletschka died in 1847 after being cut by a scalpel during an autopsy; his autopsy showed changes like those of women dying of childbed fever (https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/; https://en.wikipedia.org/wiki/Ignaz_Semmelweis)",
+    "Handwashing with chlorinated lime began in mid-May 1847; the First Clinic's death rate was 18.3% in April 1847 and 2.2%, 1.2% and 1.9% in June, July and August (https://en.wikipedia.org/wiki/Ignaz_Semmelweis)",
+    "In 1848 the First Clinic's rate fell to 12.7 per 1,000 (about 1.27%), close to the midwives' clinic (https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776; https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/)",
+    "He could not give a theoretical explanation because germ theory was not yet accepted; some doctors were offended by the suggestion they caused the deaths, and his boss Johann Klein still blamed bad air (https://en.wikipedia.org/wiki/Ignaz_Semmelweis; https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/)",
+    "His post at the First Clinic ended on March 20, 1849 (https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/; https://en.wikipedia.org/wiki/Ignaz_Semmelweis)",
+    "He waited about 13 years to publish his book (dated 1861, issued late 1860) and was described as dogmatic and intolerant of criticism (https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776)",
+    "Antisepsis became routine in obstetrics in the 1880s via Lister's methods, not Semmelweis's work (https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776)",
+    "The term 'Semmelweis reflex' is a later, informal metaphor of uncertain origin; Robert Anton Wilson used it in 1979 (https://en.wikipedia.org/wiki/Semmelweis_reflex)"
+  ],
+  "idea": "Evidence Without a Theory",
+  "story": "In Vienna's maternity hospital, mothers in the doctors' ward died of childbed fever about three times as often as in the midwives' ward. In 1847 Ignaz Semmelweis suspected doctors carried something from autopsies to the women. From mid-May he made them scrub in chlorinated lime. Deaths fell from about 18% in April to near 1 to 2% that summer. Yet with no germ theory to explain it, and colleagues offended at being blamed, his idea was resisted.",
+  "try": "Think of one result you dismissed because you couldn't explain it. Write down what evidence would actually change your mind.",
+  "photo": "/home/user/work/photos/med-semmelweis-1.jpg",
+  "imageCredit": {
+    "label": "Wikimedia · Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ignaz_Semmelweis_1861_Etiology_front_page.jpg"
+  },
+  "license": "Public domain",
+  "author": "Ignaz Philipp Semmelweis (title page, 1861)",
+  "caption": "Title page of Semmelweis's book on childbed fever, published 13 years after his discovery."
+}

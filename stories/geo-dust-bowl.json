@@ -1,0 +1,120 @@
+{
+  "id": "geo-dust-bowl",
+  "type": "text",
+  "category": "Geography",
+  "title": "Black Sunday and the Dust Bowl",
+  "hook": "On April 14, 1935, a wall of dust swallowed the Plains in the worst storm of the decade.",
+  "year": "1930s",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "dust-bowl",
+    "black-sunday",
+    "great-plains",
+    "drought",
+    "soil-conservation"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "body": [
+    "On the morning of Sunday, April 14, 1935, the sky over the southern Plains was clear. By mid-afternoon, a wall of black dust was rolling across it. A cold front was pushing south, and as the wind rose it lifted loose topsoil by the ton. At Dodge City, Kansas, the cloud arrived at 2:49 p.m., an estimated 500 to 600 feet tall and moving 50 to 60 miles per hour. Visibility dropped to near zero. People remembered it as Black Sunday.",
+    "The storm began in Nebraska that morning and swept roughly 800 miles south, reaching Amarillo, Texas, in the early evening and the Mexican border region by about 4 a.m. Birds fled ahead of it, and many were found dead afterward. The Red Cross counted 17 deaths in Kansas from dust pneumonia and three from suffocation. The illness brought fever, chest pain and a hard cough.",
+    "Black Sunday was not the start of the trouble. The first recorded dust storm of the era came in September 1930, and a severe storm had already struck on April 10, 1935. Within days of Black Sunday, Associated Press reporter Robert Geiger described the stricken region, and the phrase \"Dust Bowl\" caught on. Some accounts credit a Kansas City editor with coining it while rewriting his story, so the credit is a little tangled.",
+    "The cause was not simply bad luck. Drought was real, with dry spells coming in waves through the decade. But for years farmers had also plowed up the deep-rooted native grasses that held the soil, helped by cheap gasoline tractors and combines, and cattle had grazed other lands bare. When the rain failed, the bare ground blew away. The Dust Bowl covered roughly 100 million acres, centered on the Texas and Oklahoma panhandles.",
+    "The storm helped turn public attention into action. Hugh Hammond Bennett had been leading a federal soil erosion agency since 1933. In 1935 it was renamed the Soil Conservation Service and placed in the Department of Agriculture, where it paid and coached farmers to plow along the contours, rotate crops and leave land idle. Later, the Civilian Conservation Corps planted more than 200 million trees in windbreaks across the Plains.",
+    "Many families did not wait for help. By 1940, about 2.5 million people had left the Plains states, according to the Weather Service and PBS; Wikipedia's estimate for 1930 to 1940 is higher, at about 3.5 million. Regular rain returned in the fall of 1939. The land recovered slowly, and the Dust Bowl remains a lesson in what happens when farming outruns the ground beneath it."
+  ],
+  "gallery": [
+    {
+      "caption": "Dust cloud rolling toward Lubbock, Texas, in 1939; storms like this recurred all decade",
+      "photo": "/home/user/work/photos/geo-dust-bowl-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017783392/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Russell Lee"
+    },
+    {
+      "caption": "Texas Panhandle farm near Dalhart, 1938, with its fields stripped and drifted over",
+      "photo": "/home/user/work/photos/geo-dust-bowl-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017770640/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Dorothea Lange"
+    },
+    {
+      "caption": "Wagon wheel and fence half-buried in drifted soil, Cimarron County, Oklahoma, 1936",
+      "photo": "/home/user/work/photos/geo-dust-bowl-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017760358/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Arthur Rothstein"
+    },
+    {
+      "caption": "Windmill with broken blades beside a shed on an abandoned farm near Syracuse, Kansas, 1939",
+      "photo": "/home/user/work/photos/geo-dust-bowl-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017784226/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Russell Lee"
+    },
+    {
+      "caption": "Contour-plowed rows in a Texas Panhandle field, 1938, a method that slows erosion",
+      "photo": "/home/user/work/photos/geo-dust-bowl-5.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017770662/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Dorothea Lange"
+    }
+  ],
+  "lesson": "Natural hazards are often made worse by human choices. The Dust Bowl was a drought, but it was also the result of stripping land that was never meant to be bare.",
+  "sources": [
+    {
+      "title": "National Weather Service Dodge City: Black Sunday, April 14, 1935",
+      "url": "https://www.weather.gov/ddc/BlackSunday1935"
+    },
+    {
+      "title": "PBS American Experience: Dust Bowl and Drought",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought/"
+    },
+    {
+      "title": "Smithsonian Magazine: This 1,000-Mile-Long Storm Showed the Horror of Life in the Dust Bowl",
+      "url": "https://www.smithsonianmag.com/smart-news/1000-mile-long-storm-showed-horror-life-dust-bowl-180962847/"
+    },
+    {
+      "title": "History.com: A major Dust Bowl storm strikes",
+      "url": "https://www.history.com/this-day-in-history/a-major-dust-bowl-storm-strikes"
+    },
+    {
+      "title": "Wikipedia: Dust Bowl",
+      "url": "https://en.wikipedia.org/wiki/Dust_Bowl"
+    },
+    {
+      "title": "Library of Congress: Farm Security Administration photographs",
+      "url": "https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/"
+    }
+  ],
+  "claims": [
+    "On April 14, 1935 a cold front brought a dust cloud to Dodge City at 2:49 PM, estimated 500-600 ft tall and moving 50-60 mph, with near-zero visibility (https://www.weather.gov/ddc/BlackSunday1935)",
+    "The storm began in central Nebraska and moved about 800 miles south, reaching Amarillo about 6:50-7:15 PM and the Texas Big Bend about 2 AM (https://www.weather.gov/ddc/BlackSunday1935)",
+    "The Red Cross reported 17 dust pneumonia deaths and three suffocation deaths in Kansas; dead small birds were found afterward (https://www.weather.gov/ddc/BlackSunday1935)",
+    "Dust pneumonia symptoms were high fever, chest pains, coughing and breathing difficulty; a severe storm also hit on April 10, 1935 (https://www.weather.gov/ddc/BlackSunday1935)",
+    "First recorded dust storm of the era was September 14, 1930 (https://en.wikipedia.org/wiki/Dust_Bowl)",
+    "Robert Geiger of the AP wrote about the region on April 15, 1935 and 'dust bowl' stuck; Wikipedia says Kansas City editor Edward Stanley coined it while rewriting Geiger's story, and Smithsonian cites Worster that Geiger likely meant 'dust belt' (https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought/; https://en.wikipedia.org/wiki/Dust_Bowl; https://www.smithsonianmag.com/smart-news/1000-mile-long-storm-showed-horror-life-dust-bowl-180962847/)",
+    "Causes were drought plus plowing of native grasses and overgrazing, with mechanization (tractors, combines) (https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought/; https://en.wikipedia.org/wiki/Dust_Bowl; https://www.history.com/this-day-in-history/a-major-dust-bowl-storm-strikes)",
+    "The Dust Bowl covered about 100 million acres centered on the Texas and Oklahoma panhandles (https://en.wikipedia.org/wiki/Dust_Bowl)",
+    "The Soil Erosion Service (1933, Hugh Hammond Bennett) became the Soil Conservation Service in 1935 within USDA; farmers were encouraged/paid to use contour plowing and crop rotation (https://en.wikipedia.org/wiki/Dust_Bowl; https://www.history.com/this-day-in-history/a-major-dust-bowl-storm-strikes; https://www.smithsonianmag.com/smart-news/1000-mile-long-storm-showed-horror-life-dust-bowl-180962847/)",
+    "The CCC planted more than 200 million trees in the Great Plains Shelterbelt (https://en.wikipedia.org/wiki/Dust_Bowl)",
+    "By 1940 about 2.5 million people had left the Plains states (NWS, PBS); Wikipedia estimates about 3.5 million for 1930-1940 (https://www.weather.gov/ddc/BlackSunday1935; https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought/; https://en.wikipedia.org/wiki/Dust_Bowl)",
+    "Regular rainfall returned in fall 1939 (https://en.wikipedia.org/wiki/Dust_Bowl; https://www.history.com/this-day-in-history/a-major-dust-bowl-storm-strikes)",
+    "Gallery photos are FSA/OWI photographs at the Library of Congress marked no known restrictions; the Lubbock storm photo is dated 1939, not Black Sunday (https://www.loc.gov/item/2017783392/)"
+  ]
+}

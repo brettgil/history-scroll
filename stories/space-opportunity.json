@@ -1,0 +1,135 @@
+{
+  "id": "space-opportunity",
+  "type": "video",
+  "category": "Space",
+  "title": "The 90-Day Rover That Lasted 14 Years",
+  "hook": "Opportunity was built for about 90 days on Mars. It kept driving for 14 years.",
+  "year": "2004–2018",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "mars",
+    "rovers",
+    "nasa",
+    "jpl",
+    "exploration"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA JPL: NASA's Opportunity Rover Mission on Mars Comes to End",
+      "url": "https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/"
+    },
+    {
+      "title": "NASA Image Library: Opportunity's Last Message (PIA22929)",
+      "url": "https://images.nasa.gov/details/PIA22929"
+    },
+    {
+      "title": "NASA Image Library: Opportunity's Final Traverse Map (PIA23178)",
+      "url": "https://images.nasa.gov/details/PIA23178"
+    },
+    {
+      "title": "NASA Image Library: Opportunity Rover Surpasses Marathon Distance (PIA19157)",
+      "url": "https://images.nasa.gov/details/PIA19157"
+    },
+    {
+      "title": "NASA Image Library: Dust Storm Covers Opportunity (PIA22329)",
+      "url": "https://images.nasa.gov/details/PIA22329"
+    }
+  ],
+  "lesson": "Conservative design margins can pay off far beyond the plan. Build things to survive surprises, and a 'minimum mission' can become a long career.",
+  "claims": [
+    "Opportunity was designed to last 90 sols and travel about 1,100 yards (1,000 meters) (https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/)",
+    "It landed January 24, 2004, in Meridiani Planum and found hematite, a water-forming mineral, at its landing site (https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/; https://images.nasa.gov/details/PIA05273)",
+    "Opportunity photographed blueberry-shaped spherules near Stone Mountain in Meridiani Planum (https://images.nasa.gov/details/PIA05273)",
+    "NASA says it found definitive proof of liquid water on ancient Mars (https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/)",
+    "Its total driving passed marathon distance (26.219 miles) on March 24, 2015 (https://images.nasa.gov/details/PIA19157)",
+    "It set the off-world driving record and climbed a 32-degree slope (https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/)",
+    "A dust storm first detected June 1, 2018 grew to cover Opportunity's region and became global (https://images.nasa.gov/details/PIA22329; https://images.nasa.gov/details/PIA22909)",
+    "Its last data, a partial dark, noisy image, arrived June 10, 2018 (https://images.nasa.gov/details/PIA22929; https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/)",
+    "Engineers sent more than a thousand commands; the mission was declared complete February 13, 2019 (https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/)",
+    "It drove 28.06 miles from Eagle Crater to Perseverance Valley and lasted about 60 times its planned life (https://images.nasa.gov/details/PIA23178; https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/)"
+  ],
+  "scenes": [
+    {
+      "narration": "NASA built the Opportunity rover to last about 90 Martian days and drive roughly 1,100 yards. It kept working for more than fourteen years.",
+      "photo": "/home/user/work/photos/space-opportunity-1.jpg",
+      "caption": "Artist's concept of a Mars Exploration Rover, the design shared by Opportunity and Spirit",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA04928"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/JPL/Cornell University/Maas Digital"
+    },
+    {
+      "narration": "It landed on January 24, 2004, on a flat plain called Meridiani Planum. Soon it found hematite, a mineral that typically forms with water, and odd little spheres nicknamed blueberries.",
+      "photo": "/home/user/work/photos/space-opportunity-2.jpg",
+      "caption": "Extreme close-up of the round 'blueberries' Opportunity found in the soil, 2004",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA05273"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/JPL/Cornell/USGS"
+    },
+    {
+      "narration": "The clues piled up. NASA says Opportunity delivered definitive proof that liquid water existed on ancient Mars. Then it simply kept driving, from crater to crater.",
+      "photo": "/home/user/work/photos/space-opportunity-3.jpg",
+      "caption": "Part of Victoria Crater's rim seen from orbit in 2006, where Opportunity was exploring",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA08812"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/JPL/University of Arizona"
+    },
+    {
+      "narration": "In March 2015, its total distance passed the length of a marathon. It set the record for driving on another world, and once climbed a 32-degree slope.",
+      "photo": "/home/user/work/photos/space-opportunity-4.jpg",
+      "caption": "Opportunity's own view of Marathon Valley on the rim of Endeavour Crater, 2016",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA20749"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/JPL-Caltech/Cornell/Arizona State University"
+    },
+    {
+      "narration": "Then, in June 2018, a dust storm grew until it wrapped around the planet. The sky over the solar-powered rover went dark.",
+      "photo": "/home/user/work/photos/space-opportunity-5.jpg",
+      "caption": "Map of the growing 2018 dust storm; a blue dot marks Opportunity's location",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA22329"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+      "narration": "On June 10, 2018, Opportunity sent its last data: a dark, speckled, unfinished picture of a hidden Sun. Engineers sent more than a thousand commands, hoping it would wake.",
+      "photo": "/home/user/work/photos/space-opportunity-6.jpg",
+      "caption": "The rover's last image: dark and noisy because dust blotted out the Sun",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA22929"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/JPL-Caltech/Cornell/ASU"
+    },
+    {
+      "narration": "On February 13, 2019, NASA declared the mission over. Opportunity had driven more than 28 miles and outlived its plan about sixty times over.",
+      "photo": "/home/user/work/photos/space-opportunity-7.jpg",
+      "caption": "Opportunity's full route: 28.06 miles from Eagle Crater to Perseverance Valley",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA23178"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA/JPL-Caltech/MSSS"
+    }
+  ],
+  "_media": {
+    "narration": "Kokoro-82M (free), voice bf_isabella"
+  }
+}

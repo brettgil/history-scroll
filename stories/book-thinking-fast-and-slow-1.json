@@ -1,0 +1,64 @@
+{
+  "id": "book-thinking-fast-and-slow-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Two Systems in Your Head",
+  "hook": "Your mind runs two ways: one fast and sure, one slow and lazy.",
+  "year": "2011",
+  "added": "2026-12-13",
+  "tags": [
+    "thinking",
+    "decisions",
+    "psychology",
+    "intuition",
+    "Daniel Kahneman"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Thinking, Fast and Slow (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+    },
+    {
+      "title": "Kahneman on jumping to conclusions (APA Monitor, 2012)",
+      "url": "https://www.apa.org/monitor/2012/02/conclusions"
+    },
+    {
+      "title": "Book excerpt on the bat-and-ball test (TheJournal.ie)",
+      "url": "https://www.thejournal.ie/harvard-test-logic-intuition-daniel-kahneman-714669-Dec2012"
+    },
+    {
+      "title": "Cognitive reflection test (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+    },
+    {
+      "title": "Best decisions link reason and intuition (Anchorage Daily News)",
+      "url": "https://adn.com/voices/article/best-decisions-link-reason-and-intuition/2011/12/23"
+    }
+  ],
+  "claims": [
+    "System 1 is fast, automatic, intuitive; System 2 slow, deliberate, effortful (https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow)",
+    "Kahneman calls the two systems 'expository fictions' (https://www.apa.org/monitor/2012/02/conclusions)",
+    "The priming chapter was challenged in the replication crisis; Kahneman said he placed too much faith in underpowered studies (https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow)",
+    "Bat-and-ball problem from Frederick's CRT (2005); intuitive answer 10 cents, correct 5 cents (https://en.wikipedia.org/wiki/Cognitive_reflection_test)",
+    "More than half of Harvard, MIT and Princeton students gave the intuitive wrong answer; over 80% at less selective universities (https://www.thejournal.ie/harvard-test-logic-intuition-daniel-kahneman-714669-Dec2012; https://adn.com/voices/article/best-decisions-link-reason-and-intuition/2011/12/23)"
+  ],
+  "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "System 1 and System 2",
+  "story": "Kahneman describes two modes of thinking. System 1 is fast and automatic: it reads faces, finishes familiar phrases and hands you instant answers. System 2 is slow and deliberate: it does long division and checks arguments, but it takes effort, so it often just signs off on whatever System 1 suggests. Usually that teamwork works fine. Trouble starts when a question feels easy but isn't. He calls the two systems useful fictions, not brain parts. One chapter, on priming, leaned on studies that later failed to replicate, which Kahneman admitted.",
+  "lesson": "Feeling sure isn't the same as being right; slow down when an easy answer arrives suspiciously fast.",
+  "try": "Before your next big decision, write down your first answer, then spend two minutes trying to prove it wrong.",
+  "art": "thinking-fast-and-slow/system-1-2",
+  "anecdote": {
+    "title": "The bat and the ball",
+    "fromBook": true,
+    "text": "A bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. What does the ball cost? Most people instantly hear 10 cents. But then the bat would be $1.10 and the total $1.20. The right answer is 5 cents. The puzzle comes from psychologist Shane Frederick's Cognitive Reflection Test. Kahneman reports that more than half of the students tested at Harvard, MIT and Princeton gave the quick, wrong answer, and over 80% at less selective schools."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

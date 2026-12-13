@@ -1,0 +1,52 @@
+{
+  "id": "animal-cane-toads",
+  "type": "idea",
+  "category": "Animals",
+  "title": "The Toads That Backfired",
+  "hook": "102 toads were imported in 1935 to fight a beetle. They didn't, and they kept going.",
+  "year": "1935",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "cane-toad",
+    "australia",
+    "invasive-species",
+    "biological-control",
+    "unintended-consequences"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "National Museum of Australia: Introduction of cane toads",
+      "url": "https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads"
+    },
+    {
+      "title": "PestSmart: How did the cane toad arrive in Australia?",
+      "url": "https://pestsmart.org.au/toolkit-resource/how-did-the-cane-toad-arrive-in-australia"
+    },
+    {
+      "title": "Wikipedia: Cane toads in Australia",
+      "url": "https://en.wikipedia.org/wiki/Cane_toads_in_Australia"
+    }
+  ],
+  "lesson": "Before releasing a fix into a complex system, test whether it works there, and plan for what happens if it works too well, or not at all.",
+  "claims": [
+    "Reginald Mungomery collected 102 cane toads in Hawaii in June 1935; all but one survived the trip (https://pestsmart.org.au/toolkit-resource/how-did-the-cane-toad-arrive-in-australia; https://en.wikipedia.org/wiki/Cane_toads_in_Australia)",
+    "About 2,400 toads were released around Gordonvale, near Cairns, in 1935 (August 19 per PestSmart) (https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads; https://pestsmart.org.au/toolkit-resource/how-did-the-cane-toad-arrive-in-australia)",
+    "Cane beetle grubs were eating sugar cane roots; reports from Puerto Rico suggested toads reduced beetles (https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads; https://pestsmart.org.au/toolkit-resource/how-did-the-cane-toad-arrive-in-australia)",
+    "No evidence of testing whether the toads would eat the native Australian cane beetles; no environmental impact study (https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads; https://pestsmart.org.au/toolkit-resource/how-did-the-cane-toad-arrive-in-australia)",
+    "The toads had no appreciable impact on cane beetles (https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads)",
+    "Spread of roughly 40-60 km per year in places; NSW border by 1978, Kakadu in 2001, Kununurra WA by 2011 (https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads; https://en.wikipedia.org/wiki/Cane_toads_in_Australia)",
+    "Toad poison kills native predators, whose populations have declined; monitors, goannas, snakes and northern quolls declined where toads arrived (https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads; https://en.wikipedia.org/wiki/Cane_toads_in_Australia)"
+  ],
+  "idea": "Unintended Consequences",
+  "story": "In June 1935, a Queensland entomologist brought 102 cane toads from Hawaii to fight beetle grubs that were eating sugar cane roots. By August, breeding had produced about 2,400 toads, released near Gordonvale. No one had tested whether the toads would even eat Australia's native cane beetles, and they made little difference to the pests. But they spread, advancing roughly 25 to 37 miles a year in places, and their poison has hurt native predators such as goannas and quolls.",
+  "try": "Before adopting a quick fix, write down three ways it could backfire and test it on a small scale first.",
+  "photo": "/home/user/work/photos/animal-cane-toads-1.jpg",
+  "imageCredit": {
+    "label": "Wikimedia · CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhinella_marina_(24582818315).jpg"
+  },
+  "license": "CC BY 2.0",
+  "author": "Donald Hobern"
+}

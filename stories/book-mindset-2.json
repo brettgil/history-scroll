@@ -1,0 +1,56 @@
+{
+  "id": "book-mindset-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Praise the Process, Not the Talent",
+  "hook": "Telling a kid 'you're so smart' can backfire. Here's what the research found.",
+  "year": "2006",
+  "added": "2026-12-13",
+  "tags": [
+    "praise",
+    "parenting",
+    "teaching",
+    "feedback",
+    "Carol Dweck"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Mueller & Dweck (1998), Praise for intelligence can undermine children's motivation and performance (JPSP)",
+      "url": "https://www.columbia.edu/cu/psychology/courses/3615/Readings/Mueller_Dweck.pdf"
+    },
+    {
+      "title": "Dweck, The Perils and Promises of Praise (ASCD Educational Leadership)",
+      "url": "https://ascd.org/el/articles/the-perils-and-promises-of-praise"
+    },
+    {
+      "title": "Mindset by Carol S. Dweck (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/"
+    }
+  ],
+  "claims": [
+    "Praise wording 'You must be smart at these problems' vs 'You must have worked hard at these problems' (https://www.columbia.edu/cu/psychology/courses/3615/Readings/Mueller_Dweck.pdf)",
+    "Study 1: 67% of intelligence-praised vs 8% of effort-praised chose performance goals; intelligence-praised showed lower persistence, enjoyment and performance after failure (https://www.columbia.edu/cu/psychology/courses/3615/Readings/Mueller_Dweck.pdf)",
+    "Study 3: 38% of intelligence-praised children misrepresented scores vs 13% effort and 14% control; six studies, 46 to 128 fifth graders each (https://www.columbia.edu/cu/psychology/courses/3615/Readings/Mueller_Dweck.pdf)",
+    "Almost 40% of intelligence-praised students lied about scores, about 10% of effort-praised; intelligence-praised chose the easy task (https://ascd.org/el/articles/the-perils-and-promises-of-praise)",
+    "Updated edition introduces the 'false growth mindset' (https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/)"
+  ],
+  "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Praise Effort and Strategy",
+  "story": "Dweck argues that praising talent, calling a child smart or a natural, quietly teaches a fixed mindset: success means you're gifted, so struggling must mean you're not. Praise for the process works better: the effort, strategies, focus and persistence behind a result. That doesn't mean cheering effort that goes nowhere. In a later edition, Dweck warns that praising effort alone, when a child is stuck, is a 'false growth mindset.' The goal is to link results to things a person can control and improve, like trying a new approach or asking for help.",
+  "lesson": "Praise what people did, not what they supposedly are; it keeps them willing to try hard things.",
+  "try": "Next time you praise someone, name a specific choice they made: 'You tried three approaches' instead of 'You're brilliant.'",
+  "art": "mindset/praise",
+  "anecdote": {
+    "title": "One sentence of praise",
+    "fromBook": true,
+    "text": "In 1998, Claudia Mueller and Dweck gave fifth graders a set of problems, then one line of praise: either 'you must be smart' or 'you must have worked hard.' In one study, 67% of the 'smart' kids then chose problems that would make them look good, versus 8% of the effort kids. After a tougher round, the 'smart' group enjoyed the work less and did worse. In another, 38% of them inflated their scores, versus 13%. Each study was small, roughly 45 to 130 children."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

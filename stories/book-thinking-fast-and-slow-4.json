@@ -1,0 +1,54 @@
+{
+  "id": "book-thinking-fast-and-slow-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Why Projects Always Run Late",
+  "hook": "Kahneman's own team guessed two years. The real answer was eight.",
+  "year": "2011",
+  "added": "2026-12-13",
+  "tags": [
+    "planning",
+    "projects",
+    "forecasting",
+    "productivity",
+    "Daniel Kahneman"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Daniel Kahneman: Beware the 'inside view' (McKinsey Quarterly excerpt)",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view"
+    },
+    {
+      "title": "Thinking, Fast and Slow, Part 3 Chapter 23 summary (LitCharts)",
+      "url": "https://www.litcharts.com/lit/thinking-fast-and-slow/part-3-chapter-23"
+    },
+    {
+      "title": "Thinking, Fast and Slow (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+    }
+  ],
+  "claims": [
+    "Team estimates of 1.5 to 2.5 years; Fox: about 40% never finished, the rest took 7 to 10 years; finished eight years later and never used (https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view)",
+    "Textbook for Israel's Ministry of Education; inside vs outside view; reference class forecasting (https://www.litcharts.com/lit/thinking-fast-and-slow/part-3-chapter-23)",
+    "Planning fallacy: overestimating benefits and underestimating costs (https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow)"
+  ],
+  "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "The Planning Fallacy",
+  "story": "When we plan, we look from the inside: we picture our own project, its steps and our good intentions, and imagine things going roughly as hoped. Kahneman and Tversky called the resulting over-optimism the planning fallacy. Delays, surprises and costs that hit almost every similar project feel like they won't apply to ours. His fix is the outside view: find a group of comparable projects, see how long they really took and what they really cost, start your estimate there, and only then adjust for what's special about your case.",
+  "lesson": "Your project probably isn't the exception, so start from how long similar projects actually took.",
+  "try": "For your next project, find two similar past ones, check how long they really took, and plan from that.",
+  "art": "thinking-fast-and-slow/planning-fallacy",
+  "anecdote": {
+    "title": "The textbook that took eight years",
+    "fromBook": true,
+    "text": "In Israel, Kahneman led a team writing a decision-making curriculum and textbook for the Ministry of Education. When he asked the team how long it would take, the estimates ranged from about one and a half to two and a half years. Then he asked curriculum expert Seymour Fox how similar teams had done. About 40% never finished, Fox admitted, and the rest took seven to ten years. The team pressed on anyway. The book took eight years and was never used."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

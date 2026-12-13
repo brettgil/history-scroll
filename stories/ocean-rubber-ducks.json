@@ -1,0 +1,56 @@
+{
+  "id": "ocean-rubber-ducks",
+  "type": "idea",
+  "category": "Oceans",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "style": "Real photographs and archival images (credited)",
+  "title": "The Bath Toys That Mapped the Sea",
+  "hook": "A 1992 cargo spill turned 28,800 bath toys into an accidental science experiment.",
+  "year": "1992",
+  "tags": [
+    "ocean-currents",
+    "accidents",
+    "citizen-science",
+    "pacific",
+    "learning"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Friendly Floatees spill",
+      "url": "https://en.wikipedia.org/wiki/Friendly_Floatees_spill"
+    },
+    {
+      "title": "Scientific American: How does a floating plastic duckie end up where it does?",
+      "url": "https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/"
+    },
+    {
+      "title": "University of Washington Magazine: How 61,000 floating Nikes helped an oceanographer find his calling",
+      "url": "https://magazine.washington.edu/?p=8326"
+    },
+    {
+      "title": "NOAA ocean gyres map (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Oceanic_gyres.png"
+    }
+  ],
+  "idea": "Treat Accidents as Data",
+  "story": "On January 10, 1992, a North Pacific storm knocked containers off the cargo ship Ever Laurel. Aboard were 28,800 bath toys: ducks, frogs, turtles and beavers. Oceanographers Curtis Ebbesmeyer and James Ingraham treated the spill as a giant experiment. Beachcombers reported finds, starting in Alaska that November, which helped test a computer model of ocean currents. Popular claims that the ducks later reached Britain are unproven; a famous 2007 \"find\" there turned out not to be one.",
+  "lesson": "Accidents can't be undone, but they can be studied. A mishap often runs an experiment you could never have arranged on purpose.",
+  "try": "Next time something goes wrong, write down one thing the mistake revealed that you couldn't have learned on purpose.",
+  "photo": "/home/user/work/photos/ocean-rubber-ducks-1.jpg",
+  "caption": "NOAA map of the five great ocean gyres; the toys drifted in the North Pacific's",
+  "imageCredit": {
+    "label": "Wikimedia · Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Oceanic_gyres.png"
+  },
+  "license": "Public domain (NOAA)",
+  "author": "NOAA",
+  "claims": [
+    "On January 10, 1992, containers fell from the Ever Laurel in a North Pacific storm; one held 28,800 Floatees (ducks, frogs, turtles, beavers) (https://en.wikipedia.org/wiki/Friendly_Floatees_spill; https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/)",
+    "Ebbesmeyer and Ingraham used the spill to study currents; Ingraham's OSCURS model simulates surface currents (https://en.wikipedia.org/wiki/Friendly_Floatees_spill; https://magazine.washington.edu/?p=8326)",
+    "The first toys reached Alaska in November 1992 (Sitka, November 16, per Wikipedia; Chichagof Island per Scientific American) (https://en.wikipedia.org/wiki/Friendly_Floatees_spill; https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/)",
+    "Ebbesmeyer built a beachcomber reporting network, first with the 1990 Nike shoe spill (https://magazine.washington.edu/?p=8326)",
+    "Later landfalls included Washington State (predicted for 1996), Hawaii and Russia (https://en.wikipedia.org/wiki/Friendly_Floatees_spill; https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/)",
+    "Models suggested toys might reach New England or England, but no confirmed Atlantic find is documented; the 2007 Devon 'Floatee' was judged not to be one by the National Oceanography Centre (https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/; https://en.wikipedia.org/wiki/Friendly_Floatees_spill)"
+  ]
+}

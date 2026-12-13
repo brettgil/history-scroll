@@ -1,0 +1,59 @@
+{
+  "id": "book-thinking-fast-and-slow-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "What You See Is All There Is",
+  "hook": "Your mind builds confident stories out of whatever scraps it has.",
+  "year": "2011",
+  "added": "2026-12-13",
+  "tags": [
+    "overconfidence",
+    "judgment",
+    "decisions",
+    "storytelling",
+    "Daniel Kahneman"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Kahneman, Don't Blink! The Hazards of Confidence (NYT essay, 2011; mirror)",
+      "url": "https://webpage.pace.edu/pviswanath/articles/aeg4e43/Securities_Trading/hazards_confidence_kahneman.html"
+    },
+    {
+      "title": "Illusion of validity (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Illusion_of_validity"
+    },
+    {
+      "title": "WYSIATI term (LitCharts)",
+      "url": "https://www.litcharts.com/lit/thinking-fast-and-slow/terms/what-you-see-is-all-there-is-wysiati"
+    },
+    {
+      "title": "Kahneman on jumping to conclusions (APA Monitor, 2012)",
+      "url": "https://www.apa.org/monitor/2012/02/conclusions"
+    }
+  ],
+  "claims": [
+    "WYSIATI: System 1 builds the best story from available information; confidence reflects coherence, not evidence quality (https://www.apa.org/monitor/2012/02/conclusions)",
+    "People who heard one side of a court case were more confident than those who heard both (https://www.litcharts.com/lit/thinking-fast-and-slow/terms/what-you-see-is-all-there-is-wysiati)",
+    "Leaderless group challenge: eight strangers, log over a six-foot wall without touching it; raters confident; predictive ability negligible, better than blind guesses but not by much (https://webpage.pace.edu/pviswanath/articles/aeg4e43/Securities_Trading/hazards_confidence_kahneman.html)",
+    "Forecasts compared with officer-school commanders' judgments; named the illusion of validity (https://en.wikipedia.org/wiki/Illusion_of_validity)"
+  ],
+  "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "WYSIATI and Overconfidence",
+  "story": "System 1 is a storyteller. It takes whatever information is in front of it and builds the most coherent story it can, without stopping to ask what's missing. Kahneman's shorthand is WYSIATI: what you see is all there is. The strange result is that less information can make us more confident, because a thin story has fewer contradictions. Confidence, he argues, tracks how tidy the story feels, not how good the evidence is. In one study, people who heard only one side of a legal case felt surer of their verdict than people who heard both.",
+  "lesson": "When a conclusion feels obvious, ask what you haven't seen before you trust it.",
+  "try": "Before judging a person or plan today, name one fact that would change your mind, then go look for it.",
+  "art": "thinking-fast-and-slow/wysiati",
+  "anecdote": {
+    "title": "The log, the wall and the illusion",
+    "fromBook": true,
+    "text": "As a young psychologist in the Israeli army, Kahneman helped rate officer candidates. Groups of eight strangers had to get a long log over a wall about six feet high without touching it. Watching who took charge and who gave up, the raters felt certain they could spot future leaders. Feedback from officer school later showed their forecasts were only slightly better than blind guesses. Yet each new group still looked just as easy to read. He called this the illusion of validity."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

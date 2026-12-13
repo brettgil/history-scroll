@@ -1,0 +1,59 @@
+{
+  "id": "book-how-to-decide-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Take the Outside View",
+  "hook": "Your plan feels special. The statistics on plans like it don't care.",
+  "year": "2020",
+  "added": "2026-12-13",
+  "tags": [
+    "decision making",
+    "planning",
+    "forecasting",
+    "psychology",
+    "Daniel Kahneman"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How to Decide book summary (Admired Leadership)",
+      "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+      "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+      "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+      "title": "Daniel Kahneman: Beware the inside view (McKinsey Quarterly, 2011)",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view"
+    },
+    {
+      "title": "Kahneman's planning anecdote (LessWrong)",
+      "url": "https://www.lesswrong.com/lw/jh/kahnemans_planning_anecdote"
+    }
+  ],
+  "claims": [
+    "Outside view: consider how others would see your situation and use base rates, not only your inside view; keep a decision journal of what you knew and believed (https://admiredleadership.com/book-summaries/how-to-decide)",
+    "Ask for others' opinions before sharing your own so their views aren't contaminated (https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/)",
+    "Kahneman's curriculum team estimated about two years (1.5 to 2.5); Seymour Fox said about 40% of similar teams never finished and none took less than seven or more than ten years; the book was completed eight years later and never used (https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view)",
+    "Second account of the same anecdote (https://www.lesswrong.com/lw/jh/kahnemans_planning_anecdote)"
+  ],
+  "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Take the Outside View",
+  "story": "When we judge our own plans, we see them from the inside: our skills, our intentions, the details that make our case feel unique. Duke says to also take the outside view and ask how situations like this usually turn out for people in general. Base rates keep the inside view honest. She also suggests asking others for their opinion before revealing yours, so you don't sway them, and keeping a decision journal that records what you knew and expected at the time, so hindsight can't quietly rewrite it later.",
+  "lesson": "Before trusting your own forecast, check how things usually go for others who tried the same thing.",
+  "try": "For your next big plan, find three similar projects and note how long they really took.",
+  "art": "how-to-decide/outside-view",
+  "anecdote": {
+    "title": "The two-year textbook",
+    "fromBook": false,
+    "text": "Decades ago in Israel, psychologist Daniel Kahneman was on a team writing a high school curriculum and textbook on judgment. Asked privately, team members guessed it would take about two years. Then Kahneman asked the team's curriculum expert, Seymour Fox, how similar teams had done. About 40 percent never finished, Fox said, and he knew of none that had finished in under seven years. The team pressed on anyway. The book took eight years, and it was never used."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

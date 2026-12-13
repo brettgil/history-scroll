@@ -1,0 +1,124 @@
+{
+  "id": "med-smallpox",
+  "type": "text",
+  "category": "Medicine",
+  "title": "How the World Wiped Out Smallpox",
+  "hook": "A milkmaid's cowpox, a two-pronged needle and 184 years: how humans erased a killer.",
+  "year": "1796–1980",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "smallpox",
+    "vaccines",
+    "jenner",
+    "eradication",
+    "public-health"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "CDC: History of Smallpox",
+      "url": "https://www.cdc.gov/smallpox/about/history.html"
+    },
+    {
+      "title": "WHO: The only human disease to be eradicated so far (history of smallpox vaccination)",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+    },
+    {
+      "title": "WHO: Commemorating smallpox eradication (May 8, 2020)",
+      "url": "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases"
+    },
+    {
+      "title": "Encyclopedia.com: Ali Maow Maalin Survives the Last Endemic Smallpox Case",
+      "url": "https://www.encyclopedia.com/science/medical-magazines/ali-maow-maalin-survives-last-endemic-smallpox-case"
+    },
+    {
+      "title": "Dr Jenner's House, Museum and Garden (Berkeley)",
+      "url": "https://jennermuseum.com/"
+    },
+    {
+      "title": "Wikimedia Commons: The Cow-Pock (James Gillray, 1802)",
+      "url": "https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg"
+    }
+  ],
+  "lesson": "Big wins often come from simple, cheap tools plus relentless follow-up. Jenner's insight mattered, but eradication took 184 more years of logistics, tracking and cooperation.",
+  "claims": [
+    "About 3 in 10 people who got smallpox died, on average (https://www.cdc.gov/smallpox/about/history.html)",
+    "Smallpox killed hundreds of millions of people over thousands of years (https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination)",
+    "Variolation exposed people to material from smallpox sores by scratching it into the arm or inhaling it; fewer died than from natural infection (https://www.cdc.gov/smallpox/about/history.html)",
+    "Jenner noticed milkmaids who had cowpox were protected from smallpox (https://www.cdc.gov/smallpox/about/history.html)",
+    "In May 1796, Jenner inoculated 8-year-old James Phipps with matter from milkmaid Sarah Nelmes's cowpox sore and tested him with smallpox matter in July 1796; he did not get smallpox (https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination; https://www.cdc.gov/smallpox/about/history.html)",
+    "Gillray's 'The Cow-Pock' print was published June 12, 1802, satirizing anti-vaccine fears (https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg)",
+    "WHO launched the Smallpox Eradication Programme in 1959 and the Intensified Programme in 1967 (https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination; https://www.cdc.gov/smallpox/about/history.html)",
+    "Freeze-dried vaccine, the bifurcated needle and case surveillance were key to success (https://www.cdc.gov/smallpox/about/history.html; https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination)",
+    "A 1970 outbreak in southwest India of over 1,300 cases was contained within weeks by house-by-house searches and contact vaccination (https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination)",
+    "Last natural variola major case: Rahima Banu, 3, Bangladesh, 1975; last natural case: Ali Maow Maalin, hospital cook, Somalia, 1977 (https://www.cdc.gov/smallpox/about/history.html; https://www.encyclopedia.com/science/medical-magazines/ali-maow-maalin-survives-last-endemic-smallpox-case)",
+    "Janet Parker died in Birmingham in 1978 after a lab-related infection, the last person to die of smallpox (https://www.cdc.gov/smallpox/about/history.html; https://en.wikipedia.org/wiki/1978_smallpox_outbreak_in_the_United_Kingdom)",
+    "The 33rd World Health Assembly declared the world free of smallpox on May 8, 1980 (https://www.cdc.gov/smallpox/about/history.html; https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases)",
+    "The Intensified eradication programme cost about US$300 million (https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination)",
+    "Jenner's home, the Chantry in Berkeley, Gloucestershire, is now the Dr Jenner's House museum (https://jennermuseum.com/; https://en.wikipedia.org/wiki/Dr._Jenner%27s_House; seen in search results)",
+    "Variola stocks remain only at CDC in Atlanta and VECTOR in Koltsovo, Russia (https://www.cdc.gov/smallpox/about/history.html)"
+  ],
+  "body": [
+    "For thousands of years, smallpox was one of the most feared diseases on Earth. On average, about 3 of every 10 people who caught it died. The World Health Organization says it killed hundreds of millions of people over the centuries.",
+    "People had a risky defense long before vaccines. In variolation, material from a smallpox sore was scratched into the skin or breathed in. It usually caused a milder illness than catching the disease naturally, but fewer deaths was not the same as no deaths.",
+    "In England, country doctor Edward Jenner noticed that milkmaids who had caught cowpox, a mild illness from cows, seemed to be protected from smallpox. In May 1796 he tested the idea. He took matter from a cowpox sore of a milkmaid named Sarah Nelmes and inoculated 8-year-old James Phipps. That July he exposed the boy to smallpox matter. Phipps stayed healthy.",
+    "Cowpox vaccination spread, and so did suspicion. In 1802, the cartoonist James Gillray mocked fears of the new method with a print of patients sprouting little cows from their bodies.",
+    "Vaccination pushed smallpox out of many countries, yet it still raged across much of the world in the mid-1900s. The WHO launched an eradication program in 1959 and an intensified one in 1967. Its tools were humble: a sturdier freeze-dried vaccine and the bifurcated needle, a cheap two-pronged needle that was easy to use.",
+    "Strategy mattered as much as supplies. Teams hunted for every case, then vaccinated the people around it, a method called surveillance and containment. In 1970, an outbreak of more than 1,300 cases in southwest India was stopped within weeks through house-to-house searches.",
+    "The last natural case of the deadlier form, variola major, was a 3-year-old girl in Bangladesh in 1975. The last natural case of any kind was a hospital cook in Somalia, Ali Maow Maalin, in 1977. In 1978, a woman in Birmingham, England, died after an infection linked to a smallpox lab, the last known death from the disease.",
+    "On May 8, 1980, the World Health Assembly declared the world free of smallpox, after an intensified campaign the WHO says cost about $300 million. It is still the only human disease ever eradicated. Officially, live virus is now kept in just two labs: the CDC in Atlanta and the VECTOR institute in Russia."
+  ],
+  "gallery": [
+    {
+      "caption": "James Gillray's 1802 cartoon mocking fears that cowpox vaccine would turn people into cows.",
+      "photo": "/home/user/work/photos/med-smallpox-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg"
+      },
+      "license": "Public domain",
+      "author": "James Gillray"
+    },
+    {
+      "caption": "The Chantry in Berkeley, England, Edward Jenner's home, now a museum.",
+      "photo": "/home/user/work/photos/med-smallpox-6.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Edward_Jenner_Museum,_The_Chantry,_Church_Lane,_Berkeley,_England-9March2010.jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Nick from Bristol, UK (Flickr)"
+    },
+    {
+      "caption": "The tip of a bifurcated needle, the simple tool behind mass vaccination.",
+      "photo": "/home/user/work/photos/med-smallpox-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccination_needle.jpg"
+      },
+      "license": "Public domain",
+      "author": "James Gathany (CDC)"
+    },
+    {
+      "caption": "A vial of freeze-dried smallpox vaccine, a syringe and a bifurcated needle, photographed in 2002.",
+      "photo": "/home/user/work/photos/med-smallpox-5.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg"
+      },
+      "license": "Public domain",
+      "author": "James Gathany (CDC)"
+    },
+    {
+      "caption": "Smallpox virus particles under an electron microscope, magnified about 370,000 times.",
+      "photo": "/home/user/work/photos/med-smallpox-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Smallpox_virus_virions_TEM_PHIL_1849.JPG"
+      },
+      "license": "Public domain",
+      "author": "CDC / Dr. Fred Murphy; Sylvia Whitfield"
+    }
+  ]
+}

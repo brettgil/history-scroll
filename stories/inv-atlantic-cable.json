@@ -1,0 +1,99 @@
+{
+  "id": "inv-atlantic-cable",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Cable Under the Atlantic",
+  "hook": "It failed in 1858, snapped in 1865, and finally worked in 1866.",
+  "year": "1858–1866",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "telegraph",
+    "atlantic-cable",
+    "great-eastern",
+    "communication",
+    "19th-century"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "PBS American Experience: Cable timeline",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/cable-timeline/"
+    },
+    {
+      "title": "EBSCO Research Starters: First transatlantic cable completed",
+      "url": "https://www.ebsco.com/research-starters/history/first-transatlantic-cable-completed"
+    },
+    {
+      "title": "Wikipedia: Transatlantic telegraph cable",
+      "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+    },
+    {
+      "title": "Smithsonian Libraries: Bold and Cautious",
+      "url": "https://www.sil.si.edu/Exhibitions/Underwater-Web/uw-bold-and-cautious-03.htm"
+    }
+  ],
+  "lesson": "Early failures are information: the 1866 success rested on lessons about insulation, testing and sensitive receivers learned from two failed attempts.",
+  "claims": [
+    "An 1857 attempt broke a few hundred miles out from Ireland (Wikipedia says about 300 miles of cable were lost; EBSCO gives a larger figure) (https://www.ebsco.com/research-starters/history/first-transatlantic-cable-completed)",
+    "The first public message in 1858, from Queen Victoria to President Buchanan, was sent August 16; sources differ on how many hours it took (https://www.pbs.org/wgbh/americanexperience/features/cable-timeline/; https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable)",
+    "The 1858 cable failed in early September, about three weeks of service; counts of messages differ (about 300 vs 732) (https://www.ebsco.com/research-starters/history/first-transatlantic-cable-completed; https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable)",
+    "Whitehouse used very high voltage (up to 2,000 volts per Wikipedia) and faulty manufacture may also have contributed; Thomson developed the mirror galvanometer (https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable)",
+    "New York celebrated with a salute, bells and fireworks; the fireworks started a fire at City Hall (https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable)",
+    "The Great Eastern is described as 693 feet long; its 1865 cable broke August 2 about 600 miles from Newfoundland (https://www.pbs.org/wgbh/americanexperience/features/cable-timeline/)",
+    "In 1866 laying resumed July 13 and the cable reached Heart's Content July 27 (https://www.ebsco.com/research-starters/history/first-transatlantic-cable-completed; https://www.pbs.org/wgbh/americanexperience/features/cable-timeline/)",
+    "The 1866 cable carried about 8 words per minute, about 80 times faster than 1858 (https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable)",
+    "The Great Eastern recovered the 1865 cable in September 1866, so two cables operated (https://www.pbs.org/wgbh/americanexperience/features/cable-timeline/; https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable)"
+  ],
+  "body": [
+    "In the summer of 1858, a thin cable lay across the Atlantic seafloor, and for a few weeks Europe and North America could exchange messages in hours instead of the days or weeks a ship took. Then it went silent, and the world had to try again.",
+    "The idea belonged to a long chain of engineers and investors, including the American businessman Cyrus Field. An early attempt in 1857 ended when the cable snapped a few hundred miles out from Ireland. In 1858, ships finally laid a line from Ireland to Newfoundland, and the first public message was a greeting from Queen Victoria to President James Buchanan on August 16.",
+    "The wire was painfully slow. Sources disagree on the exact timing of the queen's 98-word message, but it took many hours to send. Cities in the United States still erupted in cannon fire, church bells and fireworks. One fireworks display even set New York's City Hall on fire.",
+    "The joy did not last. The cable carried several hundred messages (counts range from about 300 to 732) before signals faded in early September 1858. The cause is still argued. Chief electrician Wildman Whitehouse drove very high voltages through it, up to about 2,000 volts by one account, which likely damaged the insulation. But poor manufacturing and rough handling may have doomed it anyway. William Thomson, later Lord Kelvin, had designed a delicate mirror galvanometer to read faint signals at low power.",
+    "Seven years later, in 1865, the giant steamship Great Eastern, about 693 feet long, set out to lay a new cable. On August 2, it broke and vanished into the deep roughly 600 miles from Newfoundland.",
+    "In 1866 the ship tried again. Laying began on July 13, and on July 27 the cable came ashore at Heart's Content, Newfoundland. This one worked, at roughly eight words per minute, about eighty times faster than the 1858 line, according to one account. Weeks later, the Great Eastern also grappled up the lost 1865 cable, and two lines were soon working.",
+    "The lesson of the cable is as much about persistence as hardware: each failure taught engineers something about insulation, testing and sensitive receivers that the next attempt used."
+  ],
+  "gallery": [
+    {
+      "caption": "HMS Agamemnon paying out the 1858 cable, with a whale crossing the line (1858 watercolor)",
+      "photo": "/home/user/work/photos/inv-atlantic-cable-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:H.M.S._Agamemnon_Laying_the_Atlantic_Telegraph_Cable_in_1858-_a_Whale_Crosses_the_Line_MET_DP801262.jpg"
+      },
+      "license": "CC0",
+      "author": "Robert Charles Dudley"
+    },
+    {
+      "caption": "The Great Eastern, the huge steamship that laid the 1866 cable (c. 1858 watercolor, National Maritime Museum)",
+      "photo": "/home/user/work/photos/inv-atlantic-cable-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Great_Eastern_RMG_PU6756.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    },
+    {
+      "caption": "The Great Eastern at Heart's Content, Newfoundland, July 1866",
+      "photo": "/home/user/work/photos/inv-atlantic-cable-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Great_Eastern_1866.jpg"
+      },
+      "license": "Public domain",
+      "author": "Most likely Robert Edward Holloway, according to the source file"
+    },
+    {
+      "caption": "The Heart's Content Cable Station in Newfoundland, where the 1866 cable landed",
+      "photo": "/home/user/work/photos/inv-atlantic-cable-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Heart's_Content_Cable_Station.JPG"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Robthepiper"
+    }
+  ]
+}

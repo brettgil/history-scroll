@@ -59,7 +59,7 @@ function anecdoteBox(s) {
   return `<div class="box story"><b>The story${a.fromBook ? '' : ' · from outside the book'}</b><strong>${esc(a.title)}</strong>${esc(a.text)}</div>`;
 }
 function picNote(s) {
-  return s.book ? 'The picture is an original illustration. This card sums up one of the book’s ideas in our own words; read the book for the full argument.' : 'The picture is an AI illustration.';
+  return s.book ? 'The picture is an original illustration. This card sums up one of the book’s ideas in our own words; read the book for the full argument.' : s.imageCredit ? 'The picture is a real photo; its tag links to the source and license.' : 'The picture is an AI illustration.';
 }
 function toast(msg) {
   const t = $('#toast'); t.textContent = msg; t.classList.add('show');
@@ -145,7 +145,7 @@ function cardHTML(s) {
     return `<article class="card" data-id="${esc(s.id)}" data-type="video">
       <img class="bg" src="${esc(s.video.poster)}" alt="" loading="lazy" decoding="async">
       <div class="shade"></div>
-      <span class="ai">AI illustration</span>
+      ${s.photoCredits ? '<span class="ai">Real photos · credits in ⓘ</span>' : '<span class="ai">AI illustration</span>'}
       <div class="playstate"><span>${icons.play}</span><em>Tap to play</em></div>
       <div class="meta">${kicker}<h2 class="title">${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p></div>
       <div class="rail">
@@ -355,6 +355,10 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-toggle-read]'); if (!b) return;
   const id = b.dataset.toggleRead; setRead(id, !read.has(id));
 });
+function photoCreditsHTML(s) {   // reels made from real photos: one credit line per picture
+  if (!s.photoCredits) return '';
+  return `<div class="sources"><h3>Photo credits</h3>${s.photoCredits.map(c => `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.caption)} · ${esc(c.label)}${c.author && c.author !== 'Unknown' ? ' · ' + esc(c.author) : ''}</a>`).join('')}</div>`;
+}
 function sourcesHTML(s, ai) {
   const det = `<button class="pill" data-details="${esc(s.id)}" style="margin:18px 0 0 8px">ⓘ Story details</button>`;
   const lesson = s.lesson && s.type !== 'idea' ? lessonBox(s) : '';
@@ -406,7 +410,7 @@ function openInfo(s) {
   $('#infoScroll').innerHTML = `<div class="article info-pad"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
     <h1>${esc(s.title)}</h1><p style="color:var(--dim);font-size:13px;letter-spacing:.1em;text-transform:uppercase">${s.type === 'idea' ? 'The story' : 'Transcript'}</p>
     ${(s.paragraphs || [s.story]).map(p => `<p>${esc(p)}</p>`).join("")}${anecdoteBox(s)}
-    ${sourcesHTML(s, s.type === 'idea' ? picNote(s) : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
+    ${photoCreditsHTML(s)}${sourcesHTML(s, s.type === 'idea' ? picNote(s) : s.photoCredits ? 'Video pictures are real photos and archival images, credited above.' : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
   openSheet('#info');
 }
 

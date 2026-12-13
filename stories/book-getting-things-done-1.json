@@ -1,0 +1,64 @@
+{
+  "id": "book-getting-things-done-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Get It All Out of Your Head",
+  "hook": "Your memory is a terrible to-do list, and it never stops nagging.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "productivity",
+    "organization",
+    "to-do lists",
+    "stress",
+    "GTD"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Getting Things Done book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+      "title": "10 big ideas from GTD (GTD Times)",
+      "url": "https://gettingthingsdone.com/2010/07/10-big-ideas-from-gtd/"
+    },
+    {
+      "title": "Hipster PDA (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hipster_PDA"
+    },
+    {
+      "title": "Low-tech Hipster PDA (Boing Boing, 2005)",
+      "url": "https://boingboing.net/2005/01/08/lowtech-hipster-pda.html"
+    },
+    {
+      "title": "Merlin Mann (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Merlin_Mann"
+    }
+  ],
+  "claims": [
+    "GTD's first step is to capture everything that has your attention into a few trusted external inboxes (https://grahammann.net/book-notes/getting-things-done-david-allen)",
+    "Allen: get everything out of your head; brains are for having ideas, not storing them (https://gettingthingsdone.com/2010/07/10-big-ideas-from-gtd/)",
+    "Merlin Mann introduced the Hipster PDA, index cards held by a binder clip, in a 43 Folders post dated September 3, 2004; it became popular with GTD followers (https://en.wikipedia.org/wiki/Hipster_PDA)",
+    "Boing Boing described it as index cards held together with a binder clip; Mann said it fits a hip pocket and costs practically nothing (https://boingboing.net/2005/01/08/lowtech-hipster-pda.html)",
+    "Mann founded 43 Folders in September 2004 (https://en.wikipedia.org/wiki/Merlin_Mann)"
+  ],
+  "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Get It All Out of Your Head",
+  "story": "Allen's starting point is that your mind makes a poor filing cabinet. Every unfinished commitment, from calling the dentist to a report due Friday, is an open loop that keeps tugging at your attention, often at the worst moment. His fix is to capture all of it in a few trusted places outside your head: a paper tray, a notebook, an app. The key word is all. As long as some commitments live only in memory, your brain keeps rehearsing them, and it never fully relaxes.",
+  "lesson": "Your head is better at thinking than at remembering; a list you trust lets it do the thinking.",
+  "try": "Spend 15 minutes writing down every unfinished thing on your mind, big or small, on one page.",
+  "art": "getting-things-done/capture",
+  "anecdote": {
+    "title": "The index-card organizer",
+    "fromBook": false,
+    "text": "In September 2004, writer Merlin Mann, who had just started a blog called 43 Folders that leaned heavily on GTD, posted a tongue-in-cheek alternative to pricey electronic organizers: a stack of plain index cards held together by a binder clip. He called it the Hipster PDA. It cost almost nothing, needed no batteries and fit in a pocket, so jotting down a thought took seconds. It spread quickly among GTD fans, and it made Allen's point well: the capture tool matters less than the habit."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

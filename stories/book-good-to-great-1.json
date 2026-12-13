@@ -1,0 +1,65 @@
+{
+  "id": "book-good-to-great-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Level 5 Leadership",
+  "hook": "The CEOs who built great companies were humble, not famous.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "leadership",
+    "business",
+    "management",
+    "humility",
+    "Kimberly-Clark"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Good to Great (JimCollins.com)",
+      "url": "https://jimcollins.com/article_topics/articles/good-to-great.html"
+    },
+    {
+      "title": "The Misguided Mixup / Level 5 leadership (JimCollins.com)",
+      "url": "https://www.JimCollins.com/article_topics/articles/the-misguided-mixup.html"
+    },
+    {
+      "title": "Good to Great's research and its critics (strategy+business)",
+      "url": "https://strategy-business.com/article/14367"
+    },
+    {
+      "title": "Kimberly-Clark Corporation history (Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/kimberly-clark-corporation"
+    },
+    {
+      "title": "Darwin Smith (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Darwin_Smith"
+    }
+  ],
+  "claims": [
+    "The study screened 1,435 established companies and found 11 whose cumulative returns were at least three times the market for 15 years after a transition (https://jimcollins.com/article_topics/articles/good-to-great.html)",
+    "Level 5 leaders blend personal humility with professional will and are ambitious for the institution, not themselves (https://www.JimCollins.com/article_topics/articles/the-misguided-mixup.html)",
+    "Level 5 leadership was the least tested part of the study; Collins was skeptical and his research team pushed the finding into the book (https://strategy-business.com/article/14367)",
+    "Darwin Smith became Kimberly-Clark CEO in 1971, sold the traditional paper mills including the one in Kimberly, Wisconsin, invested in consumer brands; returns beat the market over four times in the next 20 years; 'never stopped trying to become qualified for the job' (https://www.JimCollins.com/article_topics/articles/the-misguided-mixup.html)",
+    "Under Smith, sale or closure of six paper mills was started within a year; Huggies introduced in 1978 (https://www.encyclopedia.com/books/politics-and-business-magazines/kimberly-clark-corporation)",
+    "Smith was CEO from 1971 to 1991 (https://en.wikipedia.org/wiki/Darwin_Smith)"
+  ],
+  "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Level 5 Leadership",
+  "story": "Collins and his team screened 1,435 established companies for ones that went from ordinary results to 15 years of stock returns at least three times the market. Only 11 made it. A surprise was who led them. They weren't celebrity CEOs. Collins calls them Level 5 leaders: a mix of personal humility and fierce professional will, ambitious for the company rather than for themselves. He says he was skeptical of the leadership finding and his researchers pushed it in. It's also the part of the study that was hardest to test.",
+  "lesson": "Quiet resolve can matter more than charisma, though leadership traits are hard to measure.",
+  "try": "This week, credit someone else publicly for a team win, and own one mistake yourself.",
+  "art": "good-to-great/level-5",
+  "anecdote": {
+    "title": "The CEO who sold the mills",
+    "fromBook": true,
+    "text": "Darwin Smith became Kimberly-Clark's chief executive in 1971 and ran it until 1991. Early on he made a startling bet: sell or close the company's traditional paper mills, including the one in its namesake town of Kimberly, Wisconsin, and pour the money into consumer brands like Kleenex and, from 1978, Huggies. Analysts and the business press criticized the move. Over the next two decades, Collins found, the stock beat the market by more than four times. Smith said he never stopped trying to become qualified for the job."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

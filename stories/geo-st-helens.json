@@ -1,0 +1,119 @@
+{
+  "id": "geo-st-helens",
+  "type": "video",
+  "category": "Geography",
+  "title": "The Day a Mountain Lost Its Top",
+  "hook": "On May 18, 1980, Mount St. Helens shrank by about 1,300 feet in minutes.",
+  "year": "1980",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "volcano",
+    "mount-st-helens",
+    "washington",
+    "landslide",
+    "1980"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "scenes": [
+    {
+      "narration": "Through the spring of 1980, Mount St. Helens in Washington State rumbled with earthquakes. Scientists watched in alarm as its north flank swelled outward, day after day, like a balloon filling.",
+      "photo": "/home/user/work/photos/geo-st-helens-1.jpg",
+      "caption": "North flank of Mount St. Helens bulging outward, April 27, 1980",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:MSH80_bulge_on_north_side_04-27-80.jpg"
+      },
+      "license": "Public domain",
+      "author": "Peter Lipman, USGS"
+    },
+    {
+      "narration": "At 8:32 on the morning of May 18, a magnitude 5.1 earthquake struck. The bulging north side collapsed in the largest landslide in recorded history.",
+      "photo": "/home/user/work/photos/geo-st-helens-2.jpg",
+      "caption": "Ash and steam billowing from Mount St. Helens during the May 18, 1980 eruption",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_plume_05-18-80.jpg"
+      },
+      "license": "Public domain",
+      "author": "Donald A. Swanson, USGS"
+    },
+    {
+      "narration": "The slide released the pressure sealed inside the mountain. Rock and debris roared up to fourteen miles down the Toutle River valley.",
+      "photo": "/home/user/work/photos/geo-st-helens-3.jpg",
+      "caption": "Hummocky landslide debris below the broken mountain, with a helicopter for scale, September 1980",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:MSH80_st_helens_debris_avalanche_helicopter_09-16-80.jpg"
+      },
+      "license": "Public domain",
+      "author": "Tom Casadevall, USGS"
+    },
+    {
+      "narration": "Then a sideways blast, at least 300 miles per hour, swept across the forest. It flattened trees over more than 200 square miles, laying them down like matchsticks.",
+      "photo": "/home/user/work/photos/geo-st-helens-4.jpg",
+      "caption": "Trees knocked flat in one direction by the blast, Smith Creek area, September 1980",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:MSH80_blowdown_smith_creek_09-24-80.jpg"
+      },
+      "license": "Public domain",
+      "author": "Lyn Topinka, USGS"
+    },
+    {
+      "narration": "Ash climbed more than twelve miles high, and the wind carried it east. Spokane, about 250 miles away, fell into darkness at midday.",
+      "photo": "/home/user/work/photos/geo-st-helens-5.jpg",
+      "caption": "A crust of 1980 volcanic ash over crop plants in a field in Washington's Columbia Basin",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Mt_st_helens_ash_in_Columbia_Basin_after_1980_eruption.jpg"
+      },
+      "license": "Public domain",
+      "author": "USDA"
+    },
+    {
+      "narration": "Fifty-seven people died. The mountain had lost about thirteen hundred feet of its summit, and the landscape around it was changed for good.",
+      "photo": "/home/user/work/photos/geo-st-helens-6.jpg",
+      "caption": "The broken summit and landslide plain seen from Johnston Ridge, September 1980",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:MSH80_st_helens_from_johnston_ridge_09-10-80.jpg"
+      },
+      "license": "Public domain",
+      "author": "Harry Glicken, USGS"
+    }
+  ],
+  "lesson": "Warning signs can be unmistakable and still hide the exact form a disaster takes. Here, scientists saw the bulge grow, but the size and sideways direction of the blast were still a shock.",
+  "sources": [
+    {
+      "title": "USGS: 1980 Cataclysmic Eruption",
+      "url": "https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption"
+    },
+    {
+      "title": "Wikipedia: 1980 eruption of Mount St. Helens",
+      "url": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
+    },
+    {
+      "title": "History.com: Mount St. Helens erupts",
+      "url": "https://www.history.com/this-day-in-history/mount-st-helens-erupts"
+    },
+    {
+      "title": "Wikimedia Commons: Category, 1980 eruption of Mount St. Helens (USGS photographs)",
+      "url": "https://commons.wikimedia.org/wiki/Category:1980_eruption_of_Mount_St._Helens"
+    }
+  ],
+  "claims": [
+    "The eruption began about 8:32 a.m. on May 18, 1980, with a magnitude 5.1 earthquake (https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens)",
+    "The north side of the volcano slid away in the largest debris avalanche in recorded history, with most of it traveling up to about 14 miles down the North Fork Toutle River valley (https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption)",
+    "The lateral blast moved at least 300 mph (USGS); Wikipedia says it may have accelerated to more than 600 mph, so the story says 'at least' (https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens)",
+    "The blast devastated about 230 square miles (History.com says about 210), so the story says 'more than 200' (https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://www.history.com/this-day-in-history/mount-st-helens-erupts)",
+    "The ash column rose above 80,000 feet (about 15 miles) per USGS; History.com says more than 12 miles; the story says 'more than twelve miles' (https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://www.history.com/this-day-in-history/mount-st-helens-erupts)",
+    "Spokane, about 250 miles away, was plunged into darkness by the ash (https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption; https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens)",
+    "About 57 people died (https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens; https://www.history.com/this-day-in-history/mount-st-helens-erupts)",
+    "Summit dropped from 9,677 ft to 8,363 ft, about 1,314 ft (Wikipedia/USGS elevations); the USGS page text says the upper ~1,000 ft of the cone, History.com says ~1,700, so the story says 'about 1,300'",
+    "The photographs are USGS public-domain images on Wikimedia Commons (https://commons.wikimedia.org/wiki/Category:1980_eruption_of_Mount_St._Helens)"
+  ],
+  "_media": {
+    "narration": "Kokoro-82M (free), voice bm_george"
+  }
+}

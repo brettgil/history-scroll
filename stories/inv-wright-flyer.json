@@ -1,0 +1,96 @@
+{
+  "id": "inv-wright-flyer",
+  "type": "text",
+  "category": "Inventions",
+  "title": "Twelve Seconds at Kitty Hawk",
+  "hook": "The first powered flight lasted less time than a TV commercial.",
+  "year": "1903",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "aviation",
+    "wright-brothers",
+    "kitty-hawk",
+    "flight",
+    "1903"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "National Park Service: The First Flight",
+      "url": "https://www.nps.gov/articles/firstflight.htm"
+    },
+    {
+      "title": "NASA: 120 Years Ago, the First Powered Flight at Kitty Hawk",
+      "url": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/"
+    },
+    {
+      "title": "Wikipedia: Wright Flyer",
+      "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+    },
+    {
+      "title": "Library of Congress: First flight, 120 feet in 12 seconds, 10:35 a.m.",
+      "url": "https://www.loc.gov/pictures/item/00652085/"
+    }
+  ],
+  "lesson": "Big breakthroughs often look small at first: the Wrights' tiny, hard-won hops proved a principle that others could then build on.",
+  "claims": [
+    "First flight at 10:35 a.m. on December 17, 1903: 12 seconds, about 120 feet, Orville piloting with Wilbur alongside (https://www.nps.gov/articles/firstflight.htm; https://www.loc.gov/pictures/item/00652085/)",
+    "A 27 mph headwind meant ground speed around 6.8 mph (https://www.nps.gov/articles/firstflight.htm; https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/)",
+    "The fourth flight, by Wilbur, went 852 feet in 59 seconds; flights 2 and 3 are given as 175 ft/12 s and 200 ft/15 s by Wikipedia only (https://www.nps.gov/articles/firstflight.htm; https://en.wikipedia.org/wiki/Wright_Flyer)",
+    "The engine was about 12 hp, built with Charlie Taylor, chain-driving two propellers; a December 14 attempt stalled after 105 ft (https://en.wikipedia.org/wiki/Wright_Flyer)",
+    "Five people witnessed the first flight; John Daniels of the lifesaving station took the photograph (https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/; https://www.nps.gov/articles/firstflight.htm)",
+    "A gust wrecked the Flyer after the fourth flight; it was restored, shown in London until 1948, then went to the Smithsonian (https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/; https://en.wikipedia.org/wiki/Wright_Flyer)"
+  ],
+  "body": [
+    "At 10:35 a.m. on December 17, 1903, on a windy beach near Kitty Hawk, North Carolina, Orville Wright lay down on the lower wing of a fragile biplane. His brother Wilbur ran alongside. The machine rolled down a short wooden rail and lifted off.",
+    "That first flight lasted 12 seconds and covered about 120 feet, less than the length of a modern jumbo jet. A stiff wind of about 27 miles per hour was blowing straight at the aircraft, so its speed over the ground was only around 7 mph. The headwind helped provide the lift.",
+    "The brothers had spent years on the problem. Bicycle builders from Dayton, Ohio, they tested gliders at these dunes, and a December 14 attempt had ended in a short stall. They also built their own engine, with help from their shop employee Charlie Taylor. It made about 12 horsepower and drove two propellers by chain.",
+    "Three more flights followed that morning as the brothers took turns. One account lists them as roughly 175 feet in 12 seconds and 200 feet in 15 seconds. The fourth and longest, flown by Wilbur, went 852 feet in 59 seconds.",
+    "Only a handful of people watched, five at the first flight, according to NASA. One was a local lifesaving-station man, John T. Daniels, who snapped the now-famous photograph of the Flyer just off the ground.",
+    "Minutes after the last landing, a gust caught the machine and tumbled it across the sand, wrecking it. It never flew again. The Wrights sent the wreckage home to Ohio, and it was later stored, flood-damaged in 1913, restored, loaned to London's Science Museum, and returned to the Smithsonian in 1948.",
+    "The first flights were not a finish line. They were a proof that a heavier-than-air machine could take off under its own power and be controlled in the air. The Wrights spent the next years making that practical."
+  ],
+  "gallery": [
+    {
+      "caption": "The Flyer just after liftoff on December 17, 1903, with the launching rail beneath it",
+      "photo": "/home/user/work/photos/inv-wright-flyer-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/00652085/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Attributed to the Wright brothers by the Library of Congress; the NPS credits John T. Daniels"
+    },
+    {
+      "caption": "The Wrights' 1903 machine outside the camp building at Kill Devil Hills",
+      "photo": "/home/user/work/photos/inv-wright-flyer-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2001696490/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Wilbur or Orville Wright"
+    },
+    {
+      "caption": "The granite Wright Brothers National Memorial on Kill Devil Hill, North Carolina",
+      "photo": "/home/user/work/photos/inv-wright-flyer-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wright_Monument,_Kill_Devil_Hills.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Rob Heasley"
+    },
+    {
+      "caption": "The original 1903 Wright Flyer on display in a museum gallery",
+      "photo": "/home/user/work/photos/inv-wright-flyer-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wright_Flyer_1903.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Aviation poseidon"
+    }
+  ]
+}

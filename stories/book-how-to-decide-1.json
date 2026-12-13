@@ -1,0 +1,64 @@
+{
+  "id": "book-how-to-decide-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Stop Grading Decisions by Results",
+  "hook": "A good decision can end badly. That doesn't make it a bad decision.",
+  "year": "2020",
+  "added": "2026-12-13",
+  "tags": [
+    "decision making",
+    "luck",
+    "critical thinking",
+    "sports",
+    "poker"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+      "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+      "title": "How to Decide book summary (Admired Leadership)",
+      "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+      "title": "Pete Carroll concedes 'worst result of a call ever' (NFL.com)",
+      "url": "https://www.nfl.com/news/pete-carroll-concedes-worst-result-of-a-call-ever-0ap3000000469003"
+    },
+    {
+      "title": "Looking back at 'the worst call in Super Bowl history' (NPR via KCUR, 2015)",
+      "url": "https://www.kcur.org/2015-02-02/after-the-game-looking-back-at-the-worst-call-in-super-bowl-history"
+    },
+    {
+      "title": "Thinking in Bets (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/"
+    }
+  ],
+  "claims": [
+    "Resulting: judging a decision by its outcome rather than its process; a good bet can still lose (https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/)",
+    "Duke recommends reconstructing the decision and the other outcomes that could have happened, and tracking what you knew at the time (https://admiredleadership.com/book-summaries/how-to-decide)",
+    "Patriots led Seahawks 28-24; Malcolm Butler intercepted Russell Wilson's pass at the goal line in the final seconds of Super Bowl XLIX; game on February 1, 2015 (https://www.kcur.org/2015-02-02/after-the-game-looking-back-at-the-worst-call-in-super-bowl-history)",
+    "Carroll: 'It was the worst result of a call ever'; the call would have been great if caught; second down from the 1-yard line (https://www.nfl.com/news/pete-carroll-concedes-worst-result-of-a-call-ever-0ap3000000469003)",
+    "Thinking in Bets (2018) opens with Carroll's Super Bowl XLIX pass call (https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/)"
+  ],
+  "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Stop Grading Decisions by Results",
+  "story": "Duke, a former professional poker player, has a name for judging a decision by how it turned out: resulting. It feels natural, but every outcome mixes the quality of the choice with luck. A smart bet can lose, and a reckless one can pay off. If you grade only on results, you learn the wrong lessons, dropping good strategies after bad luck and repeating bad ones after good luck. Her fix is to look back at what you knew at the time, what you could have found out, and the other ways things might have gone.",
+  "lesson": "Judge a decision by what you knew and how you reasoned, not just by how it happened to turn out.",
+  "try": "Pick one recent decision that went badly. List what you knew then, and what was simply luck.",
+  "art": "how-to-decide/resulting",
+  "anecdote": {
+    "title": "The worst result of a call",
+    "fromBook": false,
+    "text": "On February 1, 2015, in the final seconds of Super Bowl XLIX, Seattle trailed New England 28-24 and had the ball near the goal line on second down. Coach Pete Carroll called a pass instead of a run. Malcolm Butler intercepted it, and Seattle lost. Commentators called it the worst call in Super Bowl history. Carroll called it the worst result of a call ever, and argued the play would have looked great had it worked. Duke opened her earlier book, Thinking in Bets, with this play."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

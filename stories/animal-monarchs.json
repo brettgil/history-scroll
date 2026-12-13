@@ -1,0 +1,107 @@
+{
+  "id": "animal-monarchs",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Hunt for the Monarchs' Winter Home",
+  "hook": "For decades no one knew where monarchs go. Volunteers and a tiny sticker solved it in 1975.",
+  "year": "1975",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "monarch",
+    "butterflies",
+    "migration",
+    "citizen-science",
+    "mexico"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "University of Toronto Magazine: The Scientists Who Found the Monarch Butterfly's Hidden Realm",
+      "url": "https://magazine.utoronto.ca/?p=38067"
+    },
+    {
+      "title": "Royal Ontario Museum: A discovery of Monarchs",
+      "url": "https://www.rom.on.ca/magazine/discovery-monarchs"
+    },
+    {
+      "title": "Wikipedia: Catalina Trail",
+      "url": "https://en.wikipedia.org/wiki/Catalina_Trail"
+    },
+    {
+      "title": "Lepidopterists' Society list (Monika Maeckle): Discoverer of Monarch Roosting Sites in Mexico",
+      "url": "https://mailman.yale.edu/pipermail/leps-l/2012-July/023543.html"
+    },
+    {
+      "title": "USDA Forest Service: Monarch Butterfly migration",
+      "url": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml"
+    },
+    {
+      "title": "Monarch Joint Venture: Monarch migration",
+      "url": "https://monarchjointventure.org/Monarch-biology/Monarch-migration"
+    }
+  ],
+  "lesson": "Big discoveries often come from patient networks of ordinary volunteers, and the people who did the field work are easy to forget when the story is retold.",
+  "claims": [
+    "Some eastern monarchs fly up to about 3,000 miles to central Mexico, roosting in oyamel fir forests at 2,400-3,600 m between October and late March (https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml)",
+    "The migratory generation lives up to nine months versus 2-6 weeks for summer generations in the east; three to four generations repopulate the north (https://monarchjointventure.org/Monarch-biology/Monarch-migration; https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml)",
+    "The Urquharts tried paint and labels that came off before finding that price stickers for glassware worked as tags (https://magazine.utoronto.ca/?p=38067)",
+    "In 1972 the Urquharts' newspaper appeal for volunteers was answered by Ken Brugger and Catalina Aguado (https://www.rom.on.ca/magazine/discovery-monarchs; https://en.wikipedia.org/wiki/Catalina_Trail)",
+    "Brugger was a textile engineer and amateur naturalist (about 53 when Aguado was 21); they married in 1974 (https://en.wikipedia.org/wiki/Catalina_Trail)",
+    "They reached Cerro Pelon in Michoacan on January 2, 1975, found more colonies two days later, and Brugger phoned Urquhart on January 9 (https://mailman.yale.edu/pipermail/leps-l/2012-July/023543.html; https://en.wikipedia.org/wiki/Catalina_Trail)",
+    "The trees held millions of butterflies (https://mailman.yale.edu/pipermail/leps-l/2012-July/023543.html; https://magazine.utoronto.ca/?p=38067)",
+    "The Urquharts visited in early 1976 and Urquhart's National Geographic article appeared in August 1976 with Trail pictured on the cover; her role in the text was reportedly small (https://en.wikipedia.org/wiki/Catalina_Trail; https://mailman.yale.edu/pipermail/leps-l/2012-July/023543.html)",
+    "Monarch Watch reports over one million tagged butterflies and over 16,000 recoveries (https://monarchjointventure.org/Monarch-biology/Monarch-migration)"
+  ],
+  "body": [
+    "Every fall, monarch butterflies from across eastern North America do something that seems impossible for an insect weighing less than a paperclip: they fly south, some as far as 3,000 miles, to a place most of them have never seen. Yet until the 1970s, nobody could say where that place was.",
+    "Fred Urquhart, a zoologist in Toronto, spent decades trying to find out. He and his wife Norah recruited volunteers to tag monarchs with tiny stickers, after trying paint and labels that washed off. The stickers that finally worked were price labels made for glassware. Each tag carried a number and a return address, so anyone who found a tagged butterfly could write in.",
+    "Tag recoveries showed the butterflies heading south, but their final destination stayed a mystery. In 1972, the Urquharts ran a newspaper appeal in Mexico asking for help. Two volunteers in Mexico answered: Ken Brugger, a textile engineer and amateur naturalist, and a young woman named Catalina Aguado, who joined his search. They married in 1974.",
+    "For years they searched Mexico's mountains. Then, on January 2, 1975, they reached Cerro Pelón, a summit in Michoacán, and found millions of monarchs packed onto fir trees. Two days later they found more sites nearby. Brugger phoned Urquhart on January 9 with the news that the colony had been located.",
+    "Urquhart visited the forests in early 1976, and the discovery was reported in an August 1976 National Geographic story. It was not his alone. Accounts say Catalina, by then Catalina Trail, was pictured on the cover covered in butterflies, while her role in the text was small. Brugger and Trail were central to finding the sites.",
+    "The sites sit high in the mountains of Michoacán and the State of Mexico, in oyamel fir forests at roughly 7,900 to 11,800 feet, from about October to late March. The generation that flies south lives up to nine months, far longer than the two to six weeks of its summer parents, and it takes three or four generations to repopulate the north.",
+    "Today the same kind of citizen science that found the sites keeps going. Monarch Watch reports well over a million tagged butterflies and more than 16,000 recoveries."
+  ],
+  "gallery": [
+    {
+      "caption": "Monarchs cluster on trees in the Cerro Prieto Sanctuary, Sierra Chincua, Michoacán, Mexico.",
+      "photo": "/home/user/work/photos/animal-monarchs-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:ButterfliesChincua05.JPG"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "AlejandroLinaresGarcia"
+    },
+    {
+      "caption": "Monarchs covering the ground in a Michoacán forest, February 2005.",
+      "photo": "/home/user/work/photos/animal-monarchs-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_rush.jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Scott Clark"
+    },
+    {
+      "caption": "Migrating monarchs roosting for the night on a tree branch in Illinois.",
+      "photo": "/home/user/work/photos/animal-monarchs-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_roosting_(51549997038).jpg"
+      },
+      "license": "Public domain",
+      "author": "Mike Budd / U.S. Fish and Wildlife Service"
+    },
+    {
+      "caption": "Two monarchs on a bush in the Cerro Prieto Sanctuary, Sierra Chincua.",
+      "photo": "/home/user/work/photos/animal-monarchs-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:ButterfliesChincua09.JPG"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "AlejandroLinaresGarcia"
+    }
+  ]
+}

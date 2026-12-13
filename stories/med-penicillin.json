@@ -1,0 +1,116 @@
+{
+  "id": "med-penicillin",
+  "type": "text",
+  "category": "Medicine",
+  "title": "Penicillin's Long Road From Mold to Medicine",
+  "hook": "Fleming found it in 1928. It took Oxford, Peoria and a moldy melon to make it a drug.",
+  "year": "1928–1945",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "penicillin",
+    "antibiotics",
+    "world-war-ii",
+    "illinois",
+    "fleming"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "PBS NewsHour: The real story behind the world's first antibiotic",
+      "url": "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic"
+    },
+    {
+      "title": "Smithsonian Magazine: A Most Miraculous Mold",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/"
+    },
+    {
+      "title": "USDA ARS: The Enduring Mystery of \"Moldy Mary\"",
+      "url": "https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary"
+    },
+    {
+      "title": "American Chemical Society: Penicillin Production through Deep-tank Fermentation",
+      "url": "https://acs.org/education/whatischemistry/landmarks/penicillin.html"
+    },
+    {
+      "title": "USDA ARS: Penicillin, opening the era of antibiotics",
+      "url": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/"
+    }
+  ],
+  "lesson": "A discovery is only the start. Penicillin needed chemists, technicians, farm-lab know-how and a lucky melon before it saved anyone, and popular stories tend to hand all the credit to one person.",
+  "claims": [
+    "Fleming discovered penicillin in September 1928 at St. Mary's Hospital after returning from vacation; a mold had stopped staphylococci growing (https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic; https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/)",
+    "Fleming wrote that he 'certainly didn't plan to revolutionize all medicine' (https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic)",
+    "In the 1930s Fleming tried to purify penicillin with two young researchers without success, and did little penicillin work afterward (https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/; https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic)",
+    "Florey, Chain and Heatley led the Oxford work; Heatley improvised vessels from bottles and bedpans; six 'penicillin girls' produced a few milligrams a week (https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic; https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/)",
+    "In 1940 penicillin saved infected mice while untreated mice died (https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic; https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/)",
+    "An early patient, a police constable, improved and then died when pure penicillin ran out (https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic)",
+    "In summer 1941 Florey and Heatley brought the mold to the USDA lab in Peoria, Illinois (https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic; https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/)",
+    "The Northern Regional Research Laboratory used corn steep liquor in a brew for submerged deep-tank fermentation (https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary; https://acs.org/education/whatischemistry/landmarks/penicillin.html)",
+    "In 1943 a cantaloupe from a Peoria market yielded a top strain (NRRL 1951); Smithsonian says six times Fleming's mold, PBS says 200 times; it is the parent of commercial strains and became Illinois's State Microbe on August 17, 2021 (https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/; https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic; https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary)",
+    "USDA calls the finder uncertain: Mary Hunt is the best-known account (news interviews, her 1962 article); Raper's 1976 account credits an anonymous woman who gave the melon to a guard; notebooks did not always record finders (https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary; Smithsonian: 'the true Moldy Mary was probably an anonymous Peoria woman', https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/)",
+    "Fleming, Florey and Chain shared the 1945 Nobel Prize; Heatley was not included; Fleming warned of resistance in his Nobel speech (https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic; https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/)"
+  ],
+  "body": [
+    "In September 1928, Alexander Fleming returned from a summer vacation to his cluttered lab at St. Mary's Hospital in London. A mold had contaminated one of his dishes of staphylococcus bacteria, and around it the bacteria had failed to grow. He later wrote that he \"certainly didn't plan to revolutionize all medicine.\"",
+    "Turning that mold juice into a medicine proved hard. In the early 1930s, Fleming and two young researchers tried to purify it and failed, and he did little more penicillin research after that.",
+    "At Oxford, pathologist Howard Florey, biochemist Ernst Chain and biochemist Norman Heatley took up the problem in the late 1930s. Heatley improvised mold-growing vessels from bottles and bedpans, and six women technicians, nicknamed the \"penicillin girls,\" turned out only a few milligrams a week. In 1940, infected mice given penicillin survived while untreated mice died.",
+    "Treating people needed far more. In one early case, a police officer began to recover, then died when the scarce supply ran out. Wartime Britain could not mass-produce the drug, so in the summer of 1941 Florey and Heatley flew to the United States with the mold.",
+    "They landed at the U.S. Department of Agriculture's Northern Regional Research Laboratory in Peoria, Illinois. There, the mold was grown in a brew made with corn steep liquor, a byproduct of corn processing, and submerged in deep fermentation tanks instead of shallow containers.",
+    "The lab also hunted for hungrier molds. In 1943, a moldy cantaloupe from a Peoria market produced a strain that made far more penicillin than Fleming's; sources give figures from six to 200 times as much. Its descendants became the parent stock of commercial penicillin, and in 2021 Illinois named it the official state microbe.",
+    "Who found the melon is less certain than the legend suggests. The usual hero is lab technician Mary Hunt, nicknamed \"Moldy Mary,\" based on news interviews and her own 1962 article. But the USDA itself calls the story uncertain. Lab notebooks did not always record who brought in which mold, and Peoria mycologist Kenneth Raper later credited an unnamed local woman who handed a cantaloupe to a guard.",
+    "In 1945, Fleming, Florey and Chain shared the Nobel Prize; Heatley was left out. In his Nobel lecture, Fleming warned that careless use of penicillin could breed resistant bacteria, a warning that still holds."
+  ],
+  "gallery": [
+    {
+      "caption": "A technician sprays mold spores into flasks of corn steep medium in England, 1943.",
+      "photo": "/home/user/work/photos/med-penicillin-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16965.jpg"
+      },
+      "license": "Public domain (Crown copyright expired; Imperial War Museums D16965)",
+      "author": "Richard Stone (Ministry of Information)"
+    },
+    {
+      "caption": "A cantaloupe like the one from a Peoria market that gave the world a super-producing mold.",
+      "photo": "/home/user/work/photos/med-penicillin-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Cucumis_melo_var._reticulatus_(photo_by_Scott_Bauer).jpg"
+      },
+      "license": "Public domain (USDA)",
+      "author": "Scott Bauer (USDA)"
+    },
+    {
+      "caption": "Purified penicillin prepared for freeze-drying into powder in a British lab, 1943.",
+      "photo": "/home/user/work/photos/med-penicillin-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16959.jpg"
+      },
+      "license": "Public domain (Crown copyright expired; Imperial War Museums D16959)",
+      "author": "Richard Stone (Ministry of Information)"
+    },
+    {
+      "caption": "Fleming's former lab at St. Mary's Hospital, London, is now a small museum.",
+      "photo": "/home/user/work/photos/med-penicillin-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Alexander_Fleming_Laboratory_Museum.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Denise León"
+    },
+    {
+      "caption": "Penicillium mold under a light microscope, its spores lined up in chains.",
+      "photo": "/home/user/work/photos/med-penicillin-5.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Penicillium_notatum.png"
+      },
+      "license": "CC BY 4.0",
+      "author": "Louis Bontemps"
+    }
+  ]
+}

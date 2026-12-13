@@ -1,0 +1,66 @@
+{
+  "id": "book-good-to-great-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Hedgehogs, Flywheels and Hindsight",
+  "hook": "Focus and momentum built 11 'great' companies. Then some fell.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "business",
+    "strategy",
+    "survivorship bias",
+    "investing",
+    "critical thinking"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Hedgehog Concept (JimCollins.com)",
+      "url": "https://jimcollins.com/concepts/the-hedgehog-concept.html"
+    },
+    {
+      "title": "The Flywheel (JimCollins.com)",
+      "url": "https://jimcollins.com/concepts/the-flywheel.html"
+    },
+    {
+      "title": "From Good to Great ... to Below Average (Freakonomics, 2008)",
+      "url": "https://freakonomics.com/2008/07/28/from-good-to-great-to-below-average"
+    },
+    {
+      "title": "History of the Fannie Mae and Freddie Mac conservatorships (FHFA)",
+      "url": "https://www.fhfa.gov/conservatorship/history"
+    },
+    {
+      "title": "Good to Great: criticism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Good_to_Great"
+    }
+  ],
+  "claims": [
+    "Hedgehog Concept: intersection of passion, what you can be best in the world at, and what drives your economic engine; from Isaiah Berlin's fox and hedgehog (https://jimcollins.com/concepts/the-hedgehog-concept.html)",
+    "Flywheel: no single defining action; consistent pushes build momentum; comparison companies lurched between programs and fell into the doom loop (https://jimcollins.com/concepts/the-flywheel.html)",
+    "Levitt (2008): Fannie Mae lost over 80% of its value since publication, Circuit City 80% or more; only Nucor dramatically outperformed; a portfolio of the 11 would have trailed the S&P 500 (https://freakonomics.com/2008/07/28/from-good-to-great-to-below-average)",
+    "Circuit City filed for Chapter 11 in November 2008 (https://www.cbsnews.com/news/circuit-city-and-the-good-to-great-business-book-conundrum)",
+    "Circuit City decided in January 2009 to liquidate its remaining 567 U.S. stores (https://catherwood.library.cornell.edu/wit/circuit-city-to-liquidate-remaining-us-stores/)",
+    "Fannie Mae was placed into conservatorship on September 6, 2008 (https://www.fhfa.gov/conservatorship/history)",
+    "Rosenzweig argues the research leans on magazine articles subject to halo effects and doesn't separate correlation from causation (https://en.wikipedia.org/wiki/Good_to_Great)"
+  ],
+  "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Hedgehogs, Flywheels and Hindsight",
+  "story": "Collins's last big ideas are about focus and patience. His hedgehog concept borrows from Isaiah Berlin's essay contrasting the fox, who knows many things, with the hedgehog, who knows one big thing. A company's hedgehog idea sits where three circles overlap: what it's deeply passionate about, what it can be best in the world at, and what drives its economic engine. The flywheel describes how change happens: no single dramatic moment, just many steady pushes in one direction until momentum builds. Lurching between new programs leads instead to what he calls the doom loop.",
+  "lesson": "Focus and steady effort help, but lessons drawn only from past winners can't promise future success.",
+  "try": "Next time you read a success story, ask: how many others did the same things and failed?",
+  "art": "good-to-great/hedgehog-flywheel",
+  "anecdote": {
+    "title": "What happened next",
+    "fromBook": false,
+    "text": "Several of the 11 great companies stumbled badly after 2001. Fannie Mae was placed into federal conservatorship in September 2008. Circuit City filed for bankruptcy that November and moved to liquidate its remaining U.S. stores in early 2009. In 2008, economist Steven Levitt noted that a portfolio of the 11 would have trailed the S&P 500 since the book came out. Critics such as Phil Rosenzweig argue that studying only winners, partly through glowing press coverage, risks mistaking luck and hindsight for causes."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}
