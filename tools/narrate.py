@@ -15,7 +15,7 @@ for sid in ids:
     out = f'{MEDIA}/{sid}.m4a'
     if os.path.exists(out): continue
     if s['type'] == 'idea':
-        parts = [s['idea'] + '.', *([f"From {s['book']['title']}, by {s['book']['author']}."] if s.get('book') else []), s['story'], 'The lesson. ' + s['lesson'], 'Try this. ' + s['try']]
+        parts = [s['idea'] + '.', *([f"From {s['book']['title']}, by {s['book']['author']}."] if s.get('book') else []), s['story'], *([f"The story. {s['anecdote']['title']}. {s['anecdote']['text']}"] if s.get('anecdote') else []), 'The lesson. ' + s['lesson'], 'Try this. ' + s['try']]
     else:
         parts = [s['title'] + '.', *s['body']] + (['The lesson. ' + s['lesson']] if s.get('lesson') else [])
     wav = f'/tmp/narr_{sid}.wav'

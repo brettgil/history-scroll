@@ -4018,6 +4018,14 @@
     {
      "title": "Atomic Habits book notes (Graham Mann)",
      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+     "title": "This Coach Improved Every Tiny Thing by 1 Percent (James Clear)",
+     "url": "https://jamesclear.com/marginal-gains"
+    },
+    {
+     "title": "Dave Brailsford (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Dave_Brailsford"
     }
    ],
    "lesson": "Judge a habit by the direction it points, not by what it did for you today.",
@@ -4029,14 +4037,19 @@
     "of": 4
    },
    "idea": "1% Better Every Day",
-   "story": "Clear's core math: get 1% better each day for a year and you end up about 37 times better. Get 1% worse each day and you slide to nearly zero. Day to day, the difference is invisible, which is why most people quit before the results show up. He calls habits the compound interest of self-improvement.",
+   "story": "Clear's core math is simple. Get 1% better each day for a year and you end up about 37 times better. Get 1% worse each day and you slide to nearly zero. The catch is that a single day's change is invisible. One healthy meal doesn't change the scale, and one late night doesn't wreck your career. So people expect fast results, see none, and quit. Clear calls habits the compound interest of self-improvement: the payoff shows up late, then all at once.",
    "try": "Pick one habit and shrink it to a version you could repeat every day for a year.",
+   "anecdote": {
+    "title": "The team that sweated the small stuff",
+    "fromBook": true,
+    "text": "Before 2003, British cyclists had won just one Olympic gold medal since 1908, and no Briton had ever won the Tour de France. Then the national team hired Dave Brailsford, who hunted for tiny improvements everywhere: better bike seats, tested massage gels, a surgeon teaching riders to wash their hands to avoid colds, even custom pillows. At the 2008 Beijing Olympics, the team won 8 of the 14 cycling golds. In 2012, Bradley Wiggins became the first British Tour de France winner."
+   },
    "image": "media/book-atomic-habits-1.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "1% Better Every Day",
     "ID": "book-atomic-habits-1",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Atomic Habits by James Clear (2018), lesson 1 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4074,6 +4087,14 @@
     {
      "title": "Atomic Habits book notes (Graham Mann)",
      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+     "title": "Atomic Habits introduction summary (LitCharts)",
+     "url": "https://www.litcharts.com/lit/atomic-habits/introduction"
+    },
+    {
+     "title": "Academic All-America Hall of Fame: James Clear (College Sports Communicators)",
+     "url": "https://collegesportscommunicators.com/news/2024/6/1/special-awards-academic-all-america-hall-of-fame-class-of-2024-james-clear.aspx"
     }
    ],
    "lesson": "Spend less energy on the finish line and more on the routine you repeat.",
@@ -4085,14 +4106,19 @@
     "of": 4
    },
    "idea": "Systems Beat Goals",
-   "story": "Clear points out that people who succeed and people who fail often share the same goal, so the goal can't be what separates them. The difference is the system: the small process repeated every day. A goal is a single moment of arrival. A system keeps paying off after you get there. In his view, you don't rise to your goals, you fall to the level of your systems.",
+   "story": "Clear points out that people who succeed and people who fail often have exactly the same goal. Every Olympian wants a gold medal, and every job candidate wants the job. So the goal can't be what separates them. The difference is the system: the small process you repeat every day. A goal is a single moment of arrival, and the day after you reach it you're back to your old habits. A system keeps paying off. In his view, you don't rise to the level of your goals, you fall to the level of your systems.",
    "try": "Write down one goal, then the single daily action that moves it, and put that action on your calendar.",
+   "anecdote": {
+    "title": "The author's own comeback",
+    "fromBook": true,
+    "text": "In high school, a classmate lost control of a baseball bat during practice and it struck Clear in the face. He suffered a broken nose and a fractured skull, had seizures, and was flown to a trauma center. Recovery took years. In college, he didn't set grand goals. He built small routines: going to bed early, keeping his room tidy, training consistently. Over time those habits added up. He graduated in 2008 with honors and was named an Academic All-American as a pitcher."
+   },
    "image": "media/book-atomic-habits-2.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Systems Beat Goals",
     "ID": "book-atomic-habits-2",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Atomic Habits by James Clear (2018), lesson 2 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4129,6 +4155,14 @@
     {
      "title": "Atomic Habits book notes (Graham Mann)",
      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+     "title": "Bryan et al., Motivating voter turnout by invoking the self (PNAS, 2011)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3150938"
+    },
+    {
+     "title": "Gerber et al., Subtle linguistic cues may not affect voter behavior (LSE Research Online)",
+     "url": "https://eprints.lse.ac.uk/85000"
     }
    ],
    "lesson": "Habits last when they become part of who you are, not just something you're trying to do.",
@@ -4140,14 +4174,19 @@
     "of": 4
    },
    "idea": "Every Action Is a Vote",
-   "story": "Most people build habits around outcomes, such as losing 20 pounds. Clear suggests starting with identity instead: become someone who moves every day. Each time you act, you cast a small vote for the kind of person you are. You don't need every vote, just a majority. Over time the evidence adds up and the habit stops feeling like effort.",
+   "story": "Most people build habits around outcomes: lose 20 pounds, write a book, run a marathon. Clear suggests starting one layer deeper, with identity. Instead of trying to run, decide to become a runner. Each time you act, you cast a small vote for the kind of person you are. You don't need every vote, just a majority. Skip one workout and you're still a runner. Over time the evidence piles up, the habit stops feeling like a fight, and doing it simply becomes what someone like you does.",
    "try": "Finish the sentence \"I'm the type of person who\u2026\" and do one two-minute thing today that proves it.",
+   "anecdote": {
+    "title": "One word changed how people voted",
+    "fromBook": false,
+    "text": "Psychologists at Stanford tested this idea in real elections. Before the 2009 New Jersey governor's race, they surveyed registered voters with nearly identical questions. Half were asked how important it was to them to vote. The other half were asked how important it was to them to be a voter. State records later showed that 90% of the \"voter\" group turned out, compared with 79% of the \"vote\" group. The researchers argued that the noun made voting feel like part of who people were. A later, larger study couldn't repeat the effect, so treat it as a hint, not proof."
+   },
    "image": "media/book-atomic-habits-3.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Every Action Is a Vote",
     "ID": "book-atomic-habits-3",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Atomic Habits by James Clear (2018), lesson 3 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4185,6 +4224,10 @@
     {
      "title": "Atomic Habits book notes (Graham Mann)",
      "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+     "title": "Thorndike et al., A 2-phase labeling and choice architecture intervention (Am J Public Health, 2012)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329221"
     }
    ],
    "lesson": "Willpower is unreliable. Design your surroundings so the good choice is the easy one.",
@@ -4196,14 +4239,19 @@
     "of": 4
    },
    "idea": "Make It Easy",
-   "story": "Clear splits every habit into a cue, a craving, a response and a reward, and gives each a law: make it obvious, attractive, easy and satisfying. To break a bad habit, flip them: invisible, unattractive, hard, unsatisfying. Two tools help most. The Two-Minute Rule shrinks a new habit to a starter version, like reading one page. Habit stacking links it to something you already do.",
+   "story": "Clear splits every habit into four steps: a cue, a craving, a response and a reward. Each step gets a law: make it obvious, make it attractive, make it easy, make it satisfying. To break a bad habit, flip them: make it invisible, unattractive, hard and unsatisfying. Two tools help most. The Two-Minute Rule shrinks a new habit to a starter version, like reading one page or putting on your running shoes. Habit stacking ties it to something you already do: after I pour my coffee, I will stretch.",
    "try": "Write one habit stack: \"After I pour my coffee, I will\u2026\" and keep the new part under two minutes.",
+   "anecdote": {
+    "title": "The cafeteria that moved the water",
+    "fromBook": true,
+    "text": "At Massachusetts General Hospital in Boston, Dr. Anne Thorndike's team quietly rearranged the cafeteria. They added bottled water to every drink fridge at eye level and set baskets of water next to the food stations. Nobody was told what to drink, and the soda stayed on sale. Afterward, bottled water sales rose about 26%, and regular soda sales fell about 6%. People didn't gain willpower. The easy choice simply changed."
+   },
    "image": "media/book-atomic-habits-4.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Make It Easy",
     "ID": "book-atomic-habits-4",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Atomic Habits by James Clear (2018), lesson 4 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4237,6 +4285,14 @@
     {
      "title": "Deep Work book notes (Graham Mann)",
      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+     "title": "Bollingen Tower (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bollingen_Tower"
+    },
+    {
+     "title": "In Jung's footsteps (hidden europe)",
+     "url": "https://hiddeneurope.co.uk/letter-from-europe/posts/in-jungs-footsteps"
     }
    ],
    "lesson": "Focus is an advantage precisely because so few people guard it.",
@@ -4248,14 +4304,19 @@
     "of": 4
    },
    "idea": "Deep Work Is Rare and Valuable",
-   "story": "Newport splits work into two kinds. Deep work is focused, distraction-free effort that stretches your ability and produces something hard to copy. Shallow work is logistics: email, scheduling and tasks almost anyone could do, often while distracted. His bet is that deep work is getting rarer at the same moment it's getting more valuable, so people who build the habit will stand out.",
+   "story": "Newport splits work into two kinds. Deep work is focused, distraction-free effort that pushes your ability to its limit and produces something that's hard to copy: a clear piece of writing, a hard bug fixed, a new skill learned. Shallow work is logistics: email, meetings, scheduling, tasks almost anyone could do, often while half-distracted. His bet is that deep work is getting rarer, as phones and chat eat our attention, at the same moment it's getting more valuable. People who build the habit will stand out.",
    "try": "Look back at today: how many hours were deep, and how many were shallow?",
+   "anecdote": {
+    "title": "The psychologist who built a tower",
+    "fromBook": true,
+    "text": "In 1922, the Swiss psychiatrist Carl Jung bought a plot of land on the shore of Lake Zurich, in the village of Bollingen. The next year he began building a round stone tower there, and he kept adding to it for decades. It had no electric lighting or telephone, and water was pumped from a well. Jung spent several months of each year in this retreat. Newport opens his book with it as an example of someone deliberately protecting the conditions for deep thinking."
+   },
    "image": "media/book-deep-work-1.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Deep Work Is Rare and Valuable",
     "ID": "book-deep-work-1",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Deep Work by Cal Newport (2016), lesson 1 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4289,6 +4350,14 @@
     {
      "title": "Deep Work book notes (Graham Mann)",
      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+     "title": "Leroy (2009), Why is it so hard to do my work? (RePEc record)",
+     "url": "https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html"
+    },
+    {
+     "title": "Sophie Leroy: Attention residue (University of Washington Bothell)",
+     "url": "https://www.uwb.edu/business/faculty/sleroy/attention-residue"
     }
    ],
    "lesson": "Every switch has a hidden cost, so batch the small stuff instead of sprinkling it through the day.",
@@ -4300,14 +4369,19 @@
     "of": 4
    },
    "idea": "Attention Residue",
-   "story": "When you switch from one task to another, part of your mind stays stuck on the first one. Researchers call this attention residue, and Newport uses it to explain why constant checking is so costly. A glance at email in the middle of a hard task doesn't just take a minute. It leaves you thinking less clearly for a while afterward.",
+   "story": "When you switch from one task to another, your attention doesn't fully switch with you. Part of your mind stays stuck on the first task, still turning it over. Researchers call this attention residue, and Newport uses it to explain why constant checking is so costly. A glance at your inbox in the middle of a hard problem doesn't just take a minute. If something in it needs an answer, it lingers, and you work at reduced capacity for a while afterward. Many small switches add up to a day of half-focus.",
    "try": "Pick one 60-minute block, close email and chat, and don't check anything until it ends.",
+   "anecdote": {
+    "title": "The researcher who named it",
+    "fromBook": true,
+    "text": "Business professor Sophie Leroy, now at the University of Washington Bothell, coined the term in a 2009 paper titled \"Why is it so hard to do my work?\" In her experiments, people who switched to a new task before finishing the previous one kept thinking about the unfinished work, and they performed worse on the new task. Her research suggests that the harder the next task, the more that leftover attention hurts."
+   },
    "image": "media/book-deep-work-2.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Attention Residue",
     "ID": "book-deep-work-2",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Deep Work by Cal Newport (2016), lesson 2 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4341,6 +4415,10 @@
     {
      "title": "Deep Work book notes (Graham Mann)",
      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+     "title": "Wilson et al., Just think: The challenges of the disengaged mind (Science, 2014)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241"
     }
    ],
    "lesson": "Being able to sit with boredom is what makes long stretches of concentration possible.",
@@ -4352,14 +4430,19 @@
     "of": 4
    },
    "idea": "Embrace Boredom",
-   "story": "Newport argues that focus is a skill you train, and that grabbing your phone at every idle moment trains the opposite. His fix is to schedule in advance when you'll use the internet and stay offline in between, even outside work. The point isn't to take breaks from distraction. It's to take breaks from focus, and to keep them planned.",
+   "story": "Newport argues that focus is a skill you train, like a muscle, and that grabbing your phone at every idle moment trains the opposite. If every wait in line, every red light and every quiet minute gets filled with something new, your brain learns to expect a hit of novelty and struggles when it doesn't get one. His fix is to schedule in advance when you'll use the internet and stay offline in between, even outside work. The point isn't to take breaks from distraction. It's to take planned breaks from focus.",
    "try": "Next time you wait in line, leave your phone in your pocket the whole time.",
+   "anecdote": {
+    "title": "Shocks over silence",
+    "fromBook": false,
+    "text": "In a 2014 study published in Science, psychologist Timothy Wilson and colleagues at the University of Virginia asked people to sit alone in a plain room for 15 minutes with nothing to do but think. They could press a button to give themselves a mild electric shock, one they had earlier said they would pay to avoid. Twelve of 18 men, two-thirds, and 6 of 24 women shocked themselves at least once rather than sit quietly."
+   },
    "image": "media/book-deep-work-3.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Embrace Boredom",
     "ID": "book-deep-work-3",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Deep Work by Cal Newport (2016), lesson 3 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4393,6 +4476,14 @@
     {
      "title": "Deep Work book notes (Graham Mann)",
      "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+     "title": "Masicampo & Baumeister, Consider it done! (J Pers Soc Psychol, 2011)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21688924/"
+    },
+    {
+     "title": "Why your to-do list drives you crazy (Psychology Today)",
+     "url": "https://www.psychologytoday.com/us/blog/tech-support/201310/why-your-to-do-list-drives-you-crazy"
     }
    ],
    "lesson": "A clear stopping point protects tomorrow's focus as much as today's evening.",
@@ -4404,14 +4495,19 @@
     "of": 4
    },
    "idea": "The Shutdown Ritual",
-   "story": "Newport ends each workday with a short, fixed routine. He reviews loose ends and makes a plan for what comes next, so nothing is left hanging in his head. Then he's done thinking about work until morning. Rest isn't a reward for finishing everything. It recharges the attention that deep work depends on.",
+   "story": "Newport ends each workday with a short, fixed routine. He reviews loose ends and makes sure every unfinished task has a plan for what happens next, so nothing is left hanging in his head. Then he considers the day closed and stops thinking about work until morning. Rest, in his view, isn't a reward for finishing everything, because you never will. It's what recharges the attention that deep work depends on, and an evening of half-checking email steals from tomorrow's focus.",
    "try": "Before you stop today, write tomorrow's first task on paper, then call the day finished.",
+   "anecdote": {
+    "title": "Why a plan quiets your mind",
+    "fromBook": true,
+    "text": "Newport points to research by psychologists E. J. Masicampo and Roy Baumeister. Unfinished goals tend to nag at us, popping into our thoughts while we try to do something else. In studies published in 2011, they found that simply making a plan for how to finish a task reduced those intrusive thoughts, even though the task itself was still undone. Writing down the next step was enough to let the mind set it aside."
+   },
    "image": "media/book-deep-work-4.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "The Shutdown Ritual",
     "ID": "book-deep-work-4",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "Deep Work by Cal Newport (2016), lesson 4 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4456,14 +4552,19 @@
     "of": 4
    },
    "idea": "Time Is the Secret Ingredient",
-   "story": "Warren Buffett is a famous investor, but Housel points to his real edge: time. Buffett started investing seriously as a boy of about 10 and never stopped. When the book was written, about $81.5 billion of his $84.5 billion net worth had come after his 65th birthday. Good returns mattered. Decades of letting them compound mattered more.",
+   "story": "Housel argues that the most powerful force in investing isn't brilliance, it's time. Compounding works slowly and then dramatically: the growth in the last decade dwarfs the growth in the first. That makes it hard to grasp, because our instincts are tuned to straight lines. It also means the biggest mistake is interrupting it, by panicking in a crash, cashing out early or never starting. Earning decent returns for a very long time can beat earning great returns for a short one.",
    "try": "Set up one small automatic monthly transfer into savings or investments, and leave it alone.",
+   "anecdote": {
+    "title": "Warren Buffett's real secret",
+    "fromBook": true,
+    "text": "Warren Buffett began investing seriously at about age 10. By 30, he was worth roughly $1 million. When Housel wrote the book, about $81.5 billion of Buffett's $84.5 billion fortune had come after his 65th birthday. Housel runs a thought experiment: had Buffett started at 30 and retired at 60, with the same returns, he'd have been worth about $11.9 million, roughly 99.9% less. His skill was real. But the decades did most of the work."
+   },
    "image": "media/book-psychology-of-money-1.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Time Is the Secret Ingredient",
     "ID": "book-psychology-of-money-1",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "The Psychology of Money by Morgan Housel (2020), lesson 1 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4497,6 +4598,14 @@
     {
      "title": "The Psychology of Money book notes (Graham Mann)",
      "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    },
+    {
+     "title": "Ronald Read (philanthropist) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist)"
+    },
+    {
+     "title": "A janitor secretly amassed an $8 million fortune (CNBC)",
+     "url": "https://www.cnbc.com/amp/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html"
     }
    ],
    "lesson": "Wealth is the money you keep, not the things people can see.",
@@ -4508,14 +4617,19 @@
     "of": 4
    },
    "idea": "Wealth Is What You Don't See",
-   "story": "When you see someone driving an expensive car, the only thing you actually know is that they had less money after buying it. Housel's point is that real wealth is invisible: it's the money not spent, the purchase skipped. That's why a high savings rate does more than a high income, and why keeping spending below your ego is the quiet way to get rich.",
+   "story": "When you see someone driving an expensive car, the only thing you actually know is that they have less money than they did before they bought it. Housel's point is that real wealth is invisible. It's the money not spent: the car not bought, the upgrade skipped, the savings left to grow. We judge wealth by what we can see, so we chase the visible signs and miss the real thing. That's why a high savings rate does more than a high income, and why keeping your spending below your ego is the quiet way to get rich.",
    "try": "Move a fixed amount into savings on payday, before you have a chance to spend it.",
+   "anecdote": {
+    "title": "The janitor with $8 million",
+    "fromBook": true,
+    "text": "Ronald Read of Brattleboro, Vermont, pumped gas and fixed cars for about 25 years, then worked part-time as a janitor at a J.C. Penney. He drove a used car, chopped his own firewood and held his jacket together with a safety pin. When he died in 2014 at age 92, his town learned he had left nearly $8 million, mostly in blue-chip stocks he'd bought and held for decades. He gave $4.8 million to the local hospital and $1.2 million to the library."
+   },
    "image": "media/book-psychology-of-money-2.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Wealth Is What You Don't See",
     "ID": "book-psychology-of-money-2",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "The Psychology of Money by Morgan Housel (2020), lesson 2 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4549,6 +4663,10 @@
     {
      "title": "The Psychology of Money book notes (Graham Mann)",
      "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    },
+    {
+     "title": "Kurt Vonnegut, Joe Heller and a Thanksgiving message (Bob Sutton)",
+     "url": "https://medium.com/@bobsutton/kurt-vonnegut-joe-heller-and-a-thanksgiving-message-8a31ca397888"
     }
    ],
    "lesson": "Decide what enough looks like before you're tempted to risk what matters for more.",
@@ -4560,14 +4678,19 @@
     "of": 4
    },
    "idea": "Know What's Enough",
-   "story": "Housel warns that the hardest financial skill is getting the goalpost to stop moving. Comparing yourself with others has no ceiling, because someone always has more. People who forget this take risks with money they have and need, to chase money they don't have and don't need. Knowing what's enough protects things money can't buy back: freedom, reputation and relationships.",
+   "story": "Housel warns that the hardest financial skill is getting the goalpost to stop moving. Each raise resets what feels normal, and comparing yourself with others has no ceiling, because someone always has more. People who forget this end up taking risks with money they have and need, to chase money they don't have and don't need. Knowing what's enough doesn't mean giving up ambition. It means deciding in advance what matters, so you protect what money can't buy back: freedom, reputation and relationships.",
    "try": "Write one sentence describing \"enough\" for you, in numbers or in a lifestyle.",
+   "anecdote": {
+    "title": "Two novelists at a billionaire's party",
+    "fromBook": true,
+    "text": "Kurt Vonnegut and his friend Joseph Heller, author of Catch-22, were at a party thrown by a billionaire on Shelter Island, New York. Vonnegut teased Heller: their host might have made more money in a single day than Catch-22 had earned in its whole history. Heller answered that he had something the billionaire could never have: the knowledge that he'd got enough. Vonnegut later turned the exchange into a short poem, published in The New Yorker in 2005."
+   },
    "image": "media/book-psychology-of-money-3.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Know What's Enough",
     "ID": "book-psychology-of-money-3",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "The Psychology of Money by Morgan Housel (2020), lesson 3 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
@@ -4601,6 +4724,10 @@
     {
      "title": "The Psychology of Money book notes (Graham Mann)",
      "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    },
+    {
+     "title": "Near Failure of Long-Term Capital Management (Federal Reserve History)",
+     "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
     }
    ],
    "lesson": "A margin of safety turns surprises into setbacks instead of disasters.",
@@ -4612,14 +4739,19 @@
     "of": 4
    },
    "idea": "Leave Room for Error",
-   "story": "No forecast is reliable, so Housel says the best plan is one that expects things to go wrong. A cash cushion, modest debt and realistic expectations let you survive the bad years and stay in the game long enough for compounding to work. He also prefers being reasonable over being perfectly rational: a plan you can stick with beats a perfect one you abandon.",
+   "story": "No forecast is reliable, so Housel says the best plan is one that expects to be wrong. A cash cushion, modest debt and realistic expectations let you survive the bad years without being forced to sell at the worst moment, and staying in the game is what lets compounding do its work. Leverage is the danger: it turns ordinary bad luck into ruin. He also prefers being reasonable over being perfectly rational. A plan you can stick with when you're scared beats a perfect one you abandon.",
    "try": "Count how many months of expenses your cash would cover, and set a target to grow it.",
+   "anecdote": {
+    "title": "The geniuses with no margin",
+    "fromBook": false,
+    "text": "Long-Term Capital Management, a hedge fund founded in 1994, had a team that included two Nobel Prize-winning economists. It earned 43% in 1995 and 41% in 1996. But by the end of 1997 it had borrowed about $30 for every $1 of its own capital. When Russia defaulted on its debt in August 1998, markets moved against the fund, which lost 44% of its value that month alone. In September, 14 banks put in about $3.6 billion in a rescue organized by the New York Fed."
+   },
    "image": "media/book-psychology-of-money-4.jpg",
    "imageLabel": "Illustration",
    "meta": {
     "Story": "Leave Room for Error",
     "ID": "book-psychology-of-money-4",
-    "Version": "v1 \u00b7 Dec 12, 2026",
+    "Version": "v2 \u00b7 Dec 13, 2026",
     "Type": "Lesson card \u00b7 Books",
     "Book": "The Psychology of Money by Morgan Housel (2020), lesson 4 of 4",
     "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",

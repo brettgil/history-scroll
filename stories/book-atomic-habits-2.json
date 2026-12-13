@@ -27,10 +27,20 @@
     {
       "title": "Atomic Habits book notes (Graham Mann)",
       "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+      "title": "Atomic Habits introduction summary (LitCharts)",
+      "url": "https://www.litcharts.com/lit/atomic-habits/introduction"
+    },
+    {
+      "title": "Academic All-America Hall of Fame: James Clear (College Sports Communicators)",
+      "url": "https://collegesportscommunicators.com/news/2024/6/1/special-awards-academic-all-america-hall-of-fame-class-of-2024-james-clear.aspx"
     }
   ],
   "claims": [
-    "Clear argues 'You do not rise to the level of your goals. You fall to the level of your systems' (https://www.grahammann.net/book-notes/atomic-habits-james-clear)"
+    "Clear argues 'You do not rise to the level of your goals. You fall to the level of your systems' (https://www.grahammann.net/book-notes/atomic-habits-james-clear)",
+    "Clear was hit in the face by a bat in high school practice: crushed nose, fractured skull, seizures, flown to a Cincinnati trauma center; at Denison he built small habits like early bedtimes and tidy routines (https://www.litcharts.com/lit/atomic-habits/introduction)",
+    "He pitched at Denison 2005-2008, graduated magna cum laude in 2008, named to the 2008 Academic All-America team (https://collegesportscommunicators.com/news/2024/6/1/special-awards-academic-all-america-hall-of-fame-class-of-2024-james-clear.aspx)"
   ],
   "book": {
     "id": "atomic-habits",
@@ -40,8 +50,14 @@
     "of": 4
   },
   "idea": "Systems Beat Goals",
-  "story": "Clear points out that people who succeed and people who fail often share the same goal, so the goal can't be what separates them. The difference is the system: the small process repeated every day. A goal is a single moment of arrival. A system keeps paying off after you get there. In his view, you don't rise to your goals, you fall to the level of your systems.",
+  "story": "Clear points out that people who succeed and people who fail often have exactly the same goal. Every Olympian wants a gold medal, and every job candidate wants the job. So the goal can't be what separates them. The difference is the system: the small process you repeat every day. A goal is a single moment of arrival, and the day after you reach it you're back to your old habits. A system keeps paying off. In his view, you don't rise to the level of your goals, you fall to the level of your systems.",
   "lesson": "Spend less energy on the finish line and more on the routine you repeat.",
   "try": "Write down one goal, then the single daily action that moves it, and put that action on your calendar.",
-  "art": "atomic-habits/systems"
+  "art": "atomic-habits/systems",
+  "anecdote": {
+    "title": "The author's own comeback",
+    "fromBook": true,
+    "text": "In high school, a classmate lost control of a baseball bat during practice and it struck Clear in the face. He suffered a broken nose and a fractured skull, had seizures, and was flown to a trauma center. Recovery took years. In college, he didn't set grand goals. He built small routines: going to bed early, keeping his room tidy, training consistently. Over time those habits added up. He graduated in 2008 with honors and was named an Academic All-American as a pitcher."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }

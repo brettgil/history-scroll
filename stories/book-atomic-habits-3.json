@@ -26,11 +26,21 @@
     {
       "title": "Atomic Habits book notes (Graham Mann)",
       "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+      "title": "Bryan et al., Motivating voter turnout by invoking the self (PNAS, 2011)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3150938"
+    },
+    {
+      "title": "Gerber et al., Subtle linguistic cues may not affect voter behavior (LSE Research Online)",
+      "url": "https://eprints.lse.ac.uk/85000"
     }
   ],
   "claims": [
     "Clear recommends identity-based habits and describes each action as a vote for the type of person you wish to become (https://jamesclear.com/atomic-habits-summary)",
-    "Mind Tools: the book frames lasting change as a change of identity (https://www.mindtools.com/ab057uy/atomic-habits)"
+    "Mind Tools: the book frames lasting change as a change of identity (https://www.mindtools.com/ab057uy/atomic-habits)",
+    "Noun wording 'be a voter' vs verb 'vote'; New Jersey 2009 gubernatorial election turnout 89.9% vs 79.0% per state records (https://pmc.ncbi.nlm.nih.gov/articles/PMC3150938)",
+    "A later study found subtle noun wording may not affect turnout (https://eprints.lse.ac.uk/85000)"
   ],
   "book": {
     "id": "atomic-habits",
@@ -40,8 +50,14 @@
     "of": 4
   },
   "idea": "Every Action Is a Vote",
-  "story": "Most people build habits around outcomes, such as losing 20 pounds. Clear suggests starting with identity instead: become someone who moves every day. Each time you act, you cast a small vote for the kind of person you are. You don't need every vote, just a majority. Over time the evidence adds up and the habit stops feeling like effort.",
+  "story": "Most people build habits around outcomes: lose 20 pounds, write a book, run a marathon. Clear suggests starting one layer deeper, with identity. Instead of trying to run, decide to become a runner. Each time you act, you cast a small vote for the kind of person you are. You don't need every vote, just a majority. Skip one workout and you're still a runner. Over time the evidence piles up, the habit stops feeling like a fight, and doing it simply becomes what someone like you does.",
   "lesson": "Habits last when they become part of who you are, not just something you're trying to do.",
   "try": "Finish the sentence \"I'm the type of person who…\" and do one two-minute thing today that proves it.",
-  "art": "atomic-habits/identity"
+  "art": "atomic-habits/identity",
+  "anecdote": {
+    "title": "One word changed how people voted",
+    "fromBook": false,
+    "text": "Psychologists at Stanford tested this idea in real elections. Before the 2009 New Jersey governor's race, they surveyed registered voters with nearly identical questions. Half were asked how important it was to them to vote. The other half were asked how important it was to them to be a voter. State records later showed that 90% of the \"voter\" group turned out, compared with 79% of the \"vote\" group. The researchers argued that the noun made voting feel like part of who people were. A later, larger study couldn't repeat the effect, so treat it as a hint, not proof."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }

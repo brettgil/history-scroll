@@ -197,3 +197,6 @@ body.no-details .tag, body.no-details [data-details]{display:none!important}
 .bookline{margin:2px 0 8px;font-size:13px;letter-spacing:.04em;color:var(--cat-Books);opacity:.95}
 .card .bookline{margin:0 0 6px}
 .nextles{display:block;width:100%;margin:6px 0 4px;padding:12px 16px;text-align:center;font-weight:600;border-color:var(--cat-Books);color:var(--cat-Books)}
+.box.story{background:rgba(255,179,138,.08);border-color:rgba(255,179,138,.28)}
+.box.story b{color:var(--cat-Books)}
+.box.story strong{display:block;font-size:16px;margin:2px 0 4px}

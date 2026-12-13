@@ -23,11 +23,16 @@
     {
       "title": "The Psychology of Money book notes (Graham Mann)",
       "url": "https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel"
+    },
+    {
+      "title": "Near Failure of Long-Term Capital Management (Federal Reserve History)",
+      "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
     }
   ],
   "claims": [
     "Plan for things to go wrong; a margin of safety makes precise forecasts unnecessary; leverage can turn risk into ruin (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)",
-    "Aim to be reasonable rather than coldly rational (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)"
+    "Aim to be reasonable rather than coldly rational (https://grahammann.net/book-notes/the-psychology-of-money-morgan-housel)",
+    "LTCM founded February 1994; team included two Nobel laureates; returns 43% in 1995, 41% in 1996; about $30 debt per $1 capital end of 1997; Russia default August 1998; lost 44% in August; 14 firms invested about $3.6B on September 23, 1998, talks organized by NY Fed (https://www.federalreservehistory.org/essays/ltcm-near-failure)"
   ],
   "book": {
     "id": "psychology-of-money",
@@ -37,8 +42,14 @@
     "of": 4
   },
   "idea": "Leave Room for Error",
-  "story": "No forecast is reliable, so Housel says the best plan is one that expects things to go wrong. A cash cushion, modest debt and realistic expectations let you survive the bad years and stay in the game long enough for compounding to work. He also prefers being reasonable over being perfectly rational: a plan you can stick with beats a perfect one you abandon.",
+  "story": "No forecast is reliable, so Housel says the best plan is one that expects to be wrong. A cash cushion, modest debt and realistic expectations let you survive the bad years without being forced to sell at the worst moment, and staying in the game is what lets compounding do its work. Leverage is the danger: it turns ordinary bad luck into ruin. He also prefers being reasonable over being perfectly rational. A plan you can stick with when you're scared beats a perfect one you abandon.",
   "lesson": "A margin of safety turns surprises into setbacks instead of disasters.",
   "try": "Count how many months of expenses your cash would cover, and set a target to grow it.",
-  "art": "psychology-of-money/room-for-error"
+  "art": "psychology-of-money/room-for-error",
+  "anecdote": {
+    "title": "The geniuses with no margin",
+    "fromBook": false,
+    "text": "Long-Term Capital Management, a hedge fund founded in 1994, had a team that included two Nobel Prize-winning economists. It earned 43% in 1995 and 41% in 1996. But by the end of 1997 it had borrowed about $30 for every $1 of its own capital. When Russia defaulted on its debt in August 1998, markets moved against the fund, which lost 44% of its value that month alone. In September, 14 banks put in about $3.6 billion in a rescue organized by the New York Fed."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }
