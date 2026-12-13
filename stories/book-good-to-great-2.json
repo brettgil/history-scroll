@@ -1,0 +1,60 @@
+{
+  "id": "book-good-to-great-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "First Who, Then What",
+  "hook": "Great companies picked the people before the plan.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "leadership",
+    "hiring",
+    "teams",
+    "business",
+    "Wells Fargo"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "First Who, Then What (JimCollins.com)",
+      "url": "https://jimcollins.com/article_topics/articles/first-who.html"
+    },
+    {
+      "title": "First Who, Then What concept (JimCollins.com)",
+      "url": "https://jimcollins.com/concepts/first-who-then-what.html"
+    },
+    {
+      "title": "Good to Great, chapter 3 summary (LitCharts)",
+      "url": "https://litcharts.com/lit/good-to-great/chapter-3"
+    },
+    {
+      "title": "CFPB director's remarks on the Wells Fargo enforcement action (2016)",
+      "url": "https://www.consumerfinance.gov/archive/newsroom/prepared-remarks-richard-cordray-director-consumer-financial-protection-bureau-wells-fargo-enforcement-action-press-call/"
+    }
+  ],
+  "claims": [
+    "Good-to-great leaders first got the right people on the bus and the wrong people off, then decided where to drive (https://jimcollins.com/article_topics/articles/first-who.html)",
+    "People who join for 'who' adapt when direction changes; the right people need less management (https://jimcollins.com/concepts/first-who-then-what.html)",
+    "In the early 1970s Wells Fargo CEO Dick Cooley expected change in banking but not its form, so he hired an endless stream of talent, often without a specific job in mind; from 1983 it beat the market by over three times for about 15 years (https://jimcollins.com/article_topics/articles/first-who.html)",
+    "Cooley built a strong team; when deregulation came Wells Fargo did much better than peers; three disciplines including not delaying personnel changes (https://litcharts.com/lit/good-to-great/chapter-3)",
+    "September 8, 2016: Wells Fargo to pay $185 million in total fines; employees opened more than two million accounts that may not have been authorized (https://www.consumerfinance.gov/archive/newsroom/prepared-remarks-richard-cordray-director-consumer-financial-protection-bureau-wells-fargo-enforcement-action-press-call/)"
+  ],
+  "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "First Who, Then What",
+  "story": "The usual picture of leadership is someone who sets a bold vision, then recruits people to carry it out. Collins found the reverse. Good-to-great leaders started by getting the right people on the bus, the wrong people off, and the right people into the right seats. Only then did they decide where to drive. Choosing people first makes a company adaptable: if the road changes, people who joined for the team stay motivated. The right people also need less close management. And putting off a hard personnel decision, Collins warns, rarely helps anyone.",
+  "lesson": "Good people make a good plan easier to change, but no team stays great without ongoing attention.",
+  "try": "Before planning your next project, list who you'd most want on it, and ask them first.",
+  "art": "good-to-great/first-who",
+  "anecdote": {
+    "title": "Talent before strategy",
+    "fromBook": true,
+    "text": "In the early 1970s, Wells Fargo CEO Dick Cooley was sure banking would be upended, but he couldn't say how. So rather than bet on one strategy, he kept hiring strong people, often with no specific job waiting for them. When deregulation came, Collins writes, Wells Fargo adapted better than its rivals and beat the market by more than three times for about 15 years from 1983. An honest footnote: in 2016 the same bank paid $185 million in fines after employees opened possibly more than two million unauthorized accounts."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

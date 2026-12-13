@@ -1,0 +1,134 @@
+{
+  "id": "chicago-home-insurance",
+  "type": "video",
+  "category": "Chicago",
+  "title": "The 'First Skyscraper' and Its Asterisk",
+  "hook": "A 10-story Chicago office of 1885 is called the first skyscraper. Not everyone agrees.",
+  "year": "1885",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "skyscrapers",
+    "architecture",
+    "engineering",
+    "1880s",
+    "myth"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Chicago Architecture Center: Home Insurance Building",
+      "url": "https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building"
+    },
+    {
+      "title": "PBS Building Big: Home Insurance Building",
+      "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/home_insurance.html"
+    },
+    {
+      "title": "Linda Hall Library: William Le Baron Jenney",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/william-le-baron-jenney/"
+    },
+    {
+      "title": "Wikipedia: Home Insurance Building",
+      "url": "https://en.wikipedia.org/wiki/Home_Insurance_Building"
+    },
+    {
+      "title": "NewsNation: A Chicago building has long been called the world's first skyscraper. But was it?",
+      "url": "https://www.newsnationnow.com/us-news/midwest/a-chicago-building-has-long-been-called-the-worlds-first-skyscraper-but-was-it/amp/"
+    }
+  ],
+  "lesson": "Famous 'firsts' are often a tidy label on a messy, shared process. When someone claims to be first, ask: first by what definition, and who wrote the story?",
+  "claims": [
+    "The Home Insurance Building was completed in 1885 on LaSalle Street, designed by William Le Baron Jenney; 10 stories and 138 feet (https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building; https://www.pbs.org/wgbh/buildingbig/wonder/structure/home_insurance.html)",
+    "Jenney moved to Chicago in 1867 and lived through the Great Fire of 1871 (https://www.lindahall.org/about/news/scientist-of-the-day/william-le-baron-jenney/)",
+    "It used an iron skeleton with steel floor beams, while masonry still carried part of the load (https://www.lindahall.org/about/news/scientist-of-the-day/william-le-baron-jenney/; https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building)",
+    "The frame weighed about one-third as much as a comparable 10-story masonry building, and the light walls allowed many windows (https://www.pbs.org/wgbh/buildingbig/wonder/structure/home_insurance.html; https://en.wikipedia.org/wiki/Home_Insurance_Building)",
+    "The city halted construction to investigate the building's safety (https://www.pbs.org/wgbh/buildingbig/wonder/structure/home_insurance.html; https://en.wikipedia.org/wiki/Home_Insurance_Building)",
+    "Two floors were added in 1891 (https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building; https://www.lindahall.org/about/news/scientist-of-the-day/william-le-baron-jenney/)",
+    "It was the tallest iron-frame building of its time but not the tallest building; Barr says it lacked a steel skeleton; earlier iron-framed buildings existed (Ditherington Flax Mill 1797, Equitable Life 1870). Claim that Chicago press did not call it the first was NOT verified and was removed.",
+    "Barr calls the story a myth, partly built on 1907 obituaries of Jenney and a 1986 publicity campaign (newsnationnow link)",
+    "It was demolished in 1931 for the Field Building, where a 1932 plaque calls Jenney the true father of the skyscraper (https://en.wikipedia.org/wiki/Home_Insurance_Building; https://www.lindahall.org/about/news/scientist-of-the-day/william-le-baron-jenney/)"
+  ],
+  "scenes": [
+    {
+      "narration": "In 1885, a ten-story office block opened on Chicago's LaSalle Street. History crowned it the world's first skyscraper. The truth is messier.",
+      "photo": "/home/user/work/photos/chicago-home-insurance-1.jpg",
+      "caption": "The Home Insurance Building in an 1885 color lithograph",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2010634573/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Unknown"
+    },
+    {
+      "narration": "Chicago was still rebuilding after the Great Fire of 1871. William Le Baron Jenney, an engineer who had lived through the blaze, designed the new office for the Home Insurance Company.",
+      "photo": "/home/user/work/photos/chicago-home-insurance-2.jpg",
+      "caption": "Chicago ruins after the Great Fire of October 1871",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2004682760/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "P. B. Greene"
+    },
+    {
+      "narration": "His trick was a metal skeleton. Iron columns and beams carried much of the weight, so walls could be thinner, with more windows. It reportedly weighed a third as much as a comparable masonry building.",
+      "photo": "/home/user/work/photos/chicago-home-insurance-3.jpg",
+      "caption": "A later steel skeleton rising in New York, 1906: the same basic idea, taken further",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2004672366/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "Underwood & Underwood"
+    },
+    {
+      "narration": "It rose about 138 feet. Nervous city officials halted construction to check that it was safe. In 1891, two more floors went on top.",
+      "photo": "/home/user/work/photos/chicago-home-insurance-4.jpg",
+      "caption": "A 1907 postcard of the building, with the two floors added in 1891",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2025665597/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "E. Phillips (publisher)"
+    },
+    {
+      "narration": "So was it really the first? It was not the tallest building of its day, and its frame was not all steel. Iron-framed buildings had also appeared earlier, in England and New York.",
+      "photo": "/home/user/work/photos/chicago-home-insurance-5.jpg",
+      "caption": "LaSalle Street, the heart of Chicago's financial district, in 1906",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2002698790/"
+      },
+      "license": "Public domain (no known restrictions)",
+      "author": "H. C. White Co."
+    },
+    {
+      "narration": "Economist Jason Barr calls the label a myth, built partly on Jenney's 1907 obituaries and a 1986 publicity push. The truth is shared among many builders.",
+      "photo": "/home/user/work/photos/chicago-home-insurance-6.jpg",
+      "caption": "The Home Insurance Building in the 1920s, a few years before demolition",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Home_Insurance_Building.JPG"
+      },
+      "license": "Public domain",
+      "author": "Chicago Architectural Photographing Company"
+    },
+    {
+      "narration": "The building came down in 1931 to make way for the Field Building. A plaque placed there in 1932 calls Jenney the true father of the skyscraper. The crown is disputed. The idea clearly won.",
+      "photo": "/home/user/work/photos/chicago-home-insurance-7.jpg",
+      "caption": "Entrance of the Field Building at 135 South LaSalle, on the old site",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Field_Building_135_S_LaSalle_Chicago.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Christopher Macsurak"
+    }
+  ],
+  "_media": {
+    "narration": "Kokoro-82M (free), voice bf_isabella"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "book-getting-things-done-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Weekly Review",
+  "hook": "One unglamorous appointment a week keeps the whole system honest.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "productivity",
+    "habits",
+    "calm",
+    "planning",
+    "GTD"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Getting Things Done book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+      "title": "Getting Things Done book notes (Derek Sivers)",
+      "url": "https://sive.rs/book/GettingThingsDone"
+    },
+    {
+      "title": "10 Reasons GTD is Like Karate (GTD Times)",
+      "url": "https://gettingthingsdone.com/2019/05/10-reasons-gtd-is-like-karate/"
+    },
+    {
+      "title": "Mind like water (Superhuman blog)",
+      "url": "https://blog.superhuman.com/mind-like-water-how-to-calm-the-raging-rapids-of-your-mind/"
+    },
+    {
+      "title": "The father of Getting Things Done: you're getting me all wrong (Fast Company)",
+      "url": "https://www.fastcompany.com/3046463/the-father-of-getting-things-done-youre-getting-me-all-wrong"
+    }
+  ],
+  "claims": [
+    "The weekly review is described as GTD's keystone; block two hours early in the afternoon of your last workday (https://grahammann.net/book-notes/getting-things-done-david-allen)",
+    "Weekly: gather and process loose items, review the system, update lists, get everything clean, clear, current and complete (https://sive.rs/book/GettingThingsDone)",
+    "Allen studied karate for several years in his twenties and earned a black belt (https://gettingthingsdone.com/2019/05/10-reasons-gtd-is-like-karate/)",
+    "Allen taught karate and holds a black belt; martial arts influenced GTD (https://www.fastcompany.com/3046463/the-father-of-getting-things-done-youre-getting-me-all-wrong)",
+    "Mind like water: a pebble in a pond causes a response matching its force, then the pond returns to calm (https://blog.superhuman.com/mind-like-water-how-to-calm-the-raging-rapids-of-your-mind/)"
+  ],
+  "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "The Weekly Review",
+  "story": "Allen treats the weekly review as the habit that keeps the whole system alive. Once a week you gather loose notes, empty your inboxes, update every list, look over the calendar behind and ahead, and make sure each project has a next action. Skip it and the lists go stale. You stop trusting them, and your head quietly takes back the job of remembering. Keep it and you can choose what to do from a complete picture, not from whatever is loudest. He suggests blocking about two hours near the end of the week.",
+  "lesson": "A system only reduces stress if you trust it, and you only trust it if you keep it current.",
+  "try": "Put a recurring 60-minute weekly review on your calendar this Friday, and protect it like a meeting.",
+  "art": "getting-things-done/weekly-review",
+  "anecdote": {
+    "title": "Mind like water",
+    "fromBook": true,
+    "text": "Allen, who earned a black belt in karate in his twenties, borrows an image from the martial arts to describe what all this is for. Picture a still pond. Toss in a pebble and it ripples just enough; drop in a boulder and it responds more. Either way, it then settles back to calm. It never overreacts or underreacts. Allen's argument is that a mind can respond like that only when it isn't busy holding dozens of unrecorded commitments, and the weekly review is what keeps it that way."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

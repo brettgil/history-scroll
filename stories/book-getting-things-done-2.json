@@ -1,0 +1,59 @@
+{
+  "id": "book-getting-things-done-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Two-Minute Rule",
+  "hook": "If it takes less time to do than to write down, just do it.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "productivity",
+    "procrastination",
+    "email",
+    "time management",
+    "GTD"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Getting Things Done book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+      "title": "The Two-Minute Rule, David Allen podcast episode (GTD)",
+      "url": "https://gettingthingsdone.com/2020/05/the-two-minute-rule-2/"
+    },
+    {
+      "title": "The Two-Minute Rule (Todoist)",
+      "url": "https://www.todoist.com/inspiration/two-minute-rule"
+    },
+    {
+      "title": "How to Stop Procrastinating by Using the 2-Minute Rule (James Clear)",
+      "url": "https://jamesclear.com/how-to-stop-procrastinating"
+    }
+  ],
+  "claims": [
+    "If the next action takes less than two minutes, do it right away (https://grahammann.net/book-notes/getting-things-done-david-allen)",
+    "Allen's rationale: a sub-two-minute action costs more to track and revisit later than to do now (https://gettingthingsdone.com/2020/05/the-two-minute-rule-2/)",
+    "Allen calls two minutes a guideline that can stretch or shrink; he warns against spending the day on two-minute actions; it applies mainly to processing new input (https://www.todoist.com/inspiration/two-minute-rule)",
+    "Clear's rule: when you start a new habit it should take less than two minutes, e.g. 'run three miles' becomes 'tie my running shoes'; his footnote tips his hat to David Allen and notes the difference (https://jamesclear.com/how-to-stop-procrastinating)"
+  ],
+  "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "The Two-Minute Rule",
+  "story": "As you work through your inbox, Allen says, decide what the very next step is for each item. If that step takes less than about two minutes, do it right then. His logic is simple bookkeeping: writing a tiny task down, tracking it and rereading it later costs more than just finishing it. He calls two minutes a guideline, not a law. Stretch it when you have spare time, shrink it when you're swamped. And it's meant for sorting new input, not for chasing every small task during focused work.",
+  "lesson": "Tiny tasks cost more to track than to do, as long as they don't swallow time meant for deep work.",
+  "try": "Next time you sort your inbox, finish every reply that takes under two minutes before moving on.",
+  "art": "getting-things-done/two-minute",
+  "anecdote": {
+    "title": "Same name, different rule",
+    "fromBook": false,
+    "text": "James Clear, author of Atomic Habits, popularized a different two-minute rule: when you start a new habit, shrink it to a version that takes under two minutes, like lacing up your running shoes instead of running three miles. In a footnote, Clear tips his hat to Allen and points out the difference. Allen's rule is about finishing tiny tasks immediately. Clear's is about making big habits easy to begin. Both go after the same enemy: the friction that turns small things into postponed things."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

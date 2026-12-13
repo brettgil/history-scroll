@@ -1,0 +1,64 @@
+{
+  "id": "book-getting-things-done-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "What's the Next Action?",
+  "hook": "You can't do a project. You can only do the next step.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "productivity",
+    "planning",
+    "procrastination",
+    "psychology",
+    "GTD"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Getting Things Done book notes (Derek Sivers)",
+      "url": "https://sive.rs/book/GettingThingsDone"
+    },
+    {
+      "title": "Getting Things Done book notes (Graham Mann)",
+      "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+      "title": "Masicampo & Baumeister (2011), Consider It Done! (catalog record with abstract)",
+      "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_918752704"
+    },
+    {
+      "title": "Consider It Done! supplemental materials (APA)",
+      "url": "https://supp.apa.org/psycarticles/supplemental/a0024192/a0024192_supp.html"
+    },
+    {
+      "title": "Why your to-do list drives you crazy (Psychology Today)",
+      "url": "https://www.psychologytoday.com/us/blog/tech-support/201310/why-your-to-do-list-drives-you-crazy"
+    }
+  ],
+  "claims": [
+    "'What's the next action?' is the critical question for anything captured; a project is any result needing more than one action step (https://sive.rs/book/GettingThingsDone)",
+    "Next actions are the very next physical step, kept on context lists such as calls, errands, at computer (https://grahammann.net/book-notes/getting-things-done-david-allen)",
+    "Masicampo & Baumeister, 'Consider It Done!', Journal of Personality and Social Psychology 2011, 101(4), 667-683: unfulfilled goals caused intrusive thoughts during a reading task and worse anagram performance; making specific plans eliminated these effects (https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_918752704)",
+    "Same article details, Vol. 101, No. 4, pp. 667-683 (https://supp.apa.org/psycarticles/supplemental/a0024192/a0024192_supp.html)",
+    "Making a plan reduced intrusive thoughts even though the plan had not yet been carried out (https://www.psychologytoday.com/us/blog/tech-support/201310/why-your-to-do-list-drives-you-crazy)"
+  ],
+  "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "What's the Next Action?",
+  "story": "Many to-do lists stall because they're full of projects disguised as tasks: taxes, Mom's birthday, new job. You can't actually do a project, only a step. Allen's question for every item is: what's the very next physical, visible action? Not plan the party, but text Sam to ask which dates work. Once the step is concrete, resistance tends to fade, because your brain no longer has to rethink the whole thing each time it sees it. He then sorts these steps by context, like calls or errands, so you see what's doable where you are.",
+  "lesson": "Turning a vague worry into one concrete step makes it easier to start and easier to stop thinking about.",
+  "try": "Pick one stuck item on your list and rewrite it as a single physical action you could do today.",
+  "art": "getting-things-done/next-action",
+  "anecdote": {
+    "title": "A plan quiets the mind",
+    "fromBook": false,
+    "text": "In 2011, psychologists E. J. Masicampo and Roy Baumeister published a set of experiments in the Journal of Personality and Social Psychology. People with an unfinished goal on their mind had more stray thoughts about it during an unrelated reading task and did worse on word puzzles. But when they were allowed to make a specific plan for that goal, those effects largely disappeared, even though the goal itself was still undone. A concrete next step, not completion, seemed to be what let the mind let go."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

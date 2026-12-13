@@ -1,0 +1,63 @@
+{
+  "id": "book-mindset-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Power of \"Not Yet\"",
+  "hook": "Two small words can turn a failure into a step along the way.",
+  "year": "2006",
+  "added": "2026-12-13",
+  "tags": [
+    "mindset",
+    "learning",
+    "resilience",
+    "education",
+    "Carol Dweck"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Dweck, The power of believing that you can improve (TEDxNorrkoping, 2014)",
+      "url": "https://www.ted.com/talks/2156"
+    },
+    {
+      "title": "Yeager et al. (2019), A national experiment reveals where a growth mindset improves achievement (Nature, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6786290"
+    },
+    {
+      "title": "Changing students' mindsets about learning improves their grades (Stanford News, 2019)",
+      "url": "https://news.stanford.edu/stories/2019/08/changing-students-mindsets-learning-improves-grades"
+    },
+    {
+      "title": "Study finds popular growth mindset interventions aren't very effective (MSU Today, 2018)",
+      "url": "https://msutoday.msu.edu/news/2018/05/study-finds-popular-growth-mindset-educational-interventions-arent-very-effective"
+    },
+    {
+      "title": "Sisk et al. (2018), Two meta-analyses (Psychological Science, PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29505339/"
+    }
+  ],
+  "claims": [
+    "TEDxNorrkoping, November 2014: 'not smart enough to solve it' vs 'just not solved it yet' (https://www.ted.com/talks/2156)",
+    "12,490 ninth graders in 65 schools; two ~25-minute online sessions; lower-achieving students' GPA +0.10; larger in schools with supportive peer norms (https://pmc.ncbi.nlm.nih.gov/articles/PMC6786290)",
+    "Nationally representative sample of about 12,000 ninth graders; GPA rose 0.10 grade points (https://news.stanford.edu/stories/2019/08/changing-students-mindsets-learning-improves-grades)",
+    "2018 meta-analyses of more than 400,000 students: weak correlation with achievement, small intervention effects (https://msutoday.msu.edu/news/2018/05/study-finds-popular-growth-mindset-educational-interventions-arent-very-effective)"
+  ],
+  "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Not Yet",
+  "story": "In a growth mindset, a failed attempt isn't a final grade on you. It's a sign you haven't mastered something yet. Dweck boiled this down in a 2014 talk: when a problem is a little too hard, you can conclude you're not smart enough, or that you just haven't solved it yet. The second reading keeps you in the game and points you toward better strategies, more practice or help. It's a small change in wording aimed at the story you tell yourself after a setback, and it costs nothing to try.",
+  "lesson": "A growth mindset helps a little, especially where people are supported, but it's an ingredient, not a magic switch.",
+  "try": "When you fail at something this week, say \"I can't do this yet,\" then name one concrete next step.",
+  "art": "mindset/not-yet",
+  "anecdote": {
+    "title": "Testing it on 12,000 teens",
+    "fromBook": false,
+    "text": "Can a short lesson teach this at scale? The National Study of Learning Mindsets, published in Nature in 2019, gave about 12,500 US ninth graders two online sessions of roughly 25 minutes each. Lower-achieving students' GPAs rose about 0.10 grade points: real, but modest, and bigger in schools with supportive peer norms. And two 2018 meta-analyses, covering over 400,000 students, found mindset's links to grades, and the effects of mindset programs, smaller than early claims suggested."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

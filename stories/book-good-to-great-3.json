@@ -1,0 +1,59 @@
+{
+  "id": "book-good-to-great-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Stockdale Paradox",
+  "hook": "Hope for the end, but face the facts today.",
+  "year": "2001",
+  "added": "2026-12-13",
+  "tags": [
+    "leadership",
+    "resilience",
+    "optimism",
+    "Vietnam War",
+    "business"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Stockdale Paradox (JimCollins.com)",
+      "url": "https://www.jimcollins.com/concepts/Stockdale-Concept.html"
+    },
+    {
+      "title": "Living the Stockdale Paradox (U.S. Naval Institute Proceedings, 2019)",
+      "url": "https://www.usni.org/magazines/proceedings/2019/april/living-stockdale-paradox"
+    },
+    {
+      "title": "Confront the Brutal Facts (JimCollins.com)",
+      "url": "https://jimcollins.com/concepts/confront-the-brutal-facts.html"
+    },
+    {
+      "title": "Good to Great: Stockdale Paradox (LitCharts)",
+      "url": "https://litcharts.com/lit/good-to-great/terms/stockdale-paradox"
+    }
+  ],
+  "claims": [
+    "Stockdale Paradox: retain faith that you will prevail in the end while confronting the brutal facts of current reality (https://www.jimcollins.com/concepts/Stockdale-Concept.html)",
+    "Stockdale was the highest-ranking U.S. military officer in the Hanoi Hilton, held 1965 to 1973, tortured over twenty times (https://www.jimcollins.com/concepts/Stockdale-Concept.html)",
+    "Stockdale spent more than seven years in captivity; asked by Collins who didn't make it, he said the optimists, who expected release by Christmas, then Easter, then Thanksgiving (https://www.usni.org/magazines/proceedings/2019/april/living-stockdale-paradox)",
+    "Collins met Stockdale over lunch when Stockdale was a senior research fellow at the Hoover Institution (https://www.jimcollins.com/concepts/Stockdale-Concept.html)"
+  ],
+  "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "The Stockdale Paradox",
+  "story": "The companies that made the leap didn't dodge bad news. They went looking for it. Collins found they combined two attitudes that seem to clash: unwavering faith that they would win in the end, and the discipline to confront the most brutal facts of where they stood right now. Blind optimism drops the second part, and despair drops the first. Holding both let leaders build a culture where the truth got heard, even when it was unwelcome, so problems surfaced early, while there was still time to fix them.",
+  "lesson": "Realistic hope beats wishful thinking: believe in the outcome and plan for the long, hard road.",
+  "try": "Write down one hard fact you've been avoiding, and one reason you still expect to get through it.",
+  "art": "good-to-great/stockdale",
+  "anecdote": {
+    "title": "Not out by Christmas",
+    "fromBook": true,
+    "text": "U.S. Navy officer James Stockdale was the highest-ranking U.S. military officer held in the prison camp known as the Hanoi Hilton during the Vietnam War. He was held from 1965 to 1973, more than seven years, and tortured more than 20 times. Years later, Collins asked him who didn't make it out. The optimists, Stockdale said: men sure they'd be home by Christmas, then by Easter, then by Thanksgiving, who lost heart as each date passed. He never doubted the ending, but he never pretended it would be soon."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

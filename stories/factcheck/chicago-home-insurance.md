@@ -1,0 +1,3 @@
+# chicago-home-insurance
+Verified: 1885, 10 stories, 138 ft, Jenney, 1/3 weight, construction halted, +2 floors 1891, demolished 1931, 1932 plaque, Barr (myth, 1907 obits, 1986 campaign, not tallest, no steel skeleton), earlier frames.
+Changes: removed unsupported "Chicago papers did not hail it first" and the contested "masonry carried part of the load"; "still calls" -> plaque placed 1932; 1986 push added; captions 1 (lithograph) and 7 (entrance) corrected. Photo licenses: LOC no known restrictions (checked); Commons Home Insurance PD (c.1920s), Field Building CC BY-SA 3.0 Macsurak (checked). Images viewed.

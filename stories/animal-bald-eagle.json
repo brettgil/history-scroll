@@ -1,0 +1,118 @@
+{
+  "id": "animal-bald-eagle",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Eagle That Almost Vanished",
+  "hook": "A pesticide thinned eagle eggshells until only about 417 pairs were left. Then came a ban.",
+  "year": "1963–2007",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "bald-eagle",
+    "ddt",
+    "endangered-species",
+    "conservation",
+    "birds"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "USFWS: Bald Eagle Soars Off Endangered Species List (June 2007)",
+      "url": "https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned"
+    },
+    {
+      "title": "EPA: DDT Ban Takes Effect",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/ddt-ban-takes-effect.html"
+    },
+    {
+      "title": "EPA: Eagles, Other Birds Thrive After EPA's 1972 DDT Ban",
+      "url": "https://www.epa.gov/archive/epa/aboutepa/eagles-other-birds-thrive-after-epas-1972-ddt-ban.html"
+    },
+    {
+      "title": "History.com: Congress adopts the Great Seal",
+      "url": "https://www.history.com/this-day-in-history/congress-adopts-the-great-seal-of-the-united-states"
+    },
+    {
+      "title": "Stanford Birds: DDT and Birds",
+      "url": "https://web.stanford.edu/group/stanfordbirds/text/essays/DDT_and_Birds"
+    },
+    {
+      "title": "USFWS: America's Bald Eagle Population Continues to Soar (2021)",
+      "url": "https://www.fws.gov/story/2021-03/americas-bald-eagle-population-continues-soar"
+    }
+  ],
+  "lesson": "Hidden, slow-acting harms are easy to miss; acting on good evidence before every detail is proven can save a species.",
+  "claims": [
+    "The lower 48 states had an all-time low of 417 nesting pairs in 1963 (https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned)",
+    "Widespread post-WWII DDT use caused eagles to lay weak-shelled eggs (https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned; https://web.stanford.edu/group/stanfordbirds/text/essays/DDT_and_Birds)",
+    "DDT and relatives alter calcium metabolism, producing thin shells that can't bear the incubating parent's weight; heavily contaminated birds have broken eggs (https://web.stanford.edu/group/stanfordbirds/text/essays/DDT_and_Birds)",
+    "Federal protection began in 1940; protection under the Endangered Species Act's predecessor came in 1967 (https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned)",
+    "EPA Administrator Ruckelshaus issued the order cancelling nearly all remaining DDT registrations on June 14, 1972; general use became illegal after December 31, 1972; exceptions for public health, a few minor crops and export (https://www.epa.gov/archive/epa/aboutepa/ddt-ban-takes-effect.html)",
+    "About 9,789 nesting pairs (roughly 10,000) in 2007, about 25 times the 1963 count (https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned)",
+    "Delisting was announced June 28, 2007 (https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned)",
+    "Lower-48 population about 316,700 individuals based on 2018-2019 aerial surveys (https://www.fws.gov/story/2021-03/americas-bald-eagle-population-continues-soar)",
+    "Congress adopted the Great Seal, featuring a bald eagle, on June 20, 1782 (https://www.history.com/this-day-in-history/congress-adopts-the-great-seal-of-the-united-states)",
+    "DDE, a DDT breakdown product, was linked by FWS researchers to the eggshell thinning behind sharp declines; the 1972 ban was a major reason eagles, pelicans, ospreys and peregrines increased (https://www.epa.gov/archive/epa/aboutepa/eagles-other-birds-thrive-after-epas-1972-ddt-ban.html)"
+  ],
+  "body": [
+    "In 1782, Congress adopted a Great Seal for the United States that shows a bald eagle. Less than two centuries later, the real bird was vanishing from the country it symbolized. By 1963, the lower 48 states held only about 417 nesting pairs, an all-time low.",
+    "A major culprit was a chemical. After World War II, DDT came into widespread use to kill insects, including by plane over forests. Birds that preyed on fish and other small animals exposed to it were hit hardest, and eagles were among them.",
+    "DDT and its relatives disturb how birds handle calcium. Researchers at the Fish and Wildlife Service tied a breakdown product, DDE, to the eggshell thinning. Affected birds laid eggs with shells too thin to bear the weight of an incubating parent, so eggs broke in the nest and the population fell sharply.",
+    "Protections came before the ban. A federal law covered the birds from 1940, and they gained protection under the predecessor of the Endangered Species Act in 1967. The turning point came on June 14, 1972, when EPA Administrator William Ruckelshaus issued an order cancelling nearly all remaining DDT registrations. The ban took effect on December 31, 1972, with narrow exceptions such as public health uses.",
+    "Eagles were slow to respond, but the numbers did turn. The Fish and Wildlife Service counted about 9,789 nesting pairs in the lower 48 by 2007, roughly twenty-five times the 1963 low. On June 28, 2007, the government announced it was removing the bald eagle from the endangered species list.",
+    "The rebound has continued. An aerial survey in 2018 and 2019 put the lower 48 population at about 316,700 eagles, and the Fish and Wildlife Service said it was still rising rapidly.",
+    "A 1983 EPA article named the DDT ban as a major reason that eagles, pelicans, ospreys and peregrines were increasing. Legal protection played a part too, so the credit is shared. Still, the comeback shows research into a poison's hidden effects leading to a policy that helped turn a species around."
+  ],
+  "gallery": [
+    {
+      "caption": "Two nearly full-grown bald eaglets in their nest, photographed by USFWS in June 2013.",
+      "photo": "/home/user/work/photos/animal-bald-eagle-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:2_Eaglets_by_USFWS_Jeremy_N_Moore_(9183154303).jpg"
+      },
+      "license": "Public domain",
+      "author": "Jeremy N. Moore / U.S. Fish and Wildlife Service"
+    },
+    {
+      "caption": "A 1956 Forest Service photo of a plane spraying an oil-and-DDT mixture over a forest in the northern Rockies.",
+      "photo": "/home/user/work/photos/animal-bald-eagle-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:1956._Aerial_view_of_plane_spraying_DDT._Spruce_budworm_control_project._Lolo_National_Forest,_Montana._(33558283095).jpg"
+      },
+      "license": "Public domain",
+      "author": "W. E. Steuerwald / U.S. Forest Service"
+    },
+    {
+      "caption": "An adult bald eagle perched in a tree, the white head showing the bird's mature plumage.",
+      "photo": "/home/user/work/photos/animal-bald-eagle-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_(51557629863).jpg"
+      },
+      "license": "Public domain",
+      "author": "U.S. Fish and Wildlife Service - Midwest Region"
+    },
+    {
+      "caption": "Two young eagles peer over the rim of a large stick nest at the Karl E. Mundt National Wildlife Refuge, South Dakota (2023).",
+      "photo": "/home/user/work/photos/animal-bald-eagle-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bald_Eaglets_Karl_E_Mundt_National_Wildlife_Refuge_South_Dakota_(53043352719).jpg"
+      },
+      "license": "Public domain",
+      "author": "Liz Julian / U.S. Fish and Wildlife Service"
+    },
+    {
+      "caption": "A downy bald eaglet on its nest, May 24, 2013.",
+      "photo": "/home/user/work/photos/animal-bald-eagle-5.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_in_nest,_May_2013_Photo_By_USFWS_Jeremy_N_Moore_(9183152871).jpg"
+      },
+      "license": "Public domain",
+      "author": "Jeremy N. Moore / U.S. Fish and Wildlife Service"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "ocean-titanic-found",
+  "type": "text",
+  "category": "Oceans",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "style": "Real photographs and archival images (credited)",
+  "title": "The Secret Mission That Found the Titanic",
+  "hook": "The 1985 Titanic discovery began as a classified Navy submarine survey.",
+  "year": "1985",
+  "tags": [
+    "titanic",
+    "shipwrecks",
+    "cold-war",
+    "deep-sea",
+    "us-navy"
+  ],
+  "sources": [
+    {
+      "title": "National Geographic: The secret Cold War mission behind the Titanic discovery",
+      "url": "https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard"
+    },
+    {
+      "title": "Woods Hole Oceanographic Institution: Titanic discovery",
+      "url": "https://www.whoi.edu/?p=597657"
+    },
+    {
+      "title": "History.com: Titanic's watery grave located",
+      "url": "https://www.history.com/news/titanics-watery-grave-located"
+    },
+    {
+      "title": "RNZ: How the iconic discovery of the Titanic unfolded",
+      "url": "https://www.rnz.co.nz/news/world/571721/how-the-iconic-discovery-of-the-titanic-unfolded"
+    },
+    {
+      "title": "Wikimedia Commons: Titanic wreck bow (NOAA, 2004)",
+      "url": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg"
+    }
+  ],
+  "lesson": "When the thing you're looking for is hard to spot, search for the evidence it leaves behind. A wider, easier target can lead you to the hard one.",
+  "claims": [
+    "The wreck lay undiscovered for 73 years; the 1912 sinking killed more than 1,500 people; earlier searches failed (https://www.whoi.edu/?p=597657; https://www.history.com/news/titanics-watery-grave-located)",
+    "Ballard met the Navy in 1982 to seek funding; Ronald Thunman required him first to investigate Thresher and Scorpion and the fate of their reactors (https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard)",
+    "The Navy funded Argo mainly for the submarine surveys; the Titanic search served as a cover story (https://www.rnz.co.nz/news/world/571721/how-the-iconic-discovery-of-the-titanic-unfolded; https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard)",
+    "Ballard photographed Thresher in 1984 and found Scorpion in 1985; Scorpion was lost in 1968 (https://www.history.com/news/titanics-watery-grave-located; https://www.whoi.edu/?p=597657)",
+    "The Scorpion's debris trail gave Ballard the idea to search for the Titanic's debris rather than its hull (https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard; https://www.rnz.co.nz/news/world/571721/how-the-iconic-discovery-of-the-titanic-unfolded; https://www.whoi.edu/?p=597657)",
+    "Jean-Louis Michel led the French IFREMER sonar search aboard Le Suroit from July 1985, mowing-the-lawn passes, covering about half the area without success (https://www.history.com/news/titanics-watery-grave-located; https://www.whoi.edu/?p=597657; https://www.rnz.co.nz/news/world/571721/how-the-iconic-discovery-of-the-titanic-unfolded)",
+    "Ballard had about 12 days left when he began searching for the Titanic (https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard)",
+    "Knorr was Navy-owned; Argo was a towed sled with cameras and sonar sending live video; search lines about a mile apart (https://www.whoi.edu/?p=597657; https://www.history.com/news/titanics-watery-grave-located)",
+    "In the early hours of September 1, 1985, the watch team saw wreckage and the cook was sent to wake Ballard; a boiler was recognized by its rivet pattern (https://www.rnz.co.nz/news/world/571721/how-the-iconic-discovery-of-the-titanic-unfolded; https://www.whoi.edu/?p=597657)",
+    "Depth about 12,500 ft (WHOI; 3,800 m) or 3,900 m (RNZ), 13,000 ft per Ballard (History.com) (https://www.whoi.edu/?p=597657; https://www.rnz.co.nz/news/world/571721/how-the-iconic-discovery-of-the-titanic-unfolded; https://www.history.com/news/titanics-watery-grave-located)",
+    "The ship broke in two; bow and stern lie about 400 meters apart per History.com (other accounts give more) (https://www.history.com/news/titanics-watery-grave-located)",
+    "Ballard returned in 1986 with Alvin and Jason Jr. (https://www.whoi.edu/?p=597657; https://www.history.com/news/titanics-watery-grave-located)",
+    "Ballard said the Navy never expected him to find the Titanic (https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard)",
+    "NOAA photographed the wreck in 2003 and June 2004 (ROV Hercules) (https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg; https://commons.wikimedia.org/wiki/File:Detached_rusticles_hires.jpg)"
+  ],
+  "body": [
+    "For 73 years after it sank in 1912, taking more than 1,500 lives, the Titanic lay somewhere in the dark North Atlantic. Several searches came up empty. The team that finally found it in 1985 was, quietly, on a different job.",
+    "In 1982, oceanographer Robert Ballard of the Woods Hole Oceanographic Institution asked the U.S. Navy to pay for a new robotic camera system. The Navy agreed, with a catch. First he had to survey two lost nuclear submarines, the USS Thresher and USS Scorpion, which sank in the 1960s. The Navy wanted to know what had happened to their reactors. The Titanic hunt would be allowed only if time remained, and it doubled as a cover story.",
+    "Ballard photographed the Thresher in 1984 and examined the Scorpion in 1985. At the Scorpion site he noticed something useful: currents had spread light debris into a long trail across the seafloor. A trail is far bigger than a hull, and much easier to find.",
+    "That summer, a French team from the research institute IFREMER, led by engineer Jean-Louis Michel, went first. From the ship Le Suroit, they towed a side-scan sonar back and forth over the search area, like mowing a lawn. They searched a large part of the area without spotting the ship.",
+    "Then Ballard's team took over aboard the Navy-owned research ship Knorr, with about 12 days left for the search. They towed Argo, a sled carrying cameras and sonar that sent live video up to the ship. Instead of hunting for the hull, they ran wide survey lines, looking for debris.",
+    "In the early hours of September 1, 1985, the crew on watch saw wreckage on the screen. Someone sent the cook to wake Ballard. The team soon recognized one of the Titanic's huge boilers, then followed the debris to the ship itself, about 12,500 feet down. The bow and stern lay hundreds of yards apart, showing the ship had broken in two.",
+    "Ballard came back in 1986 in the crewed submersible Alvin, with a small robot named Jason Jr., and filmed the wreck up close. Later expeditions, including NOAA's in 2003 and 2004, have documented the slow decay of its steel.",
+    "Ballard later said the Navy never expected him to actually find the Titanic. The lesson he drew was simple: when the big object is hard to see, look for the trail it left behind."
+  ],
+  "gallery": [
+    {
+      "caption": "The Titanic's bow, photographed by the robot Hercules in June 2004, about 12,500 feet down",
+      "photo": "/home/user/work/photos/ocean-titanic-found-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg"
+      },
+      "license": "Public domain (NOAA)",
+      "author": "NOAA/Institute for Exploration/University of Rhode Island"
+    },
+    {
+      "caption": "The Titanic leaving Southampton, England, on April 10, 1912",
+      "photo": "/home/user/work/photos/ocean-titanic-found-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg"
+      },
+      "license": "Public domain",
+      "author": "Francis Godolphin Osbourne Stuart"
+    },
+    {
+      "caption": "Research ship Knorr at Woods Hole in 2012; Ballard's team found the wreck from its deck in 1985",
+      "photo": "/home/user/work/photos/ocean-titanic-found-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:RV_Knorr-port_side_(2012_Woods_Hole).jpg"
+      },
+      "license": "CC0",
+      "author": "Masur"
+    },
+    {
+      "caption": "Rust formations called rusticles, fallen below the starboard anchor (NOAA, 2003)",
+      "photo": "/home/user/work/photos/ocean-titanic-found-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Detached_rusticles_hires.jpg"
+      },
+      "license": "Public domain (NOAA)",
+      "author": "Lori Johnston, RMS Titanic Expedition 2003, NOAA-OE"
+    }
+  ]
+}

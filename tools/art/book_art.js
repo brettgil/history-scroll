@@ -64,9 +64,16 @@ const M = {
     <circle cx="450" cy="620" r="60" fill="${a}"/>
     <rect x="80" y="760" width="740" height="10" fill="${a}" opacity=".5"/>`,
 };
+// More books live in tools/art/books/<book-id>.js: module.exports = { palette: [bgTop, bgBottom, main, accent, soft], art: { '<slug>': p => '<svg shapes>' } }
+const fs = require('fs'), path = require('path');
+for (const f of fs.existsSync(path.join(__dirname, 'books')) ? fs.readdirSync(path.join(__dirname, 'books')).filter(f => f.endsWith('.js')) : []) {
+  const id = f.slice(0, -3), mod = require(path.join(__dirname, 'books', f)); P[id] = mod.palette;
+  for (const [slug, fn] of Object.entries(mod.art)) M[`${id}/${slug}`] = fn;
+}
+const ONLY = process.argv[3];   // optional: only render keys starting with this (e.g. a book id)
 (async () => {
   const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: W, height: H } });
-  for (const [key, f] of Object.entries(M)) {
+  for (const [key, f] of Object.entries(M)) { if (ONLY && !key.startsWith(ONLY)) continue;
     const [book] = key.split('/'); const p = P[book];
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
       <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p[0]}"/><stop offset="1" stop-color="${p[1]}"/></linearGradient>

@@ -1,0 +1,59 @@
+{
+  "id": "book-how-to-decide-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Put Numbers on Your Guesses",
+  "hook": "Words like \"probably\" mean very different odds to different people.",
+  "year": "2020",
+  "added": "2026-12-13",
+  "tags": [
+    "decision making",
+    "probability",
+    "communication",
+    "history",
+    "Bay of Pigs"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How to Decide book summary (Admired Leadership)",
+      "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+      "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+      "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+      "title": "Bay of Pigs: the perfect failure (HistoryNet)",
+      "url": "https://www.historynet.com/bay-of-pigs-the-perfect-failure.htm"
+    },
+    {
+      "title": "How to Decide (Kauffman Foundation excerpt)",
+      "url": "https://www.kauffman.org/wp-content/uploads/2020/10/howToDecide_excerpt.pdf"
+    }
+  ],
+  "claims": [
+    "Duke's steps: list possible outcomes, rate preferences/payoffs, estimate probabilities for each option, compare; give estimates as ranges (https://admiredleadership.com/book-summaries/how-to-decide)",
+    "Use precise probability terms because 'pretty likely' means very different things to different people (https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/)",
+    "How to Decide describes the Joint Chiefs calling the Bay of Pigs plan a 'fair chance' that meant about 25%, which Kennedy read as much higher, citing Tetlock (https://admiredleadership.com/book-summaries/how-to-decide)",
+    "Joint Chiefs judged the plan had a 'fair chance'; Brig. Gen. David W. Gray put it at 30-70; landing April 17, 1961; by the third day the brigade was nearly out of ammunition (https://www.historynet.com/bay-of-pigs-the-perfect-failure.htm)"
+  ],
+  "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Put Numbers on Your Guesses",
+  "story": "For decisions that matter, Duke suggests sketching a simple decision tree. For each option, list the realistic outcomes, note how much you'd like or dislike each, and estimate how likely each one is. You won't know the true odds, but an educated guess beats pretending there aren't any. She urges using numbers or ranges instead of fuzzy words. Terms like probably or a real possibility mean very different things to different listeners, and that gap can hide a serious disagreement until it's too late to fix.",
+  "lesson": "Vague words hide disagreement. Saying a number, even a rough one, invites useful pushback.",
+  "try": "In your next plan, replace one 'likely' or 'probably' with a percentage, and ask others for theirs.",
+  "art": "how-to-decide/probabilities",
+  "anecdote": {
+    "title": "A \"fair chance\" at the Bay of Pigs",
+    "fromBook": true,
+    "text": "In early 1961, the Joint Chiefs of Staff reviewed a CIA plan for Cuban exiles to invade Cuba and judged it had a fair chance of success. Brigadier General David Gray, who worked on that assessment, later said he had in mind roughly 30 percent odds of success; Duke's account puts it near 25 percent. President Kennedy and his advisers seem to have heard something far more hopeful. The landing at the Bay of Pigs on April 17, 1961, collapsed within about three days."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

@@ -10,13 +10,15 @@ Code + content: GitHub `brettgil/history-scroll` (public; GitHub Pages from `mai
   fact-check agent (cheaper Sonnet model). Spec: `tools/SPEC.md`; fact-check rules: `tools/FACTCHECK.md`;
   per-story notes in `stories/factcheck/`.
 - Topics: Chicago, Space, History, Prehistoric (dinosaurs), Geography (US + world cities), LEGO (company history),
-  Recent (dated), Lessons (micro-learning), Marketing. No pop culture.
+  Recent (dated), Lessons (micro-learning), Marketing, Books, Inventions, Medicine, Oceans, Animals. No pop culture.
 - US date style ("January 12, 1961"). Every story has a "lesson" takeaway.
 - AI images are labeled "AI illustration"; real photos (NASA, Library of Congress, Wikimedia PD/CC BY/CC BY-SA only)
   get a clickable source tag with author + license (`tools/PHOTOS.md`). No photos of identifiable public figures,
   no logos/brand marks in images.
 
 ## Pipeline (in a cloud workspace)
+- NEW STORIES (Brett 2026-12-13): real, freely licensed images only (no paid AI images); batches of ~15 cards, Sonnet agents.
+  Brief: `tools/BATCH_BRIEF.md`, check: `tools/FACTCHECK_PHOTOS.md`, merge: `tools/add_photo_stories.py`; books: `tools/add_books.py`.
 - Images: Gemini API. Use the cheapest current model — **Nano Banana 2.1 via the Batch API** (`tools/gen_batch.py`),
   ~5–7 images per reel. Always check current prices before generating; present the cost plan to Brett first.
 - Narration (DEFAULT for every new story, Brett 2026-12-13; no story without audio) (free): Kokoro-82M (`tools/kok.py`, `vo_kokoro.py`, `narrate.py`), with year/date normalization

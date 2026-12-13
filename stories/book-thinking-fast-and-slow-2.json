@@ -1,0 +1,54 @@
+{
+  "id": "book-thinking-fast-and-slow-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Number That Sticks",
+  "hook": "A random number can quietly drag your next estimate toward it.",
+  "year": "2011",
+  "added": "2026-12-13",
+  "tags": [
+    "anchoring",
+    "negotiation",
+    "decisions",
+    "bias",
+    "Daniel Kahneman"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Tversky & Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases (Science)",
+      "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f25/wrap/readings/Tversky+Kahneman-heuristics-biases-1974.pdf"
+    },
+    {
+      "title": "Thinking, Fast and Slow, Part 2 Chapter 11 summary (LitCharts)",
+      "url": "https://www.litcharts.com/lit/thinking-fast-and-slow/part-2-chapter-11"
+    },
+    {
+      "title": "Thinking, Fast and Slow (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+    }
+  ],
+  "claims": [
+    "Wheel of fortune rigged to stop at 10 or 65; estimates of African nations in the UN about 25% vs 45% (https://www.litcharts.com/lit/thinking-fast-and-slow/part-2-chapter-11)",
+    "Median estimates 25 (anchor 10) and 45 (anchor 65); payoffs for accuracy did not reduce anchoring (https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f25/wrap/readings/Tversky+Kahneman-heuristics-biases-1974.pdf)",
+    "Two mechanisms: insufficient adjustment (System 2) and priming/suggestion (System 1) (https://www.litcharts.com/lit/thinking-fast-and-slow/part-2-chapter-11)"
+  ],
+  "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Anchoring",
+  "story": "Anchoring is what happens when the first number you see pulls your estimate toward it, even when that number is plainly irrelevant. Kahneman offers two explanations. System 2 starts at the anchor and adjusts away from it, but stops too soon. Meanwhile System 1 is nudged by the anchor, so thoughts that fit it come to mind more easily. Anchors hide in asking prices, suggested tips and donations, first salary offers and 'limit 12 per customer' signs. Knowing about the effect won't make you immune, but noticing the first number on the table helps.",
+  "lesson": "The first number you hear shapes your judgment more than it should, so pick your own reference point first.",
+  "try": "Before your next purchase or negotiation, write down what you think it's worth before you see their number.",
+  "art": "thinking-fast-and-slow/anchoring",
+  "anecdote": {
+    "title": "The rigged wheel",
+    "fromBook": true,
+    "text": "Kahneman and Amos Tversky had people watch a wheel of fortune, marked 0 to 100, that looked random but was rigged to stop only at 10 or 65. Then they asked what percentage of United Nations members were African nations. People who saw 10 gave a typical guess of about 25%; those who saw 65 said about 45%. A number everyone knew was meaningless moved answers by 20 points. In their 1974 paper, paying people for accuracy didn't shrink the effect."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

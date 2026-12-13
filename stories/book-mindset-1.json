@@ -1,0 +1,55 @@
+{
+  "id": "book-mindset-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Fixed or Growth?",
+  "hook": "Think talent is set at birth? That belief shapes how you learn.",
+  "year": "2006",
+  "added": "2026-12-13",
+  "tags": [
+    "mindset",
+    "learning",
+    "motivation",
+    "psychology",
+    "Carol Dweck"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Mindset by Carol S. Dweck (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/"
+    },
+    {
+      "title": "Mindset extract, chapter 1 (Hachette NZ)",
+      "url": "https://www.hachette.co.nz/downloads/Extract_Mindset.pdf"
+    },
+    {
+      "title": "Opportunity or obstacle? Dweck examines children's responses to challenge (Stanford Bing Nursery School)",
+      "url": "https://bingschool.stanford.edu/news/opportunity-or-obstacle-professor-dweck-examines-childrens-responses-challenge"
+    }
+  ],
+  "claims": [
+    "Fixed mindset: abilities are set; growth mindset: abilities can be developed; applies to school, work, sports, arts (https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/)",
+    "Hardcover first published February 28, 2006; Dweck is a Stanford psychologist (https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/)",
+    "Puzzle anecdote: easy then hard puzzles; a ten-year-old boy excited by challenge; Dweck had assumed intelligence was fixed (https://www.hachette.co.nz/downloads/Extract_Mindset.pdf)",
+    "Dweck's puzzle research with children: mastery-oriented children chose harder puzzles, helpless children saw intelligence as fixed (https://bingschool.stanford.edu/news/opportunity-or-obstacle-professor-dweck-examines-childrens-responses-challenge)"
+  ],
+  "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Fixed vs. Growth Mindset",
+  "story": "Dweck describes two beliefs about ability. With a fixed mindset, you see intelligence and talent as set amounts. Every test becomes a verdict on how much you have, so you steer away from challenges that might expose you. With a growth mindset, you believe abilities can be developed through work, good strategies and help from others, so challenges become chances to get better. Most people hold a mix, depending on the subject. Dweck's claim is that the belief itself shapes behavior: what you attempt, how hard you push and how you handle setbacks.",
+  "lesson": "How you think about ability can decide whether you take on hard things at all.",
+  "try": "Pick one thing you avoid because you're 'not a ___ person.' Practice it for 15 minutes this week.",
+  "art": "mindset/fixed-growth",
+  "anecdote": {
+    "title": "The boy who loved hard puzzles",
+    "fromBook": true,
+    "text": "Early in her career, Dweck studied how children cope with failure. In a school room, she gave kids puzzles that started easy and then turned hard, expecting frustration. Instead, one ten-year-old boy grew excited as the puzzles got tougher, and another seemed pleased that the struggle would teach him something. Dweck, who had assumed ability was fixed, was puzzled. These children didn't treat difficulty as failure at all. They saw it as learning, and that observation launched her research."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

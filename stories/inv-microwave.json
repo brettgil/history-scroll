@@ -1,0 +1,121 @@
+{
+  "id": "inv-microwave",
+  "type": "video",
+  "category": "Inventions",
+  "title": "The Radar Tube That Cooked",
+  "hook": "A wartime radar engineer helped turn a radar part into the microwave oven.",
+  "year": "1945–1947",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "microwave",
+    "radar",
+    "raytheon",
+    "magnetron",
+    "percy-spencer",
+    "kitchen"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Library of Congress blog: Microwaves",
+      "url": "https://blogs.loc.gov/inside_adams/2021/01/microwaves/"
+    },
+    {
+      "title": "Lemelson-MIT: Percy Spencer",
+      "url": "https://lemelson.mit.edu/resources/percy-spencer"
+    },
+    {
+      "title": "IEEE Spectrum: A history of the microwave oven",
+      "url": "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+    },
+    {
+      "title": "APS News: First patent for microwave",
+      "url": "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
+    },
+    {
+      "title": "Wikipedia: Percy Spencer",
+      "url": "https://en.wikipedia.org/wiki/Percy_Spencer"
+    }
+  ],
+  "lesson": "Curiosity turns a lucky observation into an invention only when someone investigates it, and famous origin stories deserve a second look.",
+  "claims": [
+    "Patent US2495429 'Method of Treating Foodstuffs' was submitted October 8, 1945 and granted January 24, 1950; it describes hard-boiling an egg with far less energy than conventional heating (https://blogs.loc.gov/inside_adams/2021/01/microwaves/; https://lemelson.mit.edu/resources/percy-spencer)",
+    "Spencer was a self-taught engineer who learned radar in the Navy and worked at Raytheon, a major magnetron producer (https://blogs.loc.gov/inside_adams/2021/01/microwaves/; https://en.wikipedia.org/wiki/Percy_Spencer)",
+    "The melted candy bar origin is lore: the LOC author found no source naming the candy bar, and Wikipedia notes no credible primary sources verify it (https://blogs.loc.gov/inside_adams/2021/01/microwaves/; https://en.wikipedia.org/wiki/Percy_Spencer)",
+    "The popcorn and exploding-egg-in-a-kettle tests are retold anecdotes without documentation (https://www.aps.org/apsnews/2015/10/first-patent-for-microwave; https://en.wikipedia.org/wiki/Percy_Spencer)",
+    "The Radarange was marketed from 1947 (some sources say 1946), about 6 feet tall and about 750 pounds, mainly for restaurants; price is reported as $3,000 or $5,000 so it is omitted (https://lemelson.mit.edu/resources/percy-spencer; https://blogs.loc.gov/inside_adams/2021/01/microwaves/; https://spectrum.ieee.org/a-history-of-the-microwave-oven)",
+    "Raytheon's Amana unit launched a $495 countertop Radarange in 1967 (https://spectrum.ieee.org/a-history-of-the-microwave-oven; https://en.wikipedia.org/wiki/Percy_Spencer)"
+  ],
+  "scenes": [
+    {
+      "narration": "A candy bar melting in a man's pocket is said to have started the microwave oven. The tale is famous, but no reliable original record of it is known.",
+      "photo": "/home/user/work/photos/inv-microwave-1.jpg",
+      "caption": "SCR-584, a World War II U.S. Army radar set of the microwave-radar era",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_SCR-584.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    },
+    {
+      "narration": "The real setting is solid. Percy Spencer, a self-taught engineer, worked at Raytheon, a major maker of magnetrons, the tubes that generate radar microwaves.",
+      "photo": "/home/user/work/photos/inv-microwave-2.jpg",
+      "caption": "Cutaway drawing of a cavity magnetron",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Magnetron_cutaway_drawing.png"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    },
+    {
+      "narration": "What is documented is paperwork. Raytheon filed a patent on October 8, 1945, for cooking food with microwaves. It claimed an egg could be hard-boiled with far less energy.",
+      "photo": "/home/user/work/photos/inv-microwave-3.jpg",
+      "caption": "An early water-cooled Raytheon RadaRange oven in the galley of the nuclear ship NS Savannah",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Microwave_oven_NS_Savannah_Baltimore_MD1.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Acroterion"
+    },
+    {
+      "narration": "Stories of popping popcorn and an egg exploding in a kettle are told often, but they come from retellings, not records.",
+      "photo": "/home/user/work/photos/inv-microwave-4.jpg",
+      "caption": "A RadaRange oven preserved aboard NS Savannah",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Raytheon_RadaRange_NS_Savannah_MD1.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Acroterion"
+    },
+    {
+      "narration": "By 1947, the first Radarange was on the market, aimed at restaurants and ships. It stood nearly six feet tall and weighed roughly 750 pounds.",
+      "photo": "/home/user/work/photos/inv-microwave-5.jpg",
+      "caption": "Another Radarange unit in the NS Savannah galley",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:NS_Savannah_microwave_oven_MD8.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Acroterion"
+    },
+    {
+      "narration": "Homes had to wait. In 1967, Raytheon's Amana division sold a countertop Radarange for $495, and a wartime radar part finally reached the family kitchen.",
+      "photo": "/home/user/work/photos/inv-microwave-6.jpg",
+      "caption": "A later Amana Radarange countertop microwave",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Amana_Radarange_Microwave_Oven.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "TaurusEmerald"
+    }
+  ],
+  "_media": {
+    "narration": "Kokoro-82M (free), voice bf_emma"
+  }
+}

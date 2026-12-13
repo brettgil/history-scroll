@@ -1,0 +1,133 @@
+{
+  "id": "animal-yellowstone-wolves",
+  "type": "video",
+  "category": "Animals",
+  "title": "Wolves Return to Yellowstone",
+  "hook": "In 1995, 31 wolves came back. Did they really change the rivers? Scientists argue.",
+  "year": "1995–1996",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "tags": [
+    "wolves",
+    "yellowstone",
+    "reintroduction",
+    "trophic-cascade",
+    "ecology"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NPS: Wolf Restoration",
+      "url": "https://www.nps.gov/yell/learn/nature/wolf-restoration.htm"
+    },
+    {
+      "title": "NPS: History of Wolf Management",
+      "url": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm"
+    },
+    {
+      "title": "NPS: The Big Scientific Debate: Trophic Cascades",
+      "url": "https://www.nps.gov/articles/the-big-scientific-debate-trophic-cascades.htm"
+    },
+    {
+      "title": "NPS Yellowstone Science: Understanding northern elk dynamics after wolf reintroduction",
+      "url": "https://www.nps.gov/yell/learn/ys-24-1-the-challenge-of-understanding-northern-yellowstone-elk-dynamics-after-wolf-reintroduction.htm"
+    },
+    {
+      "title": "Live Science: Did reintroducing wolves to Yellowstone really cause an ecological cascade?",
+      "url": "https://www.livescience.com/animals/land-mammals/did-reintroducing-wolves-to-yellowstone-really-cause-an-ecological-cascade"
+    }
+  ],
+  "lesson": "A great conservation story can still be messier than the retelling: when many things change at once, be wary of any tale that credits a single cause.",
+  "claims": [
+    "Wolf packs were eliminated from Yellowstone; the last pack was killed in 1926 (https://www.nps.gov/yell/learn/historyculture/wolf-management.htm)",
+    "31 wolves from western Canada were released in two groups: 14 in January 1995 and 17 in January 1996, held first in pens (https://www.nps.gov/yell/learn/historyculture/wolf-management.htm; https://www.nps.gov/yell/learn/nature/wolf-restoration.htm)",
+    "The northern Yellowstone elk herd peaked at a record 19,045 in January 1994 and was counted at 3,915 in 2013 (https://www.nps.gov/yell/learn/ys-24-1-the-challenge-of-understanding-northern-yellowstone-elk-dynamics-after-wolf-reintroduction.htm)",
+    "Elk decline had several causes: wolves, grizzlies, cougars, human hunting and severe winters; wolves' share is unresolved (https://www.nps.gov/yell/learn/ys-24-1-the-challenge-of-understanding-northern-yellowstone-elk-dynamics-after-wolf-reintroduction.htm)",
+    "Scientists disagree on whether wolves drove willow and aspen recovery, versus beavers, water availability, climate and other predators; NPS says the question is unresolved (https://www.nps.gov/articles/the-big-scientific-debate-trophic-cascades.htm)",
+    "Willow and aspen area has not increased; existing stands have grown taller, possibly because of beavers (https://www.nps.gov/articles/the-big-scientific-debate-trophic-cascades.htm)",
+    "A 2001-2020 study reported a large willow increase credited to wolves, while other scientists criticized its methods; the author rejects the criticism (https://www.livescience.com/animals/land-mammals/did-reintroducing-wolves-to-yellowstone-really-cause-an-ecological-cascade)",
+    "Willows along Blacktail Deer Creek became more abundant and taller between 2002 and 2015 (photo caption on Wikimedia Commons, credited to Robert Beschta: https://commons.wikimedia.org/wiki/File:Fig._1_-Riparian_willow_recovery_(26485120926).jpg)"
+  ],
+  "scenes": [
+    {
+      "narration": "For almost seventy years, Yellowstone had no wolf pack. The last one was killed in 1926, and the park's ecosystem changed without its top predator.",
+      "photo": "/home/user/work/photos/animal-yellowstone-wolves-1.jpg",
+      "caption": "A black-coat gray wolf in Yellowstone, 2009",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Wolf_in_Lamar_Valley_(7437502698).jpg"
+      },
+      "license": "Public domain",
+      "author": "Yellowstone National Park / NPS (Jim Peaco)"
+    },
+    {
+      "narration": "In January 1995, fourteen wolves from western Canada arrived. They spent weeks in acclimation pens, and seventeen more followed in January 1996.",
+      "photo": "/home/user/work/photos/animal-yellowstone-wolves-2.jpg",
+      "caption": "Wolves in the Crystal Bench acclimation pen, January 1995",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Wolves_in_Crystal_Bench_pen_(16054471439).jpg"
+      },
+      "license": "Public domain",
+      "author": "Yellowstone National Park / NPS (Jim Peaco)"
+    },
+    {
+      "narration": "By May 1995, released wolves were roaming Lamar Valley. They were the first wild wolf pack in the park in generations.",
+      "photo": "/home/user/work/photos/animal-yellowstone-wolves-3.jpg",
+      "caption": "Crystal Bench pack wolves in Lamar Valley, May 1995",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Crystal_Bench_pack_wolf_in_Lamar_Valley_(May_1995)_(49395576642).jpg"
+      },
+      "license": "Public domain",
+      "author": "Yellowstone National Park / NPS"
+    },
+    {
+      "narration": "The northern elk herd had peaked at 19,045 in January 1994. By 2013, it counted 3,915. Wolves helped, but so did hunters, bears, cougars and hard winters.",
+      "photo": "/home/user/work/photos/animal-yellowstone-wolves-4.jpg",
+      "caption": "Four members of the Crystal Bench pack in Lamar Valley, May 1995",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Four_members_of_the_Crystal_Bench_wolf_pack_in_Lamar_Valley_(May_1995)_(49395576722).jpg"
+      },
+      "license": "Public domain",
+      "author": "Yellowstone National Park / NPS (Jim Peaco)"
+    },
+    {
+      "narration": "Willows along Blacktail Deer Creek grew taller between 2002 and 2015. Some scientists say wolves did it, by thinning elk and keeping them wary.",
+      "photo": "/home/user/work/photos/animal-yellowstone-wolves-5.jpg",
+      "caption": "Willows at Blacktail Deer Creek, 2002 (top) and 2015 (bottom)",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Fig._1_-Riparian_willow_recovery_(26485120926).jpg"
+      },
+      "license": "CC BY-SA 2.0",
+      "author": "Oregon State University (photo courtesy of Robert Beschta)"
+    },
+    {
+      "narration": "Others point to beavers, water supply and weather. Willow stands seem to have grown taller rather than wider, and the cause is still argued.",
+      "photo": "/home/user/work/photos/animal-yellowstone-wolves-6.jpg",
+      "caption": "A beaver swimming in Soda Butte Creek, 2018",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Beaver_in_Soda_Butte_Creek_(27412281677).jpg"
+      },
+      "license": "Public domain",
+      "author": "Yellowstone National Park / NPS (Jacob W. Frank)"
+    },
+    {
+      "narration": "The tale that wolves reshaped whole rivers is far shakier. The honest answer: wolves mattered, but exactly how much is still unsettled.",
+      "photo": "/home/user/work/photos/animal-yellowstone-wolves-7.jpg",
+      "caption": "Soda Butte Creek in winter",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Soda_Butte_Creek_(28326321479).jpg"
+      },
+      "license": "Public domain",
+      "author": "Yellowstone National Park / NPS (Diane Renkin)"
+    }
+  ],
+  "_media": {
+    "narration": "Kokoro-82M (free), voice bm_lewis"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "book-how-to-decide-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Happiness Test",
+  "hook": "Most choices won't matter in a year. Make those fast.",
+  "year": "2020",
+  "added": "2026-12-13",
+  "tags": [
+    "decision making",
+    "time management",
+    "productivity",
+    "business",
+    "Amazon"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How to Decide book summary (Admired Leadership)",
+      "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+      "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+      "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+      "title": "How to Decide (Kauffman Foundation excerpt)",
+      "url": "https://www.kauffman.org/wp-content/uploads/2020/10/howToDecide_excerpt.pdf"
+    },
+    {
+      "title": "Jeff Bezos: there are two types of decisions (Business Insider)",
+      "url": "https://www.businessinsider.in/jeff-bezos-there-are-two-types-of-decisions-to-make-and-dont-confuse-them/articleshow/51706758.cms"
+    },
+    {
+      "title": "Amazon's Bezos shareholder letter (Fortune, April 5, 2016)",
+      "url": "https://fortune.com/2016/04/05/amazons-bezos-shareholder-letter/"
+    }
+  ],
+  "claims": [
+    "Happiness test: ask whether the outcome will meaningfully affect your happiness in a year, then a month, then a week; the less it matters, the more you can favor speed (https://admiredleadership.com/book-summaries/how-to-decide)",
+    "Freeroll: a decision with very limited downside; when quitting is cheap, decide faster (https://admiredleadership.com/book-summaries/how-to-decide)",
+    "When the remaining options are close it barely matters which you pick; Duke suggests flipping a coin (https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/)",
+    "Bezos: Type 1 decisions are irreversible; Type 2 are like a door you can walk back through; large companies apply heavyweight Type 1 process to Type 2 decisions, causing slowness (https://www.businessinsider.in/jeff-bezos-there-are-two-types-of-decisions-to-make-and-dont-confuse-them/articleshow/51706758.cms)",
+    "Bezos's shareholder letter was released in April 2016 (https://fortune.com/2016/04/05/amazons-bezos-shareholder-letter/)"
+  ],
+  "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "The Happiness Test",
+  "story": "Most decisions don't deserve much time. Duke's quick check: will the outcome noticeably affect your happiness a year from now? If not, ask about a month, then a week. The less it matters, the faster you should go, because time spent agonizing often costs more than a slightly worse pick. The same goes for freerolls, choices with little downside, and for decisions that are cheap to undo. And when two options are about equally good, picking between them barely matters, so choose one, even with a coin flip.",
+  "lesson": "Save your careful thinking for choices that are big and hard to reverse; move quickly on the rest.",
+  "try": "Before your next small decision, ask: will this matter in a year? If not, decide within one minute.",
+  "art": "how-to-decide/happiness-test",
+  "anecdote": {
+    "title": "Amazon's two kinds of doors",
+    "fromBook": false,
+    "text": "In his letter to shareholders released in April 2016, Amazon founder Jeff Bezos split decisions into two types. Type 1 decisions are like one-way doors: hard or impossible to reverse, and worth slow, careful thought. Type 2 decisions are doors you can walk back through if you don't like what's on the other side. Bezos warned that as companies grow, they tend to treat even Type 2 choices like Type 1, which makes them slow and timid. Duke makes a similar case for deciding fast when undoing is cheap."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

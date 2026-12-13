@@ -1,0 +1,129 @@
+{
+  "id": "ocean-challenger-deep",
+  "type": "video",
+  "category": "Oceans",
+  "added": "2026-12-13",
+  "_version": "v1 · Dec 13, 2026",
+  "style": "Real photographs and archival images (credited)",
+  "title": "Seven Miles Down in a Steel Ball",
+  "hook": "In 1960, two men rode a gasoline-filled float to the deepest place on Earth.",
+  "year": "1960",
+  "tags": [
+    "deep-sea",
+    "mariana-trench",
+    "us-navy",
+    "exploration",
+    "submersibles"
+  ],
+  "sources": [
+    {
+      "title": "Naval History and Heritage Command H-Gram 041-6: Trieste and the First Dive to Deepest Part of the Oceans",
+      "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html"
+    },
+    {
+      "title": "Office of Naval Research: Navy celebrates 60th anniversary of deepest ocean dive",
+      "url": "https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive"
+    },
+    {
+      "title": "Wikipedia: Trieste (bathyscaphe)",
+      "url": "https://en.wikipedia.org/wiki/Bathyscaphe_Trieste"
+    }
+  ],
+  "lesson": "Big firsts often rest on unglamorous engineering: a float, some iron pellets and a fail-safe that drops ballast if power fails. Plan your way home before you set out.",
+  "claims": [
+    "Don Walsh and Jacques Piccard dove Trieste to the Challenger Deep on January 23, 1960 (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive)",
+    "Trieste's hull held aviation gasoline for buoyancy; the crew sat in a sphere below the float (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive)",
+    "Designed by Auguste Piccard, built in Italy, launched 1953; the U.S. Navy (ONR) bought it in 1958 and it went to Guam for Project Nekton (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://en.wikipedia.org/wiki/Bathyscaphe_Trieste)",
+    "Iron ballast was held by electromagnets and released to ascend (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://en.wikipedia.org/wiki/Bathyscaphe_Trieste)",
+    "USS Wandank towed Trieste; seas were rough on dive day (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html)",
+    "Descent took 4 hours 47 minutes; ascent 3 hours 15 minutes (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://en.wikipedia.org/wiki/Bathyscaphe_Trieste)",
+    "A loud crack around 30,000-32,400 feet was a cracked outer window pane; they continued (https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive; https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html)",
+    "Bottom depth about 35,797 ft (Navy) or 35,814 ft (revised figure on Wikipedia); the onboard gauge first read about 37,800 ft (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://en.wikipedia.org/wiki/Bathyscaphe_Trieste)",
+    "About 20 minutes on the bottom; sediment clouded the view (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive)",
+    "The reported flatfish sighting is considered erroneous by scientists (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html; https://en.wikipedia.org/wiki/Bathyscaphe_Trieste)",
+    "No crewed dive to the Challenger Deep followed until James Cameron's in 2012 (https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html)",
+    "Trieste is on exhibit at the National Museum of the U.S. Navy in Washington, D.C. (https://en.wikipedia.org/wiki/Bathyscaphe_Trieste)"
+  ],
+  "scenes": [
+    {
+      "narration": "On January 23, 1960, two men squeezed into a steel ball and sank toward the deepest spot in the ocean.",
+      "caption": "Trieste just before its record dive, January 23, 1960, with USS Lewis behind",
+      "photo": "/home/user/work/photos/ocean-challenger-deep-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg"
+      },
+      "license": "Public domain (U.S. Navy photo NH 96797)",
+      "author": "U.S. Navy"
+    },
+    {
+      "narration": "Their craft, the bathyscaphe Trieste, was mostly a huge float full of gasoline, which is lighter than water and barely compresses. The crew rode in a small sphere underneath.",
+      "caption": "Trieste lifted from the water, about 1958–59: a long float above the crew sphere",
+      "photo": "/home/user/work/photos/ocean-challenger-deep-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg"
+      },
+      "license": "Public domain (U.S. Navy photo NH 96801)",
+      "author": "U.S. Navy Electronics Laboratory"
+    },
+    {
+      "narration": "Swiss scientist Auguste Piccard designed it, and it was built in Italy. The U.S. Navy bought it in 1958 and shipped it to Guam the next year.",
+      "caption": "October 5, 1959: a floating crane swings Trieste onto a ship bound for Guam",
+      "photo": "/home/user/work/photos/ocean-challenger-deep-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:428-GX-KN-679_(24469478793).jpg"
+      },
+      "license": "Public domain (U.S. Navy photo 428-GX-KN-679)",
+      "author": "U.S. Navy (National Museum of the U.S. Navy collection)"
+    },
+    {
+      "narration": "To sink, it carried tons of iron pellets held in place by electromagnets. To come home, the crew simply let them go.",
+      "caption": "Guam, November 1959: iron shot is loaded aboard as Trieste's droppable ballast",
+      "photo": "/home/user/work/photos/ocean-challenger-deep-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:428-GX-KN-690_(24465648404).jpg"
+      },
+      "license": "Public domain (U.S. Navy photo 428-GX-KN-690)",
+      "author": "U.S. Navy (National Museum of the U.S. Navy collection)"
+    },
+    {
+      "narration": "The tug USS Wandank towed Trieste out to sea. Despite rough waves, Navy Lieutenant Don Walsh and Jacques Piccard, the designer's son, climbed in.",
+      "caption": "November 1959: USS Wandank tows Trieste to sea for a test dive off Guam",
+      "photo": "/home/user/work/photos/ocean-challenger-deep-5.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:80-G-KN_691_(24469519783).jpg"
+      },
+      "license": "Public domain (U.S. Navy photo 80-G-KN 691)",
+      "author": "U.S. Navy (National Museum of the U.S. Navy collection)"
+    },
+    {
+      "narration": "The fall took 4 hours and 47 minutes. Past 30,000 feet, a sharp crack shook the cabin: an outer window had split. They kept going and touched bottom near 35,800 feet, almost seven miles down.",
+      "caption": "Modern sonar map of the Mariana Trench around the Challenger Deep",
+      "photo": "/home/user/work/photos/ocean-challenger-deep-6.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson"
+    },
+    {
+      "narration": "They stayed about 20 minutes before stirred-up silt clouded the view. Their report of a flatfish is now doubted. No one went back for 52 years. Trieste now rests in the Navy's museum in Washington.",
+      "caption": "Trieste on display at the National Museum of the U.S. Navy in Washington, D.C.",
+      "photo": "/home/user/work/photos/ocean-challenger-deep-7.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Trieste_Museum1.JPG"
+      },
+      "license": "Public domain",
+      "author": "Wahrig2003"
+    }
+  ],
+  "_media": {
+    "narration": "Kokoro-82M (free), voice bm_daniel"
+  }
+}

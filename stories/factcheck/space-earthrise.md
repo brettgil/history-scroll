@@ -1,0 +1,2 @@
+# space-earthrise
+Verified vs NASA Apollo 8 page, NASA image records (AS08-14-2383: 5 degrees, 240,000 mi, 10:40 a.m. Houston), National Geographic (4th orbit, 90 s, Anders quote, 10 orbits, rotation), Rowell quote (widely cited, Wikipedia/others). Tsiolkovsky 150 km = ~93 mi OK. No text changes needed. All NASA PD; images viewed, captions match (AS08-13-2329 is the B&W frame; S68-56310 Yorktown recovery).

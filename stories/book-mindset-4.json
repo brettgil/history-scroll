@@ -1,0 +1,58 @@
+{
+  "id": "book-mindset-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Failure Is Information",
+  "hook": "Losing doesn't tell you who you are. It tells you what to work on.",
+  "year": "2006",
+  "added": "2026-12-13",
+  "tags": [
+    "failure",
+    "resilience",
+    "sports",
+    "practice",
+    "Carol Dweck"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Mindset excerpt (sports chapter)",
+      "url": "https://learning.nzsia.org/wp-content/uploads/sites/3/2021/08/Mindset-excerpt.pdf"
+    },
+    {
+      "title": "Did this man really cut Michael Jordan? (Sports Illustrated, 2012)",
+      "url": "https://vault.si.com/vault/2012/01/16/did-this-man-really-cut-michael-jordan"
+    },
+    {
+      "title": "The man who cut Michael Jordan (ESPN TrueHoop)",
+      "url": "https://www.espn.com/blog/truehoop/post/_/id/35291/the-man-who-cut-michael-jordan"
+    },
+    {
+      "title": "Mindset by Carol S. Dweck (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/"
+    }
+  ],
+  "claims": [
+    "Book says Jordan was cut from his high school team and practiced early before school (https://learning.nzsia.org/wp-content/uploads/sites/3/2021/08/Mindset-excerpt.pdf)",
+    "November 1978 tryout at Laney High, Wilmington NC; Jordan 5'10\" at 15, placed on JV; 6'7\" sophomore Leroy Smith made varsity; Jordan made varsity as a junior; called Herring the first guy to ever cut him (https://vault.si.com/vault/2012/01/16/did-this-man-really-cut-michael-jordan)",
+    "Jordan was not cut but deliberately kept on JV (https://www.espn.com/blog/truehoop/post/_/id/35291/the-man-who-cut-michael-jordan)"
+  ],
+  "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Failure as Feedback",
+  "story": "In a fixed mindset, a setback is a verdict: you failed, so you are a failure. People in that frame tend to hide mistakes, blame others or quit. In a growth mindset, a setback is feedback. It shows where the gaps are and what to try next. Dweck points to athletes, students and business leaders who treated losses as data, asked what went wrong, and practiced exactly that. The failure still stings. The difference is what you decide it means, and what you do the next morning.",
+  "lesson": "A setback is a report on your current skills, not a ruling on your worth.",
+  "try": "After your next mistake, write one line: what happened, and one thing you'll do differently next time.",
+  "art": "mindset/failure-feedback",
+  "anecdote": {
+    "title": "Michael Jordan's 'cut'",
+    "fromBook": true,
+    "text": "Dweck tells how Michael Jordan, after being cut from his high school team, started practicing early before school. The real story is a bit softer. In November 1978, 15-year-old Jordan, about 5 foot 10, was put on the junior varsity at Laney High in Wilmington, North Carolina, while a 6-foot-7 classmate made varsity. Jordan still took it as a rejection. He became a JV standout, made varsity the next year and later called his coach the first person to ever cut him."
+  },
+  "_version": "v1 · Dec 13, 2026"
+}

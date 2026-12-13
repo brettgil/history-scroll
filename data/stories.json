@@ -4518,6 +4518,1054 @@
    "audio": "media/book-deep-work-4.m4a"
   },
   {
+   "id": "book-getting-things-done-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Get It All Out of Your Head",
+   "hook": "Your memory is a terrible to-do list, and it never stops nagging.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "productivity",
+    "organization",
+    "to-do lists",
+    "stress",
+    "GTD"
+   ],
+   "sources": [
+    {
+     "title": "Getting Things Done book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+     "title": "10 big ideas from GTD (GTD Times)",
+     "url": "https://gettingthingsdone.com/2010/07/10-big-ideas-from-gtd/"
+    },
+    {
+     "title": "Hipster PDA (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Hipster_PDA"
+    },
+    {
+     "title": "Low-tech Hipster PDA (Boing Boing, 2005)",
+     "url": "https://boingboing.net/2005/01/08/lowtech-hipster-pda.html"
+    },
+    {
+     "title": "Merlin Mann (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Merlin_Mann"
+    }
+   ],
+   "lesson": "Your head is better at thinking than at remembering; a list you trust lets it do the thinking.",
+   "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Get It All Out of Your Head",
+   "story": "Allen's starting point is that your mind makes a poor filing cabinet. Every unfinished commitment, from calling the dentist to a report due Friday, is an open loop that keeps tugging at your attention, often at the worst moment. His fix is to capture all of it in a few trusted places outside your head: a paper tray, a notebook, an app. The key word is all. As long as some commitments live only in memory, your brain keeps rehearsing them, and it never fully relaxes.",
+   "try": "Spend 15 minutes writing down every unfinished thing on your mind, big or small, on one page.",
+   "anecdote": {
+    "title": "The index-card organizer",
+    "fromBook": false,
+    "text": "In September 2004, writer Merlin Mann, who had just started a blog called 43 Folders that leaned heavily on GTD, posted a tongue-in-cheek alternative to pricey electronic organizers: a stack of plain index cards held together by a binder clip. He called it the Hipster PDA. It cost almost nothing, needed no batteries and fit in a pocket, so jotting down a thought took seconds. It spread quickly among GTD fans, and it made Allen's point well: the capture tool matters less than the habit."
+   },
+   "image": "media/book-getting-things-done-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Get It All Out of Your Head",
+    "ID": "book-getting-things-done-1",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Getting Things Done by David Allen (2001), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-getting-things-done-1.m4a"
+  },
+  {
+   "id": "book-getting-things-done-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Two-Minute Rule",
+   "hook": "If it takes less time to do than to write down, just do it.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "productivity",
+    "procrastination",
+    "email",
+    "time management",
+    "GTD"
+   ],
+   "sources": [
+    {
+     "title": "Getting Things Done book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+     "title": "The Two-Minute Rule, David Allen podcast episode (GTD)",
+     "url": "https://gettingthingsdone.com/2020/05/the-two-minute-rule-2/"
+    },
+    {
+     "title": "The Two-Minute Rule (Todoist)",
+     "url": "https://www.todoist.com/inspiration/two-minute-rule"
+    },
+    {
+     "title": "How to Stop Procrastinating by Using the 2-Minute Rule (James Clear)",
+     "url": "https://jamesclear.com/how-to-stop-procrastinating"
+    }
+   ],
+   "lesson": "Tiny tasks cost more to track than to do, as long as they don't swallow time meant for deep work.",
+   "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "The Two-Minute Rule",
+   "story": "As you work through your inbox, Allen says, decide what the very next step is for each item. If that step takes less than about two minutes, do it right then. His logic is simple bookkeeping: writing a tiny task down, tracking it and rereading it later costs more than just finishing it. He calls two minutes a guideline, not a law. Stretch it when you have spare time, shrink it when you're swamped. And it's meant for sorting new input, not for chasing every small task during focused work.",
+   "try": "Next time you sort your inbox, finish every reply that takes under two minutes before moving on.",
+   "anecdote": {
+    "title": "Same name, different rule",
+    "fromBook": false,
+    "text": "James Clear, author of Atomic Habits, popularized a different two-minute rule: when you start a new habit, shrink it to a version that takes under two minutes, like lacing up your running shoes instead of running three miles. In a footnote, Clear tips his hat to Allen and points out the difference. Allen's rule is about finishing tiny tasks immediately. Clear's is about making big habits easy to begin. Both go after the same enemy: the friction that turns small things into postponed things."
+   },
+   "image": "media/book-getting-things-done-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Two-Minute Rule",
+    "ID": "book-getting-things-done-2",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Getting Things Done by David Allen (2001), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-getting-things-done-2.m4a"
+  },
+  {
+   "id": "book-getting-things-done-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "What's the Next Action?",
+   "hook": "You can't do a project. You can only do the next step.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "productivity",
+    "planning",
+    "procrastination",
+    "psychology",
+    "GTD"
+   ],
+   "sources": [
+    {
+     "title": "Getting Things Done book notes (Derek Sivers)",
+     "url": "https://sive.rs/book/GettingThingsDone"
+    },
+    {
+     "title": "Getting Things Done book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+     "title": "Masicampo & Baumeister (2011), Consider It Done! (catalog record with abstract)",
+     "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_918752704"
+    },
+    {
+     "title": "Consider It Done! supplemental materials (APA)",
+     "url": "https://supp.apa.org/psycarticles/supplemental/a0024192/a0024192_supp.html"
+    },
+    {
+     "title": "Why your to-do list drives you crazy (Psychology Today)",
+     "url": "https://www.psychologytoday.com/us/blog/tech-support/201310/why-your-to-do-list-drives-you-crazy"
+    }
+   ],
+   "lesson": "Turning a vague worry into one concrete step makes it easier to start and easier to stop thinking about.",
+   "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "What's the Next Action?",
+   "story": "Many to-do lists stall because they're full of projects disguised as tasks: taxes, Mom's birthday, new job. You can't actually do a project, only a step. Allen's question for every item is: what's the very next physical, visible action? Not plan the party, but text Sam to ask which dates work. Once the step is concrete, resistance tends to fade, because your brain no longer has to rethink the whole thing each time it sees it. He then sorts these steps by context, like calls or errands, so you see what's doable where you are.",
+   "try": "Pick one stuck item on your list and rewrite it as a single physical action you could do today.",
+   "anecdote": {
+    "title": "A plan quiets the mind",
+    "fromBook": false,
+    "text": "In 2011, psychologists E. J. Masicampo and Roy Baumeister published a set of experiments in the Journal of Personality and Social Psychology. People with an unfinished goal on their mind had more stray thoughts about it during an unrelated reading task and did worse on word puzzles. But when they were allowed to make a specific plan for that goal, those effects largely disappeared, even though the goal itself was still undone. A concrete next step, not completion, seemed to be what let the mind let go."
+   },
+   "image": "media/book-getting-things-done-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "What's the Next Action?",
+    "ID": "book-getting-things-done-3",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Getting Things Done by David Allen (2001), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-getting-things-done-3.m4a"
+  },
+  {
+   "id": "book-getting-things-done-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Weekly Review",
+   "hook": "One unglamorous appointment a week keeps the whole system honest.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "productivity",
+    "habits",
+    "calm",
+    "planning",
+    "GTD"
+   ],
+   "sources": [
+    {
+     "title": "Getting Things Done book notes (Graham Mann)",
+     "url": "https://grahammann.net/book-notes/getting-things-done-david-allen"
+    },
+    {
+     "title": "Getting Things Done book notes (Derek Sivers)",
+     "url": "https://sive.rs/book/GettingThingsDone"
+    },
+    {
+     "title": "10 Reasons GTD is Like Karate (GTD Times)",
+     "url": "https://gettingthingsdone.com/2019/05/10-reasons-gtd-is-like-karate/"
+    },
+    {
+     "title": "Mind like water (Superhuman blog)",
+     "url": "https://blog.superhuman.com/mind-like-water-how-to-calm-the-raging-rapids-of-your-mind/"
+    },
+    {
+     "title": "The father of Getting Things Done: you're getting me all wrong (Fast Company)",
+     "url": "https://www.fastcompany.com/3046463/the-father-of-getting-things-done-youre-getting-me-all-wrong"
+    }
+   ],
+   "lesson": "A system only reduces stress if you trust it, and you only trust it if you keep it current.",
+   "book": {
+    "id": "getting-things-done",
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "The Weekly Review",
+   "story": "Allen treats the weekly review as the habit that keeps the whole system alive. Once a week you gather loose notes, empty your inboxes, update every list, look over the calendar behind and ahead, and make sure each project has a next action. Skip it and the lists go stale. You stop trusting them, and your head quietly takes back the job of remembering. Keep it and you can choose what to do from a complete picture, not from whatever is loudest. He suggests blocking about two hours near the end of the week.",
+   "try": "Put a recurring 60-minute weekly review on your calendar this Friday, and protect it like a meeting.",
+   "anecdote": {
+    "title": "Mind like water",
+    "fromBook": true,
+    "text": "Allen, who earned a black belt in karate in his twenties, borrows an image from the martial arts to describe what all this is for. Picture a still pond. Toss in a pebble and it ripples just enough; drop in a boulder and it responds more. Either way, it then settles back to calm. It never overreacts or underreacts. Allen's argument is that a mind can respond like that only when it isn't busy holding dozens of unrecorded commitments, and the weekly review is what keeps it that way."
+   },
+   "image": "media/book-getting-things-done-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Weekly Review",
+    "ID": "book-getting-things-done-4",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Getting Things Done by David Allen (2001), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-getting-things-done-4.m4a"
+  },
+  {
+   "id": "book-good-to-great-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Level 5 Leadership",
+   "hook": "The CEOs who built great companies were humble, not famous.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "leadership",
+    "business",
+    "management",
+    "humility",
+    "Kimberly-Clark"
+   ],
+   "sources": [
+    {
+     "title": "Good to Great (JimCollins.com)",
+     "url": "https://jimcollins.com/article_topics/articles/good-to-great.html"
+    },
+    {
+     "title": "The Misguided Mixup / Level 5 leadership (JimCollins.com)",
+     "url": "https://www.JimCollins.com/article_topics/articles/the-misguided-mixup.html"
+    },
+    {
+     "title": "Good to Great's research and its critics (strategy+business)",
+     "url": "https://strategy-business.com/article/14367"
+    },
+    {
+     "title": "Kimberly-Clark Corporation history (Encyclopedia.com)",
+     "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/kimberly-clark-corporation"
+    },
+    {
+     "title": "Darwin Smith (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Darwin_Smith"
+    }
+   ],
+   "lesson": "Quiet resolve can matter more than charisma, though leadership traits are hard to measure.",
+   "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Level 5 Leadership",
+   "story": "Collins and his team screened 1,435 established companies for ones that went from ordinary results to 15 years of stock returns at least three times the market. Only 11 made it. A surprise was who led them. They weren't celebrity CEOs. Collins calls them Level 5 leaders: a mix of personal humility and fierce professional will, ambitious for the company rather than for themselves. He says he was skeptical of the leadership finding and his researchers pushed it in. It's also the part of the study that was hardest to test.",
+   "try": "This week, credit someone else publicly for a team win, and own one mistake yourself.",
+   "anecdote": {
+    "title": "The CEO who sold the mills",
+    "fromBook": true,
+    "text": "Darwin Smith became Kimberly-Clark's chief executive in 1971 and ran it until 1991. Early on he made a startling bet: sell or close the company's traditional paper mills, including the one in its namesake town of Kimberly, Wisconsin, and pour the money into consumer brands like Kleenex and, from 1978, Huggies. Analysts and the business press criticized the move. Over the next two decades, Collins found, the stock beat the market by more than four times. Smith said he never stopped trying to become qualified for the job."
+   },
+   "image": "media/book-good-to-great-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Level 5 Leadership",
+    "ID": "book-good-to-great-1",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Good to Great by Jim Collins (2001), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-good-to-great-1.m4a"
+  },
+  {
+   "id": "book-good-to-great-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "First Who, Then What",
+   "hook": "Great companies picked the people before the plan.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "leadership",
+    "hiring",
+    "teams",
+    "business",
+    "Wells Fargo"
+   ],
+   "sources": [
+    {
+     "title": "First Who, Then What (JimCollins.com)",
+     "url": "https://jimcollins.com/article_topics/articles/first-who.html"
+    },
+    {
+     "title": "First Who, Then What concept (JimCollins.com)",
+     "url": "https://jimcollins.com/concepts/first-who-then-what.html"
+    },
+    {
+     "title": "Good to Great, chapter 3 summary (LitCharts)",
+     "url": "https://litcharts.com/lit/good-to-great/chapter-3"
+    },
+    {
+     "title": "CFPB director's remarks on the Wells Fargo enforcement action (2016)",
+     "url": "https://www.consumerfinance.gov/archive/newsroom/prepared-remarks-richard-cordray-director-consumer-financial-protection-bureau-wells-fargo-enforcement-action-press-call/"
+    }
+   ],
+   "lesson": "Good people make a good plan easier to change, but no team stays great without ongoing attention.",
+   "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "First Who, Then What",
+   "story": "The usual picture of leadership is someone who sets a bold vision, then recruits people to carry it out. Collins found the reverse. Good-to-great leaders started by getting the right people on the bus, the wrong people off, and the right people into the right seats. Only then did they decide where to drive. Choosing people first makes a company adaptable: if the road changes, people who joined for the team stay motivated. The right people also need less close management. And putting off a hard personnel decision, Collins warns, rarely helps anyone.",
+   "try": "Before planning your next project, list who you'd most want on it, and ask them first.",
+   "anecdote": {
+    "title": "Talent before strategy",
+    "fromBook": true,
+    "text": "In the early 1970s, Wells Fargo CEO Dick Cooley was sure banking would be upended, but he couldn't say how. So rather than bet on one strategy, he kept hiring strong people, often with no specific job waiting for them. When deregulation came, Collins writes, Wells Fargo adapted better than its rivals and beat the market by more than three times for about 15 years from 1983. An honest footnote: in 2016 the same bank paid $185 million in fines after employees opened possibly more than two million unauthorized accounts."
+   },
+   "image": "media/book-good-to-great-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "First Who, Then What",
+    "ID": "book-good-to-great-2",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Good to Great by Jim Collins (2001), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-good-to-great-2.m4a"
+  },
+  {
+   "id": "book-good-to-great-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Stockdale Paradox",
+   "hook": "Hope for the end, but face the facts today.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "leadership",
+    "resilience",
+    "optimism",
+    "Vietnam War",
+    "business"
+   ],
+   "sources": [
+    {
+     "title": "The Stockdale Paradox (JimCollins.com)",
+     "url": "https://www.jimcollins.com/concepts/Stockdale-Concept.html"
+    },
+    {
+     "title": "Living the Stockdale Paradox (U.S. Naval Institute Proceedings, 2019)",
+     "url": "https://www.usni.org/magazines/proceedings/2019/april/living-stockdale-paradox"
+    },
+    {
+     "title": "Confront the Brutal Facts (JimCollins.com)",
+     "url": "https://jimcollins.com/concepts/confront-the-brutal-facts.html"
+    },
+    {
+     "title": "Good to Great: Stockdale Paradox (LitCharts)",
+     "url": "https://litcharts.com/lit/good-to-great/terms/stockdale-paradox"
+    }
+   ],
+   "lesson": "Realistic hope beats wishful thinking: believe in the outcome and plan for the long, hard road.",
+   "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "The Stockdale Paradox",
+   "story": "The companies that made the leap didn't dodge bad news. They went looking for it. Collins found they combined two attitudes that seem to clash: unwavering faith that they would win in the end, and the discipline to confront the most brutal facts of where they stood right now. Blind optimism drops the second part, and despair drops the first. Holding both let leaders build a culture where the truth got heard, even when it was unwelcome, so problems surfaced early, while there was still time to fix them.",
+   "try": "Write down one hard fact you've been avoiding, and one reason you still expect to get through it.",
+   "anecdote": {
+    "title": "Not out by Christmas",
+    "fromBook": true,
+    "text": "U.S. Navy officer James Stockdale was the highest-ranking U.S. military officer held in the prison camp known as the Hanoi Hilton during the Vietnam War. He was held from 1965 to 1973, more than seven years, and tortured more than 20 times. Years later, Collins asked him who didn't make it out. The optimists, Stockdale said: men sure they'd be home by Christmas, then by Easter, then by Thanksgiving, who lost heart as each date passed. He never doubted the ending, but he never pretended it would be soon."
+   },
+   "image": "media/book-good-to-great-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Stockdale Paradox",
+    "ID": "book-good-to-great-3",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Good to Great by Jim Collins (2001), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "audio": "media/book-good-to-great-3.m4a"
+  },
+  {
+   "id": "book-good-to-great-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Hedgehogs, Flywheels and Hindsight",
+   "hook": "Focus and momentum built 11 'great' companies. Then some fell.",
+   "year": "2001",
+   "added": "2026-12-13",
+   "tags": [
+    "business",
+    "strategy",
+    "survivorship bias",
+    "investing",
+    "critical thinking"
+   ],
+   "sources": [
+    {
+     "title": "The Hedgehog Concept (JimCollins.com)",
+     "url": "https://jimcollins.com/concepts/the-hedgehog-concept.html"
+    },
+    {
+     "title": "The Flywheel (JimCollins.com)",
+     "url": "https://jimcollins.com/concepts/the-flywheel.html"
+    },
+    {
+     "title": "From Good to Great ... to Below Average (Freakonomics, 2008)",
+     "url": "https://freakonomics.com/2008/07/28/from-good-to-great-to-below-average"
+    },
+    {
+     "title": "History of the Fannie Mae and Freddie Mac conservatorships (FHFA)",
+     "url": "https://www.fhfa.gov/conservatorship/history"
+    },
+    {
+     "title": "Good to Great: criticism (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Good_to_Great"
+    }
+   ],
+   "lesson": "Focus and steady effort help, but lessons drawn only from past winners can't promise future success.",
+   "book": {
+    "id": "good-to-great",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Hedgehogs, Flywheels and Hindsight",
+   "story": "Collins's last big ideas are about focus and patience. His hedgehog concept borrows from Isaiah Berlin's essay contrasting the fox, who knows many things, with the hedgehog, who knows one big thing. A company's hedgehog idea sits where three circles overlap: what it's deeply passionate about, what it can be best in the world at, and what drives its economic engine. The flywheel describes how change happens: no single dramatic moment, just many steady pushes in one direction until momentum builds. Lurching between new programs leads instead to what he calls the doom loop.",
+   "try": "Next time you read a success story, ask: how many others did the same things and failed?",
+   "anecdote": {
+    "title": "What happened next",
+    "fromBook": false,
+    "text": "Several of the 11 great companies stumbled badly after 2001. Fannie Mae was placed into federal conservatorship in September 2008. Circuit City filed for bankruptcy that November and moved to liquidate its remaining U.S. stores in early 2009. In 2008, economist Steven Levitt noted that a portfolio of the 11 would have trailed the S&P 500 since the book came out. Critics such as Phil Rosenzweig argue that studying only winners, partly through glowing press coverage, risks mistaking luck and hindsight for causes."
+   },
+   "image": "media/book-good-to-great-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Hedgehogs, Flywheels and Hindsight",
+    "ID": "book-good-to-great-4",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Good to Great by Jim Collins (2001), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-good-to-great-4.m4a"
+  },
+  {
+   "id": "book-how-to-decide-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Stop Grading Decisions by Results",
+   "hook": "A good decision can end badly. That doesn't make it a bad decision.",
+   "year": "2020",
+   "added": "2026-12-13",
+   "tags": [
+    "decision making",
+    "luck",
+    "critical thinking",
+    "sports",
+    "poker"
+   ],
+   "sources": [
+    {
+     "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+     "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+     "title": "How to Decide book summary (Admired Leadership)",
+     "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+     "title": "Pete Carroll concedes 'worst result of a call ever' (NFL.com)",
+     "url": "https://www.nfl.com/news/pete-carroll-concedes-worst-result-of-a-call-ever-0ap3000000469003"
+    },
+    {
+     "title": "Looking back at 'the worst call in Super Bowl history' (NPR via KCUR, 2015)",
+     "url": "https://www.kcur.org/2015-02-02/after-the-game-looking-back-at-the-worst-call-in-super-bowl-history"
+    },
+    {
+     "title": "Thinking in Bets (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/552885/thinking-in-bets-by-annie-duke/"
+    }
+   ],
+   "lesson": "Judge a decision by what you knew and how you reasoned, not just by how it happened to turn out.",
+   "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Stop Grading Decisions by Results",
+   "story": "Duke, a former professional poker player, has a name for judging a decision by how it turned out: resulting. It feels natural, but every outcome mixes the quality of the choice with luck. A smart bet can lose, and a reckless one can pay off. If you grade only on results, you learn the wrong lessons, dropping good strategies after bad luck and repeating bad ones after good luck. Her fix is to look back at what you knew at the time, what you could have found out, and the other ways things might have gone.",
+   "try": "Pick one recent decision that went badly. List what you knew then, and what was simply luck.",
+   "anecdote": {
+    "title": "The worst result of a call",
+    "fromBook": false,
+    "text": "On February 1, 2015, in the final seconds of Super Bowl XLIX, Seattle trailed New England 28-24 and had the ball near the goal line on second down. Coach Pete Carroll called a pass instead of a run. Malcolm Butler intercepted it, and Seattle lost. Commentators called it the worst call in Super Bowl history. Carroll called it the worst result of a call ever, and argued the play would have looked great had it worked. Duke opened her earlier book, Thinking in Bets, with this play."
+   },
+   "image": "media/book-how-to-decide-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Stop Grading Decisions by Results",
+    "ID": "book-how-to-decide-1",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Decide by Annie Duke (2020), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-how-to-decide-1.m4a"
+  },
+  {
+   "id": "book-how-to-decide-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Put Numbers on Your Guesses",
+   "hook": "Words like \"probably\" mean very different odds to different people.",
+   "year": "2020",
+   "added": "2026-12-13",
+   "tags": [
+    "decision making",
+    "probability",
+    "communication",
+    "history",
+    "Bay of Pigs"
+   ],
+   "sources": [
+    {
+     "title": "How to Decide book summary (Admired Leadership)",
+     "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+     "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+     "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+     "title": "Bay of Pigs: the perfect failure (HistoryNet)",
+     "url": "https://www.historynet.com/bay-of-pigs-the-perfect-failure.htm"
+    },
+    {
+     "title": "How to Decide (Kauffman Foundation excerpt)",
+     "url": "https://www.kauffman.org/wp-content/uploads/2020/10/howToDecide_excerpt.pdf"
+    }
+   ],
+   "lesson": "Vague words hide disagreement. Saying a number, even a rough one, invites useful pushback.",
+   "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Put Numbers on Your Guesses",
+   "story": "For decisions that matter, Duke suggests sketching a simple decision tree. For each option, list the realistic outcomes, note how much you'd like or dislike each, and estimate how likely each one is. You won't know the true odds, but an educated guess beats pretending there aren't any. She urges using numbers or ranges instead of fuzzy words. Terms like probably or a real possibility mean very different things to different listeners, and that gap can hide a serious disagreement until it's too late to fix.",
+   "try": "In your next plan, replace one 'likely' or 'probably' with a percentage, and ask others for theirs.",
+   "anecdote": {
+    "title": "A \"fair chance\" at the Bay of Pigs",
+    "fromBook": true,
+    "text": "In early 1961, the Joint Chiefs of Staff reviewed a CIA plan for Cuban exiles to invade Cuba and judged it had a fair chance of success. Brigadier General David Gray, who worked on that assessment, later said he had in mind roughly 30 percent odds of success; Duke's account puts it near 25 percent. President Kennedy and his advisers seem to have heard something far more hopeful. The landing at the Bay of Pigs on April 17, 1961, collapsed within about three days."
+   },
+   "image": "media/book-how-to-decide-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Put Numbers on Your Guesses",
+    "ID": "book-how-to-decide-2",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Decide by Annie Duke (2020), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-how-to-decide-2.m4a"
+  },
+  {
+   "id": "book-how-to-decide-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Happiness Test",
+   "hook": "Most choices won't matter in a year. Make those fast.",
+   "year": "2020",
+   "added": "2026-12-13",
+   "tags": [
+    "decision making",
+    "time management",
+    "productivity",
+    "business",
+    "Amazon"
+   ],
+   "sources": [
+    {
+     "title": "How to Decide book summary (Admired Leadership)",
+     "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+     "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+     "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+     "title": "How to Decide (Kauffman Foundation excerpt)",
+     "url": "https://www.kauffman.org/wp-content/uploads/2020/10/howToDecide_excerpt.pdf"
+    },
+    {
+     "title": "Jeff Bezos: there are two types of decisions (Business Insider)",
+     "url": "https://www.businessinsider.in/jeff-bezos-there-are-two-types-of-decisions-to-make-and-dont-confuse-them/articleshow/51706758.cms"
+    },
+    {
+     "title": "Amazon's Bezos shareholder letter (Fortune, April 5, 2016)",
+     "url": "https://fortune.com/2016/04/05/amazons-bezos-shareholder-letter/"
+    }
+   ],
+   "lesson": "Save your careful thinking for choices that are big and hard to reverse; move quickly on the rest.",
+   "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "The Happiness Test",
+   "story": "Most decisions don't deserve much time. Duke's quick check: will the outcome noticeably affect your happiness a year from now? If not, ask about a month, then a week. The less it matters, the faster you should go, because time spent agonizing often costs more than a slightly worse pick. The same goes for freerolls, choices with little downside, and for decisions that are cheap to undo. And when two options are about equally good, picking between them barely matters, so choose one, even with a coin flip.",
+   "try": "Before your next small decision, ask: will this matter in a year? If not, decide within one minute.",
+   "anecdote": {
+    "title": "Amazon's two kinds of doors",
+    "fromBook": false,
+    "text": "In his letter to shareholders released in April 2016, Amazon founder Jeff Bezos split decisions into two types. Type 1 decisions are like one-way doors: hard or impossible to reverse, and worth slow, careful thought. Type 2 decisions are doors you can walk back through if you don't like what's on the other side. Bezos warned that as companies grow, they tend to treat even Type 2 choices like Type 1, which makes them slow and timid. Duke makes a similar case for deciding fast when undoing is cheap."
+   },
+   "image": "media/book-how-to-decide-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Happiness Test",
+    "ID": "book-how-to-decide-3",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Decide by Annie Duke (2020), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-how-to-decide-3.m4a"
+  },
+  {
+   "id": "book-how-to-decide-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Take the Outside View",
+   "hook": "Your plan feels special. The statistics on plans like it don't care.",
+   "year": "2020",
+   "added": "2026-12-13",
+   "tags": [
+    "decision making",
+    "planning",
+    "forecasting",
+    "psychology",
+    "Daniel Kahneman"
+   ],
+   "sources": [
+    {
+     "title": "How to Decide book summary (Admired Leadership)",
+     "url": "https://admiredleadership.com/book-summaries/how-to-decide"
+    },
+    {
+     "title": "Practical tools for better decisions: Q&A with Annie Duke (Behavioral Scientist)",
+     "url": "https://behavioralscientist.org/practical-tools-for-better-decisions-a-qa-with-annie-duke-on-how-to-decide/"
+    },
+    {
+     "title": "Daniel Kahneman: Beware the inside view (McKinsey Quarterly, 2011)",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view"
+    },
+    {
+     "title": "Kahneman's planning anecdote (LessWrong)",
+     "url": "https://www.lesswrong.com/lw/jh/kahnemans_planning_anecdote"
+    }
+   ],
+   "lesson": "Before trusting your own forecast, check how things usually go for others who tried the same thing.",
+   "book": {
+    "id": "how-to-decide",
+    "title": "How to Decide",
+    "author": "Annie Duke",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Take the Outside View",
+   "story": "When we judge our own plans, we see them from the inside: our skills, our intentions, the details that make our case feel unique. Duke says to also take the outside view and ask how situations like this usually turn out for people in general. Base rates keep the inside view honest. She also suggests asking others for their opinion before revealing yours, so you don't sway them, and keeping a decision journal that records what you knew and expected at the time, so hindsight can't quietly rewrite it later.",
+   "try": "For your next big plan, find three similar projects and note how long they really took.",
+   "anecdote": {
+    "title": "The two-year textbook",
+    "fromBook": false,
+    "text": "Decades ago in Israel, psychologist Daniel Kahneman was on a team writing a high school curriculum and textbook on judgment. Asked privately, team members guessed it would take about two years. Then Kahneman asked the team's curriculum expert, Seymour Fox, how similar teams had done. About 40 percent never finished, Fox said, and he knew of none that had finished in under seven years. The team pressed on anyway. The book took eight years, and it was never used."
+   },
+   "image": "media/book-how-to-decide-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Take the Outside View",
+    "ID": "book-how-to-decide-4",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Decide by Annie Duke (2020), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "audio": "media/book-how-to-decide-4.m4a"
+  },
+  {
+   "id": "book-mindset-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Fixed or Growth?",
+   "hook": "Think talent is set at birth? That belief shapes how you learn.",
+   "year": "2006",
+   "added": "2026-12-13",
+   "tags": [
+    "mindset",
+    "learning",
+    "motivation",
+    "psychology",
+    "Carol Dweck"
+   ],
+   "sources": [
+    {
+     "title": "Mindset by Carol S. Dweck (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/"
+    },
+    {
+     "title": "Mindset extract, chapter 1 (Hachette NZ)",
+     "url": "https://www.hachette.co.nz/downloads/Extract_Mindset.pdf"
+    },
+    {
+     "title": "Opportunity or obstacle? Dweck examines children's responses to challenge (Stanford Bing Nursery School)",
+     "url": "https://bingschool.stanford.edu/news/opportunity-or-obstacle-professor-dweck-examines-childrens-responses-challenge"
+    }
+   ],
+   "lesson": "How you think about ability can decide whether you take on hard things at all.",
+   "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Fixed vs. Growth Mindset",
+   "story": "Dweck describes two beliefs about ability. With a fixed mindset, you see intelligence and talent as set amounts. Every test becomes a verdict on how much you have, so you steer away from challenges that might expose you. With a growth mindset, you believe abilities can be developed through work, good strategies and help from others, so challenges become chances to get better. Most people hold a mix, depending on the subject. Dweck's claim is that the belief itself shapes behavior: what you attempt, how hard you push and how you handle setbacks.",
+   "try": "Pick one thing you avoid because you're 'not a ___ person.' Practice it for 15 minutes this week.",
+   "anecdote": {
+    "title": "The boy who loved hard puzzles",
+    "fromBook": true,
+    "text": "Early in her career, Dweck studied how children cope with failure. In a school room, she gave kids puzzles that started easy and then turned hard, expecting frustration. Instead, one ten-year-old boy grew excited as the puzzles got tougher, and another seemed pleased that the struggle would teach him something. Dweck, who had assumed ability was fixed, was puzzled. These children didn't treat difficulty as failure at all. They saw it as learning, and that observation launched her research."
+   },
+   "image": "media/book-mindset-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Fixed or Growth?",
+    "ID": "book-mindset-1",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Mindset by Carol S. Dweck (2006), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "audio": "media/book-mindset-1.m4a"
+  },
+  {
+   "id": "book-mindset-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Praise the Process, Not the Talent",
+   "hook": "Telling a kid 'you're so smart' can backfire. Here's what the research found.",
+   "year": "2006",
+   "added": "2026-12-13",
+   "tags": [
+    "praise",
+    "parenting",
+    "teaching",
+    "feedback",
+    "Carol Dweck"
+   ],
+   "sources": [
+    {
+     "title": "Mueller & Dweck (1998), Praise for intelligence can undermine children's motivation and performance (JPSP)",
+     "url": "https://www.columbia.edu/cu/psychology/courses/3615/Readings/Mueller_Dweck.pdf"
+    },
+    {
+     "title": "Dweck, The Perils and Promises of Praise (ASCD Educational Leadership)",
+     "url": "https://ascd.org/el/articles/the-perils-and-promises-of-praise"
+    },
+    {
+     "title": "Mindset by Carol S. Dweck (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/"
+    }
+   ],
+   "lesson": "Praise what people did, not what they supposedly are; it keeps them willing to try hard things.",
+   "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Praise Effort and Strategy",
+   "story": "Dweck argues that praising talent, calling a child smart or a natural, quietly teaches a fixed mindset: success means you're gifted, so struggling must mean you're not. Praise for the process works better: the effort, strategies, focus and persistence behind a result. That doesn't mean cheering effort that goes nowhere. In a later edition, Dweck warns that praising effort alone, when a child is stuck, is a 'false growth mindset.' The goal is to link results to things a person can control and improve, like trying a new approach or asking for help.",
+   "try": "Next time you praise someone, name a specific choice they made: 'You tried three approaches' instead of 'You're brilliant.'",
+   "anecdote": {
+    "title": "One sentence of praise",
+    "fromBook": true,
+    "text": "In 1998, Claudia Mueller and Dweck gave fifth graders a set of problems, then one line of praise: either 'you must be smart' or 'you must have worked hard.' In one study, 67% of the 'smart' kids then chose problems that would make them look good, versus 8% of the effort kids. After a tougher round, the 'smart' group enjoyed the work less and did worse. In another, 38% of them inflated their scores, versus 13%. Each study was small, roughly 45 to 130 children."
+   },
+   "image": "media/book-mindset-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Praise the Process, Not the Talent",
+    "ID": "book-mindset-2",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Mindset by Carol S. Dweck (2006), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-mindset-2.m4a"
+  },
+  {
+   "id": "book-mindset-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Power of \"Not Yet\"",
+   "hook": "Two small words can turn a failure into a step along the way.",
+   "year": "2006",
+   "added": "2026-12-13",
+   "tags": [
+    "mindset",
+    "learning",
+    "resilience",
+    "education",
+    "Carol Dweck"
+   ],
+   "sources": [
+    {
+     "title": "Dweck, The power of believing that you can improve (TEDxNorrkoping, 2014)",
+     "url": "https://www.ted.com/talks/2156"
+    },
+    {
+     "title": "Yeager et al. (2019), A national experiment reveals where a growth mindset improves achievement (Nature, PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6786290"
+    },
+    {
+     "title": "Changing students' mindsets about learning improves their grades (Stanford News, 2019)",
+     "url": "https://news.stanford.edu/stories/2019/08/changing-students-mindsets-learning-improves-grades"
+    },
+    {
+     "title": "Study finds popular growth mindset interventions aren't very effective (MSU Today, 2018)",
+     "url": "https://msutoday.msu.edu/news/2018/05/study-finds-popular-growth-mindset-educational-interventions-arent-very-effective"
+    },
+    {
+     "title": "Sisk et al. (2018), Two meta-analyses (Psychological Science, PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29505339/"
+    }
+   ],
+   "lesson": "A growth mindset helps a little, especially where people are supported, but it's an ingredient, not a magic switch.",
+   "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Not Yet",
+   "story": "In a growth mindset, a failed attempt isn't a final grade on you. It's a sign you haven't mastered something yet. Dweck boiled this down in a 2014 talk: when a problem is a little too hard, you can conclude you're not smart enough, or that you just haven't solved it yet. The second reading keeps you in the game and points you toward better strategies, more practice or help. It's a small change in wording aimed at the story you tell yourself after a setback, and it costs nothing to try.",
+   "try": "When you fail at something this week, say \"I can't do this yet,\" then name one concrete next step.",
+   "anecdote": {
+    "title": "Testing it on 12,000 teens",
+    "fromBook": false,
+    "text": "Can a short lesson teach this at scale? The National Study of Learning Mindsets, published in Nature in 2019, gave about 12,500 US ninth graders two online sessions of roughly 25 minutes each. Lower-achieving students' GPAs rose about 0.10 grade points: real, but modest, and bigger in schools with supportive peer norms. And two 2018 meta-analyses, covering over 400,000 students, found mindset's links to grades, and the effects of mindset programs, smaller than early claims suggested."
+   },
+   "image": "media/book-mindset-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Power of \"Not Yet\"",
+    "ID": "book-mindset-3",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Mindset by Carol S. Dweck (2006), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-mindset-3.m4a"
+  },
+  {
+   "id": "book-mindset-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Failure Is Information",
+   "hook": "Losing doesn't tell you who you are. It tells you what to work on.",
+   "year": "2006",
+   "added": "2026-12-13",
+   "tags": [
+    "failure",
+    "resilience",
+    "sports",
+    "practice",
+    "Carol Dweck"
+   ],
+   "sources": [
+    {
+     "title": "Mindset excerpt (sports chapter)",
+     "url": "https://learning.nzsia.org/wp-content/uploads/sites/3/2021/08/Mindset-excerpt.pdf"
+    },
+    {
+     "title": "Did this man really cut Michael Jordan? (Sports Illustrated, 2012)",
+     "url": "https://vault.si.com/vault/2012/01/16/did-this-man-really-cut-michael-jordan"
+    },
+    {
+     "title": "The man who cut Michael Jordan (ESPN TrueHoop)",
+     "url": "https://www.espn.com/blog/truehoop/post/_/id/35291/the-man-who-cut-michael-jordan"
+    },
+    {
+     "title": "Mindset by Carol S. Dweck (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-ph-d/"
+    }
+   ],
+   "lesson": "A setback is a report on your current skills, not a ruling on your worth.",
+   "book": {
+    "id": "mindset",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Failure as Feedback",
+   "story": "In a fixed mindset, a setback is a verdict: you failed, so you are a failure. People in that frame tend to hide mistakes, blame others or quit. In a growth mindset, a setback is feedback. It shows where the gaps are and what to try next. Dweck points to athletes, students and business leaders who treated losses as data, asked what went wrong, and practiced exactly that. The failure still stings. The difference is what you decide it means, and what you do the next morning.",
+   "try": "After your next mistake, write one line: what happened, and one thing you'll do differently next time.",
+   "anecdote": {
+    "title": "Michael Jordan's 'cut'",
+    "fromBook": true,
+    "text": "Dweck tells how Michael Jordan, after being cut from his high school team, started practicing early before school. The real story is a bit softer. In November 1978, 15-year-old Jordan, about 5 foot 10, was put on the junior varsity at Laney High in Wilmington, North Carolina, while a 6-foot-7 classmate made varsity. Jordan still took it as a rejection. He became a JV standout, made varsity the next year and later called his coach the first person to ever cut him."
+   },
+   "image": "media/book-mindset-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Failure Is Information",
+    "ID": "book-mindset-4",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Mindset by Carol S. Dweck (2006), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-mindset-4.m4a"
+  },
+  {
    "id": "book-psychology-of-money-1",
    "type": "idea",
    "category": "Books",
@@ -4760,6 +5808,2301 @@
     "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "audio": "media/book-psychology-of-money-4.m4a"
+  },
+  {
+   "id": "book-thinking-fast-and-slow-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Two Systems in Your Head",
+   "hook": "Your mind runs two ways: one fast and sure, one slow and lazy.",
+   "year": "2011",
+   "added": "2026-12-13",
+   "tags": [
+    "thinking",
+    "decisions",
+    "psychology",
+    "intuition",
+    "Daniel Kahneman"
+   ],
+   "sources": [
+    {
+     "title": "Thinking, Fast and Slow (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+    },
+    {
+     "title": "Kahneman on jumping to conclusions (APA Monitor, 2012)",
+     "url": "https://www.apa.org/monitor/2012/02/conclusions"
+    },
+    {
+     "title": "Book excerpt on the bat-and-ball test (TheJournal.ie)",
+     "url": "https://www.thejournal.ie/harvard-test-logic-intuition-daniel-kahneman-714669-Dec2012"
+    },
+    {
+     "title": "Cognitive reflection test (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+    },
+    {
+     "title": "Best decisions link reason and intuition (Anchorage Daily News)",
+     "url": "https://adn.com/voices/article/best-decisions-link-reason-and-intuition/2011/12/23"
+    }
+   ],
+   "lesson": "Feeling sure isn't the same as being right; slow down when an easy answer arrives suspiciously fast.",
+   "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "System 1 and System 2",
+   "story": "Kahneman describes two modes of thinking. System 1 is fast and automatic: it reads faces, finishes familiar phrases and hands you instant answers. System 2 is slow and deliberate: it does long division and checks arguments, but it takes effort, so it often just signs off on whatever System 1 suggests. Usually that teamwork works fine. Trouble starts when a question feels easy but isn't. He calls the two systems useful fictions, not brain parts. One chapter, on priming, leaned on studies that later failed to replicate, which Kahneman admitted.",
+   "try": "Before your next big decision, write down your first answer, then spend two minutes trying to prove it wrong.",
+   "anecdote": {
+    "title": "The bat and the ball",
+    "fromBook": true,
+    "text": "A bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. What does the ball cost? Most people instantly hear 10 cents. But then the bat would be $1.10 and the total $1.20. The right answer is 5 cents. The puzzle comes from psychologist Shane Frederick's Cognitive Reflection Test. Kahneman reports that more than half of the students tested at Harvard, MIT and Princeton gave the quick, wrong answer, and over 80% at less selective schools."
+   },
+   "image": "media/book-thinking-fast-and-slow-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Two Systems in Your Head",
+    "ID": "book-thinking-fast-and-slow-1",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Thinking, Fast and Slow by Daniel Kahneman (2011), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-thinking-fast-and-slow-1.m4a"
+  },
+  {
+   "id": "book-thinking-fast-and-slow-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Number That Sticks",
+   "hook": "A random number can quietly drag your next estimate toward it.",
+   "year": "2011",
+   "added": "2026-12-13",
+   "tags": [
+    "anchoring",
+    "negotiation",
+    "decisions",
+    "bias",
+    "Daniel Kahneman"
+   ],
+   "sources": [
+    {
+     "title": "Tversky & Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases (Science)",
+     "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f25/wrap/readings/Tversky+Kahneman-heuristics-biases-1974.pdf"
+    },
+    {
+     "title": "Thinking, Fast and Slow, Part 2 Chapter 11 summary (LitCharts)",
+     "url": "https://www.litcharts.com/lit/thinking-fast-and-slow/part-2-chapter-11"
+    },
+    {
+     "title": "Thinking, Fast and Slow (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+    }
+   ],
+   "lesson": "The first number you hear shapes your judgment more than it should, so pick your own reference point first.",
+   "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Anchoring",
+   "story": "Anchoring is what happens when the first number you see pulls your estimate toward it, even when that number is plainly irrelevant. Kahneman offers two explanations. System 2 starts at the anchor and adjusts away from it, but stops too soon. Meanwhile System 1 is nudged by the anchor, so thoughts that fit it come to mind more easily. Anchors hide in asking prices, suggested tips and donations, first salary offers and 'limit 12 per customer' signs. Knowing about the effect won't make you immune, but noticing the first number on the table helps.",
+   "try": "Before your next purchase or negotiation, write down what you think it's worth before you see their number.",
+   "anecdote": {
+    "title": "The rigged wheel",
+    "fromBook": true,
+    "text": "Kahneman and Amos Tversky had people watch a wheel of fortune, marked 0 to 100, that looked random but was rigged to stop only at 10 or 65. Then they asked what percentage of United Nations members were African nations. People who saw 10 gave a typical guess of about 25%; those who saw 65 said about 45%. A number everyone knew was meaningless moved answers by 20 points. In their 1974 paper, paying people for accuracy didn't shrink the effect."
+   },
+   "image": "media/book-thinking-fast-and-slow-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Number That Sticks",
+    "ID": "book-thinking-fast-and-slow-2",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Thinking, Fast and Slow by Daniel Kahneman (2011), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-thinking-fast-and-slow-2.m4a"
+  },
+  {
+   "id": "book-thinking-fast-and-slow-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "What You See Is All There Is",
+   "hook": "Your mind builds confident stories out of whatever scraps it has.",
+   "year": "2011",
+   "added": "2026-12-13",
+   "tags": [
+    "overconfidence",
+    "judgment",
+    "decisions",
+    "storytelling",
+    "Daniel Kahneman"
+   ],
+   "sources": [
+    {
+     "title": "Kahneman, Don't Blink! The Hazards of Confidence (NYT essay, 2011; mirror)",
+     "url": "https://webpage.pace.edu/pviswanath/articles/aeg4e43/Securities_Trading/hazards_confidence_kahneman.html"
+    },
+    {
+     "title": "Illusion of validity (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Illusion_of_validity"
+    },
+    {
+     "title": "WYSIATI term (LitCharts)",
+     "url": "https://www.litcharts.com/lit/thinking-fast-and-slow/terms/what-you-see-is-all-there-is-wysiati"
+    },
+    {
+     "title": "Kahneman on jumping to conclusions (APA Monitor, 2012)",
+     "url": "https://www.apa.org/monitor/2012/02/conclusions"
+    }
+   ],
+   "lesson": "When a conclusion feels obvious, ask what you haven't seen before you trust it.",
+   "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "WYSIATI and Overconfidence",
+   "story": "System 1 is a storyteller. It takes whatever information is in front of it and builds the most coherent story it can, without stopping to ask what's missing. Kahneman's shorthand is WYSIATI: what you see is all there is. The strange result is that less information can make us more confident, because a thin story has fewer contradictions. Confidence, he argues, tracks how tidy the story feels, not how good the evidence is. In one study, people who heard only one side of a legal case felt surer of their verdict than people who heard both.",
+   "try": "Before judging a person or plan today, name one fact that would change your mind, then go look for it.",
+   "anecdote": {
+    "title": "The log, the wall and the illusion",
+    "fromBook": true,
+    "text": "As a young psychologist in the Israeli army, Kahneman helped rate officer candidates. Groups of eight strangers had to get a long log over a wall about six feet high without touching it. Watching who took charge and who gave up, the raters felt certain they could spot future leaders. Feedback from officer school later showed their forecasts were only slightly better than blind guesses. Yet each new group still looked just as easy to read. He called this the illusion of validity."
+   },
+   "image": "media/book-thinking-fast-and-slow-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "What You See Is All There Is",
+    "ID": "book-thinking-fast-and-slow-3",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Thinking, Fast and Slow by Daniel Kahneman (2011), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-thinking-fast-and-slow-3.m4a"
+  },
+  {
+   "id": "book-thinking-fast-and-slow-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Why Projects Always Run Late",
+   "hook": "Kahneman's own team guessed two years. The real answer was eight.",
+   "year": "2011",
+   "added": "2026-12-13",
+   "tags": [
+    "planning",
+    "projects",
+    "forecasting",
+    "productivity",
+    "Daniel Kahneman"
+   ],
+   "sources": [
+    {
+     "title": "Daniel Kahneman: Beware the 'inside view' (McKinsey Quarterly excerpt)",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view"
+    },
+    {
+     "title": "Thinking, Fast and Slow, Part 3 Chapter 23 summary (LitCharts)",
+     "url": "https://www.litcharts.com/lit/thinking-fast-and-slow/part-3-chapter-23"
+    },
+    {
+     "title": "Thinking, Fast and Slow (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+    }
+   ],
+   "lesson": "Your project probably isn't the exception, so start from how long similar projects actually took.",
+   "book": {
+    "id": "thinking-fast-and-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "The Planning Fallacy",
+   "story": "When we plan, we look from the inside: we picture our own project, its steps and our good intentions, and imagine things going roughly as hoped. Kahneman and Tversky called the resulting over-optimism the planning fallacy. Delays, surprises and costs that hit almost every similar project feel like they won't apply to ours. His fix is the outside view: find a group of comparable projects, see how long they really took and what they really cost, start your estimate there, and only then adjust for what's special about your case.",
+   "try": "For your next project, find two similar past ones, check how long they really took, and plan from that.",
+   "anecdote": {
+    "title": "The textbook that took eight years",
+    "fromBook": true,
+    "text": "In Israel, Kahneman led a team writing a decision-making curriculum and textbook for the Ministry of Education. When he asked the team how long it would take, the estimates ranged from about one and a half to two and a half years. Then he asked curriculum expert Seymour Fox how similar teams had done. About 40% never finished, Fox admitted, and the rest took seven to ten years. The team pressed on anyway. The book took eight years and was never used."
+   },
+   "image": "media/book-thinking-fast-and-slow-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Why Projects Always Run Late",
+    "ID": "book-thinking-fast-and-slow-4",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Thinking, Fast and Slow by Daniel Kahneman (2011), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "audio": "media/book-thinking-fast-and-slow-4.m4a"
+  },
+  {
+   "id": "animal-bald-eagle",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Eagle That Almost Vanished",
+   "hook": "A pesticide thinned eagle eggshells until only about 417 pairs were left. Then came a ban.",
+   "year": "1963\u20132007",
+   "added": "2026-12-13",
+   "tags": [
+    "bald-eagle",
+    "ddt",
+    "endangered-species",
+    "conservation",
+    "birds"
+   ],
+   "sources": [
+    {
+     "title": "USFWS: Bald Eagle Soars Off Endangered Species List (June 2007)",
+     "url": "https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned"
+    },
+    {
+     "title": "EPA: DDT Ban Takes Effect",
+     "url": "https://www.epa.gov/archive/epa/aboutepa/ddt-ban-takes-effect.html"
+    },
+    {
+     "title": "EPA: Eagles, Other Birds Thrive After EPA's 1972 DDT Ban",
+     "url": "https://www.epa.gov/archive/epa/aboutepa/eagles-other-birds-thrive-after-epas-1972-ddt-ban.html"
+    },
+    {
+     "title": "History.com: Congress adopts the Great Seal",
+     "url": "https://www.history.com/this-day-in-history/congress-adopts-the-great-seal-of-the-united-states"
+    },
+    {
+     "title": "Stanford Birds: DDT and Birds",
+     "url": "https://web.stanford.edu/group/stanfordbirds/text/essays/DDT_and_Birds"
+    },
+    {
+     "title": "USFWS: America's Bald Eagle Population Continues to Soar (2021)",
+     "url": "https://www.fws.gov/story/2021-03/americas-bald-eagle-population-continues-soar"
+    }
+   ],
+   "lesson": "Hidden, slow-acting harms are easy to miss; acting on good evidence before every detail is proven can save a species.",
+   "meta": {
+    "Story": "The Eagle That Almost Vanished",
+    "ID": "animal-bald-eagle",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "5 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:2_Eaglets_by_USFWS_Jeremy_N_Moore_(9183154303).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:1956._Aerial_view_of_plane_spraying_DDT._Spruce_budworm_control_project._Lolo_National_Forest,_Montana._(33558283095).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bald_eagle_(51557629863).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bald_Eaglets_Karl_E_Mundt_National_Wildlife_Refuge_South_Dakota_(53043352719).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bald_eagle_in_nest,_May_2013_Photo_By_USFWS_Jeremy_N_Moore_(9183152871).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-bald-eagle-0.jpg",
+     "caption": "Two nearly full-grown bald eaglets in their nest, photographed by USFWS in June 2013.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:2_Eaglets_by_USFWS_Jeremy_N_Moore_(9183154303).jpg"
+     }
+    },
+    {
+     "src": "media/animal-bald-eagle-1.jpg",
+     "caption": "A 1956 Forest Service photo of a plane spraying an oil-and-DDT mixture over a forest in the northern Rockies.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:1956._Aerial_view_of_plane_spraying_DDT._Spruce_budworm_control_project._Lolo_National_Forest,_Montana._(33558283095).jpg"
+     }
+    },
+    {
+     "src": "media/animal-bald-eagle-2.jpg",
+     "caption": "An adult bald eagle perched in a tree, the white head showing the bird's mature plumage.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_(51557629863).jpg"
+     }
+    },
+    {
+     "src": "media/animal-bald-eagle-3.jpg",
+     "caption": "Two young eagles peer over the rim of a large stick nest at the Karl E. Mundt National Wildlife Refuge, South Dakota (2023).",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bald_Eaglets_Karl_E_Mundt_National_Wildlife_Refuge_South_Dakota_(53043352719).jpg"
+     }
+    },
+    {
+     "src": "media/animal-bald-eagle-4.jpg",
+     "caption": "A downy bald eaglet on its nest, May 24, 2013.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_in_nest,_May_2013_Photo_By_USFWS_Jeremy_N_Moore_(9183152871).jpg"
+     }
+    }
+   ],
+   "body": [
+    "In 1782, Congress adopted a Great Seal for the United States that shows a bald eagle. Less than two centuries later, the real bird was vanishing from the country it symbolized. By 1963, the lower 48 states held only about 417 nesting pairs, an all-time low.",
+    "A major culprit was a chemical. After World War II, DDT came into widespread use to kill insects, including by plane over forests. Birds that preyed on fish and other small animals exposed to it were hit hardest, and eagles were among them.",
+    "DDT and its relatives disturb how birds handle calcium. Researchers at the Fish and Wildlife Service tied a breakdown product, DDE, to the eggshell thinning. Affected birds laid eggs with shells too thin to bear the weight of an incubating parent, so eggs broke in the nest and the population fell sharply.",
+    "Protections came before the ban. A federal law covered the birds from 1940, and they gained protection under the predecessor of the Endangered Species Act in 1967. The turning point came on June 14, 1972, when EPA Administrator William Ruckelshaus issued an order cancelling nearly all remaining DDT registrations. The ban took effect on December 31, 1972, with narrow exceptions such as public health uses.",
+    "Eagles were slow to respond, but the numbers did turn. The Fish and Wildlife Service counted about 9,789 nesting pairs in the lower 48 by 2007, roughly twenty-five times the 1963 low. On June 28, 2007, the government announced it was removing the bald eagle from the endangered species list.",
+    "The rebound has continued. An aerial survey in 2018 and 2019 put the lower 48 population at about 316,700 eagles, and the Fish and Wildlife Service said it was still rising rapidly.",
+    "A 1983 EPA article named the DDT ban as a major reason that eagles, pelicans, ospreys and peregrines were increasing. Legal protection played a part too, so the credit is shared. Still, the comeback shows research into a poison's hidden effects leading to a policy that helped turn a species around."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-bald-eagle.m4a"
+  },
+  {
+   "id": "animal-cane-toads",
+   "type": "idea",
+   "category": "Animals",
+   "title": "The Toads That Backfired",
+   "hook": "102 toads were imported in 1935 to fight a beetle. They didn't, and they kept going.",
+   "year": "1935",
+   "added": "2026-12-13",
+   "tags": [
+    "cane-toad",
+    "australia",
+    "invasive-species",
+    "biological-control",
+    "unintended-consequences"
+   ],
+   "sources": [
+    {
+     "title": "National Museum of Australia: Introduction of cane toads",
+     "url": "https://www.nma.gov.au/defining-moments/resources/introduction-of-cane-toads"
+    },
+    {
+     "title": "PestSmart: How did the cane toad arrive in Australia?",
+     "url": "https://pestsmart.org.au/toolkit-resource/how-did-the-cane-toad-arrive-in-australia"
+    },
+    {
+     "title": "Wikipedia: Cane toads in Australia",
+     "url": "https://en.wikipedia.org/wiki/Cane_toads_in_Australia"
+    }
+   ],
+   "lesson": "Before releasing a fix into a complex system, test whether it works there, and plan for what happens if it works too well, or not at all.",
+   "meta": {
+    "Story": "The Toads That Backfired",
+    "ID": "animal-cane-toads",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "1 real photo / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Rhinella_marina_(24582818315).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "image": "media/animal-cane-toads.jpg",
+   "imageCredit": {
+    "label": "Wikimedia \u00b7 CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhinella_marina_(24582818315).jpg"
+   },
+   "idea": "Unintended Consequences",
+   "story": "In June 1935, a Queensland entomologist brought 102 cane toads from Hawaii to fight beetle grubs that were eating sugar cane roots. By August, breeding had produced about 2,400 toads, released near Gordonvale. No one had tested whether the toads would even eat Australia's native cane beetles, and they made little difference to the pests. But they spread, advancing roughly 25 to 37 miles a year in places, and their poison has hurt native predators such as goannas and quolls.",
+   "try": "Before adopting a quick fix, write down three ways it could backfire and test it on a small scale first.",
+   "audio": "media/animal-cane-toads.m4a"
+  },
+  {
+   "id": "animal-monarchs",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Hunt for the Monarchs' Winter Home",
+   "hook": "For decades no one knew where monarchs go. Volunteers and a tiny sticker solved it in 1975.",
+   "year": "1975",
+   "added": "2026-12-13",
+   "tags": [
+    "monarch",
+    "butterflies",
+    "migration",
+    "citizen-science",
+    "mexico"
+   ],
+   "sources": [
+    {
+     "title": "University of Toronto Magazine: The Scientists Who Found the Monarch Butterfly's Hidden Realm",
+     "url": "https://magazine.utoronto.ca/?p=38067"
+    },
+    {
+     "title": "Royal Ontario Museum: A discovery of Monarchs",
+     "url": "https://www.rom.on.ca/magazine/discovery-monarchs"
+    },
+    {
+     "title": "Wikipedia: Catalina Trail",
+     "url": "https://en.wikipedia.org/wiki/Catalina_Trail"
+    },
+    {
+     "title": "Lepidopterists' Society list (Monika Maeckle): Discoverer of Monarch Roosting Sites in Mexico",
+     "url": "https://mailman.yale.edu/pipermail/leps-l/2012-July/023543.html"
+    },
+    {
+     "title": "USDA Forest Service: Monarch Butterfly migration",
+     "url": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml"
+    },
+    {
+     "title": "Monarch Joint Venture: Monarch migration",
+     "url": "https://monarchjointventure.org/Monarch-biology/Monarch-migration"
+    }
+   ],
+   "lesson": "Big discoveries often come from patient networks of ordinary volunteers, and the people who did the field work are easy to forget when the story is retold.",
+   "meta": {
+    "Story": "The Hunt for the Monarchs' Winter Home",
+    "ID": "animal-monarchs",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:ButterfliesChincua05.JPG); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Monarch_butterfly_rush.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Monarch_butterflies_roosting_(51549997038).jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:ButterfliesChincua09.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-monarchs-0.jpg",
+     "caption": "Monarchs cluster on trees in the Cerro Prieto Sanctuary, Sierra Chincua, Michoac\u00e1n, Mexico.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ButterfliesChincua05.JPG"
+     }
+    },
+    {
+     "src": "media/animal-monarchs-1.jpg",
+     "caption": "Monarchs covering the ground in a Michoac\u00e1n forest, February 2005.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_rush.jpg"
+     }
+    },
+    {
+     "src": "media/animal-monarchs-2.jpg",
+     "caption": "Migrating monarchs roosting for the night on a tree branch in Illinois.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_roosting_(51549997038).jpg"
+     }
+    },
+    {
+     "src": "media/animal-monarchs-3.jpg",
+     "caption": "Two monarchs on a bush in the Cerro Prieto Sanctuary, Sierra Chincua.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ButterfliesChincua09.JPG"
+     }
+    }
+   ],
+   "body": [
+    "Every fall, monarch butterflies from across eastern North America do something that seems impossible for an insect weighing less than a paperclip: they fly south, some as far as 3,000 miles, to a place most of them have never seen. Yet until the 1970s, nobody could say where that place was.",
+    "Fred Urquhart, a zoologist in Toronto, spent decades trying to find out. He and his wife Norah recruited volunteers to tag monarchs with tiny stickers, after trying paint and labels that washed off. The stickers that finally worked were price labels made for glassware. Each tag carried a number and a return address, so anyone who found a tagged butterfly could write in.",
+    "Tag recoveries showed the butterflies heading south, but their final destination stayed a mystery. In 1972, the Urquharts ran a newspaper appeal in Mexico asking for help. Two volunteers in Mexico answered: Ken Brugger, a textile engineer and amateur naturalist, and a young woman named Catalina Aguado, who joined his search. They married in 1974.",
+    "For years they searched Mexico's mountains. Then, on January 2, 1975, they reached Cerro Pel\u00f3n, a summit in Michoac\u00e1n, and found millions of monarchs packed onto fir trees. Two days later they found more sites nearby. Brugger phoned Urquhart on January 9 with the news that the colony had been located.",
+    "Urquhart visited the forests in early 1976, and the discovery was reported in an August 1976 National Geographic story. It was not his alone. Accounts say Catalina, by then Catalina Trail, was pictured on the cover covered in butterflies, while her role in the text was small. Brugger and Trail were central to finding the sites.",
+    "The sites sit high in the mountains of Michoac\u00e1n and the State of Mexico, in oyamel fir forests at roughly 7,900 to 11,800 feet, from about October to late March. The generation that flies south lives up to nine months, far longer than the two to six weeks of its summer parents, and it takes three or four generations to repopulate the north.",
+    "Today the same kind of citizen science that found the sites keeps going. Monarch Watch reports well over a million tagged butterflies and more than 16,000 recoveries."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-monarchs.m4a"
+  },
+  {
+   "id": "animal-yellowstone-wolves",
+   "type": "video",
+   "category": "Animals",
+   "title": "Wolves Return to Yellowstone",
+   "hook": "In 1995, 31 wolves came back. Did they really change the rivers? Scientists argue.",
+   "year": "1995\u20131996",
+   "added": "2026-12-13",
+   "tags": [
+    "wolves",
+    "yellowstone",
+    "reintroduction",
+    "trophic-cascade",
+    "ecology"
+   ],
+   "sources": [
+    {
+     "title": "NPS: Wolf Restoration",
+     "url": "https://www.nps.gov/yell/learn/nature/wolf-restoration.htm"
+    },
+    {
+     "title": "NPS: History of Wolf Management",
+     "url": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm"
+    },
+    {
+     "title": "NPS: The Big Scientific Debate: Trophic Cascades",
+     "url": "https://www.nps.gov/articles/the-big-scientific-debate-trophic-cascades.htm"
+    },
+    {
+     "title": "NPS Yellowstone Science: Understanding northern elk dynamics after wolf reintroduction",
+     "url": "https://www.nps.gov/yell/learn/ys-24-1-the-challenge-of-understanding-northern-yellowstone-elk-dynamics-after-wolf-reintroduction.htm"
+    },
+    {
+     "title": "Live Science: Did reintroducing wolves to Yellowstone really cause an ecological cascade?",
+     "url": "https://www.livescience.com/animals/land-mammals/did-reintroducing-wolves-to-yellowstone-really-cause-an-ecological-cascade"
+    }
+   ],
+   "lesson": "A great conservation story can still be messier than the retelling: when many things change at once, be wary of any tale that credits a single cause.",
+   "meta": {
+    "Story": "Wolves Return to Yellowstone",
+    "ID": "animal-yellowstone-wolves",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Narrated reel \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "7 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Wolf_in_Lamar_Valley_(7437502698).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Wolves_in_Crystal_Bench_pen_(16054471439).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Crystal_Bench_pack_wolf_in_Lamar_Valley_(May_1995)_(49395576642).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Four_members_of_the_Crystal_Bench_wolf_pack_in_Lamar_Valley_(May_1995)_(49395576722).jpg); Wikimedia \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Fig._1_-Riparian_willow_recovery_(26485120926).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Beaver_in_Soda_Butte_Creek_(27412281677).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Soda_Butte_Creek_(28326321479).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Narration": "Kokoro-82M (free), voice bm_lewis",
+    "Video": "Ken Burns pan/zoom over real photos, Roboto captions, 720\u00d71280"
+   },
+   "video": {
+    "src": "media/animal-yellowstone-wolves.mp4",
+    "poster": "media/animal-yellowstone-wolves.jpg"
+   },
+   "paragraphs": [
+    "For almost seventy years, Yellowstone had no wolf pack. The last one was killed in 1926, and the park's ecosystem changed without its top predator.",
+    "In January 1995, fourteen wolves from western Canada arrived. They spent weeks in acclimation pens, and seventeen more followed in January 1996.",
+    "By May 1995, released wolves were roaming Lamar Valley. They were the first wild wolf pack in the park in generations.",
+    "The northern elk herd had peaked at 19,045 in January 1994. By 2013, it counted 3,915. Wolves helped, but so did hunters, bears, cougars and hard winters.",
+    "Willows along Blacktail Deer Creek grew taller between 2002 and 2015. Some scientists say wolves did it, by thinning elk and keeping them wary.",
+    "Others point to beavers, water supply and weather. Willow stands seem to have grown taller rather than wider, and the cause is still argued.",
+    "The tale that wolves reshaped whole rivers is far shakier. The honest answer: wolves mattered, but exactly how much is still unsettled."
+   ],
+   "transcript": "For almost seventy years, Yellowstone had no wolf pack. The last one was killed in 1926, and the park's ecosystem changed without its top predator. In January 1995, fourteen wolves from western Canada arrived. They spent weeks in acclimation pens, and seventeen more followed in January 1996. By May 1995, released wolves were roaming Lamar Valley. They were the first wild wolf pack in the park in generations. The northern elk herd had peaked at 19,045 in January 1994. By 2013, it counted 3,915. Wolves helped, but so did hunters, bears, cougars and hard winters. Willows along Blacktail Deer Creek grew taller between 2002 and 2015. Some scientists say wolves did it, by thinning elk and keeping them wary. Others point to beavers, water supply and weather. Willow stands seem to have grown taller rather than wider, and the cause is still argued. The tale that wolves reshaped whole rivers is far shakier. The honest answer: wolves mattered, but exactly how much is still unsettled.",
+   "photoCredits": [
+    {
+     "caption": "A black-coat gray wolf in Yellowstone, 2009",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Wolf_in_Lamar_Valley_(7437502698).jpg",
+     "author": "Yellowstone National Park / NPS (Jim Peaco)"
+    },
+    {
+     "caption": "Wolves in the Crystal Bench acclimation pen, January 1995",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Wolves_in_Crystal_Bench_pen_(16054471439).jpg",
+     "author": "Yellowstone National Park / NPS (Jim Peaco)"
+    },
+    {
+     "caption": "Crystal Bench pack wolves in Lamar Valley, May 1995",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Crystal_Bench_pack_wolf_in_Lamar_Valley_(May_1995)_(49395576642).jpg",
+     "author": "Yellowstone National Park / NPS"
+    },
+    {
+     "caption": "Four members of the Crystal Bench pack in Lamar Valley, May 1995",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Four_members_of_the_Crystal_Bench_wolf_pack_in_Lamar_Valley_(May_1995)_(49395576722).jpg",
+     "author": "Yellowstone National Park / NPS (Jim Peaco)"
+    },
+    {
+     "caption": "Willows at Blacktail Deer Creek, 2002 (top) and 2015 (bottom)",
+     "label": "Wikimedia \u00b7 CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fig._1_-Riparian_willow_recovery_(26485120926).jpg",
+     "author": "Oregon State University (photo courtesy of Robert Beschta)"
+    },
+    {
+     "caption": "A beaver swimming in Soda Butte Creek, 2018",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Beaver_in_Soda_Butte_Creek_(27412281677).jpg",
+     "author": "Yellowstone National Park / NPS (Jacob W. Frank)"
+    },
+    {
+     "caption": "Soda Butte Creek in winter",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Soda_Butte_Creek_(28326321479).jpg",
+     "author": "Yellowstone National Park / NPS (Diane Renkin)"
+    }
+   ]
+  },
+  {
+   "id": "chicago-eastland",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Eastland: Disaster at the Dock",
+   "hook": "A picnic boat rolled over in the Chicago River, feet from shore. 844 people died.",
+   "year": "1915",
+   "added": "2026-12-13",
+   "tags": [
+    "disaster",
+    "chicago-river",
+    "ships",
+    "1910s",
+    "safety"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: The Eastland Disaster Killed More Passengers Than the Titanic and the Lusitania",
+     "url": "https://www.smithsonianmag.com/history/eastland-disaster-killed-more-passengers-titanic-and-lusitania-why-has-it-been-forgotten-180953146/"
+    },
+    {
+     "title": "History.com: Chicago's Deadliest Day",
+     "url": "https://www.history.com/articles/chicagos-deadliest-day-100-years-ago"
+    },
+    {
+     "title": "Chicago Public Library: 100th Anniversary of Eastland Disaster",
+     "url": "https://www.chipublib.org/blogs/post/100th-anniversary-of-eastland-disaster-deadliest-event-in-chicago-history/"
+    },
+    {
+     "title": "WTTW Chicago Stories: Eastland Disaster",
+     "url": "https://www.wttw.com/node/1019"
+    },
+    {
+     "title": "Wikipedia: SS Eastland",
+     "url": "https://en.wikipedia.org/wiki/SS_Eastland"
+    }
+   ],
+   "lesson": "Warnings that pile up quietly, like near-misses and postponed repairs, are often the real story behind a sudden disaster. A well-meant fix (more lifeboats) can also create a new risk if nobody checks the whole system.",
+   "meta": {
+    "Story": "The Eastland: Disaster at the Dock",
+    "ID": "chicago-eastland",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017658559/); Library of Congress (https://www.loc.gov/item/2007661460/); Library of Congress (https://www.loc.gov/item/2016806552/); Library of Congress (https://www.loc.gov/item/2025665547/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-eastland-0.jpg",
+     "caption": "The overturned Eastland in July 1915: people stand on the hull as rescue boats close in",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017658559/"
+     }
+    },
+    {
+     "src": "media/chicago-eastland-1.jpg",
+     "caption": "Panorama of the wreck between Clark and LaSalle streets, with crowds on shore",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2007661460/"
+     }
+    },
+    {
+     "src": "media/chicago-eastland-2.jpg",
+     "caption": "The Eastland before the disaster, photographed at Cleveland around 1911",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016806552/"
+     }
+    },
+    {
+     "src": "media/chicago-eastland-3.jpg",
+     "caption": "A 1907 postcard of the Eastland in the Chicago River",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2025665547/"
+     }
+    }
+   ],
+   "body": [
+    "On the rainy morning of Saturday, July 24, 1915, thousands of Western Electric employees and their families gathered along the Chicago River. Many worked at the company's Hawthorne Works in Cicero. Five chartered steamers were to carry them across Lake Michigan to the annual company picnic in Michigan City, Indiana.",
+    "The first to load was the Eastland, tied up on the south bank between Clark and LaSalle streets. Boarding began around 6:30 a.m. Within about 40 minutes, the ship was loaded to its 2,500-passenger limit, and with crew roughly 2,570 people were aboard.",
+    "The Eastland already had a reputation. It had nearly capsized in 1904, sources describe other close calls, its ballast system was unreliable, and stability repairs had been put off. After the Titanic sank, a 1915 federal law required lifeboats for most passengers, so the ship carried 11 lifeboats and 37 rafts. Critics had warned that extra weight up high could tip Great Lakes vessels.",
+    "At about 7:28 a.m., as the ship got ready to leave, it leaned sharply toward the river. Within minutes it rolled onto its side and settled in about 20 feet of water, barely 20 feet from the wharf. People on the upper deck climbed onto the hull. Many below were trapped in stairwells or struck by falling objects.",
+    "Boats, divers and onlookers rushed to help, but 844 people died, including more than 50 infants. Twenty-two entire families were lost. More passengers died than on the Titanic, making it the deadliest disaster in Chicago's history. A nearby armory became a temporary morgue.",
+    "The captain, the engineer and company officers were charged, but all were acquitted, so no one was held criminally responsible, and civil suits dragged on for more than two decades. The ship itself was raised, sold and turned into a Navy training gunboat, the USS Wilmette. It was scrapped in 1947.",
+    "The United States entered World War I within two years, and the war helped push the Eastland out of public memory. Today the Eastland Disaster Historical Society works to keep the victims' names and stories alive, and Chicagoans still gather by the river on the anniversary."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-eastland.m4a"
+  },
+  {
+   "id": "chicago-home-insurance",
+   "type": "video",
+   "category": "Chicago",
+   "title": "The 'First Skyscraper' and Its Asterisk",
+   "hook": "A 10-story Chicago office of 1885 is called the first skyscraper. Not everyone agrees.",
+   "year": "1885",
+   "added": "2026-12-13",
+   "tags": [
+    "skyscrapers",
+    "architecture",
+    "engineering",
+    "1880s",
+    "myth"
+   ],
+   "sources": [
+    {
+     "title": "Chicago Architecture Center: Home Insurance Building",
+     "url": "https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building"
+    },
+    {
+     "title": "PBS Building Big: Home Insurance Building",
+     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/home_insurance.html"
+    },
+    {
+     "title": "Linda Hall Library: William Le Baron Jenney",
+     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/william-le-baron-jenney/"
+    },
+    {
+     "title": "Wikipedia: Home Insurance Building",
+     "url": "https://en.wikipedia.org/wiki/Home_Insurance_Building"
+    },
+    {
+     "title": "NewsNation: A Chicago building has long been called the world's first skyscraper. But was it?",
+     "url": "https://www.newsnationnow.com/us-news/midwest/a-chicago-building-has-long-been-called-the-worlds-first-skyscraper-but-was-it/amp/"
+    }
+   ],
+   "lesson": "Famous 'firsts' are often a tidy label on a messy, shared process. When someone claims to be first, ask: first by what definition, and who wrote the story?",
+   "meta": {
+    "Story": "The 'First Skyscraper' and Its Asterisk",
+    "ID": "chicago-home-insurance",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Narrated reel \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "7 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2010634573/); Library of Congress (https://www.loc.gov/item/2004682760/); Library of Congress (https://www.loc.gov/item/2004672366/); Library of Congress (https://www.loc.gov/item/2025665597/); Library of Congress (https://www.loc.gov/item/2002698790/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Home_Insurance_Building.JPG); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Field_Building_135_S_LaSalle_Chicago.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Narration": "Kokoro-82M (free), voice bf_isabella",
+    "Video": "Ken Burns pan/zoom over real photos, Roboto captions, 720\u00d71280"
+   },
+   "video": {
+    "src": "media/chicago-home-insurance.mp4",
+    "poster": "media/chicago-home-insurance.jpg"
+   },
+   "paragraphs": [
+    "In 1885, a ten-story office block opened on Chicago's LaSalle Street. History crowned it the world's first skyscraper. The truth is messier.",
+    "Chicago was still rebuilding after the Great Fire of 1871. William Le Baron Jenney, an engineer who had lived through the blaze, designed the new office for the Home Insurance Company.",
+    "His trick was a metal skeleton. Iron columns and beams carried much of the weight, so walls could be thinner, with more windows. It reportedly weighed a third as much as a comparable masonry building.",
+    "It rose about 138 feet. Nervous city officials halted construction to check that it was safe. In 1891, two more floors went on top.",
+    "So was it really the first? It was not the tallest building of its day, and its frame was not all steel. Iron-framed buildings had also appeared earlier, in England and New York.",
+    "Economist Jason Barr calls the label a myth, built partly on Jenney's 1907 obituaries and a 1986 publicity push. The truth is shared among many builders.",
+    "The building came down in 1931 to make way for the Field Building. A plaque placed there in 1932 calls Jenney the true father of the skyscraper. The crown is disputed. The idea clearly won."
+   ],
+   "transcript": "In 1885, a ten-story office block opened on Chicago's LaSalle Street. History crowned it the world's first skyscraper. The truth is messier. Chicago was still rebuilding after the Great Fire of 1871. William Le Baron Jenney, an engineer who had lived through the blaze, designed the new office for the Home Insurance Company. His trick was a metal skeleton. Iron columns and beams carried much of the weight, so walls could be thinner, with more windows. It reportedly weighed a third as much as a comparable masonry building. It rose about 138 feet. Nervous city officials halted construction to check that it was safe. In 1891, two more floors went on top. So was it really the first? It was not the tallest building of its day, and its frame was not all steel. Iron-framed buildings had also appeared earlier, in England and New York. Economist Jason Barr calls the label a myth, built partly on Jenney's 1907 obituaries and a 1986 publicity push. The truth is shared among many builders. The building came down in 1931 to make way for the Field Building. A plaque placed there in 1932 calls Jenney the true father of the skyscraper. The crown is disputed. The idea clearly won.",
+   "photoCredits": [
+    {
+     "caption": "The Home Insurance Building in an 1885 color lithograph",
+     "label": "Library of Congress",
+     "url": "https://www.loc.gov/item/2010634573/",
+     "author": "Unknown"
+    },
+    {
+     "caption": "Chicago ruins after the Great Fire of October 1871",
+     "label": "Library of Congress",
+     "url": "https://www.loc.gov/item/2004682760/",
+     "author": "P. B. Greene"
+    },
+    {
+     "caption": "A later steel skeleton rising in New York, 1906: the same basic idea, taken further",
+     "label": "Library of Congress",
+     "url": "https://www.loc.gov/item/2004672366/",
+     "author": "Underwood & Underwood"
+    },
+    {
+     "caption": "A 1907 postcard of the building, with the two floors added in 1891",
+     "label": "Library of Congress",
+     "url": "https://www.loc.gov/item/2025665597/",
+     "author": "E. Phillips (publisher)"
+    },
+    {
+     "caption": "LaSalle Street, the heart of Chicago's financial district, in 1906",
+     "label": "Library of Congress",
+     "url": "https://www.loc.gov/item/2002698790/",
+     "author": "H. C. White Co."
+    },
+    {
+     "caption": "The Home Insurance Building in the 1920s, a few years before demolition",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Home_Insurance_Building.JPG",
+     "author": "Chicago Architectural Photographing Company"
+    },
+    {
+     "caption": "Entrance of the Field Building at 135 South LaSalle, on the old site",
+     "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Field_Building_135_S_LaSalle_Chicago.jpg",
+     "author": "Christopher Macsurak"
+    }
+   ]
+  },
+  {
+   "id": "geo-dust-bowl",
+   "type": "text",
+   "category": "Geography",
+   "title": "Black Sunday and the Dust Bowl",
+   "hook": "On April 14, 1935, a wall of dust swallowed the Plains in the worst storm of the decade.",
+   "year": "1930s",
+   "added": "2026-12-13",
+   "tags": [
+    "dust-bowl",
+    "black-sunday",
+    "great-plains",
+    "drought",
+    "soil-conservation"
+   ],
+   "sources": [
+    {
+     "title": "National Weather Service Dodge City: Black Sunday, April 14, 1935",
+     "url": "https://www.weather.gov/ddc/BlackSunday1935"
+    },
+    {
+     "title": "PBS American Experience: Dust Bowl and Drought",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought/"
+    },
+    {
+     "title": "Smithsonian Magazine: This 1,000-Mile-Long Storm Showed the Horror of Life in the Dust Bowl",
+     "url": "https://www.smithsonianmag.com/smart-news/1000-mile-long-storm-showed-horror-life-dust-bowl-180962847/"
+    },
+    {
+     "title": "History.com: A major Dust Bowl storm strikes",
+     "url": "https://www.history.com/this-day-in-history/a-major-dust-bowl-storm-strikes"
+    },
+    {
+     "title": "Wikipedia: Dust Bowl",
+     "url": "https://en.wikipedia.org/wiki/Dust_Bowl"
+    },
+    {
+     "title": "Library of Congress: Farm Security Administration photographs",
+     "url": "https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/"
+    }
+   ],
+   "lesson": "Natural hazards are often made worse by human choices. The Dust Bowl was a drought, but it was also the result of stripping land that was never meant to be bare.",
+   "meta": {
+    "Story": "Black Sunday and the Dust Bowl",
+    "ID": "geo-dust-bowl",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "5 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017783392/); Library of Congress (https://www.loc.gov/item/2017770640/); Library of Congress (https://www.loc.gov/item/2017760358/); Library of Congress (https://www.loc.gov/item/2017784226/); Library of Congress (https://www.loc.gov/item/2017770662/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-dust-bowl-0.jpg",
+     "caption": "Dust cloud rolling toward Lubbock, Texas, in 1939; storms like this recurred all decade",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017783392/"
+     }
+    },
+    {
+     "src": "media/geo-dust-bowl-1.jpg",
+     "caption": "Texas Panhandle farm near Dalhart, 1938, with its fields stripped and drifted over",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017770640/"
+     }
+    },
+    {
+     "src": "media/geo-dust-bowl-2.jpg",
+     "caption": "Wagon wheel and fence half-buried in drifted soil, Cimarron County, Oklahoma, 1936",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017760358/"
+     }
+    },
+    {
+     "src": "media/geo-dust-bowl-3.jpg",
+     "caption": "Windmill with broken blades beside a shed on an abandoned farm near Syracuse, Kansas, 1939",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017784226/"
+     }
+    },
+    {
+     "src": "media/geo-dust-bowl-4.jpg",
+     "caption": "Contour-plowed rows in a Texas Panhandle field, 1938, a method that slows erosion",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017770662/"
+     }
+    }
+   ],
+   "body": [
+    "On the morning of Sunday, April 14, 1935, the sky over the southern Plains was clear. By mid-afternoon, a wall of black dust was rolling across it. A cold front was pushing south, and as the wind rose it lifted loose topsoil by the ton. At Dodge City, Kansas, the cloud arrived at 2:49 p.m., an estimated 500 to 600 feet tall and moving 50 to 60 miles per hour. Visibility dropped to near zero. People remembered it as Black Sunday.",
+    "The storm began in Nebraska that morning and swept roughly 800 miles south, reaching Amarillo, Texas, in the early evening and the Mexican border region by about 4 a.m. Birds fled ahead of it, and many were found dead afterward. The Red Cross counted 17 deaths in Kansas from dust pneumonia and three from suffocation. The illness brought fever, chest pain and a hard cough.",
+    "Black Sunday was not the start of the trouble. The first recorded dust storm of the era came in September 1930, and a severe storm had already struck on April 10, 1935. Within days of Black Sunday, Associated Press reporter Robert Geiger described the stricken region, and the phrase \"Dust Bowl\" caught on. Some accounts credit a Kansas City editor with coining it while rewriting his story, so the credit is a little tangled.",
+    "The cause was not simply bad luck. Drought was real, with dry spells coming in waves through the decade. But for years farmers had also plowed up the deep-rooted native grasses that held the soil, helped by cheap gasoline tractors and combines, and cattle had grazed other lands bare. When the rain failed, the bare ground blew away. The Dust Bowl covered roughly 100 million acres, centered on the Texas and Oklahoma panhandles.",
+    "The storm helped turn public attention into action. Hugh Hammond Bennett had been leading a federal soil erosion agency since 1933. In 1935 it was renamed the Soil Conservation Service and placed in the Department of Agriculture, where it paid and coached farmers to plow along the contours, rotate crops and leave land idle. Later, the Civilian Conservation Corps planted more than 200 million trees in windbreaks across the Plains.",
+    "Many families did not wait for help. By 1940, about 2.5 million people had left the Plains states, according to the Weather Service and PBS; Wikipedia's estimate for 1930 to 1940 is higher, at about 3.5 million. Regular rain returned in the fall of 1939. The land recovered slowly, and the Dust Bowl remains a lesson in what happens when farming outruns the ground beneath it."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-dust-bowl.m4a"
+  },
+  {
+   "id": "geo-st-helens",
+   "type": "video",
+   "category": "Geography",
+   "title": "The Day a Mountain Lost Its Top",
+   "hook": "On May 18, 1980, Mount St. Helens shrank by about 1,300 feet in minutes.",
+   "year": "1980",
+   "added": "2026-12-13",
+   "tags": [
+    "volcano",
+    "mount-st-helens",
+    "washington",
+    "landslide",
+    "1980"
+   ],
+   "sources": [
+    {
+     "title": "USGS: 1980 Cataclysmic Eruption",
+     "url": "https://www.usgs.gov/volcanoes/mount-st-helens/1980-cataclysmic-eruption"
+    },
+    {
+     "title": "Wikipedia: 1980 eruption of Mount St. Helens",
+     "url": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
+    },
+    {
+     "title": "History.com: Mount St. Helens erupts",
+     "url": "https://www.history.com/this-day-in-history/mount-st-helens-erupts"
+    },
+    {
+     "title": "Wikimedia Commons: Category, 1980 eruption of Mount St. Helens (USGS photographs)",
+     "url": "https://commons.wikimedia.org/wiki/Category:1980_eruption_of_Mount_St._Helens"
+    }
+   ],
+   "lesson": "Warning signs can be unmistakable and still hide the exact form a disaster takes. Here, scientists saw the bulge grow, but the size and sideways direction of the blast were still a shock.",
+   "meta": {
+    "Story": "The Day a Mountain Lost Its Top",
+    "ID": "geo-st-helens",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Narrated reel \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "6 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:MSH80_bulge_on_north_side_04-27-80.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_plume_05-18-80.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:MSH80_st_helens_debris_avalanche_helicopter_09-16-80.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:MSH80_blowdown_smith_creek_09-24-80.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Mt_st_helens_ash_in_Columbia_Basin_after_1980_eruption.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:MSH80_st_helens_from_johnston_ridge_09-10-80.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Narration": "Kokoro-82M (free), voice bm_george",
+    "Video": "Ken Burns pan/zoom over real photos, Roboto captions, 720\u00d71280"
+   },
+   "video": {
+    "src": "media/geo-st-helens.mp4",
+    "poster": "media/geo-st-helens.jpg"
+   },
+   "paragraphs": [
+    "Through the spring of 1980, Mount St. Helens in Washington State rumbled with earthquakes. Scientists watched in alarm as its north flank swelled outward, day after day, like a balloon filling.",
+    "At 8:32 on the morning of May 18, a magnitude 5.1 earthquake struck. The bulging north side collapsed in the largest landslide in recorded history.",
+    "The slide released the pressure sealed inside the mountain. Rock and debris roared up to fourteen miles down the Toutle River valley.",
+    "Then a sideways blast, at least 300 miles per hour, swept across the forest. It flattened trees over more than 200 square miles, laying them down like matchsticks.",
+    "Ash climbed more than twelve miles high, and the wind carried it east. Spokane, about 250 miles away, fell into darkness at midday.",
+    "Fifty-seven people died. The mountain had lost about thirteen hundred feet of its summit, and the landscape around it was changed for good."
+   ],
+   "transcript": "Through the spring of 1980, Mount St. Helens in Washington State rumbled with earthquakes. Scientists watched in alarm as its north flank swelled outward, day after day, like a balloon filling. At 8:32 on the morning of May 18, a magnitude 5.1 earthquake struck. The bulging north side collapsed in the largest landslide in recorded history. The slide released the pressure sealed inside the mountain. Rock and debris roared up to fourteen miles down the Toutle River valley. Then a sideways blast, at least 300 miles per hour, swept across the forest. It flattened trees over more than 200 square miles, laying them down like matchsticks. Ash climbed more than twelve miles high, and the wind carried it east. Spokane, about 250 miles away, fell into darkness at midday. Fifty-seven people died. The mountain had lost about thirteen hundred feet of its summit, and the landscape around it was changed for good.",
+   "photoCredits": [
+    {
+     "caption": "North flank of Mount St. Helens bulging outward, April 27, 1980",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:MSH80_bulge_on_north_side_04-27-80.jpg",
+     "author": "Peter Lipman, USGS"
+    },
+    {
+     "caption": "Ash and steam billowing from Mount St. Helens during the May 18, 1980 eruption",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_plume_05-18-80.jpg",
+     "author": "Donald A. Swanson, USGS"
+    },
+    {
+     "caption": "Hummocky landslide debris below the broken mountain, with a helicopter for scale, September 1980",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:MSH80_st_helens_debris_avalanche_helicopter_09-16-80.jpg",
+     "author": "Tom Casadevall, USGS"
+    },
+    {
+     "caption": "Trees knocked flat in one direction by the blast, Smith Creek area, September 1980",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:MSH80_blowdown_smith_creek_09-24-80.jpg",
+     "author": "Lyn Topinka, USGS"
+    },
+    {
+     "caption": "A crust of 1980 volcanic ash over crop plants in a field in Washington's Columbia Basin",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Mt_st_helens_ash_in_Columbia_Basin_after_1980_eruption.jpg",
+     "author": "USDA"
+    },
+    {
+     "caption": "The broken summit and landslide plain seen from Johnston Ridge, September 1980",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:MSH80_st_helens_from_johnston_ridge_09-10-80.jpg",
+     "author": "Harry Glicken, USGS"
+    }
+   ]
+  },
+  {
+   "id": "inv-atlantic-cable",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Cable Under the Atlantic",
+   "hook": "It failed in 1858, snapped in 1865, and finally worked in 1866.",
+   "year": "1858\u20131866",
+   "added": "2026-12-13",
+   "tags": [
+    "telegraph",
+    "atlantic-cable",
+    "great-eastern",
+    "communication",
+    "19th-century"
+   ],
+   "sources": [
+    {
+     "title": "PBS American Experience: Cable timeline",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/cable-timeline/"
+    },
+    {
+     "title": "EBSCO Research Starters: First transatlantic cable completed",
+     "url": "https://www.ebsco.com/research-starters/history/first-transatlantic-cable-completed"
+    },
+    {
+     "title": "Wikipedia: Transatlantic telegraph cable",
+     "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+    },
+    {
+     "title": "Smithsonian Libraries: Bold and Cautious",
+     "url": "https://www.sil.si.edu/Exhibitions/Underwater-Web/uw-bold-and-cautious-03.htm"
+    }
+   ],
+   "lesson": "Early failures are information: the 1866 success rested on lessons about insulation, testing and sensitive receivers learned from two failed attempts.",
+   "meta": {
+    "Story": "The Cable Under the Atlantic",
+    "ID": "inv-atlantic-cable",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:H.M.S._Agamemnon_Laying_the_Atlantic_Telegraph_Cable_in_1858-_a_Whale_Crosses_the_Line_MET_DP801262.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Great_Eastern_RMG_PU6756.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Great_Eastern_1866.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Heart's_Content_Cable_Station.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-atlantic-cable-0.jpg",
+     "caption": "HMS Agamemnon paying out the 1858 cable, with a whale crossing the line (1858 watercolor)",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:H.M.S._Agamemnon_Laying_the_Atlantic_Telegraph_Cable_in_1858-_a_Whale_Crosses_the_Line_MET_DP801262.jpg"
+     }
+    },
+    {
+     "src": "media/inv-atlantic-cable-1.jpg",
+     "caption": "The Great Eastern, the huge steamship that laid the 1866 cable (c. 1858 watercolor, National Maritime Museum)",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_Eastern_RMG_PU6756.jpg"
+     }
+    },
+    {
+     "src": "media/inv-atlantic-cable-2.jpg",
+     "caption": "The Great Eastern at Heart's Content, Newfoundland, July 1866",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_Eastern_1866.jpg"
+     }
+    },
+    {
+     "src": "media/inv-atlantic-cable-3.jpg",
+     "caption": "The Heart's Content Cable Station in Newfoundland, where the 1866 cable landed",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heart's_Content_Cable_Station.JPG"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1858, a thin cable lay across the Atlantic seafloor, and for a few weeks Europe and North America could exchange messages in hours instead of the days or weeks a ship took. Then it went silent, and the world had to try again.",
+    "The idea belonged to a long chain of engineers and investors, including the American businessman Cyrus Field. An early attempt in 1857 ended when the cable snapped a few hundred miles out from Ireland. In 1858, ships finally laid a line from Ireland to Newfoundland, and the first public message was a greeting from Queen Victoria to President James Buchanan on August 16.",
+    "The wire was painfully slow. Sources disagree on the exact timing of the queen's 98-word message, but it took many hours to send. Cities in the United States still erupted in cannon fire, church bells and fireworks. One fireworks display even set New York's City Hall on fire.",
+    "The joy did not last. The cable carried several hundred messages (counts range from about 300 to 732) before signals faded in early September 1858. The cause is still argued. Chief electrician Wildman Whitehouse drove very high voltages through it, up to about 2,000 volts by one account, which likely damaged the insulation. But poor manufacturing and rough handling may have doomed it anyway. William Thomson, later Lord Kelvin, had designed a delicate mirror galvanometer to read faint signals at low power.",
+    "Seven years later, in 1865, the giant steamship Great Eastern, about 693 feet long, set out to lay a new cable. On August 2, it broke and vanished into the deep roughly 600 miles from Newfoundland.",
+    "In 1866 the ship tried again. Laying began on July 13, and on July 27 the cable came ashore at Heart's Content, Newfoundland. This one worked, at roughly eight words per minute, about eighty times faster than the 1858 line, according to one account. Weeks later, the Great Eastern also grappled up the lost 1865 cable, and two lines were soon working.",
+    "The lesson of the cable is as much about persistence as hardware: each failure taught engineers something about insulation, testing and sensitive receivers that the next attempt used."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-atlantic-cable.m4a"
+  },
+  {
+   "id": "inv-microwave",
+   "type": "video",
+   "category": "Inventions",
+   "title": "The Radar Tube That Cooked",
+   "hook": "A wartime radar engineer helped turn a radar part into the microwave oven.",
+   "year": "1945\u20131947",
+   "added": "2026-12-13",
+   "tags": [
+    "microwave",
+    "radar",
+    "raytheon",
+    "magnetron",
+    "percy-spencer",
+    "kitchen"
+   ],
+   "sources": [
+    {
+     "title": "Library of Congress blog: Microwaves",
+     "url": "https://blogs.loc.gov/inside_adams/2021/01/microwaves/"
+    },
+    {
+     "title": "Lemelson-MIT: Percy Spencer",
+     "url": "https://lemelson.mit.edu/resources/percy-spencer"
+    },
+    {
+     "title": "IEEE Spectrum: A history of the microwave oven",
+     "url": "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+    },
+    {
+     "title": "APS News: First patent for microwave",
+     "url": "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
+    },
+    {
+     "title": "Wikipedia: Percy Spencer",
+     "url": "https://en.wikipedia.org/wiki/Percy_Spencer"
+    }
+   ],
+   "lesson": "Curiosity turns a lucky observation into an invention only when someone investigates it, and famous origin stories deserve a second look.",
+   "meta": {
+    "Story": "The Radar Tube That Cooked",
+    "ID": "inv-microwave",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Narrated reel \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "6 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Exterior_view_of_SCR-584.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Magnetron_cutaway_drawing.png); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Microwave_oven_NS_Savannah_Baltimore_MD1.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Raytheon_RadaRange_NS_Savannah_MD1.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:NS_Savannah_microwave_oven_MD8.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Amana_Radarange_Microwave_Oven.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Narration": "Kokoro-82M (free), voice bf_emma",
+    "Video": "Ken Burns pan/zoom over real photos, Roboto captions, 720\u00d71280"
+   },
+   "video": {
+    "src": "media/inv-microwave.mp4",
+    "poster": "media/inv-microwave.jpg"
+   },
+   "paragraphs": [
+    "A candy bar melting in a man's pocket is said to have started the microwave oven. The tale is famous, but no reliable original record of it is known.",
+    "The real setting is solid. Percy Spencer, a self-taught engineer, worked at Raytheon, a major maker of magnetrons, the tubes that generate radar microwaves.",
+    "What is documented is paperwork. Raytheon filed a patent on October 8, 1945, for cooking food with microwaves. It claimed an egg could be hard-boiled with far less energy.",
+    "Stories of popping popcorn and an egg exploding in a kettle are told often, but they come from retellings, not records.",
+    "By 1947, the first Radarange was on the market, aimed at restaurants and ships. It stood nearly six feet tall and weighed roughly 750 pounds.",
+    "Homes had to wait. In 1967, Raytheon's Amana division sold a countertop Radarange for $495, and a wartime radar part finally reached the family kitchen."
+   ],
+   "transcript": "A candy bar melting in a man's pocket is said to have started the microwave oven. The tale is famous, but no reliable original record of it is known. The real setting is solid. Percy Spencer, a self-taught engineer, worked at Raytheon, a major maker of magnetrons, the tubes that generate radar microwaves. What is documented is paperwork. Raytheon filed a patent on October 8, 1945, for cooking food with microwaves. It claimed an egg could be hard-boiled with far less energy. Stories of popping popcorn and an egg exploding in a kettle are told often, but they come from retellings, not records. By 1947, the first Radarange was on the market, aimed at restaurants and ships. It stood nearly six feet tall and weighed roughly 750 pounds. Homes had to wait. In 1967, Raytheon's Amana division sold a countertop Radarange for $495, and a wartime radar part finally reached the family kitchen.",
+   "photoCredits": [
+    {
+     "caption": "SCR-584, a World War II U.S. Army radar set of the microwave-radar era",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_SCR-584.jpg",
+     "author": "Unknown"
+    },
+    {
+     "caption": "Cutaway drawing of a cavity magnetron",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Magnetron_cutaway_drawing.png",
+     "author": "Unknown"
+    },
+    {
+     "caption": "An early water-cooled Raytheon RadaRange oven in the galley of the nuclear ship NS Savannah",
+     "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Microwave_oven_NS_Savannah_Baltimore_MD1.jpg",
+     "author": "Acroterion"
+    },
+    {
+     "caption": "A RadaRange oven preserved aboard NS Savannah",
+     "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Raytheon_RadaRange_NS_Savannah_MD1.jpg",
+     "author": "Acroterion"
+    },
+    {
+     "caption": "Another Radarange unit in the NS Savannah galley",
+     "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:NS_Savannah_microwave_oven_MD8.jpg",
+     "author": "Acroterion"
+    },
+    {
+     "caption": "A later Amana Radarange countertop microwave",
+     "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Amana_Radarange_Microwave_Oven.jpg",
+     "author": "TaurusEmerald"
+    }
+   ]
+  },
+  {
+   "id": "inv-velcro",
+   "type": "idea",
+   "category": "Inventions",
+   "title": "Burrs, Hooks and Velcro",
+   "hook": "A walk with his dog taught an engineer how to make a fastener.",
+   "year": "1941\u20131955",
+   "added": "2026-12-13",
+   "tags": [
+    "biomimicry",
+    "velcro",
+    "invention",
+    "nature",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "WIPO: The Velcro IP Story",
+     "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story"
+    },
+    {
+     "title": "Lemelson-MIT: George de Mestral",
+     "url": "https://lemelson.mit.edu/resources/george-de-mestral"
+    },
+    {
+     "title": "Wikipedia: George de Mestral",
+     "url": "https://en.wikipedia.org/wiki/George_de_Mestral"
+    }
+   ],
+   "lesson": "Nature is a vast library of tested designs, but an observation only becomes an invention after years of engineering to make it work in the real world.",
+   "meta": {
+    "Story": "Burrs, Hooks and Velcro",
+    "ID": "inv-velcro",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "1 real photo / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Burdock_burrs_-_detail_of_hooks_-_geograph.org.uk_-_6577174.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "image": "media/inv-velcro.jpg",
+   "imageCredit": {
+    "label": "Wikimedia \u00b7 CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Burdock_burrs_-_detail_of_hooks_-_geograph.org.uk_-_6577174.jpg"
+   },
+   "idea": "Borrow Designs from Nature",
+   "story": "In 1941, Swiss engineer George de Mestral came home from a hunting trip in the mountains with his dog, both covered in burdock burrs. Instead of just picking them off, he looked at one under a microscope and saw hundreds of tiny hooks catching on loops in fabric. He spent eight to ten years (sources differ) turning that observation into a product, switching from cotton, which wore out, to nylon. The patent came in the 1950s, and he named the result Velcro.",
+   "try": "Next time something annoying sticks, grips or clings to you, look closely and ask why it works so well.",
+   "audio": "media/inv-velcro.m4a"
+  },
+  {
+   "id": "inv-wright-flyer",
+   "type": "text",
+   "category": "Inventions",
+   "title": "Twelve Seconds at Kitty Hawk",
+   "hook": "The first powered flight lasted less time than a TV commercial.",
+   "year": "1903",
+   "added": "2026-12-13",
+   "tags": [
+    "aviation",
+    "wright-brothers",
+    "kitty-hawk",
+    "flight",
+    "1903"
+   ],
+   "sources": [
+    {
+     "title": "National Park Service: The First Flight",
+     "url": "https://www.nps.gov/articles/firstflight.htm"
+    },
+    {
+     "title": "NASA: 120 Years Ago, the First Powered Flight at Kitty Hawk",
+     "url": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/"
+    },
+    {
+     "title": "Wikipedia: Wright Flyer",
+     "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+    },
+    {
+     "title": "Library of Congress: First flight, 120 feet in 12 seconds, 10:35 a.m.",
+     "url": "https://www.loc.gov/pictures/item/00652085/"
+    }
+   ],
+   "lesson": "Big breakthroughs often look small at first: the Wrights' tiny, hard-won hops proved a principle that others could then build on.",
+   "meta": {
+    "Story": "Twelve Seconds at Kitty Hawk",
+    "ID": "inv-wright-flyer",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/00652085/); Library of Congress (https://www.loc.gov/item/2001696490/); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Wright_Monument,_Kill_Devil_Hills.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Wright_Flyer_1903.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-wright-flyer-0.jpg",
+     "caption": "The Flyer just after liftoff on December 17, 1903, with the launching rail beneath it",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/00652085/"
+     }
+    },
+    {
+     "src": "media/inv-wright-flyer-1.jpg",
+     "caption": "The Wrights' 1903 machine outside the camp building at Kill Devil Hills",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001696490/"
+     }
+    },
+    {
+     "src": "media/inv-wright-flyer-2.jpg",
+     "caption": "The granite Wright Brothers National Memorial on Kill Devil Hill, North Carolina",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wright_Monument,_Kill_Devil_Hills.jpg"
+     }
+    },
+    {
+     "src": "media/inv-wright-flyer-3.jpg",
+     "caption": "The original 1903 Wright Flyer on display in a museum gallery",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wright_Flyer_1903.jpg"
+     }
+    }
+   ],
+   "body": [
+    "At 10:35 a.m. on December 17, 1903, on a windy beach near Kitty Hawk, North Carolina, Orville Wright lay down on the lower wing of a fragile biplane. His brother Wilbur ran alongside. The machine rolled down a short wooden rail and lifted off.",
+    "That first flight lasted 12 seconds and covered about 120 feet, less than the length of a modern jumbo jet. A stiff wind of about 27 miles per hour was blowing straight at the aircraft, so its speed over the ground was only around 7 mph. The headwind helped provide the lift.",
+    "The brothers had spent years on the problem. Bicycle builders from Dayton, Ohio, they tested gliders at these dunes, and a December 14 attempt had ended in a short stall. They also built their own engine, with help from their shop employee Charlie Taylor. It made about 12 horsepower and drove two propellers by chain.",
+    "Three more flights followed that morning as the brothers took turns. One account lists them as roughly 175 feet in 12 seconds and 200 feet in 15 seconds. The fourth and longest, flown by Wilbur, went 852 feet in 59 seconds.",
+    "Only a handful of people watched, five at the first flight, according to NASA. One was a local lifesaving-station man, John T. Daniels, who snapped the now-famous photograph of the Flyer just off the ground.",
+    "Minutes after the last landing, a gust caught the machine and tumbled it across the sand, wrecking it. It never flew again. The Wrights sent the wreckage home to Ohio, and it was later stored, flood-damaged in 1913, restored, loaned to London's Science Museum, and returned to the Smithsonian in 1948.",
+    "The first flights were not a finish line. They were a proof that a heavier-than-air machine could take off under its own power and be controlled in the air. The Wrights spent the next years making that practical."
+   ],
+   "minutes": 1,
+   "audio": "media/inv-wright-flyer.m4a"
+  },
+  {
+   "id": "med-john-snow",
+   "type": "video",
+   "category": "Medicine",
+   "title": "The Map That Found a Killer Pump",
+   "hook": "In 1854, a doctor counted cholera deaths street by street. The trail led to one pump.",
+   "year": "1854",
+   "added": "2026-12-13",
+   "tags": [
+    "cholera",
+    "epidemiology",
+    "maps",
+    "london",
+    "public-health"
+   ],
+   "sources": [
+    {
+     "title": "London Museum: John Snow, cholera and the Broad Street pump",
+     "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+    },
+    {
+     "title": "CDC MMWR: John Snow, MD (2004)",
+     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm"
+    },
+    {
+     "title": "UCLA Department of Epidemiology: The Broad Street Pump Outbreak (Snow's account)",
+     "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html"
+    },
+    {
+     "title": "Wikipedia: 1854 Broad Street cholera outbreak",
+     "url": "https://en.wikipedia.org/wiki/Broad_Street_Pump"
+    },
+    {
+     "title": "JSTOR Daily: John Snow and the Birth of Epidemiology",
+     "url": "https://daily.jstor.org/john-snow-and-the-birth-of-epidemiology"
+    },
+    {
+     "title": "National Geographic: Robert Koch, the 'bacteria hunter'",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/robert-koch-bacteria-tuberculosis-anthrax-cholera"
+    }
+   ],
+   "lesson": "Careful counting can beat the reigning theory. But be honest about what an intervention actually did: a dramatic fix can get credit for a decline that was already underway.",
+   "meta": {
+    "Story": "The Map That Found a Killer Pump",
+    "ID": "med-john-snow",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Narrated reel \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "6 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Map_showing_deaths_from_Cholera_in_Broad_Street..._Wellcome_L0063431.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Death%27s_Dispensary.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Broad_Street_(latterly_Broadwick_Street),_Soho,_with_a_white_Wellcome_L0028567.jpg); Wikimedia \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:John_Snow_memorial_and_pub.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Vibrio_cholerae.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Narration": "Kokoro-82M (free), voice am_michael",
+    "Video": "Ken Burns pan/zoom over real photos, Roboto captions, 720\u00d71280"
+   },
+   "video": {
+    "src": "media/med-john-snow.mp4",
+    "poster": "media/med-john-snow.jpg"
+   },
+   "paragraphs": [
+    "Starting on August 31, 1854, cholera killed about 500 people in ten days, almost all of them packed into a few streets of London's Soho. One doctor went looking for the reason.",
+    "Most experts blamed miasma, a poisonous bad air rising from filth. Physician John Snow had a different idea. He believed cholera spread through drinking water fouled by sewage.",
+    "Snow studied the death records and questioned families door to door. On his map, each death became a small black bar. The bars stacked up around one public pump on Broad Street.",
+    "The exceptions fit too. A nearby workhouse with its own well had few deaths. Brewery workers, who were given beer, did not drink the pump water and escaped serious illness.",
+    "On September 7, Snow took his evidence to the parish board. The next day, the pump's handle came off. But Snow himself noted that new cases had already dropped sharply, and many residents had fled.",
+    "The handle alone didn't end the outbreak. The evidence was the breakthrough. A local curate later traced the likely source: a sick baby's diapers rinsed into a cesspool about three feet from the well."
+   ],
+   "transcript": "Starting on August 31, 1854, cholera killed about 500 people in ten days, almost all of them packed into a few streets of London's Soho. One doctor went looking for the reason. Most experts blamed miasma, a poisonous bad air rising from filth. Physician John Snow had a different idea. He believed cholera spread through drinking water fouled by sewage. Snow studied the death records and questioned families door to door. On his map, each death became a small black bar. The bars stacked up around one public pump on Broad Street. The exceptions fit too. A nearby workhouse with its own well had few deaths. Brewery workers, who were given beer, did not drink the pump water and escaped serious illness. On September 7, Snow took his evidence to the parish board. The next day, the pump's handle came off. But Snow himself noted that new cases had already dropped sharply, and many residents had fled. The handle alone didn't end the outbreak. The evidence was the breakthrough. A local curate later traced the likely source: a sick baby's diapers rinsed into a cesspool about three feet from the well.",
+   "photoCredits": [
+    {
+     "caption": "Snow's map of the 1854 Soho outbreak, as printed in his 1855 book.",
+     "label": "Wikimedia \u00b7 CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Map_showing_deaths_from_Cholera_in_Broad_Street..._Wellcome_L0063431.jpg",
+     "author": "John Snow (map); Wellcome Collection (scan)"
+    },
+    {
+     "caption": "\"Death's Dispensary,\" an 1866 cartoon of a deadly parish water pump.",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Death%27s_Dispensary.jpg",
+     "author": "George John Pinwell (Fun magazine, August 18, 1866)"
+    },
+    {
+     "caption": "Each black bar is one death. The tallest stacks surround the Broad Street pump.",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+     "author": "John Snow"
+    },
+    {
+     "caption": "Broad Street, later Broadwick Street, with a white marker where the pump stood.",
+     "label": "Wikimedia \u00b7 CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Broad_Street_(latterly_Broadwick_Street),_Soho,_with_a_white_Wellcome_L0028567.jpg",
+     "author": "Wellcome Collection (unknown photographer)"
+    },
+    {
+     "caption": "A handle-less replica of the pump outside the John Snow pub, photographed in 2005.",
+     "label": "Wikimedia \u00b7 CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:John_Snow_memorial_and_pub.jpg",
+     "author": "Justinc"
+    },
+    {
+     "caption": "The cholera bacterium, Vibrio cholerae, was isolated in 1883, after Snow died.",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Vibrio_cholerae.jpg",
+     "author": "Tom Kirn, Ron Taylor, Louisa Howard (Dartmouth Electron Microscope Facility)"
+    }
+   ]
+  },
+  {
+   "id": "med-penicillin",
+   "type": "text",
+   "category": "Medicine",
+   "title": "Penicillin's Long Road From Mold to Medicine",
+   "hook": "Fleming found it in 1928. It took Oxford, Peoria and a moldy melon to make it a drug.",
+   "year": "1928\u20131945",
+   "added": "2026-12-13",
+   "tags": [
+    "penicillin",
+    "antibiotics",
+    "world-war-ii",
+    "illinois",
+    "fleming"
+   ],
+   "sources": [
+    {
+     "title": "PBS NewsHour: The real story behind the world's first antibiotic",
+     "url": "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic"
+    },
+    {
+     "title": "Smithsonian Magazine: A Most Miraculous Mold",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/a-most-miraculous-mold-180985449/"
+    },
+    {
+     "title": "USDA ARS: The Enduring Mystery of \"Moldy Mary\"",
+     "url": "https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary"
+    },
+    {
+     "title": "American Chemical Society: Penicillin Production through Deep-tank Fermentation",
+     "url": "https://acs.org/education/whatischemistry/landmarks/penicillin.html"
+    },
+    {
+     "title": "USDA ARS: Penicillin, opening the era of antibiotics",
+     "url": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/"
+    }
+   ],
+   "lesson": "A discovery is only the start. Penicillin needed chemists, technicians, farm-lab know-how and a lucky melon before it saved anyone, and popular stories tend to hand all the credit to one person.",
+   "meta": {
+    "Story": "Penicillin's Long Road From Mold to Medicine",
+    "ID": "med-penicillin",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "5 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16965.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Cucumis_melo_var._reticulatus_(photo_by_Scott_Bauer).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16959.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Alexander_Fleming_Laboratory_Museum.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Penicillium_notatum.png)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/med-penicillin-0.jpg",
+     "caption": "A technician sprays mold spores into flasks of corn steep medium in England, 1943.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16965.jpg"
+     }
+    },
+    {
+     "src": "media/med-penicillin-1.jpg",
+     "caption": "A cantaloupe like the one from a Peoria market that gave the world a super-producing mold.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Cucumis_melo_var._reticulatus_(photo_by_Scott_Bauer).jpg"
+     }
+    },
+    {
+     "src": "media/med-penicillin-2.jpg",
+     "caption": "Purified penicillin prepared for freeze-drying into powder in a British lab, 1943.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16959.jpg"
+     }
+    },
+    {
+     "src": "media/med-penicillin-3.jpg",
+     "caption": "Fleming's former lab at St. Mary's Hospital, London, is now a small museum.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexander_Fleming_Laboratory_Museum.jpg"
+     }
+    },
+    {
+     "src": "media/med-penicillin-4.jpg",
+     "caption": "Penicillium mold under a light microscope, its spores lined up in chains.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Penicillium_notatum.png"
+     }
+    }
+   ],
+   "body": [
+    "In September 1928, Alexander Fleming returned from a summer vacation to his cluttered lab at St. Mary's Hospital in London. A mold had contaminated one of his dishes of staphylococcus bacteria, and around it the bacteria had failed to grow. He later wrote that he \"certainly didn't plan to revolutionize all medicine.\"",
+    "Turning that mold juice into a medicine proved hard. In the early 1930s, Fleming and two young researchers tried to purify it and failed, and he did little more penicillin research after that.",
+    "At Oxford, pathologist Howard Florey, biochemist Ernst Chain and biochemist Norman Heatley took up the problem in the late 1930s. Heatley improvised mold-growing vessels from bottles and bedpans, and six women technicians, nicknamed the \"penicillin girls,\" turned out only a few milligrams a week. In 1940, infected mice given penicillin survived while untreated mice died.",
+    "Treating people needed far more. In one early case, a police officer began to recover, then died when the scarce supply ran out. Wartime Britain could not mass-produce the drug, so in the summer of 1941 Florey and Heatley flew to the United States with the mold.",
+    "They landed at the U.S. Department of Agriculture's Northern Regional Research Laboratory in Peoria, Illinois. There, the mold was grown in a brew made with corn steep liquor, a byproduct of corn processing, and submerged in deep fermentation tanks instead of shallow containers.",
+    "The lab also hunted for hungrier molds. In 1943, a moldy cantaloupe from a Peoria market produced a strain that made far more penicillin than Fleming's; sources give figures from six to 200 times as much. Its descendants became the parent stock of commercial penicillin, and in 2021 Illinois named it the official state microbe.",
+    "Who found the melon is less certain than the legend suggests. The usual hero is lab technician Mary Hunt, nicknamed \"Moldy Mary,\" based on news interviews and her own 1962 article. But the USDA itself calls the story uncertain. Lab notebooks did not always record who brought in which mold, and Peoria mycologist Kenneth Raper later credited an unnamed local woman who handed a cantaloupe to a guard.",
+    "In 1945, Fleming, Florey and Chain shared the Nobel Prize; Heatley was left out. In his Nobel lecture, Fleming warned that careless use of penicillin could breed resistant bacteria, a warning that still holds."
+   ],
+   "minutes": 2,
+   "audio": "media/med-penicillin.m4a"
+  },
+  {
+   "id": "med-semmelweis",
+   "type": "idea",
+   "category": "Medicine",
+   "title": "The Doctor Who Said: Wash Your Hands",
+   "hook": "In 1847, one rule cut deaths in a Vienna maternity ward by about 90%. Doctors balked.",
+   "year": "1847",
+   "added": "2026-12-13",
+   "tags": [
+    "handwashing",
+    "childbed-fever",
+    "vienna",
+    "evidence",
+    "public-health"
+   ],
+   "sources": [
+    {
+     "title": "Science History Institute: Ignaz Semmelweis",
+     "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/"
+    },
+    {
+     "title": "Best & Neuhauser / Loudon (PMC3807776): Ignaz Semmelweis and the birth of infection control",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776"
+    },
+    {
+     "title": "Wikipedia: Ignaz Semmelweis",
+     "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+    },
+    {
+     "title": "Wikipedia: Semmelweis reflex",
+     "url": "https://en.wikipedia.org/wiki/Semmelweis_reflex"
+    }
+   ],
+   "lesson": "Strong results can be ignored when no one can yet explain them, or when they make experts look bad. (The label 'Semmelweis reflex' for this came much later and is informal.) Judge evidence on its merits, and present it well: his slow publishing and harsh manner hurt his cause too.",
+   "meta": {
+    "Story": "The Doctor Who Said: Wash Your Hands",
+    "ID": "med-semmelweis",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "1 real photo / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Ignaz_Semmelweis_1861_Etiology_front_page.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "image": "media/med-semmelweis.jpg",
+   "imageCredit": {
+    "label": "Wikimedia \u00b7 Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ignaz_Semmelweis_1861_Etiology_front_page.jpg"
+   },
+   "idea": "Evidence Without a Theory",
+   "story": "In Vienna's maternity hospital, mothers in the doctors' ward died of childbed fever about three times as often as in the midwives' ward. In 1847 Ignaz Semmelweis suspected doctors carried something from autopsies to the women. From mid-May he made them scrub in chlorinated lime. Deaths fell from about 18% in April to near 1 to 2% that summer. Yet with no germ theory to explain it, and colleagues offended at being blamed, his idea was resisted.",
+   "try": "Think of one result you dismissed because you couldn't explain it. Write down what evidence would actually change your mind.",
+   "audio": "media/med-semmelweis.m4a"
+  },
+  {
+   "id": "med-smallpox",
+   "type": "text",
+   "category": "Medicine",
+   "title": "How the World Wiped Out Smallpox",
+   "hook": "A milkmaid's cowpox, a two-pronged needle and 184 years: how humans erased a killer.",
+   "year": "1796\u20131980",
+   "added": "2026-12-13",
+   "tags": [
+    "smallpox",
+    "vaccines",
+    "jenner",
+    "eradication",
+    "public-health"
+   ],
+   "sources": [
+    {
+     "title": "CDC: History of Smallpox",
+     "url": "https://www.cdc.gov/smallpox/about/history.html"
+    },
+    {
+     "title": "WHO: The only human disease to be eradicated so far (history of smallpox vaccination)",
+     "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+    },
+    {
+     "title": "WHO: Commemorating smallpox eradication (May 8, 2020)",
+     "url": "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases"
+    },
+    {
+     "title": "Encyclopedia.com: Ali Maow Maalin Survives the Last Endemic Smallpox Case",
+     "url": "https://www.encyclopedia.com/science/medical-magazines/ali-maow-maalin-survives-last-endemic-smallpox-case"
+    },
+    {
+     "title": "Dr Jenner's House, Museum and Garden (Berkeley)",
+     "url": "https://jennermuseum.com/"
+    },
+    {
+     "title": "Wikimedia Commons: The Cow-Pock (James Gillray, 1802)",
+     "url": "https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg"
+    }
+   ],
+   "lesson": "Big wins often come from simple, cheap tools plus relentless follow-up. Jenner's insight mattered, but eradication took 184 more years of logistics, tracking and cooperation.",
+   "meta": {
+    "Story": "How the World Wiped Out Smallpox",
+    "ID": "med-smallpox",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "5 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Edward_Jenner_Museum,_The_Chantry,_Church_Lane,_Berkeley,_England-9March2010.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Smallpox_vaccination_needle.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Smallpox_virus_virions_TEM_PHIL_1849.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/med-smallpox-0.jpg",
+     "caption": "James Gillray's 1802 cartoon mocking fears that cowpox vaccine would turn people into cows.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg"
+     }
+    },
+    {
+     "src": "media/med-smallpox-1.jpg",
+     "caption": "The Chantry in Berkeley, England, Edward Jenner's home, now a museum.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_Jenner_Museum,_The_Chantry,_Church_Lane,_Berkeley,_England-9March2010.jpg"
+     }
+    },
+    {
+     "src": "media/med-smallpox-2.jpg",
+     "caption": "The tip of a bifurcated needle, the simple tool behind mass vaccination.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccination_needle.jpg"
+     }
+    },
+    {
+     "src": "media/med-smallpox-3.jpg",
+     "caption": "A vial of freeze-dried smallpox vaccine, a syringe and a bifurcated needle, photographed in 2002.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg"
+     }
+    },
+    {
+     "src": "media/med-smallpox-4.jpg",
+     "caption": "Smallpox virus particles under an electron microscope, magnified about 370,000 times.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Smallpox_virus_virions_TEM_PHIL_1849.JPG"
+     }
+    }
+   ],
+   "body": [
+    "For thousands of years, smallpox was one of the most feared diseases on Earth. On average, about 3 of every 10 people who caught it died. The World Health Organization says it killed hundreds of millions of people over the centuries.",
+    "People had a risky defense long before vaccines. In variolation, material from a smallpox sore was scratched into the skin or breathed in. It usually caused a milder illness than catching the disease naturally, but fewer deaths was not the same as no deaths.",
+    "In England, country doctor Edward Jenner noticed that milkmaids who had caught cowpox, a mild illness from cows, seemed to be protected from smallpox. In May 1796 he tested the idea. He took matter from a cowpox sore of a milkmaid named Sarah Nelmes and inoculated 8-year-old James Phipps. That July he exposed the boy to smallpox matter. Phipps stayed healthy.",
+    "Cowpox vaccination spread, and so did suspicion. In 1802, the cartoonist James Gillray mocked fears of the new method with a print of patients sprouting little cows from their bodies.",
+    "Vaccination pushed smallpox out of many countries, yet it still raged across much of the world in the mid-1900s. The WHO launched an eradication program in 1959 and an intensified one in 1967. Its tools were humble: a sturdier freeze-dried vaccine and the bifurcated needle, a cheap two-pronged needle that was easy to use.",
+    "Strategy mattered as much as supplies. Teams hunted for every case, then vaccinated the people around it, a method called surveillance and containment. In 1970, an outbreak of more than 1,300 cases in southwest India was stopped within weeks through house-to-house searches.",
+    "The last natural case of the deadlier form, variola major, was a 3-year-old girl in Bangladesh in 1975. The last natural case of any kind was a hospital cook in Somalia, Ali Maow Maalin, in 1977. In 1978, a woman in Birmingham, England, died after an infection linked to a smallpox lab, the last known death from the disease.",
+    "On May 8, 1980, the World Health Assembly declared the world free of smallpox, after an intensified campaign the WHO says cost about $300 million. It is still the only human disease ever eradicated. Officially, live virus is now kept in just two labs: the CDC in Atlanta and the VECTOR institute in Russia."
+   ],
+   "minutes": 2,
+   "audio": "media/med-smallpox.m4a"
+  },
+  {
+   "id": "ocean-challenger-deep",
+   "type": "video",
+   "category": "Oceans",
+   "title": "Seven Miles Down in a Steel Ball",
+   "hook": "In 1960, two men rode a gasoline-filled float to the deepest place on Earth.",
+   "year": "1960",
+   "added": "2026-12-13",
+   "tags": [
+    "deep-sea",
+    "mariana-trench",
+    "us-navy",
+    "exploration",
+    "submersibles"
+   ],
+   "sources": [
+    {
+     "title": "Naval History and Heritage Command H-Gram 041-6: Trieste and the First Dive to Deepest Part of the Oceans",
+     "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html"
+    },
+    {
+     "title": "Office of Naval Research: Navy celebrates 60th anniversary of deepest ocean dive",
+     "url": "https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive"
+    },
+    {
+     "title": "Wikipedia: Trieste (bathyscaphe)",
+     "url": "https://en.wikipedia.org/wiki/Bathyscaphe_Trieste"
+    }
+   ],
+   "lesson": "Big firsts often rest on unglamorous engineering: a float, some iron pellets and a fail-safe that drops ballast if power fails. Plan your way home before you set out.",
+   "meta": {
+    "Story": "Seven Miles Down in a Steel Ball",
+    "ID": "ocean-challenger-deep",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Narrated reel \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "7 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:428-GX-KN-679_(24469478793).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:428-GX-KN-690_(24465648404).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:80-G-KN_691_(24469519783).jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Trieste_Museum1.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Narration": "Kokoro-82M (free), voice bm_daniel",
+    "Video": "Ken Burns pan/zoom over real photos, Roboto captions, 720\u00d71280"
+   },
+   "video": {
+    "src": "media/ocean-challenger-deep.mp4",
+    "poster": "media/ocean-challenger-deep.jpg"
+   },
+   "paragraphs": [
+    "On January 23, 1960, two men squeezed into a steel ball and sank toward the deepest spot in the ocean.",
+    "Their craft, the bathyscaphe Trieste, was mostly a huge float full of gasoline, which is lighter than water and barely compresses. The crew rode in a small sphere underneath.",
+    "Swiss scientist Auguste Piccard designed it, and it was built in Italy. The U.S. Navy bought it in 1958 and shipped it to Guam the next year.",
+    "To sink, it carried tons of iron pellets held in place by electromagnets. To come home, the crew simply let them go.",
+    "The tug USS Wandank towed Trieste out to sea. Despite rough waves, Navy Lieutenant Don Walsh and Jacques Piccard, the designer's son, climbed in.",
+    "The fall took 4 hours and 47 minutes. Past 30,000 feet, a sharp crack shook the cabin: an outer window had split. They kept going and touched bottom near 35,800 feet, almost seven miles down.",
+    "They stayed about 20 minutes before stirred-up silt clouded the view. Their report of a flatfish is now doubted. No one went back for 52 years. Trieste now rests in the Navy's museum in Washington."
+   ],
+   "transcript": "On January 23, 1960, two men squeezed into a steel ball and sank toward the deepest spot in the ocean. Their craft, the bathyscaphe Trieste, was mostly a huge float full of gasoline, which is lighter than water and barely compresses. The crew rode in a small sphere underneath. Swiss scientist Auguste Piccard designed it, and it was built in Italy. The U.S. Navy bought it in 1958 and shipped it to Guam the next year. To sink, it carried tons of iron pellets held in place by electromagnets. To come home, the crew simply let them go. The tug USS Wandank towed Trieste out to sea. Despite rough waves, Navy Lieutenant Don Walsh and Jacques Piccard, the designer's son, climbed in. The fall took 4 hours and 47 minutes. Past 30,000 feet, a sharp crack shook the cabin: an outer window had split. They kept going and touched bottom near 35,800 feet, almost seven miles down. They stayed about 20 minutes before stirred-up silt clouded the view. Their report of a flatfish is now doubted. No one went back for 52 years. Trieste now rests in the Navy's museum in Washington.",
+   "photoCredits": [
+    {
+     "caption": "Trieste just before its record dive, January 23, 1960, with USS Lewis behind",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg",
+     "author": "U.S. Navy"
+    },
+    {
+     "caption": "Trieste lifted from the water, about 1958\u201359: a long float above the crew sphere",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+     "author": "U.S. Navy Electronics Laboratory"
+    },
+    {
+     "caption": "October 5, 1959: a floating crane swings Trieste onto a ship bound for Guam",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:428-GX-KN-679_(24469478793).jpg",
+     "author": "U.S. Navy (National Museum of the U.S. Navy collection)"
+    },
+    {
+     "caption": "Guam, November 1959: iron shot is loaded aboard as Trieste's droppable ballast",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:428-GX-KN-690_(24465648404).jpg",
+     "author": "U.S. Navy (National Museum of the U.S. Navy collection)"
+    },
+    {
+     "caption": "November 1959: USS Wandank tows Trieste to sea for a test dive off Guam",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:80-G-KN_691_(24469519783).jpg",
+     "author": "U.S. Navy (National Museum of the U.S. Navy collection)"
+    },
+    {
+     "caption": "Modern sonar map of the Mariana Trench around the Challenger Deep",
+     "label": "Wikimedia \u00b7 CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg",
+     "author": "Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson"
+    },
+    {
+     "caption": "Trieste on display at the National Museum of the U.S. Navy in Washington, D.C.",
+     "label": "Wikimedia \u00b7 Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Trieste_Museum1.JPG",
+     "author": "Wahrig2003"
+    }
+   ]
+  },
+  {
+   "id": "ocean-hms-challenger",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The Voyage That Invented Oceanography",
+   "hook": "For 3\u00bd years, a British warship measured the sea and hauled up 4,700 new species.",
+   "year": "1872\u20131876",
+   "added": "2026-12-13",
+   "tags": [
+    "oceanography",
+    "science-history",
+    "victorian-era",
+    "deep-sea",
+    "exploration"
+   ],
+   "sources": [
+    {
+     "title": "National Oceanography Centre: The Challenger Expedition",
+     "url": "https://www.noc.ac.uk/who-we-are/our-history/the-challenger-expedition"
+    },
+    {
+     "title": "WHOI Dive and Discover: The Challenger Expedition",
+     "url": "https://divediscover.whoi.edu/history-of-oceanography/the-challenger-expedition"
+    },
+    {
+     "title": "History.com: How HMS Challenger found the Mariana Trench",
+     "url": "https://www.history.com/articles/mariana-trench-hms-challenger"
+    },
+    {
+     "title": "Cornell University Library: Report on the Scientific Results of the Voyage of HMS Challenger",
+     "url": "https://exhibits-prod.library.cornell.edu/challenging-the-deep/feature/report-on-the-scientific-results-of-the-voyage-of-hms-challenger"
+    }
+   ],
+   "lesson": "Breakthroughs can come from patient, repeated measurement as much as from flashes of genius. A careful method, applied the same way every time, adds up.",
+   "meta": {
+    "Story": "The Voyage That Invented Oceanography",
+    "ID": "ocean-hms-challenger",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:HMS_Challenger_(1858).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Radiolaria_(Challenger)_Plate_074.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Three_men_on_deck_of_the_H.M.S._Challenger_studying_Medusae,_jellyfish)_-_E._Gulland_;_Pearson,_sc_LCCN90713828.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Track_of_H.M.S._Challenger_Dec.r_1872_to_May_1876_-_UvA-BC_OTM_HB-KZL_62_04_07.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-hms-challenger-0.jpg",
+     "caption": "HMS Challenger, engraved for The Illustrated London News in December 1872",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:HMS_Challenger_(1858).jpg"
+     }
+    },
+    {
+     "src": "media/ocean-hms-challenger-1.jpg",
+     "caption": "Tiny radiolarians collected by Challenger, a plate from the expedition's official report",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Radiolaria_(Challenger)_Plate_074.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-hms-challenger-2.jpg",
+     "caption": "Engraving of men on Challenger's deck studying jellyfish from the catch",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Three_men_on_deck_of_the_H.M.S._Challenger_studying_Medusae,_jellyfish)_-_E._Gulland_;_Pearson,_sc_LCCN90713828.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-hms-challenger-3.jpg",
+     "caption": "Report chart: Challenger's track, 1872\u20131876, with surface seawater density in color",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Track_of_H.M.S._Challenger_Dec.r_1872_to_May_1876_-_UvA-BC_OTM_HB-KZL_62_04_07.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In 1872, most of the deep ocean had never been measured, sampled or mapped. Britain set out to take a systematic look at all of it.",
+    "The Royal Navy took HMS Challenger, a wooden warship with steam power and sails, and turned it into what is often called the first dedicated ocean research vessel. Fifteen of its 17 guns came out. Laboratories, microscopes and storage for specimens went in. A team of six scientists, led by naturalist Charles Wyville Thomson, sailed alongside more than 200 officers and sailors.",
+    "Challenger left England on December 21, 1872, and did not come home until May 24, 1876. Over those three and a half years it covered nearly 70,000 nautical miles across the Atlantic and Pacific.",
+    "The work was slow and repetitive. At 362 stations, the crew stopped the ship and measured the depth, took water temperatures at different levels, checked the currents, and hauled up mud and animals from the bottom. Depth was found the hard way, by lowering a weighted rope until it hit the seafloor.",
+    "On March 23, 1875, in the western Pacific near the Mariana Islands, the rope ran out to about 4,475 fathoms, nearly 27,000 feet. It was the deepest sounding anyone had made. The deepest spot in that trench is still called the Challenger Deep, after the ship.",
+    "The voyage also gave the first broad sketch of the ocean floor, including a long rise down the middle of the Atlantic now known as the Mid-Atlantic Ridge. And the nets brought up a flood of life from the depths: scientists eventually described about 4,700 new species.",
+    "Sorting it all took far longer than the voyage. The official report filled 50 volumes. Wyville Thomson oversaw it until his death in 1882, and his colleague John Murray finished the job; the last volume appeared in 1895. Murray called the results the greatest advance in knowing our planet since the great voyages of discovery of the 1400s and 1500s.",
+    "The expedition is often called the birth of oceanography. It produced some of the first systematic measurements of ocean temperatures and currents, and it pushed other countries to launch research voyages of their own."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-hms-challenger.m4a"
+  },
+  {
+   "id": "ocean-rubber-ducks",
+   "type": "idea",
+   "category": "Oceans",
+   "title": "The Bath Toys That Mapped the Sea",
+   "hook": "A 1992 cargo spill turned 28,800 bath toys into an accidental science experiment.",
+   "year": "1992",
+   "added": "2026-12-13",
+   "tags": [
+    "ocean-currents",
+    "accidents",
+    "citizen-science",
+    "pacific",
+    "learning"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Friendly Floatees spill",
+     "url": "https://en.wikipedia.org/wiki/Friendly_Floatees_spill"
+    },
+    {
+     "title": "Scientific American: How does a floating plastic duckie end up where it does?",
+     "url": "https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/"
+    },
+    {
+     "title": "University of Washington Magazine: How 61,000 floating Nikes helped an oceanographer find his calling",
+     "url": "https://magazine.washington.edu/?p=8326"
+    },
+    {
+     "title": "NOAA ocean gyres map (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Oceanic_gyres.png"
+    }
+   ],
+   "lesson": "Accidents can't be undone, but they can be studied. A mishap often runs an experiment you could never have arranged on purpose.",
+   "meta": {
+    "Story": "The Bath Toys That Mapped the Sea",
+    "ID": "ocean-rubber-ducks",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Lesson card \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "1 real photo / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Oceanic_gyres.png)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "image": "media/ocean-rubber-ducks.jpg",
+   "imageCredit": {
+    "label": "Wikimedia \u00b7 Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Oceanic_gyres.png"
+   },
+   "idea": "Treat Accidents as Data",
+   "story": "On January 10, 1992, a North Pacific storm knocked containers off the cargo ship Ever Laurel. Aboard were 28,800 bath toys: ducks, frogs, turtles and beavers. Oceanographers Curtis Ebbesmeyer and James Ingraham treated the spill as a giant experiment. Beachcombers reported finds, starting in Alaska that November, which helped test a computer model of ocean currents. Popular claims that the ducks later reached Britain are unproven; a famous 2007 \"find\" there turned out not to be one.",
+   "try": "Next time something goes wrong, write down one thing the mistake revealed that you couldn't have learned on purpose.",
+   "audio": "media/ocean-rubber-ducks.m4a"
+  },
+  {
+   "id": "ocean-titanic-found",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The Secret Mission That Found the Titanic",
+   "hook": "The 1985 Titanic discovery began as a classified Navy submarine survey.",
+   "year": "1985",
+   "added": "2026-12-13",
+   "tags": [
+    "titanic",
+    "shipwrecks",
+    "cold-war",
+    "deep-sea",
+    "us-navy"
+   ],
+   "sources": [
+    {
+     "title": "National Geographic: The secret Cold War mission behind the Titanic discovery",
+     "url": "https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard"
+    },
+    {
+     "title": "Woods Hole Oceanographic Institution: Titanic discovery",
+     "url": "https://www.whoi.edu/?p=597657"
+    },
+    {
+     "title": "History.com: Titanic's watery grave located",
+     "url": "https://www.history.com/news/titanics-watery-grave-located"
+    },
+    {
+     "title": "RNZ: How the iconic discovery of the Titanic unfolded",
+     "url": "https://www.rnz.co.nz/news/world/571721/how-the-iconic-discovery-of-the-titanic-unfolded"
+    },
+    {
+     "title": "Wikimedia Commons: Titanic wreck bow (NOAA, 2004)",
+     "url": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg"
+    }
+   ],
+   "lesson": "When the thing you're looking for is hard to spot, search for the evidence it leaves behind. A wider, easier target can lead you to the hard one.",
+   "meta": {
+    "Story": "The Secret Mission That Found the Titanic",
+    "ID": "ocean-titanic-found",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:RV_Knorr-port_side_(2012_Woods_Hole).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Detached_rusticles_hires.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-titanic-found-0.jpg",
+     "caption": "The Titanic's bow, photographed by the robot Hercules in June 2004, about 12,500 feet down",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-titanic-found-1.jpg",
+     "caption": "The Titanic leaving Southampton, England, on April 10, 1912",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-titanic-found-2.jpg",
+     "caption": "Research ship Knorr at Woods Hole in 2012; Ballard's team found the wreck from its deck in 1985",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:RV_Knorr-port_side_(2012_Woods_Hole).jpg"
+     }
+    },
+    {
+     "src": "media/ocean-titanic-found-3.jpg",
+     "caption": "Rust formations called rusticles, fallen below the starboard anchor (NOAA, 2003)",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Detached_rusticles_hires.jpg"
+     }
+    }
+   ],
+   "body": [
+    "For 73 years after it sank in 1912, taking more than 1,500 lives, the Titanic lay somewhere in the dark North Atlantic. Several searches came up empty. The team that finally found it in 1985 was, quietly, on a different job.",
+    "In 1982, oceanographer Robert Ballard of the Woods Hole Oceanographic Institution asked the U.S. Navy to pay for a new robotic camera system. The Navy agreed, with a catch. First he had to survey two lost nuclear submarines, the USS Thresher and USS Scorpion, which sank in the 1960s. The Navy wanted to know what had happened to their reactors. The Titanic hunt would be allowed only if time remained, and it doubled as a cover story.",
+    "Ballard photographed the Thresher in 1984 and examined the Scorpion in 1985. At the Scorpion site he noticed something useful: currents had spread light debris into a long trail across the seafloor. A trail is far bigger than a hull, and much easier to find.",
+    "That summer, a French team from the research institute IFREMER, led by engineer Jean-Louis Michel, went first. From the ship Le Suroit, they towed a side-scan sonar back and forth over the search area, like mowing a lawn. They searched a large part of the area without spotting the ship.",
+    "Then Ballard's team took over aboard the Navy-owned research ship Knorr, with about 12 days left for the search. They towed Argo, a sled carrying cameras and sonar that sent live video up to the ship. Instead of hunting for the hull, they ran wide survey lines, looking for debris.",
+    "In the early hours of September 1, 1985, the crew on watch saw wreckage on the screen. Someone sent the cook to wake Ballard. The team soon recognized one of the Titanic's huge boilers, then followed the debris to the ship itself, about 12,500 feet down. The bow and stern lay hundreds of yards apart, showing the ship had broken in two.",
+    "Ballard came back in 1986 in the crewed submersible Alvin, with a small robot named Jason Jr., and filmed the wreck up close. Later expeditions, including NOAA's in 2003 and 2004, have documented the slow decay of its steel.",
+    "Ballard later said the Navy never expected him to actually find the Titanic. The lesson he drew was simple: when the big object is hard to see, look for the trail it left behind."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-titanic-found.m4a"
+  },
+  {
+   "id": "space-earthrise",
+   "type": "text",
+   "category": "Space",
+   "title": "Earthrise: The Photo Nobody Planned",
+   "hook": "On Christmas Eve 1968, three men circling the Moon looked up and saw home.",
+   "year": "1968",
+   "added": "2026-12-13",
+   "tags": [
+    "apollo-8",
+    "earthrise",
+    "moon",
+    "nasa",
+    "photography"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Apollo 8, Christmas at the Moon",
+     "url": "https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon"
+    },
+    {
+     "title": "NASA Science: Apollo 8's Iconic Earthrise",
+     "url": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/"
+    },
+    {
+     "title": "NASA: Earthrise by NASA Astronaut Bill Anders",
+     "url": "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/"
+    },
+    {
+     "title": "National Geographic: Earthrise at 50, how it changed the world",
+     "url": "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"
+    },
+    {
+     "title": "Wikipedia: Earthrise",
+     "url": "https://en.wikipedia.org/wiki/Earthrise"
+    },
+    {
+     "title": "NASA Image Library: S68-56050, Launch of Apollo 8",
+     "url": "https://images.nasa.gov/details/S68-56050"
+    }
+   ],
+   "lesson": "The most valuable thing you bring back from a trip, or a project, may not be on the plan. Leave a little room to notice, and be ready to capture it when it happens.",
+   "meta": {
+    "Story": "Earthrise: The Photo Nobody Planned",
+    "ID": "space-earthrise",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "5 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/as08-14-2383); NASA (https://images.nasa.gov/details/as08-13-2329); NASA (https://images.nasa.gov/details/S68-56050); NASA (https://images.nasa.gov/details/as08-12-2196); NASA (https://images.nasa.gov/details/S68-56310)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/space-earthrise-0.jpg",
+     "caption": "Earthrise: Earth above the lunar horizon, photographed by Bill Anders on December 24, 1968.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as08-14-2383"
+     }
+    },
+    {
+     "src": "media/space-earthrise-1.jpg",
+     "caption": "The black-and-white Earthrise frame, taken moments before the color shots.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as08-13-2329"
+     }
+    },
+    {
+     "src": "media/space-earthrise-2.jpg",
+     "caption": "Apollo 8 lifts off on December 21, 1968, the first crewed Saturn V launch.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S68-56050"
+     }
+    },
+    {
+     "src": "media/space-earthrise-3.jpg",
+     "caption": "The crater Tsiolkovsky, about 93 miles wide, seen from Apollo 8 in lunar orbit.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as08-12-2196"
+     }
+    },
+    {
+     "src": "media/space-earthrise-4.jpg",
+     "caption": "The scorched Apollo 8 command module aboard the recovery ship USS Yorktown.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S68-56310"
+     }
+    }
+   ],
+   "body": [
+    "At 7:51 a.m. on December 21, 1968, a Saturn V rocket lifted off from Florida carrying Frank Borman, Jim Lovell and Bill Anders. It was the first time that giant rocket had flown with people aboard, and their goal was bold: to be the first humans to travel to the Moon and circle it.",
+    "Three days later, on Christmas Eve, Apollo 8 slipped into lunar orbit. The mission was about the Moon: the crew studied and photographed its gray, cratered surface as they looped around it, ten times in all.",
+    "Then, on the fourth pass according to National Geographic's account, something new appeared in the window: a blue and white Earth climbing over the stark lunar horizon. No human had ever watched it happen. \"Oh my God! Look at that picture over there!\" Anders called out.",
+    "What followed was about 90 seconds of scrambling. Anders snapped a black-and-white frame first. The crew hunted for a roll of color film, and Anders, using a Hasselblad camera, shot color views as Earth hung about five degrees above the horizon, some 240,000 miles away. NASA dates the famous frame to about 10:40 a.m. Houston time.",
+    "The picture most people know is turned roughly a quarter turn from how it was shot, so the Moon looks like ground and Earth looks like it is rising. In the original, the lunar horizon runs up one side.",
+    "That evening the crew read the first ten verses of Genesis on live television. Borman later recalled being told it would be the largest audience that had ever heard a human voice. On December 27, Apollo 8 splashed down in the Pacific and was hauled aboard the USS Yorktown.",
+    "The photo outlived the mission. It is often credited with helping spark the environmental movement, and nature photographer Galen Rowell called it \"the most influential environmental photograph ever taken.\" Men flew a quarter million miles to study the Moon, and the picture that stuck was of home."
+   ],
+   "minutes": 1,
+   "audio": "media/space-earthrise.m4a"
+  },
+  {
+   "id": "space-opportunity",
+   "type": "video",
+   "category": "Space",
+   "title": "The 90-Day Rover That Lasted 14 Years",
+   "hook": "Opportunity was built for about 90 days on Mars. It kept driving for 14 years.",
+   "year": "2004\u20132018",
+   "added": "2026-12-13",
+   "tags": [
+    "mars",
+    "rovers",
+    "nasa",
+    "jpl",
+    "exploration"
+   ],
+   "sources": [
+    {
+     "title": "NASA JPL: NASA's Opportunity Rover Mission on Mars Comes to End",
+     "url": "https://www.jpl.nasa.gov/news/nasas-opportunity-rover-mission-on-mars-comes-to-end/"
+    },
+    {
+     "title": "NASA Image Library: Opportunity's Last Message (PIA22929)",
+     "url": "https://images.nasa.gov/details/PIA22929"
+    },
+    {
+     "title": "NASA Image Library: Opportunity's Final Traverse Map (PIA23178)",
+     "url": "https://images.nasa.gov/details/PIA23178"
+    },
+    {
+     "title": "NASA Image Library: Opportunity Rover Surpasses Marathon Distance (PIA19157)",
+     "url": "https://images.nasa.gov/details/PIA19157"
+    },
+    {
+     "title": "NASA Image Library: Dust Storm Covers Opportunity (PIA22329)",
+     "url": "https://images.nasa.gov/details/PIA22329"
+    }
+   ],
+   "lesson": "Conservative design margins can pay off far beyond the plan. Build things to survive surprises, and a 'minimum mission' can become a long career.",
+   "meta": {
+    "Story": "The 90-Day Rover That Lasted 14 Years",
+    "ID": "space-opportunity",
+    "Version": "v1 \u00b7 Dec 13, 2026",
+    "Type": "Narrated reel \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "7 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA04928); NASA (https://images.nasa.gov/details/PIA05273); NASA (https://images.nasa.gov/details/PIA08812); NASA (https://images.nasa.gov/details/PIA20749); NASA (https://images.nasa.gov/details/PIA22329); NASA (https://images.nasa.gov/details/PIA22929); NASA (https://images.nasa.gov/details/PIA23178)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Narration": "Kokoro-82M (free), voice bf_isabella",
+    "Video": "Ken Burns pan/zoom over real photos, Roboto captions, 720\u00d71280"
+   },
+   "video": {
+    "src": "media/space-opportunity.mp4",
+    "poster": "media/space-opportunity.jpg"
+   },
+   "paragraphs": [
+    "NASA built the Opportunity rover to last about 90 Martian days and drive roughly 1,100 yards. It kept working for more than fourteen years.",
+    "It landed on January 24, 2004, on a flat plain called Meridiani Planum. Soon it found hematite, a mineral that typically forms with water, and odd little spheres nicknamed blueberries.",
+    "The clues piled up. NASA says Opportunity delivered definitive proof that liquid water existed on ancient Mars. Then it simply kept driving, from crater to crater.",
+    "In March 2015, its total distance passed the length of a marathon. It set the record for driving on another world, and once climbed a 32-degree slope.",
+    "Then, in June 2018, a dust storm grew until it wrapped around the planet. The sky over the solar-powered rover went dark.",
+    "On June 10, 2018, Opportunity sent its last data: a dark, speckled, unfinished picture of a hidden Sun. Engineers sent more than a thousand commands, hoping it would wake.",
+    "On February 13, 2019, NASA declared the mission over. Opportunity had driven more than 28 miles and outlived its plan about sixty times over."
+   ],
+   "transcript": "NASA built the Opportunity rover to last about 90 Martian days and drive roughly 1,100 yards. It kept working for more than fourteen years. It landed on January 24, 2004, on a flat plain called Meridiani Planum. Soon it found hematite, a mineral that typically forms with water, and odd little spheres nicknamed blueberries. The clues piled up. NASA says Opportunity delivered definitive proof that liquid water existed on ancient Mars. Then it simply kept driving, from crater to crater. In March 2015, its total distance passed the length of a marathon. It set the record for driving on another world, and once climbed a 32-degree slope. Then, in June 2018, a dust storm grew until it wrapped around the planet. The sky over the solar-powered rover went dark. On June 10, 2018, Opportunity sent its last data: a dark, speckled, unfinished picture of a hidden Sun. Engineers sent more than a thousand commands, hoping it would wake. On February 13, 2019, NASA declared the mission over. Opportunity had driven more than 28 miles and outlived its plan about sixty times over.",
+   "photoCredits": [
+    {
+     "caption": "Artist's concept of a Mars Exploration Rover, the design shared by Opportunity and Spirit",
+     "label": "NASA",
+     "url": "https://images.nasa.gov/details/PIA04928",
+     "author": "NASA/JPL/Cornell University/Maas Digital"
+    },
+    {
+     "caption": "Extreme close-up of the round 'blueberries' Opportunity found in the soil, 2004",
+     "label": "NASA",
+     "url": "https://images.nasa.gov/details/PIA05273",
+     "author": "NASA/JPL/Cornell/USGS"
+    },
+    {
+     "caption": "Part of Victoria Crater's rim seen from orbit in 2006, where Opportunity was exploring",
+     "label": "NASA",
+     "url": "https://images.nasa.gov/details/PIA08812",
+     "author": "NASA/JPL/University of Arizona"
+    },
+    {
+     "caption": "Opportunity's own view of Marathon Valley on the rim of Endeavour Crater, 2016",
+     "label": "NASA",
+     "url": "https://images.nasa.gov/details/PIA20749",
+     "author": "NASA/JPL-Caltech/Cornell/Arizona State University"
+    },
+    {
+     "caption": "Map of the growing 2018 dust storm; a blue dot marks Opportunity's location",
+     "label": "NASA",
+     "url": "https://images.nasa.gov/details/PIA22329",
+     "author": "NASA/JPL-Caltech/MSSS"
+    },
+    {
+     "caption": "The rover's last image: dark and noisy because dust blotted out the Sun",
+     "label": "NASA",
+     "url": "https://images.nasa.gov/details/PIA22929",
+     "author": "NASA/JPL-Caltech/Cornell/ASU"
+    },
+    {
+     "caption": "Opportunity's full route: 28.06 miles from Eagle Crater to Perseverance Valley",
+     "label": "NASA",
+     "url": "https://images.nasa.gov/details/PIA23178",
+     "author": "NASA/JPL-Caltech/MSSS"
+    }
+   ]
   }
  ]
 }
