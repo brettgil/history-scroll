@@ -408,7 +408,7 @@ function openInfo(s) {
 // ---- read aloud (free, on-device voices)
 const tts = window.speechSynthesis;
 let voices = [], speakingId = null;
-const voicePref = () => store.get('trueline.voice', '');
+const voicePref = () => '';   // voice picker removed: every story has recorded Kokoro audio; phone voice is a silent fallback
 function englishVoices() {
   return (tts ? tts.getVoices() : []).filter(v => /^en(-|_|$)/i.test(v.lang));
 }
@@ -421,16 +421,7 @@ function pickVoice() {
     - (/novelty|bells|bubbles|whisper|zarvox|trinoids|bad news|good news|organ|jester|cellos|wobble|albert|boing|superstar|bahh/i.test(v.name) ? 100 : 0);
   return list.sort((a, b) => score(b) - score(a))[0] || null;
 }
-function fillVoices() {
-  const sel = $('#voiceSel'); if (!sel) return;
-  const list = englishVoices().filter(v => !/novelty|bells|bubbles|whisper|zarvox|trinoids|bad news|good news|organ|jester|cellos|wobble|albert|boing|superstar|bahh/i.test(v.name));
-  const best = pickVoice();
-  sel.innerHTML = `<option value="">Automatic (best available${best ? ': ' + esc(best.name) : ''})</option>` +
-    list.map(v => `<option value="${esc(v.voiceURI)}">${esc(v.name)} · ${esc(v.lang)}</option>`).join('');
-  sel.value = voicePref();
-  if (!tts) sel.outerHTML = '<p class="set-note">This browser has no built-in voices.</p>';
-}
-if (tts) { tts.onvoiceschanged = fillVoices; tts.getVoices(); }
+if (tts) tts.getVoices();   // warm up the phone-voice fallback (used only if a story has no recorded audio)
 const narr = new Audio(); narr.preload = 'none';
 narr.addEventListener('ended', () => stopSpeaking());
 function stopSpeaking() {
@@ -461,7 +452,7 @@ document.addEventListener('click', e => {
   if (speakingId === id) return stopSpeaking();
   const s = all.find(x => x.id === id);
   if (s.type === 'idea') markRead(s.id);
-  if (s.audio && store.get('trueline.narrator', 'recorded') === 'recorded') {
+  if (s.audio) {
     stopSpeaking(); video.pause(); speakingId = id;
     document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
     narr.src = s.audio; narr.playbackRate = +store.get('trueline.rate', 1);
@@ -474,17 +465,10 @@ document.addEventListener('click', e => {
     : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
   speak(id, parts);
 }, true);
-if (/android/i.test(navigator.userAgent)) $('#androidTts').hidden = false;
-$('#menuBtn').addEventListener('click', () => { fillVoices(); openSheet('#settings'); });
-document.querySelectorAll('input[name=narrator]').forEach(r => {
-  r.checked = r.value === store.get('trueline.narrator', 'recorded');
-  r.addEventListener('change', () => store.set('trueline.narrator', r.value));
-});
-$('#voiceSel').addEventListener('change', e => store.set('trueline.voice', e.target.value));
+$('#menuBtn').addEventListener('click', () => openSheet('#settings'));
 $('#rateSel').value = store.get('trueline.rate', 1);
 $('#rateVal').textContent = (+$('#rateSel').value).toFixed(2).replace(/0$/, '') + '×';
 $('#rateSel').addEventListener('input', e => { store.set('trueline.rate', +e.target.value); $('#rateVal').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + '×'; });
-$('#voiceTest').addEventListener('click', () => speak('test', ['This is how true stories will sound when Trueline reads them to you.']));
 
 // ---- story details: popover + copy to clipboard for feedback
 function detailsText(s) {
