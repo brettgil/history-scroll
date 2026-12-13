@@ -20,13 +20,13 @@ let saved = store.get('trueline.saved', {});      // id -> time saved
 let lessons = store.get('trueline.lessons', {});  // id -> time a story's lesson was saved
 let all = [], order = [], view = [];
 let state = { cat: 'All', q: '', hideRead: store.get('trueline.hideRead', false) };
-let started = false, active = null, muted = store.get('trueline.muted', false), activeSince = 0;
-const positions = {};   // where each reel was left, so it resumes there
+let started = false;
+const positions = {};   // where each story's playback was left, so reopening resumes there
 
-// one shared <video>: after the first tap iOS lets this element play with sound
+// one shared <video> for reels, played inside the story page
 const video = document.createElement('video');
 video.playsInline = true; video.setAttribute('playsinline', ''); video.setAttribute('webkit-playsinline', '');
-video.preload = 'auto'; video.loop = false;   // play once; tap to replay
+video.preload = 'auto'; video.loop = false;
 
 const icons = {
   info: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>',
@@ -137,48 +137,28 @@ function lessonBox(s) {
   const on = !!lessons[s.id];
   return `<div class="box"><b>The lesson</b>${esc(s.lesson)}<button class="keep" data-keep="${esc(s.id)}" aria-pressed="${on}">${on ? '✓ Lesson saved' : '＋ Save lesson'}</button></div>`;
 }
+function durLabel(s) {
+  return s.secs ? `${Math.max(1, Math.round(s.secs / 60))} min` : s.minutes ? `${s.minutes} min` : 'Play';
+}
+function heroImg(s) { return s.type === 'video' ? s.video.poster : s.type === 'idea' ? s.image : s.gallery[0].src; }
+function reelLabel(s) { return `<span class="ai">${s.photoCredits ? 'Real photos · credits below' : 'AI illustration'}</span>`; }
+// every story type looks and works the same in the feed: tap anywhere to open it, then press play
 function cardHTML(s) {
   const isRead = read.has(s.id);
   const tag = `<button class="tag" data-act="details" aria-label="Story details">ⓘ ${esc(s.meta.Version.split(' ')[0])}</button>`;
   const kicker = `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}${tag}${isNew(s) ? '<span class="new">New</span>' : ''}${isRead ? readBadge() : ''}</div>`;
-  if (s.type === 'video') {
-    return `<article class="card" data-id="${esc(s.id)}" data-type="video">
-      <img class="bg" src="${esc(s.video.poster)}" alt="" loading="lazy" decoding="async">
-      <div class="shade"></div>
-      ${s.photoCredits ? '<span class="ai">Real photos · credits in ⓘ</span>' : '<span class="ai">AI illustration</span>'}
-      <div class="playstate"><span>${icons.play}</span><em>Tap to play</em></div>
-      <div class="meta">${kicker}<h2 class="title">${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p></div>
-      <div class="rail">
-        <button data-act="back" aria-label="Back 10 seconds">${icons.back}</button>
-        <button data-act="mute" aria-label="Sound">${muted ? icons.mute : icons.sound}</button>
-        <button data-act="info" aria-label="Transcript and sources">${icons.info}</button>
-        ${saveBtn(s)}
-      </div>
-      <div class="progress" data-act="seek"><i></i></div>
-    </article>`;
-  }
-  if (s.type === 'idea') {
-    return `<article class="card" data-id="${esc(s.id)}" data-type="idea">
-      <img class="bg" src="${esc(s.image)}" alt="" loading="lazy" decoding="async">
-      <div class="shade"></div>
-      ${imgTag({ credit: s.imageCredit, label: s.imageLabel })}
-      <div class="meta">${kicker}<h2 class="title">${esc(s.idea)}</h2>${bookLine(s)}<p class="hook">${esc(s.hook)}</p>
-        <button class="pill readbtn" data-act="read">${icons.book.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"')}Read the lesson</button> ${saveBtn(s, 'pill')}
-      </div>
-    </article>`;
-  }
-  return `<article class="card" data-id="${esc(s.id)}" data-type="text">
-    <img class="bg" src="${esc(s.gallery[0].src)}" alt="" loading="lazy" decoding="async">
+  const label = s.type === 'video' ? reelLabel(s).replace(' · credits below', '') : s.type === 'idea' ? imgTag({ credit: s.imageCredit, label: s.imageLabel }) : imgTag(s.gallery[0]);
+  return `<article class="card" data-id="${esc(s.id)}" data-type="${esc(s.type)}">
+    <img class="bg" src="${esc(heroImg(s))}" alt="" loading="lazy" decoding="async">
     <div class="shade"></div>
-    ${imgTag(s.gallery[0])}
-    <div class="meta">${kicker}<h2 class="title">${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p>
-      <button class="pill readbtn" data-act="read">${icons.book.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"')}Read the story · ${s.minutes} min</button> ${saveBtn(s, 'pill')}
+    ${label}
+    <div class="meta">${kicker}<h2 class="title">${esc(s.type === 'idea' ? s.idea : s.title)}</h2>${bookLine(s)}<p class="hook">${esc(s.hook)}</p>
+      <div class="row-btns"><span class="playbadge">${icons.play}${durLabel(s)}</span>${saveBtn(s, 'pill')}</div>
     </div>
   </article>`;
 }
 
 function render() {
-  detachVideo();
   view = order.filter(matches);
   if (state.cat === 'Saved') view.sort((a, b) => saved[b.id] - saved[a.id]);
   if (!view.length) {
@@ -188,84 +168,9 @@ function render() {
     feed.innerHTML = (state.cat === 'Saved' ? savedHeader() : '') + view.map(cardHTML).join('');
   }
   feed.scrollTop = 0;
-  observe();
 }
 
-// ---- active card tracking
-let io;
-function observe() {
-  io && io.disconnect();
-  io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting && e.intersectionRatio >= 0.6) activate(e.target); });
-  }, { root: feed, threshold: [0.6] });
-  feed.querySelectorAll('.card').forEach(c => io.observe(c));
-}
-
-function detachVideo() {
-  if (active && active.dataset.type === 'video' && video.currentTime && !video.ended) positions[active.dataset.id] = video.currentTime;
-  video.pause();
-  if (video.parentNode) video.parentNode.removeChild(video);
-  active = null;
-}
-
-function activate(card) {
-  if (active === card) return;
-  // a lesson card counts as read once you've spent a few seconds on it and swiped past
-
-  activeSince = Date.now();
-  if (speakingId && speakingId !== 'test' && $('#reader').hidden) stopSpeaking();
-  detachVideo();
-  active = card;
-  hold.delete(card.dataset.id);
-  const s = all.find(x => x.id === card.dataset.id);
-  if (!s) return;
-  if (s.type === 'idea') return;
-  if (s.type !== 'video') return;
-  if (video.getAttribute('src') !== s.video.src) { video.src = s.video.src; }
-  video.poster = s.video.poster;
-  video.muted = muted;
-  card.insertBefore(video, card.querySelector('.shade'));
-  const resumeAt = positions[s.id] || 0;
-  if (resumeAt) video.addEventListener('loadedmetadata', function f() { video.removeEventListener('loadedmetadata', f); if (active === card) video.currentTime = resumeAt; });
-  try { video.currentTime = resumeAt; } catch {}
-  showState(card, true);          // reels wait for a tap: no autoplay
-}
-
-function showState(card, paused) {
-  const ps = card.querySelector('.playstate');
-  if (!ps) return;
-  ps.querySelector('span').innerHTML = paused ? icons.play : icons.pause;
-  ps.classList.toggle('paused', paused);
-  ps.classList.add('show');
-  clearTimeout(ps._t);
-  if (!paused) ps._t = setTimeout(() => ps.classList.remove('show'), 500);
-}
-
-video.addEventListener('timeupdate', () => {
-  if (!active || !video.duration) return;
-  const p = video.currentTime / video.duration;
-  const bar = active.querySelector('.progress i'); if (bar) bar.style.width = (p * 100) + '%';
-  if (p >= 0.5) markRead(active.dataset.id);
-});
-let unlocking = false;
-video.addEventListener('play', () => { if (!unlocking && active) active.querySelector('.playstate')?.classList.remove('show'); });
-video.addEventListener('ended', () => { if (active) showState(active, true); });
-
-// ---- scrubbing: drag along the bottom bar
-feed.addEventListener('pointerdown', e => {
-  const bar = e.target.closest('.progress'); if (!bar || !active || !active.contains(bar) || !video.duration) return;
-  e.preventDefault();
-  const seek = ev => {
-    const r = bar.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
-    video.currentTime = p * video.duration; bar.querySelector('i').style.width = (p * 100) + '%';
-  };
-  seek(e); bar.classList.add('drag');
-  const up = () => { bar.classList.remove('drag'); window.removeEventListener('pointermove', seek); window.removeEventListener('pointerup', up); };
-  window.addEventListener('pointermove', seek); window.addEventListener('pointerup', up);
-});
-
-// ---- interactions
+// ---- interactions: tap anywhere on a card opens the story
 feed.addEventListener('click', e => {
   if (e.target.closest('a')) return;          // source links open on their own
   const card = e.target.closest('.card'); if (!card) return;
@@ -273,21 +178,7 @@ feed.addEventListener('click', e => {
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (act === 'unread') return setRead(s.id, false);
   if (act === 'details') return showDetails(s);
-  if (act === 'seek') return;
-  if (act === 'back') {
-    if (active === card) { video.currentTime = Math.max(0, video.currentTime - 10); if (video.paused) video.play().catch(() => {}); }
-    return;
-  }
-  if (act === 'mute') {
-    muted = !muted; video.muted = muted; store.set('trueline.muted', muted);
-    feed.querySelectorAll('[data-act=mute]').forEach(b => b.innerHTML = muted ? icons.mute : icons.sound);
-    return;
-  }
-  if (act === 'info') return openInfo(s);
-  if (act === 'read') return openReader(s);
-  if (s.type === 'video' && active === card) {
-    if (video.paused) { if (video.ended) video.currentTime = 0; video.play(); showState(card, false); } else { video.pause(); showState(card, true); }
-  }
+  openReader(s);
 });
 
 cats.addEventListener('click', e => {
@@ -311,25 +202,19 @@ let qt; q.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(()
 $('#startBtn').addEventListener('click', () => {
   started = true;
   $('#start').classList.add('hide');
-  // unlock audio on the shared element inside this tap
-  // unlock the shared player silently (iPhone needs one tap first); nothing starts playing
-  unlocking = true; video.muted = true;
-  video.play().then(() => { video.pause(); }).catch(() => {}).finally(() => { video.muted = muted; unlocking = false; if (active && active.dataset.type === 'video') showState(active, true); });
-  if (active && active.dataset.type === 'video') showState(active, true);
 });
 
 // ---- sheets
-let resumeAfter = false;
 function openSheet(id) {
-  resumeAfter = !video.paused; video.pause();
   const sh = $(id); const wasOpen = !sh.hidden; sh.hidden = false;
   const sc = sh.querySelector('.sheet-scroll');
   if (sc) { sc.scrollTop = 0; requestAnimationFrame(() => { sc.scrollTop = 0; }); }   // always open at the top
   if (!wasOpen) pushBack();   // "Next lesson" swaps content in an open panel: one back press still closes it
 }
 function closeSheet(sh) {
-  sh.hidden = true; stopSpeaking();
-  if (resumeAfter && active) video.play().catch(() => {});
+  sh.hidden = true;
+  if (sh.id === 'reader') stopPlayer();
+  stopSpeaking();
 }
 // Android back button / back swipe closes the open panel instead of leaving the app
 function pushBack() { try { history.pushState({ tl: 1 }, ''); } catch {} }
@@ -349,7 +234,7 @@ function toggleBtn(s) {
 }
 document.addEventListener('click', e => {
   const n = e.target.closest('[data-next]'); if (!n) return;
-  const s = all.find(x => x.id === n.dataset.next); if (s) { stopSpeaking(); openReader(s); }
+  const s = all.find(x => x.id === n.dataset.next); if (s) openReader(s);
 });
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-toggle-read]'); if (!b) return;
@@ -366,53 +251,158 @@ function sourcesHTML(s, ai) {
     <p class="note">${ai} ${s.book ? 'Checked against the sources above.' : 'Facts are from the sources above and were checked by a separate review.'}</p></div>`;
 }
 
+// ---- story page: same layout for every type. Picture area on top with one big play button,
+// text below. While narration plays the pictures move: articles slide through their photos,
+// lesson cards slowly pan and zoom their one picture, reels play their video.
+const ctrls = `<button class="bigplay" data-pl="toggle" aria-label="Play">${icons.play}</button>
+  <div class="pbar"><button data-pl="back" aria-label="Back 10 seconds">${icons.back}</button><div class="seek" data-pl="seek"><i></i></div><span class="time">0:00</span></div>`;
+function heroHTML(s) {
+  if (s.type === 'video') return `<div class="hero reel" data-kind="video"><div class="stage" data-pl="tap"><img class="still" src="${esc(s.video.poster)}" alt=""></div>${reelLabel(s)}${ctrls}</div>`;
+  if (s.type === 'idea') return `<div class="hero" data-kind="kb"><div class="stage" data-pl="tap"><img class="kb" src="${esc(s.image)}" alt=""></div>${imgTag({ credit: s.imageCredit, label: s.imageLabel })}${ctrls}</div>`;
+  return `<div class="hero" data-kind="slides"><div class="gallery" data-pl="tap">${s.gallery.map((g, i) => `<figure class="${i ? '' : 'on'}"><img src="${esc(g.src)}" alt="" ${i ? 'loading="lazy"' : ''}>${imgTag(g)}</figure>`).join('')}</div>${ctrls}</div>
+    <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div><p class="cap">${esc(s.gallery[0].caption || '')}</p>`;
+}
+const kick = s => `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>`;
 function openReader(s) {
+  stopPlayer();
   hold.delete(s.id);
   const sc = $('#readerScroll');
+  let body;
   if (s.type === 'idea') {
-    sc.innerHTML = `<div class="gallery"><figure><img src="${esc(s.image)}" alt="">${imgTag({ credit: s.imageCredit, label: s.imageLabel })}</figure></div>
-      <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
-      <h1>${esc(s.idea)}</h1>${bookLine(s)}
-      <div class="row-btns" style="margin:6px 0 14px"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
+    body = `<h1>${esc(s.idea)}</h1>${bookLine(s)}
+      <div class="row-btns" style="margin:6px 0 14px">${saveBtn(s, 'pill')}</div>
       <p>${esc(s.story)}</p>
       ${anecdoteBox(s)}
       ${lessonBox(s)}
       <div class="box try"><b>Try this</b>${esc(s.try)}</div>
       <div class="endmark" id="endmark">— End —</div>
       ${nextInBook(s) ? `<button class="pill nextles" data-next="${esc(nextInBook(s).id)}">Next lesson: ${esc(nextInBook(s).idea)} →</button>` : s.book ? `<p class="bookline">You finished ${esc(s.book.title)}.</p>` : ''}
-      ${sourcesHTML(s, picNote(s))}</div>`;
-    openSheet('#reader');
-    const end = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { markRead(s.id); end.disconnect(); } }, { root: sc, threshold: 0.5 });
-    end.observe(sc.querySelector('#endmark'));
-    return;
+      ${sourcesHTML(s, picNote(s))}`;
+  } else if (s.type === 'video') {
+    body = `<h1>${esc(s.title)}</h1>
+      <div class="row-btns" style="margin:6px 0 14px">${saveBtn(s, 'pill')}</div>
+      ${(s.paragraphs || [s.transcript]).map(p => `<p>${esc(p)}</p>`).join('')}
+      <div class="endmark" id="endmark">— End —</div>
+      ${photoCreditsHTML(s)}${sourcesHTML(s, s.photoCredits ? 'Video pictures are real photos and archival images, credited above.' : 'Video pictures are AI illustrations, not historical footage.')}`;
+  } else {
+    body = `<h1>${esc(s.title)}</h1>
+      <div class="row-btns" style="margin:6px 0 14px">${saveBtn(s, 'pill')}</div>
+      ${s.body.map(p => `<p>${esc(p)}</p>`).join('')}
+      <div class="endmark" id="endmark">— End —</div>
+      ${sourcesHTML(s, s.gallery.every(g => g.credit) ? 'Photos link to their sources.' : s.gallery.some(g => g.credit) ? 'Some pictures are real photos (linked to their source); the rest are AI illustrations.' : 'Pictures are AI illustrations, not historical photographs.')}`;
   }
-  sc.innerHTML = `<div class="gallery">${s.gallery.map(g => `<figure><img src="${esc(g.src)}" alt="" loading="lazy">${imgTag(g)}<figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
-    <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
-    <div class="article"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
-    <h1>${esc(s.title)}</h1>
-    <div class="row-btns" style="margin:6px 0 14px"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
-    ${s.body.map(p => `<p>${esc(p)}</p>`).join('')}
-    <div class="endmark" id="endmark">— End —</div>
-    ${sourcesHTML(s, s.gallery.every(g => g.credit) ? 'Photos link to their sources.' : s.gallery.some(g => g.credit) ? 'Some pictures are real photos (linked to their source); the rest are AI illustrations.' : 'Pictures are AI illustrations, not historical photographs.')}</div>`;
+  sc.innerHTML = heroHTML(s) + `<div class="article">${kick(s)}${body}</div>`;
   openSheet('#reader');
-  const gal = sc.querySelector('.gallery'), dots = sc.querySelectorAll('.dots i');
-  gal.addEventListener('scroll', () => {
-    const i = Math.round(gal.scrollLeft / gal.clientWidth);
-    dots.forEach((d, k) => d.classList.toggle('on', k === i));
-  }, { passive: true });
-  const end = new IntersectionObserver(es => {
-    if (es.some(x => x.isIntersecting)) { markRead(s.id); end.disconnect(); }
-  }, { root: sc, threshold: 0.5 });
+  setupPlayer(s, sc);
+  const end = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { markRead(s.id); end.disconnect(); } }, { root: sc, threshold: 0.5 });
   end.observe(sc.querySelector('#endmark'));
 }
 
-function openInfo(s) {
-  $('#infoScroll').innerHTML = `<div class="article info-pad"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
-    <h1>${esc(s.title)}</h1><p style="color:var(--dim);font-size:13px;letter-spacing:.1em;text-transform:uppercase">${s.type === 'idea' ? 'The story' : 'Transcript'}</p>
-    ${(s.paragraphs || [s.story]).map(p => `<p>${esc(p)}</p>`).join("")}${anecdoteBox(s)}
-    ${photoCreditsHTML(s)}${sourcesHTML(s, s.type === 'idea' ? picNote(s) : s.photoCredits ? 'Video pictures are real photos and archival images, credited above.' : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
-  openSheet('#info');
+// ---- the player
+const narr = new Audio(); narr.preload = 'none';
+let P = null;   // {s, hero, media, kind, n, slide, raf}
+const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+const rate = () => +store.get('trueline.rate', 1);
+function setupPlayer(s, sc) {
+  const hero = sc.querySelector('.hero');
+  P = { s, hero, kind: hero.dataset.kind, slide: 0, raf: 0, n: s.gallery ? s.gallery.length : 1 };
+  if (P.kind === 'video') {
+    P.media = video;
+    if (video.getAttribute('src') !== s.video.src) video.src = s.video.src;
+    video.poster = s.video.poster; video.muted = false;
+    hero.querySelector('.stage').prepend(video);
+  } else if (s.audio) {
+    P.media = narr;
+    if (narr.getAttribute('src') !== s.audio) { narr.src = s.audio; narr.preload = 'metadata'; }
+  } else P.media = null;   // no recording: phone voice, no progress bar
+  if (!P.media) hero.querySelector('.pbar').hidden = true;
+  const at = positions[s.id] || 0;
+  if (P.media && at) {
+    const go = () => { try { P.media.currentTime = at; } catch {} paint(); };
+    P.media.readyState >= 1 ? go() : P.media.addEventListener('loadedmetadata', go, { once: true });
+  }
+  if (P.kind === 'slides') {
+    const gal = hero.querySelector('.gallery');
+    gal.addEventListener('scroll', () => showSlide(Math.round(gal.scrollLeft / gal.clientWidth), false), { passive: true });
+  }
+  paint();
 }
+function stopPlayer() {
+  if (!P) return;
+  if (P.media) {
+    if (P.media.currentTime && !P.media.ended) positions[P.s.id] = P.media.currentTime; else delete positions[P.s.id];
+    P.media.pause();
+  }
+  if (video.parentNode) video.parentNode.removeChild(video);
+  cancelAnimationFrame(P.raf);
+  if (speakingId) stopSpeaking();
+  P = null;
+}
+function playing() { return P && (P.media ? !P.media.paused && !P.media.ended : speakingId === P.s.id); }
+function toggle() {
+  if (!P) return;
+  if (!P.media) {   // fallback: phone voice
+    if (speakingId === P.s.id) stopSpeaking(); else speak(P.s.id, ttsParts(P.s));
+    return paint();
+  }
+  const m = P.media;
+  if (m.paused || m.ended) {
+    if (m.ended) m.currentTime = 0;
+    m.playbackRate = rate();
+    m.play().catch(() => toast('Could not play audio'));
+  } else m.pause();
+}
+function showSlide(i, scroll) {
+  if (!P || P.kind !== 'slides') return;
+  i = Math.max(0, Math.min(P.n - 1, i));
+  if (i === P.slide && !scroll) return;
+  P.slide = i;
+  const h = P.hero, gal = h.querySelector('.gallery');
+  gal.querySelectorAll('figure').forEach((f, k) => f.classList.toggle('on', k === i));
+  $('#readerScroll').querySelectorAll('.dots i').forEach((d, k) => d.classList.toggle('on', k === i));
+  const cap = $('#readerScroll').querySelector('.cap'); if (cap) cap.textContent = P.s.gallery[i].caption || '';
+  if (scroll) gal.scrollTo({ left: i * gal.clientWidth, behavior: 'smooth' });
+}
+function paint() {
+  if (!P) return;
+  const on = playing(), h = P.hero;
+  h.classList.toggle('playing', on);
+  const big = h.querySelector('.bigplay');
+  big.innerHTML = on ? icons.pause : icons.play; big.setAttribute('aria-label', on ? 'Pause' : 'Play');
+  const m = P.media; if (!m) return;
+  const d = m.duration || P.s.secs || 0, t = m.currentTime || 0, p = d ? Math.min(1, t / d) : 0;
+  h.querySelector('.seek i').style.width = (p * 100) + '%';
+  h.querySelector('.time').textContent = on || t ? `${fmt(t)} / ${fmt(d)}` : fmt(d);
+  if (P.kind === 'kb') h.querySelector('.kb').style.transform = `scale(${1.02 + 0.16 * p}) translate(${-3 * p}%, ${-2.5 * p}%)`;
+  if (P.kind === 'slides' && on && !P.dragging) { const i = Math.floor(p * P.n); if (i !== P.slide) showSlide(i, true); }
+  if (p >= 0.5) markRead(P.s.id);
+}
+function loop() { paint(); if (playing()) P.raf = requestAnimationFrame(loop); }
+[video, narr].forEach(m => {
+  m.addEventListener('play', () => { if (P && P.media === m) { cancelAnimationFrame(P.raf); loop(); } });
+  ['pause', 'ended', 'loadedmetadata', 'seeked'].forEach(ev => m.addEventListener(ev, () => { if (P && P.media === m) paint(); }));
+  m.addEventListener('ended', () => { if (P && P.media === m) delete positions[P.s.id]; });
+});
+$('#reader').addEventListener('click', e => {
+  const b = e.target.closest('[data-pl]'); if (!b || !P || e.target.closest('a')) return;
+  const a = b.dataset.pl;
+  if (a === 'toggle' || a === 'tap') toggle();
+  if (a === 'back' && P.media) { P.media.currentTime = Math.max(0, P.media.currentTime - 10); paint(); }
+});
+// drag along the bar to seek
+$('#reader').addEventListener('pointerdown', e => {
+  const bar = e.target.closest('.seek'); if (!bar || !P || !P.media || !(P.media.duration || P.s.secs)) return;
+  e.preventDefault(); P.dragging = true;
+  const seek = ev => {
+    const r = bar.getBoundingClientRect(), p = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
+    try { P.media.currentTime = p * (P.media.duration || P.s.secs); } catch {}
+    paint();
+    if (P.kind === 'slides') showSlide(Math.floor(p * P.n), true);
+  };
+  seek(e); bar.classList.add('drag');
+  const up = () => { bar.classList.remove('drag'); if (P) P.dragging = false; window.removeEventListener('pointermove', seek); window.removeEventListener('pointerup', up); };
+  window.addEventListener('pointermove', seek); window.addEventListener('pointerup', up);
+});
 
 // ---- read aloud (free, on-device voices)
 const tts = window.speechSynthesis;
@@ -431,20 +421,15 @@ function pickVoice() {
   return list.sort((a, b) => score(b) - score(a))[0] || null;
 }
 if (tts) tts.getVoices();   // warm up the phone-voice fallback (used only if a story has no recorded audio)
-const narr = new Audio(); narr.preload = 'none';
-narr.addEventListener('ended', () => stopSpeaking());
 function stopSpeaking() {
   if (tts) tts.cancel();
-  narr.pause();
-  if (speakingId) document.querySelectorAll(`[data-listen="${speakingId}"]`).forEach(b => b.innerHTML = icons.speak + ' Listen');
   speakingId = null;
+  paint();
 }
 function speak(id, parts) {
   stopSpeaking();
   if (!tts) return toast('No voices on this device');
-  video.pause();
   speakingId = id;
-  document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
   const v = pickVoice(), rate = +store.get('trueline.rate', 1);
   parts.filter(Boolean).forEach((t, i, arr) => {        // one utterance per paragraph: iOS cuts off long ones
     const u = new SpeechSynthesisUtterance(t);
@@ -454,30 +439,15 @@ function speak(id, parts) {
     tts.speak(u);
   });
 }
-document.addEventListener('click', e => {
-  const b = e.target.closest('[data-listen]'); if (!b) return;
-  e.stopPropagation();
-  const id = b.dataset.listen;
-  if (speakingId === id) return stopSpeaking();
-  const s = all.find(x => x.id === id);
-  if (s.type === 'idea') markRead(s.id);
-  if (s.audio) {
-    stopSpeaking(); video.pause(); speakingId = id;
-    document.querySelectorAll(`[data-listen="${id}"]`).forEach(b => b.innerHTML = icons.stop + ' Stop');
-    narr.src = s.audio; narr.playbackRate = +store.get('trueline.rate', 1);
-    narr.play().catch(() => { stopSpeaking(); toast('Could not play audio'); });
-    return;
-  }
-  if (s.type === 'idea') markRead(s.id);
-  const parts = s.type === 'idea'
+function ttsParts(s) {
+  return s.type === 'idea'
     ? [s.idea + '.', ...(s.book ? [`From ${s.book.title}, by ${s.book.author}.`] : []), s.story, ...(s.anecdote ? ['The story. ' + s.anecdote.title + '. ' + s.anecdote.text] : []), 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
-    : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
-  speak(id, parts);
-}, true);
+    : [s.title + '.', ...(s.body || [s.transcript]), s.lesson ? 'The lesson. ' + s.lesson : ''];
+}
 $('#menuBtn').addEventListener('click', () => openSheet('#settings'));
 $('#rateSel').value = store.get('trueline.rate', 1);
 $('#rateVal').textContent = (+$('#rateSel').value).toFixed(2).replace(/0$/, '') + '×';
-$('#rateSel').addEventListener('input', e => { store.set('trueline.rate', +e.target.value); $('#rateVal').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + '×'; });
+$('#rateSel').addEventListener('input', e => { store.set('trueline.rate', +e.target.value); if (P && P.media) P.media.playbackRate = +e.target.value; $('#rateVal').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + '×'; });
 
 // ---- story details: popover + copy to clipboard for feedback
 function detailsText(s) {
@@ -560,16 +530,11 @@ function savedHeader(empty) {
       </button></li>`).join('')}</ul>`}
   </div></div>`;
 }
-// tap a saved item: jump to its card and play it (reel), open it (article), or show it (lesson card)
+// tap a saved item: open its story page
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-open]'); if (!b) return;
   e.stopPropagation();
-  const id = b.dataset.open, s = all.find(x => x.id === id);
-  const card = feed.querySelector(`.card[data-id="${id}"]`); if (!card) return;
-  card.scrollIntoView({ behavior: 'instant', block: 'start' });
-  activate(card);
-  if (s.type === 'video') { video.muted = muted; if (video.ended) video.currentTime = 0; video.play().catch(() => showState(card, true)); }
-  else if (s.type === 'text') openReader(s);
+  const s = all.find(x => x.id === b.dataset.open); if (s) openReader(s);
 }, true);
 function openLessons() {
   const list = Object.entries(lessons).sort((a, b) => b[1] - a[1]).map(([id]) => all.find(x => x.id === id)).filter(Boolean);

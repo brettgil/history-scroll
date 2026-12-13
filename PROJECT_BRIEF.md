@@ -31,10 +31,12 @@ Code + content: GitHub `brettgil/history-scroll` (public; GitHub Pages from `mai
 
 ## App behavior Brett chose
 - Feed starts random, unread first; category chips + search; "Hide read".
-- Read = reel watched 50% / article or lesson scrolled to the end (or Listen). No "marked as read" toast.
-- Reels never autoplay: big gold "Tap to play"; play once, no loop; remember position and mute.
-- Listen button above the text: recorded voice by default, phone voice optional (Settings). Default phone voice
-  Daniel (en-GB). iPhone Safari can't use downloaded Premium voices.
+- Read = narration/video played 50%, or story page scrolled to the end. No "marked as read" toast.
+- One experience for every type (Brett 2026-12-13): tap any feed card -> story page -> big gold play button over the
+  picture area. Nothing autoplays. While playing, pictures move: articles slide through their photos (spread over
+  the narration), lesson cards slowly pan/zoom their one picture, reels play their video. Tap picture = pause;
+  drag bar to seek; back 10s; position remembered. Feed badge "▶ N min" comes from `secs` (run tools/durations.py
+  after adding stories).
 - Saved: ribbon icon; Saved chip shows a tappable text list; "Save lesson"; My lessons; Copy list.
 - ⓘ version tag/details popover (manual Copy) behind a Settings debug switch — must be OFF by default before any
   public release.
