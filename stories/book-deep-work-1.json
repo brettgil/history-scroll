@@ -23,11 +23,21 @@
     {
       "title": "Deep Work book notes (Graham Mann)",
       "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+      "title": "Bollingen Tower (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bollingen_Tower"
+    },
+    {
+      "title": "In Jung's footsteps (hidden europe)",
+      "url": "https://hiddeneurope.co.uk/letter-from-europe/posts/in-jungs-footsteps"
     }
   ],
   "claims": [
     "Deep work is distraction-free concentration that pushes cognitive limits and creates value; shallow work is logistical and easy to replicate (https://www.mindtools.com/adoguzc/deep-work/)",
-    "The deep work hypothesis: it is becoming rarer exactly as it becomes more valuable (https://grahammann.net/book-notes/deep-work-cal-newport)"
+    "The deep work hypothesis: it is becoming rarer exactly as it becomes more valuable (https://grahammann.net/book-notes/deep-work-cal-newport)",
+    "Jung bought land at Bollingen on the Obersee (Lake Zurich) in 1922 and built a round stone tower in 1923, with additions later; spent several months a year there (https://en.wikipedia.org/wiki/Bollingen_Tower)",
+    "The tower had no electric lighting or telephone; water was pumped from a well (https://hiddeneurope.co.uk/letter-from-europe/posts/in-jungs-footsteps)"
   ],
   "book": {
     "id": "deep-work",
@@ -37,8 +47,14 @@
     "of": 4
   },
   "idea": "Deep Work Is Rare and Valuable",
-  "story": "Newport splits work into two kinds. Deep work is focused, distraction-free effort that stretches your ability and produces something hard to copy. Shallow work is logistics: email, scheduling and tasks almost anyone could do, often while distracted. His bet is that deep work is getting rarer at the same moment it's getting more valuable, so people who build the habit will stand out.",
+  "story": "Newport splits work into two kinds. Deep work is focused, distraction-free effort that pushes your ability to its limit and produces something that's hard to copy: a clear piece of writing, a hard bug fixed, a new skill learned. Shallow work is logistics: email, meetings, scheduling, tasks almost anyone could do, often while half-distracted. His bet is that deep work is getting rarer, as phones and chat eat our attention, at the same moment it's getting more valuable. People who build the habit will stand out.",
   "lesson": "Focus is an advantage precisely because so few people guard it.",
   "try": "Look back at today: how many hours were deep, and how many were shallow?",
-  "art": "deep-work/rare-valuable"
+  "art": "deep-work/rare-valuable",
+  "anecdote": {
+    "title": "The psychologist who built a tower",
+    "fromBook": true,
+    "text": "In 1922, the Swiss psychiatrist Carl Jung bought a plot of land on the shore of Lake Zurich, in the village of Bollingen. The next year he began building a round stone tower there, and he kept adding to it for decades. It had no electric lighting or telephone, and water was pumped from a well. Jung spent several months of each year in this retreat. Newport opens his book with it as an example of someone deliberately protecting the conditions for deep thinking."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }

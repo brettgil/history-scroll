@@ -54,6 +54,10 @@ function bookLine(s) {
 function nextInBook(s) {
   return s.book && all.find(x => x.book && x.book.id === s.book.id && x.book.n === s.book.n + 1);
 }
+function anecdoteBox(s) {
+  const a = s.anecdote; if (!a) return '';
+  return `<div class="box story"><b>The story${a.fromBook ? '' : ' · from outside the book'}</b><strong>${esc(a.title)}</strong>${esc(a.text)}</div>`;
+}
 function picNote(s) {
   return s.book ? 'The picture is an original illustration. This card sums up one of the book’s ideas in our own words; read the book for the full argument.' : 'The picture is an AI illustration.';
 }
@@ -113,7 +117,7 @@ function matches(s) {
   else if (state.cat !== 'All' && s.category !== state.cat) return false;
   if (state.hideRead && read.has(s.id)) return false;
   if (!state.q) return true;
-  const hay = [s.title, s.hook, s.category, s.year, ...(s.tags || []), s.transcript || '', s.story || '', s.lesson || '', s.idea || '', s.book ? s.book.title + ' ' + s.book.author : '', ...(s.body || [])].join(' ').toLowerCase();
+  const hay = [s.title, s.hook, s.category, s.year, ...(s.tags || []), s.transcript || '', s.story || '', s.lesson || '', s.idea || '', s.anecdote ? s.anecdote.title + ' ' + s.anecdote.text : '', s.book ? s.book.title + ' ' + s.book.author : '', ...(s.body || [])].join(' ').toLowerCase();
   return state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
 }
 
@@ -367,6 +371,7 @@ function openReader(s) {
       <h1>${esc(s.idea)}</h1>${bookLine(s)}
       <div class="row-btns" style="margin:6px 0 14px"><button class="pill listen" data-listen="${esc(s.id)}">${icons.speak} Listen</button>${saveBtn(s, 'pill')}</div>
       <p>${esc(s.story)}</p>
+      ${anecdoteBox(s)}
       ${lessonBox(s)}
       <div class="box try"><b>Try this</b>${esc(s.try)}</div>
       <div class="endmark" id="endmark">— End —</div>
@@ -400,7 +405,7 @@ function openReader(s) {
 function openInfo(s) {
   $('#infoScroll').innerHTML = `<div class="article info-pad"><div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>
     <h1>${esc(s.title)}</h1><p style="color:var(--dim);font-size:13px;letter-spacing:.1em;text-transform:uppercase">${s.type === 'idea' ? 'The story' : 'Transcript'}</p>
-    ${(s.paragraphs || [s.story]).map(p => `<p>${esc(p)}</p>`).join('')}
+    ${(s.paragraphs || [s.story]).map(p => `<p>${esc(p)}</p>`).join("")}${anecdoteBox(s)}
     ${sourcesHTML(s, s.type === 'idea' ? picNote(s) : 'Video pictures are AI illustrations, not historical footage.')}</div>`;
   openSheet('#info');
 }
@@ -461,7 +466,7 @@ document.addEventListener('click', e => {
   }
   if (s.type === 'idea') markRead(s.id);
   const parts = s.type === 'idea'
-    ? [s.idea + '.', ...(s.book ? [`From ${s.book.title}, by ${s.book.author}.`] : []), s.story, 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
+    ? [s.idea + '.', ...(s.book ? [`From ${s.book.title}, by ${s.book.author}.`] : []), s.story, ...(s.anecdote ? ['The story. ' + s.anecdote.title + '. ' + s.anecdote.text] : []), 'The lesson. ' + s.lesson, 'Try this. ' + s.try]
     : [s.title + '.', ...s.body, s.lesson ? 'The lesson. ' + s.lesson : ''];
   speak(id, parts);
 }, true);

@@ -11,6 +11,7 @@ for f in sorted(glob.glob('stories/book-*.json')):
     s = json.load(open(f)); sid = s['id']
     assert os.path.exists(f'media/{sid}.jpg'), 'missing art ' + sid
     item = {k: s[k] for k in ('id', 'type', 'category', 'title', 'hook', 'year', 'added', 'tags', 'sources', 'lesson', 'book', 'idea', 'story', 'try')}
+    if s.get('anecdote'): item['anecdote'] = s['anecdote']
     b = s['book']
     item.update(image=f'media/{sid}.jpg', imageLabel='Illustration', meta={
         'Story': s['title'], 'ID': sid, 'Version': s.get('_version', 'v1 · Dec 12, 2026'), 'Type': 'Lesson card · Books',

@@ -26,11 +26,20 @@
     {
       "title": "Atomic Habits book notes (Graham Mann)",
       "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+      "title": "This Coach Improved Every Tiny Thing by 1 Percent (James Clear)",
+      "url": "https://jamesclear.com/marginal-gains"
+    },
+    {
+      "title": "Dave Brailsford (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dave_Brailsford"
     }
   ],
   "claims": [
     "Clear writes that getting 1 percent better each day for a year leaves you about thirty-seven times better (https://jamesclear.com/atomic-habits-summary)",
-    "1.01^365 is about 37.8 and 0.99^365 is about 0.03 (arithmetic)"
+    "1.01^365 is about 37.8 and 0.99^365 is about 0.03 (arithmetic)",
+    "Before Brailsford (hired 2003), British riders had one Olympic gold since 1908 and no British Tour de France winner; gains included seats, massage gels, hand-washing lessons, pillows; 8 of 14 golds in 2008; Wiggins first British Tour winner in 2012 (https://jamesclear.com/marginal-gains)"
   ],
   "book": {
     "id": "atomic-habits",
@@ -40,8 +49,14 @@
     "of": 4
   },
   "idea": "1% Better Every Day",
-  "story": "Clear's core math: get 1% better each day for a year and you end up about 37 times better. Get 1% worse each day and you slide to nearly zero. Day to day, the difference is invisible, which is why most people quit before the results show up. He calls habits the compound interest of self-improvement.",
+  "story": "Clear's core math is simple. Get 1% better each day for a year and you end up about 37 times better. Get 1% worse each day and you slide to nearly zero. The catch is that a single day's change is invisible. One healthy meal doesn't change the scale, and one late night doesn't wreck your career. So people expect fast results, see none, and quit. Clear calls habits the compound interest of self-improvement: the payoff shows up late, then all at once.",
   "lesson": "Judge a habit by the direction it points, not by what it did for you today.",
   "try": "Pick one habit and shrink it to a version you could repeat every day for a year.",
-  "art": "atomic-habits/one-percent"
+  "art": "atomic-habits/one-percent",
+  "anecdote": {
+    "title": "The team that sweated the small stuff",
+    "fromBook": true,
+    "text": "Before 2003, British cyclists had won just one Olympic gold medal since 1908, and no Briton had ever won the Tour de France. Then the national team hired Dave Brailsford, who hunted for tiny improvements everywhere: better bike seats, tested massage gels, a surgeon teaching riders to wash their hands to avoid colds, even custom pillows. At the 2008 Beijing Olympics, the team won 8 of the 14 cycling golds. In 2012, Bradley Wiggins became the first British Tour de France winner."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }

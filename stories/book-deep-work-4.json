@@ -23,11 +23,20 @@
     {
       "title": "Deep Work book notes (Graham Mann)",
       "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+      "title": "Masicampo & Baumeister, Consider it done! (J Pers Soc Psychol, 2011)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21688924/"
+    },
+    {
+      "title": "Why your to-do list drives you crazy (Psychology Today)",
+      "url": "https://www.psychologytoday.com/us/blog/tech-support/201310/why-your-to-do-list-drives-you-crazy"
     }
   ],
   "claims": [
     "At the end of the workday, shut down work thinking until the next morning, tied to a plan for the next steps (https://grahammann.net/book-notes/deep-work-cal-newport)",
-    "The book includes a strategy for unwinding so you don't exhaust your capacity for deep work (https://www.mindtools.com/adoguzc/deep-work/)"
+    "The book includes a strategy for unwinding so you don't exhaust your capacity for deep work (https://www.mindtools.com/adoguzc/deep-work/)",
+    "Masicampo & Baumeister (2011) found making a plan quieted intrusive thoughts about unfinished tasks, even without carrying it out (https://www.psychologytoday.com/us/blog/tech-support/201310/why-your-to-do-list-drives-you-crazy)"
   ],
   "book": {
     "id": "deep-work",
@@ -37,8 +46,14 @@
     "of": 4
   },
   "idea": "The Shutdown Ritual",
-  "story": "Newport ends each workday with a short, fixed routine. He reviews loose ends and makes a plan for what comes next, so nothing is left hanging in his head. Then he's done thinking about work until morning. Rest isn't a reward for finishing everything. It recharges the attention that deep work depends on.",
+  "story": "Newport ends each workday with a short, fixed routine. He reviews loose ends and makes sure every unfinished task has a plan for what happens next, so nothing is left hanging in his head. Then he considers the day closed and stops thinking about work until morning. Rest, in his view, isn't a reward for finishing everything, because you never will. It's what recharges the attention that deep work depends on, and an evening of half-checking email steals from tomorrow's focus.",
   "lesson": "A clear stopping point protects tomorrow's focus as much as today's evening.",
   "try": "Before you stop today, write tomorrow's first task on paper, then call the day finished.",
-  "art": "deep-work/shutdown"
+  "art": "deep-work/shutdown",
+  "anecdote": {
+    "title": "Why a plan quiets your mind",
+    "fromBook": true,
+    "text": "Newport points to research by psychologists E. J. Masicampo and Roy Baumeister. Unfinished goals tend to nag at us, popping into our thoughts while we try to do something else. In studies published in 2011, they found that simply making a plan for how to finish a task reduced those intrusive thoughts, even though the task itself was still undone. Writing down the next step was enough to let the mind set it aside."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }

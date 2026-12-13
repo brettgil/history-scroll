@@ -23,10 +23,20 @@
     {
       "title": "Deep Work book notes (Graham Mann)",
       "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+      "title": "Leroy (2009), Why is it so hard to do my work? (RePEc record)",
+      "url": "https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html"
+    },
+    {
+      "title": "Sophie Leroy: Attention residue (University of Washington Bothell)",
+      "url": "https://www.uwb.edu/business/faculty/sleroy/attention-residue"
     }
   ],
   "claims": [
-    "Attention residue: after switching tasks, attention lingers on the previous task (https://grahammann.net/book-notes/deep-work-cal-newport)"
+    "Attention residue: after switching tasks, attention lingers on the previous task (https://grahammann.net/book-notes/deep-work-cal-newport)",
+    "Leroy's 2009 paper 'Why is it so hard to do my work? The challenge of attention residue when switching between work tasks' in Organizational Behavior and Human Decision Processes 109(2) (https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html)",
+    "After switching, attention stays on task A, leaving fewer resources for task B; performance on B suffers, especially if demanding (https://www.uwb.edu/business/faculty/sleroy/attention-residue)"
   ],
   "book": {
     "id": "deep-work",
@@ -36,8 +46,14 @@
     "of": 4
   },
   "idea": "Attention Residue",
-  "story": "When you switch from one task to another, part of your mind stays stuck on the first one. Researchers call this attention residue, and Newport uses it to explain why constant checking is so costly. A glance at email in the middle of a hard task doesn't just take a minute. It leaves you thinking less clearly for a while afterward.",
+  "story": "When you switch from one task to another, your attention doesn't fully switch with you. Part of your mind stays stuck on the first task, still turning it over. Researchers call this attention residue, and Newport uses it to explain why constant checking is so costly. A glance at your inbox in the middle of a hard problem doesn't just take a minute. If something in it needs an answer, it lingers, and you work at reduced capacity for a while afterward. Many small switches add up to a day of half-focus.",
   "lesson": "Every switch has a hidden cost, so batch the small stuff instead of sprinkling it through the day.",
   "try": "Pick one 60-minute block, close email and chat, and don't check anything until it ends.",
-  "art": "deep-work/attention-residue"
+  "art": "deep-work/attention-residue",
+  "anecdote": {
+    "title": "The researcher who named it",
+    "fromBook": true,
+    "text": "Business professor Sophie Leroy, now at the University of Washington Bothell, coined the term in a 2009 paper titled \"Why is it so hard to do my work?\" In her experiments, people who switched to a new task before finishing the previous one kept thinking about the unfinished work, and they performed worse on the new task. Her research suggests that the harder the next task, the more that leftover attention hurts."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }

@@ -27,12 +27,17 @@
     {
       "title": "Atomic Habits book notes (Graham Mann)",
       "url": "https://www.grahammann.net/book-notes/atomic-habits-james-clear"
+    },
+    {
+      "title": "Thorndike et al., A 2-phase labeling and choice architecture intervention (Am J Public Health, 2012)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329221"
     }
   ],
   "claims": [
     "The four laws are make it obvious, attractive, easy and satisfying, tied to cue, craving, response and reward; for bad habits they are inverted (https://jamesclear.com/atomic-habits-summary)",
     "The Two-Minute Rule: a new habit should take less than two minutes, e.g. read one page; habit stacking formula 'After [current habit], I will [new habit]' (https://www.grahammann.net/book-notes/atomic-habits-james-clear)",
-    "Clear suggests designing your environment for success (https://www.mindtools.com/ab057uy/atomic-habits)"
+    "Clear suggests designing your environment for success (https://www.mindtools.com/ab057uy/atomic-habits)",
+    "At Massachusetts General Hospital, bottled water was added to beverage fridges and baskets near food stations; water sales rose 25.8% and regular soda fell 5.9% in phase 2 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3329221)"
   ],
   "book": {
     "id": "atomic-habits",
@@ -42,8 +47,14 @@
     "of": 4
   },
   "idea": "Make It Easy",
-  "story": "Clear splits every habit into a cue, a craving, a response and a reward, and gives each a law: make it obvious, attractive, easy and satisfying. To break a bad habit, flip them: invisible, unattractive, hard, unsatisfying. Two tools help most. The Two-Minute Rule shrinks a new habit to a starter version, like reading one page. Habit stacking links it to something you already do.",
+  "story": "Clear splits every habit into four steps: a cue, a craving, a response and a reward. Each step gets a law: make it obvious, make it attractive, make it easy, make it satisfying. To break a bad habit, flip them: make it invisible, unattractive, hard and unsatisfying. Two tools help most. The Two-Minute Rule shrinks a new habit to a starter version, like reading one page or putting on your running shoes. Habit stacking ties it to something you already do: after I pour my coffee, I will stretch.",
   "lesson": "Willpower is unreliable. Design your surroundings so the good choice is the easy one.",
   "try": "Write one habit stack: \"After I pour my coffee, I will…\" and keep the new part under two minutes.",
-  "art": "atomic-habits/four-laws"
+  "art": "atomic-habits/four-laws",
+  "anecdote": {
+    "title": "The cafeteria that moved the water",
+    "fromBook": true,
+    "text": "At Massachusetts General Hospital in Boston, Dr. Anne Thorndike's team quietly rearranged the cafeteria. They added bottled water to every drink fridge at eye level and set baskets of water next to the food stations. Nobody was told what to drink, and the soda stayed on sale. Afterward, bottled water sales rose about 26%, and regular soda sales fell about 6%. People didn't gain willpower. The easy choice simply changed."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }

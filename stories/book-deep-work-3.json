@@ -23,11 +23,16 @@
     {
       "title": "Deep Work book notes (Graham Mann)",
       "url": "https://grahammann.net/book-notes/deep-work-cal-newport"
+    },
+    {
+      "title": "Wilson et al., Just think: The challenges of the disengaged mind (Science, 2014)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241"
     }
   ],
   "claims": [
     "Rule 2 is to embrace boredom so the brain does not crave distraction (https://www.mindtools.com/adoguzc/deep-work/)",
-    "Schedule in advance when you will use the internet; take breaks from focus rather than from distraction (https://grahammann.net/book-notes/deep-work-cal-newport)"
+    "Schedule in advance when you will use the internet; take breaks from focus rather than from distraction (https://grahammann.net/book-notes/deep-work-cal-newport)",
+    "In a 15-minute alone-with-thoughts period, 67% of men (12 of 18) and 25% of women (6 of 24) gave themselves at least one shock; counted only those who had said they'd pay to avoid it (https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241)"
   ],
   "book": {
     "id": "deep-work",
@@ -37,8 +42,14 @@
     "of": 4
   },
   "idea": "Embrace Boredom",
-  "story": "Newport argues that focus is a skill you train, and that grabbing your phone at every idle moment trains the opposite. His fix is to schedule in advance when you'll use the internet and stay offline in between, even outside work. The point isn't to take breaks from distraction. It's to take breaks from focus, and to keep them planned.",
+  "story": "Newport argues that focus is a skill you train, like a muscle, and that grabbing your phone at every idle moment trains the opposite. If every wait in line, every red light and every quiet minute gets filled with something new, your brain learns to expect a hit of novelty and struggles when it doesn't get one. His fix is to schedule in advance when you'll use the internet and stay offline in between, even outside work. The point isn't to take breaks from distraction. It's to take planned breaks from focus.",
   "lesson": "Being able to sit with boredom is what makes long stretches of concentration possible.",
   "try": "Next time you wait in line, leave your phone in your pocket the whole time.",
-  "art": "deep-work/boredom"
+  "art": "deep-work/boredom",
+  "anecdote": {
+    "title": "Shocks over silence",
+    "fromBook": false,
+    "text": "In a 2014 study published in Science, psychologist Timothy Wilson and colleagues at the University of Virginia asked people to sit alone in a plain room for 15 minutes with nothing to do but think. They could press a button to give themselves a mild electric shock, one they had earlier said they would pay to avoid. Twelve of 18 men, two-thirds, and 6 of 24 women shocked themselves at least once rather than sit quietly."
+  },
+  "_version": "v2 · Dec 13, 2026"
 }
