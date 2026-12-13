@@ -477,23 +477,38 @@ $('#reportUrl').value = store.get(REPORT_KEY, '');
 $('#reportUrl').addEventListener('change', e => { store.set(REPORT_KEY, e.target.value.trim()); report(0); });
 // ---- backup code: copy reads, saves and settings as one text code, paste it on another phone to restore.
 // No server: the code is the data (base64 JSON with a short checksum). Restoring merges: reads and saves are a union.
-const B_PREFIX = 'TL1:';
-function b64enc(str) { return btoa(unescape(encodeURIComponent(str))); }
 function b64dec(str) { return decodeURIComponent(escape(atob(str))); }
+// tl2 codes use lowercase base32 so a chat app, keyboard or autocorrect changing letter case can't break them
+const B32 = 'abcdefghijklmnopqrstuvwxyz234567';
+function b32enc(str) {
+  const bytes = new TextEncoder().encode(str); let out = '', bits = 0, val = 0;
+  for (const b of bytes) { val = (val << 8) | b; bits += 8; while (bits >= 5) { out += B32[(val >>> (bits - 5)) & 31]; bits -= 5; } }
+  if (bits) out += B32[(val << (5 - bits)) & 31];
+  return out;
+}
+function b32dec(str) {
+  const out = []; let bits = 0, val = 0;
+  for (const ch of str) { const i = B32.indexOf(ch); if (i < 0) throw new Error('bad'); val = (val << 5) | i; bits += 5; if (bits >= 8) { out.push((val >>> (bits - 8)) & 255); bits -= 8; } }
+  return new TextDecoder('utf-8', { fatal: true }).decode(new Uint8Array(out));
+}
 function sum(str) { let h = 5381; for (let i = 0; i < str.length; i++) h = (h * 33 + str.charCodeAt(i)) >>> 0; return h.toString(36); }
 function backupCode() {
   const data = { v: 1, at: new Date().toISOString(), read: [...read], saved, lessons,
     settings: { rate: store.get('trueline.rate', 1), hideRead: state.hideRead, details: store.get('trueline.details', true), reportUrl: store.get(REPORT_KEY, '') } };
-  const body = b64enc(JSON.stringify(data));
-  return B_PREFIX + body + '.' + sum(body);
+  const body = b32enc(JSON.stringify(data));
+  return 'tl2:' + body + '.' + sum(body);
 }
 function parseBackup(raw) {
-  const c = String(raw || '').replace(/\s+/g, '');
+  // strip whitespace, zero-width chars and stray backticks/quotes that chat apps add when copying
+  const c = String(raw || '').replace(/[\s​-‍﻿`'"‘’“”]+/g, '');
   if (!c) throw new Error('Paste a backup code first.');
-  if (!c.startsWith(B_PREFIX)) throw new Error('That isn’t a Trueline backup code. It should start with TL1:');
-  const [body, chk] = c.slice(B_PREFIX.length).split('.');
+  const m = c.match(/tl([12]):/i);   // prefix is case-insensitive; the checksum guards the rest
+  if (!m) throw new Error('That isn’t a Trueline backup code. It should start with tl2: (or TL1:)');
+  const v2 = m[1] === '2';
+  let [body, chk] = c.slice(m.index + 4).split('.');
+  if (v2 && body && chk) { body = body.toLowerCase(); chk = chk.toLowerCase(); }
   if (!body || !chk || sum(body) !== chk) throw new Error('This code is incomplete or changed. Copy the whole code again.');
-  let d; try { d = JSON.parse(b64dec(body)); } catch { throw new Error('This code can’t be read. Copy the whole code again.'); }
+  let d; try { d = JSON.parse(v2 ? b32dec(body) : b64dec(body)); } catch { throw new Error('This code can’t be read. Copy the whole code again.'); }
   const isMap = o => o && typeof o === 'object' && !Array.isArray(o) && Object.values(o).every(t => typeof t === 'number');
   if (!d || d.v !== 1 || !Array.isArray(d.read) || !d.read.every(x => typeof x === 'string') || !isMap(d.saved || {}) || !isMap(d.lessons || {}))
     throw new Error('This code can’t be read. Copy the whole code again.');
