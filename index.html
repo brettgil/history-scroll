@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="style.css?v=22">
+<link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
 <header id="top">
@@ -74,6 +74,15 @@
       <label class="set-row">Speed <span id="rateVal">1.0×</span>
         <input id="rateSel" type="range" min="0.7" max="1.4" step="0.05" value="1">
       </label>
+      <h3 class="set-h">Backup</h3>
+      <p class="set-note">Your reads and saves live only on this phone. To move them to another phone (or a new Home Screen icon), copy your backup code here and paste it there.</p>
+      <div class="set-btns"><button class="pill" id="backupCopy">Copy backup code</button></div>
+      <textarea id="backupOut" class="set-code" readonly hidden rows="4" aria-label="Your backup code"></textarea>
+      <label class="set-row">Restore from a backup code
+        <textarea id="backupIn" class="set-code" rows="3" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Paste a code that starts with TL1:"></textarea>
+      </label>
+      <div class="set-btns"><button class="pill" id="backupRestore">Restore</button></div>
+      <p class="set-note" id="backupMsg" hidden></p>
       <h3 class="set-h">Debug</h3>
       <label class="set-radio"><input type="checkbox" id="detailsToggle"> <span><b>Show story details (ⓘ)</b>: version tag and how each story was made.</span></label>
       <label class="set-row">Owner report link
@@ -91,6 +100,6 @@
   </div>
 </div>
 <div id="toast" role="status"></div>
-<script src="app.js?v=21"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>

@@ -122,6 +122,8 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .set-row input[type=range]{width:100%;accent-color:var(--gold)}
 .set-guide p,.set-guide li{font-size:15px!important;line-height:1.5!important;margin:0 0 6px!important;color:#e4e0d6}
 .set-guide ol{padding-left:20px;margin:0 0 14px}
+.set-btns{display:flex;gap:10px;margin:4px 0 12px}
+.set-code{width:100%;box-sizing:border-box;font:13px/1.4 ui-monospace,Menlo,monospace;padding:10px 12px;border-radius:12px;background:#1a1d25;color:var(--ink);border:1px solid var(--line);word-break:break-all;resize:vertical;margin:0 0 10px;user-select:text;-webkit-user-select:text}
 .set-radio{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45;margin:0 0 12px;color:#e4e0d6}
 .set-radio input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px;flex:none}
 .tag{font:inherit;font-size:11px;letter-spacing:.04em;text-transform:none;font-weight:600;color:var(--ink);background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:1px 7px}
