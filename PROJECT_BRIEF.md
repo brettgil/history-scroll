@@ -19,7 +19,7 @@ Code + content: GitHub `brettgil/history-scroll` (public; GitHub Pages from `mai
 ## Pipeline (in a cloud workspace)
 - Images: Gemini API. Use the cheapest current model — **Nano Banana 2.1 via the Batch API** (`tools/gen_batch.py`),
   ~5–7 images per reel. Always check current prices before generating; present the cost plan to Brett first.
-- Narration (free): Kokoro-82M (`tools/kok.py`, `vo_kokoro.py`, `narrate.py`), with year/date normalization
+- Narration (DEFAULT for every new story, Brett 2026-12-13; no story without audio) (free): Kokoro-82M (`tools/kok.py`, `vo_kokoro.py`, `narrate.py`), with year/date normalization
   (`tools/years.py`, "eighteen twenty-four"). Voice rotation for new stories: bm_fable, bm_george, bf_emma,
   am_michael, bf_isabella, af_heart, bm_daniel, af_bella, bm_lewis, am_puck (never am_fenrir).
   The original 24 articles/cards stay on bm_fable; original reels keep their Gemini narration (don't change them).
