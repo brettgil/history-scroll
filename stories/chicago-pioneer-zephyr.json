@@ -1,0 +1,97 @@
+{
+  "id": "chicago-pioneer-zephyr",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The Zephyr's Dawn-to-Dusk Dash",
+  "hook": "One silver diesel train ran 1,015 miles nonstop to Chicago's world's fair.",
+  "year": "1934",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "chicago",
+    "pioneer-zephyr",
+    "trains",
+    "1934",
+    "century-of-progress"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "PBS American Experience: Streamliners, The Dawn-to-Dusk Run",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-dawn-to-dusk"
+    },
+    {
+      "title": "Wikipedia: Pioneer Zephyr",
+      "url": "https://en.wikipedia.org/wiki/Pioneer_Zephyr"
+    },
+    {
+      "title": "ASME Landmark #58: Pioneer Zephyr",
+      "url": "https://www.asme.org/about-asme/engineering-history/landmarks/58-pioneer-zephyr"
+    }
+  ],
+  "lesson": "A bold demonstration can change an industry. Burlington did not just claim its diesel streamliner worked; it showed it, on one long public run, with the numbers to prove it.",
+  "claims": [
+    "Dawn-to-Dusk run May 26, 1934, Denver to Chicago, 1,015 miles nonstop (https://www.pbs.org/wgbh/americanexperience/features/streamliners-dawn-to-dusk; https://en.wikipedia.org/wiki/Pioneer_Zephyr)",
+    "Elapsed time 13 hours 5 minutes; average about 77 mph (PBS says 77.5); top speed 112.5 mph (PBS; Wikipedia). Departure 7:04 a.m. (Wikipedia). Arrival time differs between sources (PBS 7:10 p.m.; Wikipedia 8:09 p.m. at Halsted Street), so text gives only elapsed time",
+    "Ahead of schedule: Wikipedia says 1 h 55 min; PBS says almost an hour early. Hedged in text",
+    "Normal Denver-Chicago trip about 25 hours (Wikipedia) or 26 hours (PBS); no locomotive had gone more than 775 miles nonstop (PBS)",
+    "Fuel: 2.77 mpg at four cents a gallon, $14.64 total (PBS)",
+    "Other trains put in sidings, switches spiked, flagger at every grade crossing; riders included reporters, executives and a burro named Zeph (Wikipedia). Broken cable scare (PBS)",
+    "Arrived at the Century of Progress for the 'Wings of a Century' pageant (PBS; Wikipedia)",
+    "Budd Company built it of stainless steel with shotwelding; diesel engine developed with Winton (a GM subsidiary); horsepower differs (660 Wikipedia; 600 ASME), so omitted (Wikipedia; ASME)",
+    "Entered revenue service November 11, 1934; ran until 1960; about 3.2 million miles; donated to the Museum of Science and Industry May 26, 1960 (Wikipedia; ASME)"
+  ],
+  "body": [
+    "At 7:04 on the morning of May 26, 1934, a silver train sat in Denver with a promise attached to it. It would run to Chicago without stopping. That is 1,015 miles. The normal passenger trains on the Burlington line needed about 25 hours for the trip. This one was supposed to do it in a single day, and be on stage at a world's fair by nightfall.",
+    "The train was the Burlington Zephyr, later known as the Pioneer Zephyr. It looked like nothing else on the rails. The Budd Company built it from stainless steel, using a spot-welding method called shotwelding that joined the metal without weakening its resistance to rust. Instead of a steam locomotive, it had a diesel engine in the front car, developed with the Winton Engine Company, a General Motors subsidiary. The whole train was three articulated cars, low and rounded, as if it had been poured instead of assembled.",
+    "Burlington wanted to prove that this strange machine was not a stunt. Steam trains of the day usually had to stop for water, fuel and a change of crews, and no locomotive had run more than 775 miles without stopping. The Zephyr would carry its own fuel and just keep going.",
+    "The railroad cleared the way. Other trains were moved to sidings, track switches were spiked shut, and a flagger stood at every grade crossing. Reporters, railroad officials, company executives and one burro named Zeph rode along. Newspaper and radio bulletins followed its progress all day.",
+    "The run did not go perfectly. At one point a broken electric cable threatened to stop the train, but the crew kept it rolling. By the end, the Zephyr had covered the distance in 13 hours and 5 minutes, about 77 miles per hour on average. Its top speed was 112.5 miles per hour. It finished ahead of the schedule Burlington had set, by almost an hour or almost two, depending on the source.",
+    "It had also been cheap. According to PBS's account, the diesel got about 2.77 miles to the gallon, and at four cents a gallon the fuel for the entire run cost $14.64. A steam train could not touch that, and railroad men noticed.",
+    "The Zephyr did not stop at the Chicago station. It rolled on to the Century of Progress world's fair on the shore of Lake Michigan, arriving in time for the climax of a pageant called \"Wings of a Century.\" The timing was the point. The fair was celebrating how much had changed in 100 years, and here was the future, arriving on time.",
+    "The streamliner age followed. The Zephyr entered regular service in November 1934, and lightweight diesel streamliners soon spread across American railroads. The Pioneer Zephyr ran until 1960, by which time it had covered roughly 3 million miles. On May 26, 1960, exactly 26 years after the dash, it was given to Chicago's Museum of Science and Industry.",
+    "It still sits there today, in the museum's collection. Visitors can look at the same stainless steel skin that crossed the plains in a single day. Sources differ slightly on some details, such as its engine's horsepower and the exact arrival time, but the central numbers hold: 1,015 miles, no stops, and a sunrise-to-sunset trip that helped convince America that trains could still be modern."
+  ],
+  "gallery": [
+    {
+      "caption": "The Pioneer Zephyr speeding through Aurora, Illinois, on its Denver-to-Chicago dash, May 26, 1934.",
+      "photo": "/home/user/work/photos/chicago-pioneer-zephyr-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Pioneer_Zephyr_Dawn_to_Dusk_at_Aurora_IL_May_26,_1934.JPG"
+      },
+      "license": "Public domain",
+      "author": "Richard Kreck or Krech (per handwritten note on back)"
+    },
+    {
+      "caption": "A 1934 postcard of the Zephyr at the Century of Progress fair, parked beside an old steam locomotive.",
+      "photo": "/home/user/work/photos/chicago-pioneer-zephyr-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Burlington_Pioneer_Zephyr_at_Century_of_Progress_1934.JPG"
+      },
+      "license": "Public domain",
+      "author": "Burlington Route (railroad)"
+    },
+    {
+      "caption": "A Burlington Zephyr streamliner arriving at East Dubuque, Illinois, in April 1940 (a later Zephyr, not the 1934 train).",
+      "photo": "/home/user/work/photos/chicago-pioneer-zephyr-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2017719322/"
+      },
+      "license": "No known restrictions (Library of Congress, FSA/OWI collection)",
+      "author": "John Vachon"
+    },
+    {
+      "caption": "A Budd Company photo of the Burlington Zephyr, locomotive number 9900, in its stainless steel skin.",
+      "photo": "/home/user/work/photos/chicago-pioneer-zephyr-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Pioneer_Zephyr.JPG"
+      },
+      "license": "Public domain",
+      "author": "Edward G. Budd Manufacturing Company, Philadelphia"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "history-alcatraz-1962",
+  "type": "text",
+  "category": "History",
+  "title": "The 1962 Alcatraz Escape That Never Ended",
+  "hook": "Three men vanished into San Francisco Bay. Officially, nobody knows where they went.",
+  "year": "1962",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "alcatraz",
+    "escape",
+    "fbi",
+    "san-francisco",
+    "cold-case"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "FBI: Alcatraz Escape",
+      "url": "https://www.fbi.gov/history/famous-cases/alcatraz-escape"
+    },
+    {
+      "title": "NPR: Escape From Alcatraz and a 47-Year Manhunt",
+      "url": "https://www.npr.org/2009/09/21/112746496/escape-from-alcatraz-and-a-47-year-manhunt"
+    },
+    {
+      "title": "HISTORY: Escape From Alcatraz, June 11, 1962",
+      "url": "https://www.history.com/articles/escape-from-alcatraz-june-11-1962"
+    }
+  ],
+  "lesson": "When there is no body and no proof, an official story can be both likely and unfinished. The most probable ending, drowning, is a judgment, not a fact, and the best history says so.",
+  "claims": [
+    "The escape took place the night of June 11, 1962; the men were found missing at morning bed check on June 12; escapees were Frank Morris and brothers John and Clarence Anglin; Allen West was left behind because his ventilator grill was not fully removed (https://www.fbi.gov/history/famous-cases/alcatraz-escape)",
+    "They dug around vent covers at the back of their cells, using spoons taken from the cafeteria over roughly three months (https://www.history.com/articles/escape-from-alcatraz-june-11-1962; https://www.npr.org/2009/09/21/112746496/escape-from-alcatraz-and-a-47-year-manhunt; FBI says they drilled around vent covers with a homemade drill)",
+    "Dummy heads were left in beds; FBI says plaster, flesh-tone paint and real human hair, NPR says soap and paper, HISTORY says paper, soap and barbershop hair (FBI; NPR; HISTORY)",
+    "They used more than 50 raincoats to make a raft and life vests; FBI gives raft size of 6x14 feet and says seams were sealed with heat from steam pipes (FBI; HISTORY; NPR)",
+    "They exited via a utility corridor, roof and a bakery smokestack, then went over a fence and into the bay on the northeast shore (FBI; NPR describes east side)",
+    "Morris had a reported IQ above 130 (HISTORY)",
+    "A packet of letters, paddle fragments and rubber pieces, and a homemade life vest were found; a paddle was found on Angel Island (FBI)",
+    "The FBI closed its case December 31, 1979 and turned it over to the U.S. Marshals Service; the FBI judged the men likely did not survive; Marshals say the case remains active (FBI; NPR)",
+    "A Norwegian freighter reported a body in the sea on July 17, but it was never identified as one of the three (HISTORY reports the sighting only; identity not confirmed)",
+    "Alcatraz closed March 21, 1963 (HISTORY)",
+    "Families insist the men survived while investigators doubt it (headline of a Yahoo/AP retrospective, https://news.yahoo.com/families-insist-survived-investigators-doubt-152814202.html; not read in full)"
+  ],
+  "body": [
+    "At the morning bed check on June 12, 1962, guards at Alcatraz saw what looked like three men asleep in their cells. They were not men. They were dummy heads on pillows, and the prisoners were gone. It was the start of the most famous escape from the island prison in San Francisco Bay, and it is still not officially solved.",
+    "The missing men were Frank Morris and the brothers John and Clarence Anglin. Morris had a reported IQ above 130. They had spent about three months digging, chipping around the vent covers at the back of their cells with sharpened spoons and a homemade drill built from a vacuum cleaner motor. A fourth man in the plan, Allen West, was left behind when his vent grill was not fully removed.",
+    "Behind the cells lay a utility corridor. The men turned it into a secret workshop, and built a workshop on the cell block roof. Meanwhile their beds held decoys, so guards on night rounds would see sleepers. The heads were molded from soap, paper, paint, and real human hair, reportedly from the prison barbershop, with the sources varying on the exact recipe. At night, they looked like sleeping men.",
+    "For the sea, they made a raft. More than 50 raincoats, some donated by fellow inmates and some stolen, were glued and stitched into a rubber raft about six feet by 14 feet, plus life vests. They used steam pipes to seal the seams. On the night of June 11, they climbed up the ventilator, crossed the roof, slid down the bakery smokestack, got over a fence, and launched from the northeast shore.",
+    "After that, the trail goes cold. Searchers found a sealed packet of letters, pieces of paddle and rubber, and a homemade life vest. A paddle turned up on Angel Island. A Norwegian freighter reported a body in the water weeks later, but it was never connected to the three men. No bodies were ever confirmed.",
+    "The FBI ran the case for 17 years. It closed its file on December 31, 1979 and turned it over to the U.S. Marshals Service. Its conclusion: the men most likely drowned in the bay's strong currents. There were no reports of stolen clothes or cars, no sign of outside help, and no credible evidence they were alive.",
+    "Yet it is not officially solved. Because no one found proof of death, the Marshals still call the case active. A Marshals Service official told NPR that leads still come in, and that the service does not give up looking for people. Families of the missing have long insisted that the men survived, though investigators doubt it.",
+    "Alcatraz closed less than a year later, on March 21, 1963. The escape is still a puzzle: either a perfect plan that worked, or a brilliant one that ended in the bay. The evidence leans toward the second."
+  ],
+  "gallery": [
+    {
+      "caption": "A museum display of a dummy head on a pillow and the hole behind the cell's air vent.",
+      "photo": "/home/user/work/photos/history-alcatraz-1962-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Escape_Alcatraz_Cell.jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Samantha Marx"
+    },
+    {
+      "caption": "Alcatraz Island in San Francisco Bay, seen from the air.",
+      "photo": "/home/user/work/photos/history-alcatraz-1962-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Alcatraz_aerial.jpg"
+      },
+      "license": "CC BY-SA 2.0",
+      "author": "druchoy"
+    },
+    {
+      "caption": "Another view down the narrow utility corridor behind the cell block.",
+      "photo": "/home/user/work/photos/history-alcatraz-1962-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Utility_corridor_inside_Alcatraz_cellblock.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Grendelkhan"
+    },
+    {
+      "caption": "The utility corridor behind the cells used in the 1962 escape, photographed through glass.",
+      "photo": "/home/user/work/photos/history-alcatraz-1962-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Alcatraz_escape_utility_corridor.JPG"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Tom.k"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "inv-hoover-dam-cooling",
+  "type": "text",
+  "category": "Inventions",
+  "title": "How Hoover Dam Kept Its Cool",
+  "hook": "Poured as one block, it would have taken 125 years to cool. So they put pipes inside.",
+  "year": "1931–1936",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "hoover-dam",
+    "concrete",
+    "engineering",
+    "cooling",
+    "great-depression"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "U.S. Bureau of Reclamation: Concrete (Hoover Dam history essay)",
+      "url": "https://www.usbr.gov/lc/hooverdam/history/essays/concrete.html"
+    },
+    {
+      "title": "U.S. Bureau of Reclamation: Hoover Dam frequently asked questions",
+      "url": "https://www.usbr.gov/lc/hooverdam/faqs/damfaqs.html"
+    },
+    {
+      "title": "Wikipedia: Hoover Dam",
+      "url": "https://en.wikipedia.org/wiki/Hoover_Dam"
+    }
+  ],
+  "lesson": "Big problems often hide in physics you can't see. The dam's builders solved a heat problem with a plumbing system, and the fix mattered as much as the concrete itself.",
+  "claims": [
+    "A single continuous pour would have taken about 125 years to cool; both the Bureau of Reclamation and Wikipedia give this figure (https://www.usbr.gov/lc/hooverdam/history/essays/concrete.html; https://en.wikipedia.org/wiki/Hoover_Dam)",
+    "Dam built as trapezoidal columns in 5-foot lifts (USBR essay); blocks up to 50 ft square (Wikipedia)",
+    "One-inch thin-walled steel pipe in every form; over 582 miles total; river water first, then chilled water from a refrigeration plant; pipes cut off and grouted at 300 psi (USBR essay; USBR FAQ; Wikipedia)",
+    "Refrigeration plant could make 1,000 tons of ice in 24 hours (https://www.usbr.gov/lc/hooverdam/faqs/damfaqs.html)",
+    "About 3.25 million cubic yards in the dam; about 4.36 million including powerplant and works (USBR FAQ; Wikipedia gives 3.25M + 1.11M)",
+    "Enough concrete to pave a 16-foot-wide, 8-inch-thick strip from San Francisco to New York (USBR essay)",
+    "First concrete June 6, 1933; last concrete May 29, 1935; cooling finished March 1935; turned over March 1, 1936, more than two years ahead of schedule (USBR FAQ; Wikipedia)",
+    "Peak workforce 5,218 in June 1934 (USBR FAQ)",
+    "112 deaths associated with construction officially; Wikipedia notes 42 pneumonia deaths left out of the official total and worker allegations (Wikipedia). Hedged in text",
+    "Dam height 726.4 feet (USBR FAQ)"
+  ],
+  "body": [
+    "Concrete does not just harden. It gets hot. When cement mixes with water, a chemical reaction gives off heat, and the thicker the pour, the longer that heat stays trapped. For a garage floor, that hardly matters. For Hoover Dam, which stands 726 feet tall, it was a problem that could have ruined the whole project.",
+    "Engineers worked out that if the dam were poured as one giant mass, the concrete would take about 125 years to cool to the temperature of the air. As it cooled and shrank, it would crack. A dam that cracks is a dam that leaks, and a dam holding back a reservoir cannot be allowed to do either.",
+    "The fix was to build the dam in pieces. Crews poured it as a set of tall, narrow, trapezoidal columns, some up to 50 feet square, and each column went up in layers about five feet high. Heat could only build up so much in a layer that thin, and each block could cool before the next was added on top.",
+    "That was only half the answer. Inside every block, workers laid coils of one-inch, thin-walled steel pipe. In all, more than 582 miles of pipe ended up buried in the concrete. At first, cold river water ran through the coils to carry heat away. Then a refrigeration plant, which could make 1,000 tons of ice in a day, chilled water to finish the job.",
+    "When a block had cooled and shrunk as far as it was going to, the pipes were cut off and filled with grout under high pressure. The grout also went into the joints between columns, tying the dam together into a single structure. So the pipes that kept the dam from cracking were left inside it, filled with cement, forever.",
+    "The scale of it was staggering. The dam itself contains about 3.25 million cubic yards of concrete, and about 4.36 million including the powerhouse and other works. The Bureau of Reclamation says that was enough to pave a strip 16 feet wide and 8 inches thick from San Francisco to New York City. At the peak, in June 1934, 5,218 men were on the job at once.",
+    "And it went fast. The first concrete went in on June 6, 1933, and the last was placed on May 29, 1935. Cooling was finished in March 1935. The dam was turned over to the federal government on March 1, 1936, more than two years ahead of schedule. The speed came at a price. Officially, 112 deaths were associated with the construction, and some people have argued that the count left others out.",
+    "This is the part that is easy to miss when you look at the dam. The smooth curve of concrete is not the only thing that made it possible. Under the surface is a network of pipes, put there because the people building it understood that heat can break something as massive as a dam. Today the dam still stands."
+  ],
+  "gallery": [
+    {
+      "caption": "Workers around a big concrete bucket during a pour at Boulder Dam, 1934.",
+      "photo": "/home/user/work/photos/inv-hoover-dam-cooling-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/97517313/"
+      },
+      "license": "No known restrictions on publication (Library of Congress)",
+      "author": "Ben D. Glaha"
+    },
+    {
+      "caption": "The upstream face of the rising dam, built up as tall vertical columns, 1934.",
+      "photo": "/home/user/work/photos/inv-hoover-dam-cooling-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2011648201/"
+      },
+      "license": "No known restrictions on publication (Library of Congress)",
+      "author": "Ben D. Glaha"
+    },
+    {
+      "caption": "Forms and crane bucket in the canyon floor for the first concrete in the dam proper, June 6, 1933.",
+      "photo": "/home/user/work/photos/inv-hoover-dam-cooling-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/92516170/"
+      },
+      "license": "Public domain (U.S. Bureau of Reclamation photograph via Library of Congress)",
+      "author": "U.S. Bureau of Reclamation"
+    },
+    {
+      "caption": "The downstream face of the dam climbing in blocks between the canyon walls, April 1934.",
+      "photo": "/home/user/work/photos/inv-hoover-dam-cooling-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/97517957/"
+      },
+      "license": "Public domain (U.S. Bureau of Reclamation photograph via Library of Congress)",
+      "author": "U.S. Bureau of Reclamation"
+    }
+  ]
+}

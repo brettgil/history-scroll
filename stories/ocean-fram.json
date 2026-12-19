@@ -1,0 +1,107 @@
+{
+  "id": "ocean-fram",
+  "type": "text",
+  "category": "Oceans",
+  "title": "Fram: The Ship Built to Be Squeezed",
+  "hook": "Nansen's round-hulled ship was meant to be trapped in Arctic ice, and carried across it.",
+  "year": "1893–1896",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "fram",
+    "nansen",
+    "arctic",
+    "polar-exploration",
+    "norway"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: Nansen's Fram expedition",
+      "url": "https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition"
+    },
+    {
+      "title": "Woods Hole Oceanographic Institution: Nansen and the Drift of the Fram, 1893-1896",
+      "url": "https://www2.whoi.edu/site/beaufortgyre/history/nansen-and-the-drift-of-the-fram-1893-1896"
+    },
+    {
+      "title": "Life in Norway: Fram, the Norwegian ship designed to get trapped in ice",
+      "url": "https://www.lifeinnorway.net/fram-polar-ship/"
+    },
+    {
+      "title": "Geophysical Institute (Alaska): Farthest North voyage changed opinion of northern ocean",
+      "url": "https://www.gi.alaska.edu/alaska-science-forum/farthest-north-voyage-changed-opinion-northern-ocean"
+    },
+    {
+      "title": "Columbia University CCNMTL: Nansen",
+      "url": "https://ccnmtl.columbia.edu/projects/poles/nansen/"
+    }
+  ],
+  "lesson": "Nansen did not fight the ice; he designed a ship and a plan around how the ice moves. But the story's neat ending hides how close the venture came to failing, and its two halves, the ship's drift and the sledge dash, were a change of plan.",
+  "claims": [
+    "Colin Archer built Fram in Larvik, launched October 1892; about 39 m (128 ft) long, broad rounded hull meant to lift under ice pressure, timber up to ~70 cm thick, rudder and propeller could be raised (https://www.lifeinnorway.net/fram-polar-ship/; https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition)",
+    "Jeannette relics found near Greenland in 1884 suggested a current across the Arctic; Henrik Mohn proposed a transpolar current and Nansen built the plan on it (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition; https://www2.whoi.edu/site/beaufortgyre/history/nansen-and-the-drift-of-the-fram-1893-1896)",
+    "Fram left Christiania June 24, 1893; Nansen and 12 others sailed with supplies for five years (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition; https://www.gi.alaska.edu/alaska-science-forum/farthest-north-voyage-changed-opinion-northern-ocean)",
+    "The ship was moored in the ice in early October 1893 near 78°49'N, 132°53'E (Wikipedia); Life in Norway says September near the New Siberian Islands. The date is given slightly differently (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition; https://www.lifeinnorway.net/fram-polar-ship/)",
+    "Drift was slow and erratic: barely a mile a day in May 1894, when Nansen estimated five years to reach the pole; critics such as Adolphus Greely called the plan self-destructive (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition)",
+    "A great ice pressure struck the ship January 10, 1895, at 83°30'N (Library of Congress postcard caption from Nansen's book); the hull's shape lifted it (https://www.loc.gov/pictures/item/2025702825/; https://www.lifeinnorway.net/fram-polar-ship/)",
+    "Nansen and Johansen left March 14, 1895, with 28 dogs, ships' position 84°04'N; they reached about 86°13.6'N (April 7, 1895 per Wikipedia; 86°14' per Columbia and Life in Norway) and turned toward Franz Josef Land (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition; https://ccnmtl.columbia.edu/projects/poles/nansen/)",
+    "They wintered about eight months in a shelter called 'The Hole' on what is now Jackson Island; the last dogs were shot August 6, 1895 (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition)",
+    "Nansen met Frederick Jackson at Cape Flora on June 17, 1896; reached Vardo on August 13, 1896 (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition; https://ccnmtl.columbia.edu/projects/poles/nansen/)",
+    "Fram broke out of the ice near Spitsbergen in August 1896 under Otto Sverdrup and reached Tromso August 20; drift lasted about 1,045 days (https://www2.whoi.edu/site/beaufortgyre/history/nansen-and-the-drift-of-the-fram-1893-1896; https://www.gi.alaska.edu/alaska-science-forum/farthest-north-voyage-changed-opinion-northern-ocean)",
+    "Fram later served Sverdrup (1898-1902) and Amundsen (1910-1912) and is displayed in the Fram Museum, Oslo (opened 1936) (https://www.lifeinnorway.net/fram-polar-ship/)",
+    "Rumors in 1894 and 1896 that Nansen had reached the pole were doubted by experts; the distance short of the pole (~260 miles) is simple arithmetic from 86°14'N (https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition)"
+  ],
+  "body": [
+    "Most polar ships were built to fight the ice. Fridtjof Nansen wanted one that would give in. In June 1893 his ship Fram sailed from Norway with a plan that sounded close to suicidal: sail into the Arctic pack, let the ice freeze around her, and ride it across the top of the world.",
+    "The idea came from a clue. In 1884, wreckage from the American ship Jeannette turned up near Greenland, far from where she had been lost. Nansen took that as evidence of a current carrying ice across the Arctic. Norwegian shipbuilder Colin Archer launched Fram in October 1892: about 128 feet long, with a broad, rounded hull. Ice pressure would not crush such a hull, Nansen hoped. It would squeeze the ship upward.",
+    "Fram, with Nansen and 12 others, carried supplies for five years. Her rudder and propeller could be lifted out of harm's way. She froze in during the autumn of 1893 north of Siberia, and the drift began. It was painfully slow. By May 1894 the ship was creeping along barely a mile a day, and Nansen reckoned the trip might take five years. Critics had said the scheme was doomed. One famous Arctic veteran called it self-destruction.",
+    "Then the ice tested the design. On January 10, 1895, a great pressure ridge struck the ship at about 83°30′ north. The hull did what it was built to do and rose, rather than splintering. The ship held. The pole, however, was not coming closer fast enough.",
+    "So Nansen changed the plan. On March 14, 1895, with Fram at 84°04′ north, he and Hjalmar Johansen left on skis, hauling sledges and driving 28 dogs. Behind them, Otto Sverdrup stayed in command. They pushed north over broken ice, and in early April turned back at about 86°14′, a new farthest north. The pole remained roughly 260 miles away. Rumors later claimed Nansen had reached it. Experts doubted that then, and the record does not support it.",
+    "The return was far harder than the dash. The dogs died one by one, and the last were shot in August 1895. The two men switched to kayaks, found land in Franz Josef Land, and spent about eight months in a low, dug-in shelter they called \"The Hole,\" waiting out the Arctic winter. In June 1896, Nansen met a British explorer, Frederick Jackson, at Cape Flora. Nansen reached Norway on August 13.",
+    "That same month, Fram broke free of the ice near Spitsbergen. After about 1,045 days of drift, she sailed to Tromsø, where the ship and her explorers were reunited. The ship had never gone beyond about 86° north, yet she had crossed the Arctic as planned and shown that the polar basin was deep ocean.",
+    "Fram sailed again for Sverdrup in 1898 and for Roald Amundsen in 1910, when she carried his team to Antarctica. Today she sits indoors at the Fram Museum in Oslo, her round hull still on view, the ship that was built to be squeezed."
+  ],
+  "gallery": [
+    {
+      "caption": "Fram, nipped by ice pressure in January 1895, in an 1898 art postcard based on Nansen's account.",
+      "photo": "/home/user/work/photos/ocean-fram-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2025702825/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Meissner & Buch (Leipzig), after Nansen's book"
+    },
+    {
+      "caption": "Fram leaving Bergen, Norway, in 1893, from a photograph in Nansen's Farthest North.",
+      "photo": "/home/user/work/photos/ocean-fram-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2022885903/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown (halftone from Nansen, Farthest North)"
+    },
+    {
+      "caption": "A museum model of Fram shows the broad, rounded hull and three-masted rig.",
+      "photo": "/home/user/work/photos/ocean-fram-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2025708473/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown (postcard, Musée de Marine, c. 1900-1930)"
+    },
+    {
+      "caption": "\"Fram in the eternal ice, 1894,\" an 1898 art postcard by A. Goldfeld.",
+      "photo": "/home/user/work/photos/ocean-fram-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2025702826/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "A. Goldfeld (Meissner & Buch, Leipzig)"
+    }
+  ]
+}

@@ -8217,6 +8217,1423 @@
     }
    ],
    "secs": 72
+  },
+  {
+   "id": "chicago-flood-1992",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The River That Drained Into the Loop",
+   "hook": "In 1992 a hole in the river bottom flooded the Loop. The warning had sat for months.",
+   "year": "1992",
+   "added": "2026-12-19",
+   "tags": [
+    "chicago",
+    "flood",
+    "1992",
+    "freight-tunnels",
+    "infrastructure"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chicago flood",
+     "url": "https://en.wikipedia.org/wiki/Chicago_flood"
+    },
+    {
+     "title": "WBEZ Curious City: Why the 1992 Loop flood is the most Chicago story ever",
+     "url": "https://www.wbez.org/curious-city/2016/08/21/why-the-1992-loop-flood-is-the-most-chicago-story-ever"
+    },
+    {
+     "title": "CBS Chicago: Great Chicago Flood, 30th anniversary",
+     "url": "https://www.cbsnews.com/chicago/news/great-chicago-flood-30th-anniversary-loop-chicago-river"
+    },
+    {
+     "title": "Wikipedia: Chicago Tunnel Company",
+     "url": "https://en.wikipedia.org/wiki/Chicago_Tunnel_Company"
+    }
+   ],
+   "lesson": "Disasters are often cheap to prevent and expensive to ignore. The warning existed; what failed was the chain of people who could act on it, and counting the cost afterward is harder than it looks.",
+   "meta": {
+    "Story": "The River That Drained Into the Loop",
+    "ID": "chicago-flood-1992",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Tracks_and_train_cars_in_Chicago_freight_tunnel_LCCN2014684002.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Kinzie_Street_bridge_20100731.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:IllinoisTunnelMap1910.png); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:TunnelCoalDelivery.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-flood-1992-0.jpg",
+     "caption": "A narrow-gauge electric locomotive in the Chicago freight tunnel, about a century before the flood.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tracks_and_train_cars_in_Chicago_freight_tunnel_LCCN2014684002.jpg"
+     }
+    },
+    {
+     "src": "media/chicago-flood-1992-1.jpg",
+     "caption": "The Kinzie Street Bridge over the North Branch of the Chicago River, with the Loop skyline behind it.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kinzie_Street_bridge_20100731.jpg"
+     }
+    },
+    {
+     "src": "media/chicago-flood-1992-2.jpg",
+     "caption": "A 1910 map: the black lines show the Illinois Tunnel Company's network under downtown Chicago.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:IllinoisTunnelMap1910.png"
+     }
+    },
+    {
+     "src": "media/chicago-flood-1992-3.jpg",
+     "caption": "A coal-delivery station in a Chicago building basement, where the tunnel railway reached the building.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:TunnelCoalDelivery.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On the morning of Monday, April 13, 1992, the Chicago River began pouring into the basements of the Loop. Nobody downtown had seen a flood coming. The water was not climbing over a bank. It was draining out of the river bottom, through a hole nobody could see, into a tunnel most people had forgotten.",
+    "The tunnel was part of an old freight network, dug about 40 feet under the Loop and opened in the early 1900s. Small electric locomotives once hauled coal, goods and ash through it, and branches ran into the basements of downtown buildings. The company went bankrupt and the line was abandoned in 1959. The tunnels were left to sit, and the flood doors that once guarded the river crossings were removed.",
+    "The trouble began in the fall of 1991. A contractor was rehabilitating the Kinzie Street Bridge over the North Branch of the river, and crews drove new wooden pilings into the riverbed. One went in beside the abandoned tunnel. Reports say the crew did not know the tunnel was there. The soil the piling shoved aside cracked the tunnel wall.",
+    "Then came the warnings. In January 1992, a cable crew working in the tunnel spotted the leak, and by one account it was still carrying mud. The city was told. A city employee showed supervisors photographs in March and warned that it could become a major flood. A repair bid of about $10,000 was rejected as too expensive. New contractors were due to look at the problem on April 14. The river did not wait for them.",
+    "That Monday, soon after 7 a.m., the crack, by then reportedly big enough to drive a car through, gave way. River water rushed into the tunnels. An estimated 250 million gallons spread under the Loop and up into basements and sub-basements. About 15,000 people were evacuated from the Sears Tower alone, and tens of thousands more left other buildings. Power and gas were shut off across much of downtown, and the trading floors of the Board of Trade and the Mercantile Exchange closed.",
+    "Finding the hole was the first fight. A whirlpool had formed on the river, and divers could not work in it. Crews used sonar, then dumped in rocks, concrete, gravel and even old mattresses. Engineers sealed the breach by drilling shafts down to the tunnel and pouring fast-setting concrete. Pumps then sent the water into the city's Deep Tunnel drainage system. Many offices stayed shut for about three days, and some buildings stayed closed for weeks.",
+    "The bill is told two ways. The figure most often quoted is about $1.95 billion in estimated losses. A correction on a public radio story gives direct physical damage as $400 million to $600 million, so treat the big number as an estimate, not a receipt. Insurers called the event a leak rather than a flood, which helped coverage. The contractor was first found liable, but later rulings, including a 1995 U.S. Supreme Court case, sharply limited what it could owe.",
+    "Mayor Richard M. Daley later admitted that the city had known of the problem for days or weeks. Several city officials were asked to resign or retire. Chicago took over care of the old tunnels and put watertight hatches at the river crossings. The lesson was not about a clever piece of engineering. It was about a small, cheap fix that sat in an inbox until the river made the decision for everyone."
+   ],
+   "minutes": 3,
+   "audio": "media/chicago-flood-1992.m4a",
+   "secs": 195
+  },
+  {
+   "id": "chicago-pioneer-zephyr",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Zephyr's Dawn-to-Dusk Dash",
+   "hook": "One silver diesel train ran 1,015 miles nonstop to Chicago's world's fair.",
+   "year": "1934",
+   "added": "2026-12-19",
+   "tags": [
+    "chicago",
+    "pioneer-zephyr",
+    "trains",
+    "1934",
+    "century-of-progress"
+   ],
+   "sources": [
+    {
+     "title": "PBS American Experience: Streamliners, The Dawn-to-Dusk Run",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/streamliners-dawn-to-dusk"
+    },
+    {
+     "title": "Wikipedia: Pioneer Zephyr",
+     "url": "https://en.wikipedia.org/wiki/Pioneer_Zephyr"
+    },
+    {
+     "title": "ASME Landmark #58: Pioneer Zephyr",
+     "url": "https://www.asme.org/about-asme/engineering-history/landmarks/58-pioneer-zephyr"
+    }
+   ],
+   "lesson": "A bold demonstration can change an industry. Burlington did not just claim its diesel streamliner worked; it showed it, on one long public run, with the numbers to prove it.",
+   "meta": {
+    "Story": "The Zephyr's Dawn-to-Dusk Dash",
+    "ID": "chicago-pioneer-zephyr",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Pioneer_Zephyr_Dawn_to_Dusk_at_Aurora_IL_May_26,_1934.JPG); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Burlington_Pioneer_Zephyr_at_Century_of_Progress_1934.JPG); Library of Congress (https://www.loc.gov/pictures/item/2017719322/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Pioneer_Zephyr.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-pioneer-zephyr-0.jpg",
+     "caption": "The Pioneer Zephyr speeding through Aurora, Illinois, on its Denver-to-Chicago dash, May 26, 1934.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Pioneer_Zephyr_Dawn_to_Dusk_at_Aurora_IL_May_26,_1934.JPG"
+     }
+    },
+    {
+     "src": "media/chicago-pioneer-zephyr-1.jpg",
+     "caption": "A 1934 postcard of the Zephyr at the Century of Progress fair, parked beside an old steam locomotive.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Burlington_Pioneer_Zephyr_at_Century_of_Progress_1934.JPG"
+     }
+    },
+    {
+     "src": "media/chicago-pioneer-zephyr-2.jpg",
+     "caption": "A Burlington Zephyr streamliner arriving at East Dubuque, Illinois, in April 1940 (a later Zephyr, not the 1934 train).",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2017719322/"
+     }
+    },
+    {
+     "src": "media/chicago-pioneer-zephyr-3.jpg",
+     "caption": "A Budd Company photo of the Burlington Zephyr, locomotive number 9900, in its stainless steel skin.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Pioneer_Zephyr.JPG"
+     }
+    }
+   ],
+   "body": [
+    "At 7:04 on the morning of May 26, 1934, a silver train sat in Denver with a promise attached to it. It would run to Chicago without stopping. That is 1,015 miles. The normal passenger trains on the Burlington line needed about 25 hours for the trip. This one was supposed to do it in a single day, and be on stage at a world's fair by nightfall.",
+    "The train was the Burlington Zephyr, later known as the Pioneer Zephyr. It looked like nothing else on the rails. The Budd Company built it from stainless steel, using a spot-welding method called shotwelding that joined the metal without weakening its resistance to rust. Instead of a steam locomotive, it had a diesel engine in the front car, developed with the Winton Engine Company, a General Motors subsidiary. The whole train was three articulated cars, low and rounded, as if it had been poured instead of assembled.",
+    "Burlington wanted to prove that this strange machine was not a stunt. Steam trains of the day usually had to stop for water, fuel and a change of crews, and no locomotive had run more than 775 miles without stopping. The Zephyr would carry its own fuel and just keep going.",
+    "The railroad cleared the way. Other trains were moved to sidings, track switches were spiked shut, and a flagger stood at every grade crossing. Reporters, railroad officials, company executives and one burro named Zeph rode along. Newspaper and radio bulletins followed its progress all day.",
+    "The run did not go perfectly. At one point a broken electric cable threatened to stop the train, but the crew kept it rolling. By the end, the Zephyr had covered the distance in 13 hours and 5 minutes, about 77 miles per hour on average. Its top speed was 112.5 miles per hour. It finished ahead of the schedule Burlington had set, by almost an hour or almost two, depending on the source.",
+    "It had also been cheap. According to PBS's account, the diesel got about 2.77 miles to the gallon, and at four cents a gallon the fuel for the entire run cost $14.64. A steam train could not touch that, and railroad men noticed.",
+    "The Zephyr did not stop at the Chicago station. It rolled on to the Century of Progress world's fair on the shore of Lake Michigan, arriving in time for the climax of a pageant called \"Wings of a Century.\" The timing was the point. The fair was celebrating how much had changed in 100 years, and here was the future, arriving on time.",
+    "The streamliner age followed. The Zephyr entered regular service in November 1934, and lightweight diesel streamliners soon spread across American railroads. The Pioneer Zephyr ran until 1960, by which time it had covered roughly 3 million miles. On May 26, 1960, exactly 26 years after the dash, it was given to Chicago's Museum of Science and Industry.",
+    "It still sits there today, in the museum's collection. Visitors can look at the same stainless steel skin that crossed the plains in a single day. Sources differ slightly on some details, such as its engine's horsepower and the exact arrival time, but the central numbers hold: 1,015 miles, no stops, and a sunrise-to-sunset trip that helped convince America that trains could still be modern."
+   ],
+   "minutes": 3,
+   "audio": "media/chicago-pioneer-zephyr.m4a",
+   "secs": 221
+  },
+  {
+   "id": "history-alcatraz-1962",
+   "type": "text",
+   "category": "History",
+   "title": "The 1962 Alcatraz Escape That Never Ended",
+   "hook": "Three men vanished into San Francisco Bay. Officially, nobody knows where they went.",
+   "year": "1962",
+   "added": "2026-12-19",
+   "tags": [
+    "alcatraz",
+    "escape",
+    "fbi",
+    "san-francisco",
+    "cold-case"
+   ],
+   "sources": [
+    {
+     "title": "FBI: Alcatraz Escape",
+     "url": "https://www.fbi.gov/history/famous-cases/alcatraz-escape"
+    },
+    {
+     "title": "NPR: Escape From Alcatraz and a 47-Year Manhunt",
+     "url": "https://www.npr.org/2009/09/21/112746496/escape-from-alcatraz-and-a-47-year-manhunt"
+    },
+    {
+     "title": "HISTORY: Escape From Alcatraz, June 11, 1962",
+     "url": "https://www.history.com/articles/escape-from-alcatraz-june-11-1962"
+    }
+   ],
+   "lesson": "When there is no body and no proof, an official story can be both likely and unfinished. The most probable ending, drowning, is a judgment, not a fact, and the best history says so.",
+   "meta": {
+    "Story": "The 1962 Alcatraz Escape That Never Ended",
+    "ID": "history-alcatraz-1962",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Escape_Alcatraz_Cell.jpg); Wikimedia \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Alcatraz_aerial.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Utility_corridor_inside_Alcatraz_cellblock.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Alcatraz_escape_utility_corridor.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/history-alcatraz-1962-0.jpg",
+     "caption": "A museum display of a dummy head on a pillow and the hole behind the cell's air vent.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Escape_Alcatraz_Cell.jpg"
+     }
+    },
+    {
+     "src": "media/history-alcatraz-1962-1.jpg",
+     "caption": "Alcatraz Island in San Francisco Bay, seen from the air.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Alcatraz_aerial.jpg"
+     }
+    },
+    {
+     "src": "media/history-alcatraz-1962-2.jpg",
+     "caption": "Another view down the narrow utility corridor behind the cell block.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Utility_corridor_inside_Alcatraz_cellblock.jpg"
+     }
+    },
+    {
+     "src": "media/history-alcatraz-1962-3.jpg",
+     "caption": "The utility corridor behind the cells used in the 1962 escape, photographed through glass.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Alcatraz_escape_utility_corridor.JPG"
+     }
+    }
+   ],
+   "body": [
+    "At the morning bed check on June 12, 1962, guards at Alcatraz saw what looked like three men asleep in their cells. They were not men. They were dummy heads on pillows, and the prisoners were gone. It was the start of the most famous escape from the island prison in San Francisco Bay, and it is still not officially solved.",
+    "The missing men were Frank Morris and the brothers John and Clarence Anglin. Morris had a reported IQ above 130. They had spent about three months digging, chipping around the vent covers at the back of their cells with sharpened spoons and a homemade drill built from a vacuum cleaner motor. A fourth man in the plan, Allen West, was left behind when his vent grill was not fully removed.",
+    "Behind the cells lay a utility corridor. The men turned it into a secret workshop, and built a workshop on the cell block roof. Meanwhile their beds held decoys, so guards on night rounds would see sleepers. The heads were molded from soap, paper, paint, and real human hair, reportedly from the prison barbershop, with the sources varying on the exact recipe. At night, they looked like sleeping men.",
+    "For the sea, they made a raft. More than 50 raincoats, some donated by fellow inmates and some stolen, were glued and stitched into a rubber raft about six feet by 14 feet, plus life vests. They used steam pipes to seal the seams. On the night of June 11, they climbed up the ventilator, crossed the roof, slid down the bakery smokestack, got over a fence, and launched from the northeast shore.",
+    "After that, the trail goes cold. Searchers found a sealed packet of letters, pieces of paddle and rubber, and a homemade life vest. A paddle turned up on Angel Island. A Norwegian freighter reported a body in the water weeks later, but it was never connected to the three men. No bodies were ever confirmed.",
+    "The FBI ran the case for 17 years. It closed its file on December 31, 1979 and turned it over to the U.S. Marshals Service. Its conclusion: the men most likely drowned in the bay's strong currents. There were no reports of stolen clothes or cars, no sign of outside help, and no credible evidence they were alive.",
+    "Yet it is not officially solved. Because no one found proof of death, the Marshals still call the case active. A Marshals Service official told NPR that leads still come in, and that the service does not give up looking for people. Families of the missing have long insisted that the men survived, though investigators doubt it.",
+    "Alcatraz closed less than a year later, on March 21, 1963. The escape is still a puzzle: either a perfect plan that worked, or a brilliant one that ended in the bay. The evidence leans toward the second."
+   ],
+   "minutes": 2,
+   "audio": "media/history-alcatraz-1962.m4a",
+   "secs": 189
+  },
+  {
+   "id": "history-brunelleschi-dome",
+   "type": "text",
+   "category": "History",
+   "title": "Brunelleschi's Dome: Built Without a Frame",
+   "hook": "A goldsmith promised Florence a giant dome with no wooden support. He delivered.",
+   "year": "1418\u20131436",
+   "added": "2026-12-19",
+   "tags": [
+    "brunelleschi",
+    "florence",
+    "renaissance",
+    "architecture",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "National Geographic: This Renaissance 'superdome' took more than 100 years to build",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-renaissance-superdome-took-more-than-100-years-to-build"
+    },
+    {
+     "title": "World History Encyclopedia: Filippo Brunelleschi",
+     "url": "https://www.worldhistory.org/Filippo_Brunelleschi/"
+    },
+    {
+     "title": "HowStuffWorks: How Brunelleschi's Dome Works",
+     "url": "https://science.howstuffworks.com/engineering/architecture/brunelleschis-dome.htm"
+    },
+    {
+     "title": "Smarthistory: Brunelleschi, Dome of the Cathedral of Florence",
+     "url": "https://smarthistory.org/brunelleschi-dome-of-the-cathedral-of-florence"
+    }
+   ],
+   "lesson": "Constraints can drive invention. Florence could not find enough timber for a frame, so a craftsman from outside the building trades rethought how a dome could hold itself up as it rose.",
+   "meta": {
+    "Story": "Brunelleschi's Dome: Built Without a Frame",
+    "ID": "history-brunelleschi-dome",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg); Library of Congress (https://www.loc.gov/pictures/item/2006681082/); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Interior_of_the_dome,_Cathedral,_Florence_(Cattedrale_di_Santa_Maria_del_Fiore).jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral_at_sunset.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/history-brunelleschi-dome-0.jpg",
+     "caption": "Brunelleschi's dome and lantern rising above Florence, seen from the bell tower.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg"
+     }
+    },
+    {
+     "src": "media/history-brunelleschi-dome-1.jpg",
+     "caption": "A 1733 engraved cross-section of the dome and lantern, showing its two shells and the stairs between them.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2006681082/"
+     }
+    },
+    {
+     "src": "media/history-brunelleschi-dome-2.jpg",
+     "caption": "Looking up inside the dome, whose inner surface was painted with a Last Judgment fresco in later years.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_dome,_Cathedral,_Florence_(Cattedrale_di_Santa_Maria_del_Fiore).jpg"
+     }
+    },
+    {
+     "src": "media/history-brunelleschi-dome-3.jpg",
+     "caption": "The dome towering over the rooftops of Florence in evening light.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral_at_sunset.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In 1418, the city of Florence held a contest it could not afford to lose. Its cathedral, Santa Maria del Fiore, had stood for decades with a gaping hole where the dome should be. The opening was almost 150 feet across and began about 180 feet above the ground. No one knew how to close it.",
+    "The problem was wood. Builders of the day made arches and domes by first building a wooden frame, called centering, to hold the stones until they locked together. For this span, Tuscany simply did not have enough strong timber, according to HowStuffWorks. The contest offered a prize of 200 gold florins to anyone with a better answer.",
+    "The man who said he could do without one was Filippo Brunelleschi. He was not a master mason. He had trained as a goldsmith, joining the Florence guild in 1404, and he was known as a sculptor. In 1401 he had narrowly lost the commission for the Baptistery doors to his rival Lorenzo Ghiberti. This time the judges took a chance on him.",
+    "His plan was a dome made of two shells, with a space and a staircase between them. Great chains of stone and wood, locked with iron, circled the structure like a belt to keep it from spreading outward. Each ring of the dome was completed before the next was started, so every ring helped support the one above it.",
+    "The bricks were laid in a herringbone pattern. This helped the steeply sloping courses hold together as they rose, so the masons did not need a wooden form under them. Work began about 1420. In all, builders used more than four million bricks, and the structure has 24 ribs, eight visible outside and sixteen hidden in the walls. Visitors today climb 463 steps to reach the top.",
+    "Getting materials up there was its own puzzle. Brunelleschi designed a hoist driven by oxen, with a clutch and gears so the load could be reversed without turning the animals around. Workers stood on platforms cantilevered out from the dome walls itself. He even invented a boat that could travel on land, because marble was being damaged as it was unloaded.",
+    "Not everyone cheered. Brunelleschi won the commission in 1420 on the condition that he share his plans with Ghiberti, and Ghiberti's supporters later accused him of straying from the approved design and of structural errors. Cracks appeared in 1429, and he reinforced the walls with iron and wood. Even so, the dome rose. In 1436 it was finished, and Florence consecrated its cathedral. Brunelleschi died in 1446, with the lantern at the top still unbuilt.",
+    "Nearly 600 years later, the dome is still the largest brick-and-mortar dome in the world, according to National Geographic. It has stood for centuries not because of a miracle, but because a craftsman worked out how to make each course support the next."
+   ],
+   "minutes": 2,
+   "audio": "media/history-brunelleschi-dome.m4a",
+   "secs": 198
+  },
+  {
+   "id": "history-eiffel-radio",
+   "type": "text",
+   "category": "History",
+   "title": "How Radio Saved the Eiffel Tower",
+   "hook": "Artists called it a monster. Its 20-year permit ran out in 1909. Then radio waves arrived.",
+   "year": "1887\u20131910",
+   "added": "2026-12-19",
+   "tags": [
+    "eiffel-tower",
+    "paris",
+    "radio",
+    "world-war-i",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "Eiffel Tower official site: Why was the Eiffel Tower kept?",
+     "url": "https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower"
+    },
+    {
+     "title": "HISTORY: How the Eiffel Tower Was Saved From Demolition",
+     "url": "https://www.history.com/articles/eiffel-tower-survival"
+    },
+    {
+     "title": "Eiffel Tower official site: The Eiffel Tower Laboratory",
+     "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science"
+    }
+   ],
+   "lesson": "A thing doesn't have to be loved to survive; it has to be useful. The tower was saved less by its beauty than by a practical job nobody had planned for it.",
+   "meta": {
+    "Story": "How Radio Saved the Eiffel Tower",
+    "ID": "history-eiffel-radio",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg); Library of Congress via Wikimedia \u00b7 Public domain (https://www.loc.gov/pictures/item/2014697674/); Library of Congress (https://www.loc.gov/pictures/item/2019641484/); Library of Congress (https://www.loc.gov/pictures/item/2019641479/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/history-eiffel-radio-0.jpg",
+     "caption": "The tower under construction in 1888, with its top still unfinished.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg"
+     }
+    },
+    {
+     "src": "media/history-eiffel-radio-1.jpg",
+     "caption": "A soldier guards the Eiffel Tower's wireless station on the Champ de Mars, about 1914\u201315.",
+     "credit": {
+      "label": "Library of Congress via Wikimedia \u00b7 Public domain",
+      "url": "https://www.loc.gov/pictures/item/2014697674/"
+     }
+    },
+    {
+     "src": "media/history-eiffel-radio-2.jpg",
+     "caption": "The tower seen from the Trocad\u00e9ro in an 1898 stereoview, years after its first radio tests.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2019641484/"
+     }
+    },
+    {
+     "src": "media/history-eiffel-radio-3.jpg",
+     "caption": "The Eiffel Tower and the Seine, from a stereoview copyrighted in 1897.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2019641479/"
+     }
+    }
+   ],
+   "body": [
+    "On February 14, 1887, a newspaper in Paris published a furious letter. Writers, painters, sculptors and architects, including Guy de Maupassant and Charles Garnier, the architect of the Paris Opera, protested against what they called the \"useless and monstrous\" Eiffel Tower. They called it a \"truly tragic street lamp.\" It was only partly built. Work had started that January.",
+    "Gustave Eiffel's company finished the job on March 31, 1889, in just over 26 months. The tower was about 1,024 feet tall and weighed some 10,100 tons. It was built to be the entrance to the 1889 World's Fair, the Exposition Universelle. Crowds climbed it. But the critics did not go away.",
+    "The city's deal with Eiffel contained a time bomb. He had a 20-year permit to keep the tower on the land. On January 1, 1910, it would revert to the City of Paris, which could simply tear it down. A tower with no purpose beyond being tall looked like an easy target.",
+    "Eiffel knew it, and he went looking for a purpose. He turned the tower into a science station. A weather lab opened on the third floor the day after the inauguration. Gravity instruments were installed from 1903 to 1905. Later, a wind tunnel at the foot of the tower hosted about five thousand trials, from August 1909 to December 1911. These helped justify the tower. But the real rescue came from a new technology: wireless telegraphy, or radio.",
+    "On November 5, 1898, the engineer Eug\u00e8ne Ducretet sent a Morse code signal from the tower to the Pantheon, about 2.5 miles away. By the next year the tower was transmitting to London. Captain Gustave Ferri\u00e9, an army officer in his early thirties, ran the military experiments and improved the receivers. In 1903 Eiffel himself financed Ferri\u00e9's tests, which carried signals over 400 kilometers. In 1908 an antenna that Eiffel funded sent signals across thousands of miles.",
+    "A tall iron tower in the middle of Paris was exactly what radio wanted: a huge antenna, high above the buildings. In 1909, a permanent radio station was built beneath it. The city extended Eiffel's permit by 70 years, starting January 1, 1910.",
+    "War proved the point. In March 1918, French listeners intercepted a coded German radio message. The cipher expert Georges Painvin broke it in three days, and the official Eiffel Tower history says its contents helped the French stop a German attack. Popular stories link the tower to famous spies, but we did not find reliable evidence for those tales, so we left them out.",
+    "The city had already cited the tower's strategic value when it renewed the concession. By 1913 the tower was sending telegrams to America and to ships up to 6,000 kilometers away. Peacetime radio followed. Regular broadcasts from the tower started in December 1921. The tower that artists wanted gone became one of the most recognized structures on Earth, and it earned its place by being useful before it became beloved."
+   ],
+   "minutes": 2,
+   "audio": "media/history-eiffel-radio.m4a",
+   "secs": 218
+  },
+  {
+   "id": "history-eugene-ely",
+   "type": "text",
+   "category": "History",
+   "title": "Eugene Ely: The Pilot Who Taught Ships to Fly",
+   "hook": "He flew off one warship and landed on another. Nine months later he was dead.",
+   "year": "1910\u20131911",
+   "added": "2026-12-19",
+   "tags": [
+    "naval-aviation",
+    "aviation",
+    "us-navy",
+    "1910s",
+    "curtiss"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian National Air and Space Museum: Eugene Ely and the Birth of Naval Aviation",
+     "url": "https://airandspace.si.edu/stories/editorial/eugene-ely-and-birth-naval-aviation-january-18-1911"
+    },
+    {
+     "title": "U.S. Naval History and Heritage Command: Eugene Ely Makes Naval Aviation's First Shipboard Launch",
+     "url": "https://history.navy.mil/content/history/museums/nnam/education/articles/history-up-close/eugene-ely-makes-naval-aviations-first-shipboard-launch.html"
+    },
+    {
+     "title": "U.S. Naval Institute Proceedings: The Short, Eventful Life of Eugene B. Ely",
+     "url": "https://www.usni.org/magazines/proceedings/1981/january/short-eventful-life-eugene-b-ely"
+    },
+    {
+     "title": "American Heritage: The Navy Got Its Wings",
+     "url": "https://www.americanheritage.com/and-navy-got-its-wings"
+    }
+   ],
+   "lesson": "Big firsts are often scrappy. Ely's flights were risky, improvised and nearly unplanned in their details, yet they showed the Navy that aircraft belonged at sea.",
+   "meta": {
+    "Story": "Eugene Ely: The Pilot Who Taught Ships to Fly",
+    "ID": "history-eugene-ely",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:First_airplane_takeoff_from_a_warship_NH_77545.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:USS_Pennsylvania_-_First_airplane_landing.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:U.S.S._Birmingham,_Naval_Review,_1912_LCCN2016852852.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:1911_Curtiss-Ely_Pusher_Replica_2.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/history-eugene-ely-0.jpg",
+     "caption": "Ely's biplane drops away from the bow of USS Birmingham, November 14, 1910.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:First_airplane_takeoff_from_a_warship_NH_77545.jpg"
+     }
+    },
+    {
+     "src": "media/history-eugene-ely-1.jpg",
+     "caption": "Ely's biplane lands on the platform over the stern of USS Pennsylvania, January 18, 1911.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:USS_Pennsylvania_-_First_airplane_landing.jpg"
+     }
+    },
+    {
+     "src": "media/history-eugene-ely-2.jpg",
+     "caption": "USS Birmingham, the scout cruiser that launched Ely, at the 1912 naval review.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:U.S.S._Birmingham,_Naval_Review,_1912_LCCN2016852852.jpg"
+     }
+    },
+    {
+     "src": "media/history-eugene-ely-3.jpg",
+     "caption": "A modern replica of a Curtiss-Ely pusher in flight.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1911_Curtiss-Ely_Pusher_Replica_2.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On the afternoon of November 14, 1910, Eugene Ely sat in a flimsy Curtiss biplane on a wooden ramp built over the bow of the cruiser USS Birmingham. Fog and rain had delayed him all day. The ship sat at anchor in Hampton Roads, Virginia. The ramp sloped downward, and its far end hung about 37 feet above the water. Ely opened the throttle and rolled forward.",
+    "Ely was no sailor. He was a 24-year-old Iowan with an engineering degree who had sold cars and raced them. He taught himself to fly in 1910 and joined the exhibition team of aircraft maker Glenn Curtiss. That October, at an air meet at Belmont Park, New York, Navy Captain Washington Chambers asked whether Ely would try flying off a ship. Ely agreed.",
+    "The plane left the ramp and sank toward the sea. Its wheels and propeller touched the water. Spray covered his goggles and the propeller was damaged. Somehow he kept the machine flying and came down on a nearby beach, after fewer than five minutes in the air. It was ugly, and it was the first takeoff from a ship.",
+    "In all, the hop covered less than three miles, and few people that day would have called it a triumph. But it proved something the Navy needed to see. A plane could gain enough speed on a short wooden deck to fly, even from a ship sitting still at anchor. The harder question was whether a pilot could ever come back and land on one.",
+    "Landing was harder. Two months later, on January 18, 1911, the armored cruiser USS Pennsylvania lay in San Francisco Bay with a platform built over her stern, roughly 120 feet long. Lines weighted with sandbags stretched across it. Ely's plane carried hooks to catch them. A canvas screen hung at the end in case he overshot.",
+    "Ely wore a padded helmet and wrapped bicycle inner tubes around his body, a makeshift life jacket. He flew out from shore, dropped onto the deck, and the hooks grabbed the ropes. By one account he stopped with about forty feet to spare. A ship's log gives the landing time as 11:01 a.m. He ate lunch aboard, then took off again less than an hour later.",
+    "The ship's captain is reported to have called it the most important landing of a bird since the dove returned to the ark. Ely himself shrugged it off, saying it was easy. His arrester idea, ropes and hooks, is the ancestor of the cables that stop jets on carriers today.",
+    "But Ely was a showman, and showmen kept flying. On October 19, 1911, he performed at the Georgia State Fair in Macon before a crowd of thousands. His plane dove and did not level out. He jumped clear, but his neck was broken, and he died within minutes. He was 25.",
+    "The Navy did not forget him. In 1933 it awarded him a Distinguished Flying Cross, posthumously. His whole flying career had lasted about eighteen months. In that time he had shown that planes could leave a ship and come back to one. The Navy soon bought its first airplanes and began training its first pilots. Ely never saw what grew from his two short flights: ships built from the keel up to carry aircraft."
+   ],
+   "minutes": 3,
+   "audio": "media/history-eugene-ely.m4a",
+   "secs": 179
+  },
+  {
+   "id": "history-hunley",
+   "type": "text",
+   "category": "History",
+   "title": "The Hunley: First Submarine to Sink a Warship",
+   "hook": "It won its battle in minutes, then vanished with all eight men for 131 years.",
+   "year": "1863\u20132004",
+   "added": "2026-12-19",
+   "tags": [
+    "hunley",
+    "civil-war",
+    "submarine",
+    "charleston",
+    "archaeology"
+   ],
+   "sources": [
+    {
+     "title": "U.S. Naval History and Heritage Command: H. L. Hunley",
+     "url": "https://www.history.navy.mil/browse-by-topic/ships/submarines/h--l--hunley.html"
+    },
+    {
+     "title": "NHHC: Science Meets History, Incident Analysis of H. L. Hunley",
+     "url": "https://history.navy.mil/research/underwater-archaeology/sites-and-projects/ship-wrecksites/hl-hunley/hunley-incident-analysis.html"
+    },
+    {
+     "title": "NHHC: Navy Releases New Research Into Civil War Sub Hunley (2017)",
+     "url": "https://history.navy.mil/news-and-events/news/2017/february/navy-releases-new-research-into-civil-war-sub-hunley.html"
+    },
+    {
+     "title": "Encyclopedia of Alabama: H. L. Hunley Submarine",
+     "url": "https://encyclopediaofalabama.org/article/h-l-hunley/"
+    },
+    {
+     "title": "Archaeology Magazine: The Hunley, On Shore for Study",
+     "url": "https://archive.archaeology.org/online/features/hunley/"
+    },
+    {
+     "title": "Friends of the Hunley: 25 Years Later, the Mission Continues",
+     "url": "https://www.hunley.org/25-years-later-the-mission-continues/"
+    }
+   ],
+   "lesson": "Being first is not the same as being successful. The Hunley proved a new kind of weapon could work, but it killed crews in training and in battle, and more than 150 years later we still do not know why the last crew never returned.",
+   "meta": {
+    "Story": "The Hunley: First Submarine to Sink a Warship",
+    "ID": "history-hunley",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Conrad_Wise_Chapman_-_Submarine_Torpedo_Boat_H.L._Hunley,_Dec._6,_1863.jpg); Library of Congress via Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Destruction_of_Housatonic_by_a_rebel_torpedo._Feb._of_17_1864._Charleston_LCCN2004660354.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Hunley_001.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Warren_Lasch_Conservation_Center.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/history-hunley-0.jpg",
+     "caption": "Conrad Wise Chapman's painting of the Hunley on a Charleston pier, dated December 6, 1863.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Conrad_Wise_Chapman_-_Submarine_Torpedo_Boat_H.L._Hunley,_Dec._6,_1863.jpg"
+     }
+    },
+    {
+     "src": "media/history-hunley-1.jpg",
+     "caption": "A sketch titled \"Destruction of Housatonic by a rebel torpedo,\" February 17, 1864.",
+     "credit": {
+      "label": "Library of Congress via Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Destruction_of_Housatonic_by_a_rebel_torpedo._Feb._of_17_1864._Charleston_LCCN2004660354.jpg"
+     }
+    },
+    {
+     "src": "media/history-hunley-2.jpg",
+     "caption": "Conservators work inside the raised Hunley's hull in January 2005.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Hunley_001.jpg"
+     }
+    },
+    {
+     "src": "media/history-hunley-3.jpg",
+     "caption": "The Warren Lasch Conservation Center in North Charleston, where the Hunley is conserved.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Warren_Lasch_Conservation_Center.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On the night of February 17, 1864, a small, low craft slipped toward the Union blockade fleet off Charleston, South Carolina. Minutes later, the sloop-of-war USS Housatonic was sinking. The craft that sank her was the H. L. Hunley, a hand-cranked Confederate submarine, and it never came home.",
+    "The Hunley was built in 1863 in Mobile, Alabama, with private money. It was roughly 40 feet long by the Alabama encyclopedia's count, a little less by the Navy's, and carried eight men: seven turning a crank that spun the propeller, and one pilot. It was deadly to its own crews. On August 29, 1863, it sank in Charleston during a drill and five men drowned. On October 15 it sank again, and every man aboard died, including its financier, Horace Hunley.",
+    "Even so, the Confederates kept it in service, and Lieutenant George Dixon led the crew that took it out in February. Life aboard was cramped: the crankers probably had to stand in an arched position, because a normal seat would not let the handle clear their knees. The boat carried a torpedo, a black powder charge, on a spar about 16 feet long jutting from its bow. The idea was simple and terrifying: drive the spar into an enemy hull, then back away before it blew.",
+    "It worked. The charge exploded against the 1,240-ton Housatonic, which sank within minutes. Five of her sailors died. The rest climbed into the rigging and waited for rescue. For the first time, a submarine had sunk a warship.",
+    "Then the Hunley vanished. One Union witness reported seeing a light at water level where the submarine had been, which may have been a signal. After that, there was nothing. The boat lay under the sea for 131 years until a search backed by novelist Clive Cussler's NUMA found it in 1995, buried under about three feet of sediment less than 1,000 feet from where the Housatonic went down.",
+    "On August 8, 2000, at 8:37 in the morning, the Hunley broke the surface for the first time in more than 136 years. It went to the Warren Lasch Conservation Center, where it sits in a tank of fresh water while conservators work off the sediment. Researchers have recorded more than 1,500 artifacts, including Dixon's gold watch. The eight crewmen were buried in Charleston's Magnolia Cemetery on April 17, 2004.",
+    "Why the crew died is still not known. One idea was that the blast of their own torpedo knocked them out. Navy modeling published in 2017 found the shock was probably too modest for that. Other tests showed a damaged ballast pipe could have flooded the boat, and the Navy's analysts still call it a mystery.",
+    "The Hunley proved that a submarine could sink a warship. It also showed the price: the men who made history that night paid for it with their lives, and the exact way they did so remains unsolved."
+   ],
+   "minutes": 2,
+   "audio": "media/history-hunley.m4a",
+   "secs": 187
+  },
+  {
+   "id": "inv-hoover-dam-cooling",
+   "type": "text",
+   "category": "Inventions",
+   "title": "How Hoover Dam Kept Its Cool",
+   "hook": "Poured as one block, it would have taken 125 years to cool. So they put pipes inside.",
+   "year": "1931\u20131936",
+   "added": "2026-12-19",
+   "tags": [
+    "hoover-dam",
+    "concrete",
+    "engineering",
+    "cooling",
+    "great-depression"
+   ],
+   "sources": [
+    {
+     "title": "U.S. Bureau of Reclamation: Concrete (Hoover Dam history essay)",
+     "url": "https://www.usbr.gov/lc/hooverdam/history/essays/concrete.html"
+    },
+    {
+     "title": "U.S. Bureau of Reclamation: Hoover Dam frequently asked questions",
+     "url": "https://www.usbr.gov/lc/hooverdam/faqs/damfaqs.html"
+    },
+    {
+     "title": "Wikipedia: Hoover Dam",
+     "url": "https://en.wikipedia.org/wiki/Hoover_Dam"
+    }
+   ],
+   "lesson": "Big problems often hide in physics you can't see. The dam's builders solved a heat problem with a plumbing system, and the fix mattered as much as the concrete itself.",
+   "meta": {
+    "Story": "How Hoover Dam Kept Its Cool",
+    "ID": "inv-hoover-dam-cooling",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/97517313/); Library of Congress (https://www.loc.gov/pictures/item/2011648201/); Library of Congress (https://www.loc.gov/pictures/item/92516170/); Library of Congress (https://www.loc.gov/pictures/item/97517957/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-hoover-dam-cooling-0.jpg",
+     "caption": "Workers around a big concrete bucket during a pour at Boulder Dam, 1934.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/97517313/"
+     }
+    },
+    {
+     "src": "media/inv-hoover-dam-cooling-1.jpg",
+     "caption": "The upstream face of the rising dam, built up as tall vertical columns, 1934.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2011648201/"
+     }
+    },
+    {
+     "src": "media/inv-hoover-dam-cooling-2.jpg",
+     "caption": "Forms and crane bucket in the canyon floor for the first concrete in the dam proper, June 6, 1933.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/92516170/"
+     }
+    },
+    {
+     "src": "media/inv-hoover-dam-cooling-3.jpg",
+     "caption": "The downstream face of the dam climbing in blocks between the canyon walls, April 1934.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/97517957/"
+     }
+    }
+   ],
+   "body": [
+    "Concrete does not just harden. It gets hot. When cement mixes with water, a chemical reaction gives off heat, and the thicker the pour, the longer that heat stays trapped. For a garage floor, that hardly matters. For Hoover Dam, which stands 726 feet tall, it was a problem that could have ruined the whole project.",
+    "Engineers worked out that if the dam were poured as one giant mass, the concrete would take about 125 years to cool to the temperature of the air. As it cooled and shrank, it would crack. A dam that cracks is a dam that leaks, and a dam holding back a reservoir cannot be allowed to do either.",
+    "The fix was to build the dam in pieces. Crews poured it as a set of tall, narrow, trapezoidal columns, some up to 50 feet square, and each column went up in layers about five feet high. Heat could only build up so much in a layer that thin, and each block could cool before the next was added on top.",
+    "That was only half the answer. Inside every block, workers laid coils of one-inch, thin-walled steel pipe. In all, more than 582 miles of pipe ended up buried in the concrete. At first, cold river water ran through the coils to carry heat away. Then a refrigeration plant, which could make 1,000 tons of ice in a day, chilled water to finish the job.",
+    "When a block had cooled and shrunk as far as it was going to, the pipes were cut off and filled with grout under high pressure. The grout also went into the joints between columns, tying the dam together into a single structure. So the pipes that kept the dam from cracking were left inside it, filled with cement, forever.",
+    "The scale of it was staggering. The dam itself contains about 3.25 million cubic yards of concrete, and about 4.36 million including the powerhouse and other works. The Bureau of Reclamation says that was enough to pave a strip 16 feet wide and 8 inches thick from San Francisco to New York City. At the peak, in June 1934, 5,218 men were on the job at once.",
+    "And it went fast. The first concrete went in on June 6, 1933, and the last was placed on May 29, 1935. Cooling was finished in March 1935. The dam was turned over to the federal government on March 1, 1936, more than two years ahead of schedule. The speed came at a price. Officially, 112 deaths were associated with the construction, and some people have argued that the count left others out.",
+    "This is the part that is easy to miss when you look at the dam. The smooth curve of concrete is not the only thing that made it possible. Under the surface is a network of pipes, put there because the people building it understood that heat can break something as massive as a dam. Today the dam still stands."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-hoover-dam-cooling.m4a",
+   "secs": 194
+  },
+  {
+   "id": "inv-otis-elevator",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Man Who Cut His Own Rope",
+   "hook": "In 1854 Elisha Otis had the cable holding his platform cut, in front of a crowd. It stopped.",
+   "year": "1852\u20131857",
+   "added": "2026-12-19",
+   "tags": [
+    "elevator",
+    "otis",
+    "new-york",
+    "skyscrapers",
+    "safety"
+   ],
+   "sources": [
+    {
+     "title": "ASME: Elisha Graves Otis",
+     "url": "https://www.asme.org/topics-resources/content/elisha-graves-otis"
+    },
+    {
+     "title": "TIME: How the Elevator Safety Brake Was Invented (patent history)",
+     "url": "https://time.com/4700084/elevator-patent-history-otis-safety"
+    },
+    {
+     "title": "Scientific American: Hold the Elevator, How Otis's Early Systems Worked",
+     "url": "https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/"
+    },
+    {
+     "title": "American Heritage: The Elevator",
+     "url": "https://www.americanheritage.com/node/53800?issue=53786"
+    },
+    {
+     "title": "Wikipedia: Elisha Otis",
+     "url": "https://en.wikipedia.org/wiki/Elisha_Otis"
+    },
+    {
+     "title": "CultureNow: Elevator Safety Brake Demonstrated",
+     "url": "https://culturenow.org/site/elevator-safety-brake-demonstrated"
+    }
+   ],
+   "lesson": "Otis did not invent lifting. He invented trust, a device that does nothing until the moment something fails. Famous demonstrations are often retold with extra drama, but the core of this one survives every version.",
+   "meta": {
+    "Story": "The Man Who Cut His Own Rope",
+    "ID": "inv-otis-elevator",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/2003656950/); Library of Congress (https://www.loc.gov/pictures/item/2003670611/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:E._V._Haughwout_Building,_1.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-otis-elevator-0.jpg",
+     "caption": "Interior of the New York Crystal Palace, from a lithograph dated December 1, 1853.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2003656950/"
+     }
+    },
+    {
+     "src": "media/inv-otis-elevator-1.jpg",
+     "caption": "The Crystal Palace stood on Reservoir Square, now Bryant Park, in this 1853 engraving.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2003670611/"
+     }
+    },
+    {
+     "src": "media/inv-otis-elevator-2.jpg",
+     "caption": "Otis's patent drawing for an improved hoisting apparatus, patented January 15, 1861.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg"
+     }
+    },
+    {
+     "src": "media/inv-otis-elevator-3.jpg",
+     "caption": "The cast-iron E. V. Haughwout Building on Broadway, home of the first passenger safety elevator.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:E._V._Haughwout_Building,_1.JPG"
+     }
+    }
+   ],
+   "body": [
+    "In 1854, a mechanic stood on an open wooden platform inside a New York exhibition hall, high above a crowd, and had the rope holding him up cut. The people below gasped. The platform lurched downward, then stopped after only a few inches. Elisha Otis bowed. Visitors to the Crystal Palace had just watched the invention that would let cities grow upward.",
+    "Otis was not the first to lift things with a rope. Hoists had been used for years, but nobody trusted them with people, because a snapped cable meant a crash. Otis, a Vermont-born mechanic, went to Yonkers, New York, in 1852 to help set up a bedstead factory. The factory needed a hoist, and he designed one with a safety device.",
+    "The trick was simple. A used wagon spring sat on top of the platform, held flat by the weight hanging from the cable. If the cable broke, the spring snapped open and its ends caught saw-toothed ratchet bars along the sides of the shaft. The platform stopped by itself, with no person needed to react. Scientific American described a related version in November 1854, using catches that the pull of the rope holds clear of toothed posts.",
+    "Sales were slow at first. So Otis turned the proof into a show at the 1854 world's fair in New York. As the story goes, he rode a loaded platform up, the rope was cut, and he called out to the crowd that all was safe. Orders for his hoists climbed afterward.",
+    "Parts of that famous scene are polished. American Heritage puts the platform about thirty feet up and gives the words as \"All safe, gentlemen, all safe!\" Another account has \"ladies and gentlemen,\" a saber instead of an axe, and P. T. Barnum introducing the act. None of the sources checked here gives a measured height or a transcript from the day. The solid core is a cut rope, a safety stop and a crowd.",
+    "The first passenger use came on March 23, 1857, when an Otis safety elevator went into the E. V. Haughwout & Co. store on Broadway in Manhattan. Otis patented an improved hoisting apparatus on January 15, 1861. Less than three months later, on April 8, he died of diphtheria at age 49. His sons Charles and Norton carried the business on.",
+    "The elevator did not build the skyscraper alone. Masonry buildings topped out around ten stories, because walls grew too thick at the bottom. Steel-frame construction, which began in Chicago in 1885, fixed that. But frames with no safe way up would have been towers nobody wanted to climb. An 1869 Otis catalogue argued the upper floors would become the best ones, reversing a world where the top was the cheap, tiring floor.",
+    "By 1890, Joseph Pulitzer's New York World building rose 22 stories, and Otis lifts were carrying people up the Eiffel Tower and the Washington Monument. The brake that made it possible is invisible. It does nothing all day, every day, until the one moment something fails. Otis spent his stage time proving exactly that."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-otis-elevator.m4a",
+   "secs": 201
+  },
+  {
+   "id": "inv-thames-tunnel",
+   "type": "text",
+   "category": "Inventions",
+   "title": "Brunel's Shield and the Thames Tunnel",
+   "hook": "A shipworm inspired the machine that dug it. The river flooded it, and trains still use it.",
+   "year": "1825\u20131869",
+   "added": "2026-12-19",
+   "tags": [
+    "brunel",
+    "thames-tunnel",
+    "tunneling",
+    "london",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: The Epic Struggle to Tunnel Under the Thames",
+     "url": "https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/"
+    },
+    {
+     "title": "Museum of London: The Thames Tunnel, Marc Brunel's engineering marvel",
+     "url": "https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/"
+    },
+    {
+     "title": "Transport for London: Research guide, The Thames Tunnel",
+     "url": "https://tfl.gov.uk/cdn/static/cms/documents/research-guide-the-thames-tunnel.pdf"
+    },
+    {
+     "title": "Wikipedia: Thames Tunnel",
+     "url": "https://en.wikipedia.org/wiki/Thames_Tunnel"
+    },
+    {
+     "title": "ASCE: Thames Tunnel (historic civil engineering landmark)",
+     "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/thames-tunnel"
+    }
+   ],
+   "lesson": "Great engineering is often a story of failure survived. The Thames Tunnel nearly bankrupted its backers and killed workers, but its shield method became the basis of modern tunneling. Even the shipworm origin story deserves a small asterisk.",
+   "meta": {
+    "Story": "Brunel's Shield and the Thames Tunnel",
+    "ID": "inv-thames-tunnel",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/98507755/); Library of Congress (https://www.loc.gov/pictures/item/2004666860/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Thames_tunnel_shield.png); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Thames_Tunnel_Shaft_original_staircase_and_locomotive_soot.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-thames-tunnel-0.jpg",
+     "caption": "Visitors stroll the lit Thames Tunnel in a Victorian lithograph. The caption gives its length as 1,200 feet.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/98507755/"
+     }
+    },
+    {
+     "src": "media/inv-thames-tunnel-1.jpg",
+     "caption": "A hand-colored print of the Thames Tunnel's twin arched roadways, lit by lamps.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2004666860/"
+     }
+    },
+    {
+     "src": "media/inv-thames-tunnel-2.jpg",
+     "caption": "An engraving of the shield at work: miners in its cells work the face at right.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Thames_tunnel_shield.png"
+     }
+    },
+    {
+     "src": "media/inv-thames-tunnel-3.jpg",
+     "caption": "A wall in the Rotherhithe shaft, where the original staircase was removed and locomotive soot darkened the brick.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Thames_Tunnel_Shaft_original_staircase_and_locomotive_soot.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In January 1828, deep under the River Thames in London, a young engineer was pulled out of black water, unconscious. Isambard Kingdom Brunel, resident engineer on his father's great tunnel, had been caught in a flood that had just killed six workers. He was revived and laid up for months. The tunnel, meanwhile, was drowning for the second time.",
+    "The tunnel was Marc Brunel's idea, and the machine that made it possible was his too. In January 1818 he patented a tunnelling shield: a massive iron frame, divided into 12 frames and 36 cells, with one miner in each cell. Each man dug out a board's width of ground at the front, then the cell was pushed forward. The iron frame held up the ground above them while they worked.",
+    "Brunel is said to have gotten the idea from the shipworm, a creature he watched chew through timber at Chatham Dockyard. It bores forward while shell plates on its head protect its path. Museums repeat the story, but the sources checked here give no account from Brunel's own time, so treat it as tradition rather than proven history.",
+    "Work began in 1825, paid for by public subscription. Even during construction, 600 to 800 sightseers a day paid a shilling to look in. The ground under the Thames was soft, wet and unpredictable. On May 18, 1827, after 549 feet of digging, the river broke in. Brunel's son helped repair the breach, and when work resumed that November, the company held a banquet for 50 guests inside the tunnel.",
+    "The second flood, on January 12, 1828, killed six men and ended the first phase. By August the tunnel was bricked up. Funds had run dry. It stayed sealed for years, until a government loan, reported at somewhere near a quarter of a million pounds, restarted work in 1834. A new shield went in during 1835. Floods struck again in 1837 and 1838. The tunnel was finished in 1841.",
+    "It opened on March 25, 1843, about 1,200 feet long. It had been meant for horse-drawn carts, but money ran out before the ramps could be built, so only pedestrians could use it. People came anyway. About a million visited in the first ten weeks, paying a penny each. Some called it the eighth wonder of the world. As a transport link, though, it was a disappointment.",
+    "Time was unkind. By the mid-1850s the tunnel was shabby, sometimes dangerous, and nicknamed the \"Hades Hotel.\" Then came a second life. In 1865 the East London Railway Company bought it, and the first train ran through on December 7, 1869. Rail replaced the footpath.",
+    "The shield's basic idea underlies tunnel digging to this day. The tunnel itself still carries passengers today, as part of London's Overground. Often called the first tunnel under a navigable river, that title is debatable, since ancient Babylon may have built one. What is not in doubt is the nerve it took."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-thames-tunnel.m4a",
+   "secs": 170
+  },
+  {
+   "id": "lesson-tacoma-narrows",
+   "type": "text",
+   "category": "Lessons",
+   "title": "Galloping Gertie and the Wind",
+   "hook": "In 1940 a bridge twisted apart in a 40-mph wind. It wasn't simple resonance.",
+   "year": "1940",
+   "added": "2026-12-19",
+   "tags": [
+    "tacoma-narrows",
+    "bridges",
+    "aerodynamics",
+    "engineering",
+    "flutter"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Tacoma Narrows Bridge (1940)",
+     "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+    },
+    {
+     "title": "APS News: This Month in Physics History, Collapse of the Tacoma Narrows Bridge",
+     "url": "https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge"
+    },
+    {
+     "title": "Library of Congress / HAER: Tacoma Narrows Bridge (HAER WA-99), sheet 2",
+     "url": "https://www.loc.gov/pictures/item/wa0453.sheet.00002a/"
+    }
+   ],
+   "lesson": "Be wary of the neat explanation. Resonance is simple and is still repeated in classrooms, but the real cause was subtler, and the difference changed how engineers design bridges.",
+   "meta": {
+    "Story": "Galloping Gertie and the Wind",
+    "ID": "lesson-tacoma-narrows",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Lessons",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/2006687436/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Galloping_Gertie_fragment_01.jpg); Library of Congress (https://www.loc.gov/pictures/item/wa0453.sheet.00002a/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/lesson-tacoma-narrows-0.jpg",
+     "caption": "The span of Galloping Gertie plunging into the Narrows on November 7, 1940.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2006687436/"
+     }
+    },
+    {
+     "src": "media/lesson-tacoma-narrows-1.jpg",
+     "caption": "Opening day, July 1, 1940: crowds and cars on the new bridge, just four months before the collapse.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-tacoma-narrows-2.jpg",
+     "caption": "A surviving chunk of the roadway deck on display at the Washington State History Museum.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Galloping_Gertie_fragment_01.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-tacoma-narrows-3.jpg",
+     "caption": "A 1993 drawing sheet comparing the 1940 and 1950 bridges, with diagrams of the 1940 failure.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/wa0453.sheet.00002a/"
+     }
+    }
+   ],
+   "body": [
+    "On the morning of November 7, 1940, a man named Leonard Coatsworth drove onto the Tacoma Narrows Bridge in Washington State and found the road rolling like a ship's deck. He stopped, abandoned his car, and crawled off the span. In the car he left a three-legged cocker spaniel named Tubby. The bridge came down that day, and Tubby was the only known victim.",
+    "The bridge was only four months old. It opened on July 1, 1940, with a main span of 2,800 feet, which made it the third-longest suspension bridge in the world. It was also very narrow, just two lanes and about 39 feet wide. Its designer, Leon Moisseiff, favored a slim, graceful deck. Washington's highway department had wanted deep trusses, but Moisseiff's plan used shallow plate girders just 8 feet tall. They were cheaper. They were also much more flexible.",
+    "Construction workers noticed right away. In even modest winds, the deck rose and fell in waves. They nicknamed the bridge Galloping Gertie. The state hired a University of Washington engineering professor, Frederick Farquharson, to test models in a wind tunnel and look for fixes. Those fixes were still being worked out when the wind arrived.",
+    "The wind that morning was strong, around 40 miles per hour, but not extreme. The bridge had already handled winds of 50 miles per hour in October. What changed was the motion. The deck stopped bouncing up and down and began to twist, with one side of the roadway rising as the other fell. Officials closed the bridge to traffic about half an hour before the end. The twisting grew until the suspender cables failed, and the middle of the deck dropped into the water around 11 a.m.",
+    "Barney Elliott and Harbine Monroe of a Tacoma camera shop filmed the collapse. Their footage became some of the most watched engineering film ever made. The Library of Congress added it to the National Film Registry in 1998.",
+    "Many textbooks and classroom videos say the wind matched the bridge's natural frequency, a case of resonance. That is the popular explanation, and it is not what happened. In 1991, Billah and Scanlan published a paper in the American Journal of Physics pointing out that textbooks had it wrong. The real culprit was aeroelastic flutter. As the deck twisted, the way air flowed around it changed, and that pushed the deck to twist further. The wind did not have to beat in time with the bridge. The bridge fed on the wind.",
+    "The lesson changed how bridges are built. Engineers had known about wind forces in earlier centuries, but the knowledge had faded, and the 1930s trend toward lighter, narrower decks left bridges less stiff against twisting. After Tacoma, wind-tunnel testing of bridge designs became a required step. Designers began giving decks more depth and stiffness, and studying how air moves around a bridge became part of the job.",
+    "A replacement Tacoma Narrows Bridge opened on October 14, 1950, reusing the original anchorages and tower pedestals."
+   ],
+   "minutes": 2,
+   "audio": "media/lesson-tacoma-narrows.m4a",
+   "secs": 213
+  },
+  {
+   "id": "ocean-fram",
+   "type": "text",
+   "category": "Oceans",
+   "title": "Fram: The Ship Built to Be Squeezed",
+   "hook": "Nansen's round-hulled ship was meant to be trapped in Arctic ice, and carried across it.",
+   "year": "1893\u20131896",
+   "added": "2026-12-19",
+   "tags": [
+    "fram",
+    "nansen",
+    "arctic",
+    "polar-exploration",
+    "norway"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nansen's Fram expedition",
+     "url": "https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition"
+    },
+    {
+     "title": "Woods Hole Oceanographic Institution: Nansen and the Drift of the Fram, 1893-1896",
+     "url": "https://www2.whoi.edu/site/beaufortgyre/history/nansen-and-the-drift-of-the-fram-1893-1896"
+    },
+    {
+     "title": "Life in Norway: Fram, the Norwegian ship designed to get trapped in ice",
+     "url": "https://www.lifeinnorway.net/fram-polar-ship/"
+    },
+    {
+     "title": "Geophysical Institute (Alaska): Farthest North voyage changed opinion of northern ocean",
+     "url": "https://www.gi.alaska.edu/alaska-science-forum/farthest-north-voyage-changed-opinion-northern-ocean"
+    },
+    {
+     "title": "Columbia University CCNMTL: Nansen",
+     "url": "https://ccnmtl.columbia.edu/projects/poles/nansen/"
+    }
+   ],
+   "lesson": "Nansen did not fight the ice; he designed a ship and a plan around how the ice moves. But the story's neat ending hides how close the venture came to failing, and its two halves, the ship's drift and the sledge dash, were a change of plan.",
+   "meta": {
+    "Story": "Fram: The Ship Built to Be Squeezed",
+    "ID": "ocean-fram",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/pictures/item/2025702825/); Library of Congress (https://www.loc.gov/pictures/item/2022885903/); Library of Congress (https://www.loc.gov/pictures/item/2025708473/); Library of Congress (https://www.loc.gov/pictures/item/2025702826/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-fram-0.jpg",
+     "caption": "Fram, nipped by ice pressure in January 1895, in an 1898 art postcard based on Nansen's account.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2025702825/"
+     }
+    },
+    {
+     "src": "media/ocean-fram-1.jpg",
+     "caption": "Fram leaving Bergen, Norway, in 1893, from a photograph in Nansen's Farthest North.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2022885903/"
+     }
+    },
+    {
+     "src": "media/ocean-fram-2.jpg",
+     "caption": "A museum model of Fram shows the broad, rounded hull and three-masted rig.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2025708473/"
+     }
+    },
+    {
+     "src": "media/ocean-fram-3.jpg",
+     "caption": "\"Fram in the eternal ice, 1894,\" an 1898 art postcard by A. Goldfeld.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2025702826/"
+     }
+    }
+   ],
+   "body": [
+    "Most polar ships were built to fight the ice. Fridtjof Nansen wanted one that would give in. In June 1893 his ship Fram sailed from Norway with a plan that sounded close to suicidal: sail into the Arctic pack, let the ice freeze around her, and ride it across the top of the world.",
+    "The idea came from a clue. In 1884, wreckage from the American ship Jeannette turned up near Greenland, far from where she had been lost. Nansen took that as evidence of a current carrying ice across the Arctic. Norwegian shipbuilder Colin Archer launched Fram in October 1892: about 128 feet long, with a broad, rounded hull. Ice pressure would not crush such a hull, Nansen hoped. It would squeeze the ship upward.",
+    "Fram, with Nansen and 12 others, carried supplies for five years. Her rudder and propeller could be lifted out of harm's way. She froze in during the autumn of 1893 north of Siberia, and the drift began. It was painfully slow. By May 1894 the ship was creeping along barely a mile a day, and Nansen reckoned the trip might take five years. Critics had said the scheme was doomed. One famous Arctic veteran called it self-destruction.",
+    "Then the ice tested the design. On January 10, 1895, a great pressure ridge struck the ship at about 83\u00b030\u2032 north. The hull did what it was built to do and rose, rather than splintering. The ship held. The pole, however, was not coming closer fast enough.",
+    "So Nansen changed the plan. On March 14, 1895, with Fram at 84\u00b004\u2032 north, he and Hjalmar Johansen left on skis, hauling sledges and driving 28 dogs. Behind them, Otto Sverdrup stayed in command. They pushed north over broken ice, and in early April turned back at about 86\u00b014\u2032, a new farthest north. The pole remained roughly 260 miles away. Rumors later claimed Nansen had reached it. Experts doubted that then, and the record does not support it.",
+    "The return was far harder than the dash. The dogs died one by one, and the last were shot in August 1895. The two men switched to kayaks, found land in Franz Josef Land, and spent about eight months in a low, dug-in shelter they called \"The Hole,\" waiting out the Arctic winter. In June 1896, Nansen met a British explorer, Frederick Jackson, at Cape Flora. Nansen reached Norway on August 13.",
+    "That same month, Fram broke free of the ice near Spitsbergen. After about 1,045 days of drift, she sailed to Troms\u00f8, where the ship and her explorers were reunited. The ship had never gone beyond about 86\u00b0 north, yet she had crossed the Arctic as planned and shown that the polar basin was deep ocean.",
+    "Fram sailed again for Sverdrup in 1898 and for Roald Amundsen in 1910, when she carried his team to Antarctica. Today she sits indoors at the Fram Museum in Oslo, her round hull still on view, the ship that was built to be squeezed."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-fram.m4a",
+   "secs": 178
+  },
+  {
+   "id": "recent-ever-given",
+   "type": "text",
+   "category": "Recent",
+   "title": "Six Days the Ever Given Stopped the World",
+   "hook": "In March 2021 one stuck ship blocked the Suez Canal. A tiny excavator became its face.",
+   "year": "2021",
+   "added": "2026-12-19",
+   "tags": [
+    "suez-canal",
+    "ever-given",
+    "shipping",
+    "supply-chain",
+    "2021"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 2021 Suez Canal obstruction",
+     "url": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+    },
+    {
+     "title": "PBS NewsHour: Suez Canal releases hulking Ever Given vessel after settlement deal",
+     "url": "https://www.pbs.org/newshour/world/suez-canal-releases-hulking-ever-given-vessel-after-settlement-deal"
+    },
+    {
+     "title": "Global News: Suez Canal ship digger excavator memes",
+     "url": "https://globalnews.ca/news/7719176/suez-canal-ship-digger-excavator-memes"
+    },
+    {
+     "title": "NASA JPL Photojournal PIA24553: Suez Canal Crisis",
+     "url": "https://photojournal.jpl.nasa.gov/catalog/PIA24553"
+    }
+   ],
+   "lesson": "One failure at a chokepoint can ripple across the world, and early cost figures are estimates. Before repeating a big number, check what it actually measures.",
+   "meta": {
+    "Story": "Six Days the Ever Given Stopped the World",
+    "ID": "recent-ever-given",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Recent",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg); Wikimedia \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Ever_Given_IMO_9811000_C_Hamburg_06-02-2023_(1).jpg); NASA (https://photojournal.jpl.nasa.gov/catalog/PIA24553); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/recent-ever-given-0.jpg",
+     "caption": "The Ever Given wedged across the Suez Canal, seen from the International Space Station.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg"
+     }
+    },
+    {
+     "src": "media/recent-ever-given-1.jpg",
+     "caption": "The Ever Given, a green Evergreen container ship about 400 meters long, in Hamburg in 2023.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ever_Given_IMO_9811000_C_Hamburg_06-02-2023_(1).jpg"
+     }
+    },
+    {
+     "src": "media/recent-ever-given-2.jpg",
+     "caption": "Freighters waiting off the canal's southern entrance on April 4, 2021, days after the ship was freed (false-color).",
+     "credit": {
+      "label": "NASA",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA24553"
+     }
+    },
+    {
+     "src": "media/recent-ever-given-3.jpg",
+     "caption": "Dozens of ships at anchor in the Gulf of Suez near the canal's southern entrance, seen by Landsat 8 around the time of the blockage.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On the morning of March 23, 2021, a sandstorm swept across the southern end of the Suez Canal. A container ship called the Ever Given, bound for Rotterdam, was heading north through it. At about 7:40 a.m. local time, it swung sideways, and its bow and stern jammed into opposite banks. The canal, one of the world's busiest shipping routes, was blocked.",
+    "The ship was enormous. It was about 400 meters long, or about 1,300 feet, and could carry about 20,000 standard containers. Winds above 40 knots may have pushed on its tall stack of boxes. Egypt's canal authority said weather was not the main reason and suggested that technical or human error might have played a part. The cause is still listed as inconclusive.",
+    "For days, the world watched a stuck ship. One photo went viral: a small excavator scratching at the sand beside the bow, dwarfed by the hull. People turned it into a symbol of every overwhelmed worker with an impossible job. According to Global News, an excavator and a bulldozer did spend days working at the scene, and the excavator did help free the bow. But the ship stayed stuck, and the real work was done by others.",
+    "Behind the scenes, a salvage team led by the Dutch firm Boskalis, through its subsidiary Smit, brought in more than a dozen tugboats. Two powerful seagoing tugs, the Alp Guard and the Carlo Magno, did much of the heavy pulling. Dredgers sucked away sand and silt, and pumps moved fuel and about 9,000 tons of ballast water out of the ship to lighten it.",
+    "The final push got help from the sky. Salvage planners had timed the effort to a very high tide linked to a supermoon. On Monday, March 29, at about 3:05 p.m. local time, the Ever Given floated free. The blockage had lasted about six days.",
+    "The cost of the jam depends on who is counting. The BBC reported that about $9.6 billion in goods were held up each day, and Lloyd's List estimated about $400 million an hour. Those numbers measure delayed cargo, not money lost. By the evening of March 29, more than 400 ships were waiting. The canal authority estimated it lost about $15 million per day in transit fees.",
+    "Then came the bill. An Egyptian court seized the ship on April 13, and the canal authority claimed more than $916 million for the salvage and lost revenue. The claim was later reduced to roughly $550 to $600 million, depending on the report. The ship was held on the Great Bitter Lake, for over three months. Its crew was about 25 people, all Indian nationals.",
+    "On July 7, 2021, the ship was finally released after a settlement. The amount was not officially disclosed, though one account puts it near $540 million. The Ever Given sailed on, and the canal went back to work. The lasting lesson: a single stuck ship showed how much of the world's trade passes through a narrow ditch of sand."
+   ],
+   "minutes": 2,
+   "audio": "media/recent-ever-given.m4a",
+   "secs": 169
+  },
+  {
+   "id": "space-hubble-andromeda",
+   "type": "text",
+   "category": "Space",
+   "title": "The Star Marked \"VAR!\" That Split the Sky",
+   "hook": "One star on a glass plate proved Andromeda is its own galaxy, thanks to Leavitt's ruler.",
+   "year": "1908\u20131925",
+   "added": "2026-12-19",
+   "tags": [
+    "hubble",
+    "andromeda",
+    "cepheid",
+    "leavitt",
+    "galaxies"
+   ],
+   "sources": [
+    {
+     "title": "NASA Science: Hubble Views the Star That Changed the Universe",
+     "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/"
+    },
+    {
+     "title": "Astronomy magazine: Oct. 5th, 1923, Hubble discovers galaxies beyond the Milky Way",
+     "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/oct-5th-1923-hubble-discovers-galaxies-beyond-the-milky-way/"
+    },
+    {
+     "title": "The Planetary Society: Edwin Hubble's VAR! plate",
+     "url": "https://www.planetary.org/space-images/edwin-hubbles-var-plate"
+    },
+    {
+     "title": "Discover Magazine: January 1, 1925, The Day We Discovered the Universe",
+     "url": "https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe"
+    },
+    {
+     "title": "National Women's History Museum: Henrietta Swan Leavitt",
+     "url": "https://www.womenshistory.org/node/2425"
+    },
+    {
+     "title": "NASA: NASA Celebrates Edwin Hubble's Discovery of a New Universe",
+     "url": "https://science.nasa.gov/missions/hubble/nasa-celebrates-edwin-hubbles-discovery-of-a-new-universe"
+    }
+   ],
+   "lesson": "Big discoveries stand on quiet groundwork. Hubble needed a large telescope and a sharp eye, but he also needed a ruler for the cosmos, and Henrietta Leavitt built it, then died before she could see it used.",
+   "meta": {
+    "Story": "The Star Marked \"VAR!\" That Split the Sky",
+    "ID": "space-hubble-andromeda",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA04921); NASA (https://images.nasa.gov/details/PIA08787); NASA (https://images.nasa.gov/details/PIA15819); NASA (https://images.nasa.gov/details/PIA03033)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/space-hubble-andromeda-0.jpg",
+     "caption": "The Andromeda galaxy in ultraviolet light, seen by NASA's GALEX telescope.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA04921"
+     }
+    },
+    {
+     "src": "media/space-hubble-andromeda-1.jpg",
+     "caption": "Andromeda in a combined ultraviolet and infrared view from GALEX and Spitzer.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA08787"
+     }
+    },
+    {
+     "src": "media/space-hubble-andromeda-2.jpg",
+     "caption": "Leavitt's rule in a modern plot: Cepheids with longer periods are intrinsically brighter.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA15819"
+     }
+    },
+    {
+     "src": "media/space-hubble-andromeda-3.jpg",
+     "caption": "The Triangulum galaxy (M33), another nearby spiral whose Cepheids Hubble also measured.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA03033"
+     }
+    }
+   ],
+   "body": [
+    "On the night of October 5, 1923, Edwin Hubble was at Mount Wilson, California, studying a photographic plate of the Andromeda Nebula, shot with the 100-inch Hooker Telescope. He was hunting for novae, stars that flare up suddenly. He marked a suspect star with an \"N.\" Then he compared it with older plates and changed his mind.",
+    "He crossed out the \"N\" and wrote \"VAR!\" in its place, with an exclamation point. The star was not a nova. It was a variable, one that swelled and dimmed on a steady cycle of about 31 days. That rhythm was a fingerprint, and it turned a smudge of light into a measuring stick. The original glass plate, with Hubble's handwriting on it, has been displayed at the Carnegie's Hale Library in Pasadena.",
+    "The measuring stick came from Henrietta Swan Leavitt. She began as an unpaid volunteer at the Harvard College Observatory after graduating in 1892, and was later hired at 30 cents an hour to measure stars on photographic plates. In 1908 she published a study of 1,777 variable stars in the Magellanic Clouds and noticed that the brighter ones had longer periods. A 1912 Harvard report expanded the finding.",
+    "Her pattern worked like a candle with a label. Time a Cepheid's pulse and you know how bright it truly is. Compare that with how faint it looks, and you know its distance. By 1923, no one had applied it to a spiral nebula.",
+    "Hubble did. His star in Andromeda put the nebula roughly a million light-years away, far beyond the Milky Way as the leading astronomers then pictured it: more than three times Shapley's estimate for the Milky Way's whole diameter. By the end of 1924 he had found 36 variables there, 12 of them Cepheids, and refined his distance to about 900,000 light-years.",
+    "Andromeda was not a cloud inside our galaxy. It was another galaxy. Harlow Shapley, who had argued three years earlier that the Milky Way was essentially the whole universe, reportedly said of Hubble's letter, \"Here is the letter that destroyed my universe.\" The line comes second-hand, from his conversation with Cecilia Payne-Gaposchkin, and should be taken as a good story, not a transcript.",
+    "The public learned on January 1, 1925, when astronomer Henry Norris Russell read Hubble's paper at a meeting in Washington. Hubble was not there. He also kept calling them \"extra-galactic nebulae\" rather than galaxies.",
+    "Two things are worth keeping straight. Hubble's number was too low: today's distance is around 2 to 2.5 million light-years, depending on the source. And Leavitt never saw the payoff. She died of cancer on December 12, 1921, at 53. In 1926 a Swedish mathematician wrote that he had meant to nominate her for the Nobel Prize, but the prize is not given after death. The star she made useful is still being watched: variable-star observers tracked it in 2010, and the Hubble Space Telescope imaged it that December and again in January."
+   ],
+   "minutes": 2,
+   "audio": "media/space-hubble-andromeda.m4a",
+   "secs": 190
+  },
+  {
+   "id": "space-skylab",
+   "type": "text",
+   "category": "Space",
+   "title": "Skylab's Parasol Rescue and Fiery Fall",
+   "hook": "Skylab lost its shield at launch. A sun umbrella saved it, then it fell on Australia.",
+   "year": "1973\u20131979",
+   "added": "2026-12-19",
+   "tags": [
+    "skylab",
+    "nasa",
+    "space-station",
+    "western-australia",
+    "space-repair"
+   ],
+   "sources": [
+    {
+     "title": "NASA History: Skylab, America's First Space Station",
+     "url": "https://www.nasa.gov/history/skylab-americas-first-space-station/"
+    },
+    {
+     "title": "Smithsonian National Air and Space Museum: Saving Skylab",
+     "url": "https://airandspace.si.edu/stories/editorial/saving-skylab"
+    },
+    {
+     "title": "NASA History: 50 Years Ago, Skylab 2 Astronauts Deploy Jammed Solar Array",
+     "url": "https://www.nasa.gov/history/50-years-ago-skylab-2-astronauts-deploy-jammed-solar-array-during-spacewalk/"
+    },
+    {
+     "title": "NASA History: 45 Years Ago, Skylab Reenters Earth's Atmosphere",
+     "url": "https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/"
+    },
+    {
+     "title": "Mental Floss: NASA's Unpaid $400 Littering Ticket",
+     "url": "https://www.mentalfloss.com/article/70708/nasas-unpaid-400-littering-ticket-skylab-debris-australia"
+    },
+    {
+     "title": "Space.com: 40 Years Ago, NASA's Skylab Space Station Fell to Earth",
+     "url": "https://www.space.com/skylab-space-station-fall-40-years.html"
+    }
+   ],
+   "lesson": "A rescue can come from the simplest idea, an umbrella, but a spacecraft that cannot be steered eventually lands wherever physics decides. And a good legend, like the littering fine, is worth checking: it was a joke ticket, never a legal penalty.",
+   "meta": {
+    "Story": "Skylab's Parasol Rescue and Fiery Fall",
+    "ID": "space-skylab",
+    "Version": "v1 \u00b7 Dec 19, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/sl4-143-4706); NASA (https://images.nasa.gov/details/S73-26912); NASA (https://images.nasa.gov/details/S73-27182); NASA (https://images.nasa.gov/details/7459612)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/space-skylab-0.jpg",
+     "caption": "Skylab in February 1974, seen from the last crew's spacecraft, with the golden sun shield over the workshop.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/sl4-143-4706"
+     }
+    },
+    {
+     "src": "media/space-skylab-1.jpg",
+     "caption": "The last Saturn V carries Skylab off Pad 39A on May 14, 1973.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S73-26912"
+     }
+    },
+    {
+     "src": "media/space-skylab-2.jpg",
+     "caption": "First view of the damaged station, from a TV camera on the first crew's Apollo ship, May 25, 1973.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S73-27182"
+     }
+    },
+    {
+     "src": "media/space-skylab-3.jpg",
+     "caption": "The crinkled sun shield that kept Skylab cool, photographed from the Skylab 4 mission.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/7459612"
+     }
+    }
+   ],
+   "body": [
+    "Sixty-three seconds after liftoff on May 14, 1973, America's first space station began to come apart. Skylab, riding the last Saturn V ever flown, lost the thin metal shield that was meant to guard it from meteoroids and the Sun. One of its two big solar wings went with it. Mission control watched the numbers and let the launch continue. Skylab reached orbit alive, but badly hurt.",
+    "Without its shield, the workshop began to cook. Inside, the temperature climbed above 130\u00b0F, and in places reached about 150\u00b0F. That heat threatened food, film, equipment and possibly the air itself. The first crew's launch was pushed back while engineers hunted for a fix.",
+    "The answer was an umbrella. Engineer Jack Kinzler proposed a parasol of aluminum poles and metallic fabric that could be pushed out through a small instrument port, with no spacewalk needed. Russell Schweickart helped lead the testing and the procedures.",
+    "Pete Conrad, Paul Weitz and Joseph Kerwin launched on May 25. Their first problem was docking, which they eventually solved by manually modifying the docking port. Then they opened the workshop, found no dangerous fumes, and deployed the parasol. Temperatures fell to about 90\u00b0F. The station was livable.",
+    "It still had only one working wing. Schweickart's team had rehearsed the job in a giant water tank. On June 7, Conrad and Kerwin stepped outside for three hours and 25 minutes, then the longest spacewalk to that date. Kerwin used a cutter on a 25-foot pole to snip a metal strap that was pinning the jammed wing. The two men then pulled a rope, the stuck hinge gave way, and the wing swung open. The sudden release sent both men tumbling, but their tethers held. Within days, power had doubled. Later crews added a second sun shield over the parasol.",
+    "Skylab then hosted three crews, and was left empty after the last one went home in February 1974. In the end, it fell. By 1979, thin air at its altitude was dragging it down, and controllers could do little beyond changing how it was tilted. On July 11 the 169,000-pound station broke up lower than predicted, and its debris spread along a track about 2,450 miles long over the Indian Ocean and Western Australia. Outback towns heard sonic booms.",
+    "Controllers had tried to aim the fall over water, but the breakup came lower than expected and shifted the debris eastward. The Western Australian town of Esperance now keeps an oxygen tank and a titanium tank from Skylab in its museum.",
+    "The famous part comes next. Esperance supposedly fined NASA $400 for littering, and the bill went unpaid for 30 years. The real story is gentler. A ticket was handed over at a mock ceremony for the Skylab investigators, as a gag. NASA never paid. In 2009 a California radio host, Scott Barley, collected $400 from listeners and sent it anyway. The mayor said the ticket had been written off years earlier."
+   ],
+   "minutes": 2,
+   "audio": "media/space-skylab.m4a",
+   "secs": 219
   }
  ]
 }

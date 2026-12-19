@@ -1,0 +1,109 @@
+{
+  "id": "inv-otis-elevator",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Man Who Cut His Own Rope",
+  "hook": "In 1854 Elisha Otis had the cable holding his platform cut, in front of a crowd. It stopped.",
+  "year": "1852–1857",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "elevator",
+    "otis",
+    "new-york",
+    "skyscrapers",
+    "safety"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "ASME: Elisha Graves Otis",
+      "url": "https://www.asme.org/topics-resources/content/elisha-graves-otis"
+    },
+    {
+      "title": "TIME: How the Elevator Safety Brake Was Invented (patent history)",
+      "url": "https://time.com/4700084/elevator-patent-history-otis-safety"
+    },
+    {
+      "title": "Scientific American: Hold the Elevator, How Otis's Early Systems Worked",
+      "url": "https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/"
+    },
+    {
+      "title": "American Heritage: The Elevator",
+      "url": "https://www.americanheritage.com/node/53800?issue=53786"
+    },
+    {
+      "title": "Wikipedia: Elisha Otis",
+      "url": "https://en.wikipedia.org/wiki/Elisha_Otis"
+    },
+    {
+      "title": "CultureNow: Elevator Safety Brake Demonstrated",
+      "url": "https://culturenow.org/site/elevator-safety-brake-demonstrated"
+    }
+  ],
+  "lesson": "Otis did not invent lifting. He invented trust, a device that does nothing until the moment something fails. Famous demonstrations are often retold with extra drama, but the core of this one survives every version.",
+  "claims": [
+    "Otis (1811-1861) died April 8, 1861, of diphtheria at 49 (https://www.asme.org/topics-resources/content/elisha-graves-otis; https://en.wikipedia.org/wiki/Elisha_Otis)",
+    "In 1852 he was in Yonkers, New York, where a bedstead factory needed a hoist; workers distrusted hoists because broken cables had caused crashes, so he designed a safety device (https://www.asme.org/topics-resources/content/elisha-graves-otis)",
+    "A used wagon spring on top of the platform was held flat by the cable; if the cable broke, the spring snapped open and its ends caught saw-toothed ratchet bars on the shaft walls (https://time.com/4700084/elevator-patent-history-otis-safety; https://www.asme.org/topics-resources/content/elisha-graves-otis)",
+    "Scientific American (Nov. 25, 1854) described a pawl-and-rack version: tension on the lifting rope holds the pawls clear of the racks, and they catch when the pull stops; sales were slow until the 1854 Crystal Palace demonstration (https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/)",
+    "At the Crystal Palace Otis stood on a platform high in the air while the holding rope was cut; it fell only a few inches (https://www.asme.org/topics-resources/content/elisha-graves-otis)",
+    "American Heritage gives about thirty feet and the words 'All safe, gentlemen, all safe!'; CultureNow gives 'All safe, ladies and gentlemen,' a saber, and P. T. Barnum introducing the demo; ASME gives an axe and no height. Accounts differ, so none of these details is firm (https://www.americanheritage.com/node/53800?issue=53786; https://culturenow.org/site/elevator-safety-brake-demonstrated; https://www.asme.org/topics-resources/content/elisha-graves-otis)",
+    "The first safety elevator for passenger service went into the E. V. Haughwout & Co. store in Manhattan on March 23, 1857 (https://time.com/4700084/elevator-patent-history-otis-safety; https://en.wikipedia.org/wiki/Elisha_Otis)",
+    "Patent for an 'Improved Hoisting Apparatus' was granted January 15, 1861 (https://time.com/4700084/elevator-patent-history-otis-safety; the patent drawing at the National Archives is stamped 'Patented Jany 15, 1861')",
+    "Masonry buildings topped out around ten stories; Chicago's steel-frame construction began in 1885 and Pulitzer's 22-story New York World building followed in 1890; an 1869 Otis catalogue argued upper floors would become the most desirable (https://www.americanheritage.com/node/53800?issue=53786)",
+    "Sons Charles and Norton ran the company; its elevators served the Eiffel Tower (1889), the Washington Monument (1890) and the Woolworth Building (1913) (https://www.asme.org/topics-resources/content/elisha-graves-otis)"
+  ],
+  "body": [
+    "In 1854, a mechanic stood on an open wooden platform inside a New York exhibition hall, high above a crowd, and had the rope holding him up cut. The people below gasped. The platform lurched downward, then stopped after only a few inches. Elisha Otis bowed. Visitors to the Crystal Palace had just watched the invention that would let cities grow upward.",
+    "Otis was not the first to lift things with a rope. Hoists had been used for years, but nobody trusted them with people, because a snapped cable meant a crash. Otis, a Vermont-born mechanic, went to Yonkers, New York, in 1852 to help set up a bedstead factory. The factory needed a hoist, and he designed one with a safety device.",
+    "The trick was simple. A used wagon spring sat on top of the platform, held flat by the weight hanging from the cable. If the cable broke, the spring snapped open and its ends caught saw-toothed ratchet bars along the sides of the shaft. The platform stopped by itself, with no person needed to react. Scientific American described a related version in November 1854, using catches that the pull of the rope holds clear of toothed posts.",
+    "Sales were slow at first. So Otis turned the proof into a show at the 1854 world's fair in New York. As the story goes, he rode a loaded platform up, the rope was cut, and he called out to the crowd that all was safe. Orders for his hoists climbed afterward.",
+    "Parts of that famous scene are polished. American Heritage puts the platform about thirty feet up and gives the words as \"All safe, gentlemen, all safe!\" Another account has \"ladies and gentlemen,\" a saber instead of an axe, and P. T. Barnum introducing the act. None of the sources checked here gives a measured height or a transcript from the day. The solid core is a cut rope, a safety stop and a crowd.",
+    "The first passenger use came on March 23, 1857, when an Otis safety elevator went into the E. V. Haughwout & Co. store on Broadway in Manhattan. Otis patented an improved hoisting apparatus on January 15, 1861. Less than three months later, on April 8, he died of diphtheria at age 49. His sons Charles and Norton carried the business on.",
+    "The elevator did not build the skyscraper alone. Masonry buildings topped out around ten stories, because walls grew too thick at the bottom. Steel-frame construction, which began in Chicago in 1885, fixed that. But frames with no safe way up would have been towers nobody wanted to climb. An 1869 Otis catalogue argued the upper floors would become the best ones, reversing a world where the top was the cheap, tiring floor.",
+    "By 1890, Joseph Pulitzer's New York World building rose 22 stories, and Otis lifts were carrying people up the Eiffel Tower and the Washington Monument. The brake that made it possible is invisible. It does nothing all day, every day, until the one moment something fails. Otis spent his stage time proving exactly that."
+  ],
+  "gallery": [
+    {
+      "caption": "Interior of the New York Crystal Palace, from a lithograph dated December 1, 1853.",
+      "photo": "/home/user/work/photos/inv-otis-elevator-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2003656950/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown (published by Goupil & Co., New York, c. 1853)"
+    },
+    {
+      "caption": "The Crystal Palace stood on Reservoir Square, now Bryant Park, in this 1853 engraving.",
+      "photo": "/home/user/work/photos/inv-otis-elevator-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2003670611/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Otis's patent drawing for an improved hoisting apparatus, patented January 15, 1861.",
+      "photo": "/home/user/work/photos/inv-otis-elevator-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg"
+      },
+      "license": "Public domain (U.S. National Archives)",
+      "author": "Elisha G. Otis (U.S. Patent Office record, NARA)"
+    },
+    {
+      "caption": "The cast-iron E. V. Haughwout Building on Broadway, home of the first passenger safety elevator.",
+      "photo": "/home/user/work/photos/inv-otis-elevator-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:E._V._Haughwout_Building,_1.JPG"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Elisa Rolle"
+    }
+  ]
+}

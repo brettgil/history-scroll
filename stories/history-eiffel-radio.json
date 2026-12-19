@@ -1,0 +1,98 @@
+{
+  "id": "history-eiffel-radio",
+  "type": "text",
+  "category": "History",
+  "title": "How Radio Saved the Eiffel Tower",
+  "hook": "Artists called it a monster. Its 20-year permit ran out in 1909. Then radio waves arrived.",
+  "year": "1887–1910",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "eiffel-tower",
+    "paris",
+    "radio",
+    "world-war-i",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Eiffel Tower official site: Why was the Eiffel Tower kept?",
+      "url": "https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower"
+    },
+    {
+      "title": "HISTORY: How the Eiffel Tower Was Saved From Demolition",
+      "url": "https://www.history.com/articles/eiffel-tower-survival"
+    },
+    {
+      "title": "Eiffel Tower official site: The Eiffel Tower Laboratory",
+      "url": "https://www.toureiffel.paris/en/the-monument/eiffel-tower-and-science"
+    }
+  ],
+  "lesson": "A thing doesn't have to be loved to survive; it has to be useful. The tower was saved less by its beauty than by a practical job nobody had planned for it.",
+  "claims": [
+    "The 1887 protest against the 'useless and monstrous' tower was published February 14, 1887 in Le Temps and signed by figures including Maupassant, Sully Prudhomme and Charles Garnier; it also called the tower a 'truly tragic street lamp' (https://www.history.com/articles/eiffel-tower-survival)",
+    "Construction ran from January 26, 1887 to March 31, 1889; 1,024 feet tall, about 10,100 tons (https://www.history.com/articles/eiffel-tower-survival)",
+    "Eiffel had a 20-year permit; the tower was to revert to the City of Paris on January 1, 1910 (https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower; https://www.history.com/articles/eiffel-tower-survival)",
+    "Eiffel used the tower for science: a meteorology lab on the third floor from 1889, gravity instruments 1903-1905, and a wind tunnel at its foot with about 5,000 trials from August 1909 to December 1911 (official site science page; HISTORY)",
+    "On November 5, 1898 Eugène Ducretet made the first radio contact in Morse between the tower and the Pantheon, about 4 km away; in 1899 transmissions reached London (official site; HISTORY)",
+    "Captain Gustave Ferrié ran experiments; in 1908 range reached about 6,000 km (3,700 miles) (official site; HISTORY)",
+    "In 1909 a permanent radio station was built under the Champ de Mars and Eiffel's concession was extended 70 years from January 1, 1910 (official site)",
+    "In March 1918 a coded German radiogram was intercepted and deciphered in three days by Georges Painvin (official site)",
+    "Eiffel financed Ferrié's 1903 experiments, reaching 400 km (official science page)",
+    "Regular Radio Eiffel Tower broadcasts began in December 1921 (official site)",
+    "Myth check: sources opened do not support popular tales tying specific spies such as Mata Hari to the tower's interception work, so none are claimed"
+  ],
+  "body": [
+    "On February 14, 1887, a newspaper in Paris published a furious letter. Writers, painters, sculptors and architects, including Guy de Maupassant and Charles Garnier, the architect of the Paris Opera, protested against what they called the \"useless and monstrous\" Eiffel Tower. They called it a \"truly tragic street lamp.\" It was only partly built. Work had started that January.",
+    "Gustave Eiffel's company finished the job on March 31, 1889, in just over 26 months. The tower was about 1,024 feet tall and weighed some 10,100 tons. It was built to be the entrance to the 1889 World's Fair, the Exposition Universelle. Crowds climbed it. But the critics did not go away.",
+    "The city's deal with Eiffel contained a time bomb. He had a 20-year permit to keep the tower on the land. On January 1, 1910, it would revert to the City of Paris, which could simply tear it down. A tower with no purpose beyond being tall looked like an easy target.",
+    "Eiffel knew it, and he went looking for a purpose. He turned the tower into a science station. A weather lab opened on the third floor the day after the inauguration. Gravity instruments were installed from 1903 to 1905. Later, a wind tunnel at the foot of the tower hosted about five thousand trials, from August 1909 to December 1911. These helped justify the tower. But the real rescue came from a new technology: wireless telegraphy, or radio.",
+    "On November 5, 1898, the engineer Eugène Ducretet sent a Morse code signal from the tower to the Pantheon, about 2.5 miles away. By the next year the tower was transmitting to London. Captain Gustave Ferrié, an army officer in his early thirties, ran the military experiments and improved the receivers. In 1903 Eiffel himself financed Ferrié's tests, which carried signals over 400 kilometers. In 1908 an antenna that Eiffel funded sent signals across thousands of miles.",
+    "A tall iron tower in the middle of Paris was exactly what radio wanted: a huge antenna, high above the buildings. In 1909, a permanent radio station was built beneath it. The city extended Eiffel's permit by 70 years, starting January 1, 1910.",
+    "War proved the point. In March 1918, French listeners intercepted a coded German radio message. The cipher expert Georges Painvin broke it in three days, and the official Eiffel Tower history says its contents helped the French stop a German attack. Popular stories link the tower to famous spies, but we did not find reliable evidence for those tales, so we left them out.",
+    "The city had already cited the tower's strategic value when it renewed the concession. By 1913 the tower was sending telegrams to America and to ships up to 6,000 kilometers away. Peacetime radio followed. Regular broadcasts from the tower started in December 1921. The tower that artists wanted gone became one of the most recognized structures on Earth, and it earned its place by being useful before it became beloved."
+  ],
+  "gallery": [
+    {
+      "caption": "The tower under construction in 1888, with its top still unfinished.",
+      "photo": "/home/user/work/photos/history-eiffel-radio-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg"
+      },
+      "license": "Public domain (photograph, 1888)",
+      "author": "Louis-Émile Durandelle"
+    },
+    {
+      "caption": "A soldier guards the Eiffel Tower's wireless station on the Champ de Mars, about 1914–15.",
+      "photo": "/home/user/work/photos/history-eiffel-radio-2.jpg",
+      "credit": {
+        "label": "Library of Congress via Wikimedia · Public domain",
+        "url": "https://www.loc.gov/pictures/item/2014697674/"
+      },
+      "license": "Public domain (no known restrictions; Bain News Service)",
+      "author": "Bain News Service"
+    },
+    {
+      "caption": "The tower seen from the Trocadéro in an 1898 stereoview, years after its first radio tests.",
+      "photo": "/home/user/work/photos/history-eiffel-radio-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2019641484/"
+      },
+      "license": "Public domain (no known restrictions; Library of Congress stereograph)",
+      "author": "Griffith & Griffith (publisher)"
+    },
+    {
+      "caption": "The Eiffel Tower and the Seine, from a stereoview copyrighted in 1897.",
+      "photo": "/home/user/work/photos/history-eiffel-radio-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2019641479/"
+      },
+      "license": "Public domain (no known restrictions; Library of Congress stereograph)",
+      "author": "T. D. Rust (World Stereoscopic Co.)"
+    }
+  ]
+}

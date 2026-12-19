@@ -1,0 +1,101 @@
+{
+  "id": "history-eugene-ely",
+  "type": "text",
+  "category": "History",
+  "title": "Eugene Ely: The Pilot Who Taught Ships to Fly",
+  "hook": "He flew off one warship and landed on another. Nine months later he was dead.",
+  "year": "1910–1911",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "naval-aviation",
+    "aviation",
+    "us-navy",
+    "1910s",
+    "curtiss"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Smithsonian National Air and Space Museum: Eugene Ely and the Birth of Naval Aviation",
+      "url": "https://airandspace.si.edu/stories/editorial/eugene-ely-and-birth-naval-aviation-january-18-1911"
+    },
+    {
+      "title": "U.S. Naval History and Heritage Command: Eugene Ely Makes Naval Aviation's First Shipboard Launch",
+      "url": "https://history.navy.mil/content/history/museums/nnam/education/articles/history-up-close/eugene-ely-makes-naval-aviations-first-shipboard-launch.html"
+    },
+    {
+      "title": "U.S. Naval Institute Proceedings: The Short, Eventful Life of Eugene B. Ely",
+      "url": "https://www.usni.org/magazines/proceedings/1981/january/short-eventful-life-eugene-b-ely"
+    },
+    {
+      "title": "American Heritage: The Navy Got Its Wings",
+      "url": "https://www.americanheritage.com/and-navy-got-its-wings"
+    }
+  ],
+  "lesson": "Big firsts are often scrappy. Ely's flights were risky, improvised and nearly unplanned in their details, yet they showed the Navy that aircraft belonged at sea.",
+  "claims": [
+    "Ely was an Iowa State engineering graduate and former car salesman and racer who taught himself to fly in 1910 and joined the Curtiss exhibition team (https://airandspace.si.edu/stories/editorial/eugene-ely-and-birth-naval-aviation-january-18-1911; https://www.usni.org/magazines/proceedings/1981/january/short-eventful-life-eugene-b-ely)",
+    "Captain Washington I. Chambers proposed the ship flights at the Belmont Park meet in October 1910 (Smithsonian NASM)",
+    "On November 14, 1910, Ely took off from a wooden platform on the bow of USS Birmingham at Hampton Roads, Virginia, after weather delays; platform length is given as about 80, 83 or 85 feet by different sources (Smithsonian; Navy NHHC; USNI)",
+    "The plane dipped toward the water, the wheels and propeller touched, spray covered his goggles, the propeller was damaged, and he landed on a nearby beach after under five minutes and under three miles (Navy NHHC; Smithsonian; USNI; American Heritage)",
+    "On January 18, 1911, Ely landed on a platform on USS Pennsylvania in San Francisco Bay; sandbag-weighted ropes and hooks on his plane stopped it; American Heritage logs landing 11:01 A.M. and departure 11:58 A.M. (Smithsonian; USNI; American Heritage)",
+    "He wore a padded football-style helmet and bicycle inner tubes for protection (Smithsonian NASM)",
+    "The platform length is given as 120 feet (Smithsonian) or 127 feet (USNI); a canvas awning/backstop was rigged for overshoot (Smithsonian; American Heritage)",
+    "Ely died October 19, 1911, in a crash at the Georgia State Fair in Macon, jumping clear but suffering a fatal broken neck at age 25 (USNI; Smithsonian for date and place)",
+    "The Navy awarded him a Distinguished Flying Cross posthumously in 1933 (Smithsonian; USNI)"
+  ],
+  "body": [
+    "On the afternoon of November 14, 1910, Eugene Ely sat in a flimsy Curtiss biplane on a wooden ramp built over the bow of the cruiser USS Birmingham. Fog and rain had delayed him all day. The ship sat at anchor in Hampton Roads, Virginia. The ramp sloped downward, and its far end hung about 37 feet above the water. Ely opened the throttle and rolled forward.",
+    "Ely was no sailor. He was a 24-year-old Iowan with an engineering degree who had sold cars and raced them. He taught himself to fly in 1910 and joined the exhibition team of aircraft maker Glenn Curtiss. That October, at an air meet at Belmont Park, New York, Navy Captain Washington Chambers asked whether Ely would try flying off a ship. Ely agreed.",
+    "The plane left the ramp and sank toward the sea. Its wheels and propeller touched the water. Spray covered his goggles and the propeller was damaged. Somehow he kept the machine flying and came down on a nearby beach, after fewer than five minutes in the air. It was ugly, and it was the first takeoff from a ship.",
+    "In all, the hop covered less than three miles, and few people that day would have called it a triumph. But it proved something the Navy needed to see. A plane could gain enough speed on a short wooden deck to fly, even from a ship sitting still at anchor. The harder question was whether a pilot could ever come back and land on one.",
+    "Landing was harder. Two months later, on January 18, 1911, the armored cruiser USS Pennsylvania lay in San Francisco Bay with a platform built over her stern, roughly 120 feet long. Lines weighted with sandbags stretched across it. Ely's plane carried hooks to catch them. A canvas screen hung at the end in case he overshot.",
+    "Ely wore a padded helmet and wrapped bicycle inner tubes around his body, a makeshift life jacket. He flew out from shore, dropped onto the deck, and the hooks grabbed the ropes. By one account he stopped with about forty feet to spare. A ship's log gives the landing time as 11:01 a.m. He ate lunch aboard, then took off again less than an hour later.",
+    "The ship's captain is reported to have called it the most important landing of a bird since the dove returned to the ark. Ely himself shrugged it off, saying it was easy. His arrester idea, ropes and hooks, is the ancestor of the cables that stop jets on carriers today.",
+    "But Ely was a showman, and showmen kept flying. On October 19, 1911, he performed at the Georgia State Fair in Macon before a crowd of thousands. His plane dove and did not level out. He jumped clear, but his neck was broken, and he died within minutes. He was 25.",
+    "The Navy did not forget him. In 1933 it awarded him a Distinguished Flying Cross, posthumously. His whole flying career had lasted about eighteen months. In that time he had shown that planes could leave a ship and come back to one. The Navy soon bought its first airplanes and began training its first pilots. Ely never saw what grew from his two short flights: ships built from the keel up to carry aircraft."
+  ],
+  "gallery": [
+    {
+      "caption": "Ely's biplane drops away from the bow of USS Birmingham, November 14, 1910.",
+      "photo": "/home/user/work/photos/history-eugene-ely-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:First_airplane_takeoff_from_a_warship_NH_77545.jpg"
+      },
+      "license": "Public domain (U.S. Navy photograph, NH 77545)",
+      "author": "U.S. Navy photographer (unknown)"
+    },
+    {
+      "caption": "Ely's biplane lands on the platform over the stern of USS Pennsylvania, January 18, 1911.",
+      "photo": "/home/user/work/photos/history-eugene-ely-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:USS_Pennsylvania_-_First_airplane_landing.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    },
+    {
+      "caption": "USS Birmingham, the scout cruiser that launched Ely, at the 1912 naval review.",
+      "photo": "/home/user/work/photos/history-eugene-ely-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:U.S.S._Birmingham,_Naval_Review,_1912_LCCN2016852852.jpg"
+      },
+      "license": "Public domain (Library of Congress, National Photo Company Collection)",
+      "author": "U.S. Navy Department photographer"
+    },
+    {
+      "caption": "A modern replica of a Curtiss-Ely pusher in flight.",
+      "photo": "/home/user/work/photos/history-eugene-ely-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:1911_Curtiss-Ely_Pusher_Replica_2.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "FlugKerl2"
+    }
+  ]
+}

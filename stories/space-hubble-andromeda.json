@@ -1,0 +1,111 @@
+{
+  "id": "space-hubble-andromeda",
+  "type": "text",
+  "category": "Space",
+  "title": "The Star Marked \"VAR!\" That Split the Sky",
+  "hook": "One star on a glass plate proved Andromeda is its own galaxy, thanks to Leavitt's ruler.",
+  "year": "1908–1925",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "hubble",
+    "andromeda",
+    "cepheid",
+    "leavitt",
+    "galaxies"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA Science: Hubble Views the Star That Changed the Universe",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/"
+    },
+    {
+      "title": "Astronomy magazine: Oct. 5th, 1923, Hubble discovers galaxies beyond the Milky Way",
+      "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/oct-5th-1923-hubble-discovers-galaxies-beyond-the-milky-way/"
+    },
+    {
+      "title": "The Planetary Society: Edwin Hubble's VAR! plate",
+      "url": "https://www.planetary.org/space-images/edwin-hubbles-var-plate"
+    },
+    {
+      "title": "Discover Magazine: January 1, 1925, The Day We Discovered the Universe",
+      "url": "https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe"
+    },
+    {
+      "title": "National Women's History Museum: Henrietta Swan Leavitt",
+      "url": "https://www.womenshistory.org/node/2425"
+    },
+    {
+      "title": "NASA: NASA Celebrates Edwin Hubble's Discovery of a New Universe",
+      "url": "https://science.nasa.gov/missions/hubble/nasa-celebrates-edwin-hubbles-discovery-of-a-new-universe"
+    }
+  ],
+  "lesson": "Big discoveries stand on quiet groundwork. Hubble needed a large telescope and a sharp eye, but he also needed a ruler for the cosmos, and Henrietta Leavitt built it, then died before she could see it used.",
+  "claims": [
+    "Hubble photographed Andromeda with the 100-inch Hooker Telescope at Mount Wilson; the key run was the night of October 5, 1923, into the early hours of October 6 (https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/; https://www.planetary.org/space-images/edwin-hubbles-var-plate)",
+    "Astronomy magazine says a plate was taken October 4 and another October 5, on which a star had changed in brightness (https://www.astronomy.com/today-in-the-history-of-astronomy/oct-5th-1923-hubble-discovers-galaxies-beyond-the-milky-way/)",
+    "Hubble first marked suspected novae with 'N'; on the plate he crossed out the 'N' beside the Cepheid and wrote 'VAR!' (https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/; https://www.planetary.org/space-images/edwin-hubbles-var-plate)",
+    "The star's period was about 31 days (31.4 per NASA, 31 per Discover); Hubble put it near 1 million light-years away; by the end of 1924 he had found 36 variables in Andromeda, 12 of them Cepheids, and derived 900,000 light-years (https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/; https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe)",
+    "Modern distance to Andromeda: about 2.5 million light-years per Astronomy magazine, about 2 million per NASA's page, so Hubble's figure was less than half the modern value (https://www.astronomy.com/today-in-the-history-of-astronomy/oct-5th-1923-hubble-discovers-galaxies-beyond-the-milky-way/; https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/; https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe)",
+    "Leavitt volunteered at Harvard College Observatory after graduating in 1892; Pickering later hired her at 30 cents an hour; her 1908 paper on 1,777 variables in the Magellanic Clouds noted that brighter variables have longer periods; a 1912 Harvard Circular expanded the finding (https://www.womenshistory.org/node/2425)",
+    "Leavitt died December 12, 1921, at 53, of cancer; in 1926 Mittag-Leffler wrote he was inclined to nominate her for the physics prize, impossible because Nobels are not posthumous (https://www.womenshistory.org/node/2425)",
+    "Shapley reportedly said 'Here is the letter that destroyed my universe' on reading Hubble's letter; Discover attributes the remark to Shapley speaking with Cecilia Payne-Gaposchkin; NASA says 'reportedly' (https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe; https://science.nasa.gov/missions/hubble/nasa-celebrates-edwin-hubbles-discovery-of-a-new-universe)",
+    "Shapley had argued three years earlier that the Milky Way encompassed the universe (https://science.nasa.gov/missions/hubble/nasa-celebrates-edwin-hubbles-discovery-of-a-new-universe)",
+    "On January 1, 1925, Henry Norris Russell read Hubble's paper at a meeting in Washington while Hubble stayed at Mount Wilson (https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe)",
+    "Hubble kept calling them 'extra-galactic nebulae' rather than galaxies (https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe)",
+    "In 2010-2011 AAVSO observers and the Hubble Space Telescope re-observed V1 (https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/)"
+  ],
+  "body": [
+    "On the night of October 5, 1923, Edwin Hubble was at Mount Wilson, California, studying a photographic plate of the Andromeda Nebula, shot with the 100-inch Hooker Telescope. He was hunting for novae, stars that flare up suddenly. He marked a suspect star with an \"N.\" Then he compared it with older plates and changed his mind.",
+    "He crossed out the \"N\" and wrote \"VAR!\" in its place, with an exclamation point. The star was not a nova. It was a variable, one that swelled and dimmed on a steady cycle of about 31 days. That rhythm was a fingerprint, and it turned a smudge of light into a measuring stick. The original glass plate, with Hubble's handwriting on it, has been displayed at the Carnegie's Hale Library in Pasadena.",
+    "The measuring stick came from Henrietta Swan Leavitt. She began as an unpaid volunteer at the Harvard College Observatory after graduating in 1892, and was later hired at 30 cents an hour to measure stars on photographic plates. In 1908 she published a study of 1,777 variable stars in the Magellanic Clouds and noticed that the brighter ones had longer periods. A 1912 Harvard report expanded the finding.",
+    "Her pattern worked like a candle with a label. Time a Cepheid's pulse and you know how bright it truly is. Compare that with how faint it looks, and you know its distance. By 1923, no one had applied it to a spiral nebula.",
+    "Hubble did. His star in Andromeda put the nebula roughly a million light-years away, far beyond the Milky Way as the leading astronomers then pictured it: more than three times Shapley's estimate for the Milky Way's whole diameter. By the end of 1924 he had found 36 variables there, 12 of them Cepheids, and refined his distance to about 900,000 light-years.",
+    "Andromeda was not a cloud inside our galaxy. It was another galaxy. Harlow Shapley, who had argued three years earlier that the Milky Way was essentially the whole universe, reportedly said of Hubble's letter, \"Here is the letter that destroyed my universe.\" The line comes second-hand, from his conversation with Cecilia Payne-Gaposchkin, and should be taken as a good story, not a transcript.",
+    "The public learned on January 1, 1925, when astronomer Henry Norris Russell read Hubble's paper at a meeting in Washington. Hubble was not there. He also kept calling them \"extra-galactic nebulae\" rather than galaxies.",
+    "Two things are worth keeping straight. Hubble's number was too low: today's distance is around 2 to 2.5 million light-years, depending on the source. And Leavitt never saw the payoff. She died of cancer on December 12, 1921, at 53. In 1926 a Swedish mathematician wrote that he had meant to nominate her for the Nobel Prize, but the prize is not given after death. The star she made useful is still being watched: variable-star observers tracked it in 2010, and the Hubble Space Telescope imaged it that December and again in January."
+  ],
+  "gallery": [
+    {
+      "caption": "The Andromeda galaxy in ultraviolet light, seen by NASA's GALEX telescope.",
+      "photo": "/home/user/work/photos/space-hubble-andromeda-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA04921"
+      },
+      "license": "Public domain (NASA/JPL-Caltech)",
+      "author": "NASA/JPL-Caltech"
+    },
+    {
+      "caption": "Andromeda in a combined ultraviolet and infrared view from GALEX and Spitzer.",
+      "photo": "/home/user/work/photos/space-hubble-andromeda-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA08787"
+      },
+      "license": "Public domain (NASA/JPL-Caltech)",
+      "author": "NASA/JPL-Caltech"
+    },
+    {
+      "caption": "Leavitt's rule in a modern plot: Cepheids with longer periods are intrinsically brighter.",
+      "photo": "/home/user/work/photos/space-hubble-andromeda-6.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA15819"
+      },
+      "license": "Public domain (NASA/JPL-Caltech)",
+      "author": "NASA/JPL-Caltech; W. Freedman (Carnegie)"
+    },
+    {
+      "caption": "The Triangulum galaxy (M33), another nearby spiral whose Cepheids Hubble also measured.",
+      "photo": "/home/user/work/photos/space-hubble-andromeda-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA03033"
+      },
+      "license": "Public domain (NASA/JPL-Caltech)",
+      "author": "NASA/JPL-Caltech"
+    }
+  ]
+}
