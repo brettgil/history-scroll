@@ -1,0 +1,106 @@
+{
+  "id": "inv-thames-tunnel",
+  "type": "text",
+  "category": "Inventions",
+  "title": "Brunel's Shield and the Thames Tunnel",
+  "hook": "A shipworm inspired the machine that dug it. The river flooded it, and trains still use it.",
+  "year": "1825–1869",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "brunel",
+    "thames-tunnel",
+    "tunneling",
+    "london",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Smithsonian Magazine: The Epic Struggle to Tunnel Under the Thames",
+      "url": "https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/"
+    },
+    {
+      "title": "Museum of London: The Thames Tunnel, Marc Brunel's engineering marvel",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/"
+    },
+    {
+      "title": "Transport for London: Research guide, The Thames Tunnel",
+      "url": "https://tfl.gov.uk/cdn/static/cms/documents/research-guide-the-thames-tunnel.pdf"
+    },
+    {
+      "title": "Wikipedia: Thames Tunnel",
+      "url": "https://en.wikipedia.org/wiki/Thames_Tunnel"
+    },
+    {
+      "title": "ASCE: Thames Tunnel (historic civil engineering landmark)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/thames-tunnel"
+    }
+  ],
+  "lesson": "Great engineering is often a story of failure survived. The Thames Tunnel nearly bankrupted its backers and killed workers, but its shield method became the basis of modern tunneling. Even the shipworm origin story deserves a small asterisk.",
+  "claims": [
+    "Marc Brunel patented the tunnelling shield in January 1818; it had 12 frames divided into 36 cells, each with a miner who dug out a board's width before the cell was pushed forward (https://en.wikipedia.org/wiki/Thames_Tunnel; https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/)",
+    "Brunel is said to have drawn the idea from shipworms (teredo) seen eating timber at Chatham Dockyard; the Museum of London likewise says the shield was inspired by shipworms, which bore through wood using shell plates on their heads. This is the traditional account, repeated by museums but based on later retellings (https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/; https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/)",
+    "Work began in 1825 funded by public subscription (https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/); during construction 600-800 sightseers a day paid a shilling (https://en.wikipedia.org/wiki/Thames_Tunnel)",
+    "On May 18, 1827, after 549 ft had been dug, the tunnel flooded; a banquet for 50 guests was held in it when work resumed that November (https://en.wikipedia.org/wiki/Thames_Tunnel; https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/)",
+    "On January 12, 1828, a flood killed six men; Isambard Kingdom Brunel, resident engineer, was seriously injured, pulled out unconscious and revived, and was laid up for months (https://en.wikipedia.org/wiki/Thames_Tunnel; https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/; https://tfl.gov.uk/cdn/static/cms/documents/research-guide-the-thames-tunnel.pdf)",
+    "The tunnel was bricked up in August 1828; a Treasury loan in 1834 (amounts reported differently: about £246,000, £247,000 or £270,000) restarted work, with a new shield from 1835; further floods came in 1837 and 1838 (https://tfl.gov.uk/cdn/static/cms/documents/research-guide-the-thames-tunnel.pdf; https://en.wikipedia.org/wiki/Thames_Tunnel; https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/)",
+    "Tunnelling finished in 1841; it is about 1,200 ft (366 m) long and took 16 or 18 years depending on how you count (https://www.smithsonianmag.com/legacy_blog/the-epic-struggle-to-tunnel-under-the-thames/; https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/)",
+    "It opened March 25, 1843, as a pedestrian route because there was no money for carriage ramps; about a million people visited in the first ten weeks; toll one penny (https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/; https://tfl.gov.uk/cdn/static/cms/documents/research-guide-the-thames-tunnel.pdf)",
+    "It was nicknamed the 'eighth wonder of the world' and later 'Hades Hotel' after it fell into disrepair (https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/)",
+    "The East London Railway Company bought it in 1865 (purchase price given differently by sources); the first train ran December 7, 1869; it is part of the London Overground today (https://en.wikipedia.org/wiki/Thames_Tunnel; https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/; https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/thames-tunnel)",
+    "Wikipedia notes the Babylonians 'may have' built an earlier tunnel under the Euphrates, so 'first under a navigable river' claims are debatable (https://en.wikipedia.org/wiki/Thames_Tunnel)"
+  ],
+  "body": [
+    "In January 1828, deep under the River Thames in London, a young engineer was pulled out of black water, unconscious. Isambard Kingdom Brunel, resident engineer on his father's great tunnel, had been caught in a flood that had just killed six workers. He was revived and laid up for months. The tunnel, meanwhile, was drowning for the second time.",
+    "The tunnel was Marc Brunel's idea, and the machine that made it possible was his too. In January 1818 he patented a tunnelling shield: a massive iron frame, divided into 12 frames and 36 cells, with one miner in each cell. Each man dug out a board's width of ground at the front, then the cell was pushed forward. The iron frame held up the ground above them while they worked.",
+    "Brunel is said to have gotten the idea from the shipworm, a creature he watched chew through timber at Chatham Dockyard. It bores forward while shell plates on its head protect its path. Museums repeat the story, but the sources checked here give no account from Brunel's own time, so treat it as tradition rather than proven history.",
+    "Work began in 1825, paid for by public subscription. Even during construction, 600 to 800 sightseers a day paid a shilling to look in. The ground under the Thames was soft, wet and unpredictable. On May 18, 1827, after 549 feet of digging, the river broke in. Brunel's son helped repair the breach, and when work resumed that November, the company held a banquet for 50 guests inside the tunnel.",
+    "The second flood, on January 12, 1828, killed six men and ended the first phase. By August the tunnel was bricked up. Funds had run dry. It stayed sealed for years, until a government loan, reported at somewhere near a quarter of a million pounds, restarted work in 1834. A new shield went in during 1835. Floods struck again in 1837 and 1838. The tunnel was finished in 1841.",
+    "It opened on March 25, 1843, about 1,200 feet long. It had been meant for horse-drawn carts, but money ran out before the ramps could be built, so only pedestrians could use it. People came anyway. About a million visited in the first ten weeks, paying a penny each. Some called it the eighth wonder of the world. As a transport link, though, it was a disappointment.",
+    "Time was unkind. By the mid-1850s the tunnel was shabby, sometimes dangerous, and nicknamed the \"Hades Hotel.\" Then came a second life. In 1865 the East London Railway Company bought it, and the first train ran through on December 7, 1869. Rail replaced the footpath.",
+    "The shield's basic idea underlies tunnel digging to this day. The tunnel itself still carries passengers today, as part of London's Overground. Often called the first tunnel under a navigable river, that title is debatable, since ancient Babylon may have built one. What is not in doubt is the nerve it took."
+  ],
+  "gallery": [
+    {
+      "caption": "Visitors stroll the lit Thames Tunnel in a Victorian lithograph. The caption gives its length as 1,200 feet.",
+      "photo": "/home/user/work/photos/inv-thames-tunnel-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/98507755/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown"
+    },
+    {
+      "caption": "A hand-colored print of the Thames Tunnel's twin arched roadways, lit by lamps.",
+      "photo": "/home/user/work/photos/inv-thames-tunnel-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2004666860/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "J. Harris (per Library of Congress shelflist card)"
+    },
+    {
+      "caption": "An engraving of the shield at work: miners in its cells work the face at right.",
+      "photo": "/home/user/work/photos/inv-thames-tunnel-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Thames_tunnel_shield.png"
+      },
+      "license": "Public domain (19th-century engraving)",
+      "author": "Unknown"
+    },
+    {
+      "caption": "A wall in the Rotherhithe shaft, where the original staircase was removed and locomotive soot darkened the brick.",
+      "photo": "/home/user/work/photos/inv-thames-tunnel-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Thames_Tunnel_Shaft_original_staircase_and_locomotive_soot.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Z22"
+    }
+  ]
+}

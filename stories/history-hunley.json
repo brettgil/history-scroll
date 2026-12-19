@@ -1,0 +1,108 @@
+{
+  "id": "history-hunley",
+  "type": "text",
+  "category": "History",
+  "title": "The Hunley: First Submarine to Sink a Warship",
+  "hook": "It won its battle in minutes, then vanished with all eight men for 131 years.",
+  "year": "1863–2004",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "hunley",
+    "civil-war",
+    "submarine",
+    "charleston",
+    "archaeology"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "U.S. Naval History and Heritage Command: H. L. Hunley",
+      "url": "https://www.history.navy.mil/browse-by-topic/ships/submarines/h--l--hunley.html"
+    },
+    {
+      "title": "NHHC: Science Meets History, Incident Analysis of H. L. Hunley",
+      "url": "https://history.navy.mil/research/underwater-archaeology/sites-and-projects/ship-wrecksites/hl-hunley/hunley-incident-analysis.html"
+    },
+    {
+      "title": "NHHC: Navy Releases New Research Into Civil War Sub Hunley (2017)",
+      "url": "https://history.navy.mil/news-and-events/news/2017/february/navy-releases-new-research-into-civil-war-sub-hunley.html"
+    },
+    {
+      "title": "Encyclopedia of Alabama: H. L. Hunley Submarine",
+      "url": "https://encyclopediaofalabama.org/article/h-l-hunley/"
+    },
+    {
+      "title": "Archaeology Magazine: The Hunley, On Shore for Study",
+      "url": "https://archive.archaeology.org/online/features/hunley/"
+    },
+    {
+      "title": "Friends of the Hunley: 25 Years Later, the Mission Continues",
+      "url": "https://www.hunley.org/25-years-later-the-mission-continues/"
+    }
+  ],
+  "lesson": "Being first is not the same as being successful. The Hunley proved a new kind of weapon could work, but it killed crews in training and in battle, and more than 150 years later we still do not know why the last crew never returned.",
+  "claims": [
+    "Built in Mobile, Alabama, in 1863 by Park and Lyons, privately financed; crew of eight, seven turning a hand crank plus a pilot (https://www.history.navy.mil/browse-by-topic/ships/submarines/h--l--hunley.html). Encyclopedia of Alabama says about 40 feet long and describes a crew of nine; Navy says about 34 feet and eight, so figures vary by source",
+    "Sank in a training accident on Aug. 29, 1863 (five drowned) and on Oct. 15, 1863, killing Horace Hunley and the crew on board (https://encyclopediaofalabama.org/article/h-l-hunley/)",
+    "On Feb. 17, 1864 attacked USS Housatonic, a 1,240-ton sloop-of-war about four miles off Charleston, with a spar torpedo; Housatonic sank within minutes and five of her crew died (https://www.history.navy.mil/browse-by-topic/ships/submarines/h--l--hunley.html; https://archive.archaeology.org/online/features/hunley/; https://encyclopediaofalabama.org/article/h-l-hunley/)",
+    "Torpedo was black powder on a 16-foot spar; charge sources give 90 lb or 135 lb (NHHC incident analysis; Encyclopedia of Alabama says 135 lb)",
+    "A witness on Housatonic reported a light at water level where the Hunley was (NHHC incident analysis)",
+    "The wreck was found in 1995 (Archaeology says May 1995; Encyclopedia of Alabama April 1995) after a roughly 14-year search backed by Clive Cussler and NUMA, buried under about three feet of sediment, under 1,000 feet from Housatonic's position (NHHC; Archaeology)",
+    "Raised August 8, 2000, at 8:37 a.m. and taken to the Warren Lasch Conservation Center in North Charleston, where it sits in a freshwater tank (NHHC; Encyclopedia of Alabama)",
+    "The eight crewmen were buried April 17, 2004 in Magnolia Cemetery, Charleston (Encyclopedia of Alabama; Friends of the Hunley confirms burial with full military honors in 2004)",
+    "Navy modeling found blast loads on the Hunley were modest and probably did not incapacitate the crew; the cause of loss is not settled (NHHC incident analysis)"
+  ],
+  "body": [
+    "On the night of February 17, 1864, a small, low craft slipped toward the Union blockade fleet off Charleston, South Carolina. Minutes later, the sloop-of-war USS Housatonic was sinking. The craft that sank her was the H. L. Hunley, a hand-cranked Confederate submarine, and it never came home.",
+    "The Hunley was built in 1863 in Mobile, Alabama, with private money. It was roughly 40 feet long by the Alabama encyclopedia's count, a little less by the Navy's, and carried eight men: seven turning a crank that spun the propeller, and one pilot. It was deadly to its own crews. On August 29, 1863, it sank in Charleston during a drill and five men drowned. On October 15 it sank again, and every man aboard died, including its financier, Horace Hunley.",
+    "Even so, the Confederates kept it in service, and Lieutenant George Dixon led the crew that took it out in February. Life aboard was cramped: the crankers probably had to stand in an arched position, because a normal seat would not let the handle clear their knees. The boat carried a torpedo, a black powder charge, on a spar about 16 feet long jutting from its bow. The idea was simple and terrifying: drive the spar into an enemy hull, then back away before it blew.",
+    "It worked. The charge exploded against the 1,240-ton Housatonic, which sank within minutes. Five of her sailors died. The rest climbed into the rigging and waited for rescue. For the first time, a submarine had sunk a warship.",
+    "Then the Hunley vanished. One Union witness reported seeing a light at water level where the submarine had been, which may have been a signal. After that, there was nothing. The boat lay under the sea for 131 years until a search backed by novelist Clive Cussler's NUMA found it in 1995, buried under about three feet of sediment less than 1,000 feet from where the Housatonic went down.",
+    "On August 8, 2000, at 8:37 in the morning, the Hunley broke the surface for the first time in more than 136 years. It went to the Warren Lasch Conservation Center, where it sits in a tank of fresh water while conservators work off the sediment. Researchers have recorded more than 1,500 artifacts, including Dixon's gold watch. The eight crewmen were buried in Charleston's Magnolia Cemetery on April 17, 2004.",
+    "Why the crew died is still not known. One idea was that the blast of their own torpedo knocked them out. Navy modeling published in 2017 found the shock was probably too modest for that. Other tests showed a damaged ballast pipe could have flooded the boat, and the Navy's analysts still call it a mystery.",
+    "The Hunley proved that a submarine could sink a warship. It also showed the price: the men who made history that night paid for it with their lives, and the exact way they did so remains unsolved."
+  ],
+  "gallery": [
+    {
+      "caption": "Conrad Wise Chapman's painting of the Hunley on a Charleston pier, dated December 6, 1863.",
+      "photo": "/home/user/work/photos/history-hunley-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Conrad_Wise_Chapman_-_Submarine_Torpedo_Boat_H.L._Hunley,_Dec._6,_1863.jpg"
+      },
+      "license": "Public domain (artwork, 1863)",
+      "author": "Conrad Wise Chapman"
+    },
+    {
+      "caption": "A sketch titled \"Destruction of Housatonic by a rebel torpedo,\" February 17, 1864.",
+      "photo": "/home/user/work/photos/history-hunley-2.jpg",
+      "credit": {
+        "label": "Library of Congress via Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Destruction_of_Housatonic_by_a_rebel_torpedo._Feb._of_17_1864._Charleston_LCCN2004660354.jpg"
+      },
+      "license": "Public domain (Library of Congress; artwork, 1864)",
+      "author": "William Waud"
+    },
+    {
+      "caption": "Conservators work inside the raised Hunley's hull in January 2005.",
+      "photo": "/home/user/work/photos/history-hunley-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Hunley_001.jpg"
+      },
+      "license": "Public domain (per Commons file page)",
+      "author": "Unknown"
+    },
+    {
+      "caption": "The Warren Lasch Conservation Center in North Charleston, where the Hunley is conserved.",
+      "photo": "/home/user/work/photos/history-hunley-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Warren_Lasch_Conservation_Center.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Pi3.124"
+    }
+  ]
+}

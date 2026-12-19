@@ -1,0 +1,103 @@
+{
+  "id": "history-brunelleschi-dome",
+  "type": "text",
+  "category": "History",
+  "title": "Brunelleschi's Dome: Built Without a Frame",
+  "hook": "A goldsmith promised Florence a giant dome with no wooden support. He delivered.",
+  "year": "1418–1436",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "brunelleschi",
+    "florence",
+    "renaissance",
+    "architecture",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "National Geographic: This Renaissance 'superdome' took more than 100 years to build",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-renaissance-superdome-took-more-than-100-years-to-build"
+    },
+    {
+      "title": "World History Encyclopedia: Filippo Brunelleschi",
+      "url": "https://www.worldhistory.org/Filippo_Brunelleschi/"
+    },
+    {
+      "title": "HowStuffWorks: How Brunelleschi's Dome Works",
+      "url": "https://science.howstuffworks.com/engineering/architecture/brunelleschis-dome.htm"
+    },
+    {
+      "title": "Smarthistory: Brunelleschi, Dome of the Cathedral of Florence",
+      "url": "https://smarthistory.org/brunelleschi-dome-of-the-cathedral-of-florence"
+    }
+  ],
+  "lesson": "Constraints can drive invention. Florence could not find enough timber for a frame, so a craftsman from outside the building trades rethought how a dome could hold itself up as it rose.",
+  "claims": [
+    "Florence's cathedral stood unfinished for decades; a competition was held in 1418 and the design was approved in 1420 (https://www.nationalgeographic.com/history/history-magazine/article/this-renaissance-superdome-took-more-than-100-years-to-build; https://www.worldhistory.org/Filippo_Brunelleschi/)",
+    "Brunelleschi trained as a goldsmith, joined the goldsmiths' guild in 1404 and narrowly lost the 1401 Baptistery doors competition to Ghiberti (World History Encyclopedia; National Geographic)",
+    "Prize for the dome contest was 200 gold florins (HowStuffWorks)",
+    "Planned span was almost 150 feet; the base diameter is given as 45.5 m (149 ft) and the height as 91 m (298 ft) (HowStuffWorks; World History Encyclopedia). National Geographic gives 180 feet in diameter and 374 feet high, counting the outer structure and lantern, so numbers vary by how they are measured",
+    "No wooden centering: there was not enough strong lumber available; each circular course was finished before the next (HowStuffWorks; Smarthistory; World History Encyclopedia)",
+    "Herringbone brick pattern helped bricks hold on the sloping wall (HowStuffWorks; World History Encyclopedia)",
+    "Double shell with stone-and-chain hoops (HowStuffWorks; Smarthistory; World History Encyclopedia)",
+    "Brunelleschi designed an ox-driven hoist with a gear and clutch so it could reverse without reversing the oxen (HowStuffWorks; Smarthistory)",
+    "Over four million bricks (HowStuffWorks)",
+    "Dome completed in 1436; Brunelleschi died in 1446; lantern was added later (National Geographic: 1471 completion; World History Encyclopedia: 1445 to 1461 work)",
+    "Brunelleschi won the commission in 1420 on condition he share his plans with Ghiberti; Ghiberti's faction accused him of deviating from the design; cracks appeared in 1429 and were reinforced with iron and wood (National Geographic)",
+    "24 ribs (8 outer, 16 inner) and 463 steps (HowStuffWorks; World History Encyclopedia)"
+  ],
+  "body": [
+    "In 1418, the city of Florence held a contest it could not afford to lose. Its cathedral, Santa Maria del Fiore, had stood for decades with a gaping hole where the dome should be. The opening was almost 150 feet across and began about 180 feet above the ground. No one knew how to close it.",
+    "The problem was wood. Builders of the day made arches and domes by first building a wooden frame, called centering, to hold the stones until they locked together. For this span, Tuscany simply did not have enough strong timber, according to HowStuffWorks. The contest offered a prize of 200 gold florins to anyone with a better answer.",
+    "The man who said he could do without one was Filippo Brunelleschi. He was not a master mason. He had trained as a goldsmith, joining the Florence guild in 1404, and he was known as a sculptor. In 1401 he had narrowly lost the commission for the Baptistery doors to his rival Lorenzo Ghiberti. This time the judges took a chance on him.",
+    "His plan was a dome made of two shells, with a space and a staircase between them. Great chains of stone and wood, locked with iron, circled the structure like a belt to keep it from spreading outward. Each ring of the dome was completed before the next was started, so every ring helped support the one above it.",
+    "The bricks were laid in a herringbone pattern. This helped the steeply sloping courses hold together as they rose, so the masons did not need a wooden form under them. Work began about 1420. In all, builders used more than four million bricks, and the structure has 24 ribs, eight visible outside and sixteen hidden in the walls. Visitors today climb 463 steps to reach the top.",
+    "Getting materials up there was its own puzzle. Brunelleschi designed a hoist driven by oxen, with a clutch and gears so the load could be reversed without turning the animals around. Workers stood on platforms cantilevered out from the dome walls itself. He even invented a boat that could travel on land, because marble was being damaged as it was unloaded.",
+    "Not everyone cheered. Brunelleschi won the commission in 1420 on the condition that he share his plans with Ghiberti, and Ghiberti's supporters later accused him of straying from the approved design and of structural errors. Cracks appeared in 1429, and he reinforced the walls with iron and wood. Even so, the dome rose. In 1436 it was finished, and Florence consecrated its cathedral. Brunelleschi died in 1446, with the lantern at the top still unbuilt.",
+    "Nearly 600 years later, the dome is still the largest brick-and-mortar dome in the world, according to National Geographic. It has stood for centuries not because of a miracle, but because a craftsman worked out how to make each course support the next."
+  ],
+  "gallery": [
+    {
+      "caption": "Brunelleschi's dome and lantern rising above Florence, seen from the bell tower.",
+      "photo": "/home/user/work/photos/history-brunelleschi-dome-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Vyacheslav Argenberg"
+    },
+    {
+      "caption": "A 1733 engraved cross-section of the dome and lantern, showing its two shells and the stairs between them.",
+      "photo": "/home/user/work/photos/history-brunelleschi-dome-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2006681082/"
+      },
+      "license": "Public domain (no known restrictions; 1733 engraving, Library of Congress)",
+      "author": "Unknown engraver; from Bernardo Sansone Sgrilli's book on the cathedral (1733)"
+    },
+    {
+      "caption": "Looking up inside the dome, whose inner surface was painted with a Last Judgment fresco in later years.",
+      "photo": "/home/user/work/photos/history-brunelleschi-dome-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_dome,_Cathedral,_Florence_(Cattedrale_di_Santa_Maria_del_Fiore).jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Peter K Burian"
+    },
+    {
+      "caption": "The dome towering over the rooftops of Florence in evening light.",
+      "photo": "/home/user/work/photos/history-brunelleschi-dome-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral_at_sunset.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Vyacheslav Argenberg"
+    }
+  ]
+}

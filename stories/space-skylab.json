@@ -1,0 +1,108 @@
+{
+  "id": "space-skylab",
+  "type": "text",
+  "category": "Space",
+  "title": "Skylab's Parasol Rescue and Fiery Fall",
+  "hook": "Skylab lost its shield at launch. A sun umbrella saved it, then it fell on Australia.",
+  "year": "1973–1979",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "skylab",
+    "nasa",
+    "space-station",
+    "western-australia",
+    "space-repair"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA History: Skylab, America's First Space Station",
+      "url": "https://www.nasa.gov/history/skylab-americas-first-space-station/"
+    },
+    {
+      "title": "Smithsonian National Air and Space Museum: Saving Skylab",
+      "url": "https://airandspace.si.edu/stories/editorial/saving-skylab"
+    },
+    {
+      "title": "NASA History: 50 Years Ago, Skylab 2 Astronauts Deploy Jammed Solar Array",
+      "url": "https://www.nasa.gov/history/50-years-ago-skylab-2-astronauts-deploy-jammed-solar-array-during-spacewalk/"
+    },
+    {
+      "title": "NASA History: 45 Years Ago, Skylab Reenters Earth's Atmosphere",
+      "url": "https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/"
+    },
+    {
+      "title": "Mental Floss: NASA's Unpaid $400 Littering Ticket",
+      "url": "https://www.mentalfloss.com/article/70708/nasas-unpaid-400-littering-ticket-skylab-debris-australia"
+    },
+    {
+      "title": "Space.com: 40 Years Ago, NASA's Skylab Space Station Fell to Earth",
+      "url": "https://www.space.com/skylab-space-station-fall-40-years.html"
+    }
+  ],
+  "lesson": "A rescue can come from the simplest idea, an umbrella, but a spacecraft that cannot be steered eventually lands wherever physics decides. And a good legend, like the littering fine, is worth checking: it was a joke ticket, never a legal penalty.",
+  "claims": [
+    "Skylab launched May 14, 1973, on the last Saturn V; about 63 seconds in, the micrometeoroid shield deployed early and at least one main solar wing failed (https://www.nasa.gov/history/skylab-americas-first-space-station/)",
+    "Air rushed under the shield and peeled it off; one solar wing was torn away and the other partly tangled; interior temperatures rose above 130°F, about 150°F in places (https://airandspace.si.edu/stories/editorial/saving-skylab)",
+    "Engineer Jack Kinzler proposed an umbrella-like parasol of aluminum poles and fabric, deployed through an 8-inch instrument port; Russell Schweickart led testing and procedures (https://airandspace.si.edu/stories/editorial/saving-skylab)",
+    "The first crew (Conrad, Weitz, Kerwin) launched May 25, 1973, after a delay; the parasol brought temperatures down to about 90°F (https://www.nasa.gov/history/skylab-americas-first-space-station/; https://airandspace.si.edu/stories/editorial/saving-skylab)",
+    "On June 7, 1973, Conrad and Kerwin spent 3 hours 25 minutes outside; Kerwin used a 25-foot pole-mounted cutter on a metal strap and the two pulled a rope to free the hinge; the beam opened fully (https://www.nasa.gov/history/50-years-ago-skylab-2-astronauts-deploy-jammed-solar-array-during-spacewalk/; https://airandspace.si.edu/stories/editorial/saving-skylab)",
+    "Within days power had doubled (https://airandspace.si.edu/stories/editorial/saving-skylab); the Skylab 3 crew later added a second, twin-pole sunshield over the parasol (NASA image record 7459612, https://images.nasa.gov/details/7459612)",
+    "Skylab reentered July 11, 1979, about 169,000 pounds (85 tons), the heaviest spacecraft to reenter to that time; debris fell over the Indian Ocean and sparsely populated Western Australia; the station broke up lower than predicted, shifting the footprint east; documented footprint 2,450 miles long (https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/; https://www.space.com/skylab-space-station-fall-40-years.html)",
+    "Sonic booms were heard in outback towns; Esperance's museum displays an oxygen tank and a titanium tank (https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/)",
+    "A $400 littering ticket was issued to NASA in Esperance in 1979 'as a gag and in good fun' at a mock ceremony arranged by the shire president for the Skylab investigation team (NASA newsletter by J. M. Jones, via Mental Floss); NASA never paid; in 2009 radio host Scott Barley raised $400 from listeners and sent it, although the mayor said the ticket had been written off long before; Guinness World Records lists it as a 'fine' (https://www.mentalfloss.com/article/70708/nasas-unpaid-400-littering-ticket-skylab-debris-australia; https://www.guinnessworldrecords.com/world-records/114725-first-fine-for-littering-from-space; https://www.space.com/skylab-space-station-fall-40-years.html)"
+  ],
+  "body": [
+    "Sixty-three seconds after liftoff on May 14, 1973, America's first space station began to come apart. Skylab, riding the last Saturn V ever flown, lost the thin metal shield that was meant to guard it from meteoroids and the Sun. One of its two big solar wings went with it. Mission control watched the numbers and let the launch continue. Skylab reached orbit alive, but badly hurt.",
+    "Without its shield, the workshop began to cook. Inside, the temperature climbed above 130°F, and in places reached about 150°F. That heat threatened food, film, equipment and possibly the air itself. The first crew's launch was pushed back while engineers hunted for a fix.",
+    "The answer was an umbrella. Engineer Jack Kinzler proposed a parasol of aluminum poles and metallic fabric that could be pushed out through a small instrument port, with no spacewalk needed. Russell Schweickart helped lead the testing and the procedures.",
+    "Pete Conrad, Paul Weitz and Joseph Kerwin launched on May 25. Their first problem was docking, which they eventually solved by manually modifying the docking port. Then they opened the workshop, found no dangerous fumes, and deployed the parasol. Temperatures fell to about 90°F. The station was livable.",
+    "It still had only one working wing. Schweickart's team had rehearsed the job in a giant water tank. On June 7, Conrad and Kerwin stepped outside for three hours and 25 minutes, then the longest spacewalk to that date. Kerwin used a cutter on a 25-foot pole to snip a metal strap that was pinning the jammed wing. The two men then pulled a rope, the stuck hinge gave way, and the wing swung open. The sudden release sent both men tumbling, but their tethers held. Within days, power had doubled. Later crews added a second sun shield over the parasol.",
+    "Skylab then hosted three crews, and was left empty after the last one went home in February 1974. In the end, it fell. By 1979, thin air at its altitude was dragging it down, and controllers could do little beyond changing how it was tilted. On July 11 the 169,000-pound station broke up lower than predicted, and its debris spread along a track about 2,450 miles long over the Indian Ocean and Western Australia. Outback towns heard sonic booms.",
+    "Controllers had tried to aim the fall over water, but the breakup came lower than expected and shifted the debris eastward. The Western Australian town of Esperance now keeps an oxygen tank and a titanium tank from Skylab in its museum.",
+    "The famous part comes next. Esperance supposedly fined NASA $400 for littering, and the bill went unpaid for 30 years. The real story is gentler. A ticket was handed over at a mock ceremony for the Skylab investigators, as a gag. NASA never paid. In 2009 a California radio host, Scott Barley, collected $400 from listeners and sent it anyway. The mayor said the ticket had been written off years earlier."
+  ],
+  "gallery": [
+    {
+      "caption": "Skylab in February 1974, seen from the last crew's spacecraft, with the golden sun shield over the workshop.",
+      "photo": "/home/user/work/photos/space-skylab-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/sl4-143-4706"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA (Skylab 4 crew)"
+    },
+    {
+      "caption": "The last Saturn V carries Skylab off Pad 39A on May 14, 1973.",
+      "photo": "/home/user/work/photos/space-skylab-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/S73-26912"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA"
+    },
+    {
+      "caption": "First view of the damaged station, from a TV camera on the first crew's Apollo ship, May 25, 1973.",
+      "photo": "/home/user/work/photos/space-skylab-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/S73-27182"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA (TV frame, enhanced)"
+    },
+    {
+      "caption": "The crinkled sun shield that kept Skylab cool, photographed from the Skylab 4 mission.",
+      "photo": "/home/user/work/photos/space-skylab-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/7459612"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA (Skylab 4 crew)"
+    }
+  ]
+}

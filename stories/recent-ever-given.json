@@ -1,0 +1,101 @@
+{
+  "id": "recent-ever-given",
+  "type": "text",
+  "category": "Recent",
+  "title": "Six Days the Ever Given Stopped the World",
+  "hook": "In March 2021 one stuck ship blocked the Suez Canal. A tiny excavator became its face.",
+  "year": "2021",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "suez-canal",
+    "ever-given",
+    "shipping",
+    "supply-chain",
+    "2021"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: 2021 Suez Canal obstruction",
+      "url": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+    },
+    {
+      "title": "PBS NewsHour: Suez Canal releases hulking Ever Given vessel after settlement deal",
+      "url": "https://www.pbs.org/newshour/world/suez-canal-releases-hulking-ever-given-vessel-after-settlement-deal"
+    },
+    {
+      "title": "Global News: Suez Canal ship digger excavator memes",
+      "url": "https://globalnews.ca/news/7719176/suez-canal-ship-digger-excavator-memes"
+    },
+    {
+      "title": "NASA JPL Photojournal PIA24553: Suez Canal Crisis",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA24553"
+    }
+  ],
+  "lesson": "One failure at a chokepoint can ripple across the world, and early cost figures are estimates. Before repeating a big number, check what it actually measures.",
+  "claims": [
+    "Blocked March 23 to 29, 2021 (about six days and seven hours); grounded about 7:40 a.m. Egypt time March 23; refloated 3:05 p.m. March 29 (https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction)",
+    "Ship about 400 m (1,300 ft) long, rated 20,000 TEU; sandstorm with winds over 40 knots; canal authority said weather not the main reason; cause listed inconclusive (Wikipedia)",
+    "Bound for Rotterdam; grounded about 6 km north of the canal's southern entrance (PBS)",
+    "A small excavator and a bulldozer worked at the scene; excavator helped free the bow on Thursday; ship stayed stuck; viral tweets (https://globalnews.ca/news/7719176/suez-canal-ship-digger-excavator-memes)",
+    "Boskalis/Smit salvage; tugs Alp Guard and Carlo Magno; dredgers; about 9,000 tonnes of ballast water moved; refloating timed to a supermoon-linked high tide (Wikipedia)",
+    "About 369 ships queued by March 28; more than 400 by evening of March 29 (Wikipedia)",
+    "BBC reported about $9.6B in goods held up per day; Lloyd's List estimated about $400M per hour; canal authority estimated about $15M/day in lost fees (Wikipedia). Estimates of delayed cargo, hedged in text",
+    "Ship seized April 13 by Egyptian court over a claim above $916M; claim cut to $600M (Wikipedia) or $550M (PBS); settlement amount not officially disclosed per PBS, Wikipedia says $540M (hedged in text)",
+    "Released July 7, 2021 after being held in the Great Bitter Lake for over three months (PBS); crew of about 25 Indian nationals (Wikipedia)",
+    "Owner Shoei Kisen Kaisha, operated by Evergreen (Wikipedia; PBS)"
+  ],
+  "body": [
+    "On the morning of March 23, 2021, a sandstorm swept across the southern end of the Suez Canal. A container ship called the Ever Given, bound for Rotterdam, was heading north through it. At about 7:40 a.m. local time, it swung sideways, and its bow and stern jammed into opposite banks. The canal, one of the world's busiest shipping routes, was blocked.",
+    "The ship was enormous. It was about 400 meters long, or about 1,300 feet, and could carry about 20,000 standard containers. Winds above 40 knots may have pushed on its tall stack of boxes. Egypt's canal authority said weather was not the main reason and suggested that technical or human error might have played a part. The cause is still listed as inconclusive.",
+    "For days, the world watched a stuck ship. One photo went viral: a small excavator scratching at the sand beside the bow, dwarfed by the hull. People turned it into a symbol of every overwhelmed worker with an impossible job. According to Global News, an excavator and a bulldozer did spend days working at the scene, and the excavator did help free the bow. But the ship stayed stuck, and the real work was done by others.",
+    "Behind the scenes, a salvage team led by the Dutch firm Boskalis, through its subsidiary Smit, brought in more than a dozen tugboats. Two powerful seagoing tugs, the Alp Guard and the Carlo Magno, did much of the heavy pulling. Dredgers sucked away sand and silt, and pumps moved fuel and about 9,000 tons of ballast water out of the ship to lighten it.",
+    "The final push got help from the sky. Salvage planners had timed the effort to a very high tide linked to a supermoon. On Monday, March 29, at about 3:05 p.m. local time, the Ever Given floated free. The blockage had lasted about six days.",
+    "The cost of the jam depends on who is counting. The BBC reported that about $9.6 billion in goods were held up each day, and Lloyd's List estimated about $400 million an hour. Those numbers measure delayed cargo, not money lost. By the evening of March 29, more than 400 ships were waiting. The canal authority estimated it lost about $15 million per day in transit fees.",
+    "Then came the bill. An Egyptian court seized the ship on April 13, and the canal authority claimed more than $916 million for the salvage and lost revenue. The claim was later reduced to roughly $550 to $600 million, depending on the report. The ship was held on the Great Bitter Lake, for over three months. Its crew was about 25 people, all Indian nationals.",
+    "On July 7, 2021, the ship was finally released after a settlement. The amount was not officially disclosed, though one account puts it near $540 million. The Ever Given sailed on, and the canal went back to work. The lasting lesson: a single stuck ship showed how much of the world's trade passes through a narrow ditch of sand."
+  ],
+  "gallery": [
+    {
+      "caption": "The Ever Given wedged across the Suez Canal, seen from the International Space Station.",
+      "photo": "/home/user/work/photos/recent-ever-given-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg"
+      },
+      "license": "Public domain (NASA)",
+      "author": "NASA JSC ISS image library"
+    },
+    {
+      "caption": "The Ever Given, a green Evergreen container ship about 400 meters long, in Hamburg in 2023.",
+      "photo": "/home/user/work/photos/recent-ever-given-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ever_Given_IMO_9811000_C_Hamburg_06-02-2023_(1).jpg"
+      },
+      "license": "CC BY 3.0",
+      "author": "Wolfgang Fricke"
+    },
+    {
+      "caption": "Freighters waiting off the canal's southern entrance on April 4, 2021, days after the ship was freed (false-color).",
+      "photo": "/home/user/work/photos/recent-ever-given-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA24553"
+      },
+      "license": "Public domain (NASA/JPL; ASTER image)",
+      "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team"
+    },
+    {
+      "caption": "Dozens of ships at anchor in the Gulf of Suez near the canal's southern entrance, seen by Landsat 8 around the time of the blockage.",
+      "photo": "/home/user/work/photos/recent-ever-given-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg"
+      },
+      "license": "Public domain (NASA Earth Observatory / USGS Landsat)",
+      "author": "NASA Earth Observatory images by Lauren Dauphin and Joshua Stevens, using Landsat data from the U.S. Geological Survey"
+    }
+  ]
+}

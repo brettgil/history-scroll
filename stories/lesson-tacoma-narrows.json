@@ -1,0 +1,98 @@
+{
+  "id": "lesson-tacoma-narrows",
+  "type": "text",
+  "category": "Lessons",
+  "title": "Galloping Gertie and the Wind",
+  "hook": "In 1940 a bridge twisted apart in a 40-mph wind. It wasn't simple resonance.",
+  "year": "1940",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "tacoma-narrows",
+    "bridges",
+    "aerodynamics",
+    "engineering",
+    "flutter"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: Tacoma Narrows Bridge (1940)",
+      "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+    },
+    {
+      "title": "APS News: This Month in Physics History, Collapse of the Tacoma Narrows Bridge",
+      "url": "https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge"
+    },
+    {
+      "title": "Library of Congress / HAER: Tacoma Narrows Bridge (HAER WA-99), sheet 2",
+      "url": "https://www.loc.gov/pictures/item/wa0453.sheet.00002a/"
+    }
+  ],
+  "lesson": "Be wary of the neat explanation. Resonance is simple and is still repeated in classrooms, but the real cause was subtler, and the difference changed how engineers design bridges.",
+  "claims": [
+    "Opened July 1, 1940; collapsed November 7, 1940; main span 2,800 feet; nickname Galloping Gertie from workers (https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940))",
+    "Two lanes, about 39 feet wide; Moisseiff's 8-foot plate girders chosen instead of 25-foot trusses; cheaper but more flexible (Wikipedia; APS)",
+    "Winds of about 40 mph (Wikipedia); HAER drawing sheet says a gale between 35 and 42 mph (https://www.loc.gov/pictures/item/wa0453.sheet.00002a/). Bridge had handled 50 mph winds in October (APS)",
+    "Torsional flutter; bridge closed about half an hour before collapse; cables snapped around 11 a.m. (APS; Wikipedia)",
+    "Tubby, Leonard Coatsworth's three-legged cocker spaniel, was the only death; Coatsworth walked off the bridge (Wikipedia)",
+    "Footage by Barney Elliott and Harbine Monroe of The Camera Shop (Wikipedia gives Monroe; some retellings say Hall); added to the National Film Registry in 1998 (Wikipedia)",
+    "Frederick Farquharson, University of Washington, ran wind tunnel tests and proposed fixes before the collapse (Wikipedia; APS)",
+    "Resonance explanation is a common textbook error; Billah and Scanlan 1991, American Journal of Physics 59; actual cause self-excited aeroelastic flutter (Wikipedia; APS)",
+    "Finch (Engineering News-Record): such failure modes were known in the 19th century but forgotten (APS)",
+    "Wind-tunnel testing of bridge designs became mandatory afterward (Wikipedia)",
+    "Replacement bridge opened October 14, 1950, reusing anchorages and tower pedestals (Wikipedia)"
+  ],
+  "body": [
+    "On the morning of November 7, 1940, a man named Leonard Coatsworth drove onto the Tacoma Narrows Bridge in Washington State and found the road rolling like a ship's deck. He stopped, abandoned his car, and crawled off the span. In the car he left a three-legged cocker spaniel named Tubby. The bridge came down that day, and Tubby was the only known victim.",
+    "The bridge was only four months old. It opened on July 1, 1940, with a main span of 2,800 feet, which made it the third-longest suspension bridge in the world. It was also very narrow, just two lanes and about 39 feet wide. Its designer, Leon Moisseiff, favored a slim, graceful deck. Washington's highway department had wanted deep trusses, but Moisseiff's plan used shallow plate girders just 8 feet tall. They were cheaper. They were also much more flexible.",
+    "Construction workers noticed right away. In even modest winds, the deck rose and fell in waves. They nicknamed the bridge Galloping Gertie. The state hired a University of Washington engineering professor, Frederick Farquharson, to test models in a wind tunnel and look for fixes. Those fixes were still being worked out when the wind arrived.",
+    "The wind that morning was strong, around 40 miles per hour, but not extreme. The bridge had already handled winds of 50 miles per hour in October. What changed was the motion. The deck stopped bouncing up and down and began to twist, with one side of the roadway rising as the other fell. Officials closed the bridge to traffic about half an hour before the end. The twisting grew until the suspender cables failed, and the middle of the deck dropped into the water around 11 a.m.",
+    "Barney Elliott and Harbine Monroe of a Tacoma camera shop filmed the collapse. Their footage became some of the most watched engineering film ever made. The Library of Congress added it to the National Film Registry in 1998.",
+    "Many textbooks and classroom videos say the wind matched the bridge's natural frequency, a case of resonance. That is the popular explanation, and it is not what happened. In 1991, Billah and Scanlan published a paper in the American Journal of Physics pointing out that textbooks had it wrong. The real culprit was aeroelastic flutter. As the deck twisted, the way air flowed around it changed, and that pushed the deck to twist further. The wind did not have to beat in time with the bridge. The bridge fed on the wind.",
+    "The lesson changed how bridges are built. Engineers had known about wind forces in earlier centuries, but the knowledge had faded, and the 1930s trend toward lighter, narrower decks left bridges less stiff against twisting. After Tacoma, wind-tunnel testing of bridge designs became a required step. Designers began giving decks more depth and stiffness, and studying how air moves around a bridge became part of the job.",
+    "A replacement Tacoma Narrows Bridge opened on October 14, 1950, reusing the original anchorages and tower pedestals."
+  ],
+  "gallery": [
+    {
+      "caption": "The span of Galloping Gertie plunging into the Narrows on November 7, 1940.",
+      "photo": "/home/user/work/photos/lesson-tacoma-narrows-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/2006687436/"
+      },
+      "license": "No known restrictions on publication; no copyright renewal found (Library of Congress)",
+      "author": "Wide World Photos"
+    },
+    {
+      "caption": "Opening day, July 1, 1940: crowds and cars on the new bridge, just four months before the collapse.",
+      "photo": "/home/user/work/photos/lesson-tacoma-narrows-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg"
+      },
+      "license": "Public domain (University of Washington Libraries Digital Collections)",
+      "author": "Unknown (University of Washington Libraries)"
+    },
+    {
+      "caption": "A surviving chunk of the roadway deck on display at the Washington State History Museum.",
+      "photo": "/home/user/work/photos/lesson-tacoma-narrows-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Galloping_Gertie_fragment_01.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Joe Mabel"
+    },
+    {
+      "caption": "A 1993 drawing sheet comparing the 1940 and 1950 bridges, with diagrams of the 1940 failure.",
+      "photo": "/home/user/work/photos/lesson-tacoma-narrows-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/item/wa0453.sheet.00002a/"
+      },
+      "license": "Public domain (Historic American Engineering Record, U.S. government)",
+      "author": "Wolfgang G. Mayr / HAER"
+    }
+  ]
+}

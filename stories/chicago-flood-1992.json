@@ -1,0 +1,101 @@
+{
+  "id": "chicago-flood-1992",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The River That Drained Into the Loop",
+  "hook": "In 1992 a hole in the river bottom flooded the Loop. The warning had sat for months.",
+  "year": "1992",
+  "added": "2026-12-19",
+  "_version": "v1 · Dec 19, 2026",
+  "tags": [
+    "chicago",
+    "flood",
+    "1992",
+    "freight-tunnels",
+    "infrastructure"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: Chicago flood",
+      "url": "https://en.wikipedia.org/wiki/Chicago_flood"
+    },
+    {
+      "title": "WBEZ Curious City: Why the 1992 Loop flood is the most Chicago story ever",
+      "url": "https://www.wbez.org/curious-city/2016/08/21/why-the-1992-loop-flood-is-the-most-chicago-story-ever"
+    },
+    {
+      "title": "CBS Chicago: Great Chicago Flood, 30th anniversary",
+      "url": "https://www.cbsnews.com/chicago/news/great-chicago-flood-30th-anniversary-loop-chicago-river"
+    },
+    {
+      "title": "Wikipedia: Chicago Tunnel Company",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Tunnel_Company"
+    }
+  ],
+  "lesson": "Disasters are often cheap to prevent and expensive to ignore. The warning existed; what failed was the chain of people who could act on it, and counting the cost afterward is harder than it looks.",
+  "claims": [
+    "Flood began April 13, 1992 (a Monday), after about 7 a.m.; about 250 million gallons entered tunnels and basements (https://en.wikipedia.org/wiki/Chicago_flood; https://www.cbsnews.com/chicago/news/great-chicago-flood-30th-anniversary-loop-chicago-river; https://www.wbez.org/curious-city/2016/08/21/why-the-1992-loop-flood-is-the-most-chicago-story-ever)",
+    "Cause: pilings driven during Kinzie Street Bridge rehabilitation displaced clay and breached an abandoned freight tunnel wall; crew did not know of the tunnel (https://en.wikipedia.org/wiki/Chicago_flood; CBS)",
+    "Pilings were replaced in September 1991 per WBEZ; cable crew found the leak in January 1992; employee warned supervisors in March; $10,000 repair bid rejected as too costly; contractors due April 14 (https://www.wbez.org/curious-city/2016/08/21/why-the-1992-loop-flood-is-the-most-chicago-story-ever)",
+    "Tunnels ~40 feet below street level, freight service from 1906, abandoned 1959, electric locomotives, building basement connections (https://en.wikipedia.org/wiki/Chicago_Tunnel_Company); flood doors removed after disuse (Wikipedia Chicago flood)",
+    "About 15,000 evacuated from Sears Tower, tens of thousands overall; trading floors closed (WBEZ; Wikipedia)",
+    "Repair: whirlpool, sonar, rocks/concrete/mattresses (Wikipedia: 65 truckloads), shafts and fast-setting concrete by Kenny Construction, drained to Deep Tunnel (CBS; Wikipedia)",
+    "Cost: widely cited ~$1.95 billion estimate; WBEZ correction gives physical damage $400-600 million; Wikipedia gives ~$2 billion (WBEZ; Wikipedia; CBS). Figures differ so hedged in text",
+    "Mayor Daley later admitted city knew for days or weeks; eight officials asked to resign or retire (CBS)",
+    "Insurers classed it as a leak; contractor first found liable, later limited, including Grubart v. Great Lakes Dredge & Dock (1995) (https://en.wikipedia.org/wiki/Chicago_flood)",
+    "City took over tunnel maintenance and installed watertight hatches at river crossings (https://en.wikipedia.org/wiki/Chicago_flood)"
+  ],
+  "body": [
+    "On the morning of Monday, April 13, 1992, the Chicago River began pouring into the basements of the Loop. Nobody downtown had seen a flood coming. The water was not climbing over a bank. It was draining out of the river bottom, through a hole nobody could see, into a tunnel most people had forgotten.",
+    "The tunnel was part of an old freight network, dug about 40 feet under the Loop and opened in the early 1900s. Small electric locomotives once hauled coal, goods and ash through it, and branches ran into the basements of downtown buildings. The company went bankrupt and the line was abandoned in 1959. The tunnels were left to sit, and the flood doors that once guarded the river crossings were removed.",
+    "The trouble began in the fall of 1991. A contractor was rehabilitating the Kinzie Street Bridge over the North Branch of the river, and crews drove new wooden pilings into the riverbed. One went in beside the abandoned tunnel. Reports say the crew did not know the tunnel was there. The soil the piling shoved aside cracked the tunnel wall.",
+    "Then came the warnings. In January 1992, a cable crew working in the tunnel spotted the leak, and by one account it was still carrying mud. The city was told. A city employee showed supervisors photographs in March and warned that it could become a major flood. A repair bid of about $10,000 was rejected as too expensive. New contractors were due to look at the problem on April 14. The river did not wait for them.",
+    "That Monday, soon after 7 a.m., the crack, by then reportedly big enough to drive a car through, gave way. River water rushed into the tunnels. An estimated 250 million gallons spread under the Loop and up into basements and sub-basements. About 15,000 people were evacuated from the Sears Tower alone, and tens of thousands more left other buildings. Power and gas were shut off across much of downtown, and the trading floors of the Board of Trade and the Mercantile Exchange closed.",
+    "Finding the hole was the first fight. A whirlpool had formed on the river, and divers could not work in it. Crews used sonar, then dumped in rocks, concrete, gravel and even old mattresses. Engineers sealed the breach by drilling shafts down to the tunnel and pouring fast-setting concrete. Pumps then sent the water into the city's Deep Tunnel drainage system. Many offices stayed shut for about three days, and some buildings stayed closed for weeks.",
+    "The bill is told two ways. The figure most often quoted is about $1.95 billion in estimated losses. A correction on a public radio story gives direct physical damage as $400 million to $600 million, so treat the big number as an estimate, not a receipt. Insurers called the event a leak rather than a flood, which helped coverage. The contractor was first found liable, but later rulings, including a 1995 U.S. Supreme Court case, sharply limited what it could owe.",
+    "Mayor Richard M. Daley later admitted that the city had known of the problem for days or weeks. Several city officials were asked to resign or retire. Chicago took over care of the old tunnels and put watertight hatches at the river crossings. The lesson was not about a clever piece of engineering. It was about a small, cheap fix that sat in an inbox until the river made the decision for everyone."
+  ],
+  "gallery": [
+    {
+      "caption": "A narrow-gauge electric locomotive in the Chicago freight tunnel, about a century before the flood.",
+      "photo": "/home/user/work/photos/chicago-flood-1992-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Tracks_and_train_cars_in_Chicago_freight_tunnel_LCCN2014684002.jpg"
+      },
+      "license": "Public domain (Library of Congress, Bain News Service; no known restrictions)",
+      "author": "Bain News Service"
+    },
+    {
+      "caption": "The Kinzie Street Bridge over the North Branch of the Chicago River, with the Loop skyline behind it.",
+      "photo": "/home/user/work/photos/chicago-flood-1992-5.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Kinzie_Street_bridge_20100731.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "JeremyA"
+    },
+    {
+      "caption": "A 1910 map: the black lines show the Illinois Tunnel Company's network under downtown Chicago.",
+      "photo": "/home/user/work/photos/chicago-flood-1992-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:IllinoisTunnelMap1910.png"
+      },
+      "license": "Public domain",
+      "author": "Illinois Tunnel Company"
+    },
+    {
+      "caption": "A coal-delivery station in a Chicago building basement, where the tunnel railway reached the building.",
+      "photo": "/home/user/work/photos/chicago-flood-1992-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:TunnelCoalDelivery.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown (Special Committee on Recognition of Members of the Chamber on the Rapid Transit Commission)"
+    }
+  ]
+}
