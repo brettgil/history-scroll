@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-20",
+  "type": "idea",
+  "category": "Books",
+  "title": "Do Not Commit to Anyone",
+  "hook": "Staying unclaimed can keep everyone courting you, until they decide you never meant it.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "diplomacy",
+    "independence",
+    "england",
+    "monarchy",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 20 summary (LitCharts)",
+      "url": "https://www.litcharts.com/lit/the-48-laws-of-power/law-20"
+    },
+    {
+      "title": "The suitors of Elizabeth I (History Hit)",
+      "url": "https://www.historyhit.com/suitors-of-elizabeth-i/"
+    },
+    {
+      "title": "Susan Doran, Monarchy and Matrimony (Routledge)",
+      "url": "https://www.routledge.com/Monarchy-and-Matrimony-The-Courtships-of-Elizabeth-I/Doran/p/book/9780415756501"
+    }
+  ],
+  "claims": [
+    "Greene uses Elizabeth I for Law 20 (https://www.supersummary.com/48-laws-of-power/laws-17-32-summary/)",
+    "Suitors included Philip II, Eric XIV, Archduke Charles and the Duke of Anjou, often kept waiting (https://www.historyhit.com/suitors-of-elizabeth-i/)",
+    "Doran argues political circumstances kept Elizabeth unmarried and ministers largely shaped the Virgin Queen image (https://www.routledge.com/Monarchy-and-Matrimony-The-Courtships-of-Elizabeth-I/Doran/p/book/9780415756501)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 20,
+    "of": 48
+  },
+  "idea": "Do Not Commit to Anyone",
+  "story": "Greene's twentieth law advises against rushing to take a side. Once you pledge yourself to one person or faction, you become predictable and your value to everyone else drops. Stay independent, and several parties have a reason to court you. Each hopes to win you over, so each treats you well. You can be friendly and attentive to all of them without binding yourself to any.\n\nThe second half of the law is about other people's quarrels. When a fight breaks out around you, do not leap in just because someone is upset and wants backup. Let heated parties spend their energy. You keep yours, and you may later be the one both sides trust to settle things.\n\nThere is real sense here. Waiting before joining an office feud is usually wise. A small business that relies on one giant customer has less freedom than one with several. Hearing both accounts before choosing a side is simple fairness.\n\nBut permanent noncommitment has a price. People eventually notice that your warmth never turns into help. Friends remember who stayed silent when they were treated unjustly, and neutrality between a bully and the person being bullied favors the bully. Leading others on, in love or in business, by hinting at a promise you never plan to keep is deception.\n\nThe fair version is to be honest that you have not decided, take the time you need and then commit fully where your values are at stake. Independence is worth protecting when it serves good judgment, not when it is only a way to collect favors.",
+  "lesson": "Do not let pressure choose your side. Be open about being undecided, and commit when something important is truly at stake.",
+  "try": "When asked to take sides this week, say you want to hear both accounts first, and name when you will answer.",
+  "art": "48-laws/law-20",
+  "anecdote": {
+    "title": "The queen who kept them waiting",
+    "fromBook": true,
+    "text": "Elizabeth I became queen of England in 1558, and almost at once the question was whom she would marry. A husband might bring an alliance and an heir. He might also bring a foreign power into English government or split the country over religion.\n\nSuitors lined up over the years. Philip II of Spain, who had been married to her half sister, was early. Eric XIV of Sweden and Archduke Charles of Austria followed. Much later came the French Duke of Anjou, more than 20 years her junior. Negotiations could drag on for months or years, and while a match was possible, the other side had reason to stay friendly. In 1581 Elizabeth even gave Anjou a ring and declared she would marry him, then backed away. She died unmarried in 1603.\n\nGreene presents this as a masterful refusal to be claimed. Historians are more cautious. Susan Doran, who studied the courtships closely, argues that Elizabeth stayed single largely because of political circumstances, including divisions among her own advisers and the public, and that the image of a devoted Virgin Queen was shaped considerably by others. She seems to have considered some matches seriously. The delay brought diplomatic advantages, but it also left the succession dangerously unsettled for decades, a risk her whole kingdom had to carry."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

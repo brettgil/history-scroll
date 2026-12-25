@@ -1,0 +1,58 @@
+{
+  "id": "book-48-laws-18",
+  "type": "idea",
+  "category": "Books",
+  "title": "Do Not Build Walls Around Yourself",
+  "hook": "A fortress keeps enemies out. It also keeps out news, allies and warnings.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "leadership",
+    "isolation",
+    "france",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 18 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-18-do-not-build-fortresses-to-protect-yourself-isolation-is-dangerous/"
+    },
+    {
+      "title": "History of the Palace of Versailles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Palace_of_Versailles"
+    },
+    {
+      "title": "William Beik on absolutism as collaboration (summary)",
+      "url": "https://gwonline.unc.edu/node/2345"
+    }
+  ],
+  "claims": [
+    "Greene uses Louis XIV and his court for Law 18 (https://www.shortform.com/blog/48-laws-of-power-law-18-do-not-build-fortresses-to-protect-yourself-isolation-is-dangerous/)",
+    "Court established at Versailles May 6, 1682; Louis rarely visited Paris; royal family forced back to Paris Oct. 6, 1789 (https://en.wikipedia.org/wiki/History_of_the_Palace_of_Versailles)",
+    "Historians argue Louis ruled by collaborating with elites more than by subduing them (https://gwonline.unc.edu/node/2345)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 18,
+    "of": 48
+  },
+  "idea": "Do Not Build Walls Around Yourself",
+  "story": "Greene's eighteenth law warns against the natural urge to hide when things feel dangerous. Under pressure, a leader may shut the door, trust a tiny circle and avoid places where hostile people gather. It feels safe. Greene argues that it does the reverse. You stop hearing what is happening, so problems reach you late. The people who filter your information gain control over what you believe. And an isolated figure is an easy target, because everyone knows where to find them and few feel any loyalty.\n\nHis remedy is circulation. Mix with many kinds of people, join conversations outside your usual group and make allies before you need them. Someone who moves through the crowd is better informed and harder to single out.\n\nThis is one of the more sensible laws. Managers who only hear from direct reports are often the last to learn about a failing project. A person going through a hard time who withdraws from friends loses the very help that could get them through it.\n\nIt has exceptions. Deep work needs closed doors for a while, and stepping away can give perspective. Greene mentions Machiavelli, who wrote his most famous book while forced out of public life. Sometimes distance from harmful people is exactly right. The difference lies in whether your retreat still lets true information in, and whether you return.\n\nAlso notice that mixing widely can be done cynically, as a way of collecting gossip and watching rivals. It works better, and costs less trust, when you are honestly curious about what others are dealing with.",
+  "lesson": "Stay connected, especially when you feel threatened. Seek people who will tell you unwelcome things, not only those who agree.",
+  "try": "This week, have one unhurried conversation with someone outside your usual circle and ask what you might be missing.",
+  "art": "48-laws/law-18",
+  "anecdote": {
+    "title": "Louis XIV's crowded palace",
+    "fromBook": true,
+    "text": "When Louis XIV of France was a boy, a series of revolts called the Fronde shook the monarchy, and the royal family had to flee Paris. He did not forget it. In 1682 he formally moved his court and government to Versailles, outside the capital.\n\nIt was not a hideaway. Thousands of people filled the place. Great nobles were expected to spend time there, and even the king's rising and going to bed became ceremonies that courtiers competed to attend. Favors, jobs and pensions flowed through personal contact. Being absent could cost a family dearly. Greene presents Louis as a ruler who kept himself at the center, where he could see and hear everyone who mattered.\n\nTwo cautions change the picture. First, many historians now argue that Louis ruled less by trapping nobles than by bargaining with powerful elites and sharing rewards with them, in Paris and the provinces too.\n\nSecond, Versailles became a kind of fortress after all. It kept the monarch in a world of courtiers, away from ordinary subjects. Louis himself seldom visited Paris. In October 1789, under a later king, a large crowd led by market women marched to the palace and forced the royal family to move back to the city. A court can be packed with people and still be badly cut off."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

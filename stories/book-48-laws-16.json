@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-16",
+  "type": "idea",
+  "category": "Books",
+  "title": "Use Absence to Increase Respect",
+  "hook": "Being always available can make people stop noticing what you are worth.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "reputation",
+    "scarcity",
+    "persia",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 16 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-16-use-absence-to-increase-respect-and-honor/"
+    },
+    {
+      "title": "Deioces (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Deioces"
+    },
+    {
+      "title": "Herodotus, Histories 1.99-1.102",
+      "url": "https://fgh.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.99.1-1.102.1"
+    }
+  ],
+  "claims": [
+    "Greene's examples include Deioces, who withdrew, was made king and ruled 53 years (https://www.shortform.com/blog/48-laws-of-power-law-16-use-absence-to-increase-respect-and-honor/)",
+    "Greene's other examples include the troubadour Guillaume de Balaun and market scarcity (https://www.litcharts.com/lit/the-48-laws-of-power/law-16)",
+    "Herodotus: seclusion rules, messengers, no laughing or spitting before the king (https://fgh.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.99.1-1.102.1)",
+    "Historians doubt Herodotus's account; Assyrian sources show several local Median rulers (https://en.wikipedia.org/wiki/Deioces)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 16,
+    "of": 48
+  },
+  "idea": "Use Absence to Increase Respect",
+  "story": "Greene's sixteenth law borrows an idea from economics and applies it to people: what is scarce gets valued. When you are always around, always replying and always offering an opinion, others get used to you and start to take you for granted. Step back at the right moment, and they notice the gap. They talk about you, miss what you did and treat your return as an event.\n\nTiming matters most. Absence only works after you have shown that you are worth missing. A newcomer who disappears is simply forgotten. So Greene advises being very present at first, then pulling back once people rely on you or admire you. He points to a medieval troubadour who broke off with the lady he loved to test her feelings, and to the way scarcity raises prices.\n\nThere is something to this. A colleague who speaks once in a meeting, with something considered, can carry more weight than one who comments on everything. Saying no to some requests can show that your time has a price.\n\nThe limits are large. Friendships, marriages and children do not work like a market in rare paintings. Disappearing to make someone anxious is a manipulation, and it damages trust. At work, the person who is never reachable may look unreliable, especially while still learning the job or working far from the team. People can also discover that they manage perfectly well without you, which is the opposite of what you hoped.\n\nA healthier version is to protect time for real work and rest. You become less available for trivial things without playing games with the people who count on you.",
+  "lesson": "Some distance can restore appreciation, but only once you have earned it. Never use silence to punish or unsettle people who trust you.",
+  "try": "Block one hour this week when you do not answer messages. Tell people in advance when you will be back.",
+  "art": "48-laws/law-16",
+  "anecdote": {
+    "title": "The judge who stopped showing up",
+    "fromBook": true,
+    "text": "The Greek historian Herodotus tells of a man named Deioces who lived among the Medes, in what is now western Iran. The Medes had no king, and lawlessness was common. Deioces settled disputes in his village, and because he judged fairly, people came from farther and farther away.\n\nThen, when everyone depended on him, he stopped. He said it did not pay to spend all day on other people's quarrels while neglecting his own affairs. Disorder returned, worse than before. The Medes met and decided they needed a king, and the obvious candidate was the judge they missed.\n\nDeioces accepted on his terms. He had a fortified capital built at Ecbatana, ringed by walls, and then kept himself out of sight. Petitions went in by messenger. Nobody was to laugh or spit in his presence. Herodotus says he did this so that people would see him as a different kind of being. He is said to have ruled for 53 years.\n\nIt is a neat lesson, perhaps too neat. Herodotus wrote more than two centuries later, drawing on oral tradition mixed with Greek ideas about how tyrants rise. Assyrian records from the period show several local Median chiefs and do not support a single powerful king of this kind. Read it as a parable about scarcity, not as a reliable biography."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

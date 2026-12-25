@@ -1,0 +1,95 @@
+{
+  "id": "animal-humpback-comeback",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Humpback's Great Comeback",
+  "hook": "Hunted to a few hundred in one ocean, the singing giants came back.",
+  "year": "1960s–today",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "humpback",
+    "whales",
+    "conservation",
+    "whaling",
+    "recovery"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NPR: Most humpback whales off endangered list",
+      "url": "https://www.npr.org/2016/09/07/492914576/most-humpback-whales-off-endangered-list-in-ecological-success-story"
+    },
+    {
+      "title": "NOAA Fisheries: AI and public photos show Pacific humpbacks hit a climate ceiling",
+      "url": "https://www.fisheries.noaa.gov/feature-story/ai-sorts-public-photos-show-recovering-pacific-humpback-whales-hit-climate-ceiling"
+    },
+    {
+      "title": "NOAA Marine Fisheries Review: Soviet whaling catches",
+      "url": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr761-21.pdf"
+    },
+    {
+      "title": "University of Washington: Humpback population on the rise",
+      "url": "https://www.washington.edu/news/2019/10/21/humpback-whale-population-on-the-rise-after-near-miss-with-extinction/"
+    }
+  ],
+  "lesson": "Protection can work, and it still needs watching. A recovery is something to keep measuring, not a finish line.",
+  "claims": [
+    "Western South Atlantic fell to about 450; about 25,000 caught in roughly 12 years in early 1900s; now about 25,000; moratorium on commercial whaling mid-1980s (https://www.washington.edu/news/2019/10/21/humpback-whale-population-on-the-rise-after-near-miss-with-extinction/)",
+    "Southern Hemisphere humpbacks fully protected 1963; Soviet fleets took more than 48,000, mostly illegally, reporting 2,710 (https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr761-21.pdf)",
+    "Ban on humpback hunting took effect 1966; listed endangered 1970; 2016 delisting of nine of 14 populations; Central America about 400 and Western North Pacific about 1,000 still endangered; Mexico threatened; entanglement and ship strikes (https://www.npr.org/2016/09/07/492914576/most-humpback-whales-off-endangered-list-in-ecological-success-story)",
+    "North Pacific 16,875 (2002) to 33,488 (2012), then down about 7,000, about 20%, by 2021 amid marine heat wave; Hawaii wintering whales down about 34% from 2013; Happywhale tail-photo matching; whaling may have left a few thousand (https://www.fisheries.noaa.gov/feature-story/ai-sorts-public-photos-show-recovering-pacific-humpback-whales-hit-climate-ceiling)"
+  ],
+  "body": [
+    "In one corner of the South Atlantic, humpback whales were once down to about 450 animals. Humans had nearly erased them. Today, scientists estimate that the same population has climbed back to about 25,000. It is one of the clearest wildlife comebacks on record.",
+    "Humpbacks are easy to love. They are huge, they leap clear of the water, and the males sing long, complex songs. They are also slow, and they gather close to shore in predictable places. That made them easy targets. In the western South Atlantic, whalers killed about 25,000 in roughly 12 years in the early 1900s. Many travel long distances between cold feeding waters and warm breeding grounds.",
+    "Rules arrived in stages. By 1963, humpbacks were protected throughout the Southern Hemisphere. A worldwide ban on hunting them took effect in 1966. But paper protection was not the whole story. Soviet fleets secretly killed tens of thousands of humpbacks in Antarctic waters while reporting only a small fraction. One scientific review counted more than 48,000 humpbacks taken by Soviet fleets in the Antarctic, while only 2,710 were reported. Whaling stations in Australia and New Zealand closed because there were too few whales left to catch.",
+    "In the 1980s, the International Whaling Commission paused commercial whaling altogether. Slowly, the numbers rose. In 1970, the United States had listed all humpbacks as one endangered species. By 2016, officials saw a more hopeful picture. They divided the whales into 14 populations and removed nine from the endangered list. Recovery is slow for an animal that usually raises one calf at a time.",
+    "Not every group was in the clear. Some small populations stayed listed, including a Central American group of only a few hundred. Fishing gear and ship strikes still injured and killed whales. In 2016, a breeding group from Mexico was listed as threatened, and a group in the western North Pacific, numbering about 1,000, remained endangered.",
+    "Then came a warning from the North Pacific. Scientists can tell humpbacks apart by the patterns under their tails, much like fingerprints. Using computer matching on hundreds of thousands of photos, many sent in by ordinary people, researchers tracked the whole ocean's population. Each tail is a little different, with its own marks, scars, and shades of black and white.",
+    "It had grown to about 33,000 by 2012. By 2021, it had fallen by about 7,000, roughly a fifth. The decline came during a severe marine heat wave, a huge patch of unusually warm water that disrupted the food web. Whales that wintered in Hawaii were hit especially hard.",
+    "The humpback's story is still a success. Stopping the harpoons gave them room to return in remarkable numbers. It also showed that saving an animal once does not protect it from everything that comes next. The counting goes on, one tail at a time. Many of those pictures came from whale watchers who simply pointed a camera at the right moment."
+  ],
+  "gallery": [
+    {
+      "caption": "A humpback whale leaps from the sea.",
+      "photo": "/home/user/work/photos/animal-humpback-comeback-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Humpback_whale_noaa.jpg"
+      },
+      "license": "Public domain",
+      "author": "NOAA"
+    },
+    {
+      "caption": "A humpback in the Hawaiian Islands Humpback Whale National Marine Sanctuary.",
+      "photo": "/home/user/work/photos/animal-humpback-comeback-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Underwater_(37209287981).jpg"
+      },
+      "license": "Public domain",
+      "author": "National Marine Sanctuaries"
+    },
+    {
+      "caption": "A humpback crashes back into the water off Alaska's Tongass National Forest.",
+      "photo": "/home/user/work/photos/animal-humpback-comeback-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breach_Tongass_HEH_17_(52502994650).jpg"
+      },
+      "license": "Public domain",
+      "author": "Harvey Hergett, USDA Forest Service"
+    },
+    {
+      "caption": "A female humpback breaches off the coast of Maui.",
+      "photo": "/home/user/work/photos/animal-humpback-comeback-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale,_Breaching_off_Maui_Coast.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Jkrauska"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "geo-krakatoa-1883",
+  "type": "text",
+  "category": "Geography",
+  "title": "The Blast Heard 3,000 Miles Away",
+  "hook": "A police chief heard what sounded like distant guns. It was a volcano.",
+  "year": "1883",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "krakatoa",
+    "volcano",
+    "tsunami",
+    "indonesia",
+    "sunsets"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NOAA NCEI: The day of the historic Krakatau eruption",
+      "url": "https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883"
+    },
+    {
+      "title": "Wikipedia: 1883 eruption of Krakatoa",
+      "url": "https://en.wikipedia.org/wiki/Krakatoa_eruption"
+    },
+    {
+      "title": "The Watchers: Krakatoa sounds heard at Rodrigues (from the 1888 Royal Society report)",
+      "url": "https://watchers.news/epicenter/detonations-from-krakatoa-on-26-and-27-august-1883-were-heard-over-nearly-one-thirteenth-of-the-globe-as-far-as-rodrigues-about-4800-km-away-where-the-chief-of-police-logged-roars-like-heavy-guns-u/"
+    }
+  ],
+  "lesson": "A faraway event can reach you sooner than you expect. Careful records, even of a strange noise, can later show how big it really was.",
+  "claims": [
+    "Activity from May 1883; climax Aug. 26-27; about 36,000 deaths, more than 34,000 from tsunamis; waves to 135 feet; ash about 50 miles high; darkness about two and a half days; temperatures down up to 0.9°F, normal by 1888; Anak Krakatau grew from the caldera; 2018 tsunami killed at least 437 (https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883)",
+    "Third great explosion about 10 a.m. Aug. 27; barographs recorded the pressure wave seven times over five days; red sunsets led to fire engines being called in New York; telegraph spread news (https://en.wikipedia.org/wiki/Krakatoa_eruption)",
+    "Sounds were also heard at Diego Garcia, about 2,267 miles away, and taken for a vessel in distress (https://en.wikisource.org/wiki/Littell's_Living_Age/Volume_180/Issue_2332/Krakatoa)",
+    "Rodrigues police chief James Wallis logged reports like distant roars of heavy guns, about 2,968 miles away; recorded in the 1888 Royal Society report (https://watchers.news/epicenter/detonations-from-krakatoa-on-26-and-27-august-1883-were-heard-over-nearly-one-thirteenth-of-the-globe-as-far-as-rodrigues-about-4800-km-away-where-the-chief-of-police-logged-roars-like-heavy-guns-u/)"
+  ],
+  "body": [
+    "On Rodrigues, a small island in the Indian Ocean, the chief of police wrote down something odd in August 1883. He kept hearing booms from the east, like the distant roar of heavy guns. No battle was being fought. The sound had traveled almost 3,000 miles. He was not the only one fooled. On the island of Diego Garcia, people thought a ship in distress was firing its guns.",
+    "Its source was Krakatau, a volcanic island in the strait between Java and Sumatra, in what is now Indonesia. It had been stirring since May. On August 26, the eruption turned violent. The next morning came a series of enormous explosions, the greatest of them around 10 o'clock. About 100 miles away, in the city now called Jakarta, the blasts cracked walls and forced windows inward.",
+    "Ash shot about 50 miles into the sky. Darkness settled over the region for roughly two and a half days. Hot clouds of gas and rock raced across the sea. But the deadliest weapon was water. For people on the nearby coasts, day became night, with no way to know what would come next.",
+    "Tsunamis slammed into the coasts of Java and Sumatra. In places the waves reached about 135 feet. Whole towns and villages disappeared. About 36,000 people died, the great majority of them in the waves. Some 165 settlements were destroyed. Floating fields of pumice, a light volcanic rock, were reported at sea for months.",
+    "Then the rest of the world began to notice. The explosion had sent a pulse of air pressure racing outward. Barometers, the instruments used to forecast weather, jumped as it passed. It crossed the globe to the far side, bounced back, and was recorded as many as seven times over five days. No one needed to hear the eruption for an instrument to notice it. Weather stations thousands of miles apart had captured the same event, and scientists later compared their records.",
+    "News moved fast too, carried by telegraph cables. Then came the skies. Fine material from the volcano spread high in the atmosphere and turned sunsets a fierce red across much of the world. In New York, the glow was so vivid that fire companies were called out, as if something were burning. The veil also cooled the planet. Global temperatures dropped by as much as about 0.9°F in the following year. A committee of Britain's Royal Society gathered reports from around the world, including the police chief's notes, and published its findings in 1888.",
+    "Much of the old island had collapsed, leaving a wide crater under the sea. Decades later, a new volcano rose from it. People named it Anak Krakatau, the child of Krakatau. It is still active. In 2018, part of it collapsed and sent another deadly tsunami ashore, a reminder that the story is not over. For scientists, it became a natural laboratory, a place to watch a volcano build itself up again."
+  ],
+  "gallery": [
+    {
+      "caption": "An 1888 lithograph of Krakatau erupting in 1883.",
+      "photo": "/home/user/work/photos/geo-krakatoa-1883-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg"
+      },
+      "license": "Public domain",
+      "author": "Parker & Coward, for the Royal Society"
+    },
+    {
+      "caption": "Sketches of fiery afterglow skies after the eruption, published in 1888.",
+      "photo": "/home/user/work/photos/geo-krakatoa-1883-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg"
+      },
+      "license": "Public domain",
+      "author": "Royal Society Krakatoa Committee / Houghton Library"
+    },
+    {
+      "caption": "An 1883 Harper's Weekly engraving of the volcanic island before it collapsed.",
+      "photo": "/home/user/work/photos/geo-krakatoa-1883-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:The_island_and_volcano_of_Krakatoa,_Strait_of_Sunda,_submerged_during_the_late_eruption_LCCN2002714721.jpg"
+      },
+      "license": "Public domain",
+      "author": "Harper's Weekly / Library of Congress"
+    },
+    {
+      "caption": "Satellite view of Anak Krakatau and nearby islands after its 2018 eruption.",
+      "photo": "/home/user/work/photos/geo-krakatoa-1883-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA22821"
+      },
+      "license": "Public domain",
+      "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team"
+    }
+  ]
+}

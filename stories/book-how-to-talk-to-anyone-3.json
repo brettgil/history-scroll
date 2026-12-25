@@ -1,0 +1,64 @@
+{
+  "id": "book-how-to-talk-to-anyone-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Turn Your Whole Body Toward Them",
+  "hook": "A half turn says you are busy. A full turn says you have time for this person.",
+  "year": "2003",
+  "added": "2026-12-25",
+  "tags": [
+    "communication",
+    "body-language",
+    "attention",
+    "politics",
+    "debates",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Derek Sivers, notes on How to Talk to Anyone",
+      "url": "https://sive.rs/book/HowToTalkToAnyone"
+    },
+    {
+      "title": "How to Talk to Anyone, study guide summary (SuperSummary)",
+      "url": "https://www.supersummary.com/how-to-talk-to-anyone/summary"
+    },
+    {
+      "title": "1992 debate transcript, University of Richmond (American Presidency Project)",
+      "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-richmond"
+    },
+    {
+      "title": "Feeling your pain (The Week)",
+      "url": "https://theweek.com/articles/471681/feeling-pain"
+    },
+    {
+      "title": "1992 presidential debates (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1992_United_States_presidential_debates"
+    }
+  ],
+  "claims": [
+    "Lowndes's Big-Baby Pivot: turn your whole body to a new person and give warm, undivided attention (https://sive.rs/book/HowToTalkToAnyone)",
+    "Oct. 15, 1992 Richmond town hall, question on how the debt affected each candidate; answers by Bush and Clinton (https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-richmond)",
+    "Clinton walked toward the questioner (https://theweek.com/articles/471681/feeling-pain)",
+    "Bush was seen checking his watch as the question was asked (https://en.wikipedia.org/wiki/1992_United_States_presidential_debates)"
+  ],
+  "book": {
+    "id": "how-to-talk-to-anyone",
+    "title": "How to Talk to Anyone",
+    "author": "Leil Lowndes",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Turn Your Whole Body Toward Them",
+  "story": "Picture how adults greet a small child they are delighted to see. They do not offer a glance over one shoulder. They turn all the way around, face the child and light up. Lowndes calls her version the big-baby pivot: when you are introduced to someone, give that grown-up the same full turn and warm attention, minus the baby talk.\n\nHer point is that everyone, however old or important, wants to know whether they register with you. Words can be polite while the body says otherwise. If your feet and shoulders still point toward your old conversation, your laptop or the door, the newcomer can tell they are an interruption.\n\nThis one rests mainly on observation and common sense. Psychologists have long studied body orientation as one of the cues people use to judge interest, but we know of no experiment testing this particular move as Lowndes describes it. Treat it as a sensible habit, not a proven formula.\n\nIt also needs tuning. A sudden swivel with a huge grin can feel theatrical, especially from someone senior or to someone shy. Some people prefer to talk side by side, on a walk or in a car, where facing head on would feel like an interview. Mobility and disability affect how people can turn, and a turned head and a clear voice can show plenty of welcome.\n\nAnd the turn is only the opening. If you face someone squarely and then scan the room while they answer, you have promised attention and taken it back.",
+  "lesson": "People notice where your body points. Give a new person a clear moment of your whole attention, then follow through by listening.",
+  "try": "Next time someone approaches, put down what you are holding, turn your shoulders to them and greet them by name.",
+  "art": "how-to-talk-to-anyone/pivot",
+  "anecdote": {
+    "title": "A question in Richmond",
+    "fromBook": false,
+    "text": "On October 15, 1992, President George H. W. Bush, Governor Bill Clinton and businessman Ross Perot met in Richmond, Virginia, for a new kind of presidential debate. Ordinary voters asked the questions while the candidates sat on stools nearby.\n\nA young woman asked how the national debt had affected each of them personally. Her wording was muddled, and she seemed to mean the hard economic times. As the question was being asked, cameras caught Bush looking at his watch. In his answer he said he was sure the debt had affected him, spoke of his grandchildren and struggled at first to grasp what she wanted.\n\nClinton left his stool and walked toward her. Facing her directly, he asked her to say more about how the hard times had touched her, then talked about people he knew in Arkansas who had lost jobs when factories closed. He spoke to her, not past her to the television audience.\n\nThe exchange became one of the most remembered moments of the campaign. It is tempting to say it won the election, but that goes much too far. The economy was weak, Perot split the field and many other things mattered. Clinton was also a practiced performer who had worked in this format before. What the moment does show is how sharply viewers can read where someone's attention is, one person checking the time and another stepping closer."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

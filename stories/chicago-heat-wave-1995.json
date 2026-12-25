@@ -1,0 +1,99 @@
+{
+  "id": "chicago-heat-wave-1995",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The Week the Heat Killed Chicago",
+  "hook": "In July 1995, hundreds died, many alone behind locked doors and shut windows.",
+  "year": "1995",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "heat-wave",
+    "chicago",
+    "public-health",
+    "isolation",
+    "klinenberg"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: 1995 Chicago heat wave",
+      "url": "https://en.wikipedia.org/wiki/1995_Chicago_heat_wave"
+    },
+    {
+      "title": "University of Chicago Press: Interview with Eric Klinenberg",
+      "url": "https://www.press.uchicago.edu/Misc/Chicago/443213in.html"
+    },
+    {
+      "title": "CBS News Chicago: 30 years later",
+      "url": "https://www.cbsnews.com/amp/chicago/news/30-years-later-deadly-1995-chicago-heat-wave"
+    },
+    {
+      "title": "Scientific American: Chicago learned climate lessons from 1995",
+      "url": "https://www.scientificamerican.com/article/chicago-learned-climate-lessons-from-its-deadly-1995-heat-wave1/"
+    }
+  ],
+  "lesson": "In dangerous weather, check on the people who live alone. A knock on the door or a phone call can be as important as any equipment.",
+  "claims": [
+    "Hottest July 12-16, 1995; Midway 106°F July 13; warm nights; urban heat island raised city night temperatures by more than 3.6°F; power failures; refrigerated trucks (https://en.wikipedia.org/wiki/1995_Chicago_heat_wave)",
+    "Medical examiner usually about 17 bodies a night; 87 on July 14; 739 deaths; 73% over 65; many died alone; Office of Emergency Management formed months later (https://www.cbsnews.com/amp/chicago/news/30-years-later-deadly-1995-chicago-heat-wave)",
+    "739 excess deaths July 14-20 (https://www.press.uchicago.edu/Misc/Chicago/443213in.html; https://en.wikipedia.org/wiki/1995_Chicago_heat_wave)",
+    "No official death toll; a later analysis estimated different figures (https://en.wikipedia.org/wiki/1995_Chicago_heat_wave)",
+    "Risk factors: living alone, not leaving home daily, no transportation, sick, no air conditioner; men more than twice as likely; North Lawndale vs Little Village; city declared emergency late (https://www.press.uchicago.edu/Misc/Chicago/443213in.html)",
+    "Black residents died at higher rates; cooling centers underused (https://en.wikipedia.org/wiki/1995_Chicago_heat_wave; https://www.press.uchicago.edu/Misc/Chicago/443213in.html)",
+    "1999: warnings, cooling centers, calls and door-to-door visits; 110 died (https://www.press.uchicago.edu/Misc/Chicago/443213in.html); Scientific American gives 114 (https://www.scientificamerican.com/article/chicago-learned-climate-lessons-from-its-deadly-1995-heat-wave1/)",
+    "Heat emergency plan with cooling centers, cooling buses and wellness checks (https://www.scientificamerican.com/article/chicago-learned-climate-lessons-from-its-deadly-1995-heat-wave1/)"
+  ],
+  "body": [
+    "On a normal night, the Cook County medical examiner received about 17 bodies. On Friday, July 14, 1995, it received 87. The office had to call for refrigerated trucks. Something was killing Chicagoans, quietly, and mostly indoors.",
+    "It was heat. The day before, the temperature at Midway Airport had reached 106°F. The humidity made it feel far worse. Nights stayed hot, so bodies never had a chance to recover. Brick buildings and pavement held the warmth, keeping the city hotter than the land around it. Power failed in places. Meteorologists use a heat index to describe how hot the air feels, and it stayed dangerous day after day.",
+    "City leaders were slow to react. An official heat emergency was not declared until late in the crisis, and the few cooling centers sat underused. Ambulances and hospitals were overwhelmed.",
+    "There was never one official death toll. The most cited figure is 739 more deaths than normal in a single week, though other counts differ. Most of the victims were older. Many were poor, without air conditioning, or unable to afford to run it. Some kept their windows shut because they feared crime. In heat like that, an apartment can become a trap. The body cools itself by sweating, and it needs rest, water, and cooler air to keep up.",
+    "A sociologist named Eric Klinenberg wanted to know why some people died and others did not. Living alone was a danger. So was having no one nearby, and rarely leaving home. Men died at more than twice the rate of women, and Black residents died at higher rates than white residents. Public health investigators found related risks: being sick or confined to bed, lacking transportation, and having no air conditioner.",
+    "Then he compared two neighboring areas. North Lawndale, mostly Black, suffered far more deaths than Little Village, mostly Latino. Klinenberg pointed to the streets themselves. Little Village was crowded and busy, with places to go and people around. North Lawndale had been hollowed out by abandonment. Older people had fewer safe reasons to step outside. Latinos, about a quarter of the city's people, made up only about 2 percent of heat deaths.",
+    "His book, Heat Wave, argued that this was a social disaster as much as a natural one. Weather supplied the danger, but isolation and neglect helped decide who faced it alone. Many of the victims died alone, behind locked doors and sealed windows. Klinenberg's point was that a city could not understand these deaths by looking at the thermometer alone.",
+    "Chicago changed its approach. It built a new emergency management office and a heat plan with cooling centers, cooling buses, and checks on vulnerable residents. When severe heat returned in 1999, the city issued warnings, phoned seniors, and sent workers door to door. People still died, about 110 of them. That was far fewer than in 1995, and a reminder that the work is never finished. The lesson reaches beyond one summer. A neighbor who knocks, a store that is open, a street that feels safe: these things can matter when the temperature climbs."
+  ],
+  "gallery": [
+    {
+      "caption": "Chicago's dense neighborhoods stretch to the horizon under a hazy sky.",
+      "photo": "/home/user/work/photos/chicago-heat-wave-1995-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011632317/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "Blocks of homes, rail yards and industry south of downtown, seen years later.",
+      "photo": "/home/user/work/photos/chicago-heat-wave-1995-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2020721830/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "Chicago's street grid at night, seen from the International Space Station years later.",
+      "photo": "/home/user/work/photos/chicago-heat-wave-1995-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/iss073e0080182"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The Chicago lakefront and skyline from the air.",
+      "photo": "/home/user/work/photos/chicago-heat-wave-1995-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011632340/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    }
+  ]
+}

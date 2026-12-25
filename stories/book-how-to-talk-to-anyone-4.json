@@ -1,0 +1,60 @@
+{
+  "id": "book-how-to-talk-to-anyone-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Echo Their Words",
+  "hook": "When you run out of things to say, the last few words you heard may be enough.",
+  "year": "2003",
+  "added": "2026-12-25",
+  "tags": [
+    "communication",
+    "listening",
+    "mimicry",
+    "psychology",
+    "netherlands",
+    "science"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Derek Sivers, notes on How to Talk to Anyone",
+      "url": "https://sive.rs/book/HowToTalkToAnyone"
+    },
+    {
+      "title": "The chameleon effect, Chartrand and Bargh 1999 (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10402679/"
+    },
+    {
+      "title": "Copying orders and bigger tips (ABC News)",
+      "url": "https://abcnews.com/Technology/story?id=97481"
+    },
+    {
+      "title": "The too-much-mimicry effect (Journal of Nonverbal Behavior)",
+      "url": "https://link.springer.com/article/10.1007/s10919-023-00446-5"
+    }
+  ],
+  "claims": [
+    "Lowndes's Parroting: repeat your partner's last few words to hand the conversation back (https://sive.rs/book/HowToTalkToAnyone)",
+    "Chartrand and Bargh 1999: nonconscious mimicry; being mimicked increased liking and smoothness (https://pubmed.ncbi.nlm.nih.gov/10402679/)",
+    "Dutch restaurant study: repeating orders earned almost double the tips of a positive phrase (https://abcnews.com/Technology/story?id=97481)",
+    "Subtle mimicry raised liking in lab experiments but not online; strong mimicry lowered it (https://link.springer.com/article/10.1007/s10919-023-00446-5)"
+  ],
+  "book": {
+    "id": "how-to-talk-to-anyone",
+    "title": "How to Talk to Anyone",
+    "author": "Leil Lowndes",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Echo Their Words",
+  "story": "Every talker knows the awkward gap when the other person stops and you have nothing ready. Lowndes offers a rescue she calls parroting. Simply repeat the last few words your partner said, with a curious tone. If someone says they spent the weekend fixing an old boat, you say, \"An old boat?\" They usually take the cue and carry on.\n\nIt works because it asks for more without steering. You do not need a clever comment or knowledge of boats. You show that you were listening, and the other person gets to choose what part of the story to tell next.\n\nThis connects to research on imitation. In 1999 Tanya Chartrand and John Bargh described the chameleon effect: people tend to copy a partner's posture and mannerisms without meaning to, and people who were subtly mimicked liked their partner somewhat more. That study looked at body movements, not repeated words, so it supports the general idea rather than this exact line.\n\nLater findings add a warning. A 2024 paper by Robin Wessler and colleagues found that subtle mimicry raised liking in their lab experiments but not in an online one, while heavy, obvious mimicry lowered it. Copying can be noticed, and once noticed it can feel like mockery.\n\nSo use it sparingly. One echo can open a door; four in a row sounds like a broken recording. Follow it with a real question or a reaction of your own. Good conversation is an exchange, and someone who only reflects words back never offers anything to respond to.",
+  "lesson": "A short, honest echo shows you heard and invites more. Overdo it and it stops feeling like listening.",
+  "try": "In your next chat, once, repeat two or three of their last words as a question. Then just wait.",
+  "art": "how-to-talk-to-anyone/echo",
+  "anecdote": {
+    "title": "The waiters who repeated orders",
+    "fromBook": false,
+    "text": "Can repeating someone's words change how they treat you? A Dutch psychologist, Rick van Baaren, and his colleagues put the question to work in restaurants in the southern Netherlands, where tips were a handy way to measure goodwill.\n\nServing staff were given one of two ways of responding when customers ordered. In one, they acknowledged the order with an upbeat phrase along the lines of \"Coming up!\" In the other, they repeated the order back to the customer. The food and the restaurant did not change. Only the reply did.\n\nThe repeaters did strikingly better, earning almost double the tips of the group using the cheerful phrase. The results were published in 2003 and have been quoted ever since in books on persuasion and customer service.\n\nSeveral cautions belong with the story. It was a small field study in one country with modest tipping customs, so doubling a tip did not mean a fortune. Repeating an order also does something practical: it shows the customer that the server got it right. That alone could please a diner, whether or not mimicry had anything to do with it. And a large effect from a small study is exactly the kind of result that may shrink when others try it elsewhere.\n\nThe sensible takeaway is modest. People appreciate evidence that they were heard, and saying their own words back is one of the simplest ways to provide it."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}
