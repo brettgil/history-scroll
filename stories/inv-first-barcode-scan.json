@@ -1,0 +1,99 @@
+{
+  "id": "inv-first-barcode-scan",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Pack of Gum That Started the Beep",
+  "hook": "In 1974, a pack of Juicy Fruit became the first grocery item scanned by barcode.",
+  "year": "1949–1974",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "barcode",
+    "upc",
+    "retail",
+    "ohio",
+    "laser"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Smithsonian Magazine: The History of the Bar Code",
+      "url": "https://www.smithsonianmag.com/innovation/history-bar-code-180956704/"
+    },
+    {
+      "title": "Smithsonian Magazine: The Supermarket Scanner",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/"
+    },
+    {
+      "title": "History.com: First item scanned with a barcode",
+      "url": "https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use"
+    },
+    {
+      "title": "Marketplace: The barcode patent at 70",
+      "url": "https://marketplace.org/2022/10/07/the-inventors-of-the-now-ubiquitous-bar-code-received-a-patent-70-years-ago"
+    }
+  ],
+  "lesson": "A good idea can arrive before the tools it needs. It may take other people, and other inventions, to make it work.",
+  "claims": [
+    "Norman Joseph Woodland and Bernard Silver invented the code in 1949, inspired by Morse code; Woodland sketched it in sand on Miami Beach (https://www.smithsonianmag.com/innovation/history-bar-code-180956704/; https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use; https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/)",
+    "Patent applied for in 1949, granted October 7, 1952; bull's-eye of concentric circles (https://www.smithsonianmag.com/innovation/history-bar-code-180956704/; https://marketplace.org/2022/10/07/the-inventors-of-the-now-ubiquitous-bar-code-received-a-patent-70-years-ago)",
+    "Laser unveiled in 1960 (https://www.smithsonianmag.com/innovation/history-bar-code-180956704/)",
+    "Grocery industry committee formed 1970; Kroger tested RCA's bull's-eye in Cincinnati in 1972; in 1973 the selection committee chose George Laurer's IBM rectangular design; round code smudged in printing (https://www.smithsonianmag.com/innovation/history-bar-code-180956704/; https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use)",
+    "June 26, 1974, about 8:01 a.m., Marsh Supermarket, Troy, Ohio: Clyde Dawson's Juicy Fruit, rung up by Sharon Buchanan (https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use; https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/; https://www.smithsonianmag.com/innovation/history-bar-code-180956704/)",
+    "Spectra-Physics scanner; Marsh got ten at about $4,000 each (https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/)",
+    "Shopper resistance; only 1 percent of stores had scanners by the end of the 1970s; more than half of US grocery stores a decade later (https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use)",
+    "Woodland received the National Medal of Technology in 1992; died 2012 at 91; the Smithsonian displayed a facsimile gum pack (https://www.smithsonianmag.com/innovation/history-bar-code-180956704/)"
+  ],
+  "body": [
+    "At about one minute past eight on the morning of June 26, 1974, a cashier in Troy, Ohio, passed a pack of chewing gum over a window in the checkout counter. A laser read a small block of stripes. There was no need to type anything. The price appeared. It was the first grocery item ever sold by scanning a Universal Product Code.",
+    "The cashier was Sharon Buchanan. The customer was Clyde Dawson, who led research for Marsh Supermarkets. The gum was Wrigley's Juicy Fruit. It was a tiny sale, and it had been a quarter of a century in the making.",
+    "The story begins in 1949, on a beach in Miami. A young engineering graduate named Joseph Woodland had been puzzling over how a store could capture information about a product automatically. He thought about Morse code, with its dots and dashes. Sitting in the sand, he drew lines with his fingers and saw that dots and dashes could be stretched into wide and narrow stripes.",
+    "Woodland and his partner, Bernard Silver, applied for a patent that year. It was granted in 1952. Their design did not look like today's barcode. It was a bull's-eye, a set of circles inside one another, so it could be read from any direction. It was a clever answer to a problem that shoppers did not yet know they had.",
+    "There was one big problem. The world did not yet have a practical way to read it. The laser was not unveiled until 1960, and computers were still large and costly. The idea waited.",
+    "By the 1970s, grocers were ready. Cashiers typed every price by hand, and lines were slow. Mistakes were easy to make, and stores had only a rough idea of what was leaving their shelves. An industry committee set out to choose one code that every product could carry. The Kroger chain tested a bull's-eye version in Cincinnati. But round codes tended to smear during printing. In 1973, the committee chose a rectangle of vertical bars, designed by IBM engineer George Laurer. A smear running along the bars did far less harm. The new mark was small, cheap to print and easy for a machine to read. Food makers could add it to their packages, and stores everywhere could use the same number for the same item.",
+    "Marsh installed ten new scanners at about $4,000 each. Even after that first beep, success was not certain. Some shoppers feared stores would cheat them on prices. By the end of the 1970s, only about one store in a hundred had scanners. Then the savings in time and record keeping won out. About ten years later, more than half of American grocery stores were scanning.",
+    "Woodland lived to see his sand drawing spread around the world. He received the National Medal of Technology in 1992 and died in 2012, at age 91. As for the famous gum, the Smithsonian never got the original pack. The one it displayed was a copy. The real change was never the gum. It was the quiet beep that followed it."
+  ],
+  "gallery": [
+    {
+      "caption": "A supermarket checkout scanner and display, photographed in 2009.",
+      "photo": "/home/user/work/photos/inv-first-barcode-scan-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:An_old_price_scanner_at_a_supermarket.jpg"
+      },
+      "license": "Public domain",
+      "author": "Luke"
+    },
+    {
+      "caption": "A Universal Product Code: the pattern of bars that won out over the bull's-eye.",
+      "photo": "/home/user/work/photos/inv-first-barcode-scan-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg"
+      },
+      "license": "CC0",
+      "author": "toguro"
+    },
+    {
+      "caption": "A later price checker for shoppers, with its laser window.",
+      "photo": "/home/user/work/photos/inv-first-barcode-scan-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG"
+      },
+      "license": "Public domain",
+      "author": "Mattes"
+    },
+    {
+      "caption": "Groceries waiting at a checkout in 1980, when most stores still lacked scanners.",
+      "photo": "/home/user/work/photos/inv-first-barcode-scan-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2026162830/"
+      },
+      "license": "No known restrictions",
+      "author": "Warren K. Leffler"
+    }
+  ]
+}

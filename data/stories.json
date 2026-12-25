@@ -8663,6 +8663,474 @@
    "secs": 187
   },
   {
+   "id": "space-voyager-fix-2024",
+   "type": "text",
+   "category": "Space",
+   "title": "Fixing a Computer 15 Billion Miles Away",
+   "hook": "Voyager 1 began talking nonsense. The broken part could never be replaced.",
+   "year": "2023\u20132026",
+   "added": "2026-12-25",
+   "tags": [
+    "voyager",
+    "nasa",
+    "deep-space",
+    "troubleshooting",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Engineers pinpoint cause of Voyager 1 issue",
+     "url": "https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/"
+    },
+    {
+     "title": "JPL: Voyager 1 resumes sending engineering updates",
+     "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/"
+    },
+    {
+     "title": "Scientific American: Voyager 1 safely resumes all science observations",
+     "url": "https://www.scientificamerican.com/article/voyager-1-is-back-nasa-spacecraft-safely-resumes-all-science-observations/"
+    },
+    {
+     "title": "NASA Voyager blog",
+     "url": "https://science.nasa.gov/blogs/voyager/feed/"
+    },
+    {
+     "title": "NASA: Voyager 1 returns science data to Earth again (Dec. 22, 2026)",
+     "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+    }
+   ],
+   "lesson": "When you cannot replace the broken part, find out exactly what broke. A precise diagnosis can turn an impossible repair into a rearranging job.",
+   "meta": {
+    "Story": "Fixing a Computer 15 Billion Miles Away",
+    "ID": "space-voyager-fix-2024",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA26353); NASA (https://images.nasa.gov/details/PIA14111); NASA (https://images.nasa.gov/details/PIA21746); NASA (https://images.nasa.gov/details/PIA21741)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/space-voyager-fix-2024-0.jpg",
+     "caption": "An artist's concept of a Voyager spacecraft speeding through space.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA26353"
+     }
+    },
+    {
+     "src": "media/space-voyager-fix-2024-1.jpg",
+     "caption": "A model of the Voyager design, with its large dish antenna.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA14111"
+     }
+    },
+    {
+     "src": "media/space-voyager-fix-2024-2.jpg",
+     "caption": "Voyager 1 lifts off from Florida in 1977.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA21746"
+     }
+    },
+    {
+     "src": "media/space-voyager-fix-2024-3.jpg",
+     "caption": "In 1977, a technician prepares the Golden Record that each Voyager carries.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA21741"
+     }
+    }
+   ],
+   "body": [
+    "In November 2023, the most distant machine ever built by humans stopped making sense. Voyager 1 was still calling home. But the science and engineering data it sent could not be read. It was a little like a phone call from an old friend who had started speaking in static. For the engineers on Earth, it was a puzzle with a very long wait built into every move.",
+    "Voyager 1 left Earth in 1977. It flew past Jupiter and Saturn, then kept going, out into the space between the stars. No one could visit it. No one could swap a part. Its computers were designed in the 1970s. Its sister ship, Voyager 2, was still working normally. Voyager 1 was more than 15 billion miles from Earth, farther than any other spacecraft.",
+    "The team at NASA's Jet Propulsion Laboratory suspected one of those computers, the flight data subsystem. Its job is to package information before the radio sends it to Earth. In early March 2024, they sent a command that nudged it into reading out its own memory. Think of it as asking a patient to describe exactly what they remember. The answer came back as a copy of the software and settings stored inside.",
+    "The readout showed the problem. About 3 percent of that memory was damaged. The likely culprit was a single failed chip. Perhaps a particle from space had struck it. Perhaps, after 46 years, it had simply worn out. The chip held part of the software the computer needed to do its job.",
+    "The chip could not be repaired. So the engineers decided to move the code somewhere else. No open space was big enough to take it whole. They cut it into pieces, tucked the pieces into different corners of memory, and rewrote the references so everything would still work together. Nothing could be tested by hand on the real machine. A mistake might leave the computer in worse shape than before.",
+    "On April 18, they sent the first piece of the fix. Each signal took about 22 and a half hours to reach the spacecraft, then just as long to come back. On April 20, the team received clear health reports from Voyager 1 for the first time in five months. Science data began returning in May, and more repairs brought all of its working instruments back. That meant about two days of waiting to learn whether a command had worked.",
+    "The struggle has not ended. Voyager's power supply shrinks every year. Engineers switched off one instrument in 2025 and another in 2026, revived a set of old thrusters, and swapped several devices for ones that use less power. Each choice trades one ability for another, so that the spacecraft stays warm enough and powered enough to keep talking.",
+    "In November 2026, the data stopped again. The team reset the same computer, and by December 19 science was flowing once more. By then Voyager 1 was more than one light-day away. More fixes are planned for 2027. A machine built in the 1970s is still answering, and people are still finding ways to listen. The team's work is part repair and part patience: read the clues, send a careful message, and wait."
+   ],
+   "minutes": 2,
+   "audio": "media/space-voyager-fix-2024.m4a",
+   "secs": 218
+  },
+  {
+   "id": "chicago-heat-wave-1995",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Week the Heat Killed Chicago",
+   "hook": "In July 1995, hundreds died, many alone behind locked doors and shut windows.",
+   "year": "1995",
+   "added": "2026-12-25",
+   "tags": [
+    "heat-wave",
+    "chicago",
+    "public-health",
+    "isolation",
+    "klinenberg"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1995 Chicago heat wave",
+     "url": "https://en.wikipedia.org/wiki/1995_Chicago_heat_wave"
+    },
+    {
+     "title": "University of Chicago Press: Interview with Eric Klinenberg",
+     "url": "https://www.press.uchicago.edu/Misc/Chicago/443213in.html"
+    },
+    {
+     "title": "CBS News Chicago: 30 years later",
+     "url": "https://www.cbsnews.com/amp/chicago/news/30-years-later-deadly-1995-chicago-heat-wave"
+    },
+    {
+     "title": "Scientific American: Chicago learned climate lessons from 1995",
+     "url": "https://www.scientificamerican.com/article/chicago-learned-climate-lessons-from-its-deadly-1995-heat-wave1/"
+    }
+   ],
+   "lesson": "In dangerous weather, check on the people who live alone. A knock on the door or a phone call can be as important as any equipment.",
+   "meta": {
+    "Story": "The Week the Heat Killed Chicago",
+    "ID": "chicago-heat-wave-1995",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2011632317/); Library of Congress (https://www.loc.gov/item/2020721830/); NASA (https://images.nasa.gov/details/iss073e0080182); Library of Congress (https://www.loc.gov/item/2011632340/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-heat-wave-1995-0.jpg",
+     "caption": "Chicago's dense neighborhoods stretch to the horizon under a hazy sky.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011632317/"
+     }
+    },
+    {
+     "src": "media/chicago-heat-wave-1995-1.jpg",
+     "caption": "Blocks of homes, rail yards and industry south of downtown, seen years later.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2020721830/"
+     }
+    },
+    {
+     "src": "media/chicago-heat-wave-1995-2.jpg",
+     "caption": "Chicago's street grid at night, seen from the International Space Station years later.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss073e0080182"
+     }
+    },
+    {
+     "src": "media/chicago-heat-wave-1995-3.jpg",
+     "caption": "The Chicago lakefront and skyline from the air.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011632340/"
+     }
+    }
+   ],
+   "body": [
+    "On a normal night, the Cook County medical examiner received about 17 bodies. On Friday, July 14, 1995, it received 87. The office had to call for refrigerated trucks. Something was killing Chicagoans, quietly, and mostly indoors.",
+    "It was heat. The day before, the temperature at Midway Airport had reached 106\u00b0F. The humidity made it feel far worse. Nights stayed hot, so bodies never had a chance to recover. Brick buildings and pavement held the warmth, keeping the city hotter than the land around it. Power failed in places. Meteorologists use a heat index to describe how hot the air feels, and it stayed dangerous day after day.",
+    "City leaders were slow to react. An official heat emergency was not declared until late in the crisis, and the few cooling centers sat underused. Ambulances and hospitals were overwhelmed.",
+    "There was never one official death toll. The most cited figure is 739 more deaths than normal in a single week, though other counts differ. Most of the victims were older. Many were poor, without air conditioning, or unable to afford to run it. Some kept their windows shut because they feared crime. In heat like that, an apartment can become a trap. The body cools itself by sweating, and it needs rest, water, and cooler air to keep up.",
+    "A sociologist named Eric Klinenberg wanted to know why some people died and others did not. Living alone was a danger. So was having no one nearby, and rarely leaving home. Men died at more than twice the rate of women, and Black residents died at higher rates than white residents. Public health investigators found related risks: being sick or confined to bed, lacking transportation, and having no air conditioner.",
+    "Then he compared two neighboring areas. North Lawndale, mostly Black, suffered far more deaths than Little Village, mostly Latino. Klinenberg pointed to the streets themselves. Little Village was crowded and busy, with places to go and people around. North Lawndale had been hollowed out by abandonment. Older people had fewer safe reasons to step outside. Latinos, about a quarter of the city's people, made up only about 2 percent of heat deaths.",
+    "His book, Heat Wave, argued that this was a social disaster as much as a natural one. Weather supplied the danger, but isolation and neglect helped decide who faced it alone. Many of the victims died alone, behind locked doors and sealed windows. Klinenberg's point was that a city could not understand these deaths by looking at the thermometer alone.",
+    "Chicago changed its approach. It built a new emergency management office and a heat plan with cooling centers, cooling buses, and checks on vulnerable residents. When severe heat returned in 1999, the city issued warnings, phoned seniors, and sent workers door to door. People still died, about 110 of them. That was far fewer than in 1995, and a reminder that the work is never finished. The lesson reaches beyond one summer. A neighbor who knocks, a store that is open, a street that feels safe: these things can matter when the temperature climbs."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-heat-wave-1995.m4a",
+   "secs": 213
+  },
+  {
+   "id": "geo-krakatoa-1883",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Blast Heard 3,000 Miles Away",
+   "hook": "A police chief heard what sounded like distant guns. It was a volcano.",
+   "year": "1883",
+   "added": "2026-12-25",
+   "tags": [
+    "krakatoa",
+    "volcano",
+    "tsunami",
+    "indonesia",
+    "sunsets"
+   ],
+   "sources": [
+    {
+     "title": "NOAA NCEI: The day of the historic Krakatau eruption",
+     "url": "https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883"
+    },
+    {
+     "title": "Wikipedia: 1883 eruption of Krakatoa",
+     "url": "https://en.wikipedia.org/wiki/Krakatoa_eruption"
+    },
+    {
+     "title": "The Watchers: Krakatoa sounds heard at Rodrigues (from the 1888 Royal Society report)",
+     "url": "https://watchers.news/epicenter/detonations-from-krakatoa-on-26-and-27-august-1883-were-heard-over-nearly-one-thirteenth-of-the-globe-as-far-as-rodrigues-about-4800-km-away-where-the-chief-of-police-logged-roars-like-heavy-guns-u/"
+    }
+   ],
+   "lesson": "A faraway event can reach you sooner than you expect. Careful records, even of a strange noise, can later show how big it really was.",
+   "meta": {
+    "Story": "The Blast Heard 3,000 Miles Away",
+    "ID": "geo-krakatoa-1883",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_island_and_volcano_of_Krakatoa,_Strait_of_Sunda,_submerged_during_the_late_eruption_LCCN2002714721.jpg); NASA (https://images.nasa.gov/details/PIA22821)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-krakatoa-1883-0.jpg",
+     "caption": "An 1888 lithograph of Krakatau erupting in 1883.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg"
+     }
+    },
+    {
+     "src": "media/geo-krakatoa-1883-1.jpg",
+     "caption": "Sketches of fiery afterglow skies after the eruption, published in 1888.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg"
+     }
+    },
+    {
+     "src": "media/geo-krakatoa-1883-2.jpg",
+     "caption": "An 1883 Harper's Weekly engraving of the volcanic island before it collapsed.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_island_and_volcano_of_Krakatoa,_Strait_of_Sunda,_submerged_during_the_late_eruption_LCCN2002714721.jpg"
+     }
+    },
+    {
+     "src": "media/geo-krakatoa-1883-3.jpg",
+     "caption": "Satellite view of Anak Krakatau and nearby islands after its 2018 eruption.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA22821"
+     }
+    }
+   ],
+   "body": [
+    "On Rodrigues, a small island in the Indian Ocean, the chief of police wrote down something odd in August 1883. He kept hearing booms from the east, like the distant roar of heavy guns. No battle was being fought. The sound had traveled almost 3,000 miles. He was not the only one fooled. On the island of Diego Garcia, people thought a ship in distress was firing its guns.",
+    "Its source was Krakatau, a volcanic island in the strait between Java and Sumatra, in what is now Indonesia. It had been stirring since May. On August 26, the eruption turned violent. The next morning came a series of enormous explosions, the greatest of them around 10 o'clock. About 100 miles away, in the city now called Jakarta, the blasts cracked walls and forced windows inward.",
+    "Ash shot about 50 miles into the sky. Darkness settled over the region for roughly two and a half days. Hot clouds of gas and rock raced across the sea. But the deadliest weapon was water. For people on the nearby coasts, day became night, with no way to know what would come next.",
+    "Tsunamis slammed into the coasts of Java and Sumatra. In places the waves reached about 135 feet. Whole towns and villages disappeared. About 36,000 people died, the great majority of them in the waves. Some 165 settlements were destroyed. Floating fields of pumice, a light volcanic rock, were reported at sea for months.",
+    "Then the rest of the world began to notice. The explosion had sent a pulse of air pressure racing outward. Barometers, the instruments used to forecast weather, jumped as it passed. It crossed the globe to the far side, bounced back, and was recorded as many as seven times over five days. No one needed to hear the eruption for an instrument to notice it. Weather stations thousands of miles apart had captured the same event, and scientists later compared their records.",
+    "News moved fast too, carried by telegraph cables. Then came the skies. Fine material from the volcano spread high in the atmosphere and turned sunsets a fierce red across much of the world. In New York, the glow was so vivid that fire companies were called out, as if something were burning. The veil also cooled the planet. Global temperatures dropped by as much as about 0.9\u00b0F in the following year. A committee of Britain's Royal Society gathered reports from around the world, including the police chief's notes, and published its findings in 1888.",
+    "Much of the old island had collapsed, leaving a wide crater under the sea. Decades later, a new volcano rose from it. People named it Anak Krakatau, the child of Krakatau. It is still active. In 2018, part of it collapsed and sent another deadly tsunami ashore, a reminder that the story is not over. For scientists, it became a natural laboratory, a place to watch a volcano build itself up again."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-krakatoa-1883.m4a",
+   "secs": 192
+  },
+  {
+   "id": "ocean-marie-tharp",
+   "type": "text",
+   "category": "Oceans",
+   "title": "She Mapped the Floor of the Ocean",
+   "hook": "Marie Tharp found a giant valley under the sea. It was first dismissed as 'girl talk.'",
+   "year": "1952\u20131977",
+   "added": "2026-12-25",
+   "tags": [
+    "marie-tharp",
+    "seafloor",
+    "mapping",
+    "continental-drift",
+    "sonar"
+   ],
+   "sources": [
+    {
+     "title": "AIP: Marie Tharp's discovery of the mid-ocean ridge rift valley",
+     "url": "https://www.aip.org/library/marie-tharps-discovery-of-the-mid-ocean-ridge-rift-valley-in-1952"
+    },
+    {
+     "title": "Columbia Magazine: Saluting Marie Tharp",
+     "url": "https://magazine.columbia.edu/article/saluting-marie-tharp-trailblazing-scientist-whose-maps-shook-world"
+    },
+    {
+     "title": "NOAA NCEI: Marie Tharp",
+     "url": "https://ncei.noaa.gov/news/marie-tharp"
+    },
+    {
+     "title": "University of Chicago Library: 1977 World Ocean Floor Map",
+     "url": "https://lib.uchicago.edu/collex/exhibits/marie-tharp-pioneering-oceanographer/1977-world-ocean-floor-map"
+    },
+    {
+     "title": "Woods Hole Oceanographic Institution: Marie Tharp, in her own words",
+     "url": "https://www.whoi.edu/?p=29512"
+    }
+   ],
+   "lesson": "Put scattered numbers into a picture and look closely. If the pattern surprises the experts, check it again before you drop it.",
+   "meta": {
+    "Story": "She Mapped the Floor of the Ocean",
+    "ID": "ocean-marie-tharp",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:North_Atlantic_seafloor.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Basin_of_the_North_Atlantic_Ocean.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Atlantic_bathymetry.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Almannagj\u00e1_rift_at_\u00deingvellir_National_Park.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-marie-tharp-0.jpg",
+     "caption": "A modern map of the North Atlantic floor, with the Mid-Atlantic Ridge down the middle.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:North_Atlantic_seafloor.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-marie-tharp-1.jpg",
+     "caption": "An 1855 chart of the North Atlantic, built from far fewer depth soundings.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Basin_of_the_North_Atlantic_Ocean.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-marie-tharp-2.jpg",
+     "caption": "NOAA relief data shows the long ridge running the length of the Atlantic.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Atlantic_bathymetry.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-marie-tharp-3.jpg",
+     "caption": "A rift in Iceland, where the Mid-Atlantic Ridge rises above sea level.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Almannagj\u00e1_rift_at_\u00deingvellir_National_Park.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In 1952, a woman at a drafting table saw a crack running down the middle of the Atlantic Ocean. She had never sailed over it. Women were not welcome on research ships then. But Marie Tharp could see it anyway, hidden in columns of numbers. What she saw would help change how scientists understand the planet.",
+    "Tharp was born in 1920 and studied English, music, geology, and mathematics. In 1948, she took a job at a Columbia University laboratory that would become a great center of ocean research. There she worked with a young scientist named Bruce Heezen. Her employer was the Lamont laboratory, and her early work there included drafting and turning raw soundings into pictures.",
+    "Their partnership had a clear split. Heezen went to sea, where sonar bounced sound off the bottom and timed the echo. Tharp turned thousands of those depth readings into cross-sections of the seafloor, line by line, by hand. Each reading was a single point of depth. Joined together, they began to show hills, plains, and mountains. She and Heezen added shading so that readers could picture the bottom as a real landscape.",
+    "Down the center of the Atlantic ran a long underwater mountain range, the Mid-Atlantic Ridge. Tharp noticed that in profile after profile, the ridge had a deep V-shaped notch at its crest. It looked like a rift valley, a place where the Earth's crust was pulling apart. She spent weeks arranging the ship tracks and checking what she saw.",
+    "That was a dangerous idea. It seemed to support continental drift, the theory that continents move, which many American scientists rejected. Heezen dismissed her finding as \"girl talk\" and assumed it was a mistake. If she was right, the seafloor was not a fixed, ancient basin. It was a place where the planet was still changing.",
+    "Then another clue appeared. When undersea earthquakes were plotted on the map, they fell right inside the valley. By 1953, Heezen was convinced. In 1959, Jacques Cousteau, a doubter, towed a camera across the Atlantic and filmed the steep walls of the valley. The same kind of rift, it turned out, circled the globe for about 40,000 miles. The earthquakes and the valley were two different kinds of evidence pointing to the same place.",
+    "The idea that continents move went on to become part of plate tectonics, the foundation of modern geology. Tharp and Heezen kept mapping, ocean by ocean. In 1977, they completed a panorama of the entire world's ocean floor, painted by the artist Heinrich Berann. Heezen died that year on an expedition, before he could see it published. In her own words, finding the rift and the ridge \"was something important. You could only do that once.\"",
+    "Recognition came late. In 1997, the Library of Congress honored Tharp as one of the great mapmakers of the 20th century. She had shown millions of people a landscape no one could see. Tharp died in 2006. Today, the ocean floor is still being mapped with far better tools."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-marie-tharp.m4a",
+   "secs": 162
+  },
+  {
+   "id": "animal-humpback-comeback",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Humpback's Great Comeback",
+   "hook": "Hunted to a few hundred in one ocean, the singing giants came back.",
+   "year": "1960s\u2013today",
+   "added": "2026-12-25",
+   "tags": [
+    "humpback",
+    "whales",
+    "conservation",
+    "whaling",
+    "recovery"
+   ],
+   "sources": [
+    {
+     "title": "NPR: Most humpback whales off endangered list",
+     "url": "https://www.npr.org/2016/09/07/492914576/most-humpback-whales-off-endangered-list-in-ecological-success-story"
+    },
+    {
+     "title": "NOAA Fisheries: AI and public photos show Pacific humpbacks hit a climate ceiling",
+     "url": "https://www.fisheries.noaa.gov/feature-story/ai-sorts-public-photos-show-recovering-pacific-humpback-whales-hit-climate-ceiling"
+    },
+    {
+     "title": "NOAA Marine Fisheries Review: Soviet whaling catches",
+     "url": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr761-21.pdf"
+    },
+    {
+     "title": "University of Washington: Humpback population on the rise",
+     "url": "https://www.washington.edu/news/2019/10/21/humpback-whale-population-on-the-rise-after-near-miss-with-extinction/"
+    }
+   ],
+   "lesson": "Protection can work, and it still needs watching. A recovery is something to keep measuring, not a finish line.",
+   "meta": {
+    "Story": "The Humpback's Great Comeback",
+    "ID": "animal-humpback-comeback",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Humpback_whale_noaa.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Humpback_Whale_Underwater_(37209287981).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breach_Tongass_HEH_17_(52502994650).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Humpback_Whale,_Breaching_off_Maui_Coast.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-humpback-comeback-0.jpg",
+     "caption": "A humpback whale leaps from the sea.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Humpback_whale_noaa.jpg"
+     }
+    },
+    {
+     "src": "media/animal-humpback-comeback-1.jpg",
+     "caption": "A humpback in the Hawaiian Islands Humpback Whale National Marine Sanctuary.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Underwater_(37209287981).jpg"
+     }
+    },
+    {
+     "src": "media/animal-humpback-comeback-2.jpg",
+     "caption": "A humpback crashes back into the water off Alaska's Tongass National Forest.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breach_Tongass_HEH_17_(52502994650).jpg"
+     }
+    },
+    {
+     "src": "media/animal-humpback-comeback-3.jpg",
+     "caption": "A female humpback breaches off the coast of Maui.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale,_Breaching_off_Maui_Coast.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In one corner of the South Atlantic, humpback whales were once down to about 450 animals. Humans had nearly erased them. Today, scientists estimate that the same population has climbed back to about 25,000. It is one of the clearest wildlife comebacks on record.",
+    "Humpbacks are easy to love. They are huge, they leap clear of the water, and the males sing long, complex songs. They are also slow, and they gather close to shore in predictable places. That made them easy targets. In the western South Atlantic, whalers killed about 25,000 in roughly 12 years in the early 1900s. Many travel long distances between cold feeding waters and warm breeding grounds.",
+    "Rules arrived in stages. By 1963, humpbacks were protected throughout the Southern Hemisphere. A worldwide ban on hunting them took effect in 1966. But paper protection was not the whole story. Soviet fleets secretly killed tens of thousands of humpbacks in Antarctic waters while reporting only a small fraction. One scientific review counted more than 48,000 humpbacks taken by Soviet fleets in the Antarctic, while only 2,710 were reported. Whaling stations in Australia and New Zealand closed because there were too few whales left to catch.",
+    "In the 1980s, the International Whaling Commission paused commercial whaling altogether. Slowly, the numbers rose. In 1970, the United States had listed all humpbacks as one endangered species. By 2016, officials saw a more hopeful picture. They divided the whales into 14 populations and removed nine from the endangered list. Recovery is slow for an animal that usually raises one calf at a time.",
+    "Not every group was in the clear. Some small populations stayed listed, including a Central American group of only a few hundred. Fishing gear and ship strikes still injured and killed whales. In 2016, a breeding group from Mexico was listed as threatened, and a group in the western North Pacific, numbering about 1,000, remained endangered.",
+    "Then came a warning from the North Pacific. Scientists can tell humpbacks apart by the patterns under their tails, much like fingerprints. Using computer matching on hundreds of thousands of photos, many sent in by ordinary people, researchers tracked the whole ocean's population. Each tail is a little different, with its own marks, scars, and shades of black and white.",
+    "It had grown to about 33,000 by 2012. By 2021, it had fallen by about 7,000, roughly a fifth. The decline came during a severe marine heat wave, a huge patch of unusually warm water that disrupted the food web. Whales that wintered in Hawaii were hit especially hard.",
+    "The humpback's story is still a success. Stopping the harpoons gave them room to return in remarkable numbers. It also showed that saving an animal once does not protect it from everything that comes next. The counting goes on, one tail at a time. Many of those pictures came from whale watchers who simply pointed a camera at the right moment."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-humpback-comeback.m4a",
+   "secs": 191
+  },
+  {
    "id": "book-48-laws-1",
    "type": "idea",
    "category": "Books",
@@ -9517,6 +9985,410 @@
    },
    "audio": "media/book-48-laws-20.m4a",
    "secs": 198
+  },
+  {
+   "id": "book-48-laws-21",
+   "type": "idea",
+   "category": "Books",
+   "title": "Seem Dumber Than Your Mark",
+   "hook": "Greene says nothing lowers a person's guard like feeling smarter than you.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "persuasion",
+    "deception",
+    "gold rush",
+    "fraud",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 21 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-21-play-a-sucker-to-catch-a-sucker-seem-dumber-than-your-mark/"
+    },
+    {
+     "title": "The Great Diamond Hoax of 1872 (Smithsonian)",
+     "url": "https://www.smithsonianmag.com/history/the-great-diamond-hoax-of-1872-2630188/"
+    },
+    {
+     "title": "Great Diamond Hoax (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Great_Diamond_Hoax"
+    }
+   ],
+   "lesson": "Feeling like the smart one can switch off your caution. Ask plain questions to learn, never to set a trap, and verify claims whoever brings them.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 21,
+    "of": 48
+   },
+   "idea": "Seem Dumber Than Your Mark",
+   "story": "Greene's twenty-first law rests on a soft spot almost everyone has. Nobody likes to feel less intelligent than the person across the table. So if you let someone believe they are the sharp one and you are a bit slow, they stop looking for a plan. Why guard against a person who can barely keep up? Their attention moves to how they might use you, and away from what you might be doing to them.\n\nGreene's advice follows from that. Do not show off your knowledge or taste. Let others feel more sophisticated than you. He illustrates it with Otto von Bismarck, who is said to have played cards recklessly so an Austrian negotiator would read him as careless, and with swindlers who posed as simple country men.\n\nThere is something ordinary and honest inside the idea. A new employee who asks basic questions often learns more than one who bluffs. A good interviewer says, \"walk me through that again,\" and hears details that an expert act would have shut down. Listening without competing for the smartest seat is a real skill.\n\nPretending in order to mislead is another matter. It is the working method of a con, and in business dealings, lying about what you know or want can become fraud. It also backfires. People who seem slow get passed over, talked down to and left out of decisions. When the act is discovered, everything you said before is suspect.\n\nThe most useful way to read this law is as a warning. The moment you feel certain someone is too simple to fool you is a good moment to check the facts yourself.",
+   "try": "In your next meeting, ask one basic question you would normally hide, then listen to the whole answer.",
+   "anecdote": {
+    "title": "The diamonds in the desert",
+    "fromBook": true,
+    "text": "In the early 1870s, two Kentucky-born prospectors, Philip Arnold and John Slack, turned up in San Francisco with a bag of rough stones. They seemed rough themselves, and in no hurry to talk. Arnold acted reluctant to share the secret of where the gems came from. Important men pushed their way in.\n\nBehind the act was careful work. The pair had bought about $20,000 worth of cheap rough gems in London, then scattered stones across a remote site in the American West. Charles Tiffany's firm put a high value on a sample, though it knew cut gems far better than rough ones. A respected mining engineer, Henry Janin, visited in June 1872 and was convinced. Investors poured in money, and Arnold walked away with several hundred thousand dollars.\n\nThe geologist Clarence King spoiled it. His survey knew that country. His team examined the ground, found the site had been salted, and he declared it a fraud that November. Arnold went home to Kentucky and later paid one investor $150,000 to settle a lawsuit.\n\nGreene credits the swindlers' success to seeming like rubes. That surely helped. But it was not the whole trick. The victims also had expert opinions that were badly wrong, and a strong wish to be first into the next great bonanza."
+   },
+   "image": "media/book-48-laws-21.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Seem Dumber Than Your Mark",
+    "ID": "book-48-laws-21",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 21 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-48-laws-21.m4a",
+   "secs": 168
+  },
+  {
+   "id": "book-48-laws-22",
+   "type": "idea",
+   "category": "Books",
+   "title": "Use the Surrender Tactic",
+   "hook": "When you are clearly weaker, Greene argues, giving way can beat a doomed fight.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "strategy",
+    "conflict",
+    "theater",
+    "cold war",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 22 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-22-use-the-surrender-tactic-transform-weakness-into-power/"
+    },
+    {
+     "title": "Brecht HUAC hearing transcript (Wikisource)",
+     "url": "https://en.wikisource.org/wiki/Brecht_HUAC_hearing_(1947-10-30)_transcript"
+    },
+    {
+     "title": "Brecht testimony (UC Irvine)",
+     "url": "https://core.humanities.uci.edu/archive/Student/archives/HUACBrecht.htm"
+    },
+    {
+     "title": "Brecht in exile (Music and the Holocaust)",
+     "url": "https://holocaustmusic.ort.org/resistance-and-exile/berthold-brecht/"
+    }
+   ],
+   "lesson": "Not every fight is worth having now. Yield on what you can spare, keep your real limits, and do not leave others to pay for your retreat.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 22,
+    "of": 48
+   },
+   "idea": "Use the Surrender Tactic",
+   "story": "Greene's twenty-second law is for the losing side. When your opponent is much stronger, fighting for the sake of honor mostly gives them a chance to crush you. Surrender instead, he says, at least on the surface. A victor who sees you give way tends to relax and look elsewhere. Meanwhile you keep what matters: your life, your skills, your allies and time.\n\nThe logic is that power never stays put. Today's winner may overreach, make new enemies or simply lose interest. Whoever is still standing can act then. Greene also notes a quieter effect. An aggressor expects resistance, and is often thrown off when there is nothing to push against. He points to Goujian, an ancient Chinese king who accepted humiliating service under a conqueror, rebuilt his strength and years later destroyed that rival.\n\nThere is good sense here. Accepting a fair criticism you cannot yet answer, conceding a small point, or walking away from a fight you would lose can all protect the larger goal. Choosing your moment is not cowardice.\n\nThe limits are serious. Fake submission is a performance, and people who keep it up may lose track of what they were protecting. Some opponents do not ease off when you yield; they read it as permission to take more. In cases of abuse or unlawful demands, giving in is not a clever tactic, and help from others matters. Giving way can also leave colleagues who did resist to carry the cost alone.\n\nSo ask two questions before yielding. What exactly am I saving, and what will I refuse to give up even while I appear to agree?",
+   "try": "For one current dispute, write what you could concede, and one thing you will not give up.",
+   "anecdote": {
+    "title": "Brecht before the committee",
+    "fromBook": true,
+    "text": "In October 1947, the German playwright Bertolt Brecht sat before the House Un-American Activities Committee in Washington. He had fled the Nazis and settled in the United States. Now the committee was hunting for Communists in Hollywood, and several American writers called that month defied it loudly.\n\nBrecht did the opposite. He was polite and patient. He worked with an interpreter, which slowed everything and muddied questions about his poems and plays, at times arguing that a translation missed what he had written. Asked whether he had belonged to the Communist Party, he said he had not. The chairman, J. Parnell Thomas, thanked him and held him up as a good example to other witnesses.\n\nThe next day Brecht left the country. He later settled in East Berlin and ran a celebrated theater company.\n\nGreene treats the hearing as a model of surrender that was really victory: the committee felt respected while Brecht quietly mocked it. There is something to that, but be careful. Brecht was not an American citizen, and he already meant to return to Europe, so he had every reason to avoid a fight that might trap him. The defiant witnesses, later known as the Hollywood Ten, were living their whole lives in the United States and went to prison for contempt. Their choice cost them far more, and many people admire it for that reason."
+   },
+   "image": "media/book-48-laws-22.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Use the Surrender Tactic",
+    "ID": "book-48-laws-22",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 22 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-48-laws-22.m4a",
+   "secs": 200
+  },
+  {
+   "id": "book-48-laws-23",
+   "type": "idea",
+   "category": "Books",
+   "title": "Concentrate Your Forces",
+   "hook": "One deep mine beats many shallow ones, says Greene. Sometimes.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "focus",
+    "strategy",
+    "banking",
+    "family",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 23 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-23-concentrate-your-forces/"
+    },
+    {
+     "title": "Rothschild family (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Rothschilds"
+    },
+    {
+     "title": "Nathan Rothschild and Waterloo (Rothschild Archive)",
+     "url": "https://www.rothschildarchive.org/materials/nathan_and_waterloo.pdf"
+    }
+   ],
+   "lesson": "Focus builds strength, but relying on one buyer, boss or bet builds fragility. Concentrate your effort while keeping a reserve.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 23,
+    "of": 48
+   },
+   "idea": "Concentrate Your Forces",
+   "story": "Greene's twenty-third law is about focus. Gather your energy and resources at one strong point, he says, instead of spreading them thinly. He compares it to mining: you get more from working one rich seam deeply than from scratching at many shallow ones.\n\nThe reasoning is plain. Every new front costs attention, money and people. A rival who puts everything into one place can beat you there even with less in total. Greene applies this to ambitions and also to patrons. Find the one source of support that really matters and cultivate it, instead of courting a dozen halfway. He warns with Athens and Rome, which he says stretched themselves until they could not defend what they held, and with the inventor Nikola Tesla, who wore himself out seeking backers instead of committing to one.\n\nMuch of this holds up in daily life. A small business that does one thing unusually well is easier to recommend than one that does ten things passably. A student with one serious project often learns more than one with six half-started.\n\nBut concentration is also exposure. If your single client leaves, your one patron falls or your only industry shrinks, everything goes at once. Greene grants this, and notes that a weaker side in a conflict may do better by scattering, as guerrilla fighters do, so there is no single target to hit. Investors make a related point when they diversify.\n\nThe fair version of the law is about effort more than eggs and baskets. Put your deepest work into a few things that matter, and keep enough of a cushion that one bad break does not finish you.",
+   "try": "List your active commitments. Pause one weak one and give that time this week to your strongest.",
+   "anecdote": {
+    "title": "Five brothers, five cities",
+    "fromBook": true,
+    "text": "Mayer Amschel Rothschild built a banking business in Frankfurt in the late 1700s. He then spread his five sons across Europe: one stayed in Frankfurt, and the others set up in London, Paris, Vienna and Naples. The brothers traded information through their own couriers and moved money for governments. Marriages between cousins kept the capital and control inside the family.\n\nGreene presents this as concentration at work. The Rothschilds did not scatter into unrelated ventures or let outsiders divide the firm. One family, one trade and tight trust made them enormously powerful in the 1800s.\n\nNotice that the story cuts two ways. The family also spread its risk across five capitals. That mattered, because branches did fail or vanish. The Naples house closed in 1863 after Italy's upheavals, the Frankfurt house ended in 1901 without male heirs, and the Nazis seized the Vienna bank after 1938. London and Paris carried the name on.\n\nBeware a famous tale often attached to them: that Nathan Rothschild got early news of Waterloo, tricked the London market and made a vast fortune overnight. The family's own archive, drawing on the records, says he did get early word but probably gained only modestly. The dramatic version grew largely out of anti-Jewish pamphlets. The real success was slower and duller: years of reliable service, fast information and brothers who trusted one another."
+   },
+   "image": "media/book-48-laws-23.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Concentrate Your Forces",
+    "ID": "book-48-laws-23",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 23 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-48-laws-23.m4a",
+   "secs": 206
+  },
+  {
+   "id": "book-48-laws-24",
+   "type": "idea",
+   "category": "Books",
+   "title": "Play the Perfect Courtier",
+   "hook": "Greene's courtier never brags, rarely complains and knows how to give the boss the credit.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "work",
+    "manners",
+    "architecture",
+    "france",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 24 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-24-play-the-perfect-courtier/"
+    },
+    {
+     "title": "Law 24 chapter notes",
+     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/24-courtier.pdf"
+    },
+    {
+     "title": "Jules Hardouin-Mansart (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jules_Hardouin-Mansart"
+    },
+    {
+     "title": "Saint-Simon as witness to Versailles (History Today)",
+     "url": "https://www.historytoday.com/archive/gossip-or-chronicler-versailles-and-saint-simon"
+    }
+   ],
+   "lesson": "Tact is a skill worth learning. Flattery that hides real problems protects you for a while and harms everyone who depends on the truth.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 24,
+    "of": 48
+   },
+   "idea": "Play the Perfect Courtier",
+   "story": "A courtier lived by the favor of a ruler, in a crowded palace where rivals watched every word. Greene's twenty-fourth law says modern offices are not so different, and offers the courtier's manual.\n\nThe rules are mostly about restraint. Do not boast. Make hard work look easy. Praise sparingly, so your praise is worth something. Get noticed without seeming to push. Suit your manner to the person in front of you. Avoid being the one who carries bad news. Never mock a superior's looks or taste. Criticize rarely and gently, and ask for favors even more rarely. Keep your temper and your face under control.\n\nGreene's cautionary figures broke these rules. Callisthenes spoke bluntly to Alexander the Great and was destroyed. Beau Brummell, the London dandy, made fun of the Prince of Wales's weight, lost royal favor and ended his life poor.\n\nA lot here is simply good manners. Sharing credit, choosing your moment and disagreeing privately make you easier to work with, and none of that requires pretending.\n\nThe trouble starts when polish replaces truth. A team in which nobody will bring bad news finds out about problems too late. Leaders who hear only admiration make worse decisions, and flattery that is too smooth gets noticed. Constant performance is also tiring, and coworkers who sense it may stop trusting you.\n\nSo keep the courtesy and drop the theater. Deliver unwelcome facts with tact, but deliver them. Give your boss credit that is true. The best test is whether you would be comfortable if the person you were charming could hear exactly why you said it.",
+   "try": "Find one piece of honest praise for a colleague, and one honest concern to raise privately and kindly.",
+   "anecdote": {
+    "title": "The architect's convenient mistakes",
+    "fromBook": true,
+    "text": "Jules Hardouin-Mansart rose fast under Louis XIV of France. He became a royal architect in 1674 and First Architect in 1681, and he oversaw the great expansion of the palace at Versailles. The king loved building and liked to think he had an eye for it.\n\nGreene's account of how Mansart managed him is delicious. When presenting designs, especially for gardens, Mansart would leave in an obvious flaw. The king would spot it and suggest a fix. Mansart would marvel at the royal insight and call himself a mere pupil beside such a master. Louis felt brilliant, and Mansart kept the commissions.\n\nHow much of this happened is hard to say. The tale goes back largely to the Duc de Saint-Simon, a courtier whose memoirs are wonderfully sharp but often hostile to people he thought had risen above their station. He is not a neutral witness, and no drawing can prove why an error was left in it.\n\nIt also sells Mansart short. Whatever his manners, he had real ability and ran a large, productive studio. The golden dome of the Invalides in Paris and the Hall of Mirrors at Versailles are tied to his name. Flattery may have helped him hold his place, but a courtier who could not build would have had little to present. The lesson is not to plant mistakes. It is that people support ideas they have helped shape."
+   },
+   "image": "media/book-48-laws-24.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Play the Perfect Courtier",
+    "ID": "book-48-laws-24",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 24 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-48-laws-24.m4a",
+   "secs": 185
+  },
+  {
+   "id": "book-48-laws-25",
+   "type": "idea",
+   "category": "Books",
+   "title": "Re-Create Yourself",
+   "hook": "You do not have to keep the role other people handed you.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "identity",
+    "reinvention",
+    "writers",
+    "france",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 25 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-25-recreate-yourself/"
+    },
+    {
+     "title": "George Sand (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/George_Sand"
+    },
+    {
+     "title": "When George Sand hit the town in men's clothes (Literary Hub)",
+     "url": "https://lithub.com/when-george-sand-hit-the-town-in-mens-clothes/"
+    }
+   ],
+   "lesson": "You can outgrow an old label. Reinvent through real habits and work, not invented facts.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 25,
+    "of": 48
+   },
+   "idea": "Re-Create Yourself",
+   "story": "Greene's twenty-fifth law says that if you do not shape your public self, other people will do it for you. Do not simply accept the part your family, job or class assigned. Choose a character, he says, and play it with care.\n\nHis advice borrows from the theater. Think about how you enter a room and when you leave it. Build some suspense. Use a memorable gesture or image. Control your emotions so you can show them when they serve you, not only when they leak out. Julius Caesar is one of his models: a politician who staged his public life with great flair and made bold moments, like crossing the Rubicon, look like scenes in a drama he was directing.\n\nThe core idea can be freeing. Many people stay shy, scattered or \"the quiet one\" because that is what others expect. Habits and presentation can change, and acting a little more confident is often how confidence starts.\n\nGreene sees almost no downside beyond acting badly. There is more than that. An invented persona that claims degrees, experience or victories you never had is not reinvention; it is lying, and it tends to collapse. Heavy stagecraft can look vain. A role you cannot drop may leave friends unsure who they know. And image wears thin if nothing stands behind it. Caesar's theater was backed by armies and political skill, and it did not save him from the colleagues who killed him.\n\nA sound version is to decide who you want to become, then collect the evidence. Change how you present yourself, and also do the work that makes the presentation true.",
+   "try": "Name one label you have outgrown. Do one visible thing this week that the new version of you would do.",
+   "anecdote": {
+    "title": "Aurore becomes George",
+    "fromBook": true,
+    "text": "Aurore Dupin was born in Paris in 1804 and married Casimir Dudevant at 18. The marriage was unhappy. In 1831 she began spending much of her time in Paris, determined to earn her living by writing, in a literary world run by men.\n\nShe worked first with a young writer, Jules Sandeau, and they signed as J. Sand. Then she took a name of her own, George Sand. Her novel Indiana, published under it in 1832, was a success and made the name famous. She often wore men's clothes, which were cheaper and tougher than fashionable dresses and let her move around the city and into places where women were unwelcome. She smoked, took lovers and wrote at a tremendous pace. A legal separation from her husband followed in the mid-1830s.\n\nGreene calls this a masterful act of self-creation, and it was bold. But it was less of a finished script than the telling suggests. The pen name grew partly out of her collaboration with Sandeau, and the clothes answered practical problems as well as making a statement. She improvised.\n\nThe persona also had a price. Admirers praised her, while some well-known writers attacked her harshly for stepping outside what a woman was supposed to be. What kept George Sand alive for decades was not the costume. It was a huge body of work that readers wanted."
+   },
+   "image": "media/book-48-laws-25.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Re-Create Yourself",
+    "ID": "book-48-laws-25",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 25 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-48-laws-25.m4a",
+   "secs": 174
+  },
+  {
+   "id": "book-48-laws-26",
+   "type": "idea",
+   "category": "Books",
+   "title": "Keep Your Hands Clean",
+   "hook": "The most uncomfortable law so far: let someone else take the blame.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "politics",
+    "blame",
+    "ethics",
+    "italy",
+    "renaissance"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 26 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-26-keep-your-hands-clean/"
+    },
+    {
+     "title": "Law 26 chapter notes",
+     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/26-clean-hands.pdf"
+    },
+    {
+     "title": "Ramiro de Lorca (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Ramiro_de_Lorca"
+    }
+   ],
+   "lesson": "Learn to spot blame-shifting so it does not land on you. Do not practice it: own your decisions, especially the unpleasant ones.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 26,
+    "of": 48
+   },
+   "idea": "Keep Your Hands Clean",
+   "story": "Greene's twenty-sixth law has two parts. First, never be seen holding a mistake: if something goes wrong, have someone else to carry the blame. Second, never be seen doing the unpleasant job: use what he calls a cat's paw, a person who does it for you, sometimes without realizing it. The phrase comes from an old fable about a monkey that gets a cat to pull chestnuts out of a fire.\n\nHis reasoning is that reputation depends more on appearance than on the full record. Excuses and apologies invite people to question your competence. A visible culprit gives anger somewhere to go. Among his examples is the Chinese general Cao Cao, who is said to have blamed a supply officer for a food shortage and had him executed to calm the troops, although the officer had followed orders.\n\nIt is worth knowing this pattern exists. Organizations sometimes fire a junior person for a decision made higher up, or push someone forward to announce bad news. Recognizing it can stop you from becoming the cat's paw. Put instructions in writing and ask who approved them.\n\nAs a plan for your own conduct, it is plainly wrong. Framing someone harms a real person, and arranging for others to do your dirty work can still make you legally responsible. It also tends to unravel, because scapegoats talk and helpers keep records. Once people learn that you shift blame, nobody competent wants to stand near you.\n\nOwning a mistake early and saying what you will fix usually costs less than a cover-up discovered later. Greene treats that as a risky exception. For most of us it should be the rule.",
+   "try": "Before your next risky task, confirm in writing what you were asked to do and who approved it.",
+   "anecdote": {
+    "title": "The governor in the square",
+    "fromBook": true,
+    "text": "Around 1501, Cesare Borgia, son of Pope Alexander VI, needed to bring order to the Romagna, a lawless region of Italy he had conquered. He put a tough deputy in charge, Ramiro de Lorca, whom Machiavelli calls Remirro de Orco. Ramiro restored order by brutal means and was widely hated for it.\n\nThen Borgia turned on him. Ramiro was arrested on December 22, 1502. Days later, on December 26, the people of Cesena found his body in the main square, cut in two. Machiavelli, who was serving as a Florentine envoy to Borgia, wrote in The Prince that the sight left the people both satisfied and stunned. The message was that any cruelty had come from the deputy, and that the ruler had now punished it.\n\nGreene uses this as a textbook case: give the harsh work to someone else, then remove that person and collect the gratitude.\n\nMachiavelli's reading is famous, but it may not be the whole story. Ramiro was also suspected of corruption and of links to a plot against Borgia, and a ruler who had just faced a revolt by his own captains had reasons to strike for his own safety. A confession obtained under torture settles little. The calculated-scapegoat version is plausible, not proven.\n\nIt also did not buy lasting security. Within about a year Borgia's father was dead, and his power in Italy collapsed."
+   },
+   "image": "media/book-48-laws-26.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Keep Your Hands Clean",
+    "ID": "book-48-laws-26",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 26 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-48-laws-26.m4a",
+   "secs": 183
   },
   {
    "id": "book-48-laws-3",
@@ -10505,6 +11377,281 @@
    },
    "audio": "media/book-deep-work-4.m4a",
    "secs": 57
+  },
+  {
+   "id": "book-drive-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "When Carrots and Sticks Backfire",
+   "hook": "A bigger reward can sometimes make people worse at the very thing you are paying for.",
+   "year": "2009",
+   "added": "2026-12-25",
+   "tags": [
+    "motivation",
+    "rewards",
+    "psychology",
+    "work",
+    "experiments"
+   ],
+   "sources": [
+    {
+     "title": "Drive (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+     "title": "Candle problem (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Candle_problem"
+    },
+    {
+     "title": "Deci's 1971 puzzle study revisited (Self-Determination Theory)",
+     "url": "https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf"
+    },
+    {
+     "title": "Deci, Koestner and Ryan review of reward research, 2001",
+     "url": "https://selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf"
+    },
+    {
+     "title": "A competing view of reward effects (Behavior Analyst)",
+     "url": "https://link.springer.com/doi/10.1007/BF03392017"
+    }
+   ],
+   "lesson": "Rewards are a tool with side effects. Use them for routine work, pay fairly, and do not assume a bonus will buy creativity or interest.",
+   "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "When Carrots and Sticks Backfire",
+   "story": "Pink describes motivation as a kind of operating system with versions. The first ran on survival. The second, which he calls Motivation 2.0, runs on rewards and punishments: pay more for what you want, penalize what you do not. It works tolerably for simple, repetitive jobs with a clear path to the answer. Pink argues it fails for much modern work, which asks people to solve fuzzy problems and invent things. He calls for Motivation 3.0, built on the drive to do something because it is interesting or worthwhile.\n\nA key experiment came from the psychologist Edward Deci around 1970. Students worked on Soma puzzles, sets of blocks that fit into shapes. Some were paid $1 per solved puzzle for one session, then told the money had run out. When they thought nobody was watching, they played with the puzzles noticeably less than before. Pay seemed to turn play into a job. Pink's point is that \"if you do this, then you get that\" rewards can narrow attention, encourage shortcuts and crowd out interest.\n\nHandle the claim with care. Deci's first study was small, with 24 people and a modest result. Researchers have argued for decades over how large the effect is. Deci and colleagues report that expected, tangible rewards reliably reduce interest in tasks people already enjoy. Judy Cameron, W. David Pierce and others conclude that the harm is narrower and easy to avoid, and that praise often helps.\n\nMoney also still matters. Pink says so himself: pay people enough and fairly that it stops being a worry. After that, be wary of dangling prizes over work that needs real thought.",
+   "try": "Pick one task you bribe yourself to do. Try making it interesting or meaningful instead, for one week.",
+   "anecdote": {
+    "title": "The candle and the box",
+    "fromBook": true,
+    "text": "Here is a puzzle. You are given a candle, a box of thumbtacks and some matches. Fix the candle to the wall so wax does not drip on the table. The trick is to empty the box, tack it to the wall and stand the candle inside. The box is not just packaging. The psychologist Karl Duncker devised the problem to study how hard that shift can be.\n\nIn the early 1960s, Sam Glucksberg added money. Some people were told they could win $5 or $20 for solving it quickly. Others were offered nothing. With the tacks sitting inside the box, the people chasing money did worse. In Pink's telling, they took about three and a half minutes longer. The prize seemed to keep their eyes on the obvious objects.\n\nThen came the twist. When the tacks were laid outside the box, so the box was plainly a usable thing, the puzzle became easier, and the incentive helped people go faster.\n\nThat is Pink's lesson: rewards sharpen focus, which helps when the route is clear and hurts when you need to look sideways.\n\nThe experiment is real and striking, but it is one small laboratory puzzle. It cannot tell a company how every bonus will work. Later studies of pay and performance find a mixed picture, with incentives often raising output, especially in quantity, while interest and quality depend heavily on how the reward is designed."
+   },
+   "image": "media/book-drive-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "When Carrots and Sticks Backfire",
+    "ID": "book-drive-1",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Drive by Daniel H. Pink (2009), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-drive-1.m4a",
+   "secs": 161
+  },
+  {
+   "id": "book-drive-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Autonomy",
+   "hook": "People tend to engage more when they have a say in what they do and how.",
+   "year": "2009",
+   "added": "2026-12-25",
+   "tags": [
+    "motivation",
+    "autonomy",
+    "work",
+    "technology",
+    "australia",
+    "management"
+   ],
+   "sources": [
+    {
+     "title": "Drive (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+     "title": "Atlassian's 20% time, a year in review",
+     "url": "https://www.atlassian.com/blog/archives/atlassians_20_time_a_year_in_review"
+    },
+    {
+     "title": "ShipIt Day FAQ (Atlassian)",
+     "url": "https://confluence.atlassian.com/display/SHIPIT/ShipIt+Day+FAQ"
+    },
+    {
+     "title": "Google's 20% time in practice (Business Insider)",
+     "url": "https://www.businessinsider.in/The-truth-about-Googles-famous-20-time-policy/articleshow/46962732.cms"
+    },
+    {
+     "title": "Best Buy changes its tune on flexible work (Bloomberg)",
+     "url": "https://www.bloomberg.com/news/articles/2013-03-07/how-best-buy-has-changed-its-tune-on-flexible-work"
+    }
+   ],
+   "lesson": "Ask what result is needed, then give as much freedom as possible over how to reach it. Freedom works best with clear goals and support.",
+   "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Autonomy",
+   "story": "The first ingredient of Pink's Motivation 3.0 is autonomy, the wish to direct your own life. Management, in his view, was built to get compliance: set the hours, set the steps and check. That may keep people in line, but engagement comes from having real choices.\n\nHe sorts those choices into four: your task, your time, your technique and your team. A support worker free to solve a caller's problem without a script has control over technique. A programmer who picks a side project has control over task. One approach Pink highlights is the Results-Only Work Environment, developed at the retailer Best Buy, where salaried staff could work whenever and wherever they liked so long as the work got done.\n\nGoogle's \"20% time,\" a day a week for self-chosen projects, is his most famous example, often linked with products such as Gmail and Google News. The legend is tidier than the practice. There were no formal rules, only some employees used it, and the executive Marissa Mayer joked that it was really 120% time, done on top of the regular job. Best Buy, for its part, ended its results-only program in 2013, when the company was struggling.\n\nNeither fact kills the idea. Research on self-determination broadly links a sense of choice with better motivation and well-being. But autonomy is not the same as being left alone. People also need clear goals, feedback, skills and a way to coordinate with others. A newcomer handed total freedom may simply feel lost.\n\nThe practical move is to widen choice where you can, one dimension at a time, while staying clear about what result is expected.",
+   "try": "Choose one part of your week you control. Block an hour there for a project you picked yourself.",
+   "anecdote": {
+    "title": "Atlassian ships overnight",
+    "fromBook": true,
+    "text": "Atlassian is an Australian software company known for tools that help teams track their work. It wanted its engineers to chase ideas that the normal schedule squeezed out. So it tried an experiment. On a Thursday afternoon, people could drop their regular work and build whatever they liked, with whomever they liked. About 24 hours later they showed the results to colleagues.\n\nThe company called these FedEx Days, because something had to be delivered overnight. The name was later changed to ShipIt. Pink reports that the bursts of freedom produced bug fixes and new product ideas that might otherwise never have appeared.\n\nAtlassian then went further and tried giving engineers 20% of their time for their own projects. A review after the first year is refreshingly candid. There were 48 projects, and 16 had been worked into products. But finding the time was a real struggle, especially for small teams facing release deadlines, and tracking was loose. Far less than a fifth of working hours actually went to it.\n\nThat makes a better lesson than a fairy tale. A short, protected, clearly bounded burst of freedom was easy to run. An open-ended promise of one day a week was much harder to keep when ordinary work piled up. Autonomy needs room on the calendar, not only permission. It also depends on having skilled people who already care about the product."
+   },
+   "image": "media/book-drive-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Autonomy",
+    "ID": "book-drive-2",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Drive by Daniel H. Pink (2009), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-drive-2.m4a",
+   "secs": 208
+  },
+  {
+   "id": "book-drive-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Mastery",
+   "hook": "Getting better at something that matters can be its own reward, even though you never quite arrive.",
+   "year": "2009",
+   "added": "2026-12-25",
+   "tags": [
+    "motivation",
+    "mastery",
+    "practice",
+    "grit",
+    "military",
+    "psychology"
+   ],
+   "sources": [
+    {
+     "title": "Drive (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+     "title": "Flow research (University of Chicago Magazine)",
+     "url": "https://mag.uchicago.edu/node/7127"
+    },
+    {
+     "title": "Much ado about grit, meta-analysis (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27845531/"
+    },
+    {
+     "title": "What predicts success at West Point, 2019 (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6876246"
+    },
+    {
+     "title": "Predicting success (University of Pennsylvania Almanac)",
+     "url": "https://almanac.upenn.edu/articles/predicting-success"
+    }
+   ],
+   "lesson": "Look for the stretch zone: hard enough to demand attention, possible enough to keep going. Expect effort, and expect never to be finished.",
+   "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Mastery",
+   "story": "Pink's second ingredient is mastery, the urge to get better at something that matters. He says controlling work produces compliance, but mastery needs engagement.\n\nHe draws on Mihaly Csikszentmihalyi's idea of flow, the state of being so absorbed that time slips by. It tends to show up when a challenge sits just at the edge of your ability. Too easy and you are bored. Too hard and you are anxious. Good tasks come with clear goals and quick feedback, which is why a climbing wall or a piano piece can hold someone for hours.\n\nFlow is a moment; mastery takes years. Pink gives it three rules. It is a mindset: borrowing from Carol Dweck, he says people who believe abilities can grow are more willing to struggle. It is a pain: it requires long, dull, effortful practice. And it is an asymptote, a line a curve approaches but never touches. You can keep getting closer and never fully arrive, which is both frustrating and the reason it stays interesting.\n\nThe picture is appealing, with some caution needed. Flow is mostly measured by what people report about themselves. Feeling absorbed does not guarantee improvement, since hard practice is often not enjoyable at all. Growth-mindset programs have shown smaller effects in large trials than early enthusiasm suggested. And not every job can be redesigned to be absorbing, especially one with little room to choose tasks.\n\nStill, the direction is useful. Seek work slightly harder than comfortable, find a way to see how you are doing, and expect the climb to stay unfinished.",
+   "try": "Make one routine task slightly harder, set a clear goal, and check your result right away.",
+   "anecdote": {
+    "title": "Surviving Beast Barracks",
+    "fromBook": true,
+    "text": "Before their first year at West Point, new cadets at the United States Military Academy go through a grueling summer of training known as Beast Barracks. Getting admitted is already very hard. Some still quit that summer.\n\nThe Army had a detailed score built from grades, test results, leadership and fitness. The psychologist Angela Duckworth and colleagues tried something far simpler: a short questionnaire about grit, meaning passion and perseverance toward long-term goals. It asked things like whether people finish what they start. In their study, grit predicted who would make it through the summer better than the Academy's composite score did.\n\nPink uses the finding to argue that mastery belongs to people who keep going through the painful parts.\n\nThe result holds up, within limits. A much larger follow-up, published in 2019 with more than 11,000 cadets, again found that grittier cadets were more likely to finish the summer. But thinking ability was the strongest predictor of academic and military grades, and physical ability also mattered. A broad review of grit studies found that its link with performance is modest, and that it overlaps heavily with conscientiousness, an older and well-studied trait.\n\nNote too that most cadets finish Beast Barracks, grit score or not. A questionnaire can find a pattern across a group without telling you much about any one person. Perseverance counts. It is one ingredient, not the whole recipe."
+   },
+   "image": "media/book-drive-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Mastery",
+    "ID": "book-drive-3",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Drive by Daniel H. Pink (2009), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-drive-3.m4a",
+   "secs": 203
+  },
+  {
+   "id": "book-drive-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Purpose",
+   "hook": "Autonomy and skill go further when they serve something bigger than yourself.",
+   "year": "2009",
+   "added": "2026-12-25",
+   "tags": [
+    "motivation",
+    "purpose",
+    "business",
+    "charity",
+    "argentina",
+    "meaning"
+   ],
+   "sources": [
+    {
+     "title": "Drive (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+     "title": "Attaining goals after college (ScienceDaily)",
+     "url": "https://sciencedaily.com/releases/2009/05/090514111402.htm"
+    },
+    {
+     "title": "TOMS Shoes (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/TOMS_Shoes"
+    },
+    {
+     "title": "Toms ends one-for-one in turnaround plan (Bloomberg)",
+     "url": "https://www.bloomberg.com/news/articles/2021-04-06/toms-shoes-ends-one-to-one-giving-model-in-turnaround-plan"
+    }
+   ],
+   "lesson": "Connect daily work to someone it helps, and check that it really does. A mission is no substitute for fair pay or honest evidence.",
+   "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Purpose",
+   "story": "Pink's third ingredient is purpose. Autonomy and mastery matter, he says, but people do their best when the effort also serves something larger than themselves. A business run only to maximize profit leaves that need unmet. He sees it in retiring workers asking what their lives add up to, in volunteers who give skilled labor for free, and in companies that write a social goal into their mission.\n\nOne study he cites followed recent graduates of two universities after college. Some aimed at \"profit goals\" such as wealth and image. Others aimed at \"purpose goals\" such as growth, close relationships and helping their community. Over about a year, reaching purpose goals went along with greater well-being. Reaching money and image goals did not, and was linked with more negative feelings, such as anxiety. Getting what you wanted did not help if you wanted the thin thing.\n\nThat is worth thinking about, but it is a modest study: 147 people, all well educated, describing themselves. It shows a link and cannot prove that changing your goals will change your mood.\n\nPink also suggests small practical habits. Ask what your one sentence is, the line you would like to sum up your life. Each evening, ask whether you were a little better than yesterday. In organizations, watch the pronouns: do staff say \"they\" about the company, or \"we\"?\n\nA warning belongs here. A stirring mission can be used to excuse low pay, long hours or weak results. Purpose works alongside fair treatment, not instead of it, and good intentions still need checking against what actually happens.",
+   "try": "Write one sentence about who benefits from your work. Put it where you will see it tomorrow.",
+   "anecdote": {
+    "title": "A pair for a pair",
+    "fromBook": true,
+    "text": "In 2006 an American entrepreneur, Blake Mycoskie, visited Argentina and saw children without shoes. He started a company, TOMS, with an offer anyone could grasp: buy a pair, and a pair goes to a child in need. The first 10,000 donated pairs reached Argentine children that year. Sales and publicity took off, and the model spread to eyewear and other goods.\n\nTo Pink, TOMS showed a new kind of business, one where the good deed is built into the sale and not added afterward. Customers and employees could feel part of something beyond a transaction.\n\nThe years after the book tell a harder story. Development critics argued that free shoes treat a symptom and not the poverty behind it, and might undercut local sellers. Studies gave mixed results. Researchers looking at a shoe program in El Salvador found children wore the shoes, but the benefits to their health and lives were slight, with some signs of greater reliance on outside help. To its credit, the company had allowed the research.\n\nIn its report on 2019, TOMS said it was moving away from one-for-one, and it shifted toward grants. The business was also in financial trouble, and creditors took control.\n\nNone of this means purpose is empty. It means a heartfelt purpose is a starting point. The next question is whether the people being helped are actually better off, and whether someone is willing to change course if not."
+   },
+   "image": "media/book-drive-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Purpose",
+    "ID": "book-drive-4",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Drive by Daniel H. Pink (2009), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-drive-4.m4a",
+   "secs": 184
   },
   {
    "id": "book-getting-things-done-1",
@@ -12611,472 +13758,457 @@
    "secs": 86
   },
   {
-   "id": "space-voyager-fix-2024",
+   "id": "history-hatteras-lighthouse-move",
    "type": "text",
-   "category": "Space",
-   "title": "Fixing a Computer 15 Billion Miles Away",
-   "hook": "Voyager 1 began talking nonsense. The broken part could never be replaced.",
-   "year": "2023\u20132026",
+   "category": "History",
+   "title": "The Lighthouse That Walked Inland",
+   "hook": "The sea was coming for America's tallest brick lighthouse. So they moved it.",
+   "year": "1870\u20131999",
    "added": "2026-12-25",
    "tags": [
-    "voyager",
-    "nasa",
-    "deep-space",
-    "troubleshooting",
-    "engineering"
+    "lighthouse",
+    "engineering",
+    "north-carolina",
+    "outer-banks",
+    "preservation"
    ],
    "sources": [
     {
-     "title": "NASA: Engineers pinpoint cause of Voyager 1 issue",
-     "url": "https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/"
+     "title": "National Park Service: Moving the Cape Hatteras Lighthouse",
+     "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
     },
     {
-     "title": "JPL: Voyager 1 resumes sending engineering updates",
-     "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/"
+     "title": "National Park Service: The Move FAQs",
+     "url": "https://www.nps.gov/caha/historyculture/themovefaqs.htm"
     },
     {
-     "title": "Scientific American: Voyager 1 safely resumes all science observations",
-     "url": "https://www.scientificamerican.com/article/voyager-1-is-back-nasa-spacecraft-safely-resumes-all-science-observations/"
-    },
-    {
-     "title": "NASA Voyager blog",
-     "url": "https://science.nasa.gov/blogs/voyager/feed/"
-    },
-    {
-     "title": "NASA: Voyager 1 returns science data to Earth again (Dec. 22, 2026)",
-     "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+     "title": "Coastal Review: the Cape Hatteras Lighthouse move, 20 years on",
+     "url": "https://coastalreview.org/?p=38849"
     }
    ],
-   "lesson": "When you cannot replace the broken part, find out exactly what broke. A precise diagnosis can turn an impossible repair into a rearranging job.",
+   "lesson": "Holding your ground is not the only way to protect something. Sometimes the wiser plan is to move it out of harm's way.",
    "meta": {
-    "Story": "Fixing a Computer 15 Billion Miles Away",
-    "ID": "space-voyager-fix-2024",
+    "Story": "The Lighthouse That Walked Inland",
+    "ID": "history-hatteras-lighthouse-move",
     "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Space",
+    "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/PIA26353); NASA (https://images.nasa.gov/details/PIA14111); NASA (https://images.nasa.gov/details/PIA21746); NASA (https://images.nasa.gov/details/PIA21741)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017881574/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.color.582284c/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.color.361646c/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.photos.101892p/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/history-hatteras-lighthouse-move-0.jpg",
+     "caption": "Cape Hatteras Lighthouse on its new site, photographed in 2017.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017881574/"
+     }
+    },
+    {
+     "src": "media/history-hatteras-lighthouse-move-1.jpg",
+     "caption": "In 1989, before the move, the ocean shows just behind the lighthouse.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.582284c/"
+     }
+    },
+    {
+     "src": "media/history-hatteras-lighthouse-move-2.jpg",
+     "caption": "The tower at its old site among the dune grass, 1989.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.361646c/"
+     }
+    },
+    {
+     "src": "media/history-hatteras-lighthouse-move-3.jpg",
+     "caption": "The lighthouse seen from the beach at sunset, 1989.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.photos.101892p/"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1999, the tallest brick lighthouse in America began to travel. It did not fall, and it was not taken apart. Still standing upright, the Cape Hatteras Lighthouse crept across the sand of North Carolina's Outer Banks, a few feet at a time.",
+    "It had to go somewhere. When the tower was finished in 1870, about 1,500 feet of land lay between it and the ocean. But barrier islands do not stay put. Storms and currents push them slowly toward the mainland. By 1970, the surf was only about 120 feet away. The building that warned ships off a dangerous coast was now in danger itself. It was not only the tower at risk, either. The whole light station, with its keepers' houses and smaller buildings, stood in the path of the water.",
+    "People tried to hold back the sea. Walls of steel called groins were built to trap sand. Sand was pumped onto the beach, and sandbags were piled up. At one low point, in 1936, the government gave up on the tower and moved its light to a steel structure inland.",
+    "In 1988, the National Academy of Sciences studied ten options. Its advice sounded almost absurd: pick up the lighthouse and move it. Many local people hated the idea. They feared the old brick tower would crack or collapse on the way. Dare County fought the plan in court and lost. Engineers at North Carolina State University reviewed the study and agreed with it, and Congress began paying for the work. It was not a quick decision. Years of argument passed between the first advice and the first jack.",
+    "The tower had one strange advantage. It had never been anchored to bedrock. It rested on a mat of yellow pine timbers, soaked in fresh water, on top of packed sand. Crews from International Chimney Corporation and Expert House Movers cut the lighthouse free from its base and set it on a frame of steel. Hydraulic jacks lifted all 4,830 tons about six feet.",
+    "Then the pushing began, on June 17, 1999. Jacks shoved the tower along steel beams, five feet per push. After each push, crews reset the jacks and moved track from behind the lighthouse to the front. Sixty sensors and a weather station watched for trouble, because a tall column of brick does not forgive much tilting or twisting. Visitors came to watch a building that seemed to be going nowhere, and then noticed it had moved.",
+    "The trip took 23 days and covered 2,900 feet. On July 9, the lighthouse reached a thick new foundation of concrete, brick and rock. The keepers' houses and other buildings had already made the journey that spring. The National Park Service put the cost of the move at $11.8 million.",
+    "On November 13, 1999, the light came back on. The tower now stands roughly 1,500 feet or more from the water, about where it was in relation to the sea when it was new. The ocean has not stopped coming. The lighthouse has simply bought itself time, perhaps a century of it. The old foundation stones were not thrown away. Today they sit beside the lighthouse, arranged as a small amphitheater honoring the keepers who once climbed its stairs."
+   ],
+   "minutes": 2,
+   "audio": "media/history-hatteras-lighthouse-move.m4a",
+   "secs": 215
+  },
+  {
+   "id": "inv-first-barcode-scan",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Pack of Gum That Started the Beep",
+   "hook": "In 1974, a pack of Juicy Fruit became the first grocery item scanned by barcode.",
+   "year": "1949\u20131974",
+   "added": "2026-12-25",
+   "tags": [
+    "barcode",
+    "upc",
+    "retail",
+    "ohio",
+    "laser"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: The History of the Bar Code",
+     "url": "https://www.smithsonianmag.com/innovation/history-bar-code-180956704/"
+    },
+    {
+     "title": "Smithsonian Magazine: The Supermarket Scanner",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/"
+    },
+    {
+     "title": "History.com: First item scanned with a barcode",
+     "url": "https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use"
+    },
+    {
+     "title": "Marketplace: The barcode patent at 70",
+     "url": "https://marketplace.org/2022/10/07/the-inventors-of-the-now-ubiquitous-bar-code-received-a-patent-70-years-ago"
+    }
+   ],
+   "lesson": "A good idea can arrive before the tools it needs. It may take other people, and other inventions, to make it work.",
+   "meta": {
+    "Story": "The Pack of Gum That Started the Beep",
+    "ID": "inv-first-barcode-scan",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:An_old_price_scanner_at_a_supermarket.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG); Library of Congress (https://www.loc.gov/item/2026162830/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-first-barcode-scan-0.jpg",
+     "caption": "A supermarket checkout scanner and display, photographed in 2009.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:An_old_price_scanner_at_a_supermarket.jpg"
+     }
+    },
+    {
+     "src": "media/inv-first-barcode-scan-1.jpg",
+     "caption": "A Universal Product Code: the pattern of bars that won out over the bull's-eye.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg"
+     }
+    },
+    {
+     "src": "media/inv-first-barcode-scan-2.jpg",
+     "caption": "A later price checker for shoppers, with its laser window.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG"
+     }
+    },
+    {
+     "src": "media/inv-first-barcode-scan-3.jpg",
+     "caption": "Groceries waiting at a checkout in 1980, when most stores still lacked scanners.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2026162830/"
+     }
+    }
+   ],
+   "body": [
+    "At about one minute past eight on the morning of June 26, 1974, a cashier in Troy, Ohio, passed a pack of chewing gum over a window in the checkout counter. A laser read a small block of stripes. There was no need to type anything. The price appeared. It was the first grocery item ever sold by scanning a Universal Product Code.",
+    "The cashier was Sharon Buchanan. The customer was Clyde Dawson, who led research for Marsh Supermarkets. The gum was Wrigley's Juicy Fruit. It was a tiny sale, and it had been a quarter of a century in the making.",
+    "The story begins in 1949, on a beach in Miami. A young engineering graduate named Joseph Woodland had been puzzling over how a store could capture information about a product automatically. He thought about Morse code, with its dots and dashes. Sitting in the sand, he drew lines with his fingers and saw that dots and dashes could be stretched into wide and narrow stripes.",
+    "Woodland and his partner, Bernard Silver, applied for a patent that year. It was granted in 1952. Their design did not look like today's barcode. It was a bull's-eye, a set of circles inside one another, so it could be read from any direction. It was a clever answer to a problem that shoppers did not yet know they had.",
+    "There was one big problem. The world did not yet have a practical way to read it. The laser was not unveiled until 1960, and computers were still large and costly. The idea waited.",
+    "By the 1970s, grocers were ready. Cashiers typed every price by hand, and lines were slow. Mistakes were easy to make, and stores had only a rough idea of what was leaving their shelves. An industry committee set out to choose one code that every product could carry. The Kroger chain tested a bull's-eye version in Cincinnati. But round codes tended to smear during printing. In 1973, the committee chose a rectangle of vertical bars, designed by IBM engineer George Laurer. A smear running along the bars did far less harm. The new mark was small, cheap to print and easy for a machine to read. Food makers could add it to their packages, and stores everywhere could use the same number for the same item.",
+    "Marsh installed ten new scanners at about $4,000 each. Even after that first beep, success was not certain. Some shoppers feared stores would cheat them on prices. By the end of the 1970s, only about one store in a hundred had scanners. Then the savings in time and record keeping won out. About ten years later, more than half of American grocery stores were scanning.",
+    "Woodland lived to see his sand drawing spread around the world. He received the National Medal of Technology in 1992 and died in 2012, at age 91. As for the famous gum, the Smithsonian never got the original pack. The one it displayed was a copy. The real change was never the gum. It was the quiet beep that followed it."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-first-barcode-scan.m4a",
+   "secs": 170
+  },
+  {
+   "id": "med-laennec-stethoscope",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Doctor Who Rolled Up Some Paper",
+   "hook": "A shy moment in a Paris hospital led to medicine's most familiar tool.",
+   "year": "1816\u20131826",
+   "added": "2026-12-25",
+   "tags": [
+    "stethoscope",
+    "laennec",
+    "paris",
+    "medical-history",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "PubMed Central: Laennec and the stethoscope",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491"
+    },
+    {
+     "title": "PBS NewsHour: A curious inspiration for the first stethoscope",
+     "url": "https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope"
+    },
+    {
+     "title": "University of Washington: history of heart examination",
+     "url": "https://depts.washington.edu/physdx/heart/history.html"
+    }
+   ],
+   "lesson": "An awkward problem can be worth a second look. Working around it may reveal something better than the old method.",
+   "meta": {
+    "Story": "The Doctor Who Rolled Up Some Paper",
+    "ID": "med-laennec-stethoscope",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_of_1819_Wellcome_M0016400.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014332EA.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014344EA.jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/space-voyager-fix-2024-0.jpg",
-     "caption": "An artist's concept of a Voyager spacecraft speeding through space.",
+     "src": "media/med-laennec-stethoscope-0.jpg",
+     "caption": "A later painting shows Laennec listening to a patient, stethoscope in hand.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA26353"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg"
      }
     },
     {
-     "src": "media/space-voyager-fix-2024-1.jpg",
-     "caption": "A model of the Voyager design, with its large dish antenna.",
+     "src": "media/med-laennec-stethoscope-1.jpg",
+     "caption": "Drawings of Laennec's wooden stethoscope designs, taken apart and in section.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA14111"
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_of_1819_Wellcome_M0016400.jpg"
      }
     },
     {
-     "src": "media/space-voyager-fix-2024-2.jpg",
-     "caption": "Voyager 1 lifts off from Florida in 1977.",
+     "src": "media/med-laennec-stethoscope-2.jpg",
+     "caption": "A one-ear wooden stethoscope from the 1800s.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA21746"
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014332EA.jpg"
      }
     },
     {
-     "src": "media/space-voyager-fix-2024-3.jpg",
-     "caption": "In 1977, a technician prepares the Golden Record that each Voyager carries.",
+     "src": "media/med-laennec-stethoscope-3.jpg",
+     "caption": "Another one-ear stethoscope, with its parts separated.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA21741"
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014344EA.jpg"
      }
     }
    ],
    "body": [
-    "In November 2023, the most distant machine ever built by humans stopped making sense. Voyager 1 was still calling home. But the science and engineering data it sent could not be read. It was a little like a phone call from an old friend who had started speaking in static. For the engineers on Earth, it was a puzzle with a very long wait built into every move.",
-    "Voyager 1 left Earth in 1977. It flew past Jupiter and Saturn, then kept going, out into the space between the stars. No one could visit it. No one could swap a part. Its computers were designed in the 1970s. Its sister ship, Voyager 2, was still working normally. Voyager 1 was more than 15 billion miles from Earth, farther than any other spacecraft.",
-    "The team at NASA's Jet Propulsion Laboratory suspected one of those computers, the flight data subsystem. Its job is to package information before the radio sends it to Earth. In early March 2024, they sent a command that nudged it into reading out its own memory. Think of it as asking a patient to describe exactly what they remember. The answer came back as a copy of the software and settings stored inside.",
-    "The readout showed the problem. About 3 percent of that memory was damaged. The likely culprit was a single failed chip. Perhaps a particle from space had struck it. Perhaps, after 46 years, it had simply worn out. The chip held part of the software the computer needed to do its job.",
-    "The chip could not be repaired. So the engineers decided to move the code somewhere else. No open space was big enough to take it whole. They cut it into pieces, tucked the pieces into different corners of memory, and rewrote the references so everything would still work together. Nothing could be tested by hand on the real machine. A mistake might leave the computer in worse shape than before.",
-    "On April 18, they sent the first piece of the fix. Each signal took about 22 and a half hours to reach the spacecraft, then just as long to come back. On April 20, the team received clear health reports from Voyager 1 for the first time in five months. Science data began returning in May, and more repairs brought all of its working instruments back. That meant about two days of waiting to learn whether a command had worked.",
-    "The struggle has not ended. Voyager's power supply shrinks every year. Engineers switched off one instrument in 2025 and another in 2026, revived a set of old thrusters, and swapped several devices for ones that use less power. Each choice trades one ability for another, so that the spacecraft stays warm enough and powered enough to keep talking.",
-    "In November 2026, the data stopped again. The team reset the same computer, and by December 19 science was flowing once more. By then Voyager 1 was more than one light-day away. More fixes are planned for 2027. A machine built in the 1970s is still answering, and people are still finding ways to listen. The team's work is part repair and part patience: read the clues, send a careful message, and wait."
+    "In the fall of 1816, a doctor in Paris faced an awkward problem. A young woman had come to him with signs of heart disease, and he needed to hear what was going on inside her chest. The usual method was to press his ear against it. Ren\u00e9 Laennec did not want to do that.",
+    "Listening with the ear was an old practice, going back to the ancient Greeks. It had real limits. Sounds could be faint or muffled, especially in heavy patients. Many patients were not very clean. And with women, modesty made it uncomfortable for everyone. Doctors could also tap on the chest and listen to the echo, a skill Laennec was good at. But tapping could only tell them so much.",
+    "Laennec, who had just become a senior physician at the Necker Hospital, tried something else. He rolled sheets of paper into a tight cylinder, set one end on her chest and put his ear to the other. He was surprised and delighted. The heartbeat came through more clearly than he had ever heard it with his ear alone.",
+    "A popular story says he got the idea from watching children in the courtyard of the Louvre, scratching one end of a long piece of wood while another listened at the far end. It may or may not be true. Either way, he understood that a solid or hollow object could carry sound. A rolled quire of paper was simply the nearest thing to hand.",
+    "He kept experimenting. Paper gave way to wood, and the final model was a simple hollow tube about a foot long. He named it from the Greek words for chest and observe: the stethoscope.",
+    "The gadget was only half the achievement. Laennec spent the next few years listening to patients and comparing what he heard with what was later found in their bodies after death. A crackle, a gurgle or a murmur began to point to a particular disease. Slowly, a doctor could read the inside of a living chest without opening it. He described the sounds of the heart and its murmurs, and helped tell apart several lung illnesses that had been easy to confuse. In August 1819, he published the results in two volumes. The book cost 13 francs. For three francs more, a buyer could get a stethoscope with it.",
+    "At first, not many people noticed. But the book was translated into English in 1821, and over time doctors took up the tube. Later inventors added a second earpiece. An early version in 1843 used lead pipes. In the 1850s, George Cammann built one with flexible tubing, much closer to the stethoscope we know.",
+    "Laennec did not live to see that. He died of tuberculosis in 1826, at only 45, a disease whose sounds he had helped doctors recognize. In his will, he left his stethoscope to his nephew and called it the best part of his legacy. Two centuries later, it is still the first thing many people picture when they think of a doctor."
    ],
    "minutes": 2,
-   "audio": "media/space-voyager-fix-2024.m4a",
-   "secs": 218
+   "audio": "media/med-laennec-stethoscope.m4a",
+   "secs": 196
   },
   {
-   "id": "chicago-heat-wave-1995",
-   "type": "text",
-   "category": "Chicago",
-   "title": "The Week the Heat Killed Chicago",
-   "hook": "In July 1995, hundreds died, many alone behind locked doors and shut windows.",
-   "year": "1995",
-   "added": "2026-12-25",
-   "tags": [
-    "heat-wave",
-    "chicago",
-    "public-health",
-    "isolation",
-    "klinenberg"
-   ],
-   "sources": [
-    {
-     "title": "Wikipedia: 1995 Chicago heat wave",
-     "url": "https://en.wikipedia.org/wiki/1995_Chicago_heat_wave"
-    },
-    {
-     "title": "University of Chicago Press: Interview with Eric Klinenberg",
-     "url": "https://www.press.uchicago.edu/Misc/Chicago/443213in.html"
-    },
-    {
-     "title": "CBS News Chicago: 30 years later",
-     "url": "https://www.cbsnews.com/amp/chicago/news/30-years-later-deadly-1995-chicago-heat-wave"
-    },
-    {
-     "title": "Scientific American: Chicago learned climate lessons from 1995",
-     "url": "https://www.scientificamerican.com/article/chicago-learned-climate-lessons-from-its-deadly-1995-heat-wave1/"
-    }
-   ],
-   "lesson": "In dangerous weather, check on the people who live alone. A knock on the door or a phone call can be as important as any equipment.",
-   "meta": {
-    "Story": "The Week the Heat Killed Chicago",
-    "ID": "chicago-heat-wave-1995",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Chicago",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2011632317/); Library of Congress (https://www.loc.gov/item/2020721830/); NASA (https://images.nasa.gov/details/iss073e0080182); Library of Congress (https://www.loc.gov/item/2011632340/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
-   },
-   "gallery": [
-    {
-     "src": "media/chicago-heat-wave-1995-0.jpg",
-     "caption": "Chicago's dense neighborhoods stretch to the horizon under a hazy sky.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011632317/"
-     }
-    },
-    {
-     "src": "media/chicago-heat-wave-1995-1.jpg",
-     "caption": "Blocks of homes, rail yards and industry south of downtown, seen years later.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2020721830/"
-     }
-    },
-    {
-     "src": "media/chicago-heat-wave-1995-2.jpg",
-     "caption": "Chicago's street grid at night, seen from the International Space Station years later.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/iss073e0080182"
-     }
-    },
-    {
-     "src": "media/chicago-heat-wave-1995-3.jpg",
-     "caption": "The Chicago lakefront and skyline from the air.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011632340/"
-     }
-    }
-   ],
-   "body": [
-    "On a normal night, the Cook County medical examiner received about 17 bodies. On Friday, July 14, 1995, it received 87. The office had to call for refrigerated trucks. Something was killing Chicagoans, quietly, and mostly indoors.",
-    "It was heat. The day before, the temperature at Midway Airport had reached 106\u00b0F. The humidity made it feel far worse. Nights stayed hot, so bodies never had a chance to recover. Brick buildings and pavement held the warmth, keeping the city hotter than the land around it. Power failed in places. Meteorologists use a heat index to describe how hot the air feels, and it stayed dangerous day after day.",
-    "City leaders were slow to react. An official heat emergency was not declared until late in the crisis, and the few cooling centers sat underused. Ambulances and hospitals were overwhelmed.",
-    "There was never one official death toll. The most cited figure is 739 more deaths than normal in a single week, though other counts differ. Most of the victims were older. Many were poor, without air conditioning, or unable to afford to run it. Some kept their windows shut because they feared crime. In heat like that, an apartment can become a trap. The body cools itself by sweating, and it needs rest, water, and cooler air to keep up.",
-    "A sociologist named Eric Klinenberg wanted to know why some people died and others did not. Living alone was a danger. So was having no one nearby, and rarely leaving home. Men died at more than twice the rate of women, and Black residents died at higher rates than white residents. Public health investigators found related risks: being sick or confined to bed, lacking transportation, and having no air conditioner.",
-    "Then he compared two neighboring areas. North Lawndale, mostly Black, suffered far more deaths than Little Village, mostly Latino. Klinenberg pointed to the streets themselves. Little Village was crowded and busy, with places to go and people around. North Lawndale had been hollowed out by abandonment. Older people had fewer safe reasons to step outside. Latinos, about a quarter of the city's people, made up only about 2 percent of heat deaths.",
-    "His book, Heat Wave, argued that this was a social disaster as much as a natural one. Weather supplied the danger, but isolation and neglect helped decide who faced it alone. Many of the victims died alone, behind locked doors and sealed windows. Klinenberg's point was that a city could not understand these deaths by looking at the thermometer alone.",
-    "Chicago changed its approach. It built a new emergency management office and a heat plan with cooling centers, cooling buses, and checks on vulnerable residents. When severe heat returned in 1999, the city issued warnings, phoned seniors, and sent workers door to door. People still died, about 110 of them. That was far fewer than in 1995, and a reminder that the work is never finished. The lesson reaches beyond one summer. A neighbor who knocks, a store that is open, a street that feels safe: these things can matter when the temperature climbs."
-   ],
-   "minutes": 2,
-   "audio": "media/chicago-heat-wave-1995.m4a",
-   "secs": 213
-  },
-  {
-   "id": "geo-krakatoa-1883",
-   "type": "text",
-   "category": "Geography",
-   "title": "The Blast Heard 3,000 Miles Away",
-   "hook": "A police chief heard what sounded like distant guns. It was a volcano.",
-   "year": "1883",
-   "added": "2026-12-25",
-   "tags": [
-    "krakatoa",
-    "volcano",
-    "tsunami",
-    "indonesia",
-    "sunsets"
-   ],
-   "sources": [
-    {
-     "title": "NOAA NCEI: The day of the historic Krakatau eruption",
-     "url": "https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883"
-    },
-    {
-     "title": "Wikipedia: 1883 eruption of Krakatoa",
-     "url": "https://en.wikipedia.org/wiki/Krakatoa_eruption"
-    },
-    {
-     "title": "The Watchers: Krakatoa sounds heard at Rodrigues (from the 1888 Royal Society report)",
-     "url": "https://watchers.news/epicenter/detonations-from-krakatoa-on-26-and-27-august-1883-were-heard-over-nearly-one-thirteenth-of-the-globe-as-far-as-rodrigues-about-4800-km-away-where-the-chief-of-police-logged-roars-like-heavy-guns-u/"
-    }
-   ],
-   "lesson": "A faraway event can reach you sooner than you expect. Careful records, even of a strange noise, can later show how big it really was.",
-   "meta": {
-    "Story": "The Blast Heard 3,000 Miles Away",
-    "ID": "geo-krakatoa-1883",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Geography",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_island_and_volcano_of_Krakatoa,_Strait_of_Sunda,_submerged_during_the_late_eruption_LCCN2002714721.jpg); NASA (https://images.nasa.gov/details/PIA22821)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
-   },
-   "gallery": [
-    {
-     "src": "media/geo-krakatoa-1883-0.jpg",
-     "caption": "An 1888 lithograph of Krakatau erupting in 1883.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg"
-     }
-    },
-    {
-     "src": "media/geo-krakatoa-1883-1.jpg",
-     "caption": "Sketches of fiery afterglow skies after the eruption, published in 1888.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg"
-     }
-    },
-    {
-     "src": "media/geo-krakatoa-1883-2.jpg",
-     "caption": "An 1883 Harper's Weekly engraving of the volcanic island before it collapsed.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:The_island_and_volcano_of_Krakatoa,_Strait_of_Sunda,_submerged_during_the_late_eruption_LCCN2002714721.jpg"
-     }
-    },
-    {
-     "src": "media/geo-krakatoa-1883-3.jpg",
-     "caption": "Satellite view of Anak Krakatau and nearby islands after its 2018 eruption.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA22821"
-     }
-    }
-   ],
-   "body": [
-    "On Rodrigues, a small island in the Indian Ocean, the chief of police wrote down something odd in August 1883. He kept hearing booms from the east, like the distant roar of heavy guns. No battle was being fought. The sound had traveled almost 3,000 miles. He was not the only one fooled. On the island of Diego Garcia, people thought a ship in distress was firing its guns.",
-    "Its source was Krakatau, a volcanic island in the strait between Java and Sumatra, in what is now Indonesia. It had been stirring since May. On August 26, the eruption turned violent. The next morning came a series of enormous explosions, the greatest of them around 10 o'clock. About 100 miles away, in the city now called Jakarta, the blasts cracked walls and forced windows inward.",
-    "Ash shot about 50 miles into the sky. Darkness settled over the region for roughly two and a half days. Hot clouds of gas and rock raced across the sea. But the deadliest weapon was water. For people on the nearby coasts, day became night, with no way to know what would come next.",
-    "Tsunamis slammed into the coasts of Java and Sumatra. In places the waves reached about 135 feet. Whole towns and villages disappeared. About 36,000 people died, the great majority of them in the waves. Some 165 settlements were destroyed. Floating fields of pumice, a light volcanic rock, were reported at sea for months.",
-    "Then the rest of the world began to notice. The explosion had sent a pulse of air pressure racing outward. Barometers, the instruments used to forecast weather, jumped as it passed. It crossed the globe to the far side, bounced back, and was recorded as many as seven times over five days. No one needed to hear the eruption for an instrument to notice it. Weather stations thousands of miles apart had captured the same event, and scientists later compared their records.",
-    "News moved fast too, carried by telegraph cables. Then came the skies. Fine material from the volcano spread high in the atmosphere and turned sunsets a fierce red across much of the world. In New York, the glow was so vivid that fire companies were called out, as if something were burning. The veil also cooled the planet. Global temperatures dropped by as much as about 0.9\u00b0F in the following year. A committee of Britain's Royal Society gathered reports from around the world, including the police chief's notes, and published its findings in 1888.",
-    "Much of the old island had collapsed, leaving a wide crater under the sea. Decades later, a new volcano rose from it. People named it Anak Krakatau, the child of Krakatau. It is still active. In 2018, part of it collapsed and sent another deadly tsunami ashore, a reminder that the story is not over. For scientists, it became a natural laboratory, a place to watch a volcano build itself up again."
-   ],
-   "minutes": 2,
-   "audio": "media/geo-krakatoa-1883.m4a",
-   "secs": 192
-  },
-  {
-   "id": "ocean-marie-tharp",
-   "type": "text",
-   "category": "Oceans",
-   "title": "She Mapped the Floor of the Ocean",
-   "hook": "Marie Tharp found a giant valley under the sea. It was first dismissed as 'girl talk.'",
-   "year": "1952\u20131977",
-   "added": "2026-12-25",
-   "tags": [
-    "marie-tharp",
-    "seafloor",
-    "mapping",
-    "continental-drift",
-    "sonar"
-   ],
-   "sources": [
-    {
-     "title": "AIP: Marie Tharp's discovery of the mid-ocean ridge rift valley",
-     "url": "https://www.aip.org/library/marie-tharps-discovery-of-the-mid-ocean-ridge-rift-valley-in-1952"
-    },
-    {
-     "title": "Columbia Magazine: Saluting Marie Tharp",
-     "url": "https://magazine.columbia.edu/article/saluting-marie-tharp-trailblazing-scientist-whose-maps-shook-world"
-    },
-    {
-     "title": "NOAA NCEI: Marie Tharp",
-     "url": "https://ncei.noaa.gov/news/marie-tharp"
-    },
-    {
-     "title": "University of Chicago Library: 1977 World Ocean Floor Map",
-     "url": "https://lib.uchicago.edu/collex/exhibits/marie-tharp-pioneering-oceanographer/1977-world-ocean-floor-map"
-    },
-    {
-     "title": "Woods Hole Oceanographic Institution: Marie Tharp, in her own words",
-     "url": "https://www.whoi.edu/?p=29512"
-    }
-   ],
-   "lesson": "Put scattered numbers into a picture and look closely. If the pattern surprises the experts, check it again before you drop it.",
-   "meta": {
-    "Story": "She Mapped the Floor of the Ocean",
-    "ID": "ocean-marie-tharp",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Oceans",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:North_Atlantic_seafloor.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Basin_of_the_North_Atlantic_Ocean.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Atlantic_bathymetry.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Almannagj\u00e1_rift_at_\u00deingvellir_National_Park.jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
-   },
-   "gallery": [
-    {
-     "src": "media/ocean-marie-tharp-0.jpg",
-     "caption": "A modern map of the North Atlantic floor, with the Mid-Atlantic Ridge down the middle.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:North_Atlantic_seafloor.jpg"
-     }
-    },
-    {
-     "src": "media/ocean-marie-tharp-1.jpg",
-     "caption": "An 1855 chart of the North Atlantic, built from far fewer depth soundings.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Basin_of_the_North_Atlantic_Ocean.jpg"
-     }
-    },
-    {
-     "src": "media/ocean-marie-tharp-2.jpg",
-     "caption": "NOAA relief data shows the long ridge running the length of the Atlantic.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Atlantic_bathymetry.jpg"
-     }
-    },
-    {
-     "src": "media/ocean-marie-tharp-3.jpg",
-     "caption": "A rift in Iceland, where the Mid-Atlantic Ridge rises above sea level.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Almannagj\u00e1_rift_at_\u00deingvellir_National_Park.jpg"
-     }
-    }
-   ],
-   "body": [
-    "In 1952, a woman at a drafting table saw a crack running down the middle of the Atlantic Ocean. She had never sailed over it. Women were not welcome on research ships then. But Marie Tharp could see it anyway, hidden in columns of numbers. What she saw would help change how scientists understand the planet.",
-    "Tharp was born in 1920 and studied English, music, geology, and mathematics. In 1948, she took a job at a Columbia University laboratory that would become a great center of ocean research. There she worked with a young scientist named Bruce Heezen. Her employer was the Lamont laboratory, and her early work there included drafting and turning raw soundings into pictures.",
-    "Their partnership had a clear split. Heezen went to sea, where sonar bounced sound off the bottom and timed the echo. Tharp turned thousands of those depth readings into cross-sections of the seafloor, line by line, by hand. Each reading was a single point of depth. Joined together, they began to show hills, plains, and mountains. She and Heezen added shading so that readers could picture the bottom as a real landscape.",
-    "Down the center of the Atlantic ran a long underwater mountain range, the Mid-Atlantic Ridge. Tharp noticed that in profile after profile, the ridge had a deep V-shaped notch at its crest. It looked like a rift valley, a place where the Earth's crust was pulling apart. She spent weeks arranging the ship tracks and checking what she saw.",
-    "That was a dangerous idea. It seemed to support continental drift, the theory that continents move, which many American scientists rejected. Heezen dismissed her finding as \"girl talk\" and assumed it was a mistake. If she was right, the seafloor was not a fixed, ancient basin. It was a place where the planet was still changing.",
-    "Then another clue appeared. When undersea earthquakes were plotted on the map, they fell right inside the valley. By 1953, Heezen was convinced. In 1959, Jacques Cousteau, a doubter, towed a camera across the Atlantic and filmed the steep walls of the valley. The same kind of rift, it turned out, circled the globe for about 40,000 miles. The earthquakes and the valley were two different kinds of evidence pointing to the same place.",
-    "The idea that continents move went on to become part of plate tectonics, the foundation of modern geology. Tharp and Heezen kept mapping, ocean by ocean. In 1977, they completed a panorama of the entire world's ocean floor, painted by the artist Heinrich Berann. Heezen died that year on an expedition, before he could see it published. In her own words, finding the rift and the ridge \"was something important. You could only do that once.\"",
-    "Recognition came late. In 1997, the Library of Congress honored Tharp as one of the great mapmakers of the 20th century. She had shown millions of people a landscape no one could see. Tharp died in 2006. Today, the ocean floor is still being mapped with far better tools."
-   ],
-   "minutes": 2,
-   "audio": "media/ocean-marie-tharp.m4a",
-   "secs": 162
-  },
-  {
-   "id": "animal-humpback-comeback",
+   "id": "animal-cicadas-2024",
    "type": "text",
    "category": "Animals",
-   "title": "The Humpback's Great Comeback",
-   "hook": "Hunted to a few hundred in one ocean, the singing giants came back.",
-   "year": "1960s\u2013today",
+   "title": "The Cicada Reunion 221 Years in the Making",
+   "hook": "In 2024, two buried armies of cicadas surfaced together for the first time since 1803.",
+   "year": "2024",
    "added": "2026-12-25",
    "tags": [
-    "humpback",
-    "whales",
-    "conservation",
-    "whaling",
-    "recovery"
+    "cicadas",
+    "insects",
+    "illinois",
+    "prime-numbers",
+    "nature"
    ],
    "sources": [
     {
-     "title": "NPR: Most humpback whales off endangered list",
-     "url": "https://www.npr.org/2016/09/07/492914576/most-humpback-whales-off-endangered-list-in-ecological-success-story"
+     "title": "University of Illinois Extension: Periodical cicadas in Illinois, 2024",
+     "url": "https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024"
     },
     {
-     "title": "NOAA Fisheries: AI and public photos show Pacific humpbacks hit a climate ceiling",
-     "url": "https://www.fisheries.noaa.gov/feature-story/ai-sorts-public-photos-show-recovering-pacific-humpback-whales-hit-climate-ceiling"
+     "title": "Texas A&M: April's cicada double emergence",
+     "url": "https://stories.tamu.edu/news/2024/03/21/what-you-should-know-about-aprils-cicada-double-emergence/"
     },
     {
-     "title": "NOAA Marine Fisheries Review: Soviet whaling catches",
-     "url": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr761-21.pdf"
-    },
-    {
-     "title": "University of Washington: Humpback population on the rise",
-     "url": "https://www.washington.edu/news/2019/10/21/humpback-whale-population-on-the-rise-after-near-miss-with-extinction/"
+     "title": "PNAS via PubMed Central: prime-numbered cicada cycles",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690011"
     }
    ],
-   "lesson": "Protection can work, and it still needs watching. A recovery is something to keep measuring, not a finish line.",
+   "lesson": "Some patterns only show up if you watch for a very long time. A tidy explanation can still be a hypothesis waiting to be tested.",
    "meta": {
-    "Story": "The Humpback's Great Comeback",
-    "ID": "animal-humpback-comeback",
+    "Story": "The Cicada Reunion 221 Years in the Making",
+    "ID": "animal-cicadas-2024",
     "Version": "v1 \u00b7 Dec 25, 2026",
     "Type": "Article + gallery \u00b7 Animals",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Humpback_whale_noaa.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Humpback_Whale_Underwater_(37209287981).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breach_Tongass_HEH_17_(52502994650).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Humpback_Whale,_Breaching_off_Maui_Coast.jpg)",
+    "Photo sources": "Wikimedia \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Magicicada_species.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Periodical_Cicada_(34795762446).jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Magicicada_septendecim-female_ventral.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Snodgrass_Magicicada_septendecim.jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
    },
    "gallery": [
     {
-     "src": "media/animal-humpback-comeback-0.jpg",
-     "caption": "A humpback whale leaps from the sea.",
+     "src": "media/animal-cicadas-2024-0.jpg",
+     "caption": "A 17-year cicada of Brood XIII, photographed in Lisle, Illinois, in 2007.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Humpback_whale_noaa.jpg"
+      "label": "Wikimedia \u00b7 CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Magicicada_species.jpg"
      }
     },
     {
-     "src": "media/animal-humpback-comeback-1.jpg",
-     "caption": "A humpback in the Hawaiian Islands Humpback Whale National Marine Sanctuary.",
+     "src": "media/animal-cicadas-2024-1.jpg",
+     "caption": "A periodical cicada straggler from another group, Brood X, in Washington, D.C.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Underwater_(37209287981).jpg"
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Periodical_Cicada_(34795762446).jpg"
      }
     },
     {
-     "src": "media/animal-humpback-comeback-2.jpg",
-     "caption": "A humpback crashes back into the water off Alaska's Tongass National Forest.",
+     "src": "media/animal-cicadas-2024-2.jpg",
+     "caption": "A female Brood XIII cicada clinging to a twig in Naperville, Illinois.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breach_Tongass_HEH_17_(52502994650).jpg"
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Magicicada_septendecim-female_ventral.jpg"
      }
     },
     {
-     "src": "media/animal-humpback-comeback-3.jpg",
-     "caption": "A female humpback breaches off the coast of Maui.",
+     "src": "media/animal-cicadas-2024-3.jpg",
+     "caption": "A periodical cicada painted by the entomologist R. E. Snodgrass.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale,_Breaching_off_Maui_Coast.jpg"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Snodgrass_Magicicada_septendecim.jpg"
      }
     }
    ],
    "body": [
-    "In one corner of the South Atlantic, humpback whales were once down to about 450 animals. Humans had nearly erased them. Today, scientists estimate that the same population has climbed back to about 25,000. It is one of the clearest wildlife comebacks on record.",
-    "Humpbacks are easy to love. They are huge, they leap clear of the water, and the males sing long, complex songs. They are also slow, and they gather close to shore in predictable places. That made them easy targets. In the western South Atlantic, whalers killed about 25,000 in roughly 12 years in the early 1900s. Many travel long distances between cold feeding waters and warm breeding grounds.",
-    "Rules arrived in stages. By 1963, humpbacks were protected throughout the Southern Hemisphere. A worldwide ban on hunting them took effect in 1966. But paper protection was not the whole story. Soviet fleets secretly killed tens of thousands of humpbacks in Antarctic waters while reporting only a small fraction. One scientific review counted more than 48,000 humpbacks taken by Soviet fleets in the Antarctic, while only 2,710 were reported. Whaling stations in Australia and New Zealand closed because there were too few whales left to catch.",
-    "In the 1980s, the International Whaling Commission paused commercial whaling altogether. Slowly, the numbers rose. In 1970, the United States had listed all humpbacks as one endangered species. By 2016, officials saw a more hopeful picture. They divided the whales into 14 populations and removed nine from the endangered list. Recovery is slow for an animal that usually raises one calf at a time.",
-    "Not every group was in the clear. Some small populations stayed listed, including a Central American group of only a few hundred. Fishing gear and ship strikes still injured and killed whales. In 2016, a breeding group from Mexico was listed as threatened, and a group in the western North Pacific, numbering about 1,000, remained endangered.",
-    "Then came a warning from the North Pacific. Scientists can tell humpbacks apart by the patterns under their tails, much like fingerprints. Using computer matching on hundreds of thousands of photos, many sent in by ordinary people, researchers tracked the whole ocean's population. Each tail is a little different, with its own marks, scars, and shades of black and white.",
-    "It had grown to about 33,000 by 2012. By 2021, it had fallen by about 7,000, roughly a fifth. The decline came during a severe marine heat wave, a huge patch of unusually warm water that disrupted the food web. Whales that wintered in Hawaii were hit especially hard.",
-    "The humpback's story is still a success. Stopping the harpoons gave them room to return in remarkable numbers. It also showed that saving an animal once does not protect it from everything that comes next. The counting goes on, one tail at a time. Many of those pictures came from whale watchers who simply pointed a camera at the right moment."
+    "In the spring of 2024, the ground in parts of the United States began to open. Small, round holes appeared under trees. Out climbed insects that had not seen daylight in years, by the millions. Soon the trees were roaring. Sidewalks were littered with empty brown shells. For some people it was a nuisance. For scientists, and for anyone curious about nature's clocks, it was a rare event.",
+    "These were periodical cicadas. They are not locusts, which are a kind of grasshopper. A young cicada, called a nymph, spends nearly its whole life underground, feeding on tree roots. Then, on a strict schedule, a whole generation comes up at once. For years at a time, you might walk over them and never know they were there. Scientists call each of these generations a brood.",
+    "In 2024, two broods kept the same appointment. Brood XIII, on a 17-year cycle, appeared mostly in the upper Midwest, including northern Illinois. Brood XIX, on a 13-year cycle, rose across the South and up into southern Illinois. They had not emerged in the same spring since 1803, when Thomas Jefferson was president.",
+    "It was not one giant mixed swarm. Their ranges are mostly separate, and the places where they might meet are limited, mainly around Springfield in central Illinois. Still, one state got to host both. Brood XIII is made up of three species, and Brood XIX of four.",
+    "The signal to emerge comes from the soil. When the ground eight inches down warms to about 64 degrees, the nymphs start to climb. They shed their skins on trunks and fence posts, and the males begin to call. A chorus can top 90 decibels. The adults have only a few weeks to mate. Each female can lay around 500 or 600 eggs, and then the whole noisy crowd is gone. The next generation hatches, drops to the ground, burrows in and starts the long count again. Their egg-laying can damage small branches, but cicadas are no threat to people.",
+    "Why come out all at once? One strong idea is safety in numbers. Birds and other animals feast on them, but there are far too many to eat. In 1956, scientists near Chicago estimated as many as a million cicadas on a single acre in one floodplain forest. A hungry bird can only eat so much. By arriving together, the cicadas make sure that plenty survive.",
+    "And why 13 and 17? Both are prime numbers, which cannot be divided evenly by anything but one and themselves. One hypothesis says this helps broods with different schedules avoid meeting often, so they rarely interbreed and muddle their timing. Computer models support the idea, but it is still an explanation under study, not a proven fact.",
+    "The math also explains the long wait. Multiply 13 by 17 and you get 221. The next time these two broods surface together should be the year 2245. No one who heard them in 2024 will hear that reunion. Perhaps their distant descendants will."
    ],
    "minutes": 2,
-   "audio": "media/animal-humpback-comeback.m4a",
-   "secs": 191
+   "audio": "media/animal-cicadas-2024.m4a",
+   "secs": 176
+  },
+  {
+   "id": "chicago-deep-tunnel",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Giant Tunnel Under Chicago",
+   "hook": "Chicago dug 110 miles of tunnels to hold its dirty water. The rain kept coming.",
+   "year": "1972\u2013today",
+   "added": "2026-12-25",
+   "tags": [
+    "chicago",
+    "deep-tunnel",
+    "sewers",
+    "flooding",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "MWRD: TARP fact sheet",
+     "url": "https://mwrd.org/sites/default/files/documents/FactSheet_TARP_230508.pdf"
+    },
+    {
+     "title": "MWRD: TARP at 50",
+     "url": "https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region"
+    },
+    {
+     "title": "WBEZ: raw sewage and the Deep Tunnel, October 2026",
+     "url": "https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change"
+    },
+    {
+     "title": "Chicago Sun-Times: Chicago's 50-year battle with flooding",
+     "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change"
+    }
+   ],
+   "lesson": "A huge project can do a great deal of good and still not finish the job. Conditions change while you build.",
+   "meta": {
+    "Story": "The Giant Tunnel Under Chicago",
+    "ID": "chicago-deep-tunnel",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Thornton_Quarry_(27407239659).jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Thornton_Quarry.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:70cso_(4086346596).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-deep-tunnel-0.jpg",
+     "caption": "Thornton Quarry from the air. A huge reservoir for the Deep Tunnel was built at this quarry.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry_(27407239659).jpg"
+     }
+    },
+    {
+     "src": "media/chicago-deep-tunnel-1.jpg",
+     "caption": "The North Branch of the Chicago River winds through the city, seen from the air.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River.jpg"
+     }
+    },
+    {
+     "src": "media/chicago-deep-tunnel-2.jpg",
+     "caption": "Thornton Quarry seen from directly overhead by the U.S. Geological Survey.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry.jpg"
+     }
+    },
+    {
+     "src": "media/chicago-deep-tunnel-3.jpg",
+     "caption": "A combined sewer overflow outfall in Massachusetts, the kind of discharge the tunnels limit.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:70cso_(4086346596).jpg"
+     }
+    }
+   ],
+   "body": [
+    "Far below the streets of Chicago and its suburbs, there are tunnels big enough in places to swallow a three-story house. Most days, you would never guess they exist. After a hard rain, they fill with a mix of stormwater and sewage. It is one of the largest public works projects of its kind, and it has been under construction for about half a century.",
+    "The problem began with the pipes. In much of the area, one sewer carries both waste from homes and rain from streets. When a storm arrives, those pipes can overflow. By the 1960s, sewage was spilling into local rivers more than 100 days a year, and basements and streets kept flooding. Chicago had already reversed the flow of its river around 1900 to protect Lake Michigan. That did not stop dirty water from piling up during storms.",
+    "Engineers weighed many ideas. The winner was bold: instead of tearing up the city to lay new sewers, dig underneath it. Huge tunnels would catch the overflow and hold it until treatment plants could clean it. The plan was adopted in 1972, and digging began in 1975. Its official name is the Tunnel and Reservoir Plan. Nearly everyone calls it the Deep Tunnel. The idea is simple. When sewers are too full, the extra water drops down shafts into the rock instead of spilling into a river. Later, when the storm has passed, pumps lift it back up for cleaning.",
+    "The tunnels run roughly 150 to 300 feet down, and the biggest are about 35 feet across. The first stretch went into service in 1981. The tunnel system was finished in 2006, about 110 miles of it. Tunnels alone could not hold a great storm, so the second part of the plan added reservoirs, giant basins that take the overflow. Majewski opened in 1998, Thornton in 2015 and the first stage of McCook in 2017.",
+    "It has done a great deal. The Metropolitan Water Reclamation District says the tunnels cut pollution from sewer overflows by 85 percent. Over five decades, the system has captured more than a trillion gallons of combined sewage that might otherwise have reached waterways or backed up. Much of the benefit is invisible: the flood that did not happen, the sewage that never reached a riverbank.",
+    "But it has not ended flooding. Chicago's local sewers were designed for only about 2 inches of rain before trouble is likely, and storms now sometimes drop far more. In 2026, the big Thornton Reservoir filled for the first time. McCook filled ten times. Billions of gallons of untreated sewage still poured into the Chicago River.",
+    "More room is coming. McCook is being expanded to hold 10 billion gallons, but the target date has slipped from 2029 to 2032. The bill is large too: almost $4 billion so far, by one recent newspaper count.",
+    "So the Deep Tunnel is neither a failure nor a cure. It is a vast piece of hidden plumbing that keeps an enormous amount of filth out of the water. The question Chicago faces now is what else it needs to build, or plant, or change, when the rain outgrows the plan."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-deep-tunnel.m4a",
+   "secs": 222
   }
  ]
 }

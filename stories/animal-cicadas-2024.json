@@ -1,0 +1,94 @@
+{
+  "id": "animal-cicadas-2024",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Cicada Reunion 221 Years in the Making",
+  "hook": "In 2024, two buried armies of cicadas surfaced together for the first time since 1803.",
+  "year": "2024",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "cicadas",
+    "insects",
+    "illinois",
+    "prime-numbers",
+    "nature"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "University of Illinois Extension: Periodical cicadas in Illinois, 2024",
+      "url": "https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024"
+    },
+    {
+      "title": "Texas A&M: April's cicada double emergence",
+      "url": "https://stories.tamu.edu/news/2024/03/21/what-you-should-know-about-aprils-cicada-double-emergence/"
+    },
+    {
+      "title": "PNAS via PubMed Central: prime-numbered cicada cycles",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690011"
+    }
+  ],
+  "lesson": "Some patterns only show up if you watch for a very long time. A tidy explanation can still be a hypothesis waiting to be tested.",
+  "claims": [
+    "Brood XIII (17-year, northern Illinois) and Brood XIX (13-year, southern states) emerged in 2024, together for the first time since 1803; next in 2245, about every 221 years (https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024; https://stories.tamu.edu/news/2024/03/21/what-you-should-know-about-aprils-cicada-double-emergence/)",
+    "Ranges are mostly separate; possible limited overlap around Springfield in central Illinois (https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024; https://stories.tamu.edu/news/2024/03/21/what-you-should-know-about-aprils-cicada-double-emergence/)",
+    "Brood XIII has three species, Brood XIX four (https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024)",
+    "Nymphs live underground feeding on roots; adults live about three to four weeks above ground; not locusts (https://stories.tamu.edu/news/2024/03/21/what-you-should-know-about-aprils-cicada-double-emergence/)",
+    "Egg-laying can damage small branches and young trees; cicadas do not threaten people (https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024)",
+    "Emergence begins when soil 8 inches down reaches 64 F, usually May or early June; males can exceed 90 decibels; females lay about 500-600 eggs; up to one million per acre estimated near Chicago in 1956 (https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024)",
+    "Predator satiation: survival by overwhelming predators; hybridization hypothesis: prime cycles rarely coincide with others; a simplified computer model, not proof (https://pmc.ncbi.nlm.nih.gov/articles/PMC2690011)"
+  ],
+  "body": [
+    "In the spring of 2024, the ground in parts of the United States began to open. Small, round holes appeared under trees. Out climbed insects that had not seen daylight in years, by the millions. Soon the trees were roaring. Sidewalks were littered with empty brown shells. For some people it was a nuisance. For scientists, and for anyone curious about nature's clocks, it was a rare event.",
+    "These were periodical cicadas. They are not locusts, which are a kind of grasshopper. A young cicada, called a nymph, spends nearly its whole life underground, feeding on tree roots. Then, on a strict schedule, a whole generation comes up at once. For years at a time, you might walk over them and never know they were there. Scientists call each of these generations a brood.",
+    "In 2024, two broods kept the same appointment. Brood XIII, on a 17-year cycle, appeared mostly in the upper Midwest, including northern Illinois. Brood XIX, on a 13-year cycle, rose across the South and up into southern Illinois. They had not emerged in the same spring since 1803, when Thomas Jefferson was president.",
+    "It was not one giant mixed swarm. Their ranges are mostly separate, and the places where they might meet are limited, mainly around Springfield in central Illinois. Still, one state got to host both. Brood XIII is made up of three species, and Brood XIX of four.",
+    "The signal to emerge comes from the soil. When the ground eight inches down warms to about 64 degrees, the nymphs start to climb. They shed their skins on trunks and fence posts, and the males begin to call. A chorus can top 90 decibels. The adults have only a few weeks to mate. Each female can lay around 500 or 600 eggs, and then the whole noisy crowd is gone. The next generation hatches, drops to the ground, burrows in and starts the long count again. Their egg-laying can damage small branches, but cicadas are no threat to people.",
+    "Why come out all at once? One strong idea is safety in numbers. Birds and other animals feast on them, but there are far too many to eat. In 1956, scientists near Chicago estimated as many as a million cicadas on a single acre in one floodplain forest. A hungry bird can only eat so much. By arriving together, the cicadas make sure that plenty survive.",
+    "And why 13 and 17? Both are prime numbers, which cannot be divided evenly by anything but one and themselves. One hypothesis says this helps broods with different schedules avoid meeting often, so they rarely interbreed and muddle their timing. Computer models support the idea, but it is still an explanation under study, not a proven fact.",
+    "The math also explains the long wait. Multiply 13 by 17 and you get 221. The next time these two broods surface together should be the year 2245. No one who heard them in 2024 will hear that reunion. Perhaps their distant descendants will."
+  ],
+  "gallery": [
+    {
+      "caption": "A 17-year cicada of Brood XIII, photographed in Lisle, Illinois, in 2007.",
+      "photo": "/home/user/work/photos/animal-cicadas-2024-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Magicicada_species.jpg"
+      },
+      "license": "CC BY 3.0",
+      "author": "Bruce Marlin"
+    },
+    {
+      "caption": "A periodical cicada straggler from another group, Brood X, in Washington, D.C.",
+      "photo": "/home/user/work/photos/animal-cicadas-2024-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Periodical_Cicada_(34795762446).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Katja Schulz"
+    },
+    {
+      "caption": "A female Brood XIII cicada clinging to a twig in Naperville, Illinois.",
+      "photo": "/home/user/work/photos/animal-cicadas-2024-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Magicicada_septendecim-female_ventral.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "peterwchen"
+    },
+    {
+      "caption": "A periodical cicada painted by the entomologist R. E. Snodgrass.",
+      "photo": "/home/user/work/photos/animal-cicadas-2024-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Snodgrass_Magicicada_septendecim.jpg"
+      },
+      "license": "Public domain",
+      "author": "R. E. Snodgrass"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med-laennec-stethoscope",
+  "type": "text",
+  "category": "Medicine",
+  "title": "The Doctor Who Rolled Up Some Paper",
+  "hook": "A shy moment in a Paris hospital led to medicine's most familiar tool.",
+  "year": "1816–1826",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "stethoscope",
+    "laennec",
+    "paris",
+    "medical-history",
+    "invention"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "PubMed Central: Laennec and the stethoscope",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491"
+    },
+    {
+      "title": "PBS NewsHour: A curious inspiration for the first stethoscope",
+      "url": "https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope"
+    },
+    {
+      "title": "University of Washington: history of heart examination",
+      "url": "https://depts.washington.edu/physdx/heart/history.html"
+    }
+  ],
+  "lesson": "An awkward problem can be worth a second look. Working around it may reveal something better than the old method.",
+  "claims": [
+    "Doctors listened by putting an ear to the chest, known since Hippocrates; limited by obesity, faint sounds, hygiene and modesty (https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491; https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope)",
+    "Laennec became chief of service at the Necker Hospital in 1816 and was skilled at percussion (https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope)",
+    "In fall 1816, examining a young woman with signs of heart disease, he rolled paper into a cylinder and heard the heart clearly (https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope; https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491; https://depts.washington.edu/physdx/heart/history.html)",
+    "The story of children signaling through a wooden beam at the Louvre may or may not be true (https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope; https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491)",
+    "He refined a wooden tube about a foot long and 1.5 inches across; named from Greek for chest and observe (https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope; https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491)",
+    "Book published August 1819 in two volumes, 13 francs, stethoscope 3 francs more; initially little attention; translated into English 1821 (https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope; https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491)",
+    "Binaural versions: Williams 1843 with lead pipes, Cammann in the 1850s with flexible tubing (https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491)",
+    "Laennec died of tuberculosis in 1826 at 45 and willed his stethoscope to his nephew, calling it the best part of his legacy (https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491)"
+  ],
+  "body": [
+    "In the fall of 1816, a doctor in Paris faced an awkward problem. A young woman had come to him with signs of heart disease, and he needed to hear what was going on inside her chest. The usual method was to press his ear against it. René Laennec did not want to do that.",
+    "Listening with the ear was an old practice, going back to the ancient Greeks. It had real limits. Sounds could be faint or muffled, especially in heavy patients. Many patients were not very clean. And with women, modesty made it uncomfortable for everyone. Doctors could also tap on the chest and listen to the echo, a skill Laennec was good at. But tapping could only tell them so much.",
+    "Laennec, who had just become a senior physician at the Necker Hospital, tried something else. He rolled sheets of paper into a tight cylinder, set one end on her chest and put his ear to the other. He was surprised and delighted. The heartbeat came through more clearly than he had ever heard it with his ear alone.",
+    "A popular story says he got the idea from watching children in the courtyard of the Louvre, scratching one end of a long piece of wood while another listened at the far end. It may or may not be true. Either way, he understood that a solid or hollow object could carry sound. A rolled quire of paper was simply the nearest thing to hand.",
+    "He kept experimenting. Paper gave way to wood, and the final model was a simple hollow tube about a foot long. He named it from the Greek words for chest and observe: the stethoscope.",
+    "The gadget was only half the achievement. Laennec spent the next few years listening to patients and comparing what he heard with what was later found in their bodies after death. A crackle, a gurgle or a murmur began to point to a particular disease. Slowly, a doctor could read the inside of a living chest without opening it. He described the sounds of the heart and its murmurs, and helped tell apart several lung illnesses that had been easy to confuse. In August 1819, he published the results in two volumes. The book cost 13 francs. For three francs more, a buyer could get a stethoscope with it.",
+    "At first, not many people noticed. But the book was translated into English in 1821, and over time doctors took up the tube. Later inventors added a second earpiece. An early version in 1843 used lead pipes. In the 1850s, George Cammann built one with flexible tubing, much closer to the stethoscope we know.",
+    "Laennec did not live to see that. He died of tuberculosis in 1826, at only 45, a disease whose sounds he had helped doctors recognize. In his will, he left his stethoscope to his nephew and called it the best part of his legacy. Two centuries later, it is still the first thing many people picture when they think of a doctor."
+  ],
+  "gallery": [
+    {
+      "caption": "A later painting shows Laennec listening to a patient, stethoscope in hand.",
+      "photo": "/home/user/work/photos/med-laennec-stethoscope-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg"
+      },
+      "license": "Public domain",
+      "author": "Théobald Chartran"
+    },
+    {
+      "caption": "Drawings of Laennec's wooden stethoscope designs, taken apart and in section.",
+      "photo": "/home/user/work/photos/med-laennec-stethoscope-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_of_1819_Wellcome_M0016400.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Wellcome Collection"
+    },
+    {
+      "caption": "A one-ear wooden stethoscope from the 1800s.",
+      "photo": "/home/user/work/photos/med-laennec-stethoscope-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014332EA.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Wellcome Collection"
+    },
+    {
+      "caption": "Another one-ear stethoscope, with its parts separated.",
+      "photo": "/home/user/work/photos/med-laennec-stethoscope-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014344EA.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Wellcome Collection"
+    }
+  ]
+}

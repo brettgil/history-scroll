@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-23",
+  "type": "idea",
+  "category": "Books",
+  "title": "Concentrate Your Forces",
+  "hook": "One deep mine beats many shallow ones, says Greene. Sometimes.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "focus",
+    "strategy",
+    "banking",
+    "family",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 23 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-23-concentrate-your-forces/"
+    },
+    {
+      "title": "Rothschild family (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rothschilds"
+    },
+    {
+      "title": "Nathan Rothschild and Waterloo (Rothschild Archive)",
+      "url": "https://www.rothschildarchive.org/materials/nathan_and_waterloo.pdf"
+    }
+  ],
+  "claims": [
+    "Greene's Law 23 examples include the Rothschilds, and Rome and Athens as overextension (https://www.shortform.com/blog/48-laws-of-power-law-23-concentrate-your-forces/)",
+    "Mayer Amschel placed sons in Frankfurt, Vienna, London, Naples and Paris; cousin marriages; Naples closed 1863, Frankfurt 1901, Vienna seized after 1938 (https://en.wikipedia.org/wiki/Rothschilds)",
+    "The legend of a Waterloo fortune is false; any gain was probably modest (https://www.rothschildarchive.org/materials/nathan_and_waterloo.pdf)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 23,
+    "of": 48
+  },
+  "idea": "Concentrate Your Forces",
+  "story": "Greene's twenty-third law is about focus. Gather your energy and resources at one strong point, he says, instead of spreading them thinly. He compares it to mining: you get more from working one rich seam deeply than from scratching at many shallow ones.\n\nThe reasoning is plain. Every new front costs attention, money and people. A rival who puts everything into one place can beat you there even with less in total. Greene applies this to ambitions and also to patrons. Find the one source of support that really matters and cultivate it, instead of courting a dozen halfway. He warns with Athens and Rome, which he says stretched themselves until they could not defend what they held, and with the inventor Nikola Tesla, who wore himself out seeking backers instead of committing to one.\n\nMuch of this holds up in daily life. A small business that does one thing unusually well is easier to recommend than one that does ten things passably. A student with one serious project often learns more than one with six half-started.\n\nBut concentration is also exposure. If your single client leaves, your one patron falls or your only industry shrinks, everything goes at once. Greene grants this, and notes that a weaker side in a conflict may do better by scattering, as guerrilla fighters do, so there is no single target to hit. Investors make a related point when they diversify.\n\nThe fair version of the law is about effort more than eggs and baskets. Put your deepest work into a few things that matter, and keep enough of a cushion that one bad break does not finish you.",
+  "lesson": "Focus builds strength, but relying on one buyer, boss or bet builds fragility. Concentrate your effort while keeping a reserve.",
+  "try": "List your active commitments. Pause one weak one and give that time this week to your strongest.",
+  "art": "48-laws/law-23",
+  "anecdote": {
+    "title": "Five brothers, five cities",
+    "fromBook": true,
+    "text": "Mayer Amschel Rothschild built a banking business in Frankfurt in the late 1700s. He then spread his five sons across Europe: one stayed in Frankfurt, and the others set up in London, Paris, Vienna and Naples. The brothers traded information through their own couriers and moved money for governments. Marriages between cousins kept the capital and control inside the family.\n\nGreene presents this as concentration at work. The Rothschilds did not scatter into unrelated ventures or let outsiders divide the firm. One family, one trade and tight trust made them enormously powerful in the 1800s.\n\nNotice that the story cuts two ways. The family also spread its risk across five capitals. That mattered, because branches did fail or vanish. The Naples house closed in 1863 after Italy's upheavals, the Frankfurt house ended in 1901 without male heirs, and the Nazis seized the Vienna bank after 1938. London and Paris carried the name on.\n\nBeware a famous tale often attached to them: that Nathan Rothschild got early news of Waterloo, tricked the London market and made a vast fortune overnight. The family's own archive, drawing on the records, says he did get early word but probably gained only modestly. The dramatic version grew largely out of anti-Jewish pamphlets. The real success was slower and duller: years of reliable service, fast information and brothers who trusted one another."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

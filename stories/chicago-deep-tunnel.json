@@ -1,0 +1,101 @@
+{
+  "id": "chicago-deep-tunnel",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The Giant Tunnel Under Chicago",
+  "hook": "Chicago dug 110 miles of tunnels to hold its dirty water. The rain kept coming.",
+  "year": "1972–today",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "chicago",
+    "deep-tunnel",
+    "sewers",
+    "flooding",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "MWRD: TARP fact sheet",
+      "url": "https://mwrd.org/sites/default/files/documents/FactSheet_TARP_230508.pdf"
+    },
+    {
+      "title": "MWRD: TARP at 50",
+      "url": "https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region"
+    },
+    {
+      "title": "WBEZ: raw sewage and the Deep Tunnel, October 2026",
+      "url": "https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change"
+    },
+    {
+      "title": "Chicago Sun-Times: Chicago's 50-year battle with flooding",
+      "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change"
+    }
+  ],
+  "lesson": "A huge project can do a great deal of good and still not finish the job. Conditions change while you build.",
+  "claims": [
+    "In the 1960s sewers overflowed into rivers more than 100 days a year (https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region)",
+    "Plan adopted 1972; tunnel construction began 1975; first tunnels online 1981; tunnel phase finished 2006 with 110 miles (https://mwrd.org/sites/default/files/documents/FactSheet_TARP_230508.pdf; https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region)",
+    "Tunnels lie 150 to 300 feet down (https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region); diameters up to 35 feet (https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change)",
+    "Three reservoirs: Majewski 1998, Thornton 2015, McCook Stage 1 2017 (3.5 billion gallons) (https://mwrd.org/sites/default/files/documents/FactSheet_TARP_230508.pdf; https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change)",
+    "MWRD says the tunnels cut combined-sewer overflow pollution by 85 percent and the system has captured over 1 trillion gallons (https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region)",
+    "2026: Thornton filled for the first time, nearly 8 billion gallons; McCook filled 10 times; Racine Avenue station sent over 10 billion gallons and North Branch nearly 2 billion gallons of untreated sewage into the river (https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change; https://chicago.suntimes.com/the-watchdogs/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change)",
+    "McCook expansion to 10 billion gallons now expected 2032, previously 2029 (https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change; https://chicago.suntimes.com/the-watchdogs/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change; https://mwrd.org/sites/default/files/documents/FactSheet_TARP_230508.pdf)",
+    "Cost almost $4 billion so far per Sun-Times; MWRD's TARP page gives $1.223 billion as the original cost figure (https://chicago.suntimes.com/the-watchdogs/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change; https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region)",
+    "Thornton Composite Reservoir is built in Thornton Quarry; unveiled 2015 (https://mwrd.org/sites/default/files/documents/15_0831_Thornton_Ribbon_Cutting_final.pdf)",
+    "Chicago reversed its river around 1900 to protect Lake Michigan (https://mwrd.org/news/chicago-rivers-reversal-1900-was-engineering-triumph-transformed-our-city-chicago-sun-times)"
+  ],
+  "body": [
+    "Far below the streets of Chicago and its suburbs, there are tunnels big enough in places to swallow a three-story house. Most days, you would never guess they exist. After a hard rain, they fill with a mix of stormwater and sewage. It is one of the largest public works projects of its kind, and it has been under construction for about half a century.",
+    "The problem began with the pipes. In much of the area, one sewer carries both waste from homes and rain from streets. When a storm arrives, those pipes can overflow. By the 1960s, sewage was spilling into local rivers more than 100 days a year, and basements and streets kept flooding. Chicago had already reversed the flow of its river around 1900 to protect Lake Michigan. That did not stop dirty water from piling up during storms.",
+    "Engineers weighed many ideas. The winner was bold: instead of tearing up the city to lay new sewers, dig underneath it. Huge tunnels would catch the overflow and hold it until treatment plants could clean it. The plan was adopted in 1972, and digging began in 1975. Its official name is the Tunnel and Reservoir Plan. Nearly everyone calls it the Deep Tunnel. The idea is simple. When sewers are too full, the extra water drops down shafts into the rock instead of spilling into a river. Later, when the storm has passed, pumps lift it back up for cleaning.",
+    "The tunnels run roughly 150 to 300 feet down, and the biggest are about 35 feet across. The first stretch went into service in 1981. The tunnel system was finished in 2006, about 110 miles of it. Tunnels alone could not hold a great storm, so the second part of the plan added reservoirs, giant basins that take the overflow. Majewski opened in 1998, Thornton in 2015 and the first stage of McCook in 2017.",
+    "It has done a great deal. The Metropolitan Water Reclamation District says the tunnels cut pollution from sewer overflows by 85 percent. Over five decades, the system has captured more than a trillion gallons of combined sewage that might otherwise have reached waterways or backed up. Much of the benefit is invisible: the flood that did not happen, the sewage that never reached a riverbank.",
+    "But it has not ended flooding. Chicago's local sewers were designed for only about 2 inches of rain before trouble is likely, and storms now sometimes drop far more. In 2026, the big Thornton Reservoir filled for the first time. McCook filled ten times. Billions of gallons of untreated sewage still poured into the Chicago River.",
+    "More room is coming. McCook is being expanded to hold 10 billion gallons, but the target date has slipped from 2029 to 2032. The bill is large too: almost $4 billion so far, by one recent newspaper count.",
+    "So the Deep Tunnel is neither a failure nor a cure. It is a vast piece of hidden plumbing that keeps an enormous amount of filth out of the water. The question Chicago faces now is what else it needs to build, or plant, or change, when the rain outgrows the plan."
+  ],
+  "gallery": [
+    {
+      "caption": "Thornton Quarry from the air. A huge reservoir for the Deep Tunnel was built at this quarry.",
+      "photo": "/home/user/work/photos/chicago-deep-tunnel-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry_(27407239659).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Sam LaRussa"
+    },
+    {
+      "caption": "The North Branch of the Chicago River winds through the city, seen from the air.",
+      "photo": "/home/user/work/photos/chicago-deep-tunnel-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Dicklyon"
+    },
+    {
+      "caption": "Thornton Quarry seen from directly overhead by the U.S. Geological Survey.",
+      "photo": "/home/user/work/photos/chicago-deep-tunnel-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry.jpg"
+      },
+      "license": "Public domain",
+      "author": "USGS"
+    },
+    {
+      "caption": "A combined sewer overflow outfall in Massachusetts, the kind of discharge the tunnels limit.",
+      "photo": "/home/user/work/photos/chicago-deep-tunnel-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:70cso_(4086346596).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Massachusetts Dept. of Environmental Protection"
+    }
+  ]
+}

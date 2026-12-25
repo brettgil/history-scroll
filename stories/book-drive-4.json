@@ -1,0 +1,59 @@
+{
+  "id": "book-drive-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Purpose",
+  "hook": "Autonomy and skill go further when they serve something bigger than yourself.",
+  "year": "2009",
+  "added": "2026-12-25",
+  "tags": [
+    "motivation",
+    "purpose",
+    "business",
+    "charity",
+    "argentina",
+    "meaning"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Drive (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+      "title": "Attaining goals after college (ScienceDaily)",
+      "url": "https://sciencedaily.com/releases/2009/05/090514111402.htm"
+    },
+    {
+      "title": "TOMS Shoes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/TOMS_Shoes"
+    },
+    {
+      "title": "Toms ends one-for-one in turnaround plan (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2021-04-06/toms-shoes-ends-one-to-one-giving-model-in-turnaround-plan"
+    }
+  ],
+  "claims": [
+    "Study of 147 alumni from two universities, surveyed about a year after graduation and again 12 months later (https://sciencedaily.com/releases/2009/05/090514111402.htm)",
+    "TOMS founded 2006 by Blake Mycoskie; first 10,000 shoes to Argentina; criticisms and studies; company moved away from One for One in its 2019 report (https://en.wikipedia.org/wiki/TOMS_Shoes)",
+    "Toms ended one-for-one giving model (https://www.bloomberg.com/news/articles/2021-04-06/toms-shoes-ends-one-to-one-giving-model-in-turnaround-plan)"
+  ],
+  "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Purpose",
+  "story": "Pink's third ingredient is purpose. Autonomy and mastery matter, he says, but people do their best when the effort also serves something larger than themselves. A business run only to maximize profit leaves that need unmet. He sees it in retiring workers asking what their lives add up to, in volunteers who give skilled labor for free, and in companies that write a social goal into their mission.\n\nOne study he cites followed recent graduates of two universities after college. Some aimed at \"profit goals\" such as wealth and image. Others aimed at \"purpose goals\" such as growth, close relationships and helping their community. Over about a year, reaching purpose goals went along with greater well-being. Reaching money and image goals did not, and was linked with more negative feelings, such as anxiety. Getting what you wanted did not help if you wanted the thin thing.\n\nThat is worth thinking about, but it is a modest study: 147 people, all well educated, describing themselves. It shows a link and cannot prove that changing your goals will change your mood.\n\nPink also suggests small practical habits. Ask what your one sentence is, the line you would like to sum up your life. Each evening, ask whether you were a little better than yesterday. In organizations, watch the pronouns: do staff say \"they\" about the company, or \"we\"?\n\nA warning belongs here. A stirring mission can be used to excuse low pay, long hours or weak results. Purpose works alongside fair treatment, not instead of it, and good intentions still need checking against what actually happens.",
+  "lesson": "Connect daily work to someone it helps, and check that it really does. A mission is no substitute for fair pay or honest evidence.",
+  "try": "Write one sentence about who benefits from your work. Put it where you will see it tomorrow.",
+  "art": "drive/purpose",
+  "anecdote": {
+    "title": "A pair for a pair",
+    "fromBook": true,
+    "text": "In 2006 an American entrepreneur, Blake Mycoskie, visited Argentina and saw children without shoes. He started a company, TOMS, with an offer anyone could grasp: buy a pair, and a pair goes to a child in need. The first 10,000 donated pairs reached Argentine children that year. Sales and publicity took off, and the model spread to eyewear and other goods.\n\nTo Pink, TOMS showed a new kind of business, one where the good deed is built into the sale and not added afterward. Customers and employees could feel part of something beyond a transaction.\n\nThe years after the book tell a harder story. Development critics argued that free shoes treat a symptom and not the poverty behind it, and might undercut local sellers. Studies gave mixed results. Researchers looking at a shoe program in El Salvador found children wore the shoes, but the benefits to their health and lives were slight, with some signs of greater reliance on outside help. To its credit, the company had allowed the research.\n\nIn its report on 2019, TOMS said it was moving away from one-for-one, and it shifted toward grants. The business was also in financial trouble, and creditors took control.\n\nNone of this means purpose is empty. It means a heartfelt purpose is a starting point. The next question is whether the people being helped are actually better off, and whether someone is willing to change course if not."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

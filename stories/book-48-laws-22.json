@@ -1,0 +1,63 @@
+{
+  "id": "book-48-laws-22",
+  "type": "idea",
+  "category": "Books",
+  "title": "Use the Surrender Tactic",
+  "hook": "When you are clearly weaker, Greene argues, giving way can beat a doomed fight.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "strategy",
+    "conflict",
+    "theater",
+    "cold war",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 22 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-22-use-the-surrender-tactic-transform-weakness-into-power/"
+    },
+    {
+      "title": "Brecht HUAC hearing transcript (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Brecht_HUAC_hearing_(1947-10-30)_transcript"
+    },
+    {
+      "title": "Brecht testimony (UC Irvine)",
+      "url": "https://core.humanities.uci.edu/archive/Student/archives/HUACBrecht.htm"
+    },
+    {
+      "title": "Brecht in exile (Music and the Holocaust)",
+      "url": "https://holocaustmusic.ort.org/resistance-and-exile/berthold-brecht/"
+    }
+  ],
+  "claims": [
+    "Greene's Law 22 examples include Goujian of Yue and Brecht before HUAC (https://www.shortform.com/blog/48-laws-of-power-law-22-use-the-surrender-tactic-transform-weakness-into-power/)",
+    "October 30, 1947 testimony: Brecht denied Communist Party membership (https://core.humanities.uci.edu/archive/Student/archives/HUACBrecht.htm)",
+    "Brecht left the United States the day after testifying (https://holocaustmusic.ort.org/resistance-and-exile/berthold-brecht/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 22,
+    "of": 48
+  },
+  "idea": "Use the Surrender Tactic",
+  "story": "Greene's twenty-second law is for the losing side. When your opponent is much stronger, fighting for the sake of honor mostly gives them a chance to crush you. Surrender instead, he says, at least on the surface. A victor who sees you give way tends to relax and look elsewhere. Meanwhile you keep what matters: your life, your skills, your allies and time.\n\nThe logic is that power never stays put. Today's winner may overreach, make new enemies or simply lose interest. Whoever is still standing can act then. Greene also notes a quieter effect. An aggressor expects resistance, and is often thrown off when there is nothing to push against. He points to Goujian, an ancient Chinese king who accepted humiliating service under a conqueror, rebuilt his strength and years later destroyed that rival.\n\nThere is good sense here. Accepting a fair criticism you cannot yet answer, conceding a small point, or walking away from a fight you would lose can all protect the larger goal. Choosing your moment is not cowardice.\n\nThe limits are serious. Fake submission is a performance, and people who keep it up may lose track of what they were protecting. Some opponents do not ease off when you yield; they read it as permission to take more. In cases of abuse or unlawful demands, giving in is not a clever tactic, and help from others matters. Giving way can also leave colleagues who did resist to carry the cost alone.\n\nSo ask two questions before yielding. What exactly am I saving, and what will I refuse to give up even while I appear to agree?",
+  "lesson": "Not every fight is worth having now. Yield on what you can spare, keep your real limits, and do not leave others to pay for your retreat.",
+  "try": "For one current dispute, write what you could concede, and one thing you will not give up.",
+  "art": "48-laws/law-22",
+  "anecdote": {
+    "title": "Brecht before the committee",
+    "fromBook": true,
+    "text": "In October 1947, the German playwright Bertolt Brecht sat before the House Un-American Activities Committee in Washington. He had fled the Nazis and settled in the United States. Now the committee was hunting for Communists in Hollywood, and several American writers called that month defied it loudly.\n\nBrecht did the opposite. He was polite and patient. He worked with an interpreter, which slowed everything and muddied questions about his poems and plays, at times arguing that a translation missed what he had written. Asked whether he had belonged to the Communist Party, he said he had not. The chairman, J. Parnell Thomas, thanked him and held him up as a good example to other witnesses.\n\nThe next day Brecht left the country. He later settled in East Berlin and ran a celebrated theater company.\n\nGreene treats the hearing as a model of surrender that was really victory: the committee felt respected while Brecht quietly mocked it. There is something to that, but be careful. Brecht was not an American citizen, and he already meant to return to Europe, so he had every reason to avoid a fight that might trap him. The defiant witnesses, later known as the Hollywood Ten, were living their whole lives in the United States and went to prison for contempt. Their choice cost them far more, and many people admire it for that reason."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

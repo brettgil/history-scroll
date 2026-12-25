@@ -1,0 +1,65 @@
+{
+  "id": "book-drive-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Autonomy",
+  "hook": "People tend to engage more when they have a say in what they do and how.",
+  "year": "2009",
+  "added": "2026-12-25",
+  "tags": [
+    "motivation",
+    "autonomy",
+    "work",
+    "technology",
+    "australia",
+    "management"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Drive (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+      "title": "Atlassian's 20% time, a year in review",
+      "url": "https://www.atlassian.com/blog/archives/atlassians_20_time_a_year_in_review"
+    },
+    {
+      "title": "ShipIt Day FAQ (Atlassian)",
+      "url": "https://confluence.atlassian.com/display/SHIPIT/ShipIt+Day+FAQ"
+    },
+    {
+      "title": "Google's 20% time in practice (Business Insider)",
+      "url": "https://www.businessinsider.in/The-truth-about-Googles-famous-20-time-policy/articleshow/46962732.cms"
+    },
+    {
+      "title": "Best Buy changes its tune on flexible work (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2013-03-07/how-best-buy-has-changed-its-tune-on-flexible-work"
+    }
+  ],
+  "claims": [
+    "ShipIt: about 24 hours of building from Thursday afternoon, then presentations (https://confluence.atlassian.com/display/SHIPIT/ShipIt+Day+FAQ)",
+    "Atlassian 20% time first year: 48 projects, 16 incorporated; finding time was the main problem (https://www.atlassian.com/blog/archives/atlassians_20_time_a_year_in_review)",
+    "Google 20% time had no formal rules; about 10% of staff were using it at one count (https://www.businessinsider.in/The-truth-about-Googles-famous-20-time-policy/articleshow/46962732.cms)",
+    "Marissa Mayer called it really 120% time (https://www.businessinsider.in/the-dirty-little-secret-about-googles-20-time-according-to-marissa-mayer/articleshow/45878256.cms)",
+    "Best Buy ended ROWE in 2013 (https://www.bloomberg.com/news/articles/2013-03-07/how-best-buy-has-changed-its-tune-on-flexible-work)"
+  ],
+  "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Autonomy",
+  "story": "The first ingredient of Pink's Motivation 3.0 is autonomy, the wish to direct your own life. Management, in his view, was built to get compliance: set the hours, set the steps and check. That may keep people in line, but engagement comes from having real choices.\n\nHe sorts those choices into four: your task, your time, your technique and your team. A support worker free to solve a caller's problem without a script has control over technique. A programmer who picks a side project has control over task. One approach Pink highlights is the Results-Only Work Environment, developed at the retailer Best Buy, where salaried staff could work whenever and wherever they liked so long as the work got done.\n\nGoogle's \"20% time,\" a day a week for self-chosen projects, is his most famous example, often linked with products such as Gmail and Google News. The legend is tidier than the practice. There were no formal rules, only some employees used it, and the executive Marissa Mayer joked that it was really 120% time, done on top of the regular job. Best Buy, for its part, ended its results-only program in 2013, when the company was struggling.\n\nNeither fact kills the idea. Research on self-determination broadly links a sense of choice with better motivation and well-being. But autonomy is not the same as being left alone. People also need clear goals, feedback, skills and a way to coordinate with others. A newcomer handed total freedom may simply feel lost.\n\nThe practical move is to widen choice where you can, one dimension at a time, while staying clear about what result is expected.",
+  "lesson": "Ask what result is needed, then give as much freedom as possible over how to reach it. Freedom works best with clear goals and support.",
+  "try": "Choose one part of your week you control. Block an hour there for a project you picked yourself.",
+  "art": "drive/fedex",
+  "anecdote": {
+    "title": "Atlassian ships overnight",
+    "fromBook": true,
+    "text": "Atlassian is an Australian software company known for tools that help teams track their work. It wanted its engineers to chase ideas that the normal schedule squeezed out. So it tried an experiment. On a Thursday afternoon, people could drop their regular work and build whatever they liked, with whomever they liked. About 24 hours later they showed the results to colleagues.\n\nThe company called these FedEx Days, because something had to be delivered overnight. The name was later changed to ShipIt. Pink reports that the bursts of freedom produced bug fixes and new product ideas that might otherwise never have appeared.\n\nAtlassian then went further and tried giving engineers 20% of their time for their own projects. A review after the first year is refreshingly candid. There were 48 projects, and 16 had been worked into products. But finding the time was a real struggle, especially for small teams facing release deadlines, and tracking was loose. Far less than a fifth of working hours actually went to it.\n\nThat makes a better lesson than a fairy tale. A short, protected, clearly bounded burst of freedom was easy to run. An open-ended promise of one day a week was much harder to keep when ordinary work piled up. Autonomy needs room on the calendar, not only permission. It also depends on having skilled people who already care about the product."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

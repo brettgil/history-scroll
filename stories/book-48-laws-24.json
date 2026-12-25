@@ -1,0 +1,64 @@
+{
+  "id": "book-48-laws-24",
+  "type": "idea",
+  "category": "Books",
+  "title": "Play the Perfect Courtier",
+  "hook": "Greene's courtier never brags, rarely complains and knows how to give the boss the credit.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "work",
+    "manners",
+    "architecture",
+    "france",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 24 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-24-play-the-perfect-courtier/"
+    },
+    {
+      "title": "Law 24 chapter notes",
+      "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/24-courtier.pdf"
+    },
+    {
+      "title": "Jules Hardouin-Mansart (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jules_Hardouin-Mansart"
+    },
+    {
+      "title": "Saint-Simon as witness to Versailles (History Today)",
+      "url": "https://www.historytoday.com/archive/gossip-or-chronicler-versailles-and-saint-simon"
+    }
+  ],
+  "claims": [
+    "Greene's courtier rules and examples include Mansart, Callisthenes and Beau Brummell (https://www.shortform.com/blog/48-laws-of-power-law-24-play-the-perfect-courtier/)",
+    "Greene says Mansart presented plans with deliberate flaws, often in gardens, for Louis XIV to correct (https://bjpcjp.github.io/pdfs/behavior/48-laws-power/24-courtier.pdf)",
+    "Mansart was a royal architect from 1674 and First Architect from 1681 (https://en.wikipedia.org/wiki/Jules_Hardouin-Mansart)",
+    "Saint-Simon's memoirs are vivid but partisan testimony (https://www.historytoday.com/archive/gossip-or-chronicler-versailles-and-saint-simon)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 24,
+    "of": 48
+  },
+  "idea": "Play the Perfect Courtier",
+  "story": "A courtier lived by the favor of a ruler, in a crowded palace where rivals watched every word. Greene's twenty-fourth law says modern offices are not so different, and offers the courtier's manual.\n\nThe rules are mostly about restraint. Do not boast. Make hard work look easy. Praise sparingly, so your praise is worth something. Get noticed without seeming to push. Suit your manner to the person in front of you. Avoid being the one who carries bad news. Never mock a superior's looks or taste. Criticize rarely and gently, and ask for favors even more rarely. Keep your temper and your face under control.\n\nGreene's cautionary figures broke these rules. Callisthenes spoke bluntly to Alexander the Great and was destroyed. Beau Brummell, the London dandy, made fun of the Prince of Wales's weight, lost royal favor and ended his life poor.\n\nA lot here is simply good manners. Sharing credit, choosing your moment and disagreeing privately make you easier to work with, and none of that requires pretending.\n\nThe trouble starts when polish replaces truth. A team in which nobody will bring bad news finds out about problems too late. Leaders who hear only admiration make worse decisions, and flattery that is too smooth gets noticed. Constant performance is also tiring, and coworkers who sense it may stop trusting you.\n\nSo keep the courtesy and drop the theater. Deliver unwelcome facts with tact, but deliver them. Give your boss credit that is true. The best test is whether you would be comfortable if the person you were charming could hear exactly why you said it.",
+  "lesson": "Tact is a skill worth learning. Flattery that hides real problems protects you for a while and harms everyone who depends on the truth.",
+  "try": "Find one piece of honest praise for a colleague, and one honest concern to raise privately and kindly.",
+  "art": "48-laws/law-24",
+  "anecdote": {
+    "title": "The architect's convenient mistakes",
+    "fromBook": true,
+    "text": "Jules Hardouin-Mansart rose fast under Louis XIV of France. He became a royal architect in 1674 and First Architect in 1681, and he oversaw the great expansion of the palace at Versailles. The king loved building and liked to think he had an eye for it.\n\nGreene's account of how Mansart managed him is delicious. When presenting designs, especially for gardens, Mansart would leave in an obvious flaw. The king would spot it and suggest a fix. Mansart would marvel at the royal insight and call himself a mere pupil beside such a master. Louis felt brilliant, and Mansart kept the commissions.\n\nHow much of this happened is hard to say. The tale goes back largely to the Duc de Saint-Simon, a courtier whose memoirs are wonderfully sharp but often hostile to people he thought had risen above their station. He is not a neutral witness, and no drawing can prove why an error was left in it.\n\nIt also sells Mansart short. Whatever his manners, he had real ability and ran a large, productive studio. The golden dome of the Invalides in Paris and the Hall of Mirrors at Versailles are tied to his name. Flattery may have helped him hold his place, but a courtier who could not build would have had little to present. The lesson is not to plant mistakes. It is that people support ideas they have helped shape."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}
