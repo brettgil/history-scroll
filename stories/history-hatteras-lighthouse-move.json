@@ -1,0 +1,95 @@
+{
+  "id": "history-hatteras-lighthouse-move",
+  "type": "text",
+  "category": "History",
+  "title": "The Lighthouse That Walked Inland",
+  "hook": "The sea was coming for America's tallest brick lighthouse. So they moved it.",
+  "year": "1870–1999",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "lighthouse",
+    "engineering",
+    "north-carolina",
+    "outer-banks",
+    "preservation"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "National Park Service: Moving the Cape Hatteras Lighthouse",
+      "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+    },
+    {
+      "title": "National Park Service: The Move FAQs",
+      "url": "https://www.nps.gov/caha/historyculture/themovefaqs.htm"
+    },
+    {
+      "title": "Coastal Review: the Cape Hatteras Lighthouse move, 20 years on",
+      "url": "https://coastalreview.org/?p=38849"
+    }
+  ],
+  "lesson": "Holding your ground is not the only way to protect something. Sometimes the wiser plan is to move it out of harm's way.",
+  "claims": [
+    "Finished in 1870 about 1,500 feet from the ocean; about 120 feet from it by 1970 (https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm)",
+    "Stood on a floating foundation of yellow pine timbers in fresh water on compacted sand (https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm)",
+    "Groins, beach nourishment and sandbags were tried; in 1936 the lighthouse was abandoned and its light moved to a steel tower (https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm; https://coastalreview.org/?p=38849)",
+    "1988 National Academy of Sciences report reviewed ten options and recommended relocation; NC State endorsed it; Congress began funding in fiscal 1998 (https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm)",
+    "Dare County formed a Save the Lighthouse Committee, opposed the move and lost in court; many feared damage to the tower (https://coastalreview.org/?p=38849; https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm)",
+    "International Chimney Corp. of Buffalo with Expert House Movers; weight 4,830 tons; lifted about 6 feet by hydraulic jacks; rolled on steel beams, 5 feet per push; 60 sensors (https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm)",
+    "Moved 2,900 feet from June 17 to July 9, 1999, over 23 days; cost $11.8 million (https://www.nps.gov/caha/historyculture/themovefaqs.htm; https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm)",
+    "Relit November 13, 1999; now 1,600 feet from the ocean per NPS (FAQ says about 1,500) (https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm; https://www.nps.gov/caha/historyculture/themovefaqs.htm)"
+  ],
+  "body": [
+    "In the summer of 1999, the tallest brick lighthouse in America began to travel. It did not fall, and it was not taken apart. Still standing upright, the Cape Hatteras Lighthouse crept across the sand of North Carolina's Outer Banks, a few feet at a time.",
+    "It had to go somewhere. When the tower was finished in 1870, about 1,500 feet of land lay between it and the ocean. But barrier islands do not stay put. Storms and currents push them slowly toward the mainland. By 1970, the surf was only about 120 feet away. The building that warned ships off a dangerous coast was now in danger itself. It was not only the tower at risk, either. The whole light station, with its keepers' houses and smaller buildings, stood in the path of the water.",
+    "People tried to hold back the sea. Walls of steel called groins were built to trap sand. Sand was pumped onto the beach, and sandbags were piled up. At one low point, in 1936, the government gave up on the tower and moved its light to a steel structure inland.",
+    "In 1988, the National Academy of Sciences studied ten options. Its advice sounded almost absurd: pick up the lighthouse and move it. Many local people hated the idea. They feared the old brick tower would crack or collapse on the way. Dare County fought the plan in court and lost. Engineers at North Carolina State University reviewed the study and agreed with it, and Congress began paying for the work. It was not a quick decision. Years of argument passed between the first advice and the first jack.",
+    "The tower had one strange advantage. It had never been anchored to bedrock. It rested on a mat of yellow pine timbers, soaked in fresh water, on top of packed sand. Crews from International Chimney Corporation and Expert House Movers cut the lighthouse free from its base and set it on a frame of steel. Hydraulic jacks lifted all 4,830 tons about six feet.",
+    "Then the pushing began, on June 17, 1999. Jacks shoved the tower along steel beams, five feet per push. After each push, crews reset the jacks and moved track from behind the lighthouse to the front. Sixty sensors and a weather station watched for trouble, because a tall column of brick does not forgive much tilting or twisting. Visitors came to watch a building that seemed to be going nowhere, and then noticed it had moved.",
+    "The trip took 23 days and covered 2,900 feet. On July 9, the lighthouse reached a thick new foundation of concrete, brick and rock. The keepers' houses and other buildings had already made the journey that spring. The National Park Service put the cost of the move at $11.8 million.",
+    "On November 13, 1999, the light came back on. The tower now stands roughly 1,500 feet or more from the water, about where it was in relation to the sea when it was new. The ocean has not stopped coming. The lighthouse has simply bought itself time, perhaps a century of it. The old foundation stones were not thrown away. Today they sit beside the lighthouse, arranged as a small amphitheater honoring the keepers who once climbed its stairs."
+  ],
+  "gallery": [
+    {
+      "caption": "Cape Hatteras Lighthouse on its new site, photographed in 2017.",
+      "photo": "/home/user/work/photos/history-hatteras-lighthouse-move-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017881574/"
+      },
+      "license": "No known restrictions",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "In 1989, before the move, the ocean shows just behind the lighthouse.",
+      "photo": "/home/user/work/photos/history-hatteras-lighthouse-move-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.582284c/"
+      },
+      "license": "Public domain",
+      "author": "Jack Boucher, Historic American Buildings Survey"
+    },
+    {
+      "caption": "The tower at its old site among the dune grass, 1989.",
+      "photo": "/home/user/work/photos/history-hatteras-lighthouse-move-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.361646c/"
+      },
+      "license": "Public domain",
+      "author": "Jack Boucher, Historic American Buildings Survey"
+    },
+    {
+      "caption": "The lighthouse seen from the beach at sunset, 1989.",
+      "photo": "/home/user/work/photos/history-hatteras-lighthouse-move-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.photos.101892p/"
+      },
+      "license": "Public domain",
+      "author": "Jack Boucher, Historic American Buildings Survey"
+    }
+  ]
+}

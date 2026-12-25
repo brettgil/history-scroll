@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-26",
+  "type": "idea",
+  "category": "Books",
+  "title": "Keep Your Hands Clean",
+  "hook": "The most uncomfortable law so far: let someone else take the blame.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "politics",
+    "blame",
+    "ethics",
+    "italy",
+    "renaissance"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 26 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-26-keep-your-hands-clean/"
+    },
+    {
+      "title": "Law 26 chapter notes",
+      "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/26-clean-hands.pdf"
+    },
+    {
+      "title": "Ramiro de Lorca (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ramiro_de_Lorca"
+    }
+  ],
+  "claims": [
+    "Greene's Law 26 advises using scapegoats and cat's paws (https://www.shortform.com/blog/48-laws-of-power-law-26-keep-your-hands-clean/)",
+    "Greene's examples include Cao Cao's supply officer and Cesare Borgia with Remirro de Orco (https://bjpcjp.github.io/pdfs/behavior/48-laws-power/26-clean-hands.pdf)",
+    "Ramiro governed Romagna from 1501, was arrested December 22, 1502, and executed December 26, 1502 at Cesena; Machiavelli's account in The Prince (https://en.wikipedia.org/wiki/Ramiro_de_Lorca)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 26,
+    "of": 48
+  },
+  "idea": "Keep Your Hands Clean",
+  "story": "Greene's twenty-sixth law has two parts. First, never be seen holding a mistake: if something goes wrong, have someone else to carry the blame. Second, never be seen doing the unpleasant job: use what he calls a cat's paw, a person who does it for you, sometimes without realizing it. The phrase comes from an old fable about a monkey that gets a cat to pull chestnuts out of a fire.\n\nHis reasoning is that reputation depends more on appearance than on the full record. Excuses and apologies invite people to question your competence. A visible culprit gives anger somewhere to go. Among his examples is the Chinese general Cao Cao, who is said to have blamed a supply officer for a food shortage and had him executed to calm the troops, although the officer had followed orders.\n\nIt is worth knowing this pattern exists. Organizations sometimes fire a junior person for a decision made higher up, or push someone forward to announce bad news. Recognizing it can stop you from becoming the cat's paw. Put instructions in writing and ask who approved them.\n\nAs a plan for your own conduct, it is plainly wrong. Framing someone harms a real person, and arranging for others to do your dirty work can still make you legally responsible. It also tends to unravel, because scapegoats talk and helpers keep records. Once people learn that you shift blame, nobody competent wants to stand near you.\n\nOwning a mistake early and saying what you will fix usually costs less than a cover-up discovered later. Greene treats that as a risky exception. For most of us it should be the rule.",
+  "lesson": "Learn to spot blame-shifting so it does not land on you. Do not practice it: own your decisions, especially the unpleasant ones.",
+  "try": "Before your next risky task, confirm in writing what you were asked to do and who approved it.",
+  "art": "48-laws/law-26",
+  "anecdote": {
+    "title": "The governor in the square",
+    "fromBook": true,
+    "text": "Around 1501, Cesare Borgia, son of Pope Alexander VI, needed to bring order to the Romagna, a lawless region of Italy he had conquered. He put a tough deputy in charge, Ramiro de Lorca, whom Machiavelli calls Remirro de Orco. Ramiro restored order by brutal means and was widely hated for it.\n\nThen Borgia turned on him. Ramiro was arrested on December 22, 1502. Days later, on December 26, the people of Cesena found his body in the main square, cut in two. Machiavelli, who was serving as a Florentine envoy to Borgia, wrote in The Prince that the sight left the people both satisfied and stunned. The message was that any cruelty had come from the deputy, and that the ruler had now punished it.\n\nGreene uses this as a textbook case: give the harsh work to someone else, then remove that person and collect the gratitude.\n\nMachiavelli's reading is famous, but it may not be the whole story. Ramiro was also suspected of corruption and of links to a plot against Borgia, and a ruler who had just faced a revolt by his own captains had reasons to strike for his own safety. A confession obtained under torture settles little. The calculated-scapegoat version is plausible, not proven.\n\nIt also did not buy lasting security. Within about a year Borgia's father was dead, and his power in Italy collapsed."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

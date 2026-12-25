@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-21",
+  "type": "idea",
+  "category": "Books",
+  "title": "Seem Dumber Than Your Mark",
+  "hook": "Greene says nothing lowers a person's guard like feeling smarter than you.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "persuasion",
+    "deception",
+    "gold rush",
+    "fraud",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 21 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-21-play-a-sucker-to-catch-a-sucker-seem-dumber-than-your-mark/"
+    },
+    {
+      "title": "The Great Diamond Hoax of 1872 (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/history/the-great-diamond-hoax-of-1872-2630188/"
+    },
+    {
+      "title": "Great Diamond Hoax (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Great_Diamond_Hoax"
+    }
+  ],
+  "claims": [
+    "Greene's Law 21 examples include Bismarck's card games with Count Blome and the diamond swindlers posing as rubes (https://www.shortform.com/blog/48-laws-of-power-law-21-play-a-sucker-to-catch-a-sucker-seem-dumber-than-your-mark/)",
+    "Arnold and Slack bought about $20,000 of rough stones in London in 1871; Arnold feigned reluctance; he later settled with investor William Lent for $150,000; Arnold's take about $550,000 before expenses (https://www.smithsonianmag.com/history/the-great-diamond-hoax-of-1872-2630188/)",
+    "Tiffany appraised stones at $150,000; Henry Janin inspected the site in June 1872; Clarence King declared it a fraud in November 1872 (https://en.wikipedia.org/wiki/Great_Diamond_Hoax)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 21,
+    "of": 48
+  },
+  "idea": "Seem Dumber Than Your Mark",
+  "story": "Greene's twenty-first law rests on a soft spot almost everyone has. Nobody likes to feel less intelligent than the person across the table. So if you let someone believe they are the sharp one and you are a bit slow, they stop looking for a plan. Why guard against a person who can barely keep up? Their attention moves to how they might use you, and away from what you might be doing to them.\n\nGreene's advice follows from that. Do not show off your knowledge or taste. Let others feel more sophisticated than you. He illustrates it with Otto von Bismarck, who is said to have played cards recklessly so an Austrian negotiator would read him as careless, and with swindlers who posed as simple country men.\n\nThere is something ordinary and honest inside the idea. A new employee who asks basic questions often learns more than one who bluffs. A good interviewer says, \"walk me through that again,\" and hears details that an expert act would have shut down. Listening without competing for the smartest seat is a real skill.\n\nPretending in order to mislead is another matter. It is the working method of a con, and in business dealings, lying about what you know or want can become fraud. It also backfires. People who seem slow get passed over, talked down to and left out of decisions. When the act is discovered, everything you said before is suspect.\n\nThe most useful way to read this law is as a warning. The moment you feel certain someone is too simple to fool you is a good moment to check the facts yourself.",
+  "lesson": "Feeling like the smart one can switch off your caution. Ask plain questions to learn, never to set a trap, and verify claims whoever brings them.",
+  "try": "In your next meeting, ask one basic question you would normally hide, then listen to the whole answer.",
+  "art": "48-laws/law-21",
+  "anecdote": {
+    "title": "The diamonds in the desert",
+    "fromBook": true,
+    "text": "In the early 1870s, two Kentucky-born prospectors, Philip Arnold and John Slack, turned up in San Francisco with a bag of rough stones. They seemed rough themselves, and in no hurry to talk. Arnold acted reluctant to share the secret of where the gems came from. Important men pushed their way in.\n\nBehind the act was careful work. The pair had bought about $20,000 worth of cheap rough gems in London, then scattered stones across a remote site in the American West. Charles Tiffany's firm put a high value on a sample, though it knew cut gems far better than rough ones. A respected mining engineer, Henry Janin, visited in June 1872 and was convinced. Investors poured in money, and Arnold walked away with several hundred thousand dollars.\n\nThe geologist Clarence King spoiled it. His survey knew that country. His team examined the ground, found the site had been salted, and he declared it a fraud that November. Arnold went home to Kentucky and later paid one investor $150,000 to settle a lawsuit.\n\nGreene credits the swindlers' success to seeming like rubes. That surely helped. But it was not the whole trick. The victims also had expert opinions that were badly wrong, and a strong wish to be first into the next great bonanza."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

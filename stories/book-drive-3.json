@@ -1,0 +1,64 @@
+{
+  "id": "book-drive-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Mastery",
+  "hook": "Getting better at something that matters can be its own reward, even though you never quite arrive.",
+  "year": "2009",
+  "added": "2026-12-25",
+  "tags": [
+    "motivation",
+    "mastery",
+    "practice",
+    "grit",
+    "military",
+    "psychology"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Drive (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+      "title": "Flow research (University of Chicago Magazine)",
+      "url": "https://mag.uchicago.edu/node/7127"
+    },
+    {
+      "title": "Much ado about grit, meta-analysis (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27845531/"
+    },
+    {
+      "title": "What predicts success at West Point, 2019 (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6876246"
+    },
+    {
+      "title": "Predicting success (University of Pennsylvania Almanac)",
+      "url": "https://almanac.upenn.edu/articles/predicting-success"
+    }
+  ],
+  "claims": [
+    "Flow sits between boredom and anxiety, where challenge matches skill (https://mag.uchicago.edu/node/7127)",
+    "2007 work: grit predicted which West Point cadets finished summer training, better than the Whole Candidate Score (https://almanac.upenn.edu/articles/predicting-success; https://gwern.net/doc/psychology/personality/conscientiousness/2007-duckworth.pdf)",
+    "2019 study of more than 11,000 cadets: cognitive ability best predicted academic and military grades; grit helped predict completing Beast Barracks (https://pmc.ncbi.nlm.nih.gov/articles/PMC6876246)",
+    "Meta-analysis found grit only modestly related to performance and very strongly correlated with conscientiousness (https://pubmed.ncbi.nlm.nih.gov/27845531/; https://www.gwern.net/doc/psychology/personality/conscientiousness/2016-crede.pdf)"
+  ],
+  "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Mastery",
+  "story": "Pink's second ingredient is mastery, the urge to get better at something that matters. He says controlling work produces compliance, but mastery needs engagement.\n\nHe draws on Mihaly Csikszentmihalyi's idea of flow, the state of being so absorbed that time slips by. It tends to show up when a challenge sits just at the edge of your ability. Too easy and you are bored. Too hard and you are anxious. Good tasks come with clear goals and quick feedback, which is why a climbing wall or a piano piece can hold someone for hours.\n\nFlow is a moment; mastery takes years. Pink gives it three rules. It is a mindset: borrowing from Carol Dweck, he says people who believe abilities can grow are more willing to struggle. It is a pain: it requires long, dull, effortful practice. And it is an asymptote, a line a curve approaches but never touches. You can keep getting closer and never fully arrive, which is both frustrating and the reason it stays interesting.\n\nThe picture is appealing, with some caution needed. Flow is mostly measured by what people report about themselves. Feeling absorbed does not guarantee improvement, since hard practice is often not enjoyable at all. Growth-mindset programs have shown smaller effects in large trials than early enthusiasm suggested. And not every job can be redesigned to be absorbing, especially one with little room to choose tasks.\n\nStill, the direction is useful. Seek work slightly harder than comfortable, find a way to see how you are doing, and expect the climb to stay unfinished.",
+  "lesson": "Look for the stretch zone: hard enough to demand attention, possible enough to keep going. Expect effort, and expect never to be finished.",
+  "try": "Make one routine task slightly harder, set a clear goal, and check your result right away.",
+  "art": "drive/mastery",
+  "anecdote": {
+    "title": "Surviving Beast Barracks",
+    "fromBook": true,
+    "text": "Before their first year at West Point, new cadets at the United States Military Academy go through a grueling summer of training known as Beast Barracks. Getting admitted is already very hard. Some still quit that summer.\n\nThe Army had a detailed score built from grades, test results, leadership and fitness. The psychologist Angela Duckworth and colleagues tried something far simpler: a short questionnaire about grit, meaning passion and perseverance toward long-term goals. It asked things like whether people finish what they start. In their study, grit predicted who would make it through the summer better than the Academy's composite score did.\n\nPink uses the finding to argue that mastery belongs to people who keep going through the painful parts.\n\nThe result holds up, within limits. A much larger follow-up, published in 2019 with more than 11,000 cadets, again found that grittier cadets were more likely to finish the summer. But thinking ability was the strongest predictor of academic and military grades, and physical ability also mattered. A broad review of grit studies found that its link with performance is modest, and that it overlaps heavily with conscientiousness, an older and well-studied trait.\n\nNote too that most cadets finish Beast Barracks, grit score or not. A questionnaire can find a pattern across a group without telling you much about any one person. Perseverance counts. It is one ingredient, not the whole recipe."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "book-drive-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "When Carrots and Sticks Backfire",
+  "hook": "A bigger reward can sometimes make people worse at the very thing you are paying for.",
+  "year": "2009",
+  "added": "2026-12-25",
+  "tags": [
+    "motivation",
+    "rewards",
+    "psychology",
+    "work",
+    "experiments"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Drive (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/301674/drive-by-daniel-h-pink/"
+    },
+    {
+      "title": "Candle problem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Candle_problem"
+    },
+    {
+      "title": "Deci's 1971 puzzle study revisited (Self-Determination Theory)",
+      "url": "https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf"
+    },
+    {
+      "title": "Deci, Koestner and Ryan review of reward research, 2001",
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf"
+    },
+    {
+      "title": "A competing view of reward effects (Behavior Analyst)",
+      "url": "https://link.springer.com/doi/10.1007/BF03392017"
+    }
+  ],
+  "claims": [
+    "Deci's 1971 Soma study: 24 participants, $1 per puzzle, free-choice time fell after pay stopped; effect marginal and study underpowered (https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf)",
+    "Glucksberg 1962: prizes of $5 or $20; rewarded subjects did worse with filled boxes; empty boxes made the task easier (https://en.wikipedia.org/wiki/Candle_problem)",
+    "Deci, Koestner and Ryan find expected tangible rewards reduce intrinsic motivation (https://selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf)",
+    "Cameron and colleagues argue pervasive negative effects are a myth (https://link.springer.com/doi/10.1007/BF03392017)",
+    "A 40-year meta-analysis found incentives better predicted performance quantity, intrinsic motivation better predicted quality (https://hillkm.com/EDUC_712/Cerasoli_Nicklin_Ford_2014.pdf)"
+  ],
+  "book": {
+    "id": "drive",
+    "title": "Drive",
+    "author": "Daniel H. Pink",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "When Carrots and Sticks Backfire",
+  "story": "Pink describes motivation as a kind of operating system with versions. The first ran on survival. The second, which he calls Motivation 2.0, runs on rewards and punishments: pay more for what you want, penalize what you do not. It works tolerably for simple, repetitive jobs with a clear path to the answer. Pink argues it fails for much modern work, which asks people to solve fuzzy problems and invent things. He calls for Motivation 3.0, built on the drive to do something because it is interesting or worthwhile.\n\nA key experiment came from the psychologist Edward Deci around 1970. Students worked on Soma puzzles, sets of blocks that fit into shapes. Some were paid $1 per solved puzzle for one session, then told the money had run out. When they thought nobody was watching, they played with the puzzles noticeably less than before. Pay seemed to turn play into a job. Pink's point is that \"if you do this, then you get that\" rewards can narrow attention, encourage shortcuts and crowd out interest.\n\nHandle the claim with care. Deci's first study was small, with 24 people and a modest result. Researchers have argued for decades over how large the effect is. Deci and colleagues report that expected, tangible rewards reliably reduce interest in tasks people already enjoy. Judy Cameron, W. David Pierce and others conclude that the harm is narrower and easy to avoid, and that praise often helps.\n\nMoney also still matters. Pink says so himself: pay people enough and fairly that it stops being a worry. After that, be wary of dangling prizes over work that needs real thought.",
+  "lesson": "Rewards are a tool with side effects. Use them for routine work, pay fairly, and do not assume a bonus will buy creativity or interest.",
+  "try": "Pick one task you bribe yourself to do. Try making it interesting or meaningful instead, for one week.",
+  "art": "drive/carrots",
+  "anecdote": {
+    "title": "The candle and the box",
+    "fromBook": true,
+    "text": "Here is a puzzle. You are given a candle, a box of thumbtacks and some matches. Fix the candle to the wall so wax does not drip on the table. The trick is to empty the box, tack it to the wall and stand the candle inside. The box is not just packaging. The psychologist Karl Duncker devised the problem to study how hard that shift can be.\n\nIn the early 1960s, Sam Glucksberg added money. Some people were told they could win $5 or $20 for solving it quickly. Others were offered nothing. With the tacks sitting inside the box, the people chasing money did worse. In Pink's telling, they took about three and a half minutes longer. The prize seemed to keep their eyes on the obvious objects.\n\nThen came the twist. When the tacks were laid outside the box, so the box was plainly a usable thing, the puzzle became easier, and the incentive helped people go faster.\n\nThat is Pink's lesson: rewards sharpen focus, which helps when the route is clear and hurts when you need to look sideways.\n\nThe experiment is real and striking, but it is one small laboratory puzzle. It cannot tell a company how every bonus will work. Later studies of pay and performance find a mixed picture, with incentives often raising output, especially in quantity, while interest and quality depend heavily on how the reward is designed."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

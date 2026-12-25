@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-25",
+  "type": "idea",
+  "category": "Books",
+  "title": "Re-Create Yourself",
+  "hook": "You do not have to keep the role other people handed you.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "identity",
+    "reinvention",
+    "writers",
+    "france",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 25 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-25-recreate-yourself/"
+    },
+    {
+      "title": "George Sand (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/George_Sand"
+    },
+    {
+      "title": "When George Sand hit the town in men's clothes (Literary Hub)",
+      "url": "https://lithub.com/when-george-sand-hit-the-town-in-mens-clothes/"
+    }
+  ],
+  "claims": [
+    "Greene's Law 25 examples include Julius Caesar and George Sand (https://www.shortform.com/blog/48-laws-of-power-law-25-recreate-yourself/)",
+    "Born Aurore Dupin 1804; married 1822; left for Paris life in 1831; pen name from Jules Sandeau; Indiana 1832; legal separation 1835 (https://en.wikipedia.org/wiki/George_Sand)",
+    "Sand wore men's clothes in Paris, partly for cost and freedom of movement (https://lithub.com/when-george-sand-hit-the-town-in-mens-clothes/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 25,
+    "of": 48
+  },
+  "idea": "Re-Create Yourself",
+  "story": "Greene's twenty-fifth law says that if you do not shape your public self, other people will do it for you. Do not simply accept the part your family, job or class assigned. Choose a character, he says, and play it with care.\n\nHis advice borrows from the theater. Think about how you enter a room and when you leave it. Build some suspense. Use a memorable gesture or image. Control your emotions so you can show them when they serve you, not only when they leak out. Julius Caesar is one of his models: a politician who staged his public life with great flair and made bold moments, like crossing the Rubicon, look like scenes in a drama he was directing.\n\nThe core idea can be freeing. Many people stay shy, scattered or \"the quiet one\" because that is what others expect. Habits and presentation can change, and acting a little more confident is often how confidence starts.\n\nGreene sees almost no downside beyond acting badly. There is more than that. An invented persona that claims degrees, experience or victories you never had is not reinvention; it is lying, and it tends to collapse. Heavy stagecraft can look vain. A role you cannot drop may leave friends unsure who they know. And image wears thin if nothing stands behind it. Caesar's theater was backed by armies and political skill, and it did not save him from the colleagues who killed him.\n\nA sound version is to decide who you want to become, then collect the evidence. Change how you present yourself, and also do the work that makes the presentation true.",
+  "lesson": "You can outgrow an old label. Reinvent through real habits and work, not invented facts.",
+  "try": "Name one label you have outgrown. Do one visible thing this week that the new version of you would do.",
+  "art": "48-laws/law-25",
+  "anecdote": {
+    "title": "Aurore becomes George",
+    "fromBook": true,
+    "text": "Aurore Dupin was born in Paris in 1804 and married Casimir Dudevant at 18. The marriage was unhappy. In 1831 she began spending much of her time in Paris, determined to earn her living by writing, in a literary world run by men.\n\nShe worked first with a young writer, Jules Sandeau, and they signed as J. Sand. Then she took a name of her own, George Sand. Her novel Indiana, published under it in 1832, was a success and made the name famous. She often wore men's clothes, which were cheaper and tougher than fashionable dresses and let her move around the city and into places where women were unwelcome. She smoked, took lovers and wrote at a tremendous pace. A legal separation from her husband followed in the mid-1830s.\n\nGreene calls this a masterful act of self-creation, and it was bold. But it was less of a finished script than the telling suggests. The pen name grew partly out of her collaboration with Sandeau, and the clothes answered practical problems as well as making a statement. She improvised.\n\nThe persona also had a price. Admirers praised her, while some well-known writers attacked her harshly for stepping outside what a woman was supposed to be. What kept George Sand alive for decades was not the costume. It was a huge body of work that readers wanted."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}
