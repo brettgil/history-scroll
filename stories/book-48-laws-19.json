@@ -1,0 +1,54 @@
+{
+  "id": "book-48-laws-19",
+  "type": "idea",
+  "category": "Books",
+  "title": "Know Who You Are Dealing With",
+  "hook": "The same trick or insult that one person shrugs off, another may spend years repaying.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "judgment",
+    "diplomacy",
+    "mongols",
+    "central-asia",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 19 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-19-know-who-youre-dealing-with-do-not-offend-the-wrong-person/"
+    },
+    {
+      "title": "Inalchuq and the Otrar caravan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inalchuq"
+    }
+  ],
+  "claims": [
+    "Greene uses the shah who insulted Genghis Khan, a swindled rancher and Henry Ford for Law 19 (https://www.shortform.com/blog/48-laws-of-power-law-19-know-who-youre-dealing-with-do-not-offend-the-wrong-person/)",
+    "1218: caravan of about 450 killed at Otrar by Inalchuq with the shah's assent; an envoy beheaded, two shaved; invasion followed; molten silver execution possibly apocryphal (https://en.wikipedia.org/wiki/Inalchuq)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 19,
+    "of": 48
+  },
+  "idea": "Know Who You Are Dealing With",
+  "story": "Greene's nineteenth law says that people are not interchangeable. A move that works on one person can bring disaster from another. Some take a loss and move on. Others brood over a small slight for years and have the patience and means to strike back. So before you deceive, outmaneuver or dismiss someone, find out who they are.\n\nGreene sketches several dangerous types, including the proud person who cannot bear to look small, the insecure one who nurses grievances and the deeply suspicious one who sees plots everywhere. He also warns against judging by appearances. A quiet, plainly dressed or junior person may have powerful friends or a long memory. And instinct is a poor guide. You need facts about how this person has behaved before.\n\nThe practical wisdom is sound. Look up a business partner's track record. Ask how a new colleague has handled disagreement. Learn what matters to the other side before a negotiation, including what they would regard as an insult.\n\nWhere the chapter goes wrong is in the frame. It can read as advice on choosing safer victims, as if cheating were fine so long as the target will not retaliate. That is not prudence. It is preying on people who cannot defend themselves. Sorting strangers into types can also become its own mistake, since a quick label often reflects prejudice more than knowledge.\n\nA better rule is to treat everyone with basic respect, then add care where the history calls for it. Courtesy is cheap insurance, and it does not depend on your guess about who can hurt you.",
+  "lesson": "Learn about people before you take risks with them. Better still, give nobody a good reason to want revenge.",
+  "try": "Before your next important negotiation, spend ten minutes learning how the other person has handled past disagreements.",
+  "art": "48-laws/law-19",
+  "anecdote": {
+    "title": "The caravan at Otrar",
+    "fromBook": true,
+    "text": "In the early 1200s the Khwarazmian Empire stretched across much of Central Asia and Iran, ruled by Shah Muhammad II. To the east, Genghis Khan had built a new Mongol power. In 1218 a large trade caravan connected to the Khan arrived at the border city of Otrar, with about 450 people by the usual account.\n\nThe governor, Inalchuq, arrested them as spies. They were killed, with the shah's approval, and their goods were sold. Genghis Khan did not strike at once. He sent three envoys to demand that the governor be handed over. Muhammad had one put to death and had the beards of the other two shaved, a deep humiliation.\n\nWar followed. The Mongols invaded in 1219 and within a few years had wrecked the empire and several of its great cities, with enormous loss of civilian life. The shah fled and died on an island in the Caspian Sea. Inalchuq was captured and executed. The tale that molten silver was poured into him may well be a later invention.\n\nGreene treats this as a ruler misjudging an opponent. That is fair, though the Khan was expanding anyway, and some of the caravan may indeed have been gathering information. The numbers come from medieval chroniclers and should be handled with caution. And no insult can justify the slaughter that answered it."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

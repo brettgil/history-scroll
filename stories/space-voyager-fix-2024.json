@@ -1,0 +1,102 @@
+{
+  "id": "space-voyager-fix-2024",
+  "type": "text",
+  "category": "Space",
+  "title": "Fixing a Computer 15 Billion Miles Away",
+  "hook": "Voyager 1 began talking nonsense. The broken part could never be replaced.",
+  "year": "2023–2026",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "voyager",
+    "nasa",
+    "deep-space",
+    "troubleshooting",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: Engineers pinpoint cause of Voyager 1 issue",
+      "url": "https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/"
+    },
+    {
+      "title": "JPL: Voyager 1 resumes sending engineering updates",
+      "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/"
+    },
+    {
+      "title": "Scientific American: Voyager 1 safely resumes all science observations",
+      "url": "https://www.scientificamerican.com/article/voyager-1-is-back-nasa-spacecraft-safely-resumes-all-science-observations/"
+    },
+    {
+      "title": "NASA Voyager blog",
+      "url": "https://science.nasa.gov/blogs/voyager/feed/"
+    },
+    {
+      "title": "NASA: Voyager 1 returns science data to Earth again (Dec. 22, 2026)",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+    }
+  ],
+  "lesson": "When you cannot replace the broken part, find out exactly what broke. A precise diagnosis can turn an impossible repair into a rearranging job.",
+  "claims": [
+    "Since November 2023 Voyager 1 sent unreadable science and engineering data because of corrupted flight data subsystem memory (https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/)",
+    "Launched 1977; visited Jupiter and Saturn (https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/)",
+    "Early March 2024 'poke' command returned a memory readout; about 3% corrupted; one chip suspected, possibly a particle hit or age after 46 years (https://science.nasa.gov/blogs/voyager/2024/04/04/engineers-pinpoint-cause-of-voyager-1-issue-are-working-on-solution/)",
+    "Data lost Nov. 14, 2023; code split into sections and moved; engineering code sent April 18; usable data April 20, 2024; 22.5 hours each way; over 15 billion miles (https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/)",
+    "Science data resumed in May 2024; plasma wave and magnetometer first, two other instruments needed more work before all were normal (https://www.scientificamerican.com/article/voyager-1-is-back-nasa-spacecraft-safely-resumes-all-science-observations/)",
+    "Cosmic ray instrument off Feb. 2025, charged particle instrument off April 2026; older roll thrusters revived 2025; 'Big Bang' power swap on Voyager 1 finished early September 2026 (https://science.nasa.gov/blogs/voyager/feed/)",
+    "Nov. 14, 2026 data stopped; engineering data Dec. 8; science data reached Earth Dec. 19; just over one light-day away; clock fixes planned early 2027 (https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/)"
+  ],
+  "body": [
+    "In November 2023, the most distant machine ever built by humans stopped making sense. Voyager 1 was still calling home. But the science and engineering data it sent could not be read. It was a little like a phone call from an old friend who had started speaking in static. For the engineers on Earth, it was a puzzle with a very long wait built into every move.",
+    "Voyager 1 left Earth in 1977. It flew past Jupiter and Saturn, then kept going, out into the space between the stars. No one could visit it. No one could swap a part. Its computers were designed in the 1970s. Its sister ship, Voyager 2, was still working normally. Voyager 1 was more than 15 billion miles from Earth, farther than any other spacecraft.",
+    "The team at NASA's Jet Propulsion Laboratory suspected one of those computers, the flight data subsystem. Its job is to package information before the radio sends it to Earth. In early March 2024, they sent a command that nudged it into reading out its own memory. Think of it as asking a patient to describe exactly what they remember. The answer came back as a copy of the software and settings stored inside.",
+    "The readout showed the problem. About 3 percent of that memory was damaged. The likely culprit was a single failed chip. Perhaps a particle from space had struck it. Perhaps, after 46 years, it had simply worn out. The chip held part of the software the computer needed to do its job.",
+    "The chip could not be repaired. So the engineers decided to move the code somewhere else. No open space was big enough to take it whole. They cut it into pieces, tucked the pieces into different corners of memory, and rewrote the references so everything would still work together. Nothing could be tested by hand on the real machine. A mistake might leave the computer in worse shape than before.",
+    "On April 18, they sent the first piece of the fix. Each signal took about 22 and a half hours to reach the spacecraft, then just as long to come back. On April 20, the team received clear health reports from Voyager 1 for the first time in five months. Science data began returning in May, and more repairs brought all of its working instruments back. That meant about two days of waiting to learn whether a command had worked.",
+    "The struggle has not ended. Voyager's power supply shrinks every year. Engineers switched off one instrument in 2025 and another in 2026, revived a set of old thrusters, and swapped several devices for ones that use less power. Each choice trades one ability for another, so that the spacecraft stays warm enough and powered enough to keep talking.",
+    "In November 2026, the data stopped again. The team reset the same computer, and by December 19 science was flowing once more. By then Voyager 1 was more than one light-day away. More fixes are planned for 2027. A machine built in the 1970s is still answering, and people are still finding ways to listen. The team's work is part repair and part patience: read the clues, send a careful message, and wait."
+  ],
+  "gallery": [
+    {
+      "caption": "An artist's concept of a Voyager spacecraft speeding through space.",
+      "photo": "/home/user/work/photos/space-voyager-fix-2024-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA26353"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
+    },
+    {
+      "caption": "A model of the Voyager design, with its large dish antenna.",
+      "photo": "/home/user/work/photos/space-voyager-fix-2024-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA14111"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
+    },
+    {
+      "caption": "Voyager 1 lifts off from Florida in 1977.",
+      "photo": "/home/user/work/photos/space-voyager-fix-2024-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA21746"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/KSC"
+    },
+    {
+      "caption": "In 1977, a technician prepares the Golden Record that each Voyager carries.",
+      "photo": "/home/user/work/photos/space-voyager-fix-2024-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA21741"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
+    }
+  ]
+}

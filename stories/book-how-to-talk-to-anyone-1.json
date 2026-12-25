@@ -1,0 +1,64 @@
+{
+  "id": "book-how-to-talk-to-anyone-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Let Your Smile Arrive Slowly",
+  "hook": "A smile that appears a beat late can feel like it is meant for one person.",
+  "year": "2003",
+  "added": "2026-12-25",
+  "tags": [
+    "communication",
+    "first-impressions",
+    "smiling",
+    "psychology",
+    "france",
+    "science"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Derek Sivers, notes on How to Talk to Anyone",
+      "url": "https://sive.rs/book/HowToTalkToAnyone"
+    },
+    {
+      "title": "How to Talk to Anyone, study guide summary (SuperSummary)",
+      "url": "https://www.supersummary.com/how-to-talk-to-anyone/summary"
+    },
+    {
+      "title": "Smile dynamics study, Krumhuber and colleagues (Cardiff ORCA)",
+      "url": "https://orca.cardiff.ac.uk/32790"
+    },
+    {
+      "title": "Guillaume Duchenne (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guillaume_Duchenne"
+    },
+    {
+      "title": "Smiling eyes and true happiness (Carnegie Mellon)",
+      "url": "https://www.cmu.edu/news/stories/archives/2021/january/smiling-eyes.html"
+    }
+  ],
+  "claims": [
+    "Lowndes's Flooding Smile: pause, then let a warm smile spread (https://sive.rs/book/HowToTalkToAnyone)",
+    "100 participants rated computer faces; slow-onset smiles judged more positively (https://orca.cardiff.ac.uk/32790; https://www.spring.org.uk/2007/05/slow-smile-attracts.php)",
+    "Duchenne, 1862: electrical stimulation, smiles involving eye muscles (https://en.wikipedia.org/wiki/Guillaume_Duchenne)",
+    "Eye-crinkling smiles are not a reliable sign of happiness (https://www.cmu.edu/news/stories/archives/2021/january/smiling-eyes.html)"
+  ],
+  "book": {
+    "id": "how-to-talk-to-anyone",
+    "title": "How to Talk to Anyone",
+    "author": "Leil Lowndes",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Let Your Smile Arrive Slowly",
+  "story": "Leil Lowndes, a communications coach, opens her toolkit with the face. Many people switch on a full smile the instant they meet someone, and use the same one for everybody. Her alternative, which she calls the flooding smile, is to wait. Look at the person for about a second, take them in, and only then let a warm smile spread across your face and into your eyes.\n\nThe thinking is that timing carries meaning. An automatic grin looks like a habit. One that grows after you have actually seen the person looks like a response to them. The short delay suggests that something about them caused it.\n\nHer evidence is mostly coaching experience, but there is some support from research. Eva Krumhuber and colleagues showed 100 people computer-generated faces whose smiles formed either quickly or slowly. The slow ones drew more favorable judgments, including about trustworthiness and attractiveness. That is a finding about animated faces on a screen, not proof that pausing at a party will win you friends.\n\nThe trick also has obvious ways to fail. A pause that runs too long looks cold, and a slow smile performed on purpose can look rehearsed or even creepy. Customs about smiling at strangers differ between places and people. Some people smile quickly because they are nervous or simply cheerful, and there is nothing dishonest about that.\n\nThe useful part may be the pause itself. If you really look at someone before reacting, your expression has a chance to be about them instead of about getting the greeting over with.",
+  "lesson": "Attention first, expression second. A smile works best when it is a response to the person in front of you, not a mask.",
+  "try": "At your next greeting, look at the person for one beat, notice something real, then let your smile come.",
+  "art": "how-to-talk-to-anyone/smile",
+  "anecdote": {
+    "title": "The doctor who mapped a smile",
+    "fromBook": false,
+    "text": "In the mid-1800s a French doctor, Guillaume Duchenne de Boulogne, set out to learn which muscles produce which expressions. His method sounds alarming today. He pressed electrical probes against people's faces and made individual muscles contract, then photographed the results. His best-known model was an older man with little feeling in his face, so the current did not hurt him.\n\nDuchenne noticed something about smiles. He could pull up the corners of the mouth with electricity, but the result did not look like real joy. A smile that seemed genuine also involved the muscles around the eyes. He published his work in 1862, and Charles Darwin later used some of the pictures in his own book on emotional expression. Smiles that crinkle the eyes are still called Duchenne smiles.\n\nThis is where the popular version usually stops: real smiles reach the eyes, fake ones do not. Newer work says it is not that simple. A Carnegie Mellon study found that the eye-crinkling kind showed up in most smiles whether or not people reported positive feelings, and seemed tied to how big the smile was. Observers still read it as happier.\n\nSo a smile that reaches the eyes can change how you come across. It is not a lie detector, for yours or anyone else's."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

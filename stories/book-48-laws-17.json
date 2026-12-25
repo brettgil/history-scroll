@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-17",
+  "type": "idea",
+  "category": "Books",
+  "title": "Cultivate an Air of Unpredictability",
+  "hook": "When a rival cannot guess your next move, they may wear themselves out trying.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "strategy",
+    "chess",
+    "psychology",
+    "iceland",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 17 summary (LitCharts)",
+      "url": "https://www.litcharts.com/lit/the-48-laws-of-power/law-17"
+    },
+    {
+      "title": "World Chess Championship 1972 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1972"
+    },
+    {
+      "title": "Fischer vs. Spassky, game 3, 50 years on (Chess.com)",
+      "url": "https://www.chess.com/article/view/50-year-anniversary-fischer-spassky-game-3"
+    }
+  ],
+  "claims": [
+    "Greene uses Fischer and Spassky, 1972, for Law 17 (https://www.litcharts.com/lit/the-48-laws-of-power/law-17)",
+    "Game 2 forfeit, 1.c4 in game 6 and Spassky applauding, 12.5-8.5 final, no title defense in 1975 (https://en.wikipedia.org/wiki/World_Chess_Championship_1972)",
+    "Spassky agreed to play game 3 in a back room; Fischer's first win against him (https://www.chess.com/article/view/50-year-anniversary-fischer-spassky-game-3)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 17,
+    "of": 48
+  },
+  "idea": "Cultivate an Air of Unpredictability",
+  "story": "Greene's seventeenth law says that people feel safer when they can predict you. They learn your habits, plan around them and use them against you. Break the pattern now and then, and they lose that comfort. They start guessing, second-guessing and reading meaning into every move. That effort drains attention they could have spent on their own plans.\n\nGreene presents this as especially useful for the weaker side. If you cannot overpower an opponent, you may still be able to unsettle one. A negotiator who does not open in the usual way, or a team that tries an unfamiliar tactic, forces the other side to think again instead of running a rehearsed script.\n\nIn games and sports this is ordinary good strategy. A tennis player who always serves to the same corner is easy to beat. Chess players prepare surprise openings. Poker players vary their choices so a pattern cannot be read.\n\nOutside of contests, the law turns sour quickly. A boss whose mood cannot be predicted does not earn respect. Employees spend their energy protecting themselves, hide bad news and leave when they can. In families, erratic behavior that keeps others on edge is a source of real harm. Greene's phrase for the effect involves terror, and that word should be taken as a warning.\n\nThere is also the cost to yourself. Allies need to know you will keep your word. The best rule may be to stay completely reliable about promises and values while staying flexible about tactics. Surprise your competitors, not the people who depend on you.",
+  "lesson": "Vary your methods when you face a real opponent. Keep your commitments predictable, because trust cannot survive constant surprise.",
+  "try": "In your next game or negotiation, change one habit your opponent expects. Keep every promise you have made.",
+  "art": "48-laws/law-17",
+  "anecdote": {
+    "title": "Fischer unsettles Spassky",
+    "fromBook": true,
+    "text": "In 1972 the American Bobby Fischer challenged the Soviet world champion, Boris Spassky, in Reykjavik, Iceland. It was chess played in the middle of the Cold War, and Fischer had never beaten Spassky.\n\nFischer arrived late and complained about money, cameras and conditions. He lost the first game. Then he refused to appear for the second and forfeited it, falling behind 2-0. Many expected him to fly home. Instead Spassky agreed to play the third game in a small back room away from the audience, and Fischer won it.\n\nThe surprises continued on the board. Fischer had opened almost all his serious games the same way. In game six he began with a different pawn, steering into positions nobody expected from him, and won so well that Spassky joined the applause. Fischer took the match 12½ to 8½. As the losses mounted, the Soviet side even raised suspicions of hidden electronic or chemical interference.\n\nGreene sees a campaign to shatter Spassky's composure. The record is less tidy. Fischer's demands often looked like genuine anxiety and stubbornness, not a calculated script, and he later refused to defend his title in 1975. He also won because he played superb chess. And Spassky's sporting decision to accept the back room helped his challenger more than any mystery did."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "ocean-marie-tharp",
+  "type": "text",
+  "category": "Oceans",
+  "title": "She Mapped the Floor of the Ocean",
+  "hook": "Marie Tharp found a giant valley under the sea. It was first dismissed as 'girl talk.'",
+  "year": "1952–1977",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "marie-tharp",
+    "seafloor",
+    "mapping",
+    "continental-drift",
+    "sonar"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "AIP: Marie Tharp's discovery of the mid-ocean ridge rift valley",
+      "url": "https://www.aip.org/library/marie-tharps-discovery-of-the-mid-ocean-ridge-rift-valley-in-1952"
+    },
+    {
+      "title": "Columbia Magazine: Saluting Marie Tharp",
+      "url": "https://magazine.columbia.edu/article/saluting-marie-tharp-trailblazing-scientist-whose-maps-shook-world"
+    },
+    {
+      "title": "NOAA NCEI: Marie Tharp",
+      "url": "https://ncei.noaa.gov/news/marie-tharp"
+    },
+    {
+      "title": "University of Chicago Library: 1977 World Ocean Floor Map",
+      "url": "https://lib.uchicago.edu/collex/exhibits/marie-tharp-pioneering-oceanographer/1977-world-ocean-floor-map"
+    },
+    {
+      "title": "Woods Hole Oceanographic Institution: Marie Tharp, in her own words",
+      "url": "https://www.whoi.edu/?p=29512"
+    }
+  ],
+  "lesson": "Put scattered numbers into a picture and look closely. If the pattern surprises the experts, check it again before you drop it.",
+  "claims": [
+    "Women could not sail on research vessels; Heezen collected soundings, Tharp plotted them (https://magazine.columbia.edu/article/saluting-marie-tharp-trailblazing-scientist-whose-maps-shook-world; https://ncei.noaa.gov/news/marie-tharp)",
+    "Born 1920; degrees in English and music, geology, mathematics; moved to New York 1948, hired at Lamont; rift seen 1952; Heezen assumed error; earthquake epicenters followed ridges; Library of Congress honor 1997 (https://www.aip.org/library/marie-tharps-discovery-of-the-mid-ocean-ridge-rift-valley-in-1952)",
+    "V-shaped notch in all six west-east profiles; Heezen called it 'girl talk', convinced by 1953; Cousteau's 1959 camera showed the valley walls; ridge-rift around the world for 40,000 miles; painted by Heinrich Berann; Heezen died 1977 at 53 (https://magazine.columbia.edu/article/saluting-marie-tharp-trailblazing-scientist-whose-maps-shook-world)",
+    "1977 World Ocean Floor map, first complete physiographic map; Navy depth data; Heezen died on a mapping expedition before seeing it published (https://lib.uchicago.edu/collex/exhibits/marie-tharp-pioneering-oceanographer/1977-world-ocean-floor-map)",
+    "Tharp's words that finding the rift and ridge 'was something important. You could only do that once' (https://www.whoi.edu/?p=29512)",
+    "Tharp died 2006 (https://ncei.noaa.gov/news/marie-tharp)"
+  ],
+  "body": [
+    "In 1952, a woman at a drafting table saw a crack running down the middle of the Atlantic Ocean. She had never sailed over it. Women were not welcome on research ships then. But Marie Tharp could see it anyway, hidden in columns of numbers. What she saw would help change how scientists understand the planet.",
+    "Tharp was born in 1920 and studied English, music, geology, and mathematics. In 1948, she took a job at a Columbia University laboratory that would become a great center of ocean research. There she worked with a young scientist named Bruce Heezen. Her employer was the Lamont laboratory, and her early work there included drafting and turning raw soundings into pictures.",
+    "Their partnership had a clear split. Heezen went to sea, where sonar bounced sound off the bottom and timed the echo. Tharp turned thousands of those depth readings into cross-sections of the seafloor, line by line, by hand. Each reading was a single point of depth. Joined together, they began to show hills, plains, and mountains. She and Heezen added shading so that readers could picture the bottom as a real landscape.",
+    "Down the center of the Atlantic ran a long underwater mountain range, the Mid-Atlantic Ridge. Tharp noticed that in profile after profile, the ridge had a deep V-shaped notch at its crest. It looked like a rift valley, a place where the Earth's crust was pulling apart. She spent weeks arranging the ship tracks and checking what she saw.",
+    "That was a dangerous idea. It seemed to support continental drift, the theory that continents move, which many American scientists rejected. Heezen dismissed her finding as \"girl talk\" and assumed it was a mistake. If she was right, the seafloor was not a fixed, ancient basin. It was a place where the planet was still changing.",
+    "Then another clue appeared. When undersea earthquakes were plotted on the map, they fell right inside the valley. By 1953, Heezen was convinced. In 1959, Jacques Cousteau, a doubter, towed a camera across the Atlantic and filmed the steep walls of the valley. The same kind of rift, it turned out, circled the globe for about 40,000 miles. The earthquakes and the valley were two different kinds of evidence pointing to the same place.",
+    "The idea that continents move went on to become part of plate tectonics, the foundation of modern geology. Tharp and Heezen kept mapping, ocean by ocean. In 1977, they completed a panorama of the entire world's ocean floor, painted by the artist Heinrich Berann. Heezen died that year on an expedition, before he could see it published. In her own words, finding the rift and the ridge \"was something important. You could only do that once.\"",
+    "Recognition came late. In 1997, the Library of Congress honored Tharp as one of the great mapmakers of the 20th century. She had shown millions of people a landscape no one could see. Tharp died in 2006. Today, the ocean floor is still being mapped with far better tools."
+  ],
+  "gallery": [
+    {
+      "caption": "A modern map of the North Atlantic floor, with the Mid-Atlantic Ridge down the middle.",
+      "photo": "/home/user/work/photos/ocean-marie-tharp-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:North_Atlantic_seafloor.jpg"
+      },
+      "license": "Public domain",
+      "author": "Tom Patterson"
+    },
+    {
+      "caption": "An 1855 chart of the North Atlantic, built from far fewer depth soundings.",
+      "photo": "/home/user/work/photos/ocean-marie-tharp-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Basin_of_the_North_Atlantic_Ocean.jpg"
+      },
+      "license": "Public domain",
+      "author": "Matthew Fontaine Maury"
+    },
+    {
+      "caption": "NOAA relief data shows the long ridge running the length of the Atlantic.",
+      "photo": "/home/user/work/photos/ocean-marie-tharp-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Atlantic_bathymetry.jpg"
+      },
+      "license": "Public domain",
+      "author": "NOAA"
+    },
+    {
+      "caption": "A rift in Iceland, where the Mid-Atlantic Ridge rises above sea level.",
+      "photo": "/home/user/work/photos/ocean-marie-tharp-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Almannagjá_rift_at_Þingvellir_National_Park.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Olga Ernst"
+    }
+  ]
+}

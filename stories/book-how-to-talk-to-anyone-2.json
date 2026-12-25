@@ -1,0 +1,59 @@
+{
+  "id": "book-how-to-talk-to-anyone-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Keep Your Eyes Engaged",
+  "hook": "Looking a little longer can signal real interest. Looking too long signals something else.",
+  "year": "2003",
+  "added": "2026-12-25",
+  "tags": [
+    "communication",
+    "eye-contact",
+    "attention",
+    "psychology",
+    "england",
+    "science"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Derek Sivers, notes on How to Talk to Anyone",
+      "url": "https://sive.rs/book/HowToTalkToAnyone"
+    },
+    {
+      "title": "How to Talk to Anyone, study guide summary (SuperSummary)",
+      "url": "https://www.supersummary.com/how-to-talk-to-anyone/summary"
+    },
+    {
+      "title": "Mutual gaze study, Kellerman and colleagues 1989 (Psychology Today account)",
+      "url": "https://www.psychologytoday.com/us/blog/the-attraction-doctor/201504/loving-eye-contact-how-mutual-staring-can-create-passion"
+    },
+    {
+      "title": "Preferred length of eye contact (British Psychological Society)",
+      "url": "https://www.bps.org.uk/research-digest/psychologists-have-identified-length-eye-contact-people-find-most-comfortable"
+    }
+  ],
+  "claims": [
+    "Lowndes's Sticky Eyes: hold eye contact after the other person stops, break away slowly (https://sive.rs/book/HowToTalkToAnyone)",
+    "Two minutes of mutual gaze raised affection and liking between strangers (https://www.psychologytoday.com/us/blog/the-attraction-doctor/201504/loving-eye-contact-how-mutual-staring-can-create-passion)",
+    "Nearly 500 science museum visitors preferred about 3.3 seconds of direct gaze, with wide variation (https://www.bps.org.uk/research-digest/psychologists-have-identified-length-eye-contact-people-find-most-comfortable)"
+  ],
+  "book": {
+    "id": "how-to-talk-to-anyone",
+    "title": "How to Talk to Anyone",
+    "author": "Leil Lowndes",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Keep Your Eyes Engaged",
+  "story": "Lowndes calls this technique sticky eyes. When someone is talking to you, let your gaze stay with them, even for a moment after they finish a sentence. When you do look away, do it slowly, as if you are reluctant to leave. She argues that this tells people you find them interesting and makes you seem thoughtful and confident.\n\nMost of us know the opposite experience. You are mid-story and your listener's eyes drift to a phone or over your shoulder. The words stop mattering. Steady attention is rare enough to be noticed.\n\nResearch gives the idea partial support. In a well-known 1989 experiment, Joan Kellerman and colleagues paired strangers and had some of them look into each other's eyes for two minutes. Those pairs reported more affection and liking afterward than pairs given other tasks. But this was an arranged, mutual gaze in a study, not one person staring at another during small talk.\n\nThat difference matters. Unbroken eye contact can feel intimate, aggressive or unsettling, depending on who is doing it and where. Norms vary across cultures, and many people, including many autistic people, find direct gaze uncomfortable without being any less interested. A rule that says more is always better will backfire.\n\nTreat it as a nudge for people whose eyes tend to wander. Put the phone out of sight, watch the speaker while they make their point, glance away naturally and come back. If they seem uneasy, ease off. The goal is for them to feel heard, not watched.",
+  "lesson": "Steady attention shows interest, but comfort sets the limit. Watch how the other person responds and adjust.",
+  "try": "In one conversation today, wait until the other person finishes their sentence before your eyes move anywhere else.",
+  "art": "how-to-talk-to-anyone/eyes",
+  "anecdote": {
+    "title": "Measuring a comfortable gaze",
+    "fromBook": false,
+    "text": "How long can a stranger look you in the eye before it becomes strange? Researchers decided to measure it at an unusual laboratory, the Science Museum in London.\n\nThe team, led by Nicola Binetti, invited visitors to take part. Nearly 500 people did, from 56 nations, ranging in age from 11 to 79. Each sat in front of a screen and watched short video clips of actors looking directly out at them. Some looks lasted a tiny fraction of a second and others about ten seconds. For each one, the viewer said whether it felt too short or too long.\n\nThe average sweet spot turned out to be about 3.3 seconds. Most people were comfortable with something in the range of a few seconds, and hardly anyone liked the gaze to be extremely brief or very long. The results, published in 2016, also linked preferences to how quickly a viewer's pupils widened.\n\nIt would be a mistake to start counting to three in your head. These were actors on a screen, not a friend across a table, and individuals differed. Real conversation also has a rhythm. Speakers often look away while gathering a thought, and listeners look more steadily.\n\nStill, the study is a helpful check on any advice about eye contact. A meaningful look is measured in seconds, and longer is not automatically warmer."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

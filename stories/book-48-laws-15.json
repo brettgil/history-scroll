@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-15",
+  "type": "idea",
+  "category": "Books",
+  "title": "Crush Your Enemy Totally",
+  "hook": "Greene's harshest advice so far: a rival left half beaten may come back.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "conflict",
+    "strategy",
+    "china",
+    "war",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 15 summary (LitCharts)",
+      "url": "https://www.litcharts.com/lit/the-48-laws-of-power/law-15"
+    },
+    {
+      "title": "Feast at Swan Goose Gate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Feast_at_Swan_Goose_Gate"
+    },
+    {
+      "title": "Battle of Gaixia (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Battle_of_Gaixia/"
+    }
+  ],
+  "claims": [
+    "Greene's examples for Law 15 include Xiang Yu and Liu Bang, Empress Wu, and the Treaty of Versailles as a case of backfire (https://www.litcharts.com/lit/the-48-laws-of-power/law-15)",
+    "206 BC banquet at Hong Gate: Fan Zeng urged Xiang Yu to kill Liu Bang, who escaped; Xiang Yu later gave him remote territory; Liu Bang won and founded the Han in 202 BC (https://en.wikipedia.org/wiki/Feast_at_Swan_Goose_Gate)",
+    "Gaixia and Xiang Yu's death (https://www.worldhistory.org/Battle_of_Gaixia/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 15,
+    "of": 48
+  },
+  "idea": "Crush Your Enemy Totally",
+  "story": "Greene's fifteenth law is blunt. If you are in a fight with a real enemy, he says, do not stop halfway. An opponent who is beaten but left standing keeps the memory of the defeat, along with enough strength to act on it. Mercy that looks generous in the moment can give that person time to recover, gather friends and return angrier than before. He ties the idea to old military writing, including Sun Tzu, and fills the chapter with rulers who spared a rival and paid for it.\n\nThe kernel of truth is that unfinished conflicts often restart. A problem that is patched over, such as a harmful practice stopped in one department but left alone in the next, tends to return.\n\nAs advice about people, though, it is dangerous. Taken literally, it has been the logic of purges and massacres. Most of the people you clash with are not enemies at all. They are coworkers, relatives, neighbors or competitors you will meet again. Trying to destroy them invites laws, reputations and allies to turn against you.\n\nHistory also points the other way. Greene himself notes that the harsh peace imposed on Germany after World War I bred resentment. After World War II, the United States helped rebuild West Germany and Japan, and both became close partners. A humiliated loser is a risk, but so is the winner who creates one.\n\nThe useful reading is defensive. When someone has shown they mean you harm, do not assume one setback has ended it. Keep records, set firm boundaries and follow through on fair remedies.",
+  "lesson": "Finish dealing with real threats through lawful, fair means. Do not confuse a disagreement with a war, or thoroughness with cruelty.",
+  "try": "Pick one problem you only patched. Write down the step that would actually resolve it, fairly, and schedule it.",
+  "art": "48-laws/law-15",
+  "anecdote": {
+    "title": "The banquet at Hong Gate",
+    "fromBook": true,
+    "text": "After the Qin dynasty began to collapse, two rebel leaders competed to replace it. Xiang Yu was an aristocrat and a fearsome general. Liu Bang was a former minor official of humble birth. In 206 BC, with Xiang Yu commanding the far larger army, Liu Bang came to his camp at a place called Hong Gate to explain himself over a banquet.\n\nXiang Yu's adviser, Fan Zeng, wanted the guest dead that night. He signaled again and again, and finally had a warrior begin a sword dance meant to end with a strike. Xiang Yu did not give the word. Liu Bang's companions shielded him, and he slipped away.\n\nXiang Yu then sent him to a remote territory. Liu Bang broke out, built alliances and, after years of war, trapped Xiang Yu at Gaixia in 202 BC. Xiang Yu took his own life soon afterward, and Liu Bang founded the Han dynasty.\n\nGreene reads the banquet as the fatal mistake. Be careful with that. The story comes mainly from the historian Sima Qian, writing about a century later, with vivid scenes nobody can check. Nor did one dinner decide everything. Liu Bang was better at keeping talented followers, while Xiang Yu's brutality cost him support. A ruthless man lost partly because he was ruthless in the wrong places."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}
