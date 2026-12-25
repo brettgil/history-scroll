@@ -1,0 +1,63 @@
+{
+  "id": "book-48-laws-11",
+  "type": "idea",
+  "category": "Books",
+  "title": "Keep People Dependent on You",
+  "hook": "The safest seat may be the one nobody else knows how to fill.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "work",
+    "career",
+    "politics",
+    "germany",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Bismarck Becomes Prussia's Minister-President (EBSCO)",
+      "url": "https://ebsco.com/research-starters/history/bismarck-becomes-prussias-minister-president"
+    },
+    {
+      "title": "Bismarck's appointment in 1862 (German Historical Museum, in German)",
+      "url": "https://www.dhm.de/lemo/rueckblick/bismarcks-berufung-zum-preussischen-ministerpraesidenten-1862"
+    },
+    {
+      "title": "Law 11 summary (LitCharts)",
+      "url": "https://www.litcharts.com/lit/the-48-laws-of-power/law-11"
+    },
+    {
+      "title": "Otto von Bismarck (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Otto_von_Bismarck"
+    }
+  ],
+  "claims": [
+    "Appointed in September 1862 during a deadlock over the army budget, with King William I near abdication (https://ebsco.com/research-starters/history/bismarck-becomes-prussias-minister-president)",
+    "Supported the Prussian monarchy in 1848; chancellor of the German Empire from 1871; forced to resign by Wilhelm II in 1890 (https://en.wikipedia.org/wiki/Otto_von_Bismarck)",
+    "Greene uses Bismarck for Law 11 (https://www.litcharts.com/lit/the-48-laws-of-power/law-11)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 11,
+    "of": 48
+  },
+  "idea": "Keep People Dependent on You",
+  "story": "Greene's eleventh law says that being liked is less secure than being needed. A boss can enjoy your company and still let you go. It is much harder to dismiss the one person who understands the billing system, holds the client's trust or can calm a crisis. His advice is to make your skill so tightly woven into other people's success that removing you would hurt them. He favors attaching yourself to someone who has power but lacks something you can supply, because a weak or troubled leader needs help more than a confident one.\n\nThe logic is sound as far as it goes. Value is leverage. Rare skills tend to win better pay and more say over your work.\n\nThe trouble lies in how the dependence is built. You can become needed by getting very good at something hard. You can also become needed by hoarding passwords, refusing to write anything down and keeping colleagues confused. The second approach is sabotage dressed as job security. It makes vacations impossible, blocks promotion, since no one can take over your old job, and often gets noticed. Managers who feel held hostage usually start planning an exit.\n\nGreene's version also forgets that dependence runs on circumstances. The person who needs you today may recover, retire or be replaced by someone who needs nothing you offer.\n\nA healthier form of the idea is to keep learning things that are difficult and useful, share what you know, and let people rely on your judgment rather than on your secrets.",
+  "lesson": "Become valuable through skill and judgment, not by hoarding. Dependence on one protector can vanish the day that protector does.",
+  "try": "Pick one hard, useful skill your team lacks and spend 30 minutes on it this week. Write down what you already know.",
+  "art": "48-laws/law-11",
+  "anecdote": {
+    "title": "Bismarck and the kings who needed him",
+    "fromBook": true,
+    "text": "Greene points to Otto von Bismarck, a Prussian landowner with a sharp tongue and large ambitions. During the upheavals of 1848 and after, when the monarchy looked shaky, Bismarck made himself a loud defender of the crown. Backing a weakened king gave him something to trade.\n\nHis great opening came in September 1862. King William I was locked in a fight with parliament, which refused to fund his army reforms. The king was close to giving up the throne. His war minister urged him to send for Bismarck, who offered to carry on the government and the reforms despite the deadlock. He became minister-president, and William came to lean on him heavily. Over the next decade Bismarck steered Prussia through three wars to a unified German Empire and became its first chancellor.\n\nGreene's lesson is that Bismarck made himself the person his ruler could not do without. That fits much of the record, though talent, timing and Prussia's army and industry mattered too.\n\nThe sequel shows the limit. William died in 1888. His grandson, Wilhelm II, wanted to rule in his own way and did not feel the same need. In 1890 the old chancellor was forced to resign. Nearly three decades of indispensability ended because the person at the top had changed."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

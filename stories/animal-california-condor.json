@@ -1,0 +1,102 @@
+{
+  "id": "animal-california-condor",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Bird That Vanished From the Sky",
+  "hook": "In 1987, people caught every last California condor. It was the only way to save them.",
+  "year": "1982–2025",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "condor",
+    "conservation",
+    "wildlife",
+    "birds",
+    "california"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "US Fish and Wildlife Service: 2025 California Condor Population Status",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-02/2025-california-condor-population-status_508-compliant.pdf"
+    },
+    {
+      "title": "National Park Service: Understanding and Managing Condors",
+      "url": "https://home.nps.gov/subjects/condors/understandingcondors.htm"
+    },
+    {
+      "title": "California Department of Fish and Wildlife: California Condor",
+      "url": "https://wildlife.ca.gov/Conservation/Birds/California-Condor"
+    },
+    {
+      "title": "US Fish and Wildlife Service: Release of the last wild condor captured",
+      "url": "https://www.fws.gov/story/2002-05/release-last-wild-condor-captured-recovery-program"
+    },
+    {
+      "title": "Yahoo News: 1987 California condors captured and saved",
+      "url": "https://www.yahoo.com/news/1987-california-condors-captured-saved-143000476.html"
+    }
+  ],
+  "lesson": "Saving something can mean taking a frightening step, then staying with it for decades. The rescue is not over just because the numbers go up.",
+  "claims": [
+    "Last wild condor AC9 captured April 19, 1987 (https://www.yahoo.com/news/1987-california-condors-captured-saved-143000476.html; https://www.fws.gov/story/2002-05/release-last-wild-condor-captured-recovery-program)",
+    "Population low of 22 in 1982; all wild birds brought into captive breeding; lead is the main cause of death; biologists test blood; releases started 1992, birds returned in 1994, releases resumed 1995 (https://home.nps.gov/subjects/condors/understandingcondors.htm)",
+    "27 birds worldwide in 1987, all in captivity in southern California; two birds released in Ventura County 1992; wingspan over nine feet; breeding age six to seven; one chick at a time; lead ammunition ban fully implemented July 2019 (https://wildlife.ca.gov/Conservation/Birds/California-Condor)",
+    "San Diego Wild Animal Park and Los Angeles Zoo; first wild nestling fledged 2003, first since 1981 (https://www.yahoo.com/news/1987-california-condors-captured-saved-143000476.html); tags and radio transmitters (https://home.nps.gov/subjects/condors/understandingcondors.htm)",
+    "Double clutching and puppet rearing (https://www.yahoo.com/news/1987-california-condors-captured-saved-143000476.html)",
+    "AC9 released May 2002 after 15 years at the Los Angeles Zoo (https://www.fws.gov/story/2002-05/release-last-wild-condor-captured-recovery-program)",
+    "December 31, 2025: 607 total, 392 wild, 215 captive; 22 wild deaths in 2025, 9 from lead (https://www.fws.gov/sites/default/files/documents/2026-02/2025-california-condor-population-status_508-compliant.pdf)"
+  ],
+  "body": [
+    "On April 19, 1987, biologists caught a single large black bird in California. When they had it in hand, there were no California condors left flying anywhere on Earth. Every one that remained was in captivity.",
+    "The bird was known as AC9, short for Adult Condor number nine. The condor is a giant, with wings that stretch more than nine feet from tip to tip. It rides rising air for long distances and feeds on the bodies of dead animals. It once ranged far more widely across the continent. By the 20th century it was in deep trouble.",
+    "In 1982, the count fell to just 22 birds. Scientists argued about what to do. Catching the last wild animals of a species is a frightening choice. If captive breeding failed, there would be nothing to fall back on. But leaving them outside meant watching them die one at a time. So the birds were brought in, to breeding programs at the San Diego Wild Animal Park and the Los Angeles Zoo. By 1987 the entire world population was 27.",
+    "Condors are slow to make more condors. They do not breed until about six or seven years old, and a pair raises only one chick at a time. Keepers learned a trick. If they took an egg away early, the female could lay another. The chick from that first egg could be raised by people, who used hand puppets so it would not grow attached to humans.",
+    "The numbers climbed. In 1992, five years after the last capture, two captive-bred condors were released in Ventura County. The early releases ran into trouble, and the birds were brought back before the program tried again in 1995. Today condors are released at several sites in California, Arizona and Mexico. Many wear numbered tags and radio transmitters so people can follow them. In 2003 a chick raised in a wild nest took its first flight, the first since 1981.",
+    "In May 2002, AC9 himself went home. After 15 years as a breeding male at the Los Angeles Zoo, the last free condor to be captured was released back into his old home territory.",
+    "The work is not finished, and nobody involved pretends that it is. The biggest killer is still lead. Condors eat what hunters and others leave behind, and a carcass shot with lead ammunition can contain fragments of metal that poison the bird. California passed laws to require lead-free ammunition for hunting, fully in force since July 2019. Biologists still trap wild condors to test their blood.",
+    "At the end of 2025 there were 607 California condors in the world, and 392 of them were flying free. That year 22 wild birds died, the same number as the entire species in 1982. Nine of those deaths were blamed on lead. The condor is back in the sky, but people are still helping to hold it there."
+  ],
+  "gallery": [
+    {
+      "caption": "A tagged California condor in flight over Bitter Creek National Wildlife Refuge.",
+      "photo": "/home/user/work/photos/animal-california-condor-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Gymnogyps_californianus_-Bitter_Creek_National_Wildlife_Refuge,_California,_USA_-flying-8.jpg"
+      },
+      "license": "Public domain",
+      "author": "U.S. Fish and Wildlife Service"
+    },
+    {
+      "caption": "Condor No. 568 soars overhead, its wing tag easy to read.",
+      "photo": "/home/user/work/photos/animal-california-condor-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:California_condor_-568._(36427714652).jpg"
+      },
+      "license": "Public domain",
+      "author": "U.S. Fish and Wildlife Service"
+    },
+    {
+      "caption": "Condor No. 374 stands in the grass wearing a numbered wing tag.",
+      "photo": "/home/user/work/photos/animal-california-condor-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:California_condor_-374_(51126175174).jpg"
+      },
+      "license": "Public domain",
+      "author": "U.S. Fish and Wildlife Service"
+    },
+    {
+      "caption": "Chick No. 871 spreads its wings in the sun near its nest, January 2018.",
+      "photo": "/home/user/work/photos/animal-california-condor-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:California_condor_chick_-871_spreads_its_wings_to_the_sun._(38817069894).jpg"
+      },
+      "license": "Public domain",
+      "author": "U.S. Fish and Wildlife Service"
+    }
+  ]
+}

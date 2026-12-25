@@ -1,0 +1,97 @@
+{
+  "id": "lego-brick-patent-1958",
+  "type": "text",
+  "category": "LEGO",
+  "title": "The Day the Brick Learned to Grip",
+  "hook": "A loose toy brick got a few tubes underneath, and everything clicked.",
+  "year": "1958",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "lego",
+    "invention",
+    "patent",
+    "toys",
+    "denmark"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "LEGO Group: The stud-and-tube principle",
+      "url": "https://www.lego.com/de-at/history/articles/d-the-stud-and-tube-principle"
+    },
+    {
+      "title": "The Brothers Brick: The day the LEGO brick was born",
+      "url": "https://www.brothers-brick.com/2021/01/28/the-day-the-lego-brick-was-born-january-28-1958-feature/amp/"
+    },
+    {
+      "title": "Wikipedia: History of Lego",
+      "url": "https://en.wikipedia.org/wiki/History_of_Lego"
+    },
+    {
+      "title": "LEGO Group: 60th anniversary of the LEGO brick",
+      "url": "https://www.lego.com/da-dk/aboutus/news/2019/october/lego-60th-anniversary"
+    }
+  ],
+  "lesson": "A good idea can fail on one small detail. Listen to the complaint, fix the part that does not hold, and the rest may follow.",
+  "claims": [
+    "1949 Automatic Binding Bricks, cellulose acetate, hollow underside, loose grip; Kiddicraft samples, Hilary Page; poor sales, returns (https://en.wikipedia.org/wiki/History_of_Lego)",
+    "Hollow bricks reduced stability; customers complained, competitors appeared; January 23, 1958 meeting of Godtfred Kirk Christiansen and Axel Thomsen (https://www.lego.com/de-at/history/articles/d-the-stud-and-tube-principle; https://www.brothers-brick.com/2021/01/28/the-day-the-lego-brick-was-born-january-28-1958-feature/amp/)",
+    "Patent application filed January 28, 1958 at 1:58 pm for a toy building element; agency in Copenhagen; sample sent by courier (https://www.lego.com/de-at/history/articles/d-the-stud-and-tube-principle; https://www.brothers-brick.com/2021/01/28/the-day-the-lego-brick-was-born-january-28-1958-feature/amp/)",
+    "Tubes under the brick greatly improved interlocking; ABS replaced cellulose acetate in 1963 (https://en.wikipedia.org/wiki/History_of_Lego)",
+    "Mould accuracy 0.004 mm, called clutch power; more than 915 million combinations of six 2x4 bricks; bricks made 60 years apart still fit (https://www.lego.com/da-dk/aboutus/news/2019/october/lego-60th-anniversary)"
+  ],
+  "body": [
+    "For years, the toy brick that would conquer the world had a simple problem: it did not hold on very well. You could stack it. You could admire your tower. Then you could knock it apart with a careless sleeve.",
+    "The Danish company that made it was run by a family in the small town of Billund. In 1949 it began selling plastic pieces it called Automatic Binding Bricks. They were not a wholly new idea. The company had studied samples of a British toy, Kiddicraft, whose designer Hilary Page had worked on hollow studded blocks. The Danish bricks had studs on top and an empty space underneath. They sat on one another, but the grip was loose.",
+    "Buyers were not impressed. Many parents and shops preferred wood or metal toys, and some shipments of plastic sets came back. A building toy that falls apart is a frustrating thing to give a child.",
+    "On January 23, 1958, the problem reached the boss again. Axel Thomsen, who ran the sales office in Germany, met with Godtfred Kirk Christiansen, the founder's son. Customers, he reported, said their models were not stable enough. Competitors were also appearing. Godtfred began to sketch ways to make one brick grab the next.",
+    "His answer was to fill that empty underside with round tubes. When you press two bricks together, each stud is squeezed between a tube and the outer wall. The plastic gives very slightly and pushes back. Nothing is glued and nothing clicks into a lock. Friction alone does the work, yet a child can still pull the pieces apart. The company calls this grip \"clutch power.\"",
+    "Things moved fast. Just five days after the meeting, on January 28, 1958, at 1:58 in the afternoon, the company filed a patent application in Denmark. A patent agency in Copenhagen handled it, and a sample was rushed to the patent office by courier. The document described a humble thing: a toy building element.",
+    "What it unlocked was not humble. Because bricks could now lock together at many positions, they could form bridges, overhangs, and walls that stayed put. By the company's figures, just six bricks with eight studs each, all one color, can be combined in more than 915 million ways.",
+    "One more change came in 1963, when the company switched to a tougher plastic called ABS, which holds its shape and color much better. Precision matters too. The molds that make the bricks are accurate to within 0.004 millimeters, thinner than a human hair. If a stud were a little too small, the brick would fall off. A little too big, and you could not press it on.",
+    "The shape, however, has stayed essentially the same. A brick made after that January afternoon can still snap onto one made today. A child can dig through a grandparent's old bin, find a red block from long ago, and add it to a brand-new set. It fits."
+  ],
+  "gallery": [
+    {
+      "caption": "Today's bricks, with the tubes that grip visible underneath.",
+      "photo": "/home/user/work/photos/lego-brick-patent-1958-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Benjamin D. Esham"
+    },
+    {
+      "caption": "Early 1958-patent bricks on display at Denmark's Museum of Technology.",
+      "photo": "/home/user/work/photos/lego-brick-patent-1958-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Danmarks_Tekniske_Museum_-_Lego_bricks.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Leif Jørgensen"
+    },
+    {
+      "caption": "Brick-built launch pads and models at a NASA building event, 2010.",
+      "photo": "/home/user/work/photos/lego-brick-patent-1958-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/201011030005HQ"
+      },
+      "license": "Public domain",
+      "author": "NASA/Bill Ingalls"
+    },
+    {
+      "caption": "A family's brick collection spread across the floor in Loviisa, Finland.",
+      "photo": "/home/user/work/photos/lego-brick-patent-1958-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:LEGO_bricks_in_Loviisa.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "JIP"
+    }
+  ]
+}

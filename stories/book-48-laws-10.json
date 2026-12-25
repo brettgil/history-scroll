@@ -1,0 +1,57 @@
+{
+  "id": "book-48-laws-10",
+  "type": "idea",
+  "category": "Books",
+  "title": "Avoid the Unhappy and Unlucky",
+  "hook": "Moods spread. Greene says to choose your company as if they were catching.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "relationships",
+    "emotions",
+    "psychology",
+    "germany",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Lola Montez (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lola_Montez"
+    },
+    {
+      "title": "Lola Montez (Ohio University, Encyclopedia of 1848 Revolutions)",
+      "url": "https://sites.ohio.edu/chastain/ip/montez.htm"
+    },
+    {
+      "title": "LMU Munich in 1848",
+      "url": "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/history/1848/"
+    }
+  ],
+  "claims": [
+    "Born Eliza Rosanna Gilbert, probably February 17, 1821, in Ireland; newspaper owner Alexandre Dujarier killed in a duel after their relationship began in Paris; became Ludwig I's mistress in 1846; Countess of Landsfeld 1847; university closed at her insistence and reopened amid unrest; Ludwig abdicated in March 1848; she died January 17, 1861, in Brooklyn (https://en.wikipedia.org/wiki/Lola_Montez)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 10,
+    "of": 48
+  },
+  "idea": "Avoid the Unhappy and Unlucky",
+  "story": "Law ten is one of the coldest in the book. Greene argues that emotional states pass from person to person like an illness. Spend your days beside someone who is forever in crisis, and their chaos starts to become yours. You may join in thinking you can rescue them, and find that you are the one being pulled under. His advice is to keep company with people who are steady, generous and doing well, especially where they are strong in a way you are weak.\n\nThere is a real observation underneath. Researchers who study emotional contagion have found that people pick up one another's moods, often without noticing. A colleague who turns every meeting into a drama can drain a whole team. It is reasonable to protect your energy from someone who repeatedly stirs up conflict and refuses any change.\n\nBut the law blurs two very different things. A person who keeps creating harm is not the same as a person who has had bad luck. Grief, illness, job loss and depression are not character flaws, and they are not reasons to drop a friend. Following this law strictly would mean walking away at the exact moment people need others most, and it would leave you alone when your own turn comes.\n\nA better test is behavior. Ask whether this person is struggling, or whether they are repeatedly hurting those around them. The first calls for support, perhaps with limits so you can keep giving it. The second may call for distance.",
+  "lesson": "Set boundaries with people who keep causing damage, not with people who are simply suffering. Misfortune is not contagious in the way the title suggests.",
+  "try": "Think of who drains you. Ask whether they are hurting or harmful, then choose one kind, clear boundary or one offer of help.",
+  "art": "48-laws/law-10",
+  "anecdote": {
+    "title": "Lola Montez and the king",
+    "fromBook": true,
+    "text": "Greene's cautionary figure is Lola Montez, the stage name of a dancer born Eliza Gilbert in Ireland, probably in 1821, who presented herself as Spanish. In Paris she became involved with Alexandre Dujarier, a young newspaper owner, who was later killed in a duel. In 1846 she reached Munich and became the mistress of King Ludwig I of Bavaria.\n\nThe attachment was costly for him. In 1847 he made her Countess of Landsfeld with a yearly income. She gained real political influence, ministers fell, and when students turned against her she pushed for the university to be closed. The closure inflamed the unrest and was reversed. In March 1848, with revolution spreading across Europe, Ludwig abdicated in favor of his son, and Montez fled.\n\nGreene presents her as a carrier of ruin who infected the men around her. The record supports part of this: the scandal badly damaged Ludwig. It does not support all of it. Dujarier's death followed a quarrel of his own with another man at a party. Ludwig was a grown ruler making his own choices, and 1848 shook thrones that had never heard of Lola Montez. Blaming one woman for a king's fall is an old habit, and a convenient one for the king."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

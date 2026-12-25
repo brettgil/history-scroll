@@ -1,0 +1,54 @@
+{
+  "id": "book-48-laws-9",
+  "type": "idea",
+  "category": "Books",
+  "title": "Win Through Actions, Not Argument",
+  "hook": "You can win the debate and still lose the person across the table.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "persuasion",
+    "work",
+    "art",
+    "italy",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Giorgio Vasari on Michelangelo's David (Washington State University)",
+      "url": "https://brians.wsu.edu/2016/11/14/giorgio-vasari-michelangelos-david-1550-ce/"
+    },
+    {
+      "title": "Law 9 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-9-win-through-your-actions-never-through-argument/"
+    }
+  ],
+  "claims": [
+    "Vasari's Lives: Piero Soderini says the nose is too thick; Michelangelo climbs the staging, lets marble dust fall without changing the nose, and Soderini approves; statue set in place in 1504 (https://brians.wsu.edu/2016/11/14/giorgio-vasari-michelangelos-david-1550-ce/)",
+    "Greene uses the David episode as an example for Law 9 (https://www.shortform.com/blog/48-laws-of-power-law-9-win-through-your-actions-never-through-argument/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 9,
+    "of": 48
+  },
+  "idea": "Win Through Actions, Not Argument",
+  "story": "Greene's ninth law says that a victory won by arguing is usually smaller than it looks. You may corner someone with logic, and they may even fall silent. But silence is not agreement. The loser often walks away feeling talked down to, and that resentment can last far longer than any change of mind.\n\nHis alternative is to show instead of tell. A working sample, a trial run or a finished piece of the job is hard to take as an insult. Nobody has to admit they were wrong. They simply look at what is in front of them and reach the conclusion on their own, which makes it feel like theirs. Greene also notes that words are slippery. Two people can hear the same sentence differently, especially when tempers rise, while a demonstration leaves less room for dispute.\n\nThis is one of the gentler laws in the book, and much of it is plain good sense. Engineers settle arguments with prototypes. Cooks settle them with a spoonful. A team that tries both plans on a small scale can learn something that an hour of talk would miss.\n\nIt has limits. Some things cannot be demonstrated in advance, such as a moral objection or a warning about a risk that has not happened yet. Those have to be said out loud, even if the room dislikes hearing them. And a demonstration can be staged. A rigged demo, a cherry-picked example or a fake change made to soothe a critic may work once, but it is deception, and people who discover it will doubt everything you show them afterward.",
+  "lesson": "Proof you can see often persuades better than a debate. Make the demonstration honest, and still speak up when the danger cannot be shown.",
+  "try": "Next time you disagree about how to do something, build a small example of your way and let the other person look.",
+  "art": "48-laws/law-9",
+  "anecdote": {
+    "title": "The nose of David",
+    "fromBook": true,
+    "text": "Greene's example comes from Florence, where Michelangelo had carved his giant statue of David. The story reaches us through Giorgio Vasari, a painter and admirer of Michelangelo who wrote a famous collection of artists' lives, first published in 1550.\n\nAs Vasari tells it, the statue had been set in place in 1504 and Michelangelo was still touching it up. Piero Soderini, the head of the city government, looked up and announced that the nose seemed too thick. Michelangelo could have argued. He could also have pointed out that Soderini was standing almost directly underneath, a poor spot for judging a face so far overhead.\n\nInstead he climbed the scaffold with a chisel and a little marble dust hidden in his hand. He tapped lightly near the nose, letting the dust sift down, without altering the stone at all. Then he invited Soderini to look again. The official was delighted and declared that the sculptor had now given the figure life.\n\nTreat the details with some care. Vasari loved a good tale, wrote decades after the event, and often polished stories about his heroes. We cannot confirm this exchange from an independent witness. Notice, too, what the trick involved. Michelangelo won by letting Soderini believe something false. It flatters everyone and harms no one here, but it is not a method to use on a safety check."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

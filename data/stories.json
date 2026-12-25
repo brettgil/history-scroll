@@ -7534,6 +7534,656 @@
    "secs": 219
   },
   {
+   "id": "med-insulin-1922",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Boy Who Got the First Insulin",
+   "hook": "The first shot failed. Twelve days later, a cleaner batch changed medicine.",
+   "year": "1921\u20131923",
+   "added": "2026-12-25",
+   "tags": [
+    "insulin",
+    "diabetes",
+    "banting",
+    "toronto",
+    "medical-discovery"
+   ],
+   "sources": [
+    {
+     "title": "University of Toronto, Fisher Library: From Embarrassment to Triumph",
+     "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/from-embarrassment-to-triumph"
+    },
+    {
+     "title": "Ohio State, Origins: The First Insulin Injection",
+     "url": "https://origins.osu.edu/read/first-insulin-injection-treatment-diabetes"
+    },
+    {
+     "title": "PBS NewsHour: How a dying boy became the first to beat diabetes",
+     "url": "https://www.pbs.org/newshour/health/how-a-dying-boy-became-the-first-to-beat-diabetes"
+    },
+    {
+     "title": "McGill Office for Science and Society: insulin patent and Nobel",
+     "url": "https://www.mcgill.ca/oss/node/9667"
+    },
+    {
+     "title": "University of Toronto, Fisher Library: The Manufacture of Insulin",
+     "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/manufacture-of-insulin"
+    }
+   ],
+   "lesson": "A first failure was not the end of the idea. It pointed to the exact problem, impurity, that someone with a different skill could solve.",
+   "meta": {
+    "Story": "The Boy Who Got the First Insulin",
+    "ID": "med-insulin-1922",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Banting-front-page_Toronto_Daily_Star_1922.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Chart_for_Elizabeth_Hughes_(12308739143).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Insulincrystals.jpg); Library of Congress (https://www.loc.gov/item/2017696822/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/med-insulin-1922-0.jpg",
+     "caption": "The Toronto Daily Star reports on the insulin work, March 1922.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Banting-front-page_Toronto_Daily_Star_1922.jpg"
+     }
+    },
+    {
+     "src": "media/med-insulin-1922-1.jpg",
+     "caption": "A 1922 diet and insulin chart for Elizabeth Hughes, another early patient.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chart_for_Elizabeth_Hughes_(12308739143).jpg"
+     }
+    },
+    {
+     "src": "media/med-insulin-1922-2.jpg",
+     "caption": "Insulin crystals, photographed for NASA research.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Insulincrystals.jpg"
+     }
+    },
+    {
+     "src": "media/med-insulin-1922-3.jpg",
+     "caption": "In 1942, a student nurse shows a patient how to measure her insulin dose.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017696822/"
+     }
+    }
+   ],
+   "body": [
+    "In January 1922, a 14-year-old boy lay dying in Toronto General Hospital. Leonard Thompson weighed less than 65 pounds. He had diabetes, and in those days that diagnosis in a child usually meant a short life. Doctors could only put him on a starvation diet, about 450 calories a day, to buy a little time. He had been sick since 1919. Now poisons called ketones were building up in his body, and he was drifting toward a diabetic coma.",
+    "Not far away, a small team at the University of Toronto thought they might have something. Frederick Banting, a young surgeon with little research experience, had come to Professor J.J.R. Macleod's lab in 1921 with an idea about the pancreas. A student, Charles Best, was assigned to help him. The pancreas was known to matter in diabetes, but nobody had managed to turn that knowledge into a reliable treatment. Working through the summer with dogs, Banting and Best drew out an extract that lowered blood sugar. In December, Macleod brought in a biochemist, James Collip, to make it purer.",
+    "On January 11, Leonard's father agreed to let doctors try it. A doctor injected the extract Banting and Best had made from cattle pancreas. It was a disappointment. Leonard's blood sugar fell only slightly. The extract was so full of impurities that one injection site developed an abscess. The doctors stopped. For a new treatment, it was an alarming start. An impure injection could hurt a child who had very little strength to spare.",
+    "Collip went back to work. He found that by raising the strength of alcohol in the mixture, he could make many of the harmful contaminants drop out while keeping the active ingredient. It was chemistry, patient and unglamorous, and it was the missing piece.",
+    "On January 23, the doctors tried again with Collip's extract. This time the change was dramatic. Leonard's blood sugar fell to a normal level. The warning signs of coma, chemicals called ketones, disappeared from his urine. A boy who had been fading began to recover. Insulin, as it soon became known, worked in a human being. In less than two weeks, the same patient had shown both the failure and the answer.",
+    "Now the problem was making enough of it, safely. The American drug company Eli Lilly joined in to produce it on a large scale. To keep control of the discovery, the Toronto team turned over the patent to the university. The assignment, dated January 1, 1923, was made for one dollar. The point was to protect the public and keep others from controlling it for their own gain.",
+    "In 1923, Banting and Macleod received the Nobel Prize. Banting split his share with Best, and Macleod split his with Collip, a sign of how tense and shared the work had been.",
+    "Leonard Thompson lived about 13 more years. He died of pneumonia in 1935, while still in his twenties. Insulin had not cured him. But it had given him years that no child with his illness could have expected before, and millions of people have depended on it since."
+   ],
+   "minutes": 2,
+   "audio": "media/med-insulin-1922.m4a",
+   "secs": 206
+  },
+  {
+   "id": "med-polio-trial-1954",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Children Who Tested the Polio Shot",
+   "hook": "In 1954, about 1.8 million schoolchildren joined the biggest medical test of its day.",
+   "year": "1952\u20131955",
+   "added": "2026-12-25",
+   "tags": [
+    "polio",
+    "salk",
+    "vaccine",
+    "clinical-trial",
+    "iron-lung"
+   ],
+   "sources": [
+    {
+     "title": "University of Michigan School of Public Health: 1955 Polio Vaccine Trial Announcement",
+     "url": "https://sph.umich.edu/polio"
+    },
+    {
+     "title": "PBS NewsHour: The day polio began losing its grip on America",
+     "url": "https://www.pbs.org/newshour/health/the-day-polio-began-losing-its-grip-on-america"
+    },
+    {
+     "title": "University at Buffalo: History of Vaccines, Polio",
+     "url": "https://research.lib.buffalo.edu/history-of-vaccines/polio"
+    },
+    {
+     "title": "Review of the Cutter incident (PubMed Central)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764"
+    },
+    {
+     "title": "CDC: Historical Vaccine Safety Concerns",
+     "url": "https://www.cdc.gov/vaccine-safety/historical-concerns/"
+    }
+   ],
+   "lesson": "A careful test with a comparison group turned hope into evidence. The Cutter failure showed that a good vaccine also needs careful manufacturing and oversight.",
+   "meta": {
+    "Story": "The Children Who Tested the Polio Shot",
+    "ID": "med-polio-trial-1954",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Iron_Lung_(061)_(7184148409).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg); Library of Congress (https://www.loc.gov/item/2020721277/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Salk_Thank_You.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/med-polio-trial-1954-0.jpg",
+     "caption": "Iron lungs in a hospital room, the sight polio parents feared.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_Lung_(061)_(7184148409).jpg"
+     }
+    },
+    {
+     "src": "media/med-polio-trial-1954-1.jpg",
+     "caption": "An opened iron lung, the tank that breathed for some polio patients.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg"
+     }
+    },
+    {
+     "src": "media/med-polio-trial-1954-2.jpg",
+     "caption": "An iron lung in the museum at the Little White House in Warm Springs, Georgia.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2020721277/"
+     }
+    },
+    {
+     "src": "media/med-polio-trial-1954-3.jpg",
+     "caption": "A shopkeeper paints his thanks to Dr. Salk after the April 1955 announcement.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Salk_Thank_You.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In the summers of the early 1950s, American parents had a special dread. Polio could arrive without warning, and a child who was fine one week might be unable to walk the next. In 1952, the worst year, about 57,000 cases were reported. Around 21,000 people were paralyzed and about 3,000 died. Some who could no longer breathe on their own lay in iron lungs, large metal tanks that did the breathing for them. A child inside could move little more than their head. Hospital wards filled with rows of the machines, humming as they worked.",
+    "A researcher named Jonas Salk had made a vaccine from killed poliovirus. It looked promising. But looking promising was not enough to give it to every child in the country. It had to be tested on a huge scale, because polio struck only a small share of children in any year. To tell whether a shot prevented disease, researchers needed enormous numbers, careful records and a fair comparison. Otherwise a mild summer could be mistaken for a working vaccine.",
+    "On April 26, 1954, the test began. In McLean, Virginia, six-year-old Randy Kerr was among the very first to get a shot. More than 1.8 million children became part of the study, and they were called Polio Pioneers. Not all of them got the vaccine. In some areas, children received either the real shot or a harmless look-alike, so doctors could compare the two fairly. In other areas, one group was vaccinated and the others were simply watched. Tens of thousands of volunteers helped, and much of the money came from dimes given to the March of Dimes.",
+    "Then everyone waited while the records were counted. On April 12, 1955, at the University of Michigan, Dr. Thomas Francis Jr. announced the result. The vaccine worked. It was about 80 to 90 percent effective against paralytic polio. Church bells rang across the country, factories paused for moments of silence, and at least one shopkeeper painted his thanks to Dr. Salk on a window. After years of fear, many families felt they could breathe again.",
+    "Then came a terrible failure. Some batches made by Cutter Laboratories in California still contained live virus, even though they had passed the required checks. More than 200,000 children received the faulty vaccine. By one medical review's count, about 40,000 got polio, mostly mild cases, about 200 were paralyzed, and 10 died. It is a painful part of the story, and it belongs in it. A vaccine that succeeds in a careful trial still has to be made correctly, batch after batch.",
+    "The disaster did not end the vaccine, but it changed how vaccines are watched. The government tightened its oversight, and polio shots resumed that fall. The children who rolled up their sleeves in 1954 did not know how it would turn out. Their parents did not know either. By joining a carefully run test, they helped replace hope with an answer that other families could use."
+   ],
+   "minutes": 2,
+   "audio": "media/med-polio-trial-1954.m4a",
+   "secs": 185
+  },
+  {
+   "id": "med-little-curies",
+   "type": "text",
+   "category": "Medicine",
+   "title": "Marie Curie's Little X-Ray Cars",
+   "hook": "She had two Nobel Prizes. In 1914 she learned to drive and headed for the front.",
+   "year": "1914\u20131918",
+   "added": "2026-12-25",
+   "tags": [
+    "marie-curie",
+    "x-ray",
+    "world-war-i",
+    "radiology",
+    "women-in-science"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: How Marie Curie Brought X-Ray Machines to the Battlefield",
+     "url": "https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/"
+    },
+    {
+     "title": "American Institute of Physics: Marie Curie, War Duty",
+     "url": "https://history.aip.org/exhibits/curie/war1.htm"
+    },
+    {
+     "title": "IEEE Spectrum: How Marie Curie Helped Save a Million Soldiers",
+     "url": "https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i"
+    }
+   ],
+   "lesson": "Knowing something is only the start. Curie made her knowledge useful by solving the dull problems: trucks, power, training and repairs.",
+   "meta": {
+    "Story": "Marie Curie's Little X-Ray Cars",
+    "ID": "med-little-curies",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2015652180/); Library of Congress (https://www.loc.gov/item/2017672712/); Library of Congress (https://www.loc.gov/item/2017675380/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:WW1_fluoroscope_operation.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/med-little-curies-0.jpg",
+     "caption": "A French army radiology truck beside a tent where a bullet is being located, World War I.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2015652180/"
+     }
+    },
+    {
+     "src": "media/med-little-curies-1.jpg",
+     "caption": "American Red Cross X-ray ambulances near the front in Italy, 1918.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017672712/"
+     }
+    },
+    {
+     "src": "media/med-little-curies-2.jpg",
+     "caption": "An operating and X-ray room at an American military hospital in France, 1918.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017675380/"
+     }
+    },
+    {
+     "src": "media/med-little-curies-3.jpg",
+     "caption": "A surgeon uses a fluoroscope to find bullets, with the X-ray tube under the table, 1917.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:WW1_fluoroscope_operation.jpg"
+     }
+    }
+   ],
+   "body": [
+    "When war reached France in 1914, Marie Curie was already one of the most famous scientists alive, with Nobel Prizes in both physics and chemistry. Her first job was to protect something precious. France had a single gram of radium for research, and it was in her laboratory. As German forces threatened Paris, she carried it to Bordeaux in a heavy lead box, then took a military train back.",
+    "She had seen a problem that she could help solve. X-rays could show surgeons exactly where bullets, shell fragments and broken bones lay inside a wounded man. But X-ray equipment was mostly in city hospitals, and the wounded were near the front. Moving badly hurt soldiers long distances cost time they did not have. Without a picture of the inside of a wound, a surgeon might have to search for a fragment by probing and cutting.",
+    "Curie's answer was to move the X-ray machine instead. As head of the Red Cross radiology service, she raised money and persuaded wealthy people to give her their cars. Body shops turned them into vans. Each carried an X-ray apparatus and darkroom equipment, with a generator run by the car's own engine to make electricity. The first cars were at work by the fall of 1914. Soldiers called them petites Curies, or little Curies.",
+    "Curie had lectured about X-rays but had little practical experience with them. So she studied anatomy and the equipment, learned to drive, and took lessons in car repair. She could change a flat tire and clean a carburetor. Once, when her car ended up overturned in a ditch, she and the driver got it upright and went on. Out at the hospitals, the job was to set up the equipment, darken a space, take the picture and help the surgeons read what it showed.",
+    "Her 17-year-old daughter Ir\u00e8ne came as her first assistant and soon ran a radiology post of her own. Together they trained others. In all, 150 women learned X-ray work from Curie. Cars and machines were useless without people who could run them, and this training spread the skill far beyond one famous scientist.",
+    "The effort grew to 20 mobile cars and about 200 fixed radiology rooms at field hospitals. By one estimate, more than a million wounded soldiers had X-ray exams during the war. That is a count for the war's X-ray work as a whole, and it is only an estimate.",
+    "The work had a cost. Curie and Ir\u00e8ne had too little protection from radiation. Curie died in 1934 of a blood disease, aplastic anemia. The French government honored Ir\u00e8ne with a military medal. Her mother, who had built the whole service, received no official recognition for it. The little cars rarely appear in the short version of her life, which usually stops at radium and prizes. Yet they show another side of her: a scientist willing to get grease on her hands so that a discovery could reach a wounded stranger."
+   ],
+   "minutes": 2,
+   "audio": "media/med-little-curies.m4a",
+   "secs": 163
+  },
+  {
+   "id": "animal-passenger-pigeon",
+   "type": "text",
+   "category": "Animals",
+   "title": "Martha, the Last Passenger Pigeon",
+   "hook": "Flocks once darkened the sky for days. In 1914, the whole species was one bird in a cage.",
+   "year": "1813\u20131914",
+   "added": "2026-12-25",
+   "tags": [
+    "passenger-pigeon",
+    "extinction",
+    "birds",
+    "conservation",
+    "martha"
+   ],
+   "sources": [
+    {
+     "title": "Yale Environment 360: Fate of the Passenger Pigeon Looms as a Somber Warning",
+     "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning"
+    },
+    {
+     "title": "U.S. Fish and Wildlife Service: From Many, to Few, to None",
+     "url": "https://www.fws.gov/story/2014-08/many-few-none"
+    },
+    {
+     "title": "Smithsonian: The Passenger Pigeon",
+     "url": "https://www.si.edu/spotlight/passenger-pigeon"
+    },
+    {
+     "title": "Library of Congress: The Last Passenger Pigeon, photo by Enno Meyer",
+     "url": "https://www.loc.gov/item/2026162530/"
+    }
+   ],
+   "lesson": "Abundance is not the same as safety. Something that looks endless can be used up within a lifetime if nobody sets limits in time.",
+   "meta": {
+    "Story": "Martha, the Last Passenger Pigeon",
+    "ID": "animal-passenger-pigeon",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2026162530/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Passenger_pigeon_shooting_in_Iowa.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Ectopistes_migratorius_(passenger_pigeon).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Ectopistes_migratoriusMCN2P28CA.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-passenger-pigeon-0.jpg",
+     "caption": "Martha at the Cincinnati Zoo in 1911, three years before her death.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2026162530/"
+     }
+    },
+    {
+     "src": "media/animal-passenger-pigeon-1.jpg",
+     "caption": "\"Shooting wild pigeons in Iowa,\" from an illustrated newspaper in 1867.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Passenger_pigeon_shooting_in_Iowa.jpg"
+     }
+    },
+    {
+     "src": "media/animal-passenger-pigeon-2.jpg",
+     "caption": "A mounted passenger pigeon on display at the Field Museum in Chicago.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ectopistes_migratorius_(passenger_pigeon).jpg"
+     }
+    },
+    {
+     "src": "media/animal-passenger-pigeon-3.jpg",
+     "caption": "A male passenger pigeon, from a painting by K. Hayashi.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Ectopistes_migratoriusMCN2P28CA.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In 1813, the artist John James Audubon watched pigeons pass along the Ohio River in such numbers that they blocked the sun. The flight went on for three days. These were passenger pigeons, and they may have been the most abundant bird in North America, numbering in the billions.",
+    "Their flocks were hard to believe. Around 1860, one flight over Ontario was estimated at more than 2 billion birds. In 1871, a single nesting area in Wisconsin covered about 850 square miles and likely held 136 million adults. Living in enormous crowds helped protect them. A hawk or a fox could only eat so many.",
+    "One early witness, Cotton Mather, described a flight about a mile wide that took hours to pass. To the people below, it must have seemed impossible that anything could use them up. That belief was part of the danger.",
+    "People could eat far more. Pigeon was cheap food, and by the middle of the 1800s, two new tools changed the hunt. The telegraph spread word of where a flock had settled. The railroad carried hunters to it and carried barrels of birds to city markets. Hundreds, perhaps thousands, of men hunted pigeons full time. They netted and shot adults right at the nests. Some birds sold for pennies, and some were fed to hogs.",
+    "The pigeons could not replace what they lost. A pair nested about once a year and laid a single egg. Forests that fed and sheltered them were also being cleared. By 1890, probably only a few thousand were left. A species built for huge crowds was now scattered. One often cited last wild bird was shot in Indiana in 1902.",
+    "A few survived in captivity. One female, named Martha after Martha Washington, arrived at the Cincinnati Zoo in 1902. She shared her quarters with a male called George. George died in July 1910. After that, Martha was the last passenger pigeon anyone knew of. Visitors could look at the very end of a species, sitting on a perch.",
+    "On September 1, 1914, at about 1 p.m., Martha died. Her body was frozen into a block of ice and sent by train to the Smithsonian Institution in Washington, where it was preserved.",
+    "No single cause explains everything. Relentless hunting did the most damage, and the loss of forests added to it. Some accounts also point to disease. What is clear is the speed. Within about a lifetime, a bird counted in billions fell to none, and nobody managed to stop the slide while there was still time to do it.",
+    "Her story arrived too late to save her kind, but people noticed. Laws such as the Lacey Act of 1900, and later the Migratory Bird Treaty Act, began to limit the killing and selling of wild birds. A creature that had filled the sky became a lasting warning: huge numbers are no guarantee of tomorrow."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-passenger-pigeon.m4a",
+   "secs": 195
+  },
+  {
+   "id": "animal-serum-run-nome",
+   "type": "text",
+   "category": "Animals",
+   "title": "Togo, Balto and the Race to Nome",
+   "hook": "One dog got the statue. Another ran several times farther through the worst of it.",
+   "year": "1925",
+   "added": "2026-12-25",
+   "tags": [
+    "sled-dogs",
+    "alaska",
+    "togo",
+    "balto",
+    "diphtheria",
+    "nome"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: 1925 serum run to Nome",
+     "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
+    },
+    {
+     "title": "American Kennel Club: Togo, sled dog hero of 1925",
+     "url": "https://www.akc.org/expert-advice/news/togo-siberian-husky-sled-dog-hero-of-1925/"
+    },
+    {
+     "title": "Library of Congress: John Johnson dog team, Nome sweepstakes, 1914",
+     "url": "https://www.loc.gov/item/99614323/"
+    }
+   ],
+   "lesson": "The person, or dog, at the finish line often gets the applause. It is worth asking who carried the load through the hardest middle miles.",
+   "meta": {
+    "Story": "Togo, Balto and the Race to Nome",
+    "ID": "animal-serum-run-nome",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Balto_memorial_in_Central_Park.jpg); Library of Congress (https://www.loc.gov/item/99614323/); Library of Congress (https://www.loc.gov/item/99614284/); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Balto_statue,_view_looking_east_from_the_East_Drive_04.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-serum-run-nome-0.jpg",
+     "caption": "The Balto statue in New York's Central Park, with its tribute to the sled dogs.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Balto_memorial_in_Central_Park.jpg"
+     }
+    },
+    {
+     "src": "media/animal-serum-run-nome-1.jpg",
+     "caption": "A Nome dog team strung out on the snow, winners of a 1914 All Alaska Sweepstakes race.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/99614323/"
+     }
+    },
+    {
+     "src": "media/animal-serum-run-nome-2.jpg",
+     "caption": "An Alaskan dog team and sled resting on the trail in the early 1900s.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/99614284/"
+     }
+    },
+    {
+     "src": "media/animal-serum-run-nome-3.jpg",
+     "caption": "The statue on its rock beside a Central Park path.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Balto_statue,_view_looking_east_from_the_East_Drive_04.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In January 1925, the only doctor in Nome, Alaska, saw diphtheria spreading among the town's children. Dr. Curtis Welch's supply of antitoxin was too old to trust. The sea was frozen. No ship could reach the town until summer, and flying in an Alaskan winter was far too risky. On January 22, he radioed for help.",
+    "The danger was plain. Diphtheria spreads easily and can choke a child's airway, and children in town were already dying. Welch had confirmed more than 20 cases by the end of January. He also feared for the Native villages nearby, where sickness often went uncounted. Antitoxin was the one thing that could stop it.",
+    "A supply of 300,000 units was found in an Anchorage hospital. A train could carry it as far as the town of Nenana. That still left 674 miles of frozen trail to Nome. The answer was a relay of dog teams, each carrying the 20-pound package a stretch and passing it on.",
+    "The first driver, Bill Shannon, left Nenana around 9 p.m. on January 27. It was about 50 degrees below zero. In all, roughly 20 mushers and about 150 dogs took part. The cold was deadly, and three dogs in Shannon's team died.",
+    "The hardest assignment went to Leonhard Seppala and his lead dog, Togo. Togo was about 12 years old, ancient for that kind of work. The team first raced more than 170 miles out to meet the serum, then turned around with it. They crossed the ice of Norton Sound in a storm, a shortcut that could break apart under them. Counting the trip out, they covered about 260 miles. Most teams ran only about 30.",
+    "Togo had been unusual from the start. As a puppy of about eight months, he was put in harness and ran 75 miles on his first day, ending up in the lead. Years of work on Alaskan trails followed. When the serum run came, Seppala trusted him with the route across the ice.",
+    "After Seppala handed off, the serum traveled on to Gunnar Kaasen, whose lead dog was Balto. Kaasen drove through wind and darkness. When he reached the last relay point, he did not wake the driver waiting there, and kept going. At about 5:30 a.m. on February 2, his team pulled into Nome. Not one glass vial had broken. The whole relay had taken about five and a half days.",
+    "Balto became famous almost overnight. Before the year was out, on December 15, 1925, a bronze statue of him was unveiled in New York's Central Park. It still stands there, honoring the sled dogs.",
+    "Many people who knew the run felt Togo had been overlooked. His name came back slowly. He died in 1929, and his preserved body is now displayed at the Iditarod headquarters in Wasilla, Alaska. Balto ran a hard and real leg, at night, in terrible weather. Togo simply ran much, much farther."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-serum-run-nome.m4a",
+   "secs": 210
+  },
+  {
+   "id": "ocean-bathysphere",
+   "type": "text",
+   "category": "Oceans",
+   "title": "Half a Mile Down in a Steel Ball",
+   "hook": "Two men, one tiny sphere, one cable. In 1934 they dropped to 3,028 feet.",
+   "year": "1930\u20131934",
+   "added": "2026-12-25",
+   "tags": [
+    "bathysphere",
+    "beebe",
+    "deep-sea",
+    "bermuda",
+    "exploration"
+   ],
+   "sources": [
+    {
+     "title": "APS News: The bathysphere dives",
+     "url": "https://www.aps.org/apsnews/2018/08/dive-bathysphere-barton-beebe"
+    },
+    {
+     "title": "Smithsonian Magazine: Inside the First Deep-Sea Dive in History",
+     "url": "https://www.smithsonianmag.com/science-nature/inside-the-first-deep-sea-dive-in-history-180982128/"
+    },
+    {
+     "title": "Library of Congress: The waters were boiling with light",
+     "url": "https://blogs.loc.gov/now-see-hear/2015/01/the-waters-were-boiling-with-light/"
+    },
+    {
+     "title": "Wikipedia: Bathysphere",
+     "url": "https://en.wikipedia.org/wiki/Bathysphere"
+    },
+    {
+     "title": "Wikipedia: Bathysidus",
+     "url": "https://en.wikipedia.org/wiki/Bathysidus"
+    }
+   ],
+   "lesson": "Being first to see something is not the same as proving it. Beebe opened a new world, and some of what he reported still waits for confirmation.",
+   "meta": {
+    "Story": "Half a Mile Down in a Steel Ball",
+    "ID": "ocean-bathysphere",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Bathysphere.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bathysidus_pentagrammus.png); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Wissenschaftliche_Ergebnisse_der_Deutschen_Tiefsee-Expedition_auf_dem_Dampfer_%22Valdivia%22_1898-1899_(Tafel_3)_(7413854158).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Fangtooth.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-bathysphere-0.jpg",
+     "caption": "A bathysphere reproduction on display at the National Geographic Museum in Washington, D.C.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bathysphere.jpg"
+     }
+    },
+    {
+     "src": "media/ocean-bathysphere-1.jpg",
+     "caption": "A modern drawing of Beebe's five-lined fish, a creature that has never been confirmed.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bathysidus_pentagrammus.png"
+     }
+    },
+    {
+     "src": "media/ocean-bathysphere-2.jpg",
+     "caption": "Deep-sea fishes from a German expedition report of the early 1900s, decades before Beebe's record.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Wissenschaftliche_Ergebnisse_der_Deutschen_Tiefsee-Expedition_auf_dem_Dampfer_%22Valdivia%22_1898-1899_(Tafel_3)_(7413854158).jpg"
+     }
+    },
+    {
+     "src": "media/ocean-bathysphere-3.jpg",
+     "caption": "A fangtooth, a real hunter of the dark ocean, in a scientific illustration.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Fangtooth.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1934, two men folded themselves into a steel ball about four and a half feet across and let a ship lower them into the Atlantic off Bermuda. William Beebe was a naturalist who wanted to see the deep sea alive. Otis Barton was an engineer who had come up with the shape that could keep them that way. A sphere spreads the ocean's enormous pressure evenly, with no flat panel or corner to give way first.",
+    "The ball was called the bathysphere. It had thick windows of fused quartz, a heavy bolted door, and oxygen tanks. The way in was a hole less than two feet wide, closed by a door weighing 400 pounds. The builders planned three windows, but one pane was faulty, so that opening was plugged with steel. The ball had no engine. It simply hung from a steel cable, with a telephone line to the ship above. If the cable broke, nothing could bring it back. In one test without passengers, it came up nearly full of water under such pressure that a loosened bolt shot across the deck. Had anyone been inside, that water would have killed them.",
+    "On deck, scientist Gloria Hollister wore the telephone headset and wrote down everything Beebe said. Down below, the colors vanished one by one. Red was gone by about 100 feet. Deeper down, the sea turned a strange blue and then black, broken by the lights of living things. Beebe described glowing shrimp, jellies and fish. In 1932, a radio network even carried his voice live from about 2,200 feet. Listeners heard a man describe, as it happened, a world no one had visited.",
+    "On August 15, 1934, they reached 3,028 feet, more than half a mile. No human had been deeper. Beebe would have liked to linger, but the ship's captain began hauling them up after about five minutes. All that way, after years of work, they had only a few minutes at the bottom of their cable. Outside the little window, the only light came from their own beam and from animals that made their own.",
+    "Not everyone believed all that he had seen. Beebe peered through a small window at animals that flashed past in the dark, and he could not collect them to prove what they were. Some critics suggested illusions or imagination. One example is a disc-shaped fish with five lines of lights, which he reported a few days before the record dive. It has never been confirmed, and one fish expert later suggested it may have been a comb jelly. Other observations were supported later by underwater photography. Some remain unsettled.",
+    "The bathysphere itself survived and was later displayed at the New York Aquarium. Deeper machines followed. But for a few summers, a small steel ball gave people their first living view of a place that had been completely dark to human eyes. What they brought back was mostly words, notes and drawings made from Beebe's descriptions, which is why his account could thrill people and still leave room for doubt."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-bathysphere.m4a",
+   "secs": 175
+  },
+  {
+   "id": "ocean-ss-united-states",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The Liner No Liner Has Ever Beaten",
+   "hook": "No liner ever crossed the Atlantic faster. Now she lies on the seafloor off Florida.",
+   "year": "1952\u20132026",
+   "added": "2026-12-25",
+   "tags": [
+    "ss-united-states",
+    "ocean-liner",
+    "blue-riband",
+    "shipwreck",
+    "cold-war",
+    "artificial-reef"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: SS United States",
+     "url": "https://en.wikipedia.org/wiki/SS_United_States"
+    },
+    {
+     "title": "WEAR-TV: SS United States sank after valve delay, landed upright",
+     "url": "https://weartv.com/news/local/okaloosa-county-officials-say-ss-united-states-sank-after-valve-delay-landed-upright"
+    },
+    {
+     "title": "Library of Congress: SS United States, HAER PA-647",
+     "url": "https://www.loc.gov/item/pa4126/"
+    }
+   ],
+   "lesson": "A record can outlast the world it was built for. The ship was brilliant at crossing oceans just as most travelers were about to start flying over them.",
+   "meta": {
+    "Story": "The Liner No Liner Has Ever Beaten",
+    "ID": "ocean-ss-united-states",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:StateLibQld_1_169487_United_States_(ship).jpg); Library of Congress (https://www.loc.gov/item/pa4126/); Library of Congress (https://www.loc.gov/item/pa4126/); Library of Congress (https://www.loc.gov/item/pa4126/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-ss-united-states-0.jpg",
+     "caption": "SS United States at sea, in a photo from the State Library of Queensland.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_169487_United_States_(ship).jpg"
+     }
+    },
+    {
+     "src": "media/ocean-ss-united-states-1.jpg",
+     "caption": "Laid up in Philadelphia, her name still visible on the weathered bow.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/pa4126/"
+     }
+    },
+    {
+     "src": "media/ocean-ss-united-states-2.jpg",
+     "caption": "The radar mast and two great funnels, faded after decades at the pier.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/pa4126/"
+     }
+    },
+    {
+     "src": "media/ocean-ss-united-states-3.jpg",
+     "caption": "Inside, the once-elegant liner had been stripped to bare structure.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/pa4126/"
+     }
+    }
+   ],
+   "body": [
+    "In July 1952, a brand-new American liner raced across the Atlantic so fast that no passenger liner has matched her since. Her name was SS United States. On her very first trip east, she needed only 3 days, 10 hours and 40 minutes, at an average of more than 35 knots, about 41 miles per hour. She beat the old record, held by Britain's Queen Mary for 14 years, by more than ten hours. Then she took the westbound record on the way home, averaging more than 34 knots. Gibbs reportedly had told the crew to beat the old mark only modestly, hoping a rival would build a faster ship that he could then top.",
+    "Her designer was William Francis Gibbs, a naval architect obsessed with speed and safety. He built the funnels and upper decks from aluminum, which saved weight up high and helped keep her stable. He kept flammable material to a minimum. Deep below, four steam turbines delivered about 240,000 horsepower.",
+    "She was also a Cold War weapon in disguise. The government helped pay for her, including extra money for defense features. In an emergency, she could be turned into a troopship able to carry an Army division of 14,400 soldiers. How fast she could really go was a military secret, and so were details of her propellers. In a 1952 trial she had topped 38 knots.",
+    "The troops never came. Instead she carried travelers between New York, France and England, making 800 crossings in all. But jets were shrinking the ocean to a few hours. Labor costs, strikes and fading subsidies piled up, and in November 1969 she was withdrawn from service.",
+    "Then came decades of waiting. She passed from owner to owner. Her interiors were stripped out, partly to remove asbestos. For years she sat rusting at a pier in Philadelphia while preservationists searched for money to save her. In 2024, a court fight over the pier forced a decision. Okaloosa County, Florida, bought her for $1 million, with a plan to sink her as an artificial reef.",
+    "She was towed to Mobile, Alabama, arriving in March 2025, where crews cleaned her and removed her famous funnels. The SS United States Conservancy, which had fought for years to save her whole, plans a museum on land in Okaloosa County, where her story and salvaged pieces can be seen by people who never go diving.",
+    "On November 11, 2026, crews off Florida's Gulf Coast opened valves and let the sea in. No explosives were used. Trapped air slowed her, and the sinking stretched into the night. At about 9 p.m. she finally slipped under, landing upright in roughly 180 feet of water, about 22 nautical miles southwest of Destin.",
+    "Faster boats have since crossed the Atlantic, but they were not ocean liners. Among liners, her speed record still stands. The ship that was built to outrun everything is now home to fish."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-ss-united-states.m4a",
+   "secs": 180
+  },
+  {
    "id": "book-48-laws-1",
    "type": "idea",
    "category": "Books",
@@ -7598,6 +8248,340 @@
    },
    "audio": "media/book-48-laws-1.m4a",
    "secs": 186
+  },
+  {
+   "id": "book-48-laws-10",
+   "type": "idea",
+   "category": "Books",
+   "title": "Avoid the Unhappy and Unlucky",
+   "hook": "Moods spread. Greene says to choose your company as if they were catching.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "relationships",
+    "emotions",
+    "psychology",
+    "germany",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Lola Montez (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lola_Montez"
+    },
+    {
+     "title": "Lola Montez (Ohio University, Encyclopedia of 1848 Revolutions)",
+     "url": "https://sites.ohio.edu/chastain/ip/montez.htm"
+    },
+    {
+     "title": "LMU Munich in 1848",
+     "url": "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/history/1848/"
+    }
+   ],
+   "lesson": "Set boundaries with people who keep causing damage, not with people who are simply suffering. Misfortune is not contagious in the way the title suggests.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 10,
+    "of": 48
+   },
+   "idea": "Avoid the Unhappy and Unlucky",
+   "story": "Law ten is one of the coldest in the book. Greene argues that emotional states pass from person to person like an illness. Spend your days beside someone who is forever in crisis, and their chaos starts to become yours. You may join in thinking you can rescue them, and find that you are the one being pulled under. His advice is to keep company with people who are steady, generous and doing well, especially where they are strong in a way you are weak.\n\nThere is a real observation underneath. Researchers who study emotional contagion have found that people pick up one another's moods, often without noticing. A colleague who turns every meeting into a drama can drain a whole team. It is reasonable to protect your energy from someone who repeatedly stirs up conflict and refuses any change.\n\nBut the law blurs two very different things. A person who keeps creating harm is not the same as a person who has had bad luck. Grief, illness, job loss and depression are not character flaws, and they are not reasons to drop a friend. Following this law strictly would mean walking away at the exact moment people need others most, and it would leave you alone when your own turn comes.\n\nA better test is behavior. Ask whether this person is struggling, or whether they are repeatedly hurting those around them. The first calls for support, perhaps with limits so you can keep giving it. The second may call for distance.",
+   "try": "Think of who drains you. Ask whether they are hurting or harmful, then choose one kind, clear boundary or one offer of help.",
+   "anecdote": {
+    "title": "Lola Montez and the king",
+    "fromBook": true,
+    "text": "Greene's cautionary figure is Lola Montez, the stage name of a dancer born Eliza Gilbert in Ireland, probably in 1821, who presented herself as Spanish. In Paris she became involved with Alexandre Dujarier, a young newspaper owner, who was later killed in a duel. In 1846 she reached Munich and became the mistress of King Ludwig I of Bavaria.\n\nThe attachment was costly for him. In 1847 he made her Countess of Landsfeld with a yearly income. She gained real political influence, ministers fell, and when students turned against her she pushed for the university to be closed. The closure inflamed the unrest and was reversed. In March 1848, with revolution spreading across Europe, Ludwig abdicated in favor of his son, and Montez fled.\n\nGreene presents her as a carrier of ruin who infected the men around her. The record supports part of this: the scandal badly damaged Ludwig. It does not support all of it. Dujarier's death followed a quarrel of his own with another man at a party. Ludwig was a grown ruler making his own choices, and 1848 shook thrones that had never heard of Lola Montez. Blaming one woman for a king's fall is an old habit, and a convenient one for the king."
+   },
+   "image": "media/book-48-laws-10.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Avoid the Unhappy and Unlucky",
+    "ID": "book-48-laws-10",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 10 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-48-laws-10.m4a",
+   "secs": 153
+  },
+  {
+   "id": "book-48-laws-11",
+   "type": "idea",
+   "category": "Books",
+   "title": "Keep People Dependent on You",
+   "hook": "The safest seat may be the one nobody else knows how to fill.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "work",
+    "career",
+    "politics",
+    "germany",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Bismarck Becomes Prussia's Minister-President (EBSCO)",
+     "url": "https://ebsco.com/research-starters/history/bismarck-becomes-prussias-minister-president"
+    },
+    {
+     "title": "Bismarck's appointment in 1862 (German Historical Museum, in German)",
+     "url": "https://www.dhm.de/lemo/rueckblick/bismarcks-berufung-zum-preussischen-ministerpraesidenten-1862"
+    },
+    {
+     "title": "Law 11 summary (LitCharts)",
+     "url": "https://www.litcharts.com/lit/the-48-laws-of-power/law-11"
+    },
+    {
+     "title": "Otto von Bismarck (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Otto_von_Bismarck"
+    }
+   ],
+   "lesson": "Become valuable through skill and judgment, not by hoarding. Dependence on one protector can vanish the day that protector does.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 11,
+    "of": 48
+   },
+   "idea": "Keep People Dependent on You",
+   "story": "Greene's eleventh law says that being liked is less secure than being needed. A boss can enjoy your company and still let you go. It is much harder to dismiss the one person who understands the billing system, holds the client's trust or can calm a crisis. His advice is to make your skill so tightly woven into other people's success that removing you would hurt them. He favors attaching yourself to someone who has power but lacks something you can supply, because a weak or troubled leader needs help more than a confident one.\n\nThe logic is sound as far as it goes. Value is leverage. Rare skills tend to win better pay and more say over your work.\n\nThe trouble lies in how the dependence is built. You can become needed by getting very good at something hard. You can also become needed by hoarding passwords, refusing to write anything down and keeping colleagues confused. The second approach is sabotage dressed as job security. It makes vacations impossible, blocks promotion, since no one can take over your old job, and often gets noticed. Managers who feel held hostage usually start planning an exit.\n\nGreene's version also forgets that dependence runs on circumstances. The person who needs you today may recover, retire or be replaced by someone who needs nothing you offer.\n\nA healthier form of the idea is to keep learning things that are difficult and useful, share what you know, and let people rely on your judgment rather than on your secrets.",
+   "try": "Pick one hard, useful skill your team lacks and spend 30 minutes on it this week. Write down what you already know.",
+   "anecdote": {
+    "title": "Bismarck and the kings who needed him",
+    "fromBook": true,
+    "text": "Greene points to Otto von Bismarck, a Prussian landowner with a sharp tongue and large ambitions. During the upheavals of 1848 and after, when the monarchy looked shaky, Bismarck made himself a loud defender of the crown. Backing a weakened king gave him something to trade.\n\nHis great opening came in September 1862. King William I was locked in a fight with parliament, which refused to fund his army reforms. The king was close to giving up the throne. His war minister urged him to send for Bismarck, who offered to carry on the government and the reforms despite the deadlock. He became minister-president, and William came to lean on him heavily. Over the next decade Bismarck steered Prussia through three wars to a unified German Empire and became its first chancellor.\n\nGreene's lesson is that Bismarck made himself the person his ruler could not do without. That fits much of the record, though talent, timing and Prussia's army and industry mattered too.\n\nThe sequel shows the limit. William died in 1888. His grandson, Wilhelm II, wanted to rule in his own way and did not feel the same need. In 1890 the old chancellor was forced to resign. Nearly three decades of indispensability ended because the person at the top had changed."
+   },
+   "image": "media/book-48-laws-11.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Keep People Dependent on You",
+    "ID": "book-48-laws-11",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 11 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-48-laws-11.m4a",
+   "secs": 176
+  },
+  {
+   "id": "book-48-laws-12",
+   "type": "idea",
+   "category": "Books",
+   "title": "Disarm With Selective Honesty",
+   "hook": "One well-placed honest act can buy a great deal of trust. That is the danger.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "trust",
+    "scams",
+    "psychology",
+    "crime",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "The Smoothest Con Man That Ever Lived (Smithsonian)",
+     "url": "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/"
+    },
+    {
+     "title": "Victor Lustig (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Victor_Lustig"
+    },
+    {
+     "title": "The long con of Victor Lustig (The Mob Museum)",
+     "url": "https://themobmuseum.org/?p=35026"
+    }
+   ],
+   "lesson": "Treat a single impressive good deed as one data point. Keep verifying, because con artists know exactly how much a little honesty can buy.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 12,
+    "of": 48
+   },
+   "idea": "Disarm With Selective Honesty",
+   "story": "Law twelve is a manual for lowering someone's guard. Greene observes that people judge character from a few vivid moments. Give back something you could have kept, admit a small fault, or hand over an unexpected gift, and they tend to relax. After that, they may stop checking. He argues that one act of this kind, chosen carefully and timed early, can cover later moves that are far from honest. He even compares it to the wooden horse at Troy: a present that carries something inside.\n\nIt works because trust is a shortcut. Nobody can audit everyone, so we use signals, and a costly honest act looks like a reliable one. Once we have filed a person as decent, we explain away what does not fit.\n\nUsed as written, this is a recipe for fraud, and the law does not pretend otherwise. Generosity staged to set up a betrayal is manipulation. It also carries risk for the manipulator, since a victim who learns the truth may be far angrier than one who was never charmed.\n\nIts best use is as a warning. A free sample, a small early payout on an investment or a stranger's surprising favor may be sincere. It may also be the opening move. Judge people by a long pattern, not one gesture, and keep your normal checks in place after someone impresses you, especially when money is about to move.\n\nReal honesty needs no selection. It is the kind that continues when nothing can be gained from it.",
+   "try": "Before trusting a generous new offer, write down what you would check if the gift had never happened. Then check it.",
+   "anecdote": {
+    "title": "The con man who gave Capone's money back",
+    "fromBook": true,
+    "text": "Greene's example is Victor Lustig, a multilingual swindler born in what is now the Czech Republic, best known for twice trying to sell the Eiffel Tower as scrap metal.\n\nAs the story goes, Lustig called on Al Capone, the Chicago crime boss, and asked for $50,000, promising to double it in two months. Capone agreed, with suspicion. Lustig did nothing with the cash except keep it safe. When the time was up, he returned every dollar with an apology, explaining that the scheme had fallen through and that he was badly short of funds himself. Capone, who had expected either profit or theft, was moved by this apparent honesty and gave him $5,000. That sum had been the goal all along.\n\nIt is a wonderful story, and you should hold it loosely. It appears in popular retellings without clear documentation, the dialogue cannot be checked, and some versions put the loan at $1,000. A con man's life is an especially poor source for exact figures, since inventing was the job.\n\nLustig's record after that is firmer. He was arrested in 1935 over a large counterfeiting operation, escaped from jail, was caught again and died in federal custody in Springfield, Missouri, in 1947. Selective honesty did not save him."
+   },
+   "image": "media/book-48-laws-12.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Disarm With Selective Honesty",
+    "ID": "book-48-laws-12",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 12 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-48-laws-12.m4a",
+   "secs": 197
+  },
+  {
+   "id": "book-48-laws-13",
+   "type": "idea",
+   "category": "Books",
+   "title": "Appeal to Self-Interest, Not Mercy",
+   "hook": "Before you ask for help, work out what the other person gets.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "persuasion",
+    "negotiation",
+    "greece",
+    "war",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Battle of Sybota, 433 BC (Livius)",
+     "url": "https://livius.org/articles/battle/sybota-433-bce"
+    },
+    {
+     "title": "Thucydides, History of the Peloponnesian War 1.44-45 (Perseus)",
+     "url": "https://fgh.perseids.org/read/greekLit/tlg0003/tlg001/1st1K-eng1/1.44.1-1.45.2"
+    },
+    {
+     "title": "Law 13 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-13-appeal-to-peoples-self-interest-never-to-their-mercy/"
+    }
+   ],
+   "lesson": "Frame requests around what the other side truly needs, without inventing benefits. Gratitude and compassion still count with many people.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 13,
+    "of": 48
+   },
+   "idea": "Appeal to Self-Interest, Not Mercy",
+   "story": "When people need something, they often reach for the past. Remember what I did for you. Think how much I am struggling. Greene's thirteenth law says this is a weak way to ask. Old favors can feel like a bill, and a bill invites the other person to argue about the amount or to avoid you altogether. His advice is to find what they want now and show how helping you gets them closer to it.\n\nThat requires looking at the situation from their chair. A manager being asked for a new hire may care little that you are tired and a great deal that a deadline with their name on it is slipping. The same facts, arranged around their concern, become a different request.\n\nNone of this requires flattery. This is practical and often respectful. It takes the other person's goals seriously and offers a trade instead of a plea.\n\nThe law overstates its case, though. People are not moved only by advantage. Many give to strangers, keep promises that have stopped paying and help friends because they want to. An appeal to loyalty or compassion can be exactly right, and someone who hears every request as a sales pitch may feel handled. A relationship run purely on current usefulness ends when the usefulness does.\n\nA sensible approach is to be clear and honest about both kinds of reason. Explain what is in it for them when something is, and never invent a benefit. If you are really asking for kindness, say so plainly.",
+   "try": "Before your next request, write one sentence that begins with what the other person is trying to achieve.",
+   "anecdote": {
+    "title": "Two cities plead before Athens",
+    "fromBook": true,
+    "text": "Greene draws on Thucydides, the Greek historian of the war between Athens and Sparta. In 433 BC the island city of Corcyra was fighting Corinth, its own mother city, and both sent envoys to ask Athens for a decision.\n\nCorinth reminded the Athenians of past help and of obligations owed in return, along with arguments about treaties and what was right. Corcyra had no such history to offer. Its envoys pointed out that they had one of the largest fleets in Greece, that war with Sparta's side seemed to be coming, and that Athens could hardly afford to let those ships fall into Corinthian hands.\n\nAthens did not decide at once. According to Thucydides, the first assembly leaned toward Corinth, and only a second swung to Corcyra. Even then Athens chose caution: a defensive alliance and just ten ships, later reinforced. At the sea battle off Sybota both sides claimed victory.\n\nGreene reads this as proof that interest beats gratitude. It is a fair reading, with two warnings. The speeches in Thucydides are his reconstructions, not transcripts. And the winning choice carried a heavy price. Corinth's anger became one of the causes of the long Peloponnesian War, which Athens eventually lost. A persuasive appeal to advantage can still lead its listener into trouble."
+   },
+   "image": "media/book-48-laws-13.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Appeal to Self-Interest, Not Mercy",
+    "ID": "book-48-laws-13",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 13 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-48-laws-13.m4a",
+   "secs": 194
+  },
+  {
+   "id": "book-48-laws-14",
+   "type": "idea",
+   "category": "Books",
+   "title": "Pose as a Friend, Work as a Spy",
+   "hook": "Greene says to learn people's secrets through friendly talk. Here is where that goes wrong.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "art",
+    "espionage",
+    "ethics",
+    "business",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Joseph Duveen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Duveen,_1st_Baron_Duveen"
+    },
+    {
+     "title": "The Art of the Deal, review of Meryle Secrest's Duveen (New York Review of Books)",
+     "url": "https://www.nybooks.com/articles/2004/10/07/the-art-of-the-deal/"
+    },
+    {
+     "title": "Founding benefactors: Andrew Mellon (National Gallery of Art)",
+     "url": "https://www.nga.gov/collection/gallery/ggfound/ggfound-984.html"
+    }
+   ],
+   "lesson": "Listen closely, but do not fake friendship to mine people. Know that others may, and share sensitive details with care.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 14,
+    "of": 48
+   },
+   "idea": "Pose as a Friend, Work as a Spy",
+   "story": "Law fourteen says knowledge about other people is power, and that the best place to gather it is in relaxed conversation. Greene advises asking gentle questions while appearing to chat, offering a small confession so the other person offers a larger one, and watching what slips out at dinner or over drinks, when nobody feels examined. Knowing someone's worries, tastes and plans lets you predict what they will do next, and prepare before they do it.\n\nThe mechanism is real. People enjoy being listened to, and they guard themselves less with someone who seems friendly. Salespeople, negotiators and investigators all know that a calm question often earns more than a demand.\n\nThere is a clear line here, and the law steps over it. Being curious about a client so you can serve them well is good work. Pretending to be a friend in order to collect material against someone is a betrayal. Secretly paying people for private details may also break privacy, employment or bribery laws. And once discovered, a false friend rarely gets a second chance, while everyone who hears the story grows wary.\n\nThe useful half of this law is defensive. Notice when a new acquaintance asks many questions and reveals little. Be thoughtful about what you share about money, coworkers or your employer with someone whose interest you cannot explain.\n\nThere is also an honest half, which is simple listening. Ask because you want to understand, say why you are asking if it matters, and keep what you hear in confidence.",
+   "try": "In your next conversation, ask two sincere follow-up questions, and keep anything private that you hear to yourself.",
+   "anecdote": {
+    "title": "The art dealer and the servants",
+    "fromBook": true,
+    "text": "Greene's model is Joseph Duveen, the British dealer who sold European masterpieces to rich Americans in the early 20th century. Among his most valuable clients was Andrew Mellon, the banker who became Secretary of the Treasury.\n\nDuveen made it his business to know what his buyers were thinking. He paid servants generously, both in his own circle and in clients' households, and was repaid with information. Mellon's movements were watched for years. One often repeated tale has Duveen using a tip from Mellon's valet to arrange an apparently accidental meeting in a London hotel elevator, then strolling with him to the National Gallery and displaying his knowledge of art.\n\nBe wary of the neat version. Such stories were popularized by the writer S. N. Behrman, who had no access to the firm's records and relied partly on recollections. Meryle Secrest, a later biographer who used the company archive, found that Behrman liked a good yarn more than was safe. The spying itself is better supported than the elevator scene.\n\nThe sales were certainly real. In 1936 Duveen sold Mellon a large group of paintings and sculptures for about $21 million, and many went to the new National Gallery of Art in Washington. Mellon got great art. He did not get an honest account of how well his dealer knew him."
+   },
+   "image": "media/book-48-laws-14.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Pose as a Friend, Work as a Spy",
+    "ID": "book-48-laws-14",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 14 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-48-laws-14.m4a",
+   "secs": 170
   },
   {
    "id": "book-48-laws-2",
@@ -8056,6 +9040,68 @@
    },
    "audio": "media/book-48-laws-8.m4a",
    "secs": 187
+  },
+  {
+   "id": "book-48-laws-9",
+   "type": "idea",
+   "category": "Books",
+   "title": "Win Through Actions, Not Argument",
+   "hook": "You can win the debate and still lose the person across the table.",
+   "year": "1998",
+   "added": "2026-12-25",
+   "tags": [
+    "power",
+    "persuasion",
+    "work",
+    "art",
+    "italy",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Giorgio Vasari on Michelangelo's David (Washington State University)",
+     "url": "https://brians.wsu.edu/2016/11/14/giorgio-vasari-michelangelos-david-1550-ce/"
+    },
+    {
+     "title": "Law 9 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-9-win-through-your-actions-never-through-argument/"
+    }
+   ],
+   "lesson": "Proof you can see often persuades better than a debate. Make the demonstration honest, and still speak up when the danger cannot be shown.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 9,
+    "of": 48
+   },
+   "idea": "Win Through Actions, Not Argument",
+   "story": "Greene's ninth law says that a victory won by arguing is usually smaller than it looks. You may corner someone with logic, and they may even fall silent. But silence is not agreement. The loser often walks away feeling talked down to, and that resentment can last far longer than any change of mind.\n\nHis alternative is to show instead of tell. A working sample, a trial run or a finished piece of the job is hard to take as an insult. Nobody has to admit they were wrong. They simply look at what is in front of them and reach the conclusion on their own, which makes it feel like theirs. Greene also notes that words are slippery. Two people can hear the same sentence differently, especially when tempers rise, while a demonstration leaves less room for dispute.\n\nThis is one of the gentler laws in the book, and much of it is plain good sense. Engineers settle arguments with prototypes. Cooks settle them with a spoonful. A team that tries both plans on a small scale can learn something that an hour of talk would miss.\n\nIt has limits. Some things cannot be demonstrated in advance, such as a moral objection or a warning about a risk that has not happened yet. Those have to be said out loud, even if the room dislikes hearing them. And a demonstration can be staged. A rigged demo, a cherry-picked example or a fake change made to soothe a critic may work once, but it is deception, and people who discover it will doubt everything you show them afterward.",
+   "try": "Next time you disagree about how to do something, build a small example of your way and let the other person look.",
+   "anecdote": {
+    "title": "The nose of David",
+    "fromBook": true,
+    "text": "Greene's example comes from Florence, where Michelangelo had carved his giant statue of David. The story reaches us through Giorgio Vasari, a painter and admirer of Michelangelo who wrote a famous collection of artists' lives, first published in 1550.\n\nAs Vasari tells it, the statue had been set in place in 1504 and Michelangelo was still touching it up. Piero Soderini, the head of the city government, looked up and announced that the nose seemed too thick. Michelangelo could have argued. He could also have pointed out that Soderini was standing almost directly underneath, a poor spot for judging a face so far overhead.\n\nInstead he climbed the scaffold with a chisel and a little marble dust hidden in his hand. He tapped lightly near the nose, letting the dust sift down, without altering the stone at all. Then he invited Soderini to look again. The official was delighted and declared that the sculptor had now given the figure life.\n\nTreat the details with some care. Vasari loved a good tale, wrote decades after the event, and often polished stories about his heroes. We cannot confirm this exchange from an independent witness. Notice, too, what the trick involved. Michelangelo won by letting Soderini believe something false. It flatters everyone and harms no one here, but it is not a method to use on a safety check."
+   },
+   "image": "media/book-48-laws-9.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Win Through Actions, Not Argument",
+    "ID": "book-48-laws-9",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 9 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-48-laws-9.m4a",
+   "secs": 168
   },
   {
    "id": "book-atomic-habits-1",
@@ -9656,6 +10702,270 @@
    "secs": 81
   },
   {
+   "id": "book-outliers-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Small Head Starts Grow",
+   "hook": "In youth hockey, a January birthday could be worth more than it looks.",
+   "year": "2008",
+   "added": "2026-12-25",
+   "tags": [
+    "success",
+    "sports",
+    "psychology",
+    "education",
+    "canada",
+    "luck"
+   ],
+   "sources": [
+    {
+     "title": "Outliers (Wikipedia overview and criticism)",
+     "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    },
+    {
+     "title": "Relative age effect in NHL drafts, Deaner, Lowen and Cobley, 2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3584041"
+    },
+    {
+     "title": "Chapter 1 summary (SparkNotes)",
+     "url": "https://www.sparknotes.com/lit/outliers/section1/"
+    }
+   ],
+   "lesson": "Early judgments can manufacture the talent gap they claim to measure. Delay sorting where you can, and give late starters another look.",
+   "book": {
+    "id": "outliers",
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Small Head Starts Grow",
+   "story": "Gladwell opens with a puzzle: why do so many elite Canadian hockey players have birthdays early in the year? His answer is a calendar rule. Youth leagues grouped children by age with a January 1 cutoff. At nine or ten, a boy born in early January could be almost a full year older than a teammate born in late December. At that age, a year means height, weight and coordination.\n\nCoaches picked the bigger children for the select teams and read maturity as talent. Those chosen then got better coaching, more games and more practice. Years later they really were better, which seemed to prove the coaches right. Gladwell borrows the sociologist Robert Merton's name for this kind of snowball, the Matthew effect: those who have are given more. He argues that schools do something similar when they sort young children by early ability.\n\nThe birthday pattern is real. Researchers have found it in several sports and in some school results. Its size varies a great deal by sport, country, sex and level of play, and it is not destiny. A study of NHL drafts found that players born late in the year who did get drafted tended to have better careers than their draft position predicted, possibly because they had been underrated all along.\n\nParents sometimes respond by holding a child back a year, which shifts the advantage rather than removing it. Gladwell's broader point is that success is partly built from early advantages that nobody earned. That does not erase effort. It means that when we pick the gifted early, we may simply be picking the older, and then creating the difference we expected to find.",
+   "try": "Think of someone you wrote off early, or a skill you dropped. Give it one more honest try or look.",
+   "anecdote": {
+    "title": "The birthdays on the roster",
+    "fromBook": true,
+    "text": "The clue came from a team list. In the 1980s the Canadian psychologist Roger Barnsley noticed something odd about elite junior hockey: an unusual share of players had been born in the first months of the year. In the book's telling, the pattern first jumped out from the program at a game in Alberta, where birth dates were printed beside the names.\n\nHe and his colleagues then counted. Across high-level Canadian hockey, January, February and March birthdays far outnumbered October, November and December ones. The cause was not astrology or winter babies being tougher. It was the January 1 line that decided who played with whom.\n\nGladwell uses the discovery to show how a small, arbitrary edge can compound. The older child is picked, trained harder and picked again. The younger one may quit before anyone learns what they could have done.\n\nThe record supports the core finding, which has been repeated many times. It also adds a twist the simple version leaves out. Research on NHL drafts from 1980 to 2006 found that teams kept favoring early birthdays, yet the late-born players they did take were more likely to reach milestones such as 400 games. So the early advantage was strongest at the selection gate. Once past it, the underrated players often held their own, or better."
+   },
+   "image": "media/book-outliers-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Small Head Starts Grow",
+    "ID": "book-outliers-1",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Outliers by Malcolm Gladwell (2008), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-outliers-1.m4a",
+   "secs": 217
+  },
+  {
+   "id": "book-outliers-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "The 10,000-Hour Rule",
+   "hook": "A catchy number made practice famous. The research behind it says something narrower.",
+   "year": "2008",
+   "added": "2026-12-25",
+   "tags": [
+    "success",
+    "practice",
+    "music",
+    "technology",
+    "talent",
+    "england"
+   ],
+   "sources": [
+    {
+     "title": "Outliers (Wikipedia overview and criticism)",
+     "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    },
+    {
+     "title": "Ericsson and Pool: what got oversimplified (Salon)",
+     "url": "https://www.salon.com/2016/04/10/malcolm_gladwell_got_us_wrong_our_research_was_key_to_the_10000_hour_rule_but_heres_what_got_oversimplified/"
+    },
+    {
+     "title": "Deliberate practice meta-analysis, Macnamara and colleagues, 2014 (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24986855/"
+    },
+    {
+     "title": "Ericsson reply and reanalysis, 2019 (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6824411"
+    },
+    {
+     "title": "Chapter 2 summary (SparkNotes)",
+     "url": "https://www.sparknotes.com/lit/outliers/section2/"
+    }
+   ],
+   "lesson": "Practice matters enormously, but its quality and your chances to get it matter too. There is no magic number that turns hours into mastery.",
+   "book": {
+    "id": "outliers",
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "The 10,000-Hour Rule",
+   "story": "Gladwell's most famous idea is that world-class skill takes about 10,000 hours of practice. He leans on a study led by the psychologist K. Anders Ericsson, which compared violin students in Berlin and found that the strongest had practiced far more than the others. Gladwell then finds the same pile of hours behind the Beatles and Bill Gates. His twist is about opportunity: nobody collects that much practice without time, support and unusual access. Bill Gates, for instance, could program on a school computer terminal as a young teenager in 1968, when almost no one that age could.\n\nEricsson objected to the rule drawn from his work. The 10,000 figure was an average for the best violinists by age 20, not a threshold, and many had done less. It also was not any kind of practice. He meant deliberate practice: focused work on weak points, usually with a teacher and feedback.\n\nOthers argue practice explains much less than the slogan suggests. A 2014 analysis by Brooke Macnamara and colleagues found that deliberate practice accounted for about 26 percent of the differences in performance in games, 21 percent in music and 18 percent in sports, and far less in education and jobs. Ericsson's side replied that the analysis counted activities that were not deliberate practice. The debate continues, and the two sides still disagree about what should count.\n\nSo a fair reading is that a great deal of good practice is usually necessary for elite skill, the amount differs widely between fields and people, and hours alone guarantee nothing.",
+   "try": "Choose one weak spot in a skill and practice only that for 20 focused minutes, with some way to get feedback.",
+   "anecdote": {
+    "title": "The Beatles in Hamburg",
+    "fromBook": true,
+    "text": "In 1960 the Beatles were a little-known young band from Liverpool. They took work in Hamburg, Germany, playing rough clubs in the city's nightlife district. The contracts were grueling: hours on stage, night after night. They had to stretch their set, learn many more songs and hold the attention of noisy crowds.\n\nGladwell counts 270 nights in about a year and a half, and around 1,200 live performances by the time of their breakthrough in 1964. To him, this was their apprenticeship. They left Liverpool as an ordinary group and came back a tight one, because hardly any band their age got that much time playing.\n\nThe core is sound. Hamburg plainly toughened them. The arithmetic is shakier. The Beatles historian Mark Lewisohn has estimated their Hamburg stage time at roughly 1,100 hours, a long way short of 10,000. Ericsson also pointed out that playing the same kind of show for a crowd is not the same as deliberate practice, and argued that the group's lasting success owed much to songwriting. Paul McCartney has noted that other bands put in long Hamburg hours without becoming the Beatles.\n\nSo the story shows what heavy stage time can do. It does not show that any band given the same nights would have changed popular music."
+   },
+   "image": "media/book-outliers-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The 10,000-Hour Rule",
+    "ID": "book-outliers-2",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Outliers by Malcolm Gladwell (2008), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-outliers-2.m4a",
+   "secs": 204
+  },
+  {
+   "id": "book-outliers-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Culture in the Cockpit",
+   "hook": "Gladwell says politeness can crash a plane. Pilots and critics say it is not that simple.",
+   "year": "2008",
+   "added": "2026-12-25",
+   "tags": [
+    "culture",
+    "aviation",
+    "communication",
+    "korea",
+    "safety",
+    "work"
+   ],
+   "sources": [
+    {
+     "title": "Outliers (Wikipedia overview and criticism)",
+     "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    },
+    {
+     "title": "Korean Air Flight 801 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/KE801"
+    },
+    {
+     "title": "Critique of Gladwell's chapter (Ask a Korean)",
+     "url": "https://askakorean.blogspot.com/2013/07/culturalism-gladwell-and-airplane.html"
+    },
+    {
+     "title": "Korean Air launches safety reforms (FlightGlobal, 1999)",
+     "url": "https://www.flightglobal.com/kal-launches-200-million-safety-reforms/27649.article"
+    }
+   ],
+   "lesson": "Teams need a clear, safe way to challenge whoever is in charge. Be wary of explaining complex failures with a single cultural trait.",
+   "book": {
+    "id": "outliers",
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Culture in the Cockpit",
+   "story": "Gladwell argues that the habits we inherit from our culture follow us into work, even into an airliner's cockpit. His example is Korean Air, which had a poor safety record in the years before 2000. He draws on research about power distance, meaning how comfortable people are challenging someone of higher rank. Where deference runs deep, a junior officer may only hint at danger: a remark about the weather instead of a clear warning that the plane is headed for trouble. A tired captain can miss the hint.\n\nHis hopeful point is that culture can be addressed. Korean Air brought in outside help, stressed English as the language of the cockpit and retrained crews to speak directly. Its record improved dramatically.\n\nThe general concern is well accepted in aviation, and it does not depend on any one country. Crew resource management training exists precisely so that junior crew members speak up, and it is used by airlines of many countries.\n\nThe Korean explanation is far more contested. Critics note that Gladwell's tally of accidents included losses caused by military attack and terrorism, that he trimmed cockpit dialogue, and that hierarchy problems appear in cockpits everywhere. Korean Air's reforms also covered training, equipment and management all at once, so the improvement cannot be credited to culture change alone. Explaining one crash by a national character risks a stereotype.\n\nThe safer takeaway concerns any team with ranks, from an operating room to a building site. If a warning can only be hinted, it can be missed. Make it normal to say the worrying thing plainly.",
+   "try": "Agree with your team on one plain phrase that means: stop, I am worried, and we need to check.",
+   "anecdote": {
+    "title": "The approach into Guam",
+    "fromBook": true,
+    "text": "In the early hours of August 6, 1997, Korean Air Flight 801, a Boeing 747, approached Guam in poor weather. An important part of the landing guidance, the glideslope signal, was out of service. The captain was tired. The plane descended too early and struck a hill short of the runway. Of 254 people aboard, 229 died.\n\nGladwell reads the cockpit recording as a lesson in deference. The first officer and flight engineer noticed problems but raised them mildly or late, and did not take over. In his telling, respect for the captain kept them from saying what had to be said.\n\nPart of this matches the official findings. The National Transportation Safety Board pointed to the captain's failure to brief and fly the approach properly, and to the other two officers' failure to monitor and challenge him. It also listed fatigue, inadequate training by the airline and a ground warning system in Guam that had been restricted so it could not give its intended alert.\n\nThe board did not rule that Korean culture caused the crash. Critics add that the flight engineer was older than the captain, that some warnings were more direct than the book suggests, and that much of the exchange was in English. Deference may have played a part. It was one thread among several, and the evidence cannot say how thick."
+   },
+   "image": "media/book-outliers-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Culture in the Cockpit",
+    "ID": "book-outliers-3",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Outliers by Malcolm Gladwell (2008), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-outliers-3.m4a",
+   "secs": 169
+  },
+  {
+   "id": "book-outliers-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Effort, Rice and Math",
+   "hook": "Gladwell links math success to rice farming. The persistence idea holds up better than the history.",
+   "year": "2008",
+   "added": "2026-12-25",
+   "tags": [
+    "education",
+    "math",
+    "culture",
+    "china",
+    "effort",
+    "learning"
+   ],
+   "sources": [
+    {
+     "title": "Outliers (Wikipedia overview and criticism)",
+     "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    },
+    {
+     "title": "Number-naming systems and early math, Miller and colleagues, 1995 (Psychological Science)",
+     "url": "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1995.tb00305.x/"
+    },
+    {
+     "title": "Chapter 8 summary (SparkNotes)",
+     "url": "https://www.sparknotes.com/lit/outliers/section8/"
+    },
+    {
+     "title": "Large-scale psychological differences within China explained by rice agriculture (Talhelm, Oishi and others)",
+     "url": "https://olemiss.edu/courses/inst203/TalhelmOishi2018RiceFarmingCultureSouthernChina.pdf"
+    }
+   ],
+   "lesson": "Persistence and time to struggle help people learn math. Treat big cultural explanations for test scores with caution.",
+   "book": {
+    "id": "outliers",
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Effort, Rice and Math",
+   "story": "Why do students in several East Asian places score so well in math? Gladwell offers two answers. The first is language. Number words in Chinese are short and regular, so eleven is said as ten-one. That makes digits easier to hold in memory and early arithmetic easier to learn.\n\nThe second reaches back to the farm. Growing rice in paddies demands careful, nearly year-round work, and a diligent family could raise its harvest through skill and effort. Gladwell contrasts this with Western wheat farming, which allowed long quiet stretches. He argues that rice regions passed down a belief that hard, detailed work pays off, and that this attitude suits mathematics, where many problems yield only to someone who keeps going.\n\nThe language point has some research support, though it matters most for young children and cannot explain scores on its own. The farming chain is much harder to prove. And other research has linked rice farming to more interdependent habits of thought, but that is a different claim from better math. Schooling, teaching methods, exam pressure, family spending on tutoring and government policy all offer competing explanations. Critics also warn that tracing test scores to ancestral crops can slide into stereotype, and places without a rice tradition also produce strong math students.\n\nThe most useful part of the chapter travels anywhere. Ability is not only something you have or lack. How long you are willing to stay with a confusing problem, and whether anyone gives you the time, changes what you learn.",
+   "try": "Next time a problem stumps you, set a timer for 20 minutes and try three approaches before looking up the answer.",
+   "anecdote": {
+    "title": "Renee and the vertical line",
+    "fromBook": true,
+    "text": "One of the book's memorable scenes has no rice in it. The mathematician and education researcher Alan Schoenfeld videotaped students working on problems, and Gladwell describes one of them, called Renee, a woman with a nursing background who was using a computer program to study algebra.\n\nShe was trying to draw a perfectly vertical line by typing in a value for its slope. She kept entering bigger numbers, and the line grew steeper but never quite upright. She did not shrug and move on. She kept testing, talking through what she saw and questioning her own assumption. After about 22 minutes she realized that a vertical line has no defined slope, because working it out would mean dividing by zero.\n\nSchoenfeld valued the episode because many students quit after a couple of minutes on a problem they cannot solve at once. Gladwell uses it to argue that doing well in math depends heavily on the willingness to keep trying, and he connects that willingness to cultures shaped by demanding work.\n\nRenee herself shows the limit of the link. She is a single learner in one recorded session, not a test of any culture or farming history. What her struggle does show is modest and encouraging: understanding can arrive late, after many wrong turns, if a person does not leave early."
+   },
+   "image": "media/book-outliers-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Effort, Rice and Math",
+    "ID": "book-outliers-4",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Outliers by Malcolm Gladwell (2008), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-outliers-4.m4a",
+   "secs": 177
+  },
+  {
    "id": "book-psychology-of-money-1",
    "type": "idea",
    "category": "Books",
@@ -10160,654 +11470,483 @@
    "secs": 86
   },
   {
-   "id": "med-insulin-1922",
+   "id": "lego-brick-patent-1958",
    "type": "text",
-   "category": "Medicine",
-   "title": "The Boy Who Got the First Insulin",
-   "hook": "The first shot failed. Twelve days later, a cleaner batch changed medicine.",
-   "year": "1921\u20131923",
+   "category": "LEGO",
+   "title": "The Day the Brick Learned to Grip",
+   "hook": "A loose toy brick got a few tubes underneath, and everything clicked.",
+   "year": "1958",
    "added": "2026-12-25",
    "tags": [
-    "insulin",
-    "diabetes",
-    "banting",
-    "toronto",
-    "medical-discovery"
+    "lego",
+    "invention",
+    "patent",
+    "toys",
+    "denmark"
    ],
    "sources": [
     {
-     "title": "University of Toronto, Fisher Library: From Embarrassment to Triumph",
-     "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/from-embarrassment-to-triumph"
+     "title": "LEGO Group: The stud-and-tube principle",
+     "url": "https://www.lego.com/de-at/history/articles/d-the-stud-and-tube-principle"
     },
     {
-     "title": "Ohio State, Origins: The First Insulin Injection",
-     "url": "https://origins.osu.edu/read/first-insulin-injection-treatment-diabetes"
+     "title": "The Brothers Brick: The day the LEGO brick was born",
+     "url": "https://www.brothers-brick.com/2021/01/28/the-day-the-lego-brick-was-born-january-28-1958-feature/amp/"
     },
     {
-     "title": "PBS NewsHour: How a dying boy became the first to beat diabetes",
-     "url": "https://www.pbs.org/newshour/health/how-a-dying-boy-became-the-first-to-beat-diabetes"
+     "title": "Wikipedia: History of Lego",
+     "url": "https://en.wikipedia.org/wiki/History_of_Lego"
     },
     {
-     "title": "McGill Office for Science and Society: insulin patent and Nobel",
-     "url": "https://www.mcgill.ca/oss/node/9667"
-    },
-    {
-     "title": "University of Toronto, Fisher Library: The Manufacture of Insulin",
-     "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/manufacture-of-insulin"
+     "title": "LEGO Group: 60th anniversary of the LEGO brick",
+     "url": "https://www.lego.com/da-dk/aboutus/news/2019/october/lego-60th-anniversary"
     }
    ],
-   "lesson": "A first failure was not the end of the idea. It pointed to the exact problem, impurity, that someone with a different skill could solve.",
+   "lesson": "A good idea can fail on one small detail. Listen to the complaint, fix the part that does not hold, and the rest may follow.",
    "meta": {
-    "Story": "The Boy Who Got the First Insulin",
-    "ID": "med-insulin-1922",
+    "Story": "The Day the Brick Learned to Grip",
+    "ID": "lego-brick-patent-1958",
     "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
+    "Type": "Article + gallery \u00b7 LEGO",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Banting-front-page_Toronto_Daily_Star_1922.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Chart_for_Elizabeth_Hughes_(12308739143).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Insulincrystals.jpg); Library of Congress (https://www.loc.gov/item/2017696822/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
-   },
-   "gallery": [
-    {
-     "src": "media/med-insulin-1922-0.jpg",
-     "caption": "The Toronto Daily Star reports on the insulin work, March 1922.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Banting-front-page_Toronto_Daily_Star_1922.jpg"
-     }
-    },
-    {
-     "src": "media/med-insulin-1922-1.jpg",
-     "caption": "A 1922 diet and insulin chart for Elizabeth Hughes, another early patient.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Chart_for_Elizabeth_Hughes_(12308739143).jpg"
-     }
-    },
-    {
-     "src": "media/med-insulin-1922-2.jpg",
-     "caption": "Insulin crystals, photographed for NASA research.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Insulincrystals.jpg"
-     }
-    },
-    {
-     "src": "media/med-insulin-1922-3.jpg",
-     "caption": "In 1942, a student nurse shows a patient how to measure her insulin dose.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2017696822/"
-     }
-    }
-   ],
-   "body": [
-    "In January 1922, a 14-year-old boy lay dying in Toronto General Hospital. Leonard Thompson weighed less than 65 pounds. He had diabetes, and in those days that diagnosis in a child usually meant a short life. Doctors could only put him on a starvation diet, about 450 calories a day, to buy a little time. He had been sick since 1919. Now poisons called ketones were building up in his body, and he was drifting toward a diabetic coma.",
-    "Not far away, a small team at the University of Toronto thought they might have something. Frederick Banting, a young surgeon with little research experience, had come to Professor J.J.R. Macleod's lab in 1921 with an idea about the pancreas. A student, Charles Best, was assigned to help him. The pancreas was known to matter in diabetes, but nobody had managed to turn that knowledge into a reliable treatment. Working through the summer with dogs, Banting and Best drew out an extract that lowered blood sugar. In December, Macleod brought in a biochemist, James Collip, to make it purer.",
-    "On January 11, Leonard's father agreed to let doctors try it. A doctor injected the extract Banting and Best had made from cattle pancreas. It was a disappointment. Leonard's blood sugar fell only slightly. The extract was so full of impurities that one injection site developed an abscess. The doctors stopped. For a new treatment, it was an alarming start. An impure injection could hurt a child who had very little strength to spare.",
-    "Collip went back to work. He found that by raising the strength of alcohol in the mixture, he could make many of the harmful contaminants drop out while keeping the active ingredient. It was chemistry, patient and unglamorous, and it was the missing piece.",
-    "On January 23, the doctors tried again with Collip's extract. This time the change was dramatic. Leonard's blood sugar fell to a normal level. The warning signs of coma, chemicals called ketones, disappeared from his urine. A boy who had been fading began to recover. Insulin, as it soon became known, worked in a human being. In less than two weeks, the same patient had shown both the failure and the answer.",
-    "Now the problem was making enough of it, safely. The American drug company Eli Lilly joined in to produce it on a large scale. To keep control of the discovery, the Toronto team turned over the patent to the university. The assignment, dated January 1, 1923, was made for one dollar. The point was to protect the public and keep others from controlling it for their own gain.",
-    "In 1923, Banting and Macleod received the Nobel Prize. Banting split his share with Best, and Macleod split his with Collip, a sign of how tense and shared the work had been.",
-    "Leonard Thompson lived about 13 more years. He died of pneumonia in 1935, while still in his twenties. Insulin had not cured him. But it had given him years that no child with his illness could have expected before, and millions of people have depended on it since."
-   ],
-   "minutes": 2,
-   "audio": "media/med-insulin-1922.m4a",
-   "secs": 206
-  },
-  {
-   "id": "med-polio-trial-1954",
-   "type": "text",
-   "category": "Medicine",
-   "title": "The Children Who Tested the Polio Shot",
-   "hook": "In 1954, about 1.8 million schoolchildren joined the biggest medical test of its day.",
-   "year": "1952\u20131955",
-   "added": "2026-12-25",
-   "tags": [
-    "polio",
-    "salk",
-    "vaccine",
-    "clinical-trial",
-    "iron-lung"
-   ],
-   "sources": [
-    {
-     "title": "University of Michigan School of Public Health: 1955 Polio Vaccine Trial Announcement",
-     "url": "https://sph.umich.edu/polio"
-    },
-    {
-     "title": "PBS NewsHour: The day polio began losing its grip on America",
-     "url": "https://www.pbs.org/newshour/health/the-day-polio-began-losing-its-grip-on-america"
-    },
-    {
-     "title": "University at Buffalo: History of Vaccines, Polio",
-     "url": "https://research.lib.buffalo.edu/history-of-vaccines/polio"
-    },
-    {
-     "title": "Review of the Cutter incident (PubMed Central)",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764"
-    },
-    {
-     "title": "CDC: Historical Vaccine Safety Concerns",
-     "url": "https://www.cdc.gov/vaccine-safety/historical-concerns/"
-    }
-   ],
-   "lesson": "A careful test with a comparison group turned hope into evidence. The Cutter failure showed that a good vaccine also needs careful manufacturing and oversight.",
-   "meta": {
-    "Story": "The Children Who Tested the Polio Shot",
-    "ID": "med-polio-trial-1954",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Iron_Lung_(061)_(7184148409).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg); Library of Congress (https://www.loc.gov/item/2020721277/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Salk_Thank_You.jpg)",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Danmarks_Tekniske_Museum_-_Lego_bricks.jpg); NASA (https://images.nasa.gov/details/201011030005HQ); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:LEGO_bricks_in_Loviisa.jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
    },
    "gallery": [
     {
-     "src": "media/med-polio-trial-1954-0.jpg",
-     "caption": "Iron lungs in a hospital room, the sight polio parents feared.",
+     "src": "media/lego-brick-patent-1958-0.jpg",
+     "caption": "Today's bricks, with the tubes that grip visible underneath.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Iron_Lung_(061)_(7184148409).jpg"
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg"
      }
     },
     {
-     "src": "media/med-polio-trial-1954-1.jpg",
-     "caption": "An opened iron lung, the tank that breathed for some polio patients.",
+     "src": "media/lego-brick-patent-1958-1.jpg",
+     "caption": "Early 1958-patent bricks on display at Denmark's Museum of Technology.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg"
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Danmarks_Tekniske_Museum_-_Lego_bricks.jpg"
      }
     },
     {
-     "src": "media/med-polio-trial-1954-2.jpg",
-     "caption": "An iron lung in the museum at the Little White House in Warm Springs, Georgia.",
+     "src": "media/lego-brick-patent-1958-2.jpg",
+     "caption": "Brick-built launch pads and models at a NASA building event, 2010.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2020721277/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/201011030005HQ"
      }
     },
     {
-     "src": "media/med-polio-trial-1954-3.jpg",
-     "caption": "A shopkeeper paints his thanks to Dr. Salk after the April 1955 announcement.",
+     "src": "media/lego-brick-patent-1958-3.jpg",
+     "caption": "A family's brick collection spread across the floor in Loviisa, Finland.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Salk_Thank_You.jpg"
-     }
-    }
-   ],
-   "body": [
-    "In the summers of the early 1950s, American parents had a special dread. Polio could arrive without warning, and a child who was fine one week might be unable to walk the next. In 1952, the worst year, about 57,000 cases were reported. Around 21,000 people were paralyzed and about 3,000 died. Some who could no longer breathe on their own lay in iron lungs, large metal tanks that did the breathing for them. A child inside could move little more than their head. Hospital wards filled with rows of the machines, humming as they worked.",
-    "A researcher named Jonas Salk had made a vaccine from killed poliovirus. It looked promising. But looking promising was not enough to give it to every child in the country. It had to be tested on a huge scale, because polio struck only a small share of children in any year. To tell whether a shot prevented disease, researchers needed enormous numbers, careful records and a fair comparison. Otherwise a mild summer could be mistaken for a working vaccine.",
-    "On April 26, 1954, the test began. In McLean, Virginia, six-year-old Randy Kerr was among the very first to get a shot. More than 1.8 million children became part of the study, and they were called Polio Pioneers. Not all of them got the vaccine. In some areas, children received either the real shot or a harmless look-alike, so doctors could compare the two fairly. In other areas, one group was vaccinated and the others were simply watched. Tens of thousands of volunteers helped, and much of the money came from dimes given to the March of Dimes.",
-    "Then everyone waited while the records were counted. On April 12, 1955, at the University of Michigan, Dr. Thomas Francis Jr. announced the result. The vaccine worked. It was about 80 to 90 percent effective against paralytic polio. Church bells rang across the country, factories paused for moments of silence, and at least one shopkeeper painted his thanks to Dr. Salk on a window. After years of fear, many families felt they could breathe again.",
-    "Then came a terrible failure. Some batches made by Cutter Laboratories in California still contained live virus, even though they had passed the required checks. More than 200,000 children received the faulty vaccine. By one medical review's count, about 40,000 got polio, mostly mild cases, about 200 were paralyzed, and 10 died. It is a painful part of the story, and it belongs in it. A vaccine that succeeds in a careful trial still has to be made correctly, batch after batch.",
-    "The disaster did not end the vaccine, but it changed how vaccines are watched. The government tightened its oversight, and polio shots resumed that fall. The children who rolled up their sleeves in 1954 did not know how it would turn out. Their parents did not know either. By joining a carefully run test, they helped replace hope with an answer that other families could use."
-   ],
-   "minutes": 2,
-   "audio": "media/med-polio-trial-1954.m4a",
-   "secs": 185
-  },
-  {
-   "id": "med-little-curies",
-   "type": "text",
-   "category": "Medicine",
-   "title": "Marie Curie's Little X-Ray Cars",
-   "hook": "She had two Nobel Prizes. In 1914 she learned to drive and headed for the front.",
-   "year": "1914\u20131918",
-   "added": "2026-12-25",
-   "tags": [
-    "marie-curie",
-    "x-ray",
-    "world-war-i",
-    "radiology",
-    "women-in-science"
-   ],
-   "sources": [
-    {
-     "title": "Smithsonian Magazine: How Marie Curie Brought X-Ray Machines to the Battlefield",
-     "url": "https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/"
-    },
-    {
-     "title": "American Institute of Physics: Marie Curie, War Duty",
-     "url": "https://history.aip.org/exhibits/curie/war1.htm"
-    },
-    {
-     "title": "IEEE Spectrum: How Marie Curie Helped Save a Million Soldiers",
-     "url": "https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i"
-    }
-   ],
-   "lesson": "Knowing something is only the start. Curie made her knowledge useful by solving the dull problems: trucks, power, training and repairs.",
-   "meta": {
-    "Story": "Marie Curie's Little X-Ray Cars",
-    "ID": "med-little-curies",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2015652180/); Library of Congress (https://www.loc.gov/item/2017672712/); Library of Congress (https://www.loc.gov/item/2017675380/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:WW1_fluoroscope_operation.jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
-   },
-   "gallery": [
-    {
-     "src": "media/med-little-curies-0.jpg",
-     "caption": "A French army radiology truck beside a tent where a bullet is being located, World War I.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2015652180/"
-     }
-    },
-    {
-     "src": "media/med-little-curies-1.jpg",
-     "caption": "American Red Cross X-ray ambulances near the front in Italy, 1918.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2017672712/"
-     }
-    },
-    {
-     "src": "media/med-little-curies-2.jpg",
-     "caption": "An operating and X-ray room at an American military hospital in France, 1918.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2017675380/"
-     }
-    },
-    {
-     "src": "media/med-little-curies-3.jpg",
-     "caption": "A surgeon uses a fluoroscope to find bullets, with the X-ray tube under the table, 1917.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:WW1_fluoroscope_operation.jpg"
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:LEGO_bricks_in_Loviisa.jpg"
      }
     }
    ],
    "body": [
-    "When war reached France in 1914, Marie Curie was already one of the most famous scientists alive, with Nobel Prizes in both physics and chemistry. Her first job was to protect something precious. France had a single gram of radium for research, and it was in her laboratory. As German forces threatened Paris, she carried it to Bordeaux in a heavy lead box, then took a military train back.",
-    "She had seen a problem that she could help solve. X-rays could show surgeons exactly where bullets, shell fragments and broken bones lay inside a wounded man. But X-ray equipment was mostly in city hospitals, and the wounded were near the front. Moving badly hurt soldiers long distances cost time they did not have. Without a picture of the inside of a wound, a surgeon might have to search for a fragment by probing and cutting.",
-    "Curie's answer was to move the X-ray machine instead. As head of the Red Cross radiology service, she raised money and persuaded wealthy people to give her their cars. Body shops turned them into vans. Each carried an X-ray apparatus and darkroom equipment, with a generator run by the car's own engine to make electricity. The first cars were at work by the fall of 1914. Soldiers called them petites Curies, or little Curies.",
-    "Curie had lectured about X-rays but had little practical experience with them. So she studied anatomy and the equipment, learned to drive, and took lessons in car repair. She could change a flat tire and clean a carburetor. Once, when her car ended up overturned in a ditch, she and the driver got it upright and went on. Out at the hospitals, the job was to set up the equipment, darken a space, take the picture and help the surgeons read what it showed.",
-    "Her 17-year-old daughter Ir\u00e8ne came as her first assistant and soon ran a radiology post of her own. Together they trained others. In all, 150 women learned X-ray work from Curie. Cars and machines were useless without people who could run them, and this training spread the skill far beyond one famous scientist.",
-    "The effort grew to 20 mobile cars and about 200 fixed radiology rooms at field hospitals. By one estimate, more than a million wounded soldiers had X-ray exams during the war. That is a count for the war's X-ray work as a whole, and it is only an estimate.",
-    "The work had a cost. Curie and Ir\u00e8ne had too little protection from radiation. Curie died in 1934 of a blood disease, aplastic anemia. The French government honored Ir\u00e8ne with a military medal. Her mother, who had built the whole service, received no official recognition for it. The little cars rarely appear in the short version of her life, which usually stops at radium and prizes. Yet they show another side of her: a scientist willing to get grease on her hands so that a discovery could reach a wounded stranger."
+    "For years, the toy brick that would conquer the world had a simple problem: it did not hold on very well. You could stack it. You could admire your tower. Then you could knock it apart with a careless sleeve.",
+    "The Danish company that made it was run by a family in the small town of Billund. In 1949 it began selling plastic pieces it called Automatic Binding Bricks. They were not a wholly new idea. The company had studied samples of a British toy, Kiddicraft, whose designer Hilary Page had worked on hollow studded blocks. The Danish bricks had studs on top and an empty space underneath. They sat on one another, but the grip was loose.",
+    "Buyers were not impressed. Many parents and shops preferred wood or metal toys, and some shipments of plastic sets came back. A building toy that falls apart is a frustrating thing to give a child.",
+    "On January 23, 1958, the problem reached the boss again. Axel Thomsen, who ran the sales office in Germany, met with Godtfred Kirk Christiansen, the founder's son. Customers, he reported, said their models were not stable enough. Competitors were also appearing. Godtfred began to sketch ways to make one brick grab the next.",
+    "His answer was to fill that empty underside with round tubes. When you press two bricks together, each stud is squeezed between a tube and the outer wall. The plastic gives very slightly and pushes back. Nothing is glued and nothing clicks into a lock. Friction alone does the work, yet a child can still pull the pieces apart. The company calls this grip \"clutch power.\"",
+    "Things moved fast. Just five days after the meeting, on January 28, 1958, at 1:58 in the afternoon, the company filed a patent application in Denmark. A patent agency in Copenhagen handled it, and a sample was rushed to the patent office by courier. The document described a humble thing: a toy building element.",
+    "What it unlocked was not humble. Because bricks could now lock together at many positions, they could form bridges, overhangs, and walls that stayed put. By the company's figures, just six bricks with eight studs each, all one color, can be combined in more than 915 million ways.",
+    "One more change came in 1963, when the company switched to a tougher plastic called ABS, which holds its shape and color much better. Precision matters too. The molds that make the bricks are accurate to within 0.004 millimeters, thinner than a human hair. If a stud were a little too small, the brick would fall off. A little too big, and you could not press it on.",
+    "The shape, however, has stayed essentially the same. A brick made after that January afternoon can still snap onto one made today. A child can dig through a grandparent's old bin, find a red block from long ago, and add it to a brand-new set. It fits."
    ],
    "minutes": 2,
-   "audio": "media/med-little-curies.m4a",
-   "secs": 163
+   "audio": "media/lego-brick-patent-1958.m4a",
+   "secs": 164
   },
   {
-   "id": "animal-passenger-pigeon",
+   "id": "recent-eclipse-2024",
    "type": "text",
-   "category": "Animals",
-   "title": "Martha, the Last Passenger Pigeon",
-   "hook": "Flocks once darkened the sky for days. In 1914, the whole species was one bird in a cage.",
-   "year": "1813\u20131914",
+   "category": "Recent",
+   "title": "The Day the Sun Went Out at Lunch",
+   "hook": "In April 2024, millions drove for hours to stand in a shadow for a few minutes.",
+   "year": "2024",
    "added": "2026-12-25",
    "tags": [
-    "passenger-pigeon",
-    "extinction",
-    "birds",
-    "conservation",
-    "martha"
+    "eclipse",
+    "sun",
+    "nasa",
+    "astronomy",
+    "2024"
    ],
    "sources": [
     {
-     "title": "Yale Environment 360: Fate of the Passenger Pigeon Looms as a Somber Warning",
-     "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning"
+     "title": "NASA Science: Looking Back on the 2024 Total Solar Eclipse",
+     "url": "https://science.nasa.gov/science-research/earth-science/looking-back-on-looking-up-the-2024-total-solar-eclipse/"
     },
     {
-     "title": "U.S. Fish and Wildlife Service: From Many, to Few, to None",
-     "url": "https://www.fws.gov/story/2014-08/many-few-none"
+     "title": "Wikipedia: Solar eclipse of April 8, 2024",
+     "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024"
     },
     {
-     "title": "Smithsonian: The Passenger Pigeon",
-     "url": "https://www.si.edu/spotlight/passenger-pigeon"
+     "title": "NPR: A rare solar eclipse darkened skies",
+     "url": "https://www.npr.org/sections/pictureshow/2024/04/08/1243386496/a-rare-solar-eclipse-darkened-skies-and-dazzled-viewers-across-the-u-s"
     },
     {
-     "title": "Library of Congress: The Last Passenger Pigeon, photo by Enno Meyer",
-     "url": "https://www.loc.gov/item/2026162530/"
+     "title": "CBS News: the 2044 and 2045 eclipses",
+     "url": "https://www.cbsnews.com/news/next-total-solar-eclipse-2044-2045"
     }
    ],
-   "lesson": "Abundance is not the same as safety. Something that looks endless can be used up within a lifetime if nobody sets limits in time.",
+   "lesson": "Some things cannot be replayed at home. When a rare event has a fixed time and place, a little planning and a willingness to travel can be worth it.",
    "meta": {
-    "Story": "Martha, the Last Passenger Pigeon",
-    "ID": "animal-passenger-pigeon",
+    "Story": "The Day the Sun Went Out at Lunch",
+    "ID": "recent-eclipse-2024",
     "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Animals",
+    "Type": "Article + gallery \u00b7 Recent",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2026162530/); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Passenger_pigeon_shooting_in_Iowa.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Ectopistes_migratorius_(passenger_pigeon).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Ectopistes_migratoriusMCN2P28CA.jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
-   },
-   "gallery": [
-    {
-     "src": "media/animal-passenger-pigeon-0.jpg",
-     "caption": "Martha at the Cincinnati Zoo in 1911, three years before her death.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2026162530/"
-     }
-    },
-    {
-     "src": "media/animal-passenger-pigeon-1.jpg",
-     "caption": "\"Shooting wild pigeons in Iowa,\" from an illustrated newspaper in 1867.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Passenger_pigeon_shooting_in_Iowa.jpg"
-     }
-    },
-    {
-     "src": "media/animal-passenger-pigeon-2.jpg",
-     "caption": "A mounted passenger pigeon on display at the Field Museum in Chicago.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Ectopistes_migratorius_(passenger_pigeon).jpg"
-     }
-    },
-    {
-     "src": "media/animal-passenger-pigeon-3.jpg",
-     "caption": "A male passenger pigeon, from a painting by K. Hayashi.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Ectopistes_migratoriusMCN2P28CA.jpg"
-     }
-    }
-   ],
-   "body": [
-    "In 1813, the artist John James Audubon watched pigeons pass along the Ohio River in such numbers that they blocked the sun. The flight went on for three days. These were passenger pigeons, and they may have been the most abundant bird in North America, numbering in the billions.",
-    "Their flocks were hard to believe. Around 1860, one flight over Ontario was estimated at more than 2 billion birds. In 1871, a single nesting area in Wisconsin covered about 850 square miles and likely held 136 million adults. Living in enormous crowds helped protect them. A hawk or a fox could only eat so many.",
-    "One early witness, Cotton Mather, described a flight about a mile wide that took hours to pass. To the people below, it must have seemed impossible that anything could use them up. That belief was part of the danger.",
-    "People could eat far more. Pigeon was cheap food, and by the middle of the 1800s, two new tools changed the hunt. The telegraph spread word of where a flock had settled. The railroad carried hunters to it and carried barrels of birds to city markets. Hundreds, perhaps thousands, of men hunted pigeons full time. They netted and shot adults right at the nests. Some birds sold for pennies, and some were fed to hogs.",
-    "The pigeons could not replace what they lost. A pair nested about once a year and laid a single egg. Forests that fed and sheltered them were also being cleared. By 1890, probably only a few thousand were left. A species built for huge crowds was now scattered. One often cited last wild bird was shot in Indiana in 1902.",
-    "A few survived in captivity. One female, named Martha after Martha Washington, arrived at the Cincinnati Zoo in 1902. She shared her quarters with a male called George. George died in July 1910. After that, Martha was the last passenger pigeon anyone knew of. Visitors could look at the very end of a species, sitting on a perch.",
-    "On September 1, 1914, at about 1 p.m., Martha died. Her body was frozen into a block of ice and sent by train to the Smithsonian Institution in Washington, where it was preserved.",
-    "No single cause explains everything. Relentless hunting did the most damage, and the loss of forests added to it. Some accounts also point to disease. What is clear is the speed. Within about a lifetime, a bird counted in billions fell to none, and nobody managed to stop the slide while there was still time to do it.",
-    "Her story arrived too late to save her kind, but people noticed. Laws such as the Lacey Act of 1900, and later the Migratory Bird Treaty Act, began to limit the killing and selling of wild birds. A creature that had filled the sky became a lasting warning: huge numbers are no guarantee of tomorrow."
-   ],
-   "minutes": 2,
-   "audio": "media/animal-passenger-pigeon.m4a",
-   "secs": 195
-  },
-  {
-   "id": "animal-serum-run-nome",
-   "type": "text",
-   "category": "Animals",
-   "title": "Togo, Balto and the Race to Nome",
-   "hook": "One dog got the statue. Another ran several times farther through the worst of it.",
-   "year": "1925",
-   "added": "2026-12-25",
-   "tags": [
-    "sled-dogs",
-    "alaska",
-    "togo",
-    "balto",
-    "diphtheria",
-    "nome"
-   ],
-   "sources": [
-    {
-     "title": "Wikipedia: 1925 serum run to Nome",
-     "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
-    },
-    {
-     "title": "American Kennel Club: Togo, sled dog hero of 1925",
-     "url": "https://www.akc.org/expert-advice/news/togo-siberian-husky-sled-dog-hero-of-1925/"
-    },
-    {
-     "title": "Library of Congress: John Johnson dog team, Nome sweepstakes, 1914",
-     "url": "https://www.loc.gov/item/99614323/"
-    }
-   ],
-   "lesson": "The person, or dog, at the finish line often gets the applause. It is worth asking who carried the load through the hardest middle miles.",
-   "meta": {
-    "Story": "Togo, Balto and the Race to Nome",
-    "ID": "animal-serum-run-nome",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Animals",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Balto_memorial_in_Central_Park.jpg); Library of Congress (https://www.loc.gov/item/99614323/); Library of Congress (https://www.loc.gov/item/99614284/); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Balto_statue,_view_looking_east_from_the_East_Drive_04.jpg)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/NHQ202404080310); NASA (https://images.nasa.gov/details/NHQ202404080313); NASA (https://images.nasa.gov/details/iss071e002694); NASA (https://images.nasa.gov/details/NHQ202404080305)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/animal-serum-run-nome-0.jpg",
-     "caption": "The Balto statue in New York's Central Park, with its tribute to the sled dogs.",
+     "src": "media/recent-eclipse-2024-0.jpg",
+     "caption": "Totality, seen from the Indianapolis Motor Speedway, April 8, 2024.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Balto_memorial_in_Central_Park.jpg"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/NHQ202404080310"
      }
     },
     {
-     "src": "media/animal-serum-run-nome-1.jpg",
-     "caption": "A Nome dog team strung out on the snow, winners of a 1914 All Alaska Sweepstakes race.",
+     "src": "media/recent-eclipse-2024-1.jpg",
+     "caption": "Crowds fill the Speedway grandstands ahead of totality.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/99614323/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/NHQ202404080313"
      }
     },
     {
-     "src": "media/animal-serum-run-nome-2.jpg",
-     "caption": "An Alaskan dog team and sled resting on the trail in the early 1900s.",
+     "src": "media/recent-eclipse-2024-2.jpg",
+     "caption": "The Moon's shadow on Earth, photographed from the International Space Station.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/99614284/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss071e002694"
      }
     },
     {
-     "src": "media/animal-serum-run-nome-3.jpg",
-     "caption": "The statue on its rock beside a Central Park path.",
+     "src": "media/recent-eclipse-2024-3.jpg",
+     "caption": "The partial phase: the Moon slides across the Sun, seen from Indianapolis.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Balto_statue,_view_looking_east_from_the_East_Drive_04.jpg"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/NHQ202404080305"
      }
     }
    ],
    "body": [
-    "In January 1925, the only doctor in Nome, Alaska, saw diphtheria spreading among the town's children. Dr. Curtis Welch's supply of antitoxin was too old to trust. The sea was frozen. No ship could reach the town until summer, and flying in an Alaskan winter was far too risky. On January 22, he radioed for help.",
-    "The danger was plain. Diphtheria spreads easily and can choke a child's airway, and children in town were already dying. Welch had confirmed more than 20 cases by the end of January. He also feared for the Native villages nearby, where sickness often went uncounted. Antitoxin was the one thing that could stop it.",
-    "A supply of 300,000 units was found in an Anchorage hospital. A train could carry it as far as the town of Nenana. That still left 674 miles of frozen trail to Nome. The answer was a relay of dog teams, each carrying the 20-pound package a stretch and passing it on.",
-    "The first driver, Bill Shannon, left Nenana around 9 p.m. on January 27. It was about 50 degrees below zero. In all, roughly 20 mushers and about 150 dogs took part. The cold was deadly, and three dogs in Shannon's team died.",
-    "The hardest assignment went to Leonhard Seppala and his lead dog, Togo. Togo was about 12 years old, ancient for that kind of work. The team first raced more than 170 miles out to meet the serum, then turned around with it. They crossed the ice of Norton Sound in a storm, a shortcut that could break apart under them. Counting the trip out, they covered about 260 miles. Most teams ran only about 30.",
-    "Togo had been unusual from the start. As a puppy of about eight months, he was put in harness and ran 75 miles on his first day, ending up in the lead. Years of work on Alaskan trails followed. When the serum run came, Seppala trusted him with the route across the ice.",
-    "After Seppala handed off, the serum traveled on to Gunnar Kaasen, whose lead dog was Balto. Kaasen drove through wind and darkness. When he reached the last relay point, he did not wake the driver waiting there, and kept going. At about 5:30 a.m. on February 2, his team pulled into Nome. Not one glass vial had broken. The whole relay had taken about five and a half days.",
-    "Balto became famous almost overnight. Before the year was out, on December 15, 1925, a bronze statue of him was unveiled in New York's Central Park. It still stands there, honoring the sled dogs.",
-    "Many people who knew the run felt Togo had been overlooked. His name came back slowly. He died in 1929, and his preserved body is now displayed at the Iditarod headquarters in Wasilla, Alaska. Balto ran a hard and real leg, at night, in terrible weather. Togo simply ran much, much farther."
+    "On April 8, 2024, the middle of the day turned to dusk across a ribbon of North America. A black disk sat where the Sun had been, ringed by a pale, shimmering crown.",
+    "This was a total solar eclipse. The Moon passed directly between Earth and the Sun and covered its bright face completely. The shadow came ashore on Mexico's Pacific coast, raced northeast through Texas and on toward New England, crossed into eastern Canada, and left the continent over the Atlantic coast of Newfoundland. All 48 connected U.S. states saw at least a partial eclipse. Only people inside the narrow path saw the Sun vanish.",
+    "Totality was short, but unusually generous. The longest stretch, near the town of Nazas in the Mexican state of Durango, lasted 4 minutes and 28 seconds. In Cleveland it ran from 3:13 to 3:17 in the afternoon.",
+    "Totality is strange even when you know it is coming. The light does not fade the way it does at sunset. Through most of the partial phase, the day looks nearly normal, because even a thin sliver of Sun is extremely bright. Then the last sliver disappears, and the corona appears all at once. That is why the difference between being inside the path and being just outside it is so large. Just outside, you get an interesting afternoon. Inside, you get a different sky.",
+    "And the path was crowded. About 44 million people already lived inside it. Roughly 20 million Americans are estimated to have traveled there. Towns braced for visitors, and Arkansas declared a state of emergency to handle the rush. In Indianapolis, people filled the grandstands of the famous Motor Speedway, holding cardboard glasses and watching the Moon take its first bite.",
+    "The weather kept everyone nervous. Forecasters warned of clouds along much of the route, and Texas faced a threat of severe storms. Some places lost the view. Many others got a lucky gap or a thin veil they could see through.",
+    "Scientists treated those minutes like a rare appointment. When the bright disk is hidden, the Sun's faint outer atmosphere, the corona, comes into view. NASA sent two high-altitude WB-57 jets above the clouds, chasing the shadow to gain more than two extra minutes of observing time. Three small rockets launched from Virginia to study how the sudden dimming disturbs the upper atmosphere. Student teams sent up hundreds of balloons. Volunteers recorded how animals and the sounds around them changed, submitting more than 60,000 data points.",
+    "From the International Space Station, astronauts saw something no one on the ground could: the Moon's shadow itself, a dark smudge sliding across the clouds.",
+    "NASA had also handed out more than 2 million pairs of eclipse glasses, because a partly covered Sun can still injure your eyes. More than 400 of its staff spread out along the path, and millions more people watched the agency's livestream. Then it was over. The light came back, and the highways filled. In some places the traffic jams lasted up to eight hours. The shadow had passed in minutes, but getting home took far longer. The next total eclipse visible from the connected United States will not arrive until August 2044, and it will reach only Montana and the Dakotas."
    ],
    "minutes": 2,
-   "audio": "media/animal-serum-run-nome.m4a",
-   "secs": 210
+   "audio": "media/recent-eclipse-2024.m4a",
+   "secs": 231
   },
   {
-   "id": "ocean-bathysphere",
+   "id": "prehistoric-chauvet-cave",
    "type": "text",
-   "category": "Oceans",
-   "title": "Half a Mile Down in a Steel Ball",
-   "hook": "Two men, one tiny sphere, one cable. In 1934 they dropped to 3,028 feet.",
-   "year": "1930\u20131934",
+   "category": "Prehistoric",
+   "title": "The Cave That Kept Its Art Secret",
+   "hook": "A breeze from a crack in a French cliff led to lions drawn some 36,000 years ago.",
+   "year": "1994",
    "added": "2026-12-25",
    "tags": [
-    "bathysphere",
-    "beebe",
-    "deep-sea",
-    "bermuda",
-    "exploration"
+    "cave-art",
+    "ice-age",
+    "france",
+    "archaeology",
+    "chauvet"
    ],
    "sources": [
     {
-     "title": "APS News: The bathysphere dives",
-     "url": "https://www.aps.org/apsnews/2018/08/dive-bathysphere-barton-beebe"
+     "title": "French Ministry of Culture: The discovery of Chauvet cave",
+     "url": "https://archeologie.culture.gouv.fr/chauvet/en/discovery-3"
     },
     {
-     "title": "Smithsonian Magazine: Inside the First Deep-Sea Dive in History",
-     "url": "https://www.smithsonianmag.com/science-nature/inside-the-first-deep-sea-dive-in-history-180982128/"
+     "title": "Smithsonian Magazine: France's Chauvet Cave replica",
+     "url": "https://www.smithsonianmag.com/history/france-chauvet-cave-makes-grand-debut-180954582/"
     },
     {
-     "title": "Library of Congress: The waters were boiling with light",
-     "url": "https://blogs.loc.gov/now-see-hear/2015/01/the-waters-were-boiling-with-light/"
+     "title": "PNAS (Quiles et al.): A high-precision chronological model for Chauvet",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4855545"
     },
     {
-     "title": "Wikipedia: Bathysphere",
-     "url": "https://en.wikipedia.org/wiki/Bathysphere"
+     "title": "French Ministry of Culture: The Grotte Chauvet 2 project",
+     "url": "https://archeologie.culture.gouv.fr/chauvet/en/grand-project"
     },
     {
-     "title": "Wikipedia: Bathysidus",
-     "url": "https://en.wikipedia.org/wiki/Bathysidus"
+     "title": "Antiquity: An alternative chronology for the art of Chauvet cave",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/an-alternative-chronology-for-the-art-of-chauvet-cave/723AB31F4E88629A2B7323BDD4845450"
     }
    ],
-   "lesson": "Being first to see something is not the same as proving it. Beebe opened a new world, and some of what he reported still waits for confirmation.",
+   "lesson": "Sometimes caring for something means limiting your own access to it. A good copy can share the wonder while the original survives.",
    "meta": {
-    "Story": "Half a Mile Down in a Steel Ball",
-    "ID": "ocean-bathysphere",
+    "Story": "The Cave That Kept Its Art Secret",
+    "ID": "prehistoric-chauvet-cave",
     "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Oceans",
+    "Type": "Article + gallery \u00b7 Prehistoric",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Bathysphere.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bathysidus_pentagrammus.png); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Wissenschaftliche_Ergebnisse_der_Deutschen_Tiefsee-Expedition_auf_dem_Dampfer_%22Valdivia%22_1898-1899_(Tafel_3)_(7413854158).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Fangtooth.jpg)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Lions_painting,_Chauvet_Cave_(museum_replica).jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:29_PanneauDesChevaux(VueG%C3%A9n%C3%A9rale).jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Caverne_du_Pont_d_Arc_P1010132mod.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Owl_engraving,_Chauvet_Cave_(museum_replica).jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/ocean-bathysphere-0.jpg",
-     "caption": "A bathysphere reproduction on display at the National Geographic Museum in Washington, D.C.",
+     "src": "media/prehistoric-chauvet-cave-0.jpg",
+     "caption": "Chauvet's famous lions, shown in a museum replica in Brno.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Bathysphere.jpg"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lions_painting,_Chauvet_Cave_(museum_replica).jpg"
      }
     },
     {
-     "src": "media/ocean-bathysphere-1.jpg",
-     "caption": "A modern drawing of Beebe's five-lined fish, a creature that has never been confirmed.",
+     "src": "media/prehistoric-chauvet-cave-1.jpg",
+     "caption": "The horse panel, recreated inside the Chauvet 2 replica cave.",
      "credit": {
       "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Bathysidus_pentagrammus.png"
+      "url": "https://commons.wikimedia.org/wiki/File:29_PanneauDesChevaux(VueG%C3%A9n%C3%A9rale).jpg"
      }
     },
     {
-     "src": "media/ocean-bathysphere-2.jpg",
-     "caption": "Deep-sea fishes from a German expedition report of the early 1900s, decades before Beebe's record.",
+     "src": "media/prehistoric-chauvet-cave-2.jpg",
+     "caption": "A red hand stencil on a replica rock panel, with its metal frame showing.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Wissenschaftliche_Ergebnisse_der_Deutschen_Tiefsee-Expedition_auf_dem_Dampfer_%22Valdivia%22_1898-1899_(Tafel_3)_(7413854158).jpg"
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Caverne_du_Pont_d_Arc_P1010132mod.jpg"
      }
     },
     {
-     "src": "media/ocean-bathysphere-3.jpg",
-     "caption": "A fangtooth, a real hunter of the dark ocean, in a scientific illustration.",
+     "src": "media/prehistoric-chauvet-cave-3.jpg",
+     "caption": "An engraved owl from Chauvet, shown in a museum replica.",
      "credit": {
       "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Fangtooth.jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:Owl_engraving,_Chauvet_Cave_(museum_replica).jpg"
      }
     }
    ],
    "body": [
-    "In the summer of 1934, two men folded themselves into a steel ball about four and a half feet across and let a ship lower them into the Atlantic off Bermuda. William Beebe was a naturalist who wanted to see the deep sea alive. Otis Barton was an engineer who had come up with the shape that could keep them that way. A sphere spreads the ocean's enormous pressure evenly, with no flat panel or corner to give way first.",
-    "The ball was called the bathysphere. It had thick windows of fused quartz, a heavy bolted door, and oxygen tanks. The way in was a hole less than two feet wide, closed by a door weighing 400 pounds. The builders planned three windows, but one pane was faulty, so that opening was plugged with steel. The ball had no engine. It simply hung from a steel cable, with a telephone line to the ship above. If the cable broke, nothing could bring it back. In one test without passengers, it came up nearly full of water under such pressure that a loosened bolt shot across the deck. Had anyone been inside, that water would have killed them.",
-    "On deck, scientist Gloria Hollister wore the telephone headset and wrote down everything Beebe said. Down below, the colors vanished one by one. Red was gone by about 100 feet. Deeper down, the sea turned a strange blue and then black, broken by the lights of living things. Beebe described glowing shrimp, jellies and fish. In 1932, a radio network even carried his voice live from about 2,200 feet. Listeners heard a man describe, as it happened, a world no one had visited.",
-    "On August 15, 1934, they reached 3,028 feet, more than half a mile. No human had been deeper. Beebe would have liked to linger, but the ship's captain began hauling them up after about five minutes. All that way, after years of work, they had only a few minutes at the bottom of their cable. Outside the little window, the only light came from their own beam and from animals that made their own.",
-    "Not everyone believed all that he had seen. Beebe peered through a small window at animals that flashed past in the dark, and he could not collect them to prove what they were. Some critics suggested illusions or imagination. One example is a disc-shaped fish with five lines of lights, which he reported a few days before the record dive. It has never been confirmed, and one fish expert later suggested it may have been a comb jelly. Other observations were supported later by underwater photography. Some remain unsettled.",
-    "The bathysphere itself survived and was later displayed at the New York Aquarium. Deeper machines followed. But for a few summers, a small steel ball gave people their first living view of a place that had been completely dark to human eyes. What they brought back was mostly words, notes and drawings made from Beebe's descriptions, which is why his account could thrill people and still leave room for doubt."
+    "On a Sunday in December 1994, three cave explorers felt a faint breeze coming out of a small hole in a cliff in southern France. Moving air usually means there is empty space behind the rocks.",
+    "Their names were Jean-Marie Chauvet, \u00c9liette Brunel and Christian Hillaire. It was December 18, and they were exploring on their own time, above the gorge of the Ard\u00e8che River. They pulled away stones, squeezed through, and found a drop too deep to climb without gear. They came back with a ladder and went down into a huge chamber full of mineral formations and animal bones.",
+    "Then Brunel saw it: a small mammoth, drawn in red ochre on a hanging rock. \"They were here!\" she cried. Deeper in, there was much more. Lions. Woolly rhinoceroses. Horses, bison, bears, an owl. Some animals were drawn in charcoal with shading and movement, as if the artist had watched them closely for years. There were also hand prints, made by blowing or spitting red pigment around a hand pressed to the wall.",
+    "Why had no one seen it? A collapse of rock had closed the entrance long ago. Scientists have dated the last of those rockfalls to roughly 21,500 years ago, and an earlier one to about 29,000. The cave had been shut like a time capsule.",
+    "Then came the surprise about age. Radiocarbon tests on charcoal put many of the oldest drawings at about 36,000 years old. That was far older than many experts expected. Some specialists doubted it, arguing that the style looked far too advanced to be that old. A large study of hundreds of dates later supported an early age, with people visiting in two separate periods. A few researchers still question it, so it is fair to call it the best current estimate.",
+    "France acted quickly. A steel door went over the entrance, and access was tightly limited. The reason was a painful lesson. Lascaux had opened to the public in 1948. Visitors' breath and bodies changed the air inside, and fungus and mineral deposits attacked the paintings. It was closed in 1963, and the damage did not simply stop. Chauvet's caretakers were determined not to repeat it. Only a small number of scientists and conservators go in, for short visits.",
+    "So how could anyone else see it? France built a second cave. A few miles away, teams spent years recreating the rock, the paintings and even the look of the floor in a huge replica, known as Chauvet 2. It opened in April 2015. Hundreds of people worked on it, at a cost of tens of millions of euros. Visitors can stand in front of lions copied from walls that almost none of them will ever see.",
+    "The real cave stays dark and quiet. Its artists left no names. What they left has lasted tens of thousands of years, and the people who found it chose to protect it by mostly staying away."
    ],
    "minutes": 2,
-   "audio": "media/ocean-bathysphere.m4a",
-   "secs": 175
+   "audio": "media/prehistoric-chauvet-cave.m4a",
+   "secs": 202
   },
   {
-   "id": "ocean-ss-united-states",
+   "id": "animal-california-condor",
    "type": "text",
-   "category": "Oceans",
-   "title": "The Liner No Liner Has Ever Beaten",
-   "hook": "No liner ever crossed the Atlantic faster. Now she lies on the seafloor off Florida.",
-   "year": "1952\u20132026",
+   "category": "Animals",
+   "title": "The Bird That Vanished From the Sky",
+   "hook": "In 1987, people caught every last California condor. It was the only way to save them.",
+   "year": "1982\u20132025",
    "added": "2026-12-25",
    "tags": [
-    "ss-united-states",
-    "ocean-liner",
-    "blue-riband",
-    "shipwreck",
-    "cold-war",
-    "artificial-reef"
+    "condor",
+    "conservation",
+    "wildlife",
+    "birds",
+    "california"
    ],
    "sources": [
     {
-     "title": "Wikipedia: SS United States",
-     "url": "https://en.wikipedia.org/wiki/SS_United_States"
+     "title": "US Fish and Wildlife Service: 2025 California Condor Population Status",
+     "url": "https://www.fws.gov/sites/default/files/documents/2026-02/2025-california-condor-population-status_508-compliant.pdf"
     },
     {
-     "title": "WEAR-TV: SS United States sank after valve delay, landed upright",
-     "url": "https://weartv.com/news/local/okaloosa-county-officials-say-ss-united-states-sank-after-valve-delay-landed-upright"
+     "title": "National Park Service: Understanding and Managing Condors",
+     "url": "https://home.nps.gov/subjects/condors/understandingcondors.htm"
     },
     {
-     "title": "Library of Congress: SS United States, HAER PA-647",
-     "url": "https://www.loc.gov/item/pa4126/"
+     "title": "California Department of Fish and Wildlife: California Condor",
+     "url": "https://wildlife.ca.gov/Conservation/Birds/California-Condor"
+    },
+    {
+     "title": "US Fish and Wildlife Service: Release of the last wild condor captured",
+     "url": "https://www.fws.gov/story/2002-05/release-last-wild-condor-captured-recovery-program"
+    },
+    {
+     "title": "Yahoo News: 1987 California condors captured and saved",
+     "url": "https://www.yahoo.com/news/1987-california-condors-captured-saved-143000476.html"
     }
    ],
-   "lesson": "A record can outlast the world it was built for. The ship was brilliant at crossing oceans just as most travelers were about to start flying over them.",
+   "lesson": "Saving something can mean taking a frightening step, then staying with it for decades. The rescue is not over just because the numbers go up.",
    "meta": {
-    "Story": "The Liner No Liner Has Ever Beaten",
-    "ID": "ocean-ss-united-states",
+    "Story": "The Bird That Vanished From the Sky",
+    "ID": "animal-california-condor",
     "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Oceans",
+    "Type": "Article + gallery \u00b7 Animals",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:StateLibQld_1_169487_United_States_(ship).jpg); Library of Congress (https://www.loc.gov/item/pa4126/); Library of Congress (https://www.loc.gov/item/pa4126/); Library of Congress (https://www.loc.gov/item/pa4126/)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Gymnogyps_californianus_-Bitter_Creek_National_Wildlife_Refuge,_California,_USA_-flying-8.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:California_condor_-568._(36427714652).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:California_condor_-374_(51126175174).jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:California_condor_chick_-871_spreads_its_wings_to_the_sun._(38817069894).jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
    },
    "gallery": [
     {
-     "src": "media/ocean-ss-united-states-0.jpg",
-     "caption": "SS United States at sea, in a photo from the State Library of Queensland.",
+     "src": "media/animal-california-condor-0.jpg",
+     "caption": "A tagged California condor in flight over Bitter Creek National Wildlife Refuge.",
      "credit": {
       "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_169487_United_States_(ship).jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:Gymnogyps_californianus_-Bitter_Creek_National_Wildlife_Refuge,_California,_USA_-flying-8.jpg"
      }
     },
     {
-     "src": "media/ocean-ss-united-states-1.jpg",
-     "caption": "Laid up in Philadelphia, her name still visible on the weathered bow.",
+     "src": "media/animal-california-condor-1.jpg",
+     "caption": "Condor No. 568 soars overhead, its wing tag easy to read.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/pa4126/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:California_condor_-568._(36427714652).jpg"
      }
     },
     {
-     "src": "media/ocean-ss-united-states-2.jpg",
-     "caption": "The radar mast and two great funnels, faded after decades at the pier.",
+     "src": "media/animal-california-condor-2.jpg",
+     "caption": "Condor No. 374 stands in the grass wearing a numbered wing tag.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/pa4126/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:California_condor_-374_(51126175174).jpg"
      }
     },
     {
-     "src": "media/ocean-ss-united-states-3.jpg",
-     "caption": "Inside, the once-elegant liner had been stripped to bare structure.",
+     "src": "media/animal-california-condor-3.jpg",
+     "caption": "Chick No. 871 spreads its wings in the sun near its nest, January 2018.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/pa4126/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:California_condor_chick_-871_spreads_its_wings_to_the_sun._(38817069894).jpg"
      }
     }
    ],
    "body": [
-    "In July 1952, a brand-new American liner raced across the Atlantic so fast that no passenger liner has matched her since. Her name was SS United States. On her very first trip east, she needed only 3 days, 10 hours and 40 minutes, at an average of more than 35 knots, about 41 miles per hour. She beat the old record, held by Britain's Queen Mary for 14 years, by more than ten hours. Then she took the westbound record on the way home, averaging more than 34 knots. Gibbs reportedly had told the crew to beat the old mark only modestly, hoping a rival would build a faster ship that he could then top.",
-    "Her designer was William Francis Gibbs, a naval architect obsessed with speed and safety. He built the funnels and upper decks from aluminum, which saved weight up high and helped keep her stable. He kept flammable material to a minimum. Deep below, four steam turbines delivered about 240,000 horsepower.",
-    "She was also a Cold War weapon in disguise. The government helped pay for her, including extra money for defense features. In an emergency, she could be turned into a troopship able to carry an Army division of 14,400 soldiers. How fast she could really go was a military secret, and so were details of her propellers. In a 1952 trial she had topped 38 knots.",
-    "The troops never came. Instead she carried travelers between New York, France and England, making 800 crossings in all. But jets were shrinking the ocean to a few hours. Labor costs, strikes and fading subsidies piled up, and in November 1969 she was withdrawn from service.",
-    "Then came decades of waiting. She passed from owner to owner. Her interiors were stripped out, partly to remove asbestos. For years she sat rusting at a pier in Philadelphia while preservationists searched for money to save her. In 2024, a court fight over the pier forced a decision. Okaloosa County, Florida, bought her for $1 million, with a plan to sink her as an artificial reef.",
-    "She was towed to Mobile, Alabama, arriving in March 2025, where crews cleaned her and removed her famous funnels. The SS United States Conservancy, which had fought for years to save her whole, plans a museum on land in Okaloosa County, where her story and salvaged pieces can be seen by people who never go diving.",
-    "On November 11, 2026, crews off Florida's Gulf Coast opened valves and let the sea in. No explosives were used. Trapped air slowed her, and the sinking stretched into the night. At about 9 p.m. she finally slipped under, landing upright in roughly 180 feet of water, about 22 nautical miles southwest of Destin.",
-    "Faster boats have since crossed the Atlantic, but they were not ocean liners. Among liners, her speed record still stands. The ship that was built to outrun everything is now home to fish."
+    "On April 19, 1987, biologists caught a single large black bird in California. When they had it in hand, there were no California condors left flying anywhere on Earth. Every one that remained was in captivity.",
+    "The bird was known as AC9, short for Adult Condor number nine. The condor is a giant, with wings that stretch more than nine feet from tip to tip. It rides rising air for long distances and feeds on the bodies of dead animals. It once ranged far more widely across the continent. By the 20th century it was in deep trouble.",
+    "In 1982, the count fell to just 22 birds. Scientists argued about what to do. Catching the last wild animals of a species is a frightening choice. If captive breeding failed, there would be nothing to fall back on. But leaving them outside meant watching them die one at a time. So the birds were brought in, to breeding programs at the San Diego Wild Animal Park and the Los Angeles Zoo. By 1987 the entire world population was 27.",
+    "Condors are slow to make more condors. They do not breed until about six or seven years old, and a pair raises only one chick at a time. Keepers learned a trick. If they took an egg away early, the female could lay another. The chick from that first egg could be raised by people, who used hand puppets so it would not grow attached to humans.",
+    "The numbers climbed. In 1992, five years after the last capture, two captive-bred condors were released in Ventura County. The early releases ran into trouble, and the birds were brought back before the program tried again in 1995. Today condors are released at several sites in California, Arizona and Mexico. Many wear numbered tags and radio transmitters so people can follow them. In 2003 a chick raised in a wild nest took its first flight, the first since 1981.",
+    "In May 2002, AC9 himself went home. After 15 years as a breeding male at the Los Angeles Zoo, the last free condor to be captured was released back into his old home territory.",
+    "The work is not finished, and nobody involved pretends that it is. The biggest killer is still lead. Condors eat what hunters and others leave behind, and a carcass shot with lead ammunition can contain fragments of metal that poison the bird. California passed laws to require lead-free ammunition for hunting, fully in force since July 2019. Biologists still trap wild condors to test their blood.",
+    "At the end of 2025 there were 607 California condors in the world, and 392 of them were flying free. That year 22 wild birds died, the same number as the entire species in 1982. Nine of those deaths were blamed on lead. The condor is back in the sky, but people are still helping to hold it there."
    ],
    "minutes": 2,
-   "audio": "media/ocean-ss-united-states.m4a",
-   "secs": 180
+   "audio": "media/animal-california-condor.m4a",
+   "secs": 169
+  },
+  {
+   "id": "med-ether-dome-1846",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Morning Surgery Stopped Hurting",
+   "hook": "A dentist, a vapor, a silent patient, and a nasty fight over who got there first.",
+   "year": "1846",
+   "added": "2026-12-25",
+   "tags": [
+    "anesthesia",
+    "ether",
+    "surgery",
+    "boston",
+    "medical-discovery"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: the room where anesthesia was demonstrated",
+     "url": "https://www.smithsonianmag.com/science-nature/operating-room-where-anesthesia-first-demonstrated-now-landmark-men-claimed-credit-much-misery-180988842/"
+    },
+    {
+     "title": "PBS NewsHour: The painful story behind modern anesthesia",
+     "url": "https://www.pbs.org/newshour/health/the-painful-story-behind-modern-anesthesia"
+    },
+    {
+     "title": "The Conversation: The first use of ether in surgery",
+     "url": "https://theconversation.com/the-surprising-and-long-story-of-the-first-use-of-ether-in-surgery-113340"
+    },
+    {
+     "title": "Wikipedia: William T. G. Morton",
+     "url": "https://en.wikipedia.org/wiki/William_T._G._Morton"
+    },
+    {
+     "title": "Wikipedia: Ether Dome",
+     "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+    }
+   ],
+   "lesson": "Doing something first and getting others to notice are different jobs. If you find something useful, write it down and share it.",
+   "meta": {
+    "Story": "The Morning Surgery Stopped Hurting",
+    "ID": "med-ether-dome-1846",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2004667744/); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg); Library of Congress (https://www.loc.gov/item/96506206/); Library of Congress (https://www.loc.gov/item/ma0909/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/med-ether-dome-1846-0.jpg",
+     "caption": "Believed to be a re-enactment of the ether operation, photographed about 1850.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2004667744/"
+     }
+    },
+    {
+     "src": "media/med-ether-dome-1846-1.jpg",
+     "caption": "The Ether Dome today, with its steep rows of seats.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg"
+     }
+    },
+    {
+     "src": "media/med-ether-dome-1846-2.jpg",
+     "caption": "Massachusetts General Hospital in an 1828 engraving, dome on top.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/96506206/"
+     }
+    },
+    {
+     "src": "media/med-ether-dome-1846-3.jpg",
+     "caption": "The columns of the hospital's original Bulfinch Building.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ma0909/"
+     }
+    }
+   ],
+   "body": [
+    "Before the autumn of 1846, surgery meant being awake while someone cut into you. Patients were held down. Surgeons worked as fast as they could, because speed was the only mercy they had to offer.",
+    "On October 16 of that year, a small audience gathered in an operating theater at the top of Massachusetts General Hospital in Boston. The room sat under a dome with a skylight, so surgeons could work by daylight. A man named Edward Gilbert Abbott had a tumor on his neck. The surgeon was John Collins Warren, a respected senior surgeon.",
+    "The person everyone was watching was a dentist, William T. G. Morton. He claimed he could make the patient insensible to pain. He had been trying a vapor on himself, on animals, and on dental patients. For this day he brought a glass flask with a wooden mouthpiece, so that Abbott could breathe it in. The vapor was sulfuric ether. Everyone in the seats knew what usually came next: shouting, struggling, and strong hands holding the patient still.",
+    "Then Warren cut. The patient did not struggle. When the operation was over, the surgeon is reported to have turned to the room and said, \"Gentlemen, this is no humbug.\" A humbug meant a fraud. The doctors had reason to be suspicious. In early 1845, a dentist named Horace Wells had tried to show off laughing gas in Boston. His patient cried out, and the crowd jeered.",
+    "But Morton was not the first to use ether in surgery. On March 30, 1842, a young country doctor in Jefferson, Georgia, named Crawford Long, gave ether to James Venable and removed a tumor from his neck. Long had noticed that people at \"ether frolics,\" parties where guests sniffed it for fun, bumped and bruised themselves without seeming to feel it. His operation worked. But he did not publish until 1849, three years after Boston.",
+    "Morton, meanwhile, tried to own the discovery. He gave his vapor a new name, \"Letheon,\" and received a patent on November 12, 1846. The secret did not last, because people quickly recognized it as plain ether. He then asked Congress for a $100,000 reward.",
+    "That set off a bitter fight. Charles Jackson, a Boston chemist who had advised Morton, insisted the idea was his. Wells said he had started it all. The quarrel dragged on for decades. None of them came out of it well. Wells died in 1848. Morton died in 1868, short of money. Jackson spent his last years in an asylum.",
+    "The patients won, though. Word of the Boston operation traveled quickly, and surgery could now be slower, more careful, and far less terrifying. The room is still there, now used for meetings and lectures, and still called the Ether Dome. An Egyptian mummy, a gift to the hospital in 1823, shares the space. Historians tend to share the credit. Long was first. Morton showed the world."
+   ],
+   "minutes": 2,
+   "audio": "media/med-ether-dome-1846.m4a",
+   "secs": 187
   }
  ]
 }
