@@ -90,3 +90,4 @@ Every new story ships with recorded audio made with Kokoro-82M (free, open sourc
 Never ship a card that relies on the phone voice. Articles and lesson cards: `cd tools && KOKORO_DIR=<model dir> python3
 narrate.py rotate <ids>` -> `media/<id>.m4a`; reels: `vo_kokoro.py`. Voices rotate (never am_fenrir). Paid voices (Google,
 ElevenLabs, Gemini TTS) only with Brett's approval and a cost plan first.
+Write money normally in story text ($1,000,000, $1.5 million, $2.50); `tools/spoken.py` makes the voice say "one million dollars".
