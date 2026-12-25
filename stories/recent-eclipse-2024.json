@@ -1,0 +1,101 @@
+{
+  "id": "recent-eclipse-2024",
+  "type": "text",
+  "category": "Recent",
+  "title": "The Day the Sun Went Out at Lunch",
+  "hook": "In April 2024, millions drove for hours to stand in a shadow for a few minutes.",
+  "year": "2024",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "eclipse",
+    "sun",
+    "nasa",
+    "astronomy",
+    "2024"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA Science: Looking Back on the 2024 Total Solar Eclipse",
+      "url": "https://science.nasa.gov/science-research/earth-science/looking-back-on-looking-up-the-2024-total-solar-eclipse/"
+    },
+    {
+      "title": "Wikipedia: Solar eclipse of April 8, 2024",
+      "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024"
+    },
+    {
+      "title": "NPR: A rare solar eclipse darkened skies",
+      "url": "https://www.npr.org/sections/pictureshow/2024/04/08/1243386496/a-rare-solar-eclipse-darkened-skies-and-dazzled-viewers-across-the-u-s"
+    },
+    {
+      "title": "CBS News: the 2044 and 2045 eclipses",
+      "url": "https://www.cbsnews.com/news/next-total-solar-eclipse-2044-2045"
+    }
+  ],
+  "lesson": "Some things cannot be replayed at home. When a rare event has a fixed time and place, a little planning and a willingness to travel can be worth it.",
+  "claims": [
+    "Totality crossed from Mexico's Pacific coast to Newfoundland's Atlantic coast; partial eclipse in all 48 contiguous states (https://science.nasa.gov/science-research/earth-science/looking-back-on-looking-up-the-2024-total-solar-eclipse/)",
+    "Maximum totality 4 minutes 28 seconds near Nazas, Durango, Mexico (https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024)",
+    "About 44 million people lived in the path: 32 million US, 6 million Canada, 6 million Mexico (https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024)",
+    "An estimated 20 million Americans travelled into the path; traffic jams lasted up to eight hours in some areas; Arkansas declared a state of emergency (https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024)",
+    "Forecast clouds and Texas severe-weather threat (https://www.npr.org/sections/pictureshow/2024/04/08/1243386496/a-rare-solar-eclipse-darkened-skies-and-dazzled-viewers-across-the-u-s)",
+    "Three APEP sounding rockets launched from Wallops; two WB-57 jets added over two minutes of observation; student teams launched hundreds of balloons; Eclipse Soundscapes drew over 60,000 data points (https://science.nasa.gov/science-research/earth-science/looking-back-on-looking-up-the-2024-total-solar-eclipse/)",
+    "NASA distributed 2.05 million eclipse glasses, over 400 NASA staff were along the path, livestream viewership 13.5 million (https://science.nasa.gov/science-research/earth-science/looking-back-on-looking-up-the-2024-total-solar-eclipse/)",
+    "Next total eclipse visible from the contiguous US: August 2044, only in northern states (https://www.cbsnews.com/news/next-total-solar-eclipse-2044-2045)",
+    "Cleveland: totality 3:13 to 3:17 PM EDT (https://science.nasa.gov/science-research/earth-science/looking-back-on-looking-up-the-2024-total-solar-eclipse/)"
+  ],
+  "body": [
+    "On April 8, 2024, the middle of the day turned to dusk across a ribbon of North America. A black disk sat where the Sun had been, ringed by a pale, shimmering crown.",
+    "This was a total solar eclipse. The Moon passed directly between Earth and the Sun and covered its bright face completely. The shadow came ashore on Mexico's Pacific coast, raced northeast through Texas and on toward New England, crossed into eastern Canada, and left the continent over the Atlantic coast of Newfoundland. All 48 connected U.S. states saw at least a partial eclipse. Only people inside the narrow path saw the Sun vanish.",
+    "Totality was short, but unusually generous. The longest stretch, near the town of Nazas in the Mexican state of Durango, lasted 4 minutes and 28 seconds. In Cleveland it ran from 3:13 to 3:17 in the afternoon.",
+    "Totality is strange even when you know it is coming. The light does not fade the way it does at sunset. Through most of the partial phase, the day looks nearly normal, because even a thin sliver of Sun is extremely bright. Then the last sliver disappears, and the corona appears all at once. That is why the difference between being inside the path and being just outside it is so large. Just outside, you get an interesting afternoon. Inside, you get a different sky.",
+    "And the path was crowded. About 44 million people already lived inside it. Roughly 20 million Americans are estimated to have traveled there. Towns braced for visitors, and Arkansas declared a state of emergency to handle the rush. In Indianapolis, people filled the grandstands of the famous Motor Speedway, holding cardboard glasses and watching the Moon take its first bite.",
+    "The weather kept everyone nervous. Forecasters warned of clouds along much of the route, and Texas faced a threat of severe storms. Some places lost the view. Many others got a lucky gap or a thin veil they could see through.",
+    "Scientists treated those minutes like a rare appointment. When the bright disk is hidden, the Sun's faint outer atmosphere, the corona, comes into view. NASA sent two high-altitude WB-57 jets above the clouds, chasing the shadow to gain more than two extra minutes of observing time. Three small rockets launched from Virginia to study how the sudden dimming disturbs the upper atmosphere. Student teams sent up hundreds of balloons. Volunteers recorded how animals and the sounds around them changed, submitting more than 60,000 data points.",
+    "From the International Space Station, astronauts saw something no one on the ground could: the Moon's shadow itself, a dark smudge sliding across the clouds.",
+    "NASA had also handed out more than 2 million pairs of eclipse glasses, because a partly covered Sun can still injure your eyes. More than 400 of its staff spread out along the path, and millions more people watched the agency's livestream. Then it was over. The light came back, and the highways filled. In some places the traffic jams lasted up to eight hours. The shadow had passed in minutes, but getting home took far longer. The next total eclipse visible from the connected United States will not arrive until August 2044, and it will reach only Montana and the Dakotas."
+  ],
+  "gallery": [
+    {
+      "caption": "Totality, seen from the Indianapolis Motor Speedway, April 8, 2024.",
+      "photo": "/home/user/work/photos/recent-eclipse-2024-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/NHQ202404080310"
+      },
+      "license": "Public domain",
+      "author": "NASA/Joel Kowsky"
+    },
+    {
+      "caption": "Crowds fill the Speedway grandstands ahead of totality.",
+      "photo": "/home/user/work/photos/recent-eclipse-2024-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/NHQ202404080313"
+      },
+      "license": "Public domain",
+      "author": "NASA/Joel Kowsky"
+    },
+    {
+      "caption": "The Moon's shadow on Earth, photographed from the International Space Station.",
+      "photo": "/home/user/work/photos/recent-eclipse-2024-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/iss071e002694"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The partial phase: the Moon slides across the Sun, seen from Indianapolis.",
+      "photo": "/home/user/work/photos/recent-eclipse-2024-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/NHQ202404080305"
+      },
+      "license": "Public domain",
+      "author": "NASA/Joel Kowsky"
+    }
+  ]
+}

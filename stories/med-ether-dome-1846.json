@@ -1,0 +1,105 @@
+{
+  "id": "med-ether-dome-1846",
+  "type": "text",
+  "category": "Medicine",
+  "title": "The Morning Surgery Stopped Hurting",
+  "hook": "A dentist, a vapor, a silent patient, and a nasty fight over who got there first.",
+  "year": "1846",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "anesthesia",
+    "ether",
+    "surgery",
+    "boston",
+    "medical-discovery"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Smithsonian Magazine: the room where anesthesia was demonstrated",
+      "url": "https://www.smithsonianmag.com/science-nature/operating-room-where-anesthesia-first-demonstrated-now-landmark-men-claimed-credit-much-misery-180988842/"
+    },
+    {
+      "title": "PBS NewsHour: The painful story behind modern anesthesia",
+      "url": "https://www.pbs.org/newshour/health/the-painful-story-behind-modern-anesthesia"
+    },
+    {
+      "title": "The Conversation: The first use of ether in surgery",
+      "url": "https://theconversation.com/the-surprising-and-long-story-of-the-first-use-of-ether-in-surgery-113340"
+    },
+    {
+      "title": "Wikipedia: William T. G. Morton",
+      "url": "https://en.wikipedia.org/wiki/William_T._G._Morton"
+    },
+    {
+      "title": "Wikipedia: Ether Dome",
+      "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+    }
+  ],
+  "lesson": "Doing something first and getting others to notice are different jobs. If you find something useful, write it down and share it.",
+  "claims": [
+    "October 16, 1846, MGH surgical amphitheater; dentist William Morton gave ether; John Collins Warren removed a neck tumor; Warren said 'Gentlemen, this is no humbug' (https://www.smithsonianmag.com/science-nature/operating-room-where-anesthesia-first-demonstrated-now-landmark-men-claimed-credit-much-misery-180988842/; https://www.pbs.org/newshour/health/the-painful-story-behind-modern-anesthesia)",
+    "Patient Edward Gilbert Abbott (https://en.wikipedia.org/wiki/William_T._G._Morton)",
+    "Morton tested ether on himself, pets and dental patients; inhaler was a glass flask with wooden mouthpiece (https://www.pbs.org/newshour/health/the-painful-story-behind-modern-anesthesia)",
+    "Horace Wells's nitrous oxide demonstration in 1845 failed and was jeered (https://www.pbs.org/newshour/health/the-painful-story-behind-modern-anesthesia; https://www.smithsonianmag.com/science-nature/operating-room-where-anesthesia-first-demonstrated-now-landmark-men-claimed-credit-much-misery-180988842/)",
+    "Crawford Long removed a neck tumor from James Venable under ether March 30, 1842 in Jefferson, Georgia; published 1849; ether frolics (https://theconversation.com/the-surprising-and-long-story-of-the-first-use-of-ether-in-surgery-113340)",
+    "Morton patent No. 4848 issued November 12, 1846 for 'Letheon'; applied to Congress for $100,000, failed (https://en.wikipedia.org/wiki/William_T._G._Morton; https://theconversation.com/the-surprising-and-long-story-of-the-first-use-of-ether-in-surgery-113340)",
+    "Charles Jackson claimed the idea; spent years in an asylum; Wells and Morton's fates; historians give partial credit to all (https://www.smithsonianmag.com/science-nature/operating-room-where-anesthesia-first-demonstrated-now-landmark-men-claimed-credit-much-misery-180988842/)",
+    "Wells died in 1848 (https://www.scielo.org.za/j/sadj/a/BdkJ3VvryNXgvdppVLv7cpN/?lang=en)",
+    "Egyptian mummy Padihershef given to MGH in 1823, kept in the Ether Dome (https://en.wikipedia.org/wiki/Ether_Dome)",
+    "Dome with skylight; operating room 1821 to about 1867; now a teaching space (https://en.wikipedia.org/wiki/Ether_Dome)"
+  ],
+  "body": [
+    "Before the autumn of 1846, surgery meant being awake while someone cut into you. Patients were held down. Surgeons worked as fast as they could, because speed was the only mercy they had to offer.",
+    "On October 16 of that year, a small audience gathered in an operating theater at the top of Massachusetts General Hospital in Boston. The room sat under a dome with a skylight, so surgeons could work by daylight. A man named Edward Gilbert Abbott had a tumor on his neck. The surgeon was John Collins Warren, a respected senior surgeon.",
+    "The person everyone was watching was a dentist, William T. G. Morton. He claimed he could make the patient insensible to pain. He had been trying a vapor on himself, on animals, and on dental patients. For this day he brought a glass flask with a wooden mouthpiece, so that Abbott could breathe it in. The vapor was sulfuric ether. Everyone in the seats knew what usually came next: shouting, struggling, and strong hands holding the patient still.",
+    "Then Warren cut. The patient did not struggle. When the operation was over, the surgeon is reported to have turned to the room and said, \"Gentlemen, this is no humbug.\" A humbug meant a fraud. The doctors had reason to be suspicious. In early 1845, a dentist named Horace Wells had tried to show off laughing gas in Boston. His patient cried out, and the crowd jeered.",
+    "But Morton was not the first to use ether in surgery. On March 30, 1842, a young country doctor in Jefferson, Georgia, named Crawford Long, gave ether to James Venable and removed a tumor from his neck. Long had noticed that people at \"ether frolics,\" parties where guests sniffed it for fun, bumped and bruised themselves without seeming to feel it. His operation worked. But he did not publish until 1849, three years after Boston.",
+    "Morton, meanwhile, tried to own the discovery. He gave his vapor a new name, \"Letheon,\" and received a patent on November 12, 1846. The secret did not last, because people quickly recognized it as plain ether. He then asked Congress for a $100,000 reward.",
+    "That set off a bitter fight. Charles Jackson, a Boston chemist who had advised Morton, insisted the idea was his. Wells said he had started it all. The quarrel dragged on for decades. None of them came out of it well. Wells died in 1848. Morton died in 1868, short of money. Jackson spent his last years in an asylum.",
+    "The patients won, though. Word of the Boston operation traveled quickly, and surgery could now be slower, more careful, and far less terrifying. The room is still there, now used for meetings and lectures, and still called the Ether Dome. An Egyptian mummy, a gift to the hospital in 1823, shares the space. Historians tend to share the credit. Long was first. Morton showed the world."
+  ],
+  "gallery": [
+    {
+      "caption": "Believed to be a re-enactment of the ether operation, photographed about 1850.",
+      "photo": "/home/user/work/photos/med-ether-dome-1846-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2004667744/"
+      },
+      "license": "Public domain",
+      "author": "Southworth & Hawes"
+    },
+    {
+      "caption": "The Ether Dome today, with its steep rows of seats.",
+      "photo": "/home/user/work/photos/med-ether-dome-1846-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Kenneth C. Zirkel"
+    },
+    {
+      "caption": "Massachusetts General Hospital in an 1828 engraving, dome on top.",
+      "photo": "/home/user/work/photos/med-ether-dome-1846-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/96506206/"
+      },
+      "license": "Public domain",
+      "author": "Abel Bowen, after J. R. Penniman"
+    },
+    {
+      "caption": "The columns of the hospital's original Bulfinch Building.",
+      "photo": "/home/user/work/photos/med-ether-dome-1846-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/ma0909/"
+      },
+      "license": "Public domain",
+      "author": "Historic American Buildings Survey"
+    }
+  ]
+}

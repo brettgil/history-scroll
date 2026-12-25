@@ -1,0 +1,54 @@
+{
+  "id": "book-outliers-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Small Head Starts Grow",
+  "hook": "In youth hockey, a January birthday could be worth more than it looks.",
+  "year": "2008",
+  "added": "2026-12-25",
+  "tags": [
+    "success",
+    "sports",
+    "psychology",
+    "education",
+    "canada",
+    "luck"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Outliers (Wikipedia overview and criticism)",
+      "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    },
+    {
+      "title": "Relative age effect in NHL drafts, Deaner, Lowen and Cobley, 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3584041"
+    },
+    {
+      "title": "Chapter 1 summary (SparkNotes)",
+      "url": "https://www.sparknotes.com/lit/outliers/section1/"
+    }
+  ],
+  "claims": [
+    "Canadian youth hockey used a January 1 cutoff; psychologist Roger Barnsley noticed in the 1980s that elite teams had many players born in January to March (https://www.sparknotes.com/lit/outliers/section1/)",
+    "NHL drafts 1980-2006: early-born Canadians drafted more often, but later-born players who were drafted did better in NHL careers (https://pmc.ncbi.nlm.nih.gov/articles/PMC3584041)"
+  ],
+  "book": {
+    "id": "outliers",
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Small Head Starts Grow",
+  "story": "Gladwell opens with a puzzle: why do so many elite Canadian hockey players have birthdays early in the year? His answer is a calendar rule. Youth leagues grouped children by age with a January 1 cutoff. At nine or ten, a boy born in early January could be almost a full year older than a teammate born in late December. At that age, a year means height, weight and coordination.\n\nCoaches picked the bigger children for the select teams and read maturity as talent. Those chosen then got better coaching, more games and more practice. Years later they really were better, which seemed to prove the coaches right. Gladwell borrows the sociologist Robert Merton's name for this kind of snowball, the Matthew effect: those who have are given more. He argues that schools do something similar when they sort young children by early ability.\n\nThe birthday pattern is real. Researchers have found it in several sports and in some school results. Its size varies a great deal by sport, country, sex and level of play, and it is not destiny. A study of NHL drafts found that players born late in the year who did get drafted tended to have better careers than their draft position predicted, possibly because they had been underrated all along.\n\nParents sometimes respond by holding a child back a year, which shifts the advantage rather than removing it. Gladwell's broader point is that success is partly built from early advantages that nobody earned. That does not erase effort. It means that when we pick the gifted early, we may simply be picking the older, and then creating the difference we expected to find.",
+  "lesson": "Early judgments can manufacture the talent gap they claim to measure. Delay sorting where you can, and give late starters another look.",
+  "try": "Think of someone you wrote off early, or a skill you dropped. Give it one more honest try or look.",
+  "art": "outliers/birthdays",
+  "anecdote": {
+    "title": "The birthdays on the roster",
+    "fromBook": true,
+    "text": "The clue came from a team list. In the 1980s the Canadian psychologist Roger Barnsley noticed something odd about elite junior hockey: an unusual share of players had been born in the first months of the year. In the book's telling, the pattern first jumped out from the program at a game in Alberta, where birth dates were printed beside the names.\n\nHe and his colleagues then counted. Across high-level Canadian hockey, January, February and March birthdays far outnumbered October, November and December ones. The cause was not astrology or winter babies being tougher. It was the January 1 line that decided who played with whom.\n\nGladwell uses the discovery to show how a small, arbitrary edge can compound. The older child is picked, trained harder and picked again. The younger one may quit before anyone learns what they could have done.\n\nThe record supports the core finding, which has been repeated many times. It also adds a twist the simple version leaves out. Research on NHL drafts from 1980 to 2006 found that teams kept favoring early birthdays, yet the late-born players they did take were more likely to reach milestones such as 400 games. So the early advantage was strongest at the selection gate. Once past it, the underrated players often held their own, or better."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

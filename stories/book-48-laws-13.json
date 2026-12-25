@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-13",
+  "type": "idea",
+  "category": "Books",
+  "title": "Appeal to Self-Interest, Not Mercy",
+  "hook": "Before you ask for help, work out what the other person gets.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "persuasion",
+    "negotiation",
+    "greece",
+    "war",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Battle of Sybota, 433 BC (Livius)",
+      "url": "https://livius.org/articles/battle/sybota-433-bce"
+    },
+    {
+      "title": "Thucydides, History of the Peloponnesian War 1.44-45 (Perseus)",
+      "url": "https://fgh.perseids.org/read/greekLit/tlg0003/tlg001/1st1K-eng1/1.44.1-1.45.2"
+    },
+    {
+      "title": "Law 13 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-13-appeal-to-peoples-self-interest-never-to-their-mercy/"
+    }
+  ],
+  "claims": [
+    "433 BC: Athens gave Corcyra a purely defensive alliance, sent ten ships and later twenty more; both sides claimed victory at Sybota; the affair was one of the causes of the Peloponnesian War (https://livius.org/articles/battle/sybota-433-bce)",
+    "The Athenians at first leaned toward Corinth and changed their view at a second assembly (https://fgh.perseids.org/read/greekLit/tlg0003/tlg001/1st1K-eng1/1.44.1-1.45.2)",
+    "Greene uses Corcyra and Corinth for Law 13 (https://www.shortform.com/blog/48-laws-of-power-law-13-appeal-to-peoples-self-interest-never-to-their-mercy/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 13,
+    "of": 48
+  },
+  "idea": "Appeal to Self-Interest, Not Mercy",
+  "story": "When people need something, they often reach for the past. Remember what I did for you. Think how much I am struggling. Greene's thirteenth law says this is a weak way to ask. Old favors can feel like a bill, and a bill invites the other person to argue about the amount or to avoid you altogether. His advice is to find what they want now and show how helping you gets them closer to it.\n\nThat requires looking at the situation from their chair. A manager being asked for a new hire may care little that you are tired and a great deal that a deadline with their name on it is slipping. The same facts, arranged around their concern, become a different request.\n\nNone of this requires flattery. This is practical and often respectful. It takes the other person's goals seriously and offers a trade instead of a plea.\n\nThe law overstates its case, though. People are not moved only by advantage. Many give to strangers, keep promises that have stopped paying and help friends because they want to. An appeal to loyalty or compassion can be exactly right, and someone who hears every request as a sales pitch may feel handled. A relationship run purely on current usefulness ends when the usefulness does.\n\nA sensible approach is to be clear and honest about both kinds of reason. Explain what is in it for them when something is, and never invent a benefit. If you are really asking for kindness, say so plainly.",
+  "lesson": "Frame requests around what the other side truly needs, without inventing benefits. Gratitude and compassion still count with many people.",
+  "try": "Before your next request, write one sentence that begins with what the other person is trying to achieve.",
+  "art": "48-laws/law-13",
+  "anecdote": {
+    "title": "Two cities plead before Athens",
+    "fromBook": true,
+    "text": "Greene draws on Thucydides, the Greek historian of the war between Athens and Sparta. In 433 BC the island city of Corcyra was fighting Corinth, its own mother city, and both sent envoys to ask Athens for a decision.\n\nCorinth reminded the Athenians of past help and of obligations owed in return, along with arguments about treaties and what was right. Corcyra had no such history to offer. Its envoys pointed out that they had one of the largest fleets in Greece, that war with Sparta's side seemed to be coming, and that Athens could hardly afford to let those ships fall into Corinthian hands.\n\nAthens did not decide at once. According to Thucydides, the first assembly leaned toward Corinth, and only a second swung to Corcyra. Even then Athens chose caution: a defensive alliance and just ten ships, later reinforced. At the sea battle off Sybota both sides claimed victory.\n\nGreene reads this as proof that interest beats gratitude. It is a fair reading, with two warnings. The speeches in Thucydides are his reconstructions, not transcripts. And the winning choice carried a heavy price. Corinth's anger became one of the causes of the long Peloponnesian War, which Athens eventually lost. A persuasive appeal to advantage can still lead its listener into trouble."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-12",
+  "type": "idea",
+  "category": "Books",
+  "title": "Disarm With Selective Honesty",
+  "hook": "One well-placed honest act can buy a great deal of trust. That is the danger.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "trust",
+    "scams",
+    "psychology",
+    "crime",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "The Smoothest Con Man That Ever Lived (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/"
+    },
+    {
+      "title": "Victor Lustig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Victor_Lustig"
+    },
+    {
+      "title": "The long con of Victor Lustig (The Mob Museum)",
+      "url": "https://themobmuseum.org/?p=35026"
+    }
+  ],
+  "claims": [
+    "Popular account: Lustig took $50,000 from Al Capone, returned it about two months later and was given $5,000 (https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/)",
+    "Some accounts give the loan as $1,000 instead (https://en.wikipedia.org/wiki/Victor_Lustig)",
+    "Lustig was arrested for counterfeiting in New York in 1935, escaped, was recaptured, and died in 1947 in Springfield, Missouri (https://en.wikipedia.org/wiki/Victor_Lustig)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 12,
+    "of": 48
+  },
+  "idea": "Disarm With Selective Honesty",
+  "story": "Law twelve is a manual for lowering someone's guard. Greene observes that people judge character from a few vivid moments. Give back something you could have kept, admit a small fault, or hand over an unexpected gift, and they tend to relax. After that, they may stop checking. He argues that one act of this kind, chosen carefully and timed early, can cover later moves that are far from honest. He even compares it to the wooden horse at Troy: a present that carries something inside.\n\nIt works because trust is a shortcut. Nobody can audit everyone, so we use signals, and a costly honest act looks like a reliable one. Once we have filed a person as decent, we explain away what does not fit.\n\nUsed as written, this is a recipe for fraud, and the law does not pretend otherwise. Generosity staged to set up a betrayal is manipulation. It also carries risk for the manipulator, since a victim who learns the truth may be far angrier than one who was never charmed.\n\nIts best use is as a warning. A free sample, a small early payout on an investment or a stranger's surprising favor may be sincere. It may also be the opening move. Judge people by a long pattern, not one gesture, and keep your normal checks in place after someone impresses you, especially when money is about to move.\n\nReal honesty needs no selection. It is the kind that continues when nothing can be gained from it.",
+  "lesson": "Treat a single impressive good deed as one data point. Keep verifying, because con artists know exactly how much a little honesty can buy.",
+  "try": "Before trusting a generous new offer, write down what you would check if the gift had never happened. Then check it.",
+  "art": "48-laws/law-12",
+  "anecdote": {
+    "title": "The con man who gave Capone's money back",
+    "fromBook": true,
+    "text": "Greene's example is Victor Lustig, a multilingual swindler born in what is now the Czech Republic, best known for twice trying to sell the Eiffel Tower as scrap metal.\n\nAs the story goes, Lustig called on Al Capone, the Chicago crime boss, and asked for $50,000, promising to double it in two months. Capone agreed, with suspicion. Lustig did nothing with the cash except keep it safe. When the time was up, he returned every dollar with an apology, explaining that the scheme had fallen through and that he was badly short of funds himself. Capone, who had expected either profit or theft, was moved by this apparent honesty and gave him $5,000. That sum had been the goal all along.\n\nIt is a wonderful story, and you should hold it loosely. It appears in popular retellings without clear documentation, the dialogue cannot be checked, and some versions put the loan at $1,000. A con man's life is an especially poor source for exact figures, since inventing was the job.\n\nLustig's record after that is firmer. He was arrested in 1935 over a large counterfeiting operation, escaped from jail, was caught again and died in federal custody in Springfield, Missouri, in 1947. Selective honesty did not save him."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

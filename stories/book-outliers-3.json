@@ -1,0 +1,59 @@
+{
+  "id": "book-outliers-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Culture in the Cockpit",
+  "hook": "Gladwell says politeness can crash a plane. Pilots and critics say it is not that simple.",
+  "year": "2008",
+  "added": "2026-12-25",
+  "tags": [
+    "culture",
+    "aviation",
+    "communication",
+    "korea",
+    "safety",
+    "work"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Outliers (Wikipedia overview and criticism)",
+      "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    },
+    {
+      "title": "Korean Air Flight 801 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/KE801"
+    },
+    {
+      "title": "Critique of Gladwell's chapter (Ask a Korean)",
+      "url": "https://askakorean.blogspot.com/2013/07/culturalism-gladwell-and-airplane.html"
+    },
+    {
+      "title": "Korean Air launches safety reforms (FlightGlobal, 1999)",
+      "url": "https://www.flightglobal.com/kal-launches-200-million-safety-reforms/27649.article"
+    }
+  ],
+  "claims": [
+    "Flight 801 crashed in Guam on August 6, 1997, killing 229 of 254; NTSB cited the captain's approach briefing and execution and the crew's monitoring, with fatigue, inadequate training and an inhibited ground warning system contributing (https://en.wikipedia.org/wiki/KE801)",
+    "Critics: the crash count includes losses from military and terrorist action; cockpit exchange was trimmed; flight engineer was older than the captain (https://askakorean.blogspot.com/2013/07/culturalism-gladwell-and-airplane.html)",
+    "Korean Air launched a $200 million safety program with expatriate training captains, English training, more simulator time and crew resource management (https://www.flightglobal.com/kal-launches-200-million-safety-reforms/27649.article)"
+  ],
+  "book": {
+    "id": "outliers",
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Culture in the Cockpit",
+  "story": "Gladwell argues that the habits we inherit from our culture follow us into work, even into an airliner's cockpit. His example is Korean Air, which had a poor safety record in the years before 2000. He draws on research about power distance, meaning how comfortable people are challenging someone of higher rank. Where deference runs deep, a junior officer may only hint at danger: a remark about the weather instead of a clear warning that the plane is headed for trouble. A tired captain can miss the hint.\n\nHis hopeful point is that culture can be addressed. Korean Air brought in outside help, stressed English as the language of the cockpit and retrained crews to speak directly. Its record improved dramatically.\n\nThe general concern is well accepted in aviation, and it does not depend on any one country. Crew resource management training exists precisely so that junior crew members speak up, and it is used by airlines of many countries.\n\nThe Korean explanation is far more contested. Critics note that Gladwell's tally of accidents included losses caused by military attack and terrorism, that he trimmed cockpit dialogue, and that hierarchy problems appear in cockpits everywhere. Korean Air's reforms also covered training, equipment and management all at once, so the improvement cannot be credited to culture change alone. Explaining one crash by a national character risks a stereotype.\n\nThe safer takeaway concerns any team with ranks, from an operating room to a building site. If a warning can only be hinted, it can be missed. Make it normal to say the worrying thing plainly.",
+  "lesson": "Teams need a clear, safe way to challenge whoever is in charge. Be wary of explaining complex failures with a single cultural trait.",
+  "try": "Agree with your team on one plain phrase that means: stop, I am worried, and we need to check.",
+  "art": "outliers/cockpit",
+  "anecdote": {
+    "title": "The approach into Guam",
+    "fromBook": true,
+    "text": "In the early hours of August 6, 1997, Korean Air Flight 801, a Boeing 747, approached Guam in poor weather. An important part of the landing guidance, the glideslope signal, was out of service. The captain was tired. The plane descended too early and struck a hill short of the runway. Of 254 people aboard, 229 died.\n\nGladwell reads the cockpit recording as a lesson in deference. The first officer and flight engineer noticed problems but raised them mildly or late, and did not take over. In his telling, respect for the captain kept them from saying what had to be said.\n\nPart of this matches the official findings. The National Transportation Safety Board pointed to the captain's failure to brief and fly the approach properly, and to the other two officers' failure to monitor and challenge him. It also listed fatigue, inadequate training by the airline and a ground warning system in Guam that had been restricted so it could not give its intended alert.\n\nThe board did not rule that Korean culture caused the crash. Critics add that the flight engineer was older than the captain, that some warnings were more direct than the book suggests, and that much of the exchange was in English. Deference may have played a part. It was one thread among several, and the evidence cannot say how thick."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "book-outliers-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Effort, Rice and Math",
+  "hook": "Gladwell links math success to rice farming. The persistence idea holds up better than the history.",
+  "year": "2008",
+  "added": "2026-12-25",
+  "tags": [
+    "education",
+    "math",
+    "culture",
+    "china",
+    "effort",
+    "learning"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Outliers (Wikipedia overview and criticism)",
+      "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    },
+    {
+      "title": "Number-naming systems and early math, Miller and colleagues, 1995 (Psychological Science)",
+      "url": "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1995.tb00305.x/"
+    },
+    {
+      "title": "Chapter 8 summary (SparkNotes)",
+      "url": "https://www.sparknotes.com/lit/outliers/section8/"
+    },
+    {
+      "title": "Large-scale psychological differences within China explained by rice agriculture (Talhelm, Oishi and others)",
+      "url": "https://olemiss.edu/courses/inst203/TalhelmOishi2018RiceFarmingCultureSouthernChina.pdf"
+    }
+  ],
+  "claims": [
+    "Gladwell: rice proverbs stress effort; shorter Chinese number words; Renee spent 22 minutes on a slope problem in Alan Schoenfeld's study; Erling Boe found questionnaire completion on TIMSS ranks countries like math scores (https://www.sparknotes.com/lit/outliers/section8/)",
+    "Number-naming systems differ and relate to preschool counting skill (https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1995.tb00305.x/)",
+    "Criticism that the rice explanation rests on thin evidence and leans toward stereotype (https://en.wikipedia.org/wiki/Outliers_(book))"
+  ],
+  "book": {
+    "id": "outliers",
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Effort, Rice and Math",
+  "story": "Why do students in several East Asian places score so well in math? Gladwell offers two answers. The first is language. Number words in Chinese are short and regular, so eleven is said as ten-one. That makes digits easier to hold in memory and early arithmetic easier to learn.\n\nThe second reaches back to the farm. Growing rice in paddies demands careful, nearly year-round work, and a diligent family could raise its harvest through skill and effort. Gladwell contrasts this with Western wheat farming, which allowed long quiet stretches. He argues that rice regions passed down a belief that hard, detailed work pays off, and that this attitude suits mathematics, where many problems yield only to someone who keeps going.\n\nThe language point has some research support, though it matters most for young children and cannot explain scores on its own. The farming chain is much harder to prove. And other research has linked rice farming to more interdependent habits of thought, but that is a different claim from better math. Schooling, teaching methods, exam pressure, family spending on tutoring and government policy all offer competing explanations. Critics also warn that tracing test scores to ancestral crops can slide into stereotype, and places without a rice tradition also produce strong math students.\n\nThe most useful part of the chapter travels anywhere. Ability is not only something you have or lack. How long you are willing to stay with a confusing problem, and whether anyone gives you the time, changes what you learn.",
+  "lesson": "Persistence and time to struggle help people learn math. Treat big cultural explanations for test scores with caution.",
+  "try": "Next time a problem stumps you, set a timer for 20 minutes and try three approaches before looking up the answer.",
+  "art": "outliers/paddies",
+  "anecdote": {
+    "title": "Renee and the vertical line",
+    "fromBook": true,
+    "text": "One of the book's memorable scenes has no rice in it. The mathematician and education researcher Alan Schoenfeld videotaped students working on problems, and Gladwell describes one of them, called Renee, a woman with a nursing background who was using a computer program to study algebra.\n\nShe was trying to draw a perfectly vertical line by typing in a value for its slope. She kept entering bigger numbers, and the line grew steeper but never quite upright. She did not shrug and move on. She kept testing, talking through what she saw and questioning her own assumption. After about 22 minutes she realized that a vertical line has no defined slope, because working it out would mean dividing by zero.\n\nSchoenfeld valued the episode because many students quit after a couple of minutes on a problem they cannot solve at once. Gladwell uses it to argue that doing well in math depends heavily on the willingness to keep trying, and he connects that willingness to cultures shaped by demanding work.\n\nRenee herself shows the limit of the link. She is a single learner in one recorded session, not a test of any culture or farming history. What her struggle does show is modest and encouraging: understanding can arrive late, after many wrong turns, if a person does not leave early."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

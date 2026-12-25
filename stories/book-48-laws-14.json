@@ -1,0 +1,58 @@
+{
+  "id": "book-48-laws-14",
+  "type": "idea",
+  "category": "Books",
+  "title": "Pose as a Friend, Work as a Spy",
+  "hook": "Greene says to learn people's secrets through friendly talk. Here is where that goes wrong.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "art",
+    "espionage",
+    "ethics",
+    "business",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Joseph Duveen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Duveen,_1st_Baron_Duveen"
+    },
+    {
+      "title": "The Art of the Deal, review of Meryle Secrest's Duveen (New York Review of Books)",
+      "url": "https://www.nybooks.com/articles/2004/10/07/the-art-of-the-deal/"
+    },
+    {
+      "title": "Founding benefactors: Andrew Mellon (National Gallery of Art)",
+      "url": "https://www.nga.gov/collection/gallery/ggfound/ggfound-984.html"
+    }
+  ],
+  "claims": [
+    "Duveen paid servants, including clients' valets and maids, and received information in return (https://en.wikipedia.org/wiki/Joseph_Duveen,_1st_Baron_Duveen)",
+    "Duveen's firm bribed servants; Mellon was followed for years; in 1936 Duveen sold Mellon 26 paintings and 18 sculptures for $21 million; the biographer Meryle Secrest found S. N. Behrman fond of good yarns of doubtful truth (https://www.nybooks.com/articles/2004/10/07/the-art-of-the-deal/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 14,
+    "of": 48
+  },
+  "idea": "Pose as a Friend, Work as a Spy",
+  "story": "Law fourteen says knowledge about other people is power, and that the best place to gather it is in relaxed conversation. Greene advises asking gentle questions while appearing to chat, offering a small confession so the other person offers a larger one, and watching what slips out at dinner or over drinks, when nobody feels examined. Knowing someone's worries, tastes and plans lets you predict what they will do next, and prepare before they do it.\n\nThe mechanism is real. People enjoy being listened to, and they guard themselves less with someone who seems friendly. Salespeople, negotiators and investigators all know that a calm question often earns more than a demand.\n\nThere is a clear line here, and the law steps over it. Being curious about a client so you can serve them well is good work. Pretending to be a friend in order to collect material against someone is a betrayal. Secretly paying people for private details may also break privacy, employment or bribery laws. And once discovered, a false friend rarely gets a second chance, while everyone who hears the story grows wary.\n\nThe useful half of this law is defensive. Notice when a new acquaintance asks many questions and reveals little. Be thoughtful about what you share about money, coworkers or your employer with someone whose interest you cannot explain.\n\nThere is also an honest half, which is simple listening. Ask because you want to understand, say why you are asking if it matters, and keep what you hear in confidence.",
+  "lesson": "Listen closely, but do not fake friendship to mine people. Know that others may, and share sensitive details with care.",
+  "try": "In your next conversation, ask two sincere follow-up questions, and keep anything private that you hear to yourself.",
+  "art": "48-laws/law-14",
+  "anecdote": {
+    "title": "The art dealer and the servants",
+    "fromBook": true,
+    "text": "Greene's model is Joseph Duveen, the British dealer who sold European masterpieces to rich Americans in the early 20th century. Among his most valuable clients was Andrew Mellon, the banker who became Secretary of the Treasury.\n\nDuveen made it his business to know what his buyers were thinking. He paid servants generously, both in his own circle and in clients' households, and was repaid with information. Mellon's movements were watched for years. One often repeated tale has Duveen using a tip from Mellon's valet to arrange an apparently accidental meeting in a London hotel elevator, then strolling with him to the National Gallery and displaying his knowledge of art.\n\nBe wary of the neat version. Such stories were popularized by the writer S. N. Behrman, who had no access to the firm's records and relied partly on recollections. Meryle Secrest, a later biographer who used the company archive, found that Behrman liked a good yarn more than was safe. The spying itself is better supported than the elevator scene.\n\nThe sales were certainly real. In 1936 Duveen sold Mellon a large group of paintings and sculptures for about $21 million, and many went to the new National Gallery of Art in Washington. Mellon got great art. He did not get an honest account of how well his dealer knew him."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

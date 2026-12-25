@@ -1,0 +1,102 @@
+{
+  "id": "prehistoric-chauvet-cave",
+  "type": "text",
+  "category": "Prehistoric",
+  "title": "The Cave That Kept Its Art Secret",
+  "hook": "A breeze from a crack in a French cliff led to lions drawn some 36,000 years ago.",
+  "year": "1994",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "cave-art",
+    "ice-age",
+    "france",
+    "archaeology",
+    "chauvet"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "French Ministry of Culture: The discovery of Chauvet cave",
+      "url": "https://archeologie.culture.gouv.fr/chauvet/en/discovery-3"
+    },
+    {
+      "title": "Smithsonian Magazine: France's Chauvet Cave replica",
+      "url": "https://www.smithsonianmag.com/history/france-chauvet-cave-makes-grand-debut-180954582/"
+    },
+    {
+      "title": "PNAS (Quiles et al.): A high-precision chronological model for Chauvet",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4855545"
+    },
+    {
+      "title": "French Ministry of Culture: The Grotte Chauvet 2 project",
+      "url": "https://archeologie.culture.gouv.fr/chauvet/en/grand-project"
+    },
+    {
+      "title": "Antiquity: An alternative chronology for the art of Chauvet cave",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/an-alternative-chronology-for-the-art-of-chauvet-cave/723AB31F4E88629A2B7323BDD4845450"
+    }
+  ],
+  "lesson": "Sometimes caring for something means limiting your own access to it. A good copy can share the wonder while the original survives.",
+  "claims": [
+    "Discovered Sunday December 18, 1994 by Chauvet, Brunel, Hillaire; breeze from small hole; ladder descent; red ochre mammoth; 'They were here!' (https://archeologie.culture.gouv.fr/chauvet/en/discovery-3)",
+    "Animals include lions, woolly rhinos, mammoths, bison, owls, horses, bears; hand stencils by spitting red pigment; 425 animal images (https://www.smithsonianmag.com/history/france-chauvet-cave-makes-grand-debut-180954582/)",
+    "Rockfalls sealed the entrance 29,400, 23,500 and 21,500 years ago; two occupation phases 37,000-33,500 and 31,000-28,000; 259 radiocarbon dates; stylistic arguments for a younger age (https://pmc.ncbi.nlm.nih.gov/articles/PMC4855545)",
+    "Radiocarbon tests put most works at about 36,000 years; some doubted the dates (https://www.smithsonianmag.com/history/france-chauvet-cave-makes-grand-debut-180954582/)",
+    "Dating still challenged by some researchers (https://www.cambridge.org/core/journals/antiquity/article/abs/an-alternative-chronology-for-the-art-of-chauvet-cave/723AB31F4E88629A2B7323BDD4845450)",
+    "Steel door and strict access; Lascaux opened 1948, sealed 1963, decay continued (https://www.smithsonianmag.com/history/france-chauvet-cave-makes-grand-debut-180954582/)",
+    "Replica three miles away, opened April 2015, about 500 people involved (https://www.smithsonianmag.com/history/france-chauvet-cave-makes-grand-debut-180954582/); cost about 55 million euros (https://archeologie.culture.gouv.fr/chauvet/en/grand-project)"
+  ],
+  "body": [
+    "On a Sunday in December 1994, three cave explorers felt a faint breeze coming out of a small hole in a cliff in southern France. Moving air usually means there is empty space behind the rocks.",
+    "Their names were Jean-Marie Chauvet, Éliette Brunel and Christian Hillaire. It was December 18, and they were exploring on their own time, above the gorge of the Ardèche River. They pulled away stones, squeezed through, and found a drop too deep to climb without gear. They came back with a ladder and went down into a huge chamber full of mineral formations and animal bones.",
+    "Then Brunel saw it: a small mammoth, drawn in red ochre on a hanging rock. \"They were here!\" she cried. Deeper in, there was much more. Lions. Woolly rhinoceroses. Horses, bison, bears, an owl. Some animals were drawn in charcoal with shading and movement, as if the artist had watched them closely for years. There were also hand prints, made by blowing or spitting red pigment around a hand pressed to the wall.",
+    "Why had no one seen it? A collapse of rock had closed the entrance long ago. Scientists have dated the last of those rockfalls to roughly 21,500 years ago, and an earlier one to about 29,000. The cave had been shut like a time capsule.",
+    "Then came the surprise about age. Radiocarbon tests on charcoal put many of the oldest drawings at about 36,000 years old. That was far older than many experts expected. Some specialists doubted it, arguing that the style looked far too advanced to be that old. A large study of hundreds of dates later supported an early age, with people visiting in two separate periods. A few researchers still question it, so it is fair to call it the best current estimate.",
+    "France acted quickly. A steel door went over the entrance, and access was tightly limited. The reason was a painful lesson. Lascaux had opened to the public in 1948. Visitors' breath and bodies changed the air inside, and fungus and mineral deposits attacked the paintings. It was closed in 1963, and the damage did not simply stop. Chauvet's caretakers were determined not to repeat it. Only a small number of scientists and conservators go in, for short visits.",
+    "So how could anyone else see it? France built a second cave. A few miles away, teams spent years recreating the rock, the paintings and even the look of the floor in a huge replica, known as Chauvet 2. It opened in April 2015. Hundreds of people worked on it, at a cost of tens of millions of euros. Visitors can stand in front of lions copied from walls that almost none of them will ever see.",
+    "The real cave stays dark and quiet. Its artists left no names. What they left has lasted tens of thousands of years, and the people who found it chose to protect it by mostly staying away."
+  ],
+  "gallery": [
+    {
+      "caption": "Chauvet's famous lions, shown in a museum replica in Brno.",
+      "photo": "/home/user/work/photos/prehistoric-chauvet-cave-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Lions_painting,_Chauvet_Cave_(museum_replica).jpg"
+      },
+      "license": "Public domain",
+      "author": "HTO"
+    },
+    {
+      "caption": "The horse panel, recreated inside the Chauvet 2 replica cave.",
+      "photo": "/home/user/work/photos/prehistoric-chauvet-cave-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:29_PanneauDesChevaux(VueG%C3%A9n%C3%A9rale).jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Claude Valette"
+    },
+    {
+      "caption": "A red hand stencil on a replica rock panel, with its metal frame showing.",
+      "photo": "/home/user/work/photos/prehistoric-chauvet-cave-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Caverne_du_Pont_d_Arc_P1010132mod.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "JYB Devot"
+    },
+    {
+      "caption": "An engraved owl from Chauvet, shown in a museum replica.",
+      "photo": "/home/user/work/photos/prehistoric-chauvet-cave-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Owl_engraving,_Chauvet_Cave_(museum_replica).jpg"
+      },
+      "license": "Public domain",
+      "author": "HTO"
+    }
+  ]
+}
