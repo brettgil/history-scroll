@@ -1,0 +1,99 @@
+{
+  "id": "ocean-ss-united-states",
+  "type": "text",
+  "category": "Oceans",
+  "title": "The Liner No Liner Has Ever Beaten",
+  "hook": "No liner ever crossed the Atlantic faster. Now she lies on the seafloor off Florida.",
+  "year": "1952–2026",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "ss-united-states",
+    "ocean-liner",
+    "blue-riband",
+    "shipwreck",
+    "cold-war",
+    "artificial-reef"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: SS United States",
+      "url": "https://en.wikipedia.org/wiki/SS_United_States"
+    },
+    {
+      "title": "WEAR-TV: SS United States sank after valve delay, landed upright",
+      "url": "https://weartv.com/news/local/okaloosa-county-officials-say-ss-united-states-sank-after-valve-delay-landed-upright"
+    },
+    {
+      "title": "Library of Congress: SS United States, HAER PA-647",
+      "url": "https://www.loc.gov/item/pa4126/"
+    }
+  ],
+  "lesson": "A record can outlast the world it was built for. The ship was brilliant at crossing oceans just as most travelers were about to start flying over them.",
+  "claims": [
+    "Designed by William Francis Gibbs, built at Newport News; keel laid February 1950, launched June 1951 (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Cost about $71 million, with government paying a large share including defense features; could carry a 14,400-man Army division (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Aluminum superstructure and funnels to limit top weight; fire-resistant interiors (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Top speed once a military secret; five-bladed inboard propellers were a key design secret; Navy declassified design features in 1977 (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Trial speed 38.32 knots on June 10, 1952 (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Maiden voyage July 1952: eastbound 3 days 10 hours 40 minutes at 35.59 knots; westbound 3 days 12 hours 12 minutes at 34.51 knots; Gibbs told the crew to beat the record only modestly; beat Queen Mary's eastbound time by more than 10 hours (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Never used as a troopship; withdrawn in November 1969; 800 crossings (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Faster times later set by non-liner craft (1986, 1990) (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Passed among several owners; SS United States Conservancy bought her in 2011; ordered out of Philadelphia pier in 2024; sold to Okaloosa County, Florida, for $1 million; moved to Mobile, arriving March 2025 (https://en.wikipedia.org/wiki/SS_United_States)",
+    "Sunk November 11, 2026, by opening valves, no explosives; landed upright in about 180 feet, about 22 nautical miles southwest of Destin-Fort Walton Beach (https://weartv.com/news/local/okaloosa-county-officials-say-ss-united-states-sank-after-valve-delay-landed-upright)",
+    "Smokestacks and propeller removed; Conservancy plans a museum in Okaloosa County (https://weartv.com/news/local/okaloosa-county-officials-say-ss-united-states-sank-after-valve-delay-landed-upright; https://en.wikipedia.org/wiki/SS_United_States)"
+  ],
+  "body": [
+    "In July 1952, a brand-new American liner raced across the Atlantic so fast that no passenger liner has matched her since. Her name was SS United States. On her very first trip east, she needed only 3 days, 10 hours and 40 minutes, at an average of more than 35 knots, about 41 miles per hour. She beat the old record, held by Britain's Queen Mary for 14 years, by more than ten hours. Then she took the westbound record on the way home, averaging more than 34 knots. Gibbs reportedly had told the crew to beat the old mark only modestly, hoping a rival would build a faster ship that he could then top.",
+    "Her designer was William Francis Gibbs, a naval architect obsessed with speed and safety. He built the funnels and upper decks from aluminum, which saved weight up high and helped keep her stable. He kept flammable material to a minimum. Deep below, four steam turbines delivered about 240,000 horsepower.",
+    "She was also a Cold War weapon in disguise. The government helped pay for her, including extra money for defense features. In an emergency, she could be turned into a troopship able to carry an Army division of 14,400 soldiers. How fast she could really go was a military secret, and so were details of her propellers. In a 1952 trial she had topped 38 knots.",
+    "The troops never came. Instead she carried travelers between New York, France and England, making 800 crossings in all. But jets were shrinking the ocean to a few hours. Labor costs, strikes and fading subsidies piled up, and in November 1969 she was withdrawn from service.",
+    "Then came decades of waiting. She passed from owner to owner. Her interiors were stripped out, partly to remove asbestos. For years she sat rusting at a pier in Philadelphia while preservationists searched for money to save her. In 2024, a court fight over the pier forced a decision. Okaloosa County, Florida, bought her for $1 million, with a plan to sink her as an artificial reef.",
+    "She was towed to Mobile, Alabama, arriving in March 2025, where crews cleaned her and removed her famous funnels. The SS United States Conservancy, which had fought for years to save her whole, plans a museum on land in Okaloosa County, where her story and salvaged pieces can be seen by people who never go diving.",
+    "On November 11, 2026, crews off Florida's Gulf Coast opened valves and let the sea in. No explosives were used. Trapped air slowed her, and the sinking stretched into the night. At about 9 p.m. she finally slipped under, landing upright in roughly 180 feet of water, about 22 nautical miles southwest of Destin.",
+    "Faster boats have since crossed the Atlantic, but they were not ocean liners. Among liners, her speed record still stands. The ship that was built to outrun everything is now home to fish."
+  ],
+  "gallery": [
+    {
+      "caption": "SS United States at sea, in a photo from the State Library of Queensland.",
+      "photo": "/home/user/work/photos/ocean-ss-united-states-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_169487_United_States_(ship).jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown (State Library of Queensland)"
+    },
+    {
+      "caption": "Laid up in Philadelphia, her name still visible on the weathered bow.",
+      "photo": "/home/user/work/photos/ocean-ss-united-states-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/pa4126/"
+      },
+      "license": "No known restrictions (U.S. government work)",
+      "author": "Historic American Engineering Record (HAER PA-647)"
+    },
+    {
+      "caption": "The radar mast and two great funnels, faded after decades at the pier.",
+      "photo": "/home/user/work/photos/ocean-ss-united-states-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/pa4126/"
+      },
+      "license": "No known restrictions (U.S. government work)",
+      "author": "Historic American Engineering Record (HAER PA-647)"
+    },
+    {
+      "caption": "Inside, the once-elegant liner had been stripped to bare structure.",
+      "photo": "/home/user/work/photos/ocean-ss-united-states-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/pa4126/"
+      },
+      "license": "No known restrictions (U.S. government work)",
+      "author": "Historic American Engineering Record (HAER PA-647)"
+    }
+  ]
+}

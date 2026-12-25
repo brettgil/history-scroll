@@ -1,0 +1,60 @@
+{
+  "id": "book-48-laws-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Never Outshine the Master",
+  "hook": "Impress your boss too much and your talent can start to look like a threat.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "work",
+    "leadership",
+    "ego",
+    "france",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Nicolas Fouquet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Fouquet"
+    },
+    {
+      "title": "Vaux-le-Vicomte (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vaux-le-Vicomte"
+    },
+    {
+      "title": "Cosimo II de' Medici, patron of Galileo (Museo Galileo)",
+      "url": "https://brunelleschi.imss.fi.it/pencil/eng/html/People/04%20Cosimo2.htm"
+    }
+  ],
+  "claims": [
+    "Fête at Vaux-le-Vicomte on August 17, 1661, with the premiere of Molière's Les Fâcheux (https://en.wikipedia.org/wiki/Vaux-le-Vicomte)",
+    "Arrested by d'Artagnan on September 5, 1661, near Nantes; plot with Colbert predated the fête; trial about three years; 13 of 22 judges for banishment, 9 for death; commuted to life at Pignerol; died 1680 (https://en.wikipedia.org/wiki/Nicolas_Fouquet)",
+    "Colbert led the king to believe Fouquet's splendor came from misappropriated funds (https://en.wikipedia.org/wiki/Vaux-le-Vicomte)",
+    "Galileo named Jupiter's moons for the Medici and received a court appointment from Cosimo II (https://brunelleschi.imss.fi.it/pencil/eng/html/People/04%20Cosimo2.htm)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 1,
+    "of": 48
+  },
+  "idea": "Never Outshine the Master",
+  "story": "Greene's first law is about the insecurity of people at the top. Whoever stands above you wants to feel secure in that place, and ideally a little superior. When you display your talents too brightly, hoping to be admired and promoted, you may produce the opposite feeling. A boss who suspects you are cleverer, richer or better liked than they are will not announce it. They are more likely to find another reason to push you aside.\n\nSo Greene advises making those above you look good. Let your ideas strengthen their reputation. Ask for their advice. Keep your flashier gifts from crowding the room. He also warns against trusting that favor is permanent: a person who feels loved by the master can grow careless, take liberties, and discover too late that someone else now holds that affection.\n\nGreene's reasoning is that vanity and fear drive more decisions than leaders admit. Merit alone does not protect you, because the person judging your merit has something at stake.\n\nThe law has limits, and Greene allows for one. If the superior is already falling, he says, there is little reason to protect their pride. There is also an ethical line. Making a colleague look good is generous. Hiding a serious problem, faking incompetence or flattering bad decisions is something else, and it leaves everyone worse off. A secure leader wants strong people around. If yours punishes good work again and again, the useful lesson may be to find a different leader, instead of shrinking to fit this one.",
+  "lesson": "Status anxiety is real, so share credit and read the room. But making others look good should never mean hiding the truth or your own ability forever.",
+  "try": "Before presenting a strong idea, name what your manager or teammate contributed to it, honestly and specifically.",
+  "art": "48-laws/law-1",
+  "anecdote": {
+    "title": "The party at Vaux-le-Vicomte",
+    "fromBook": true,
+    "text": "Greene's warning story is Nicolas Fouquet, finance chief to the young Louis XIV of France. On August 17, 1661, Fouquet gave a dazzling celebration at his new château, Vaux-le-Vicomte, with the king as guest of honor. Molière's play Les Fâcheux had its premiere there. The house, gardens and entertainment suggested a subject living more splendidly than his monarch. On September 5, d'Artagnan, the officer later made famous by Alexandre Dumas, arrested Fouquet near the royal council in Nantes.\n\nThe tidy version, in which one party destroyed him, goes too far. Louis and Fouquet's rival, Jean-Baptiste Colbert, had already been plotting his removal that spring, before any guest arrived. Colbert had persuaded the king that Fouquet's magnificence rested on misused public money. The party probably made matters worse, but it did not start them.\n\nWhat followed was harsh. The trial lasted about three years. In December 1664, 13 of the 22 judges voted for banishment and nine for death. Louis found banishment too gentle and changed it to life imprisonment, something a king was usually expected to do only in the other direction, toward mercy. Fouquet was held in the fortress of Pignerol until he died in 1680. Greene contrasts him with Galileo, who named Jupiter's newly seen moons after the Medici family and soon won a court post under Cosimo II."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

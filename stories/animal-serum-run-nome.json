@@ -1,0 +1,100 @@
+{
+  "id": "animal-serum-run-nome",
+  "type": "text",
+  "category": "Animals",
+  "title": "Togo, Balto and the Race to Nome",
+  "hook": "One dog got the statue. Another ran several times farther through the worst of it.",
+  "year": "1925",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "sled-dogs",
+    "alaska",
+    "togo",
+    "balto",
+    "diphtheria",
+    "nome"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: 1925 serum run to Nome",
+      "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
+    },
+    {
+      "title": "American Kennel Club: Togo, sled dog hero of 1925",
+      "url": "https://www.akc.org/expert-advice/news/togo-siberian-husky-sled-dog-hero-of-1925/"
+    },
+    {
+      "title": "Library of Congress: John Johnson dog team, Nome sweepstakes, 1914",
+      "url": "https://www.loc.gov/item/99614323/"
+    }
+  ],
+  "lesson": "The person, or dog, at the finish line often gets the applause. It is worth asking who carried the load through the hardest middle miles.",
+  "claims": [
+    "January 1925: diphtheria threatened icebound Nome; Dr. Curtis Welch's antitoxin had expired; he radioed for help January 22 (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)",
+    "300,000 units found in Anchorage were sent by rail to Nenana; package about 20 pounds (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)",
+    "First musher Bill Shannon left Nenana about 9 p.m. January 27 in about -50 F (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)",
+    "About 20 mushers and 150 dogs covered 674 miles in about 127.5 hours (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)",
+    "Seppala's team led by Togo covered about 261 miles including the trip out, and crossed Norton Sound in a storm (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome); AKC gives 264 miles and says Togo was 12, other teams averaged 31 miles (https://www.akc.org/expert-advice/news/togo-siberian-husky-sled-dog-hero-of-1925/)",
+    "Gunnar Kaasen's team, led by Balto, ran the final leg of about 53-55 miles, reaching Nome about 5:30 a.m. February 2; he did not wake the musher scheduled for the last leg; ampules unbroken (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)",
+    "Balto statue by Frederick Roth unveiled in Central Park December 15, 1925 (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)",
+    "Togo died 1929; his mounted body is displayed at Iditarod headquarters in Wasilla; Balto died 1933 (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome; https://www.akc.org/expert-advice/news/togo-siberian-husky-sled-dog-hero-of-1925/)",
+    "More than 20 confirmed cases by end of January; epidemic under control by February 3; three of Shannon's dogs died (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)",
+    "At 8 months Togo ran 75 miles in harness, leading (https://www.akc.org/expert-advice/news/togo-siberian-husky-sled-dog-hero-of-1925/)",
+    "Official diphtheria deaths were about five to seven, likely more in Native communities nearby (https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)"
+  ],
+  "body": [
+    "In January 1925, the only doctor in Nome, Alaska, saw diphtheria spreading among the town's children. Dr. Curtis Welch's supply of antitoxin was too old to trust. The sea was frozen. No ship could reach the town until summer, and flying in an Alaskan winter was far too risky. On January 22, he radioed for help.",
+    "The danger was plain. Diphtheria spreads easily and can choke a child's airway, and children in town were already dying. Welch had confirmed more than 20 cases by the end of January. He also feared for the Native villages nearby, where sickness often went uncounted. Antitoxin was the one thing that could stop it.",
+    "A supply of 300,000 units was found in an Anchorage hospital. A train could carry it as far as the town of Nenana. That still left 674 miles of frozen trail to Nome. The answer was a relay of dog teams, each carrying the 20-pound package a stretch and passing it on.",
+    "The first driver, Bill Shannon, left Nenana around 9 p.m. on January 27. It was about 50 degrees below zero. In all, roughly 20 mushers and about 150 dogs took part. The cold was deadly, and three dogs in Shannon's team died.",
+    "The hardest assignment went to Leonhard Seppala and his lead dog, Togo. Togo was about 12 years old, ancient for that kind of work. The team first raced more than 170 miles out to meet the serum, then turned around with it. They crossed the ice of Norton Sound in a storm, a shortcut that could break apart under them. Counting the trip out, they covered about 260 miles. Most teams ran only about 30.",
+    "Togo had been unusual from the start. As a puppy of about eight months, he was put in harness and ran 75 miles on his first day, ending up in the lead. Years of work on Alaskan trails followed. When the serum run came, Seppala trusted him with the route across the ice.",
+    "After Seppala handed off, the serum traveled on to Gunnar Kaasen, whose lead dog was Balto. Kaasen drove through wind and darkness. When he reached the last relay point, he did not wake the driver waiting there, and kept going. At about 5:30 a.m. on February 2, his team pulled into Nome. Not one glass vial had broken. The whole relay had taken about five and a half days.",
+    "Balto became famous almost overnight. Before the year was out, on December 15, 1925, a bronze statue of him was unveiled in New York's Central Park. It still stands there, honoring the sled dogs.",
+    "Many people who knew the run felt Togo had been overlooked. His name came back slowly. He died in 1929, and his preserved body is now displayed at the Iditarod headquarters in Wasilla, Alaska. Balto ran a hard and real leg, at night, in terrible weather. Togo simply ran much, much farther."
+  ],
+  "gallery": [
+    {
+      "caption": "The Balto statue in New York's Central Park, with its tribute to the sled dogs.",
+      "photo": "/home/user/work/photos/animal-serum-run-nome-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Balto_memorial_in_Central_Park.jpg"
+      },
+      "license": "Public domain",
+      "author": "Asylum7830"
+    },
+    {
+      "caption": "A Nome dog team strung out on the snow, winners of a 1914 All Alaska Sweepstakes race.",
+      "photo": "/home/user/work/photos/animal-serum-run-nome-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/99614323/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Lomen Bros., Nome"
+    },
+    {
+      "caption": "An Alaskan dog team and sled resting on the trail in the early 1900s.",
+      "photo": "/home/user/work/photos/animal-serum-run-nome-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/99614284/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown (Frank and Frances Carpenter collection)"
+    },
+    {
+      "caption": "The statue on its rock beside a Central Park path.",
+      "photo": "/home/user/work/photos/animal-serum-run-nome-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Balto_statue,_view_looking_east_from_the_East_Drive_04.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Jay Dobkin"
+    }
+  ]
+}

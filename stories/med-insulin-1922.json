@@ -1,0 +1,105 @@
+{
+  "id": "med-insulin-1922",
+  "type": "text",
+  "category": "Medicine",
+  "title": "The Boy Who Got the First Insulin",
+  "hook": "The first shot failed. Twelve days later, a cleaner batch changed medicine.",
+  "year": "1921–1923",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "insulin",
+    "diabetes",
+    "banting",
+    "toronto",
+    "medical-discovery"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "University of Toronto, Fisher Library: From Embarrassment to Triumph",
+      "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/from-embarrassment-to-triumph"
+    },
+    {
+      "title": "Ohio State, Origins: The First Insulin Injection",
+      "url": "https://origins.osu.edu/read/first-insulin-injection-treatment-diabetes"
+    },
+    {
+      "title": "PBS NewsHour: How a dying boy became the first to beat diabetes",
+      "url": "https://www.pbs.org/newshour/health/how-a-dying-boy-became-the-first-to-beat-diabetes"
+    },
+    {
+      "title": "McGill Office for Science and Society: insulin patent and Nobel",
+      "url": "https://www.mcgill.ca/oss/node/9667"
+    },
+    {
+      "title": "University of Toronto, Fisher Library: The Manufacture of Insulin",
+      "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/manufacture-of-insulin"
+    }
+  ],
+  "lesson": "A first failure was not the end of the idea. It pointed to the exact problem, impurity, that someone with a different skill could solve.",
+  "claims": [
+    "Leonard Thompson, 14, under 65 pounds, diabetic since 1919, on a 450-calorie diet, in severe ketoacidosis at Toronto General Hospital (https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/from-embarrassment-to-triumph; https://www.pbs.org/newshour/health/how-a-dying-boy-became-the-first-to-beat-diabetes)",
+    "Banting came to J.J.R. Macleod's University of Toronto lab in 1921 with student Charles Best as assistant; worked with dog pancreas extract (https://origins.osu.edu/read/first-insulin-injection-treatment-diabetes)",
+    "Macleod recruited biochemist James Collip in December 1921 to refine the extract (https://origins.osu.edu/read/first-insulin-injection-treatment-diabetes)",
+    "January 11, 1922: 15 cc of Banting and Best's beef pancreas extract; blood sugar fell only slightly; sterile abscess from impurities (https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/from-embarrassment-to-triumph)",
+    "Collip found how to precipitate contaminants with higher alcohol concentration (https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/from-embarrassment-to-triumph)",
+    "January 23, 1922: Collip's extract; blood sugar fell from .520 to .120; ketones disappeared (https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/from-embarrassment-to-triumph)",
+    "Assignment of patent to University of Toronto dated January 1, 1923, for one dollar (https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/manufacture-of-insulin; https://www.mcgill.ca/oss/node/9667)",
+    "Eli Lilly collaborated on large-scale production (https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/manufacture-of-insulin)",
+    "1923 Nobel to Banting and Macleod; Banting split with Best, Macleod with Collip (https://www.mcgill.ca/oss/node/9667; https://origins.osu.edu/read/first-insulin-injection-treatment-diabetes)",
+    "Thompson lived about 13 more years; died 1935 of pneumonia; age given as 27 (https://www.pbs.org/newshour/health/how-a-dying-boy-became-the-first-to-beat-diabetes) or 26 (https://en.wikipedia.org/wiki/Leonard_Thompson_(diabetic))"
+  ],
+  "body": [
+    "In January 1922, a 14-year-old boy lay dying in Toronto General Hospital. Leonard Thompson weighed less than 65 pounds. He had diabetes, and in those days that diagnosis in a child usually meant a short life. Doctors could only put him on a starvation diet, about 450 calories a day, to buy a little time. He had been sick since 1919. Now poisons called ketones were building up in his body, and he was drifting toward a diabetic coma.",
+    "Not far away, a small team at the University of Toronto thought they might have something. Frederick Banting, a young surgeon with little research experience, had come to Professor J.J.R. Macleod's lab in 1921 with an idea about the pancreas. A student, Charles Best, was assigned to help him. The pancreas was known to matter in diabetes, but nobody had managed to turn that knowledge into a reliable treatment. Working through the summer with dogs, Banting and Best drew out an extract that lowered blood sugar. In December, Macleod brought in a biochemist, James Collip, to make it purer.",
+    "On January 11, Leonard's father agreed to let doctors try it. A doctor injected the extract Banting and Best had made from cattle pancreas. It was a disappointment. Leonard's blood sugar fell only slightly. The extract was so full of impurities that one injection site developed an abscess. The doctors stopped. For a new treatment, it was an alarming start. An impure injection could hurt a child who had very little strength to spare.",
+    "Collip went back to work. He found that by raising the strength of alcohol in the mixture, he could make many of the harmful contaminants drop out while keeping the active ingredient. It was chemistry, patient and unglamorous, and it was the missing piece.",
+    "On January 23, the doctors tried again with Collip's extract. This time the change was dramatic. Leonard's blood sugar fell to a normal level. The warning signs of coma, chemicals called ketones, disappeared from his urine. A boy who had been fading began to recover. Insulin, as it soon became known, worked in a human being. In less than two weeks, the same patient had shown both the failure and the answer.",
+    "Now the problem was making enough of it, safely. The American drug company Eli Lilly joined in to produce it on a large scale. To keep control of the discovery, the Toronto team turned over the patent to the university. The assignment, dated January 1, 1923, was made for one dollar. The point was to protect the public and keep others from controlling it for their own gain.",
+    "In 1923, Banting and Macleod received the Nobel Prize. Banting split his share with Best, and Macleod split his with Collip, a sign of how tense and shared the work had been.",
+    "Leonard Thompson lived about 13 more years. He died of pneumonia in 1935, while still in his twenties. Insulin had not cured him. But it had given him years that no child with his illness could have expected before, and millions of people have depended on it since."
+  ],
+  "gallery": [
+    {
+      "caption": "The Toronto Daily Star reports on the insulin work, March 1922.",
+      "photo": "/home/user/work/photos/med-insulin-1922-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Banting-front-page_Toronto_Daily_Star_1922.jpg"
+      },
+      "license": "Public domain",
+      "author": "Toronto Daily Star"
+    },
+    {
+      "caption": "A 1922 diet and insulin chart for Elizabeth Hughes, another early patient.",
+      "photo": "/home/user/work/photos/med-insulin-1922-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Chart_for_Elizabeth_Hughes_(12308739143).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Thomas Fisher Rare Book Library"
+    },
+    {
+      "caption": "Insulin crystals, photographed for NASA research.",
+      "photo": "/home/user/work/photos/med-insulin-1922-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Insulincrystals.jpg"
+      },
+      "license": "Public domain",
+      "author": "NASA/Marshall"
+    },
+    {
+      "caption": "In 1942, a student nurse shows a patient how to measure her insulin dose.",
+      "photo": "/home/user/work/photos/med-insulin-1922-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017696822/"
+      },
+      "license": "Public domain",
+      "author": "Farm Security Administration / Office of War Information"
+    }
+  ]
+}

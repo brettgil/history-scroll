@@ -1,0 +1,55 @@
+{
+  "id": "book-48-laws-5",
+  "type": "idea",
+  "category": "Books",
+  "title": "Guard Your Reputation",
+  "hook": "What people already believe about you can decide a contest before it begins.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "reputation",
+    "trust",
+    "strategy",
+    "china",
+    "legend"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Empty Fort Strategy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Empty_Fort_Strategy"
+    },
+    {
+      "title": "Battle of Jieting (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Jieting"
+    }
+  ],
+  "claims": [
+    "Novel version: gates open, disguised sweepers, Zhuge plays the guqin, 150,000 against 2,500; Sima Yi retreats (https://en.wikipedia.org/wiki/Empty_Fort_Strategy)",
+    "Anecdote from Guo Chong; Pei Songzhi rejected it, noting Sima Yi was at Wancheng (https://en.wikipedia.org/wiki/Empty_Fort_Strategy)",
+    "Romance of the Three Kingdoms is the novelized source of the Jieting aftermath (https://en.wikipedia.org/wiki/Battle_of_Jieting)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 5,
+    "of": 48
+  },
+  "idea": "So Much Depends on Reputation, Guard It With Your Life",
+  "story": "Greene's fifth law treats reputation as the foundation of power. Before people meet you, they have often heard something about you, and that story colors everything you do afterward. A person known for reliability gets the benefit of the doubt. A person known for caution can make an opponent nervous just by doing something bold. A damaged name, on the other hand, makes even honest actions look like tricks.\n\nHis advice has two sides. First, build a reputation around one outstanding quality, such as generosity, honesty or cleverness, and protect it. Watch for attacks and answer weak points before they spread. Second, Greene says you can weaken rivals by raising doubts about their reputations, then standing back while public opinion does the rest. He cautions that the attack should be subtle, since open viciousness stains the attacker too. As for reversal, he sees none: reputation cannot be safely neglected.\n\nThe reason it works is that nobody can check everything. We lean on what others say to decide whom to trust. That shortcut saves time, and it also makes rumor powerful.\n\nThis is where the law needs a firm limit. Planting doubt about someone with insinuation or falsehood is smearing, and it can be defamation. It also tends to circle back. The durable way to guard a name is dull: keep promises, admit mistakes quickly, and let your record be checkable. When someone says something false about you, answer calmly with facts. A reputation that rests on performance alone can collapse the first time the performance slips.",
+  "lesson": "Trust is built on a record and lost quickly. Protect yours by being reliable and correcting errors, never by smearing other people.",
+  "try": "Choose one thing you want to be known for, then keep one small promise today that proves it.",
+  "art": "48-laws/law-5",
+  "anecdote": {
+    "title": "The empty fort",
+    "fromBook": true,
+    "text": "Greene's example stars Zhuge Liang, the great strategist of China's Three Kingdoms period. As the tale goes, he is stuck in a town with only a few troops when his rival Sima Yi arrives with an enormous army. Zhuge does not flee. He has the gates opened, sends men in disguise to sweep the road, and sits on a tower calmly playing a stringed instrument. Sima Yi knows Zhuge as a careful man who does not gamble. He decides there must be an ambush, and marches away.\n\nIt is a wonderful story, and it is very probably not true. The famous version comes from Romance of the Three Kingdoms, a novel written more than a thousand years after the events. It gives Sima Yi 150,000 soldiers and Zhuge 2,500. An earlier form of the anecdote, credited to a man named Guo Chong, was examined by the historian Pei Songzhi in the fifth century, and he rejected it. Among other problems, Sima Yi was then based at Wancheng and was not yet facing Zhuge Liang in that region. Pei also asked why a suspicious commander would not simply surround the town instead of leaving.\n\nSo take it as a parable about reputation, not as military history. Greene presents it as something that happened. The idea it illustrates is still sound: an opponent reacts to who he thinks you are."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

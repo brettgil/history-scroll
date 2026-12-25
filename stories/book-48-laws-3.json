@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Conceal Your Intentions",
+  "hook": "If people can't tell what you're after, they can't prepare a defense.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "strategy",
+    "secrecy",
+    "bismarck",
+    "germany",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "The Olmütz Punctation (German Historical Museum)",
+      "url": "https://www.dhm.de/lemo/kapitel/reaktionszeit/deutscher-bund-und-nationale-frage/olmuetzer-punktation-1850.html"
+    },
+    {
+      "title": "Bismarck's early reflections, quoting his memoirs",
+      "url": "https://knowledgeworks.substack.com/p/bismarcks-early-reflections-on-power"
+    },
+    {
+      "title": "Bismarck becomes minister president (EBSCO)",
+      "url": "https://www.ebsco.com/research-starters/history/bismarck-becomes-prussias-minister-president"
+    }
+  ],
+  "claims": [
+    "Punctation of Olmütz signed November 29, 1850; Prussia dropped its Union plan; Bismarck defended it and also demanded parity with Austria (https://www.dhm.de/lemo/kapitel/reaktionszeit/deutscher-bund-und-nationale-frage/olmuetzer-punktation-1850.html)",
+    "Speech of December 3, 1850 argued against war; his memoirs say he wanted to delay war until Prussia was ready (https://knowledgeworks.substack.com/p/bismarcks-early-reflections-on-power)",
+    "Envoy to Frankfurt in 1851, where he came to see a clash with Austria as nearly inevitable; war with Austria in 1866 (https://www.ebsco.com/research-starters/history/bismarck-becomes-prussias-minister-president)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 3,
+    "of": 48
+  },
+  "idea": "Conceal Your Intentions",
+  "story": "Greene's third law says that people can only block what they can see coming. If your aim is obvious, rivals have time to organize against it. If it stays hidden, they may spend their energy guarding the wrong door.\n\nHe describes two tools. The first is the decoy: show interest in something you do not really want, so attention drifts away from what you do. The second is the smoke screen: a calm, ordinary, agreeable surface that gives nobody a reason to look closer. A friendly manner or a predictable routine can hide far more than a mysterious one, because mystery invites questions.\n\nWhy would this work? Most people take what they see at face value, especially when it matches what they hoped to hear. Few have the time to doubt everything. Greene says the one caution is that a person already known for deception cannot hide behind innocence, and must sometimes play the open rogue instead.\n\nThis is one of the laws where the ethical line matters most. Keeping your plans private is often wise and perfectly fair. You need not announce a job search to your current office, or show your price limit to a seller. Actively planting false beliefs is different. It can cross into fraud, and once discovered it poisons later dealings, including the honest ones. People who were fooled once tend to remember. A good test is whether the other person would feel reasonably treated if they learned your full aim afterward. Discretion usually passes that test. A manufactured story usually does not.",
+  "lesson": "Privacy is fair; planting falsehoods is not. Also be wary of hindsight, which makes winners' past words look like parts of a master plan.",
+  "try": "Keep one unfinished plan to yourself this week. If someone asks directly, say you're not ready to share, not something false.",
+  "art": "48-laws/law-3",
+  "anecdote": {
+    "title": "Bismarck's speech for peace",
+    "fromBook": true,
+    "text": "Greene's example is Otto von Bismarck. In November 1850 Prussia signed the Punctation of Olmütz, backing down before Austria and dropping its plan for a union of German states. Many Prussians felt humiliated. On December 3, Bismarck, then a young conservative deputy, stood up in the Prussian parliament and defended the retreat. He argued against going to war and said Prussia could honorably act together with Austria as an equal partner.\n\nSixteen years later he led Prussia to war against Austria and won. In 1851 he had been made Prussia's envoy to the German assembly in Frankfurt, and in 1862 he became the country's chief minister. Greene reads the peace speech as a masterpiece of concealment: a future war leader posing as a friend of peace to gain office.\n\nThe record is less tidy. In later years Bismarck himself wrote that he had wanted to delay war until Prussia was ready and could only hint at that. But memoirs are written with the ending already known, and they tend to make a winner look farsighted. His demand for equality with Austria was real in 1850. His conviction that the two powers would have to clash seems to have hardened during his Frankfurt years. There is no solid proof that the speech was the opening move of a plan that would take sixteen years. It is better seen as partly tactical, with the rest still open to argument."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}
