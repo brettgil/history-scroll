@@ -1,0 +1,104 @@
+{
+  "id": "med-polio-trial-1954",
+  "type": "text",
+  "category": "Medicine",
+  "title": "The Children Who Tested the Polio Shot",
+  "hook": "In 1954, about 1.8 million schoolchildren joined the biggest medical test of its day.",
+  "year": "1952–1955",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "polio",
+    "salk",
+    "vaccine",
+    "clinical-trial",
+    "iron-lung"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "University of Michigan School of Public Health: 1955 Polio Vaccine Trial Announcement",
+      "url": "https://sph.umich.edu/polio"
+    },
+    {
+      "title": "PBS NewsHour: The day polio began losing its grip on America",
+      "url": "https://www.pbs.org/newshour/health/the-day-polio-began-losing-its-grip-on-america"
+    },
+    {
+      "title": "University at Buffalo: History of Vaccines, Polio",
+      "url": "https://research.lib.buffalo.edu/history-of-vaccines/polio"
+    },
+    {
+      "title": "Review of the Cutter incident (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764"
+    },
+    {
+      "title": "CDC: Historical Vaccine Safety Concerns",
+      "url": "https://www.cdc.gov/vaccine-safety/historical-concerns/"
+    }
+  ],
+  "lesson": "A careful test with a comparison group turned hope into evidence. The Cutter failure showed that a good vaccine also needs careful manufacturing and oversight.",
+  "claims": [
+    "1952: 57,628 cases, about 21,000 paralyzed, about 3,000 deaths (https://research.lib.buffalo.edu/history-of-vaccines/polio)",
+    "Trial began April 26, 1954, McLean, Virginia; Randy Kerr, 6, got an early first shot (https://www.pbs.org/newshour/health/the-day-polio-began-losing-its-grip-on-america; https://www.history.com/this-day-in-history/april-26/polio-vaccine-trials-begin)",
+    "Over 1.8 million children in the study population (1,829,916), including placebo and observed-control areas; not all received vaccine (https://sph.umich.edu/polio)",
+    "About 150,000 volunteers (https://www.pbs.org/newshour/health/the-day-polio-began-losing-its-grip-on-america)",
+    "Children in placebo areas got look-alike injections (https://sph.umich.edu/polio)",
+    "April 12, 1955: Thomas Francis Jr. announced at University of Michigan's Rackham Auditorium; 80-90% effective against paralytic polio (https://sph.umich.edu/polio; https://www.pbs.org/newshour/health/the-day-polio-began-losing-its-grip-on-america)",
+    "After the announcement church bells rang, factories observed moments of silence, and a shopkeeper painted thanks to Salk on a window (https://en.wikipedia.org/wiki/Announcement_of_polio_vaccine_success)",
+    "Cutter batches had passed required safety testing (https://www.cdc.gov/vaccine-safety/historical-concerns/)",
+    "National Foundation raised funds through dimes; March of Dimes grants (https://sph.umich.edu/polio)",
+    "Cutter vaccine contained live virus; more than 200,000 children got it; about 40,000 polio cases (mostly mild), about 200 paralyzed, 10 died (https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764); counts differ between sources (https://research.lib.buffalo.edu/history-of-vaccines/polio; https://www.cdc.gov/vaccine-safety/historical-concerns/)",
+    "Led to stronger federal regulation; vaccinations resumed fall 1955 (https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764; https://www.cdc.gov/vaccine-safety/historical-concerns/)"
+  ],
+  "body": [
+    "In the summers of the early 1950s, American parents had a special dread. Polio could arrive without warning, and a child who was fine one week might be unable to walk the next. In 1952, the worst year, about 57,000 cases were reported. Around 21,000 people were paralyzed and about 3,000 died. Some who could no longer breathe on their own lay in iron lungs, large metal tanks that did the breathing for them. A child inside could move little more than their head. Hospital wards filled with rows of the machines, humming as they worked.",
+    "A researcher named Jonas Salk had made a vaccine from killed poliovirus. It looked promising. But looking promising was not enough to give it to every child in the country. It had to be tested on a huge scale, because polio struck only a small share of children in any year. To tell whether a shot prevented disease, researchers needed enormous numbers, careful records and a fair comparison. Otherwise a mild summer could be mistaken for a working vaccine.",
+    "On April 26, 1954, the test began. In McLean, Virginia, six-year-old Randy Kerr was among the very first to get a shot. More than 1.8 million children became part of the study, and they were called Polio Pioneers. Not all of them got the vaccine. In some areas, children received either the real shot or a harmless look-alike, so doctors could compare the two fairly. In other areas, one group was vaccinated and the others were simply watched. Tens of thousands of volunteers helped, and much of the money came from dimes given to the March of Dimes.",
+    "Then everyone waited while the records were counted. On April 12, 1955, at the University of Michigan, Dr. Thomas Francis Jr. announced the result. The vaccine worked. It was about 80 to 90 percent effective against paralytic polio. Church bells rang across the country, factories paused for moments of silence, and at least one shopkeeper painted his thanks to Dr. Salk on a window. After years of fear, many families felt they could breathe again.",
+    "Then came a terrible failure. Some batches made by Cutter Laboratories in California still contained live virus, even though they had passed the required checks. More than 200,000 children received the faulty vaccine. By one medical review's count, about 40,000 got polio, mostly mild cases, about 200 were paralyzed, and 10 died. It is a painful part of the story, and it belongs in it. A vaccine that succeeds in a careful trial still has to be made correctly, batch after batch.",
+    "The disaster did not end the vaccine, but it changed how vaccines are watched. The government tightened its oversight, and polio shots resumed that fall. The children who rolled up their sleeves in 1954 did not know how it would turn out. Their parents did not know either. By joining a carefully run test, they helped replace hope with an answer that other families could use."
+  ],
+  "gallery": [
+    {
+      "caption": "Iron lungs in a hospital room, the sight polio parents feared.",
+      "photo": "/home/user/work/photos/med-polio-trial-1954-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Iron_Lung_(061)_(7184148409).jpg"
+      },
+      "license": "Public domain",
+      "author": "U.S. Food and Drug Administration"
+    },
+    {
+      "caption": "An opened iron lung, the tank that breathed for some polio patients.",
+      "photo": "/home/user/work/photos/med-polio-trial-1954-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg"
+      },
+      "license": "Public domain",
+      "author": "CDC/GHO/Mary Hilpertshauser"
+    },
+    {
+      "caption": "An iron lung in the museum at the Little White House in Warm Springs, Georgia.",
+      "photo": "/home/user/work/photos/med-polio-trial-1954-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2020721277/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "A shopkeeper paints his thanks to Dr. Salk after the April 1955 announcement.",
+      "photo": "/home/user/work/photos/med-polio-trial-1954-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Salk_Thank_You.jpg"
+      },
+      "license": "Public domain",
+      "author": "March of Dimes"
+    }
+  ]
+}

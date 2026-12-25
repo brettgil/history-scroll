@@ -1,0 +1,55 @@
+{
+  "id": "book-48-laws-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Say Less Than Necessary",
+  "hook": "Every extra sentence is another chance to say something you cannot take back.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "communication",
+    "silence",
+    "listening",
+    "rome",
+    "legend"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Gnaeus Marcius Coriolanus (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gnaeus_Marcius_Coriolanus"
+    },
+    {
+      "title": "Plutarch, Life of Coriolanus (MIT Classics)",
+      "url": "https://classics.mit.edu/Plutarch/coriolan.html"
+    }
+  ],
+  "claims": [
+    "Named for Corioli, 493 BC; opposed grain distribution in 491 BC unless plebeian reforms reversed; exiled; led Volscians; relented after family pleaded (https://en.wikipedia.org/wiki/Gnaeus_Marcius_Coriolanus)",
+    "Earliest accounts about two hundred years later; some scholars consider him legendary (https://en.wikipedia.org/wiki/Gnaeus_Marcius_Coriolanus)",
+    "Plutarch: stood for consul, showed wounds, was rejected (https://classics.mit.edu/Plutarch/coriolan.html)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 4,
+    "of": 48
+  },
+  "idea": "Always Say Less Than Necessary",
+  "story": "Greene's fourth law claims that the more you talk when trying to impress, the more ordinary you seem and the less control you keep. A person who speaks sparingly gives others fewer openings. Silence also makes people uneasy, so they fill it, often revealing what they want, what they fear and how much they know. Meanwhile your short remarks get weighed and reread, because listeners have to guess at what lies behind them.\n\nThe other half of the argument is about damage. Words cannot be collected once they are out. A sharp joke, a boast or an angry explanation may be remembered long after the point you meant to make is forgotten. Greene especially warns against sarcasm, which can buy a moment of pleasure at a lasting price. Even something mild, said vaguely and briefly, can seem more weighty than a long speech.\n\nGreene notes the reversal himself. Silence is not always safe. Staying quiet can make people suspicious, especially a superior who expects an answer. Sometimes a stream of harmless talk is a better cover than a meaningful pause.\n\nThere is an honest version of this law and a cold one. The honest version is listening before answering and not saying more than you know. That makes meetings better and apologies cleaner. The cold version is withholding information that others need, or staying vague so that you can never be held to anything. A doctor, a manager or a friend who does that is failing at the job. Aim to be brief, not unreadable. Say what is true and useful, then stop and let the other person speak.",
+  "lesson": "Restraint protects you from careless words and helps you listen. It cannot fix contempt, and it should not keep people from information they need.",
+  "try": "In your next tense conversation, ask one question, then count to five before adding anything of your own.",
+  "art": "48-laws/law-4",
+  "anecdote": {
+    "title": "Coriolanus talks himself out of Rome",
+    "fromBook": true,
+    "text": "Greene's example is Gnaeus Marcius Coriolanus, a Roman war hero who earned his name by storming the Volscian town of Corioli, traditionally in 493 BC. In Plutarch's version, he then sought the office of consul. Candidates showed their battle scars to the voters, and the crowd was at first ready to reward him. But the mood turned against his proud manner and his open loyalty to the aristocrats, and he lost.\n\nThe quarrel grew worse. When imported grain arrived during a shortage, he argued that the common people should not get it unless they gave up political gains they had won. Instead of calming anyone, his words enraged them. He was tried and exiled. He joined the Volscians, his old enemies, led their army against Rome and stopped only when his mother and family pleaded with him.\n\nRead this as a moral tale more than a record. The earliest accounts date from about two hundred years after his supposed lifetime, and Plutarch wrote centuries later still. Some scholars think Coriolanus is entirely legendary, while others believe a real memory of the Volscian threat lies inside it. Speeches in ancient histories were commonly shaped or composed by the writer. Also notice that his problem was not only the number of words. It was what they showed: contempt for the people whose support he needed. Saying less would have hidden that attitude, not cured it."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

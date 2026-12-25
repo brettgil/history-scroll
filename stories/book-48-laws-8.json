@@ -1,0 +1,60 @@
+{
+  "id": "book-48-laws-8",
+  "type": "idea",
+  "category": "Books",
+  "title": "Make Them Come to You",
+  "hook": "The side that chooses the time and place often wins before the first move.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "strategy",
+    "patience",
+    "napoleon",
+    "talleyrand",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "How did Napoleon escape from Elba? (Shannon Selin)",
+      "url": "https://shannonselin.com/?p=3597"
+    },
+    {
+      "title": "Napoleon's escape from Elba (HISTORY)",
+      "url": "https://www.history.com/articles/elba-exile-napoleon-escape"
+    },
+    {
+      "title": "Hundred Days (Wikipedia)",
+      "url": "https://www.wikipedia.com/wiki/Cent-Jours"
+    }
+  ],
+  "claims": [
+    "Left Elba February 26, 1815, with about 1,150; landed March 1; unpaid 2 million francs; fear of removal; British commissioner away (https://shannonselin.com/?p=3597)",
+    "Talleyrand wrote on October 13, 1814 about removing Napoleon, suggesting the Azores; no known collusion over the escape (https://shannonselin.com/?p=3597)",
+    "Believed the treaty broken and heard of a plan to move him to St. Helena; Hundred Days (https://www.history.com/articles/elba-exile-napoleon-escape)",
+    "Defeated at Waterloo June 18, 1815 (https://www.wikipedia.com/wiki/Cent-Jours)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 8,
+    "of": 48
+  },
+  "idea": "Make Other People Come to You",
+  "story": "Greene's eighth law is about who acts and who reacts. When you force the other side to come to you, you pick the ground, the timing and often the rules. They spend energy traveling toward your position, frequently in a hurry and on emotion, while you wait, prepared. An aggressive person may look strong, but Greene argues that constant charging about usually means circumstances are steering them.\n\nHis method is bait. Offer something your opponent badly wants, such as an easy gain or a chance at revenge, and make it attractive enough that they stop examining it. Patience is the hard part. It can be tempting to strike first, especially when you are angry. Greene would have you hold back and let the other side commit. As a reversal, he admits that a sudden, fast attack can sometimes be better, because it leaves an enemy no time to think. It depends on whether time is on your side.\n\nThe fair form of this law is common. A shop with something worth visiting draws customers. A negotiator who prepares well would rather host than rush to a meeting. A person who has other options can wait for a reasonable offer. None of that requires trickery.\n\nThe unfair form is a trap built on false bait, which can become entrapment or fraud. The law also has a practical weakness: waiting only helps if you are truly ready and the other side truly wants what you have. Otherwise, you may simply be left waiting. Ask yourself whether you are building something that attracts people, or luring them into something they would refuse if they saw it clearly.",
+  "lesson": "Preparation and patience give you the choice of ground. Draw people with real value, not false bait, and distrust stories where one schemer planned everything.",
+  "try": "Next time you feel rushed to respond, propose your own time, and use the gap to prepare.",
+  "art": "48-laws/law-8",
+  "anecdote": {
+    "title": "Did Talleyrand lure Napoleon?",
+    "fromBook": true,
+    "text": "Greene's example is Napoleon's return from exile. In 1814, defeated, Napoleon was sent to the small Mediterranean island of Elba. On February 26, 1815, he slipped away with a little fleet carrying about 1,150 people, landed in southern France on March 1, and was soon back in power. About a hundred days later it was over, after his defeat at Waterloo on June 18.\n\nIn Greene's telling, the French diplomat Talleyrand was the hidden hand: he tempted Napoleon into escaping so that he could be crushed for good. It makes a perfect illustration of the law. The trouble is that there is no good evidence for it. Ordinary reasons explain the escape well. The French king's government had not paid Napoleon the promised two million francs a year, and money was running short. He had heard talk that he might be moved somewhere far more remote, such as Saint Helena. Reports suggested that many in France were unhappy with the restored monarchy. The British officer watching him was also away.\n\nIn fact, Talleyrand wrote to King Louis XVIII in October 1814 about removing Napoleon from Elba, suggesting the Azores. That is what you might expect from someone who wanted him farther off, not loose in France. The escape also caught Europe's leaders by surprise and led to a costly war. Treat this version as Greene's interpretation, not established history."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

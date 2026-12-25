@@ -1,0 +1,61 @@
+{
+  "id": "book-48-laws-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Friends and Enemies",
+  "hook": "The friend you promote may resent the debt. A former rival may work to prove himself.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "friendship",
+    "trust",
+    "hiring",
+    "byzantium",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Basil I (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Basil_I/"
+    },
+    {
+      "title": "Basil I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Basil_I"
+    },
+    {
+      "title": "Michael III (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Michael_III/"
+    }
+  ],
+  "claims": [
+    "Basil was a peasant-born groom who became Michael III's companion and chamberlain; married Eudokia Ingerina c. 865 on Michael's orders (https://en.wikipedia.org/wiki/Basil_I)",
+    "Bardas killed April 21, 866; Basil crowned co-emperor May 26, 866; Michael murdered September 867 (https://en.wikipedia.org/wiki/Basil_I)",
+    "Coronation in Hagia Sophia; Michael murdered in his bedchamber about sixteen months later (https://www.worldhistory.org/Basil_I/)",
+    "The 'Drunkard' image comes from chroniclers favoring Basil; may be exaggerated (https://www.worldhistory.org/Michael_III/)",
+    "Basil founded the Macedonian dynasty, which lasted for generations (https://www.worldhistory.org/Basil_I/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 2,
+    "of": 48
+  },
+  "idea": "Never Put Too Much Trust in Friends, Learn How to Use Enemies",
+  "story": "Greene's second law turns a common instinct upside down. When we need help, we reach for friends. We know them, we like them, and hiring them feels safe. Greene argues that this is exactly the problem. Friends often hide their real opinions to avoid a quarrel. A friend who receives a job as a favor may feel uneasy about the debt, or start to believe the favor was simply owed. Affection can blur the question that matters: is this person actually good at the work?\n\nA former opponent is in a different position. If you give a rival a fair chance, both sides know where they started. Nothing is taken for granted. The newcomer has something to prove and may work hard to earn trust. You also remove an enemy from the other camp. Greene's advice is to choose people for skill, keep friendship for friendship, and be willing to make peace with those who once stood against you.\n\nGreene adds a reversal: there are moments when a friend is useful, particularly for tasks where loyalty matters or where a buffer must take the blame. That second use is where the law turns plainly unethical. Setting up a friend to absorb punishment is betrayal.\n\nThe fair lesson is narrower than the title. Do not stop trusting friends. Instead, be clear about which role you are asking someone to fill. If a friend joins your project, agree on duties, money and how you will part ways before trouble starts. And do not assume every enemy can be converted. Some will simply use the opening you give them.",
+  "lesson": "Gratitude is not a job qualification. Choose people for what they can do, set terms in writing, and give former rivals a fair but watchful chance.",
+  "try": "Before working with a friend, write down who does what, who gets paid, and how either of you can leave.",
+  "art": "48-laws/law-2",
+  "anecdote": {
+    "title": "The groom who became emperor",
+    "fromBook": true,
+    "text": "Greene's cautionary tale comes from ninth-century Byzantium. Emperor Michael III took a liking to Basil, a man of peasant birth who had worked as a groom and was known for taming horses and winning at wrestling. Basil became the emperor's companion and chamberlain. Around 865, on Michael's orders, he left his own wife and married Eudokia Ingerina, the emperor's mistress.\n\nFavor kept flowing. In April 866 Basil killed Bardas, Michael's uncle and most capable minister, after persuading the emperor that Bardas wanted the throne. A month later, on May 26, Michael crowned Basil co-emperor in the great church of Hagia Sophia. In September 867, about sixteen months after that, Basil had Michael murdered in his bedchamber and ruled alone. He founded the Macedonian dynasty, which held the throne for generations.\n\nTreat the portrait of Michael with care. He is remembered as a drunken fool, but the court histories that call him that were written under Basil's family, including a biography from the circle of Basil's grandson. They had every reason to make the murder look like a rescue of the empire. Modern accounts allow that the stories may be exaggerated, though perhaps not wholly invented. The episode also shows more than misplaced friendship. Michael helped create a climate where killing a rival was acceptable, then became the next rival in the way."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

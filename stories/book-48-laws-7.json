@@ -1,0 +1,65 @@
+{
+  "id": "book-48-laws-7",
+  "type": "idea",
+  "category": "Books",
+  "title": "Take the Credit",
+  "hook": "History often remembers whoever put their name on the work, not whoever did it.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "credit",
+    "invention",
+    "tesla",
+    "work",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Tesla: Coming to America (PBS)",
+      "url": "https://www.pbs.org/tesla/ll/ll_america.html"
+    },
+    {
+      "title": "This Month in Physics History: Tesla (APS News)",
+      "url": "https://www.aps.org/apsnews/2003/05/this-month-in-physics-history"
+    },
+    {
+      "title": "Misreading the Supreme Court (Mercurians)",
+      "url": "https://www.mercurians.org/1998_fall/misreading.htm"
+    },
+    {
+      "title": "Tesla: Who invented radio? (PBS)",
+      "url": "https://www.pbs.org/tesla/ll/ll_whoradio.html"
+    }
+  ],
+  "claims": [
+    "Tesla said Edison promised $50,000; told it was a joke; resigned; dug ditches (https://www.pbs.org/tesla/ll/ll_america.html)",
+    "Arrived 1884; Westinghouse bought Tesla's AC patents; died January 7, 1943 (https://www.aps.org/apsnews/2003/05/this-month-in-physics-history)",
+    "Tesla filed basic radio patents in 1897 (https://www.pbs.org/tesla/ll/ll_whoradio.html)",
+    "1943 ruling rejected broad claims of Marconi patent No. 763,772, citing Stone, Lodge, Tesla; did not rule Tesla invented radio; original patent not in question (https://www.mercurians.org/1998_fall/misreading.htm)",
+    "Marconi shared the 1909 Nobel Prize in Physics (https://nobelprize.org/prizes/physics/1909)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 7,
+    "of": 48
+  },
+  "idea": "Get Others to Do the Work for You, but Always Take the Credit",
+  "story": "Greene's seventh law is one of the bluntest in the book. Use the knowledge, skill and labor of other people to advance your own cause. It saves time and energy, makes you look almost superhuman, and in the end your name is the one remembered. Greene includes the work of the dead as well: the past is a huge store of solutions that you do not need to invent again.\n\nHe also turns it into a warning. If you do the work and fail to claim it, someone else may. Inventors and junior staff are especially exposed, because they often assume that quality will speak for itself. It usually does not. Someone has to say who made the thing. Greene's reversal is that taking credit openly is dangerous when your position is weak. In that case you are wiser to let a powerful person share the glory until you are secure.\n\nHalf of this law is ordinary and healthy. Every leader depends on a team, and every writer or engineer builds on earlier work. Delegating well is a skill. The other half, presenting someone else's work as entirely your own, is theft. It can bring legal trouble, and it also dries up the supply, since talented people stop offering ideas to someone who pockets them.\n\nThe most useful reading is defensive. Keep dated notes. Agree early on authorship, ownership and patents. Speak up, politely and plainly, about what you contributed. Then do for others what you would want done for you: name them. Sharing credit rarely shrinks a good leader, and it keeps good people close.",
+  "lesson": "Building on others is normal; erasing them is not. Protect your own work with records and clear agreements, and give credit generously.",
+  "try": "Today, name one person whose work helped yours, in front of someone who matters to them.",
+  "art": "48-laws/law-7",
+  "anecdote": {
+    "title": "Tesla, Edison and Marconi",
+    "fromBook": true,
+    "text": "Greene's example is Nikola Tesla. He arrived in the United States in 1884 and went to work for Thomas Edison. As Tesla told it, he was promised $50,000 for improving Edison's direct current equipment, and when he asked for the money he was told it was an American joke. He quit, and for a while dug ditches to get by. Remember that this account rests largely on Tesla's side.\n\nTesla's later alternating current patents were bought by George Westinghouse, whose company used them to build the system that won out. Radio brought another fight. Guglielmo Marconi became famous for it and shared a Nobel Prize in 1909, although Tesla had filed key radio patents in 1897.\n\nIn 1943, months after Tesla's death, the Supreme Court struck down important claims in one of Marconi's patents, pointing to earlier work by Oliver Lodge, John Stone Stone and Tesla. You will often hear that the Court declared Tesla the inventor of radio. It did not. It ruled on particular patent claims, in a case where Marconi's company was seeking payment from the US government, and it expressly left Marconi's original patent out of the question. Radio had many contributors. Greene's sharp contrast between a neglected genius and credit takers is useful, but the real story also involves contracts, money, timing and Tesla's own difficulties in turning ideas into finished business."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med-little-curies",
+  "type": "text",
+  "category": "Medicine",
+  "title": "Marie Curie's Little X-Ray Cars",
+  "hook": "She had two Nobel Prizes. In 1914 she learned to drive and headed for the front.",
+  "year": "1914–1918",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "marie-curie",
+    "x-ray",
+    "world-war-i",
+    "radiology",
+    "women-in-science"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Smithsonian Magazine: How Marie Curie Brought X-Ray Machines to the Battlefield",
+      "url": "https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/"
+    },
+    {
+      "title": "American Institute of Physics: Marie Curie, War Duty",
+      "url": "https://history.aip.org/exhibits/curie/war1.htm"
+    },
+    {
+      "title": "IEEE Spectrum: How Marie Curie Helped Save a Million Soldiers",
+      "url": "https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i"
+    }
+  ],
+  "lesson": "Knowing something is only the start. Curie made her knowledge useful by solving the dull problems: trucks, power, training and repairs.",
+  "claims": [
+    "Curie had Nobel Prizes in Physics (1903) and Chemistry (1911) (https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i)",
+    "She took France's one gram of radium to Bordeaux in a lead box and returned to Paris (https://history.aip.org/exhibits/curie/war1.htm)",
+    "Red Cross Radiology Service director; raised money and cars; body shops converted them into vans; first cars at work in fall 1914 (AIP: first of 20 ready by late October; Smithsonian: first car used at the Battle of the Marne); soldiers called them petites Curies (https://history.aip.org/exhibits/curie/war1.htm; https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i)",
+    "First car funded by the Union of Women of France; grew to 20 cars and 200 fixed radiology rooms (https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/)",
+    "Cars carried X-ray apparatus and darkroom gear; dynamo driven by the car's engine (https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/)",
+    "Curie learned to drive, change tires and clean carburetors; car overturned in a ditch (https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/)",
+    "Trained 150 women; Irene, 17, assisted and later ran a radiology installation; French government gave Irene a military medal; Curie got no official recognition (https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/; https://history.aip.org/exhibits/curie/war1.htm)",
+    "Estimate: more than one million wounded soldiers received X-ray exams, across the war's X-ray services (https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/)",
+    "Curie and Irene were inadequately shielded from radiation (https://history.aip.org/exhibits/curie/war1.htm); Curie died 1934 of aplastic anemia (https://spectrum.ieee.org/the-institute/ieee-history/how-marie-curie-helped-save-a-million-soldiers-during-world-war-i)"
+  ],
+  "body": [
+    "When war reached France in 1914, Marie Curie was already one of the most famous scientists alive, with Nobel Prizes in both physics and chemistry. Her first job was to protect something precious. France had a single gram of radium for research, and it was in her laboratory. As German forces threatened Paris, she carried it to Bordeaux in a heavy lead box, then took a military train back.",
+    "She had seen a problem that she could help solve. X-rays could show surgeons exactly where bullets, shell fragments and broken bones lay inside a wounded man. But X-ray equipment was mostly in city hospitals, and the wounded were near the front. Moving badly hurt soldiers long distances cost time they did not have. Without a picture of the inside of a wound, a surgeon might have to search for a fragment by probing and cutting.",
+    "Curie's answer was to move the X-ray machine instead. As head of the Red Cross radiology service, she raised money and persuaded wealthy people to give her their cars. Body shops turned them into vans. Each carried an X-ray apparatus and darkroom equipment, with a generator run by the car's own engine to make electricity. The first cars were at work by the fall of 1914. Soldiers called them petites Curies, or little Curies.",
+    "Curie had lectured about X-rays but had little practical experience with them. So she studied anatomy and the equipment, learned to drive, and took lessons in car repair. She could change a flat tire and clean a carburetor. Once, when her car ended up overturned in a ditch, she and the driver got it upright and went on. Out at the hospitals, the job was to set up the equipment, darken a space, take the picture and help the surgeons read what it showed.",
+    "Her 17-year-old daughter Irène came as her first assistant and soon ran a radiology post of her own. Together they trained others. In all, 150 women learned X-ray work from Curie. Cars and machines were useless without people who could run them, and this training spread the skill far beyond one famous scientist.",
+    "The effort grew to 20 mobile cars and about 200 fixed radiology rooms at field hospitals. By one estimate, more than a million wounded soldiers had X-ray exams during the war. That is a count for the war's X-ray work as a whole, and it is only an estimate.",
+    "The work had a cost. Curie and Irène had too little protection from radiation. Curie died in 1934 of a blood disease, aplastic anemia. The French government honored Irène with a military medal. Her mother, who had built the whole service, received no official recognition for it. The little cars rarely appear in the short version of her life, which usually stops at radium and prizes. Yet they show another side of her: a scientist willing to get grease on her hands so that a discovery could reach a wounded stranger."
+  ],
+  "gallery": [
+    {
+      "caption": "A French army radiology truck beside a tent where a bullet is being located, World War I.",
+      "photo": "/home/user/work/photos/med-little-curies-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2015652180/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Keystone View Company"
+    },
+    {
+      "caption": "American Red Cross X-ray ambulances near the front in Italy, 1918.",
+      "photo": "/home/user/work/photos/med-little-curies-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017672712/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "American National Red Cross"
+    },
+    {
+      "caption": "An operating and X-ray room at an American military hospital in France, 1918.",
+      "photo": "/home/user/work/photos/med-little-curies-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017675380/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "American National Red Cross"
+    },
+    {
+      "caption": "A surgeon uses a fluoroscope to find bullets, with the X-ray tube under the table, 1917.",
+      "photo": "/home/user/work/photos/med-little-curies-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:WW1_fluoroscope_operation.jpg"
+      },
+      "license": "Public domain",
+      "author": "J. P. Hoguet"
+    }
+  ]
+}

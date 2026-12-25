@@ -1,0 +1,104 @@
+{
+  "id": "animal-passenger-pigeon",
+  "type": "text",
+  "category": "Animals",
+  "title": "Martha, the Last Passenger Pigeon",
+  "hook": "Flocks once darkened the sky for days. In 1914, the whole species was one bird in a cage.",
+  "year": "1813–1914",
+  "added": "2026-12-25",
+  "_version": "v1 · Dec 25, 2026",
+  "tags": [
+    "passenger-pigeon",
+    "extinction",
+    "birds",
+    "conservation",
+    "martha"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Yale Environment 360: Fate of the Passenger Pigeon Looms as a Somber Warning",
+      "url": "https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning"
+    },
+    {
+      "title": "U.S. Fish and Wildlife Service: From Many, to Few, to None",
+      "url": "https://www.fws.gov/story/2014-08/many-few-none"
+    },
+    {
+      "title": "Smithsonian: The Passenger Pigeon",
+      "url": "https://www.si.edu/spotlight/passenger-pigeon"
+    },
+    {
+      "title": "Library of Congress: The Last Passenger Pigeon, photo by Enno Meyer",
+      "url": "https://www.loc.gov/item/2026162530/"
+    }
+  ],
+  "lesson": "Abundance is not the same as safety. Something that looks endless can be used up within a lifetime if nobody sets limits in time.",
+  "claims": [
+    "Passenger pigeons numbered in the billions and were probably North America's most abundant bird (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning; https://www.fws.gov/story/2014-08/many-few-none)",
+    "Audubon recorded a flight along the Ohio River in 1813 that blocked the sun for three days (https://www.fws.gov/story/2014-08/many-few-none)",
+    "A flight at Fort Mississauga, Ontario, around 1860 was estimated at over 2 billion birds (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning)",
+    "1871 Wisconsin nesting covered about 850 square miles with likely 136 million adults (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning)",
+    "Telegraph and railroad let hunters find nestings and ship birds to market; an estimated 600 to 3,000 full-time hunters; birds sold for pennies and some fed to hogs (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning)",
+    "Forest clearing also played a part; FWS also lists disease (https://www.fws.gov/story/2014-08/many-few-none; https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning)",
+    "Pigeons nested once a year, one egg (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning)",
+    "Last wild bird shot: April 1902 in Laurel, Indiana per Yale; other accounts give other dates (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning)",
+    "Martha went to the Cincinnati Zoo in 1902; male George died July 1910; she died September 1, 1914, was frozen in ice and sent to the Smithsonian (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning; https://www.fws.gov/story/2014-08/many-few-none)",
+    "Cotton Mather described a flight about a mile wide that took several hours to pass (https://www.si.edu/spotlight/passenger-pigeon)",
+    "Martha was named for Martha Washington and once displayed at the Smithsonian (https://www.si.edu/spotlight/passenger-pigeon)",
+    "Lacey Act of 1900 banned interstate trade in illegally taken birds (https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning)"
+  ],
+  "body": [
+    "In 1813, the artist John James Audubon watched pigeons pass along the Ohio River in such numbers that they blocked the sun. The flight went on for three days. These were passenger pigeons, and they may have been the most abundant bird in North America, numbering in the billions.",
+    "Their flocks were hard to believe. Around 1860, one flight over Ontario was estimated at more than 2 billion birds. In 1871, a single nesting area in Wisconsin covered about 850 square miles and likely held 136 million adults. Living in enormous crowds helped protect them. A hawk or a fox could only eat so many.",
+    "One early witness, Cotton Mather, described a flight about a mile wide that took hours to pass. To the people below, it must have seemed impossible that anything could use them up. That belief was part of the danger.",
+    "People could eat far more. Pigeon was cheap food, and by the middle of the 1800s, two new tools changed the hunt. The telegraph spread word of where a flock had settled. The railroad carried hunters to it and carried barrels of birds to city markets. Hundreds, perhaps thousands, of men hunted pigeons full time. They netted and shot adults right at the nests. Some birds sold for pennies, and some were fed to hogs.",
+    "The pigeons could not replace what they lost. A pair nested about once a year and laid a single egg. Forests that fed and sheltered them were also being cleared. By 1890, probably only a few thousand were left. A species built for huge crowds was now scattered. One often cited last wild bird was shot in Indiana in 1902.",
+    "A few survived in captivity. One female, named Martha after Martha Washington, arrived at the Cincinnati Zoo in 1902. She shared her quarters with a male called George. George died in July 1910. After that, Martha was the last passenger pigeon anyone knew of. Visitors could look at the very end of a species, sitting on a perch.",
+    "On September 1, 1914, at about 1 p.m., Martha died. Her body was frozen into a block of ice and sent by train to the Smithsonian Institution in Washington, where it was preserved.",
+    "No single cause explains everything. Relentless hunting did the most damage, and the loss of forests added to it. Some accounts also point to disease. What is clear is the speed. Within about a lifetime, a bird counted in billions fell to none, and nobody managed to stop the slide while there was still time to do it.",
+    "Her story arrived too late to save her kind, but people noticed. Laws such as the Lacey Act of 1900, and later the Migratory Bird Treaty Act, began to limit the killing and selling of wild birds. A creature that had filled the sky became a lasting warning: huge numbers are no guarantee of tomorrow."
+  ],
+  "gallery": [
+    {
+      "caption": "Martha at the Cincinnati Zoo in 1911, three years before her death.",
+      "photo": "/home/user/work/photos/animal-passenger-pigeon-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2026162530/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Enno Meyer"
+    },
+    {
+      "caption": "\"Shooting wild pigeons in Iowa,\" from an illustrated newspaper in 1867.",
+      "photo": "/home/user/work/photos/animal-passenger-pigeon-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Passenger_pigeon_shooting_in_Iowa.jpg"
+      },
+      "license": "Public domain",
+      "author": "Frank Leslie's Illustrated Newspaper"
+    },
+    {
+      "caption": "A mounted passenger pigeon on display at the Field Museum in Chicago.",
+      "photo": "/home/user/work/photos/animal-passenger-pigeon-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ectopistes_migratorius_(passenger_pigeon).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "James St. John"
+    },
+    {
+      "caption": "A male passenger pigeon, from a painting by K. Hayashi.",
+      "photo": "/home/user/work/photos/animal-passenger-pigeon-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Ectopistes_migratoriusMCN2P28CA.jpg"
+      },
+      "license": "Public domain",
+      "author": "K. Hayashi"
+    }
+  ]
+}

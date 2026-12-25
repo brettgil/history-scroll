@@ -276,7 +276,7 @@ function openReader(s) {
       ${lessonBox(s)}
       <div class="box try"><b>Try this</b>${esc(s.try)}</div>
       <div class="endmark" id="endmark">— End —</div>
-      ${nextInBook(s) ? `<button class="pill nextles" data-next="${esc(nextInBook(s).id)}">Next lesson: ${esc(nextInBook(s).idea)} →</button>` : s.book ? `<p class="bookline">You finished ${esc(s.book.title)}.</p>` : ''}
+      ${nextInBook(s) ? `<button class="pill nextles" data-next="${esc(nextInBook(s).id)}">Next lesson: ${esc(nextInBook(s).idea)} →</button>` : s.book ? `<p class="bookline">${s.book.n < s.book.of ? `More lessons from ${esc(s.book.title)} are coming soon.` : `You finished ${esc(s.book.title)}.`}</p>` : ''}
       ${sourcesHTML(s, picNote(s))}`;
   } else if (s.type === 'video') {
     body = `<h1>${esc(s.title)}</h1>

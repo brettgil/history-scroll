@@ -1,0 +1,58 @@
+{
+  "id": "book-48-laws-6",
+  "type": "idea",
+  "category": "Books",
+  "title": "Court Attention",
+  "hook": "To a showman like P. T. Barnum, the worst thing was to be ignored.",
+  "year": "1998",
+  "added": "2026-12-25",
+  "tags": [
+    "power",
+    "attention",
+    "marketing",
+    "barnum",
+    "publicity",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Life of Hon. Phineas T. Barnum (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/cache/epub/1576/pg1576.html"
+    },
+    {
+      "title": "10 Things You May Not Know About P.T. Barnum (HISTORY)",
+      "url": "https://www.history.com/articles/10-things-you-may-not-know-about-p-t-barnum"
+    },
+    {
+      "title": "The 48 Laws of Power: publication and criticism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_48_Laws_of_Power"
+    }
+  ],
+  "claims": [
+    "Annapolis prank: Turner told the crowd Barnum was Rev. E. K. Avery; mob; notoriety remark; big crowds (https://www.gutenberg.org/cache/epub/1576/pg1576.html)",
+    "Joice Heth exhibited 1835 as 161-year-old nurse of Washington; public autopsy 1836 suggested about 80; Feejee mermaid (https://www.history.com/articles/10-things-you-may-not-know-about-p-t-barnum)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 6,
+    "of": 48
+  },
+  "idea": "Court Attention at All Costs",
+  "story": "Greene's sixth law says that whatever goes unseen counts for little. People judge by appearances, and in a crowd the plain and quiet simply vanish. To gain power you have to stand out: attach your name to something vivid, surprising or even scandalous, so that people talk. Greene argues that attack and controversy are often better than silence, because being discussed keeps you in view.\n\nHe offers a second method as well: mystery. Do not explain everything. Behave in ways that are hard to predict, hint at more than you show, and let people fill the gaps with their own guesses. Curiosity does the advertising for you.\n\nThe law works because attention is limited. A new product, performer or candidate cannot be chosen by someone who has never heard of them. Greene also marks its limits. Early on, almost any attention may help, but later you must avoid looking desperate for it. Never outshine or mock those above you, and do not repeat the same trick until it bores people.\n\nThe phrase \"at all costs\" deserves pushback. Attention is not the same as trust. Some publicity is impossible to shake off, and a stunt built on a lie can end a career. Other people can also pay the price, as they did in some of the showmanship Greene admires. A better reading is this: good work needs to be noticed, so learn to present it memorably. Find the true detail that makes people lean in. If the only way to be seen is to deceive or humiliate someone, the cost is too high.",
+  "lesson": "Being noticed helps good work travel, but attention is not trust. Make true things vivid, and never buy a crowd at another person's expense.",
+  "try": "Rewrite how you describe your work, leading with one surprising detail that is completely true.",
+  "art": "48-laws/law-6",
+  "anecdote": {
+    "title": "Barnum and the angry mob",
+    "fromBook": true,
+    "text": "Greene turns to P. T. Barnum, who as a young man worked with Aaron Turner's traveling circus. The story comes from Barnum's own autobiography. In Annapolis, Maryland, in 1836, Barnum stepped out in a new black suit. Turner quietly told bystanders that the man was the Reverend E. K. Avery, a minister who had been acquitted of murder but was still widely believed guilty. A mob seized Barnum and tried to ride him on a fence rail before he convinced them of his real name.\n\nTurner thought it was a fine joke. All they needed for success, he explained, was notoriety. Word spread, and crowds packed the circus. Barnum took the lesson to heart. Because the only detailed account is from a master self-promoter, some caution about the finer points is sensible.\n\nHis early career also shows the dark side. In 1835 Barnum exhibited Joice Heth, an elderly, blind, enslaved woman, claiming she was 161 years old and had nursed George Washington. After she died in 1836 he sold tickets to her public autopsy, which indicated she was no more than about 80. It drew attention and money, at the expense of a person who had no real power to refuse. Later he ran the American Museum in New York, famous for attractions such as the Feejee Mermaid, part monkey and part fish. Barnum's success is real. So is the question of who paid for it."
+  },
+  "_version": "v1 · Dec 25, 2026"
+}
