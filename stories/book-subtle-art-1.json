@@ -1,0 +1,65 @@
+{
+  "id": "book-subtle-art-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Worry About Worrying",
+  "hook": "Feeling bad about feeling bad doubles the trouble, Manson argues.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "acceptance",
+    "happiness",
+    "emotions",
+    "bukowski",
+    "writing",
+    "self-help"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Subtle Art: summary (SuperSummary)",
+      "url": "https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/summary"
+    },
+    {
+      "title": "Dont Try: Bukowski's philosophy (Open Culture)",
+      "url": "https://openculture.com/2013/02/dont_try_charles_bukowskis_concise_philosophy_of_art_and_life.html"
+    },
+    {
+      "title": "Bukowski's letter to John Martin (The Marginalian)",
+      "url": "https://www.themarginalian.org/2014/08/12/charles-bukowski-john-martin-letter/"
+    },
+    {
+      "title": "Acceptance and psychological health (Ford et al., PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5767148"
+    },
+    {
+      "title": "The feedback loop from hell (Shortform)",
+      "url": "https://www.shortform.com/blog/the-feedback-loop-from-hell/"
+    }
+  ],
+  "claims": [
+    "Manson's feedback loop from hell: feeling bad about feeling bad (https://www.shortform.com/blog/the-feedback-loop-from-hell/)",
+    "Manson opens with Bukowski's epitaph Don't Try (https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/summary)",
+    "Epitaph; 1963 letter to Corrington about not trying but waiting and acting; Linda Bukowski rejected reading it as laziness (https://openculture.com/2013/02/dont_try_charles_bukowskis_concise_philosophy_of_art_and_life.html)",
+    "Post office job; 1969 offer of $100 a month from John Martin of Black Sparrow; Post Office followed within two years (https://www.themarginalian.org/2014/08/12/charles-bukowski-john-martin-letter/)",
+    "Habitual acceptance of emotions linked with better psychological health, largely correlational (https://pmc.ncbi.nlm.nih.gov/articles/PMC5767148)"
+  ],
+  "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "The Worry About Worrying",
+  "story": "Manson begins with a trap many people know. You feel anxious. Then you feel anxious about being anxious. You get angry, then ashamed of your temper. He calls this the \"feedback loop from hell.\" The first feeling is ordinary. The second layer, the verdict that you should not be having it, is what keeps it spinning.\n\nHe thinks modern culture feeds the loop. Ads and social media show people who seem endlessly happy and successful, so any bad day looks like a personal defect. Chasing a good feeling also reminds you that you lack it. His way out is almost backward: admit that the feeling is there and that life includes problems. Once you stop fighting the fact of discomfort, you have energy for the thing causing it.\n\nThis part of the book has some research on its side. In a set of studies led by psychologist Brett Ford, people who habitually accepted their emotions without judging them tended to report better psychological health. The evidence is largely correlational, so it cannot prove that acceptance is the cause.\n\nAcceptance is easy to misread. It means accepting that you feel something, not accepting mistreatment or giving up on change. You can admit you are frightened of a medical test and still book it. Nor does it work as a trick: \"I accept this so it will vanish\" is just the old struggle wearing a disguise. And when anxiety or low mood is severe or lasting, a slogan is not treatment. A doctor or therapist can offer methods that have been properly tested.",
+  "lesson": "You can have an unpleasant feeling without holding a trial about it. Notice it, name it and turn to what you can do.",
+  "try": "Next time you feel tense, say \"I'm tense, and that's allowed,\" then pick one small next step.",
+  "art": "subtle-art/feedback-loop",
+  "anecdote": {
+    "title": "The man who said not to try",
+    "fromBook": true,
+    "text": "Charles Bukowski is buried near Los Angeles under a two-word epitaph: \"Don't Try.\" Manson opens his book with him, and the phrase sounds like a manual for quitting.\n\nHis life says otherwise. Bukowski wrote for years while working at jobs that included a long stretch with the post office. In 1969, when he was nearly 50, the publisher John Martin of Black Sparrow Press offered him $100 a month to quit and write full time. He took it, and his first novel, Post Office, followed within two years.\n\nWhat did he mean, then? In a 1963 letter he explained that you don't try for creation; you wait, and when something comes close, you act on it. His widow, Linda Bukowski, has rejected the idea that the phrase praises laziness. It seems to be a warning against forcing it and posing.\n\nManson reads it as the story of a man who succeeded by being honest about who he was, flaws included, without pretending to be admirable. That reading is fair as far as it goes, but do not turn Bukowski into a role model. He was a heavy drinker whose conduct and writing could be harsh and demeaning. Success did not fix that. Being honest about a flaw is a starting point, not the same as repairing it."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

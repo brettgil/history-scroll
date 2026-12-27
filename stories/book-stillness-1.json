@@ -1,0 +1,61 @@
+{
+  "id": "book-stillness-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Slow the Moment Down",
+  "hook": "Holiday says a calm mind starts with refusing to be rushed.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "stillness",
+    "decisions",
+    "kennedy",
+    "cold war",
+    "attention",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Stillness Is the Key: summary (SuperSummary)",
+      "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+      "title": "The Cuban Missile Crisis (National Archives, Prologue)",
+      "url": "https://www.archives.gov/publications/prologue/2012/fall/cuban-missiles.html"
+    },
+    {
+      "title": "Presidential Recordings, Vol. 4: introduction (University of Virginia)",
+      "url": "https://prde.upress.virginia.edu/content/JFK_Norton4_introduction"
+    },
+    {
+      "title": "How The Guns of August influenced Kennedy (Library of America)",
+      "url": "https://blog.loa.org/2012/03/how-barbara-tuchmans-guns-of-august.html"
+    }
+  ],
+  "claims": [
+    "Holiday opens the mind section with Kennedy's handling of the Cuban Missile Crisis (https://www.supersummary.com/stillness-is-the-key/summary/)",
+    "U-2 photos and first ExComm meeting October 16, quarantine announced October 22, withdrawal announced October 28, secret commitment to remove Jupiter missiles from Turkey (https://www.archives.gov/publications/prologue/2012/fall/cuban-missiles.html)",
+    "The advisers were initially inclined toward a military strike (https://prde.upress.virginia.edu/content/JFK_Norton4_introduction)",
+    "Kennedy told Robert Kennedy he would not follow a course that let someone write The Missiles of October (https://blog.loa.org/2012/03/how-barbara-tuchmans-guns-of-august.html)",
+    "A Soviet submarine came close to firing a nuclear torpedo (https://www.archives.gov/publications/prologue/2012/fall/cuban-missiles.html)"
+  ],
+  "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Slow the Moment Down",
+  "story": "Holiday's book treats stillness as a working skill: the steadiness that lets you see clearly while things are loud. The first part is about the mind, and its advice is mostly about what to keep out and what to slow down.\n\nWe are fed a constant stream of alerts, opinions and other people's emergencies. Each one asks for an answer now. Holiday's reply is that few things truly need one. Take in less, choose better sources, and put a gap between the news and your response. He points to Napoleon, who was said to leave his mail unopened for weeks, so that many problems had settled themselves by the time he read about them. Treat that one as a colorful story rather than a system to copy.\n\nThe gap matters because first reactions tend to be narrow. With a little time you can ask what the other side wants, what happens two moves later, and whether the choice in front of you is really the only one. Time alone, a walk or a page of notes can create that room.\n\nThe limits are real. Holiday argues from stories of famous people, not from controlled tests, and calm figures are easy to pick after events turn out well. Some moments do demand speed, such as a child near a road. Waiting can also be a polite name for avoiding a hard call. And limiting inputs is not the same as hearing only what you like. The goal is fewer and better signals, including unwelcome ones, followed by an actual decision.",
+  "lesson": "Not every demand is urgent. Make a gap before big reactions, use it to hear other views, and then decide.",
+  "try": "Before answering your next upsetting message, wait one hour and write down two other possible explanations for it.",
+  "art": "stillness/slow-down",
+  "anecdote": {
+    "title": "Kennedy takes his time",
+    "fromBook": true,
+    "text": "On October 16, 1962, President Kennedy learned that U-2 photographs showed Soviet missile sites being built in Cuba. His advisers first leaned toward a military strike. The group kept arguing for days, testing that option against its risks. Commanders could not promise to destroy every missile. On October 22 Kennedy announced a naval \"quarantine\" of the island, which left Moscow room to back down. Over the next several days the two governments traded public demands and private messages.\n\nHistory was on his mind. According to his brother Robert, Kennedy had Barbara Tuchman's book about the slide into World War I in view, and did not want anyone writing a sequel called \"The Missiles of October.\" On October 28, Khrushchev announced that the missiles would be withdrawn.\n\nHoliday presents this as a triumph of stillness. It is a fair example, but a tidier one than the record. Kennedy did not simply out-think his rival. He also made a secret promise to remove American missiles from Turkey, a trade the public did not hear about at the time. And patience did not control everything. At sea, a Soviet submarine came close to firing a nuclear torpedo. Careful thinking improved the odds. Compromise and luck did part of the work."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

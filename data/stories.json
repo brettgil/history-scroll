@@ -11913,6 +11913,669 @@
    "secs": 162
   },
   {
+   "id": "history-gutenberg-bible",
+   "type": "text",
+   "category": "History",
+   "title": "The Bible That Came Off a Press",
+   "hook": "Around 1455, a shop in Mainz made books no scribe could match for speed.",
+   "year": "c. 1455",
+   "added": "2026-12-27",
+   "tags": [
+    "gutenberg",
+    "printing",
+    "mainz",
+    "books",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "Morgan Library: The Invention of Printing",
+     "url": "https://www.themorgan.org/collections/works/gutenberg/invention-of-printing"
+    },
+    {
+     "title": "HISTORY: 7 Things You May Not Know About the Gutenberg Bible",
+     "url": "https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible"
+    },
+    {
+     "title": "Library of Congress blog: The Man Behind the Bible",
+     "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/"
+    },
+    {
+     "title": "Library of Congress Information Bulletin: the Library's Gutenberg Bible",
+     "url": "https://loc.gov/loc/lcib/9621/bible.html"
+    }
+   ],
+   "lesson": "A breakthrough can change the world and still leave its maker broke. Building something is one job. Keeping control of it is another.",
+   "meta": {
+    "Story": "The Bible That Came Off a Press",
+    "ID": "history-gutenberg-bible",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/52002339/); Library of Congress (https://www.loc.gov/item/2025704881/); Library of Congress (https://www.loc.gov/item/52002339/); Library of Congress (https://www.loc.gov/item/2016817890/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/history-gutenberg-bible-0.jpg",
+     "caption": "The Library of Congress's vellum Gutenberg Bible, printed in Mainz around 1455.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/52002339/"
+     }
+    },
+    {
+     "src": "media/history-gutenberg-bible-1.jpg",
+     "caption": "A passage from the first printed Bible, reproduced on a British Museum postcard.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2025704881/"
+     }
+    },
+    {
+     "src": "media/history-gutenberg-bible-2.jpg",
+     "caption": "The opening of Genesis in the Library of Congress's copy.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/52002339/"
+     }
+    },
+    {
+     "src": "media/history-gutenberg-bible-3.jpg",
+     "caption": "\"The Printing Press,\" John W. Alexander's 1896 mural at the Library of Congress.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016817890/"
+     }
+    }
+   ],
+   "body": [
+    "Around 1455, something strange went on display in Germany. It was a set of sample pages from a Bible. The letters were sharp, black and remarkably even. No tired scribe had copied them by hand. A man named Johannes Gutenberg had printed them in the city of Mainz. A visitor who saw the sheets, the future Pope Pius II, wrote to a cardinal to praise how clean and correct they were.",
+    "Until then, a book in Europe was usually copied one letter at a time. A single large Bible could take a very long time to finish. Every new copy meant starting over, with fresh chances for mistakes. A skipped line or a wrong word could travel from one copy to the next. Books were slow to make and costly to own.",
+    "Gutenberg's answer was to break the page into pieces. He cast small metal letters, one character to a piece, and set them side by side into lines and columns. His set ran to about 270 different characters, with joined letters and abbreviations so the page would look like fine handwriting. When a page was done, the pieces could be sorted and used again.",
+    "Metal type was only part of it. The watery ink of scribes did not suit the job, so he used an oil-based ink. And to push paper against the type, he most likely used a screw press, a machine already familiar to winemakers and papermakers. None of these was enough alone. The achievement was making type, ink and press work together, page after page.",
+    "He was not the first person anywhere to print with metal type. A Korean book called the Jikji was printed that way in 1377. But Gutenberg's system spread through Europe and changed how knowledge moved there. Once a page was set in type, a shop could pull sheet after sheet from it, each one matching the last.",
+    "His great Bible was a huge undertaking. Most copies ran 1,286 pages, bound in two volumes. Historians estimate he made about 180 copies, most on paper and the rest on vellum, which is prepared animal skin. A single vellum copy took the skins of roughly 170 calves. Yet the printed pages still looked much like a manuscript. Initials and other decoration could be added by hand, so that each copy had a character of its own.",
+    "Then came the hard part. Gutenberg had borrowed heavily from a businessman named Johann Fust. In 1455, Fust sued to get his money back and won. Gutenberg had to give up printing equipment to him. Fust now had tools that Gutenberg had built his hopes on. The man behind one of the most famous books on Earth came out of the project in deep financial trouble.",
+    "Today only 49 copies are known to survive, and fewer than half are complete. The Library of Congress owns one on vellum, one of just three perfect vellum copies known. Congress voted to buy it in 1930. You can still see it in Washington, its black ink still dark on pages more than five centuries old. The shop's work outlasted the quarrel over who would be paid for it."
+   ],
+   "minutes": 2,
+   "audio": "media/history-gutenberg-bible.m4a",
+   "secs": 215
+  },
+  {
+   "id": "space-apollo-11-landing",
+   "type": "text",
+   "category": "Space",
+   "title": "Apollo 11: Seconds to Spare",
+   "hook": "Alarms were flashing and fuel was running low as Eagle searched for a place to land.",
+   "year": "1969",
+   "added": "2026-12-27",
+   "tags": [
+    "apollo-11",
+    "moon-landing",
+    "nasa",
+    "armstrong",
+    "aldrin"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Apollo 11 Lunar Surface Journal, The First Lunar Landing",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html"
+    },
+    {
+     "title": "NASA: Apollo Expeditions to the Moon, chapter 11",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html"
+    },
+    {
+     "title": "HISTORY: Armstrong walks on the moon",
+     "url": "https://www.history.com/this-day-in-history/July-20/armstrong-walks-on-moon"
+    },
+    {
+     "title": "PBS NewsHour: Apollo 11's message of peace",
+     "url": "https://www.pbs.org/newshour/science/apollo-11-carried-a-message-of-peace-to-the-moon-but-neil-and-buzz-almost-forgot-to-leave-it-behind"
+    },
+    {
+     "title": "NASA JPL: Apollo 11 experiment still going",
+     "url": "https://www.jpl.nasa.gov/news/apollo-11-experiment-still-going-strong-after-35-years/"
+    }
+   ],
+   "lesson": "Alarms are not all equal. A team that has studied them in advance can tell which one means stop and which one means keep going.",
+   "meta": {
+    "Story": "Apollo 11: Seconds to Spare",
+    "ID": "space-apollo-11-landing",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/as11-40-5877); NASA (https://images.nasa.gov/details/as11-44-6581); NASA (https://images.nasa.gov/details/as11-40-5927); NASA (https://images.nasa.gov/details/as11-40-5948)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/space-apollo-11-landing-0.jpg",
+     "caption": "An astronaut's bootprint in the lunar soil, July 20, 1969.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as11-40-5877"
+     }
+    },
+    {
+     "src": "media/space-apollo-11-landing-1.jpg",
+     "caption": "The lunar module Eagle in flight, seen from the command ship.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as11-44-6581"
+     }
+    },
+    {
+     "src": "media/space-apollo-11-landing-2.jpg",
+     "caption": "Aldrin unpacks experiments from Eagle's descent stage.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as11-40-5927"
+     }
+    },
+    {
+     "src": "media/space-apollo-11-landing-3.jpg",
+     "caption": "Experiments set out on the Sea of Tranquility, with Eagle behind.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as11-40-5948"
+     }
+    }
+   ],
+   "body": [
+    "On July 20, 1969, with two men descending toward the Moon, the computer on their spacecraft raised an alarm. The code was 1202. Neil Armstrong and Buzz Aldrin were inside the lunar module, Eagle, and the ground was coming up. Michael Collins circled overhead in the command ship. There was no runway below, no one to help, and very little room for a mistake.",
+    "The number meant the computer had more work than it could finish in time. That sounds like a reason to quit. But the computer was built to drop less urgent jobs and keep doing the vital ones. In Houston, guidance officer Steve Bales and his support team judged that the landing was not in danger. The answer went up: go.",
+    "Then it happened again. Another overflow code, 1201, appeared, along with more alarms. Each time, Houston said to continue. The people on the ground had to decide in seconds, while the lander kept falling toward the surface. A wrong call one way could have ended the attempt for nothing. A wrong call the other way could have cost two lives.",
+    "There was a second problem, and it was outside the window. The automatic system was steering Eagle toward a large crater ringed with boulders. Armstrong took over and flew by hand, skimming past the rocks in search of smoother ground. That used extra time, and time meant fuel. There was no extra fuel to be had and no way to circle back for another try.",
+    "Mission Control began counting down what was left. Shortly before touchdown came the call: 30 seconds. Later analysis showed a low-fuel sensor had tripped early, so there was somewhat more in the tanks. The crew and controllers did not know that then. At last Armstrong's voice came through: \"Houston, Tranquility Base here. The Eagle has landed.\"",
+    "Hours later, at about 10:56 p.m. Eastern time, Armstrong stepped off the ladder. \"That's one small step for man, one giant leap for mankind,\" listeners heard. He later said he meant \"a man.\" Aldrin soon joined him. Hundreds of millions of people watched the grainy television pictures.",
+    "The two worked quickly. They planted a flag, gathered rocks and set out experiments, moving through a gray landscape under a black sky. When they left, much of their gear stayed behind. A plaque on Eagle's lower stage reads in part, \"We came in peace for all mankind.\" A small silicon disc carried messages from leaders around the world. They also brought mementos honoring astronauts and cosmonauts who had died, along with a tiny gold olive branch.",
+    "One item is still working. It is a panel of 100 small prisms that bounces light back the way it came. It needs no power. Observatories on Earth fire lasers at it and time the return, measuring the distance to the Moon to within about an inch. More than half a century later, long after the alarms went quiet, that small panel is still answering."
+   ],
+   "minutes": 2,
+   "audio": "media/space-apollo-11-landing.m4a",
+   "secs": 162
+  },
+  {
+   "id": "chicago-pile-1",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Reactor Under the Bleachers",
+   "hook": "Under a college football stand, a pile of black bricks began a chain reaction.",
+   "year": "1942",
+   "added": "2026-12-27",
+   "tags": [
+    "chicago",
+    "fermi",
+    "nuclear",
+    "manhattan-project",
+    "university-of-chicago"
+   ],
+   "sources": [
+    {
+     "title": "U.S. Department of Energy: The First Reactor",
+     "url": "https://www.energy.gov/ne/articles/first-reactor"
+    },
+    {
+     "title": "University of Chicago News: The first nuclear reactor, explained",
+     "url": "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained"
+    },
+    {
+     "title": "Argonne National Laboratory: 7 things about the first reactor",
+     "url": "https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor"
+    },
+    {
+     "title": "Library of Congress: B Reactor, Historic American Engineering Record",
+     "url": "https://www.loc.gov/item/wa0703/"
+    }
+   ],
+   "lesson": "Careful preparation makes room for bold steps. The team went forward slowly, with more than one way to stop.",
+   "meta": {
+    "Story": "The Reactor Under the Bleachers",
+    "ID": "chicago-pile-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-pile-1-0.jpg",
+     "caption": "Workers stack a graphite reactor core at Hanford, about 1944, a larger successor to Chicago's pile.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    },
+    {
+     "src": "media/chicago-pile-1-1.jpg",
+     "caption": "A 1945 cutaway view of the graphite pile inside Hanford's B Reactor.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    },
+    {
+     "src": "media/chicago-pile-1-2.jpg",
+     "caption": "The front face of a Hanford reactor, 1945, with its rows of process tubes.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    },
+    {
+     "src": "media/chicago-pile-1-3.jpg",
+     "caption": "A Hanford reactor control panel, 1945, where one operator set the rods.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    }
+   ],
+   "body": [
+    "On December 2, 1942, one of the most important experiments of the century took place in a squash court. The court sat beneath the west stands of Stagg Field, the old football stadium at the University of Chicago. Outside, the city went about its wartime business. It was an odd place for such work, a room meant for a game, in the middle of a large city. Inside, a team led by the Italian physicist Enrico Fermi was trying to do something no one had done.",
+    "Before them stood a great stack of black graphite blocks with uranium set inside. It rose about 20 feet, in 57 layers. All told, it held some 380 tons of graphite and 22,000 uranium slugs. Workers had raised it in a matter of weeks. They called it simply the pile, because that is what it looked like: layer upon layer of blocks, stacked into a great rounded mound.",
+    "The idea was a chain reaction. When a uranium atom splits, it releases neutrons, which can split more atoms. Graphite slows the neutrons so they are more likely to do it. One split could lead to another, and that to more, each releasing energy. The question was whether the reaction could keep itself going, and whether people could control it. Theory said it should. No one had yet shown that it would.",
+    "Control came from rods that soaked up neutrons. With the rods in, the pile stayed quiet. Pull them out a little and the activity rose. The team also had backups. An emergency rod was ready to drop, held by a rope that a man could cut with an axe. Another group stood ready to flood the pile with a solution that would stop the reaction.",
+    "Fermi moved patiently. Each time a rod came out a little farther, he checked the instruments and compared them with what he expected before going on. The room waited. Then, in the afternoon, the neutron count kept climbing on its own. The pile had gone critical. It was the first controlled, self-sustaining nuclear chain reaction. It did not explode or glow. The signs were on the dials. For everyone watching, a line of readings had just turned an idea into a fact.",
+    "After about 28 minutes, the control rod went back in, at 3:53 p.m. Eugene Wigner produced a bottle of Chianti, and most of those present signed its label. The team numbered 49 people, including one woman, Leona Woods.",
+    "The news had to travel in secret. Arthur Compton telephoned a fellow leader of the war research effort, James Conant, and said, \"The Italian navigator has landed in the New World.\" Conant asked, \"How were the natives?\" It was a way of asking how things had gone without saying anything a stranger on the line could follow.",
+    "The pile was soon taken apart and moved outside the city, and far larger reactors rose at places like Hanford, Washington. The squash court and stands are gone now. A bronze sculpture by Henry Moore, called Nuclear Energy, marks the spot on Ellis Avenue, dedicated exactly 25 years after that quiet afternoon. People walking past on their way to the library cross ground where the atomic age began under a set of bleachers."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-pile-1.m4a",
+   "secs": 180
+  },
+  {
+   "id": "med-roentgen-xray",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Glow Across the Room",
+   "hook": "A screen lit up where nothing should have. Weeks later, we could see inside ourselves.",
+   "year": "1895\u20131901",
+   "added": "2026-12-27",
+   "tags": [
+    "x-rays",
+    "roentgen",
+    "radiation",
+    "medical-discovery",
+    "nobel"
+   ],
+   "sources": [
+    {
+     "title": "Linda Hall Library: Wilhelm R\u00f6ntgen",
+     "url": "https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2"
+    },
+    {
+     "title": "HISTORY: German scientist discovers X-rays",
+     "url": "https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays"
+    },
+    {
+     "title": "PubMed Central: early X-ray use and injuries",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/3520298"
+    }
+   ],
+   "lesson": "A new tool can spread faster than the knowledge of its dangers. Enthusiasm is not the same as safety.",
+   "meta": {
+    "Story": "The Glow Across the Room",
+    "ID": "med-roentgen-xray",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/92519048/); Library of Congress (https://www.loc.gov/item/2007680190/); Library of Congress (https://www.loc.gov/item/2022631910/); Library of Congress (https://www.loc.gov/item/2006685434/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/med-roentgen-xray-0.jpg",
+     "caption": "X-ray of anatomist Albert von K\u00f6lliker's hand, made by R\u00f6ntgen in January 1896.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/92519048/"
+     }
+    },
+    {
+     "src": "media/med-roentgen-xray-1.jpg",
+     "caption": "\"Look pleasant, please\": an 1896 cartoon about R\u00f6ntgen's new photography.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2007680190/"
+     }
+    },
+    {
+     "src": "media/med-roentgen-xray-2.jpg",
+     "caption": "A comic stereo card, \"Our Latest in X Rays,\" plays with the craze.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2022631910/"
+     }
+    },
+    {
+     "src": "media/med-roentgen-xray-3.jpg",
+     "caption": "A novelty \"X-Ray Photo\" card from the 1890s, pairing a woman with a skeleton view.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006685434/"
+     }
+    }
+   ],
+   "body": [
+    "On the evening of November 8, 1895, a German physicist named Wilhelm R\u00f6ntgen saw something glow where nothing should have. He was working with a glass tube that fired electric discharges, and he had covered it with cardboard. Yet across the room, a screen coated with a fluorescent chemical began to shine. The cardboard should have kept any light from the tube out of the room.",
+    "Something invisible was getting out of the covered tube and crossing the room. R\u00f6ntgen did not know what it was. So he gave it the name scientists use for an unknown: X. A less careful person might have shrugged and moved on. He stayed with the puzzle.",
+    "He tested it carefully over the following weeks. The rays passed through paper and other materials, but some things blocked them more than others. On December 22, he aimed them at his wife's hand. The picture showed her bones, ghostly and clear, with her ring around one finger. It was a startling thing to see. The inside of a living body had appeared on a plate without anyone cutting it open.",
+    "On December 28, R\u00f6ntgen submitted a short paper about \"a new kind of rays.\" The news moved fast. In January 1896 he made an image of the hand of a colleague, the anatomist Albert von K\u00f6lliker, in front of an audience. K\u00f6lliker proposed calling them R\u00f6ntgen rays, and the room cheered.",
+    "Doctors and experimenters grabbed the idea almost at once. A dental X-ray was taken only about two weeks after the announcement, with an exposure of 25 minutes. By 1897, the rays were being used to help care for wounded soldiers. Surgeons could look for a bullet or a broken bone before picking up a knife. For a doctor, that was the difference between searching blindly and knowing where to go. Entertainers and cartoonists seized on them too.",
+    "But nobody yet understood what the rays did to living tissue. People sat under them for long stretches, because early pictures could need long exposures. The rays could not be seen or felt as they passed, so there was nothing to warn anyone to stop. In 1896, one experimenter at Vanderbilt lost a patch of hair about three weeks after an hour-long exposure. Others suffered burns and skin damage, sometimes showing up long after the exposure, which made the cause easy to miss. A later review counted 88 published injuries, 55 of them from 1896 alone.",
+    "Some paid far more. Clarence Dally, who worked with Thomas Edison's X-ray equipment, suffered terrible damage from heavy exposure and died of cancer in 1904.",
+    "In 1901, R\u00f6ntgen received the very first Nobel Prize in physics. His discovery remains one of medicine's most useful tools. Hospitals around the world rely on X-ray images every day. Today we use them with shields, short exposures and dose limits, lessons learned the hard way by the people who first looked inside. The same glow that surprised one man in a dark laboratory still helps find the break, the swallowed coin and the shadow in a lung."
+   ],
+   "minutes": 2,
+   "audio": "media/med-roentgen-xray.m4a",
+   "secs": 196
+  },
+  {
+   "id": "animal-skylab-spiders",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Spider That Learned to Spin in Space",
+   "hook": "A teenager's question sent two spiders into orbit. Could they still build a web?",
+   "year": "1973",
+   "added": "2026-12-27",
+   "tags": [
+    "spiders",
+    "skylab",
+    "nasa",
+    "student-science",
+    "animals-in-space"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Judith's Web, student experiment aboard Skylab 3",
+     "url": "https://www.nasa.gov/image-article/judiths-web-student-experiment-aboard-skylab-3"
+    },
+    {
+     "title": "NASA image: Arabella and her web (SL3-108-1307)",
+     "url": "https://images.nasa.gov/details/sl3-108-1307"
+    },
+    {
+     "title": "NASA image: Arabella's first attempt (9513727)",
+     "url": "https://images.nasa.gov/details/9513727"
+    },
+    {
+     "title": "Smithsonian Education: Spiders in Space",
+     "url": "https://smithsonianeducation.org/students/secrets_of_the_smithsonian/spiders_in_space.html"
+    },
+    {
+     "title": "Atlas Obscura: The spiders who spun in space",
+     "url": "https://atlasobscura.com/articles/objects-of-intrigue-the-spiders-who-spun-in-space"
+    }
+   ],
+   "lesson": "A clumsy first try is not the verdict. Living things, including us, often need a little time to learn a new place.",
+   "meta": {
+    "Story": "The Spider That Learned to Spin in Space",
+    "ID": "animal-skylab-spiders",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/sl3-108-1307); NASA (https://images.nasa.gov/details/9513727); NASA (https://images.nasa.gov/details/s73-34206); NASA (https://images.nasa.gov/details/0102080)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-skylab-spiders-0.jpg",
+     "caption": "Arabella at the center of a web she spun aboard Skylab, August 1973.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/sl3-108-1307"
+     }
+    },
+    {
+     "src": "media/animal-skylab-spiders-1.jpg",
+     "caption": "Arabella's first, uneven attempt at a web in weightlessness.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9513727"
+     }
+    },
+    {
+     "src": "media/animal-skylab-spiders-2.jpg",
+     "caption": "A close view of Arabella, taken from Skylab's television camera.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/s73-34206"
+     }
+    },
+    {
+     "src": "media/animal-skylab-spiders-3.jpg",
+     "caption": "NASA's chart for student experiment ED52, Web Formation.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/0102080"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1973, a spider named Arabella found herself in a place no spider had ever had to understand. She was aboard Skylab, America's first space station, circling Earth. There was no up and no down. The crew had a whole laboratory to run, with the Sun and Earth to study. And the question riding on her eight legs had come from a high school student.",
+    "Judith Miles, 17, of Lexington, Massachusetts, had read a magazine article about spider behavior. NASA was inviting students to suggest experiments for Skylab. She asked whether a spider could spin a web without gravity. Her idea was one of just 25 chosen from more than 3,400 proposals. Science advisors at NASA's Marshall Space Flight Center helped turn it into hardware that could fly. One of them, Dr. Ray Gause, served as her advisor and even fed a housefly to Arabella before the mission.",
+    "It was a clever test. Orb-weaving spiders use gravity to get oriented, and a spider senses its own weight when deciding how thick to make its thread. The shape of the web also offers clues to how well the spider's nervous system is working. Researchers on Earth had already used webs to study how drugs affect spiders, because a troubled nervous system can show up as a troubled web. So the web would work like a report card. Take away weight, and what happens?",
+    "Two common cross spiders made the trip: Arabella and a second spider named Anita. They lived in a box fitted with cameras, so their work could be recorded. Each had been chosen for the same skill that garden spiders show every evening, turning loose threads into a neat wheel. A spider does this without lessons or plans. It follows habits shaped on a planet where a falling thread always falls the same way.",
+    "Arabella's first effort was a mess. The threads were uneven and tangled in places, the work of an animal that seemed thoroughly confused. Arabella had no way to know why her old habits were suddenly failing her. If the experiment had stopped there, the answer might have looked like no.",
+    "It did not stop there. By about her third day in space, Arabella was building webs that looked much like the ones spiders make on the ground. The pattern was back. One difference remained. Her thread was finer. Anita adapted too, and both spiders ended up spinning nearly Earth-like webs.",
+    "Neither spider made it home alive. Anita died during the last week of the 59-day mission. Their bodies are preserved in museum collections, small reminders of an unusual crew.",
+    "Judith's question got a clear answer. A spider does not need gravity to remember what a web should look like. It needs a little time to work out how to build one somewhere new. That answer came from a student who was curious enough to ask, and from a spider that kept spinning."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-skylab-spiders.m4a",
+   "secs": 168
+  },
+  {
+   "id": "geo-sf-earthquake-1906",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Quake Was Only the Start",
+   "hook": "Before dawn the ground broke. Then San Francisco burned for three days.",
+   "year": "1906",
+   "added": "2026-12-27",
+   "tags": [
+    "earthquake",
+    "san-francisco",
+    "san-andreas-fault",
+    "fire",
+    "geology"
+   ],
+   "sources": [
+    {
+     "title": "UC Berkeley Seismology Lab: The 1906 Earthquake",
+     "url": "https://earthquakes.berkeley.edu/eqInfo/1906_quake.html"
+    },
+    {
+     "title": "USGS: Casualties and damage after the 1906 earthquake",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php"
+    },
+    {
+     "title": "USGS: Reid's elastic rebound theory",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/reid.php"
+    },
+    {
+     "title": "Exploratorium: Faultline, the science of the 1906 quake",
+     "url": "https://annex.exploratorium.edu/fault-line/great/science2.html"
+    },
+    {
+     "title": "California Geological Survey: The 1906 earthquake",
+     "url": "https://conservation.ca.gov/cgs/earthquakes/san-francisco"
+    }
+   ],
+   "lesson": "The first blow is not always the worst one. Planning for what follows a disaster matters as much as surviving the start of it.",
+   "meta": {
+    "Story": "The Quake Was Only the Start",
+    "ID": "geo-sf-earthquake-1906",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2025662826/); Library of Congress (https://www.loc.gov/item/2007661285/); Library of Congress (https://www.loc.gov/item/2018695357/); Library of Congress (https://www.loc.gov/item/2013631261/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-sf-earthquake-1906-0.jpg",
+     "caption": "Lincoln School and the Metropolitan Temple burn on Fifth Street, April 18, 1906.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2025662826/"
+     }
+    },
+    {
+     "src": "media/geo-sf-earthquake-1906-1.jpg",
+     "caption": "Smoke covers San Francisco on April 18, seen from the St. Francis Hotel.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2007661285/"
+     }
+    },
+    {
+     "src": "media/geo-sf-earthquake-1906-2.jpg",
+     "caption": "Ruins from Russian Hill to Telegraph Hill, published July 1906.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2018695357/"
+     }
+    },
+    {
+     "src": "media/geo-sf-earthquake-1906-3.jpg",
+     "caption": "The San Andreas fault seen from the air in California, photographed in 2012 or 2013.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2013631261/"
+     }
+    }
+   ],
+   "body": [
+    "At 5:12 in the morning on April 18, 1906, much of San Francisco was still asleep. It was a Wednesday, and daylight had barely arrived. Then the ground began to heave. Walls cracked, chimneys toppled and brick fronts fell into the streets. It was one of the most violent earthquakes in American history, with a magnitude of about 7.9.",
+    "The break was enormous. About 270 miles of the San Andreas fault ripped, from San Juan Bautista in the south to Cape Mendocino far to the north. The two sides slid past each other. Near the town of Olema, the ground shifted about 20 feet. Fences and roads that had lined up the day before no longer met. A crack in the earth had become a measuring stick, and every broken fence line showed how far each side had traveled.",
+    "People who survived the shaking stepped outside to a damaged city. Many must have thought the worst was over. It was not.",
+    "Fires broke out, and the city had a terrible problem. The quake had broken the water mains. A major line bringing water from Crystal Springs had been pulled apart. With little water to fight them, the fires spread. For three days they moved through the city, block after block. The flames did far more damage than the earthquake itself. They burned about 4.7 square miles. Smoke rose so high and wide that photographs show the whole skyline disappearing into it. A city that had withstood the shaking in many places could not withstand the heat.",
+    "By the end, about 28,000 buildings were gone. Roughly 225,000 people had no home, out of a population of about 400,000. Families camped wherever they could find open ground, with what they had managed to carry, and waited to see what was left of their streets. Losses from the quake and fire together were estimated at about $400 million in 1906 dollars.",
+    "Counting the dead proved harder than counting buildings. The death toll is still uncertain. An Army report counted 498 dead in San Francisco, and for years the accepted figures stayed far lower than the truth. Later researchers combed records and estimated more than 3,000 deaths across the region, directly or indirectly. Even that may not be complete.",
+    "While people cleared the rubble, scientists went to work. They traced the broken ground and compared surveys of the land made before and after. A geologist named Harry Fielding Reid studied how much the ground had moved, and in what direction. He argued that the rock on each side of the fault had been slowly bending for years, storing strain like a stretched spring. When the fault finally gave way, the rock snapped back and released it.",
+    "He called the idea elastic rebound, and it became a foundation of modern earthquake science. The city rebuilt. The fault is still there, and the plates that loaded it are still moving. What Reid understood in 1910 is why Californians are told to prepare, not to wonder whether it can happen again."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-sf-earthquake-1906.m4a",
+   "secs": 169
+  },
+  {
+   "id": "inv-transistor-1947",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Crude Little Triangle",
+   "hook": "A plastic wedge and some gold at Bell Labs ended the reign of the vacuum tube.",
+   "year": "1947\u20131956",
+   "added": "2026-12-27",
+   "tags": [
+    "transistor",
+    "bell-labs",
+    "electronics",
+    "vacuum-tube",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "Computer History Museum: Invention of the point-contact transistor",
+     "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+     "title": "Computer History Museum: Conception of the junction transistor",
+     "url": "https://www.computerhistory.org/siliconengine/conception-of-the-junction-transistor/"
+    },
+    {
+     "title": "APS News: This Month in Physics History",
+     "url": "https://www.aps.org/apsnews/2000/11/this-month-in-physics-history"
+    },
+    {
+     "title": "IEEE Spectrum: Honoring the trailblazing transistor",
+     "url": "https://spectrum.ieee.org/honoring-the-trailblazing-transistor"
+    },
+    {
+     "title": "Computer History Museum: What happened on December 23rd",
+     "url": "https://www.computerhistory.org/tdih/december/23/"
+    }
+   ],
+   "lesson": "A first version is allowed to be clumsy. What matters is that it shows the thing can be done, so others can make it better.",
+   "meta": {
+    "Story": "The Crude Little Triangle",
+    "ID": "inv-transistor-1947",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg); Library of Congress (https://www.loc.gov/item/2016885631/); NASA (https://images.nasa.gov/details/GRC-1955-C-39782); NASA (https://images.nasa.gov/details/GRC-2011-C-03754)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-transistor-1947-0.jpg",
+     "caption": "A replica of the first transistor, at a computer museum in Paderborn, Germany.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg"
+     }
+    },
+    {
+     "src": "media/inv-transistor-1947-1.jpg",
+     "caption": "A vacuum tube marked as property of American Telephone and Telegraph, about 1921.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016885631/"
+     }
+    },
+    {
+     "src": "media/inv-transistor-1947-2.jpg",
+     "caption": "Operators at a vacuum-tube computer, the ERA 1103, in 1955.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GRC-1955-C-39782"
+     }
+    },
+    {
+     "src": "media/inv-transistor-1947-3.jpg",
+     "caption": "Two modern semiconductor wafers held at NASA's Glenn Research Center.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GRC-2011-C-03754"
+     }
+    }
+   ],
+   "body": [
+    "In December 1947, two scientists at Bell Labs built something that looked like a school project. It was a small plastic triangle with strips of gold foil, pressed against a lump of germanium. John Bardeen and Walter Brattain's crude little device could make an electric signal stronger. That simple trick, making a small signal into a bigger one, would reshape the modern world. Nothing about the gadget on the bench suggested it.",
+    "Until then, the job belonged to the vacuum tube. A tube is a glass bulb with metal parts inside, and it controls electricity by sending it through empty space. Tubes made radios, long-distance telephone calls and early computers possible. For the telephone company that owned Bell Labs, boosting weak signals over long wires was everyday business.",
+    "But they were a headache. They were bulky and fragile. They needed a heated part to work, so they swallowed power and gave off heat. And that heated part eventually burned out. A machine filled with tubes was only as dependable as its weakest bulb, and every dead one had to be found and replaced.",
+    "Bell Labs wanted something better, something solid. Germanium is a semiconductor, a material that lets electricity through only under the right conditions. Bardeen and Brattain pressed two gold contacts very close together on its surface, held in place by the plastic wedge. By December 16, they had a working amplifier. It could boost a signal and send it out stronger. On December 23, they demonstrated it to the lab's officials, speaking into a microphone and letting the device make their voices louder. It had no vacuum tube, no glass bulb and no glowing filament. The work was done inside a small solid piece of material.",
+    "The news stayed private for months. Bell Labs announced the invention at a press conference in New York on June 30, 1948.",
+    "William Shockley, who led the research group, was not satisfied. The point-contact design was delicate and hard to manufacture reliably. In January 1948, he worked out a different idea: a sandwich of semiconductor layers, with no fragile points touching the surface. It was called the junction transistor. Turning it into a practical product took until 1951, when Bell Labs found processes that could make it in quantity.",
+    "The junction design became the basis of the bipolar transistors still used today, and other kinds of transistors followed. The change did not happen overnight, but the advantages were plain. Transistors had no heated part to burn out. They could be made very small, and they used far less power. That meant electronics could leave the big cabinet and go into a pocket, a car or a spacecraft.",
+    "In 1956, Bardeen, Brattain and Shockley shared the Nobel Prize in Physics. Today a single computer chip can hold billions of transistors. They are far smaller and work differently from the first one, but the family line runs straight back to a crude plastic triangle on a lab bench, just before Christmas."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-transistor-1947.m4a",
+   "secs": 183
+  },
+  {
    "id": "book-12-rules-1",
    "type": "idea",
    "category": "Books",
@@ -19652,6 +20315,554 @@
    "secs": 221
   },
   {
+   "id": "book-stillness-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Slow the Moment Down",
+   "hook": "Holiday says a calm mind starts with refusing to be rushed.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "stillness",
+    "decisions",
+    "kennedy",
+    "cold war",
+    "attention",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "Stillness Is the Key: summary (SuperSummary)",
+     "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+     "title": "The Cuban Missile Crisis (National Archives, Prologue)",
+     "url": "https://www.archives.gov/publications/prologue/2012/fall/cuban-missiles.html"
+    },
+    {
+     "title": "Presidential Recordings, Vol. 4: introduction (University of Virginia)",
+     "url": "https://prde.upress.virginia.edu/content/JFK_Norton4_introduction"
+    },
+    {
+     "title": "How The Guns of August influenced Kennedy (Library of America)",
+     "url": "https://blog.loa.org/2012/03/how-barbara-tuchmans-guns-of-august.html"
+    }
+   ],
+   "lesson": "Not every demand is urgent. Make a gap before big reactions, use it to hear other views, and then decide.",
+   "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Slow the Moment Down",
+   "story": "Holiday's book treats stillness as a working skill: the steadiness that lets you see clearly while things are loud. The first part is about the mind, and its advice is mostly about what to keep out and what to slow down.\n\nWe are fed a constant stream of alerts, opinions and other people's emergencies. Each one asks for an answer now. Holiday's reply is that few things truly need one. Take in less, choose better sources, and put a gap between the news and your response. He points to Napoleon, who was said to leave his mail unopened for weeks, so that many problems had settled themselves by the time he read about them. Treat that one as a colorful story rather than a system to copy.\n\nThe gap matters because first reactions tend to be narrow. With a little time you can ask what the other side wants, what happens two moves later, and whether the choice in front of you is really the only one. Time alone, a walk or a page of notes can create that room.\n\nThe limits are real. Holiday argues from stories of famous people, not from controlled tests, and calm figures are easy to pick after events turn out well. Some moments do demand speed, such as a child near a road. Waiting can also be a polite name for avoiding a hard call. And limiting inputs is not the same as hearing only what you like. The goal is fewer and better signals, including unwelcome ones, followed by an actual decision.",
+   "try": "Before answering your next upsetting message, wait one hour and write down two other possible explanations for it.",
+   "anecdote": {
+    "title": "Kennedy takes his time",
+    "fromBook": true,
+    "text": "On October 16, 1962, President Kennedy learned that U-2 photographs showed Soviet missile sites being built in Cuba. His advisers first leaned toward a military strike. The group kept arguing for days, testing that option against its risks. Commanders could not promise to destroy every missile. On October 22 Kennedy announced a naval \"quarantine\" of the island, which left Moscow room to back down. Over the next several days the two governments traded public demands and private messages.\n\nHistory was on his mind. According to his brother Robert, Kennedy had Barbara Tuchman's book about the slide into World War I in view, and did not want anyone writing a sequel called \"The Missiles of October.\" On October 28, Khrushchev announced that the missiles would be withdrawn.\n\nHoliday presents this as a triumph of stillness. It is a fair example, but a tidier one than the record. Kennedy did not simply out-think his rival. He also made a secret promise to remove American missiles from Turkey, a trade the public did not hear about at the time. And patience did not control everything. At sea, a Soviet submarine came close to firing a nuclear torpedo. Careful thinking improved the odds. Compromise and luck did part of the work."
+   },
+   "image": "media/book-stillness-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Slow the Moment Down",
+    "ID": "book-stillness-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Stillness Is the Key by Ryan Holiday (2019), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-stillness-1.m4a",
+   "secs": 156
+  },
+  {
+   "id": "book-stillness-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Write to Yourself",
+   "hook": "A private page can hold the argument you would otherwise carry all day.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "stillness",
+    "journaling",
+    "marcus aurelius",
+    "stoicism",
+    "reflection",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "Stillness Is the Key: notes (Sloww)",
+     "url": "https://www.sloww.co/stillness-is-the-key-ryan-holiday/"
+    },
+    {
+     "title": "Stillness Is the Key: summary (SuperSummary)",
+     "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+     "title": "Marcus Aurelius (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+    },
+    {
+     "title": "Meditations (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Meditations"
+    },
+    {
+     "title": "Frattaroli 2006, experimental disclosure meta-analysis (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17073523/"
+    }
+   ],
+   "lesson": "Writing can turn a looping worry into something you can examine. The benefit is usually modest, so keep it honest and low-pressure.",
+   "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Write to Yourself",
+   "story": "Among the habits Holiday recommends for quieting the mind, journaling is the plainest. You sit down, usually in the morning or at night, and write honestly to an audience of one.\n\nThe point is not to produce good prose or to record what you ate. It is to move a worry out of your head and onto something you can look at. A thought that circles for hours often turns out to be two sentences long. Once written, it can be questioned. Is it true? Is any of it in my control? What would I tell a friend who said this? A journal also lets you rehearse the kind of person you mean to be before the day tests you, and check afterward how it went. Holiday's examples include Anne Frank, who used her diary to work through fear and frustration in hiding.\n\nResearch on writing about feelings is encouraging but modest. A large review of 146 randomized experiments found that such writing helps on average, but the effect is small. Those studies mostly tested short, structured exercises, not a lifelong diary. So do not expect a notebook to fix a serious problem. It is no substitute for a doctor, a therapist or a hard conversation.\n\nIt can also turn sour. Rewriting the same grievance night after night may just polish it. If a page leaves you more stuck, change the question: end with one thing you can do, or one thing you are willing to let go. Five plain lines are enough to start.",
+   "try": "Tonight, write five lines: what bothered you, what you control, and one thing you will do or drop.",
+   "anecdote": {
+    "title": "An emperor's private notes",
+    "fromBook": true,
+    "text": "Marcus Aurelius ruled Rome from 161 to 180. His reign was crowded with war on the frontiers, rebellion and a deadly outbreak of plague. In the middle of it he kept writing notes in Greek, addressed to himself. Some of them date from his military campaigns. Headings in the text place one book in the country of the Quadi, a people Rome was fighting, and another at Carnuntum, on the Danube.\n\nThe notes are not a tidy treatise. He returns again and again to the same troubles: how short life is, how irritating other people can be, and how to meet them without anger. The repetition is revealing. A man with enormous power still had to remind himself of things he already believed.\n\nHe gave the work no official title, and scholars generally doubt he meant it for publication. \"Meditations\" is a name attached later, and the first printed edition appeared more than 1,300 years after his death.\n\nThe record does not show that writing made him serene, or gentle in every act. He was an emperor waging brutal wars. What the pages do show is practice: a person trying, over and over, to talk himself back to his principles. That is a more useful model than a sage who never struggled."
+   },
+   "image": "media/book-stillness-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Write to Yourself",
+    "ID": "book-stillness-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Stillness Is the Key by Ryan Holiday (2019), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-stillness-2.m4a",
+   "secs": 154
+  },
+  {
+   "id": "book-stillness-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Know Your Enough",
+   "hook": "If there is no finish line, more can never feel like enough.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "stillness",
+    "enough",
+    "saying no",
+    "joseph heller",
+    "money",
+    "contentment"
+   ],
+   "sources": [
+    {
+     "title": "Stillness Is the Key: summary (SuperSummary)",
+     "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+     "title": "Stillness Is the Key: notes (Sloww)",
+     "url": "https://www.sloww.co/stillness-is-the-key-ryan-holiday/"
+    },
+    {
+     "title": "Joe Heller, Kurt Vonnegut's poem, described (Bob Sutton)",
+     "url": "https://medium.com/@bobsutton/kurt-vonnegut-joe-heller-and-a-thanksgiving-message-8a31ca397888"
+    },
+    {
+     "title": "Joseph Heller at 100 (Common Reader, Washington University)",
+     "url": "https://commonreader.wustl.edu/joseph-heller-at-100/"
+    }
+   ],
+   "lesson": "Decide what enough looks like before comparison decides for you. It should cover real needs, and it can change for good reasons.",
+   "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Know Your Enough",
+   "story": "The second part of the book turns to the spirit, and one of its sharpest points concerns appetite. A mind can be well informed and clever and still never rest, because it always wants one more thing: more money, praise, wins or proof.\n\nHoliday argues that this hunger does not end when you feed it. Reach a goal and the target moves. The remedy he offers is to decide what is enough, which he ties to the old virtue of temperance. Enough is not giving up on work. It means working from interest and care rather than from a sense that you are not yet acceptable.\n\nKnowing your limit also makes refusal easier. In the part on the body, Holiday urges readers to say no more often. Every yes spends hours that cannot be spent again. If you know what matters and how much is sufficient, you can turn down a flattering invitation without feeling you have lost something.\n\nThis is wisdom drawn from philosophy and life stories, not a tested method. It also needs a caution. \"Be content\" lands very differently on someone who cannot cover rent than on someone choosing between a second and third home. Wanting fair pay, safety or a better job is not greed. Nor is saying no equally easy for everyone; a new employee may have less room than a manager.\n\nA workable version is specific. Name the amount of income, hours or achievement that would meet your real needs. Revisit it when life changes, but not every time you meet someone with more.",
+   "try": "Write down what \"enough\" means for one area of your life, then decline one thing that pushes past it.",
+   "anecdote": {
+    "title": "Heller and the billionaire",
+    "fromBook": true,
+    "text": "Joseph Heller's war novel Catch-22 came out in 1961. It was slow to catch on in the United States, but in time it became a classic and made him rich.\n\nHis friend Kurt Vonnegut, another novelist who had lived through World War II, later wrote a short piece about him called \"Joe Heller.\" The New Yorker published it on May 16, 2005, several years after Heller's death in 1999. In it, the two writers are at a party at a billionaire's house on Shelter Island, off Long Island. Vonnegut needles his friend: their host may have made more money in one day than Catch-22 had earned in its whole history. Heller answers that he has something the rich man can never have, \"the knowledge that I've got enough.\"\n\nHoliday borrows the line because it flips the scoreboard. By money, the novelist loses badly. By peace of mind, he claims to be ahead.\n\nKeep two things in view. This is one friend's affectionate telling, set in verse form and published after Heller could no longer add to it. And Heller could say it from a comfortable position, with a famous book behind him. The story does not prove that contentment is easy. It shows what it sounds like when someone stops measuring life against the richest person in the room."
+   },
+   "image": "media/book-stillness-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Know Your Enough",
+    "ID": "book-stillness-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Stillness Is the Key by Ryan Holiday (2019), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-stillness-3.m4a",
+   "secs": 162
+  },
+  {
+   "id": "book-stillness-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Rest by Doing Something Else",
+   "hook": "A tired mind may recover better through a walk or a craft than on the couch.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "stillness",
+    "walking",
+    "hobbies",
+    "churchill",
+    "routine",
+    "creativity"
+   ],
+   "sources": [
+    {
+     "title": "Stillness Is the Key: summary (SuperSummary)",
+     "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+     "title": "Painting as a distraction (International Churchill Society)",
+     "url": "https://winstonchurchill.org/the-life-of-churchill/life/artist/painting-as-a-distraction/"
+    },
+    {
+     "title": "Churchill as bricklayer (Finest Hour 157)",
+     "url": "https://winstonchurchill.org/publications/finest-hour/finest-hour-157/churchill-as-bricklayer/"
+    },
+    {
+     "title": "Kierkegaard's Copenhagen (University of Copenhagen)",
+     "url": "https://teol.ku.dk/skc/english/about-soeren-kierkegaard/the-global-dane-soeren-kierkegaard-teologian-philosopher-author/kierkegaards-copenhagen/"
+    },
+    {
+     "title": "Walking and creative thinking (Stanford News)",
+     "url": "https://news.stanford.edu/stories/2014/04/walking-vs-sitting-042414"
+    }
+   ],
+   "lesson": "Rest can be active. A walk, a craft or a steady routine may quiet the mind, though no habit works for everyone.",
+   "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Rest by Doing Something Else",
+   "story": "The last part of the book is about the body. Holiday's view is that you cannot think your way to calm while ignoring how you live. Sleep, routine, movement and time off all shape the mind.\n\nWalking is one of his favorites. It is rhythmic, cheap and hard to do while staring at a desk. The Danish philosopher S\u00f8ren Kierkegaard walked the streets of Copenhagen constantly and wrote in 1847 that he had walked himself into his best thoughts. A Stanford study from 2014, with 176 participants, found that people produced more creative ideas while walking than while sitting. It did not help with problems that had one right answer, so walking is no all-purpose brain booster.\n\nHoliday also praises routine. When small choices such as when to rise or where to start are settled, less attention goes into them. And he recommends real leisure: an absorbing activity that uses a different part of you than your job does. Gardening, music, cooking or carpentry can occupy the mind just enough that the day's arguments stop replaying. He separates this from escape, which numbs you and leaves the problem exactly as heavy.\n\nThe advice is sensible, and much of its support is biography. A famous person's habit does not show what caused their success. Walking is not open to every body, and a rigid routine can become one more thing to fail at. Caregivers and shift workers may get only scraps of free time. Start small: a short stroll, a seated craft or a fixed bedtime.",
+   "try": "Take a 15-minute walk without headphones, or spend that time making something with your hands.",
+   "anecdote": {
+    "title": "Churchill picks up a brush",
+    "fromBook": true,
+    "text": "In 1915 Winston Churchill was in trouble. The Dardanelles and Gallipoli campaign, which he had championed, had gone badly, and he was pushed out of his post running the Royal Navy. He was 40, with plenty of worry and suddenly less to do.\n\nThat June, at a rented house in Surrey called Hoe Farm, he watched his sister-in-law Gwendoline painting in the garden. She suggested he try, using her young son's paint box. He was hooked. He went on painting for about 40 years and wrote about the Muse of Painting coming to his rescue.\n\nLater he added bricklaying at Chartwell, his country home. In 1928, while serving as finance minister, he told the prime minister he was managing 200 bricks and 2,000 words a day. He even joined a building workers' union, which soon ruled that he was not eligible.\n\nHoliday offers Churchill as proof that absorbing physical work can restore a restless mind. The example is good, with a catch. Churchill was hardly a picture of calm. He drove himself hard and lived a turbulent life, and he had a country house, staff and money that made leisure easier. Painting did not turn him into a monk. It gave him somewhere else to put his attention, which may be exactly what a hobby is for."
+   },
+   "image": "media/book-stillness-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Rest by Doing Something Else",
+    "ID": "book-stillness-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Stillness Is the Key by Ryan Holiday (2019), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-stillness-4.m4a",
+   "secs": 152
+  },
+  {
+   "id": "book-subtle-art-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Worry About Worrying",
+   "hook": "Feeling bad about feeling bad doubles the trouble, Manson argues.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "acceptance",
+    "happiness",
+    "emotions",
+    "bukowski",
+    "writing",
+    "self-help"
+   ],
+   "sources": [
+    {
+     "title": "The Subtle Art: summary (SuperSummary)",
+     "url": "https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/summary"
+    },
+    {
+     "title": "Dont Try: Bukowski's philosophy (Open Culture)",
+     "url": "https://openculture.com/2013/02/dont_try_charles_bukowskis_concise_philosophy_of_art_and_life.html"
+    },
+    {
+     "title": "Bukowski's letter to John Martin (The Marginalian)",
+     "url": "https://www.themarginalian.org/2014/08/12/charles-bukowski-john-martin-letter/"
+    },
+    {
+     "title": "Acceptance and psychological health (Ford et al., PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5767148"
+    },
+    {
+     "title": "The feedback loop from hell (Shortform)",
+     "url": "https://www.shortform.com/blog/the-feedback-loop-from-hell/"
+    }
+   ],
+   "lesson": "You can have an unpleasant feeling without holding a trial about it. Notice it, name it and turn to what you can do.",
+   "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "The Worry About Worrying",
+   "story": "Manson begins with a trap many people know. You feel anxious. Then you feel anxious about being anxious. You get angry, then ashamed of your temper. He calls this the \"feedback loop from hell.\" The first feeling is ordinary. The second layer, the verdict that you should not be having it, is what keeps it spinning.\n\nHe thinks modern culture feeds the loop. Ads and social media show people who seem endlessly happy and successful, so any bad day looks like a personal defect. Chasing a good feeling also reminds you that you lack it. His way out is almost backward: admit that the feeling is there and that life includes problems. Once you stop fighting the fact of discomfort, you have energy for the thing causing it.\n\nThis part of the book has some research on its side. In a set of studies led by psychologist Brett Ford, people who habitually accepted their emotions without judging them tended to report better psychological health. The evidence is largely correlational, so it cannot prove that acceptance is the cause.\n\nAcceptance is easy to misread. It means accepting that you feel something, not accepting mistreatment or giving up on change. You can admit you are frightened of a medical test and still book it. Nor does it work as a trick: \"I accept this so it will vanish\" is just the old struggle wearing a disguise. And when anxiety or low mood is severe or lasting, a slogan is not treatment. A doctor or therapist can offer methods that have been properly tested.",
+   "try": "Next time you feel tense, say \"I'm tense, and that's allowed,\" then pick one small next step.",
+   "anecdote": {
+    "title": "The man who said not to try",
+    "fromBook": true,
+    "text": "Charles Bukowski is buried near Los Angeles under a two-word epitaph: \"Don't Try.\" Manson opens his book with him, and the phrase sounds like a manual for quitting.\n\nHis life says otherwise. Bukowski wrote for years while working at jobs that included a long stretch with the post office. In 1969, when he was nearly 50, the publisher John Martin of Black Sparrow Press offered him $100 a month to quit and write full time. He took it, and his first novel, Post Office, followed within two years.\n\nWhat did he mean, then? In a 1963 letter he explained that you don't try for creation; you wait, and when something comes close, you act on it. His widow, Linda Bukowski, has rejected the idea that the phrase praises laziness. It seems to be a warning against forcing it and posing.\n\nManson reads it as the story of a man who succeeded by being honest about who he was, flaws included, without pretending to be admirable. That reading is fair as far as it goes, but do not turn Bukowski into a role model. He was a heavy drinker whose conduct and writing could be harsh and demeaning. Success did not fix that. Being honest about a flaw is a starting point, not the same as repairing it."
+   },
+   "image": "media/book-subtle-art-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Worry About Worrying",
+    "ID": "book-subtle-art-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Subtle Art of Not Giving a F*ck by Mark Manson (2016), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-subtle-art-1.m4a",
+   "secs": 171
+  },
+  {
+   "id": "book-subtle-art-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Choose Your Struggle",
+   "hook": "Ask not only what you want, but which problems you are willing to have.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "values",
+    "priorities",
+    "onoda",
+    "world war ii",
+    "loyalty",
+    "self-help"
+   ],
+   "sources": [
+    {
+     "title": "The Subtle Art: summary (SuperSummary)",
+     "url": "https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/summary"
+    },
+    {
+     "title": "Hiroo Onoda (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Hiroo_Onoda"
+    },
+    {
+     "title": "Onoda of the Jungle (US National Archives)",
+     "url": "https://text-message.blogs.archives.gov/2023/05/25/onoda-of-the-jungle/"
+    },
+    {
+     "title": "The killings on Lubang (HistoryNet)",
+     "url": "https://historynet.com/hiroo-onoda-serial-killer-documentary/"
+    }
+   ],
+   "lesson": "Every goal brings its own problems. Choose values worth the trouble, and be willing to question them when the facts change.",
+   "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Choose Your Struggle",
+   "story": "The title sounds like advice to care about nothing. Manson means something close to the opposite. You have a limited supply of concern, and spending it on every slight, trend and comparison leaves little for what matters. The task is to choose.\n\nHis test is about pain. Every path carries some. Wanting a fit body includes dull, sore mornings. Wanting a close relationship includes awkward talks. Wanting your own business includes uncertainty. Since problems never stop, the better question is which ones you are willing to keep solving. People who enjoy the reward but hate the whole process often stall, and that may be a useful signal about what they really value.\n\nHe also separates better values from worse ones. Good ones, in his account, are grounded in reality, help others and lie within your control, such as honesty or learning. Weak ones depend on being liked, being right or being on top.\n\nThis is a philosophy, not a research finding, and much of it echoes Stoic and Buddhist thought. It has blind spots. Not all suffering is chosen. Illness, poverty and discrimination are not problems anyone picked, and putting up with a bad situation is not proof of commitment. Disliking a grind also does not always mean you lack desire; sometimes the grind is badly designed.\n\nStill, the question is a good filter. Before adopting a goal, picture an ordinary Tuesday of pursuing it. Then check whether the value behind it is one you would defend if nobody applauded.",
+   "try": "Pick one goal. List the dull or uncomfortable parts, and decide honestly whether you will accept them.",
+   "anecdote": {
+    "title": "The soldier who kept fighting",
+    "fromBook": true,
+    "text": "In December 1944, a young Japanese officer named Hiroo Onoda was sent to Lubang Island in the Philippines with orders to wage guerrilla war and never surrender. The war ended in August 1945. Onoda fought on for nearly three decades. He treated leaflets announcing peace as enemy tricks.\n\nIn February 1974 a young traveler, Norio Suzuki, found him. Onoda would not leave without orders from his commander. In March, his former superior flew to the island and relieved him. Onoda surrendered, and President Ferdinand Marcos pardoned him.\n\nManson uses him to show that a person can endure enormous hardship for a value, and that the value can be badly mistaken. Onoda was loyal to an empire that no longer existed in the form he imagined.\n\nThe fuller record is darker than a tale of devotion. The suffering was not only his. Onoda and his companions lived off the islanders, and accounts attribute up to about 30 killings to him over those years. Filipino families have named farmers and workers who were shot long after the war. How sincerely he believed the war continued has also been questioned. Admiring his stamina without counting his victims gets the lesson wrong. Commitment is only as good as what it serves."
+   },
+   "image": "media/book-subtle-art-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Choose Your Struggle",
+    "ID": "book-subtle-art-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Subtle Art of Not Giving a F*ck by Mark Manson (2016), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-subtle-art-2.m4a",
+   "secs": 197
+  },
+  {
+   "id": "book-subtle-art-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Not Your Fault, Still Yours",
+   "hook": "Who caused a problem and who must deal with it can be two different people.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "responsibility",
+    "resilience",
+    "pete best",
+    "beatles",
+    "music",
+    "self-help"
+   ],
+   "sources": [
+    {
+     "title": "Fault versus responsibility (Shortform)",
+     "url": "https://www.shortform.com/blog/learn-responsibility/"
+    },
+    {
+     "title": "Pete Best on being sacked (The Irish Times)",
+     "url": "https://www.irishtimes.com/culture/music/there-s-nothing-to-forgive-pete-best-on-being-sacked-from-the-beatles-1.4199732"
+    },
+    {
+     "title": "Pete Best biography (The Beatles Bible)",
+     "url": "https://beatlesbible.com/people/pete-best/3"
+    },
+    {
+     "title": "Pete Best (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Pete_Best"
+    },
+    {
+     "title": "The Pete Best interview, 1994",
+     "url": "https://www.rickresource.com/rrp/petebest1994.html"
+    }
+   ],
+   "lesson": "You can refuse blame for what happened and still claim a say in what comes next. This never lets a wrongdoer off.",
+   "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Not Your Fault, Still Yours",
+   "story": "Manson draws a line that is simple to state and hard to live by. Fault is about the past: who caused this? Responsibility is about now: what will I do with it? The two often point to different people.\n\nIf a driver runs a red light and hits you, the driver is at fault. You are still the one who has to get through the physical therapy. A difficult childhood is not a child's fault, yet the adult decides, over time, how to respond. Manson argues that we always choose something, including how we interpret what happened, and that refusing responsibility because we are blameless leaves us waiting for someone else to repair our lives.\n\nThe idea can restore a sense of agency. Blame may be fully deserved and still change nothing by itself.\n\nIt needs careful handling. Taken too far, \"you are responsible for your response\" becomes a way to scold people who are hurting, or to excuse whoever hurt them. It should never do either. The wrongdoer can still owe an apology, repair or a legal penalty. Choices are also uneven. Grief, depression, money and discrimination can narrow them sharply, and no one picks every reaction. Taking responsibility may mean asking for help, reporting a harm or resting, not handling it alone.\n\nManson offers this as a way of seeing, supported by stories rather than experiments. A practical use is to split a problem into two lists: what others did, which is theirs, and what you can do next, which is yours, however small.",
+   "try": "Take one unfair problem and write one step you can take this week, including asking someone for help.",
+   "anecdote": {
+    "title": "Dropped just before the fame",
+    "fromBook": true,
+    "text": "Pete Best was the Beatles' drummer until August 1962, weeks before their rise. Manager Brian Epstein told him the others did not think his drumming was good enough. Ringo Starr took his place. Best then watched the band become the most famous in the world.\n\nThe years that followed were hard. He has recalled going home, telling his mother and crying like a baby. He played on with other groups, including his own Pete Best Combo, without much commercial success, and left the music business in 1968. He had married Kathy in 1963. They raised two daughters while he worked for about 20 years as a civil servant. In 1988 he returned to music with a new band.\n\nManson highlights a 1994 interview in which Best said, \"I'm happier than I would have been with the Beatles.\" In his reading, Best came to value family and stability over fame.\n\nThat is what Best said, and there is no reason to overrule him. But avoid tying it with too neat a bow. He has also spoken of the hurt and of being the fall guy. In 1995, the Beatles' Anthology release included early recordings with his drumming, bringing him a large payment. His peace seems to have taken decades, and family had a big part in it. Nobody should be expected to feel grateful for a blow like this on schedule."
+   },
+   "image": "media/book-subtle-art-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Not Your Fault, Still Yours",
+    "ID": "book-subtle-art-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Subtle Art of Not Giving a F*ck by Mark Manson (2016), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-subtle-art-3.m4a",
+   "secs": 179
+  },
+  {
+   "id": "book-subtle-art-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Do Something First",
+   "hook": "Waiting to feel motivated can keep you waiting. A tiny action may come first.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "motivation",
+    "action",
+    "habits",
+    "mustaine",
+    "music",
+    "self-help"
+   ],
+   "sources": [
+    {
+     "title": "The Do Something Principle (Mark Manson)",
+     "url": "https://markmanson.net/do-something"
+    },
+    {
+     "title": "Behavioural activation for depression (Cochrane)",
+     "url": "https://www.cochrane.org/CD013305/DEPRESSN_behavioural-activation-therapy-depression-adults"
+    },
+    {
+     "title": "Dave Mustaine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Dave_Mustaine"
+    },
+    {
+     "title": "Set the World Afire (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Set_the_World_Afire"
+    },
+    {
+     "title": "Megadeth release with sales figure (PR Newswire)",
+     "url": "https://prnewswire.com/news-releases/global-metal-pioneers-megadeth-wrap-up-the-year-with-grammy-nomination-lifetime-achievement-award-and-tv-performance-300381826.html"
+    }
+   ],
+   "lesson": "Motivation often follows a start instead of preceding it. Make the first step small and safe, then check your direction.",
+   "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Do Something First",
+   "story": "Most of us picture a neat order: first we feel inspired, then we act. Manson says the arrow also runs the other way. Act, even badly, and the action produces a little energy, which makes the next action easier.\n\nSo when you are stuck, shrink the first step until it is almost silly. Do not write the report; write one rough heading. Do not clean the house; clear one chair. Manson says he used this as a consultant with clients frozen by fear or apathy, and uses it on his own projects. The bar for success is simply that something got done. That removes much of the fear, because a tiny draft cannot ruin much.\n\nThere is a respectable cousin of this idea in psychology. A treatment for depression called behavioral activation has people schedule activities without waiting to feel like it. A Cochrane review found it may be effective for adults, with certainty mostly low to moderate. That studied a structured therapy, not Manson's slogan, so it supports the general direction only.\n\nAction is not automatically wise. Motion can be a way to avoid thinking: answering easy email instead of facing the hard call, or rushing into a purchase. Some steps cannot be undone, so those deserve a pause. Exhaustion may need sleep rather than a push. And if nothing moves for weeks, the obstacle may be health, money or a task that should be dropped.\n\nUse the principle for starts that are small, safe and reversible. After ten minutes, look up and ask whether this is the right direction.",
+   "try": "Choose a stalled task and work on its smallest possible piece for five minutes.",
+   "anecdote": {
+    "title": "A bus ride and a new band",
+    "fromBook": true,
+    "text": "On April 11, 1983, in New York, Metallica fired guitarist Dave Mustaine before recording its first album. Drinking, drugs, aggression and clashes with bandmates lay behind it. He was put on a Greyhound bus home to Los Angeles.\n\nHe did not wait to feel better. During that long ride he scribbled lyric ideas on a cake wrapper, ideas that later became the song \"Set the World Afire.\" Back in California he tried one band that did not last, then teamed up with bassist David Ellefson and built Megadeth. The group has sold more than 38 million albums, by its own publicity.\n\nManson tells the story for a different reason. Mustaine's measure of success was Metallica, which grew even bigger, so by that yardstick he could still feel he had lost. In the 2004 film Some Kind of Monster, he spoke to drummer Lars Ulrich with obvious pain.\n\nBe fair to him. Mustaine has said the film set him up, showing only a few minutes of a much longer session against his wishes. One clip cannot sum up how anyone feels about a life. Still, the two halves make a useful pair. Action can carry you a long way from a bad day. It does not choose the yardstick you use when you get there."
+   },
+   "image": "media/book-subtle-art-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Do Something First",
+    "ID": "book-subtle-art-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Subtle Art of Not Giving a F*ck by Mark Manson (2016), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-subtle-art-4.m4a",
+   "secs": 187
+  },
+  {
    "id": "book-talking-to-strangers-1",
    "type": "idea",
    "category": "Books",
@@ -20452,667 +21663,673 @@
    "secs": 184
   },
   {
-   "id": "history-gutenberg-bible",
+   "id": "history-terracotta-army",
    "type": "text",
    "category": "History",
-   "title": "The Bible That Came Off a Press",
-   "hook": "Around 1455, a shop in Mainz made books no scribe could match for speed.",
-   "year": "c. 1455",
+   "title": "The Well That Hit an Army",
+   "hook": "Farmers wanted water. They found soldiers made of clay, thousands of them.",
+   "year": "210 BC\u20131974",
    "added": "2026-12-27",
    "tags": [
-    "gutenberg",
-    "printing",
-    "mainz",
-    "books",
-    "invention"
+    "terracotta army",
+    "china",
+    "qin shi huang",
+    "archaeology",
+    "xian"
    ],
    "sources": [
     {
-     "title": "Morgan Library: The Invention of Printing",
-     "url": "https://www.themorgan.org/collections/works/gutenberg/invention-of-printing"
+     "title": "UNESCO: Mausoleum of the First Qin Emperor",
+     "url": "https://whc.unesco.org/en/list/441"
     },
     {
-     "title": "HISTORY: 7 Things You May Not Know About the Gutenberg Bible",
-     "url": "https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible"
+     "title": "Smithsonian Magazine: Terra-Cotta Soldiers on the March",
+     "url": "https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/"
     },
     {
-     "title": "Library of Congress blog: The Man Behind the Bible",
-     "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/"
+     "title": "HISTORY: Xi'an Tombs",
+     "url": "https://www.history.com/topics/ancient-china/xian-tombs"
     },
     {
-     "title": "Library of Congress Information Bulletin: the Library's Gutenberg Bible",
-     "url": "https://loc.gov/loc/lcib/9621/bible.html"
+     "title": "Scientific Reports via PMC: mercury over the Qin mausoleum",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949"
     }
    ],
-   "lesson": "A breakthrough can change the world and still leave its maker broke. Building something is one job. Keeping control of it is another.",
+   "lesson": "Big discoveries can sit under ordinary ground. And when you cannot yet study something without damaging it, waiting is a real choice, not a failure.",
    "meta": {
-    "Story": "The Bible That Came Off a Press",
-    "ID": "history-gutenberg-bible",
+    "Story": "The Well That Hit an Army",
+    "ID": "history-terracotta-army",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/52002339/); Library of Congress (https://www.loc.gov/item/2025704881/); Library of Congress (https://www.loc.gov/item/52002339/); Library of Congress (https://www.loc.gov/item/2016817890/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
-   },
-   "gallery": [
-    {
-     "src": "media/history-gutenberg-bible-0.jpg",
-     "caption": "The Library of Congress's vellum Gutenberg Bible, printed in Mainz around 1455.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/52002339/"
-     }
-    },
-    {
-     "src": "media/history-gutenberg-bible-1.jpg",
-     "caption": "A passage from the first printed Bible, reproduced on a British Museum postcard.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2025704881/"
-     }
-    },
-    {
-     "src": "media/history-gutenberg-bible-2.jpg",
-     "caption": "The opening of Genesis in the Library of Congress's copy.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/52002339/"
-     }
-    },
-    {
-     "src": "media/history-gutenberg-bible-3.jpg",
-     "caption": "\"The Printing Press,\" John W. Alexander's 1896 mural at the Library of Congress.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2016817890/"
-     }
-    }
-   ],
-   "body": [
-    "Around 1455, something strange went on display in Germany. It was a set of sample pages from a Bible. The letters were sharp, black and remarkably even. No tired scribe had copied them by hand. A man named Johannes Gutenberg had printed them in the city of Mainz. A visitor who saw the sheets, the future Pope Pius II, wrote to a cardinal to praise how clean and correct they were.",
-    "Until then, a book in Europe was usually copied one letter at a time. A single large Bible could take a very long time to finish. Every new copy meant starting over, with fresh chances for mistakes. A skipped line or a wrong word could travel from one copy to the next. Books were slow to make and costly to own.",
-    "Gutenberg's answer was to break the page into pieces. He cast small metal letters, one character to a piece, and set them side by side into lines and columns. His set ran to about 270 different characters, with joined letters and abbreviations so the page would look like fine handwriting. When a page was done, the pieces could be sorted and used again.",
-    "Metal type was only part of it. The watery ink of scribes did not suit the job, so he used an oil-based ink. And to push paper against the type, he most likely used a screw press, a machine already familiar to winemakers and papermakers. None of these was enough alone. The achievement was making type, ink and press work together, page after page.",
-    "He was not the first person anywhere to print with metal type. A Korean book called the Jikji was printed that way in 1377. But Gutenberg's system spread through Europe and changed how knowledge moved there. Once a page was set in type, a shop could pull sheet after sheet from it, each one matching the last.",
-    "His great Bible was a huge undertaking. Most copies ran 1,286 pages, bound in two volumes. Historians estimate he made about 180 copies, most on paper and the rest on vellum, which is prepared animal skin. A single vellum copy took the skins of roughly 170 calves. Yet the printed pages still looked much like a manuscript. Initials and other decoration could be added by hand, so that each copy had a character of its own.",
-    "Then came the hard part. Gutenberg had borrowed heavily from a businessman named Johann Fust. In 1455, Fust sued to get his money back and won. Gutenberg had to give up printing equipment to him. Fust now had tools that Gutenberg had built his hopes on. The man behind one of the most famous books on Earth came out of the project in deep financial trouble.",
-    "Today only 49 copies are known to survive, and fewer than half are complete. The Library of Congress owns one on vellum, one of just three perfect vellum copies known. Congress voted to buy it in 1930. You can still see it in Washington, its black ink still dark on pages more than five centuries old. The shop's work outlasted the quarrel over who would be paid for it."
-   ],
-   "minutes": 2,
-   "audio": "media/history-gutenberg-bible.m4a",
-   "secs": 215
-  },
-  {
-   "id": "space-apollo-11-landing",
-   "type": "text",
-   "category": "Space",
-   "title": "Apollo 11: Seconds to Spare",
-   "hook": "Alarms were flashing and fuel was running low as Eagle searched for a place to land.",
-   "year": "1969",
-   "added": "2026-12-27",
-   "tags": [
-    "apollo-11",
-    "moon-landing",
-    "nasa",
-    "armstrong",
-    "aldrin"
-   ],
-   "sources": [
-    {
-     "title": "NASA: Apollo 11 Lunar Surface Journal, The First Lunar Landing",
-     "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html"
-    },
-    {
-     "title": "NASA: Apollo Expeditions to the Moon, chapter 11",
-     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html"
-    },
-    {
-     "title": "HISTORY: Armstrong walks on the moon",
-     "url": "https://www.history.com/this-day-in-history/July-20/armstrong-walks-on-moon"
-    },
-    {
-     "title": "PBS NewsHour: Apollo 11's message of peace",
-     "url": "https://www.pbs.org/newshour/science/apollo-11-carried-a-message-of-peace-to-the-moon-but-neil-and-buzz-almost-forgot-to-leave-it-behind"
-    },
-    {
-     "title": "NASA JPL: Apollo 11 experiment still going",
-     "url": "https://www.jpl.nasa.gov/news/apollo-11-experiment-still-going-strong-after-35-years/"
-    }
-   ],
-   "lesson": "Alarms are not all equal. A team that has studied them in advance can tell which one means stop and which one means keep going.",
-   "meta": {
-    "Story": "Apollo 11: Seconds to Spare",
-    "ID": "space-apollo-11-landing",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Space",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/as11-40-5877); NASA (https://images.nasa.gov/details/as11-44-6581); NASA (https://images.nasa.gov/details/as11-40-5927); NASA (https://images.nasa.gov/details/as11-40-5948)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
-   },
-   "gallery": [
-    {
-     "src": "media/space-apollo-11-landing-0.jpg",
-     "caption": "An astronaut's bootprint in the lunar soil, July 20, 1969.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/as11-40-5877"
-     }
-    },
-    {
-     "src": "media/space-apollo-11-landing-1.jpg",
-     "caption": "The lunar module Eagle in flight, seen from the command ship.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/as11-44-6581"
-     }
-    },
-    {
-     "src": "media/space-apollo-11-landing-2.jpg",
-     "caption": "Aldrin unpacks experiments from Eagle's descent stage.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/as11-40-5927"
-     }
-    },
-    {
-     "src": "media/space-apollo-11-landing-3.jpg",
-     "caption": "Experiments set out on the Sea of Tranquility, with Eagle behind.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/as11-40-5948"
-     }
-    }
-   ],
-   "body": [
-    "On July 20, 1969, with two men descending toward the Moon, the computer on their spacecraft raised an alarm. The code was 1202. Neil Armstrong and Buzz Aldrin were inside the lunar module, Eagle, and the ground was coming up. Michael Collins circled overhead in the command ship. There was no runway below, no one to help, and very little room for a mistake.",
-    "The number meant the computer had more work than it could finish in time. That sounds like a reason to quit. But the computer was built to drop less urgent jobs and keep doing the vital ones. In Houston, guidance officer Steve Bales and his support team judged that the landing was not in danger. The answer went up: go.",
-    "Then it happened again. Another overflow code, 1201, appeared, along with more alarms. Each time, Houston said to continue. The people on the ground had to decide in seconds, while the lander kept falling toward the surface. A wrong call one way could have ended the attempt for nothing. A wrong call the other way could have cost two lives.",
-    "There was a second problem, and it was outside the window. The automatic system was steering Eagle toward a large crater ringed with boulders. Armstrong took over and flew by hand, skimming past the rocks in search of smoother ground. That used extra time, and time meant fuel. There was no extra fuel to be had and no way to circle back for another try.",
-    "Mission Control began counting down what was left. Shortly before touchdown came the call: 30 seconds. Later analysis showed a low-fuel sensor had tripped early, so there was somewhat more in the tanks. The crew and controllers did not know that then. At last Armstrong's voice came through: \"Houston, Tranquility Base here. The Eagle has landed.\"",
-    "Hours later, at about 10:56 p.m. Eastern time, Armstrong stepped off the ladder. \"That's one small step for man, one giant leap for mankind,\" listeners heard. He later said he meant \"a man.\" Aldrin soon joined him. Hundreds of millions of people watched the grainy television pictures.",
-    "The two worked quickly. They planted a flag, gathered rocks and set out experiments, moving through a gray landscape under a black sky. When they left, much of their gear stayed behind. A plaque on Eagle's lower stage reads in part, \"We came in peace for all mankind.\" A small silicon disc carried messages from leaders around the world. They also brought mementos honoring astronauts and cosmonauts who had died, along with a tiny gold olive branch.",
-    "One item is still working. It is a panel of 100 small prisms that bounces light back the way it came. It needs no power. Observatories on Earth fire lasers at it and time the return, measuring the distance to the Moon to within about an inch. More than half a century later, long after the alarms went quiet, that small panel is still answering."
-   ],
-   "minutes": 2,
-   "audio": "media/space-apollo-11-landing.m4a",
-   "secs": 162
-  },
-  {
-   "id": "chicago-pile-1",
-   "type": "text",
-   "category": "Chicago",
-   "title": "The Reactor Under the Bleachers",
-   "hook": "Under a college football stand, a pile of black bricks began a chain reaction.",
-   "year": "1942",
-   "added": "2026-12-27",
-   "tags": [
-    "chicago",
-    "fermi",
-    "nuclear",
-    "manhattan-project",
-    "university-of-chicago"
-   ],
-   "sources": [
-    {
-     "title": "U.S. Department of Energy: The First Reactor",
-     "url": "https://www.energy.gov/ne/articles/first-reactor"
-    },
-    {
-     "title": "University of Chicago News: The first nuclear reactor, explained",
-     "url": "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained"
-    },
-    {
-     "title": "Argonne National Laboratory: 7 things about the first reactor",
-     "url": "https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor"
-    },
-    {
-     "title": "Library of Congress: B Reactor, Historic American Engineering Record",
-     "url": "https://www.loc.gov/item/wa0703/"
-    }
-   ],
-   "lesson": "Careful preparation makes room for bold steps. The team went forward slowly, with more than one way to stop.",
-   "meta": {
-    "Story": "The Reactor Under the Bleachers",
-    "ID": "chicago-pile-1",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Chicago",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
-   },
-   "gallery": [
-    {
-     "src": "media/chicago-pile-1-0.jpg",
-     "caption": "Workers stack a graphite reactor core at Hanford, about 1944, a larger successor to Chicago's pile.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/wa0703/"
-     }
-    },
-    {
-     "src": "media/chicago-pile-1-1.jpg",
-     "caption": "A 1945 cutaway view of the graphite pile inside Hanford's B Reactor.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/wa0703/"
-     }
-    },
-    {
-     "src": "media/chicago-pile-1-2.jpg",
-     "caption": "The front face of a Hanford reactor, 1945, with its rows of process tubes.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/wa0703/"
-     }
-    },
-    {
-     "src": "media/chicago-pile-1-3.jpg",
-     "caption": "A Hanford reactor control panel, 1945, where one operator set the rods.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/wa0703/"
-     }
-    }
-   ],
-   "body": [
-    "On December 2, 1942, one of the most important experiments of the century took place in a squash court. The court sat beneath the west stands of Stagg Field, the old football stadium at the University of Chicago. Outside, the city went about its wartime business. It was an odd place for such work, a room meant for a game, in the middle of a large city. Inside, a team led by the Italian physicist Enrico Fermi was trying to do something no one had done.",
-    "Before them stood a great stack of black graphite blocks with uranium set inside. It rose about 20 feet, in 57 layers. All told, it held some 380 tons of graphite and 22,000 uranium slugs. Workers had raised it in a matter of weeks. They called it simply the pile, because that is what it looked like: layer upon layer of blocks, stacked into a great rounded mound.",
-    "The idea was a chain reaction. When a uranium atom splits, it releases neutrons, which can split more atoms. Graphite slows the neutrons so they are more likely to do it. One split could lead to another, and that to more, each releasing energy. The question was whether the reaction could keep itself going, and whether people could control it. Theory said it should. No one had yet shown that it would.",
-    "Control came from rods that soaked up neutrons. With the rods in, the pile stayed quiet. Pull them out a little and the activity rose. The team also had backups. An emergency rod was ready to drop, held by a rope that a man could cut with an axe. Another group stood ready to flood the pile with a solution that would stop the reaction.",
-    "Fermi moved patiently. Each time a rod came out a little farther, he checked the instruments and compared them with what he expected before going on. The room waited. Then, in the afternoon, the neutron count kept climbing on its own. The pile had gone critical. It was the first controlled, self-sustaining nuclear chain reaction. It did not explode or glow. The signs were on the dials. For everyone watching, a line of readings had just turned an idea into a fact.",
-    "After about 28 minutes, the control rod went back in, at 3:53 p.m. Eugene Wigner produced a bottle of Chianti, and most of those present signed its label. The team numbered 49 people, including one woman, Leona Woods.",
-    "The news had to travel in secret. Arthur Compton telephoned a fellow leader of the war research effort, James Conant, and said, \"The Italian navigator has landed in the New World.\" Conant asked, \"How were the natives?\" It was a way of asking how things had gone without saying anything a stranger on the line could follow.",
-    "The pile was soon taken apart and moved outside the city, and far larger reactors rose at places like Hanford, Washington. The squash court and stands are gone now. A bronze sculpture by Henry Moore, called Nuclear Energy, marks the spot on Ellis Avenue, dedicated exactly 25 years after that quiet afternoon. People walking past on their way to the library cross ground where the atomic age began under a set of bleachers."
-   ],
-   "minutes": 2,
-   "audio": "media/chicago-pile-1.m4a",
-   "secs": 180
-  },
-  {
-   "id": "med-roentgen-xray",
-   "type": "text",
-   "category": "Medicine",
-   "title": "The Glow Across the Room",
-   "hook": "A screen lit up where nothing should have. Weeks later, we could see inside ourselves.",
-   "year": "1895\u20131901",
-   "added": "2026-12-27",
-   "tags": [
-    "x-rays",
-    "roentgen",
-    "radiation",
-    "medical-discovery",
-    "nobel"
-   ],
-   "sources": [
-    {
-     "title": "Linda Hall Library: Wilhelm R\u00f6ntgen",
-     "url": "https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2"
-    },
-    {
-     "title": "HISTORY: German scientist discovers X-rays",
-     "url": "https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays"
-    },
-    {
-     "title": "PubMed Central: early X-ray use and injuries",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/3520298"
-    }
-   ],
-   "lesson": "A new tool can spread faster than the knowledge of its dangers. Enthusiasm is not the same as safety.",
-   "meta": {
-    "Story": "The Glow Across the Room",
-    "ID": "med-roentgen-xray",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/92519048/); Library of Congress (https://www.loc.gov/item/2007680190/); Library of Congress (https://www.loc.gov/item/2022631910/); Library of Congress (https://www.loc.gov/item/2006685434/)",
+    "Photo sources": "Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Warriors_%26_Horses.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Restoration_Area.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army_Horses,_Pit_3.jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
    },
    "gallery": [
     {
-     "src": "media/med-roentgen-xray-0.jpg",
-     "caption": "X-ray of anatomist Albert von K\u00f6lliker's hand, made by R\u00f6ntgen in January 1896.",
+     "src": "media/history-terracotta-army-0.jpg",
+     "caption": "Clay soldiers and a horse standing between earth walls in Pit 1.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/92519048/"
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg"
      }
     },
     {
-     "src": "media/med-roentgen-xray-1.jpg",
-     "caption": "\"Look pleasant, please\": an 1896 cartoon about R\u00f6ntgen's new photography.",
+     "src": "media/history-terracotta-army-1.jpg",
+     "caption": "Restored soldiers and horses lined up in a trench in Pit 1.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2007680190/"
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Warriors_%26_Horses.jpg"
      }
     },
     {
-     "src": "media/med-roentgen-xray-2.jpg",
-     "caption": "A comic stereo card, \"Our Latest in X Rays,\" plays with the craze.",
+     "src": "media/history-terracotta-army-2.jpg",
+     "caption": "Figures in the Pit 1 restoration area, under the museum's huge roof.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2022631910/"
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Restoration_Area.jpg"
      }
     },
     {
-     "src": "media/med-roentgen-xray-3.jpg",
-     "caption": "A novelty \"X-Ray Photo\" card from the 1890s, pairing a woman with a skeleton view.",
+     "src": "media/history-terracotta-army-3.jpg",
+     "caption": "Clay horses in Pit 3, a smaller pit at the site.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2006685434/"
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army_Horses,_Pit_3.jpg"
      }
     }
    ],
    "body": [
-    "On the evening of November 8, 1895, a German physicist named Wilhelm R\u00f6ntgen saw something glow where nothing should have. He was working with a glass tube that fired electric discharges, and he had covered it with cardboard. Yet across the room, a screen coated with a fluorescent chemical began to shine. The cardboard should have kept any light from the tube out of the room.",
-    "Something invisible was getting out of the covered tube and crossing the room. R\u00f6ntgen did not know what it was. So he gave it the name scientists use for an unknown: X. A less careful person might have shrugged and moved on. He stayed with the puzzle.",
-    "He tested it carefully over the following weeks. The rays passed through paper and other materials, but some things blocked them more than others. On December 22, he aimed them at his wife's hand. The picture showed her bones, ghostly and clear, with her ring around one finger. It was a startling thing to see. The inside of a living body had appeared on a plate without anyone cutting it open.",
-    "On December 28, R\u00f6ntgen submitted a short paper about \"a new kind of rays.\" The news moved fast. In January 1896 he made an image of the hand of a colleague, the anatomist Albert von K\u00f6lliker, in front of an audience. K\u00f6lliker proposed calling them R\u00f6ntgen rays, and the room cheered.",
-    "Doctors and experimenters grabbed the idea almost at once. A dental X-ray was taken only about two weeks after the announcement, with an exposure of 25 minutes. By 1897, the rays were being used to help care for wounded soldiers. Surgeons could look for a bullet or a broken bone before picking up a knife. For a doctor, that was the difference between searching blindly and knowing where to go. Entertainers and cartoonists seized on them too.",
-    "But nobody yet understood what the rays did to living tissue. People sat under them for long stretches, because early pictures could need long exposures. The rays could not be seen or felt as they passed, so there was nothing to warn anyone to stop. In 1896, one experimenter at Vanderbilt lost a patch of hair about three weeks after an hour-long exposure. Others suffered burns and skin damage, sometimes showing up long after the exposure, which made the cause easy to miss. A later review counted 88 published injuries, 55 of them from 1896 alone.",
-    "Some paid far more. Clarence Dally, who worked with Thomas Edison's X-ray equipment, suffered terrible damage from heavy exposure and died of cancer in 1904.",
-    "In 1901, R\u00f6ntgen received the very first Nobel Prize in physics. His discovery remains one of medicine's most useful tools. Hospitals around the world rely on X-ray images every day. Today we use them with shields, short exposures and dose limits, lessons learned the hard way by the people who first looked inside. The same glow that surprised one man in a dark laboratory still helps find the break, the swallowed coin and the shadow in a lung."
+    "In March 1974, a few farmers near the Chinese city of Xi'an were digging a well. They were looking for water. What came up with the dirt was broken clay: pieces of a figure shaped like a man.",
+    "Archaeologists came to look. What they uncovered was an army. Rank after rank of life-size soldiers stood in long trenches, along with clay horses. Bronze chariots and real weapons turned up at the site too. The estimate most often given is about 8,000 soldiers, though that is a projection. Only a portion has been dug out, and many figures came out of the ground in pieces that had to be fitted back together. Putting a single soldier right is slow, careful work, a little like solving a puzzle with no picture on the box.",
+    "The army belongs to Qin Shi Huang, the ruler who in 221 BC joined China's warring states into its first unified empire. He took the title of first emperor. He also prepared for death on a giant scale. Work on his burial complex began in 246 BC, when he was still a young king, and by one estimate some 700,000 laborers worked on it over the decades. Many were forced to be there. He died in 210 BC. Afterward his dynasty quickly fell, and over the centuries the army was forgotten under the soil.",
+    "The soldiers are only the edge of it. The complex spreads over about 22 square miles, with hundreds of pits and structures. At its heart is a tall earthen mound, less than a mile from the museum that now covers the main pits. The mound still rises more than 160 feet above the ground, with the Lishan mountains behind it. Under that mound is the emperor's tomb.",
+    "Nobody has opened it. Chinese authorities have left it alone, out of respect and because digging could destroy what is inside. Once air, light and water reach ancient paint and wood, the damage can be fast and permanent.",
+    "So what is down there? An account written about a century after the emperor's death describes an underground palace, with a ceiling showing the heavens and rivers of flowing mercury below. It sounds like pure legend.",
+    "Science has found a hint that it may not be. Soil surveys on the mound measured unusually high levels of mercury. In 2016, researchers scanned the air above it with a laser instrument and found patches with more mercury vapor than normal. The amounts were small, and the authors warned that their estimates were rough. Still, the readings fit the old story better than anyone might expect.",
+    "That is not proof of rivers. No one has seen the chamber, and soil readings cannot show what shape the mercury takes, or how much remains.",
+    "For now, the army stands guard in the open, where visitors can look down on it. The man it was built to protect still lies out of sight, just as he planned, under a hill that a well digger could have walked past for years."
    ],
    "minutes": 2,
-   "audio": "media/med-roentgen-xray.m4a",
-   "secs": 196
+   "audio": "media/history-terracotta-army.m4a",
+   "secs": 194
   },
   {
-   "id": "animal-skylab-spiders",
+   "id": "space-hubble-deep-field",
    "type": "text",
-   "category": "Animals",
-   "title": "The Spider That Learned to Spin in Space",
-   "hook": "A teenager's question sent two spiders into orbit. Could they still build a web?",
-   "year": "1973",
+   "category": "Space",
+   "title": "Ten Days Staring at Nothing",
+   "hook": "Hubble aimed at a blank speck of sky. It came back crowded with galaxies.",
+   "year": "1995",
    "added": "2026-12-27",
    "tags": [
-    "spiders",
-    "skylab",
-    "nasa",
-    "student-science",
-    "animals-in-space"
+    "hubble",
+    "deep field",
+    "galaxies",
+    "astronomy",
+    "universe"
    ],
    "sources": [
     {
-     "title": "NASA: Judith's Web, student experiment aboard Skylab 3",
-     "url": "https://www.nasa.gov/image-article/judiths-web-student-experiment-aboard-skylab-3"
+     "title": "NASA Science: Hubble Deep Fields",
+     "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/"
     },
     {
-     "title": "NASA image: Arabella and her web (SL3-108-1307)",
-     "url": "https://images.nasa.gov/details/sl3-108-1307"
+     "title": "Wikipedia: Hubble Deep Field",
+     "url": "https://en.wikipedia.org/wiki/Hubble_Deep_Field"
     },
     {
-     "title": "NASA image: Arabella's first attempt (9513727)",
-     "url": "https://images.nasa.gov/details/9513727"
+     "title": "NASA image PIA12110: Hubble Deep Field",
+     "url": "https://images.nasa.gov/details/PIA12110"
     },
     {
-     "title": "Smithsonian Education: Spiders in Space",
-     "url": "https://smithsonianeducation.org/students/secrets_of_the_smithsonian/spiders_in_space.html"
-    },
-    {
-     "title": "Atlas Obscura: The spiders who spun in space",
-     "url": "https://atlasobscura.com/articles/objects-of-intrigue-the-spiders-who-spun-in-space"
+     "title": "NASA: Hubble Ultra Deep Field 2014 image",
+     "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
     }
    ],
-   "lesson": "A clumsy first try is not the verdict. Living things, including us, often need a little time to learn a new place.",
+   "lesson": "Looking carefully at something that seems empty can be worth the risk, especially when you share what you find so others can check it and build on it.",
    "meta": {
-    "Story": "The Spider That Learned to Spin in Space",
-    "ID": "animal-skylab-spiders",
+    "Story": "Ten Days Staring at Nothing",
+    "ID": "space-hubble-deep-field",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Animals",
+    "Type": "Article + gallery \u00b7 Space",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/sl3-108-1307); NASA (https://images.nasa.gov/details/9513727); NASA (https://images.nasa.gov/details/s73-34206); NASA (https://images.nasa.gov/details/0102080)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA12110); NASA (https://images.nasa.gov/details/9015550); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001061); NASA (https://images.nasa.gov/details/sts109-729-072)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/animal-skylab-spiders-0.jpg",
-     "caption": "Arabella at the center of a web she spun aboard Skylab, August 1973.",
+     "src": "media/space-hubble-deep-field-0.jpg",
+     "caption": "Part of the Hubble Deep Field: a 'blank' patch of sky full of galaxies.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/sl3-108-1307"
+      "url": "https://images.nasa.gov/details/PIA12110"
      }
     },
     {
-     "src": "media/animal-skylab-spiders-1.jpg",
-     "caption": "Arabella's first, uneven attempt at a web in weightlessness.",
+     "src": "media/space-hubble-deep-field-1.jpg",
+     "caption": "Hubble being deployed from the space shuttle Discovery, April 25, 1990.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/9513727"
+      "url": "https://images.nasa.gov/details/9015550"
      }
     },
     {
-     "src": "media/animal-skylab-spiders-2.jpg",
-     "caption": "A close view of Arabella, taken from Skylab's television camera.",
+     "src": "media/space-hubble-deep-field-2.jpg",
+     "caption": "The Hubble Ultra Deep Field, a later and deeper view, in its 2014 version.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/s73-34206"
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
      }
     },
     {
-     "src": "media/animal-skylab-spiders-3.jpg",
-     "caption": "NASA's chart for student experiment ED52, Web Formation.",
+     "src": "media/space-hubble-deep-field-3.jpg",
+     "caption": "Hubble, a small bright shape above Earth's edge, after servicing in March 2002.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/0102080"
+      "url": "https://images.nasa.gov/details/sts109-729-072"
      }
     }
    ],
    "body": [
-    "In the summer of 1973, a spider named Arabella found herself in a place no spider had ever had to understand. She was aboard Skylab, America's first space station, circling Earth. There was no up and no down. The crew had a whole laboratory to run, with the Sun and Earth to study. And the question riding on her eight legs had come from a high school student.",
-    "Judith Miles, 17, of Lexington, Massachusetts, had read a magazine article about spider behavior. NASA was inviting students to suggest experiments for Skylab. She asked whether a spider could spin a web without gravity. Her idea was one of just 25 chosen from more than 3,400 proposals. Science advisors at NASA's Marshall Space Flight Center helped turn it into hardware that could fly. One of them, Dr. Ray Gause, served as her advisor and even fed a housefly to Arabella before the mission.",
-    "It was a clever test. Orb-weaving spiders use gravity to get oriented, and a spider senses its own weight when deciding how thick to make its thread. The shape of the web also offers clues to how well the spider's nervous system is working. Researchers on Earth had already used webs to study how drugs affect spiders, because a troubled nervous system can show up as a troubled web. So the web would work like a report card. Take away weight, and what happens?",
-    "Two common cross spiders made the trip: Arabella and a second spider named Anita. They lived in a box fitted with cameras, so their work could be recorded. Each had been chosen for the same skill that garden spiders show every evening, turning loose threads into a neat wheel. A spider does this without lessons or plans. It follows habits shaped on a planet where a falling thread always falls the same way.",
-    "Arabella's first effort was a mess. The threads were uneven and tangled in places, the work of an animal that seemed thoroughly confused. Arabella had no way to know why her old habits were suddenly failing her. If the experiment had stopped there, the answer might have looked like no.",
-    "It did not stop there. By about her third day in space, Arabella was building webs that looked much like the ones spiders make on the ground. The pattern was back. One difference remained. Her thread was finer. Anita adapted too, and both spiders ended up spinning nearly Earth-like webs.",
-    "Neither spider made it home alive. Anita died during the last week of the 59-day mission. Their bodies are preserved in museum collections, small reminders of an unusual crew.",
-    "Judith's question got a clear answer. A spider does not need gravity to remember what a web should look like. It needs a little time to work out how to build one somewhere new. That answer came from a student who was curious enough to ask, and from a spider that kept spinning."
+    "In December 1995, one of the most sought-after telescopes ever built spent ten days staring at what looked like nothing.",
+    "The idea came from Robert Williams, who ran the Space Telescope Science Institute in Baltimore, the place that manages Hubble's science. Time on the telescope was precious, and astronomers competed hard for it. But the director had a share of his own, about 10 percent, to spend as he saw fit. In 1994 he saw pictures from Hubble's newer camera crowded with odd, faint objects, and wondered what a much longer exposure would show. Williams decided to put a large piece of it into one long look at an ordinary, empty-seeming patch of sky.",
+    "It was a gamble. A few years earlier, a respected group of astronomers, including John Bahcall, had argued that Hubble would not reveal galaxies that could not already be seen from the ground. The exposure might simply come back dark, and ten days of a very expensive machine would have been spent on nothing much.",
+    "His team chose the spot with care. It sat in Ursa Major, near the handle of the Big Dipper, well away from the crowded band of the Milky Way. It had no bright nearby objects to get in the way, and Hubble could watch it for long stretches without the Earth, sun or moon interfering. The team spent nearly a year getting ready, including test shots to make sure no big cluster of galaxies was hiding there. The patch was tiny, about the size of a pinhead held at arm's length.",
+    "Then Hubble stared. From December 18th to 28th, it took 342 separate exposures, collecting faint light orbit after orbit, about 150 trips around Earth in all. The camera recorded ultraviolet, blue, red and near-infrared light. Astronomers then combined the frames into a single image.",
+    "The empty patch was packed. There were spirals, ovals, ragged blobs and tiny red dots. In all, the field holds roughly 3,000 galaxies, and only a handful of the points of light are stars in our own galaxy. Many of those galaxies were about four billion times too faint for the human eye to see. Because their light had traveled for billions of years, the picture also showed what galaxies looked like long ago. A telescope that sees very faint things is also, in a way, looking back in time.",
+    "Williams also made another unusual choice. The data was released right away, so astronomers anywhere could start working on it. The results were presented to the public in January 1996.",
+    "Hubble went on to repeat the experiment in the southern sky in 1998. Then, with a better camera installed in 2002, it went deeper still. The Ultra Deep Field, unveiled in 2004, gathered about a million seconds of light from a patch in the southern constellation Fornax and found around 10,000 galaxies.",
+    "All of that was hiding in a speck of darkness you could cover with a pin. The only way to know it was there was to look, and to keep looking."
    ],
    "minutes": 2,
-   "audio": "media/animal-skylab-spiders.m4a",
-   "secs": 168
+   "audio": "media/space-hubble-deep-field.m4a",
+   "secs": 212
   },
   {
-   "id": "geo-sf-earthquake-1906",
+   "id": "chicago-loop-l-1897",
    "type": "text",
-   "category": "Geography",
-   "title": "The Quake Was Only the Start",
-   "hook": "Before dawn the ground broke. Then San Francisco burned for three days.",
-   "year": "1906",
+   "category": "Chicago",
+   "title": "The Loop That Still Goes Around",
+   "hook": "In 1897 Chicago put a ring of train tracks in the sky. It is still running.",
+   "year": "1897",
    "added": "2026-12-27",
    "tags": [
-    "earthquake",
-    "san-francisco",
-    "san-andreas-fault",
-    "fire",
-    "geology"
+    "chicago",
+    "the loop",
+    "elevated train",
+    "yerkes",
+    "transit"
    ],
    "sources": [
     {
-     "title": "UC Berkeley Seismology Lab: The 1906 Earthquake",
-     "url": "https://earthquakes.berkeley.edu/eqInfo/1906_quake.html"
+     "title": "Library of Congress HAER: Union Elevated Railroad, Union Loop",
+     "url": "https://www.loc.gov/item/il0389/"
     },
     {
-     "title": "USGS: Casualties and damage after the 1906 earthquake",
-     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php"
+     "title": "Encyclopedia of Chicago: Elevated Lines",
+     "url": "https://encyclopedia.chicagohistory.org/pages/1042.html"
     },
     {
-     "title": "USGS: Reid's elastic rebound theory",
-     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/reid.php"
+     "title": "WTTW: the Union Loop and Yerkes",
+     "url": "https://www.wttw.com/node/8124"
     },
     {
-     "title": "Exploratorium: Faultline, the science of the 1906 quake",
-     "url": "https://annex.exploratorium.edu/fault-line/great/science2.html"
+     "title": "WTTW: how the Loop got its name",
+     "url": "https://www.wttw.com/node/68"
     },
     {
-     "title": "California Geological Survey: The 1906 earthquake",
-     "url": "https://conservation.ca.gov/cgs/earthquakes/san-francisco"
+     "title": "Wikipedia: The Loop (CTA)",
+     "url": "https://en.wikipedia.org/wiki/The_Loop_(CTA)"
     }
    ],
-   "lesson": "The first blow is not always the worst one. Planning for what follows a disaster matters as much as surviving the start of it.",
+   "lesson": "Connecting things that already exist can matter as much as building something new. Public works can also be useful and still have a messy history worth remembering.",
    "meta": {
-    "Story": "The Quake Was Only the Start",
-    "ID": "geo-sf-earthquake-1906",
+    "Story": "The Loop That Still Goes Around",
+    "ID": "chicago-loop-l-1897",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Geography",
+    "Type": "Article + gallery \u00b7 Chicago",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2025662826/); Library of Congress (https://www.loc.gov/item/2007661285/); Library of Congress (https://www.loc.gov/item/2018695357/); Library of Congress (https://www.loc.gov/item/2013631261/)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2008679500/); Library of Congress (https://www.loc.gov/item/il0389/); Library of Congress (https://www.loc.gov/item/il0385/); Library of Congress (https://www.loc.gov/item/2016813808/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-loop-l-1897-0.jpg",
+     "caption": "Elevated trains run above Wabash Avenue, looking north from Adams Street, about 1900.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2008679500/"
+     }
+    },
+    {
+     "src": "media/chicago-loop-l-1897-1.jpg",
+     "caption": "A junction of the elevated tracks seen from above, with trains turning.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/il0389/"
+     }
+    },
+    {
+     "src": "media/chicago-loop-l-1897-2.jpg",
+     "caption": "Quincy station on Wells Street, part of the Loop since 1897.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/il0385/"
+     }
+    },
+    {
+     "src": "media/chicago-loop-l-1897-3.jpg",
+     "caption": "Elevated tracks and a signal tower over Wabash Avenue, around 1900.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016813808/"
+     }
+    }
+   ],
+   "body": [
+    "Every day, trains screech around a rectangle of steel above downtown Chicago. They have been doing it, in one form or another, since 1897.",
+    "Before then, getting downtown by elevated train was awkward. The first line, on the South Side, began running in 1892, in time to carry crowds headed to the World's Columbian Exposition. Other lines followed. But each one stopped short, at its own station on the edge of the business district. Riders climbed down and finished the trip on foot or by streetcar.",
+    "The obvious fix was to link them. The hard part was getting permission. Owners of buildings along downtown streets did not all want an iron structure, with rumbling trains, outside their windows. There were fights and lawsuits.",
+    "The man who pushed it through was Charles T. Yerkes, a financier who already controlled a large share of the city's streetcars and some of the elevated lines. He won over enough property owners, and the city, to build. His methods have a poor reputation. Accounts describe deception and bribery, and his dealings later helped drive him out of Chicago.",
+    "Still, the structure went up. Engineers ran tracks above Lake Street, Wabash Avenue, Van Buren Street and Wells Street, forming a box about 1.8 miles around. A bridge engineer named John Alexander Low Waddell is credited with the design: a long web of riveted steel standing on columns in the middle of busy streets, with stations perched above the traffic. In 1897, the Union Elevated Railroad opened. Trains from different parts of the city could now come in, circle the heart of downtown, and head back out. Four lines could finally deliver riders close to stores and offices. There was a catch. Yerkes charged the other companies to use his loop, and that cost found its way into fares.",
+    "Many people assume this is why downtown is called the Loop. The story is a little different. The name is usually traced to the loops made by cable cars that turned around downtown before the elevated existed. The big steel ring overhead then made the nickname stick, because you could see its edges just by looking up.",
+    "The new ring also shaped the city around it. The area inside it took its name, and the tracks still mark what many Chicagoans think of as downtown.",
+    "The separate companies did not stay separate forever. In 1911 they were brought together, and by 1913 riders could ride through downtown and transfer between routes. Over the years some stations were rebuilt or removed. There were once twelve on the Loop; now there are eight. Quincy is one of the originals. Today, five train lines use the tracks: Brown, Green, Orange, Pink and Purple.",
+    "More than a century later, the noise is the same complaint it always was. But look up at a train swinging around the corner, and you are watching an 1897 idea still doing its job."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-loop-l-1897.m4a",
+   "secs": 191
+  },
+  {
+   "id": "med-lind-scurvy",
+   "type": "text",
+   "category": "Medicine",
+   "title": "Two Sailors and a Bag of Oranges",
+   "hook": "A ship's surgeon tested six scurvy remedies. One worked. The Navy took 42 years.",
+   "year": "1747\u20131795",
+   "added": "2026-12-27",
+   "tags": [
+    "scurvy",
+    "james lind",
+    "clinical trial",
+    "vitamin c",
+    "royal navy"
+   ],
+   "sources": [
+    {
+     "title": "PubMed Central: James Lind and his trial on HMS Salisbury",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC539665"
+    },
+    {
+     "title": "U.S. Naval Institute, Naval History: Finding a Cure for Scurvy",
+     "url": "https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy"
+    },
+    {
+     "title": "Science History Institute: Albert Szent-Gy\u00f6rgyi",
+     "url": "https://www.sciencehistory.org/education/scientific-biographies/albert-szent-gyorgyi/"
+    },
+    {
+     "title": "Wikipedia: James Lind",
+     "url": "https://en.wikipedia.org/wiki/James_Lind"
+    },
+    {
+     "title": "Royal College of Surgeons of England: The many forms of sea sickness",
+     "url": "https://rcseng.ac.uk/library-and-publications/library/blog/the-many-forms-of-sea-sickness/"
+    },
+    {
+     "title": "Literary Hub: scurvy, limes and the gimlet",
+     "url": "https://lithub.com/how-trying-to-find-a-cure-for-scurvy-led-to-the-gimlet"
+    }
+   ],
+   "lesson": "A good test is only half the job. The result also has to be understood, explained clearly and acted on.",
+   "meta": {
+    "Story": "Two Sailors and a Bag of Oranges",
+    "ID": "med-lind-scurvy",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2009633680/); Library of Congress (https://www.loc.gov/item/2015650323/); Library of Congress (https://www.loc.gov/item/2005691174/); Library of Congress (https://www.loc.gov/item/2004670175/)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
    },
    "gallery": [
     {
-     "src": "media/geo-sf-earthquake-1906-0.jpg",
-     "caption": "Lincoln School and the Metropolitan Temple burn on Fifth Street, April 18, 1906.",
+     "src": "media/med-lind-scurvy-0.jpg",
+     "caption": "British warships and boats in the attack on Havana, 1762, fifteen years after Lind's trial.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2025662826/"
+      "url": "https://www.loc.gov/item/2009633680/"
      }
     },
     {
-     "src": "media/geo-sf-earthquake-1906-1.jpg",
-     "caption": "Smoke covers San Francisco on April 18, seen from the St. Francis Hotel.",
+     "src": "media/med-lind-scurvy-1.jpg",
+     "caption": "An 1854 cutaway of an American man-of-war: a crowded wooden world like the sailing navies.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2007661285/"
+      "url": "https://www.loc.gov/item/2015650323/"
      }
     },
     {
-     "src": "media/geo-sf-earthquake-1906-2.jpg",
-     "caption": "Ruins from Russian Hill to Telegraph Hill, published July 1906.",
+     "src": "media/med-lind-scurvy-2.jpg",
+     "caption": "Workers grading lemons by hand in Lamanda Park, California, 1923.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2018695357/"
+      "url": "https://www.loc.gov/item/2005691174/"
      }
     },
     {
-     "src": "media/geo-sf-earthquake-1906-3.jpg",
-     "caption": "The San Andreas fault seen from the air in California, photographed in 2012 or 2013.",
+     "src": "media/med-lind-scurvy-3.jpg",
+     "caption": "Rodney's British fleet defeats a Spanish fleet off Cape St. Vincent, a print of 1780.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2013631261/"
+      "url": "https://www.loc.gov/item/2004670175/"
      }
     }
    ],
    "body": [
-    "At 5:12 in the morning on April 18, 1906, much of San Francisco was still asleep. It was a Wednesday, and daylight had barely arrived. Then the ground began to heave. Walls cracked, chimneys toppled and brick fronts fell into the streets. It was one of the most violent earthquakes in American history, with a magnitude of about 7.9.",
-    "The break was enormous. About 270 miles of the San Andreas fault ripped, from San Juan Bautista in the south to Cape Mendocino far to the north. The two sides slid past each other. Near the town of Olema, the ground shifted about 20 feet. Fences and roads that had lined up the day before no longer met. A crack in the earth had become a measuring stick, and every broken fence line showed how far each side had traveled.",
-    "People who survived the shaking stepped outside to a damaged city. Many must have thought the worst was over. It was not.",
-    "Fires broke out, and the city had a terrible problem. The quake had broken the water mains. A major line bringing water from Crystal Springs had been pulled apart. With little water to fight them, the fires spread. For three days they moved through the city, block after block. The flames did far more damage than the earthquake itself. They burned about 4.7 square miles. Smoke rose so high and wide that photographs show the whole skyline disappearing into it. A city that had withstood the shaking in many places could not withstand the heat.",
-    "By the end, about 28,000 buildings were gone. Roughly 225,000 people had no home, out of a population of about 400,000. Families camped wherever they could find open ground, with what they had managed to carry, and waited to see what was left of their streets. Losses from the quake and fire together were estimated at about $400 million in 1906 dollars.",
-    "Counting the dead proved harder than counting buildings. The death toll is still uncertain. An Army report counted 498 dead in San Francisco, and for years the accepted figures stayed far lower than the truth. Later researchers combed records and estimated more than 3,000 deaths across the region, directly or indirectly. Even that may not be complete.",
-    "While people cleared the rubble, scientists went to work. They traced the broken ground and compared surveys of the land made before and after. A geologist named Harry Fielding Reid studied how much the ground had moved, and in what direction. He argued that the rock on each side of the fault had been slowly bending for years, storing strain like a stretched spring. When the fault finally gave way, the rock snapped back and released it.",
-    "He called the idea elastic rebound, and it became a foundation of modern earthquake science. The city rebuilt. The fault is still there, and the plates that loaded it are still moving. What Reid understood in 1910 is why Californians are told to prepare, not to wonder whether it can happen again."
+    "In the spring of 1747, sailors on a British warship were falling apart. Their gums swelled and bled. They were weak and exhausted. Scurvy was one of the great killers of long voyages, and nobody knew what caused it.",
+    "The ship was HMS Salisbury, patrolling the Bay of Biscay. Its surgeon, James Lind, decided to stop guessing and compare. About eight weeks after leaving port, he picked 12 men with similar cases of scurvy, out of the 30 or 40 who had it. He put them in the same part of the ship and fed them the same basic diet. That detail matters. If everything else matched, then a difference between the men was more likely to come from the one thing he changed.",
+    "Then he divided them into six pairs, and gave each pair something different. One got cider. Another got a weak dose of sulfuric acid, a popular medicine then. Others got vinegar, sea water, or a paste of spices and other ingredients. The last pair got two oranges and a lemon every day.",
+    "The difference was hard to miss, even though the fruit ran out after about six days. The two men eating fruit recovered quickly. One was soon fit for duty, and the other was well enough to help nurse the rest.",
+    "It looks like the end of the story. It wasn't. Lind published his Treatise on the scurvy in 1753, but the experiment took up only a few paragraphs of a very long book. He tried to fit the result into the medical theories of the day, and listed poor diet as just one cause among several. He also boiled citrus juice into a syrup that would keep. Heating destroyed much of the very thing that made it work, so the syrup disappointed.",
+    "The Royal Navy was slow, too. It was a cautious, top-down organization, and other remedies were cheaper. Not until 1795, 42 years after the book, did it order a daily ration of lemon juice for its sailors: three-quarters of an ounce. A physician named Gilbert Blane, who pushed for it, had it mixed into the men's grog so they would actually drink it.",
+    "Scurvy faded from the fleet. The demand was enormous. In 1804 alone, the Navy went looking for 50,000 gallons. By the mid-1800s it had switched from Mediterranean lemons to limes from its Caribbean colonies, which turned out to have much less vitamin C. For the men at sea, a little sour juice in the daily drink had become an ordinary part of life.",
+    "Why fruit worked stayed a mystery for a very long time. In 1928 the scientist Albert Szent-Gy\u00f6rgyi isolated a mysterious acid, and by 1932 it was shown to be vitamin C. He received a Nobel Prize in 1937.",
+    "Lind's trial was tiny, with only two men eating the fruit. Yet it asked the right question in the right way: give similar people different things, and watch what happens. Medicine still works like that today."
    ],
    "minutes": 2,
-   "audio": "media/geo-sf-earthquake-1906.m4a",
-   "secs": 169
+   "audio": "media/med-lind-scurvy.m4a",
+   "secs": 161
   },
   {
-   "id": "inv-transistor-1947",
+   "id": "inv-first-phone-call-1876",
    "type": "text",
    "category": "Inventions",
-   "title": "The Crude Little Triangle",
-   "hook": "A plastic wedge and some gold at Bell Labs ended the reign of the vacuum tube.",
-   "year": "1947\u20131956",
+   "title": "Mr. Watson, Come Here",
+   "hook": "Three days after getting a patent, Bell finally heard his machine work.",
+   "year": "1876",
    "added": "2026-12-27",
    "tags": [
-    "transistor",
-    "bell-labs",
-    "electronics",
-    "vacuum-tube",
-    "invention"
+    "telephone",
+    "alexander graham bell",
+    "elisha gray",
+    "patents",
+    "1876"
    ],
    "sources": [
     {
-     "title": "Computer History Museum: Invention of the point-contact transistor",
-     "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+     "title": "Library of Congress: Bell's notebook, 1875-1876",
+     "url": "https://www.loc.gov/item/magbell.25300201/"
     },
     {
-     "title": "Computer History Museum: Conception of the junction transistor",
-     "url": "https://www.computerhistory.org/siliconengine/conception-of-the-junction-transistor/"
+     "title": "Oxford University Press blog: Bell's first telephone call",
+     "url": "https://blog.oup.com/2012/03/alexander-graham-bell-first-telephone-call/"
     },
     {
-     "title": "APS News: This Month in Physics History",
-     "url": "https://www.aps.org/apsnews/2000/11/this-month-in-physics-history"
+     "title": "Wikipedia: Gray and Bell telephone controversy",
+     "url": "https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy"
     },
     {
-     "title": "IEEE Spectrum: Honoring the trailblazing transistor",
-     "url": "https://spectrum.ieee.org/honoring-the-trailblazing-transistor"
+     "title": "Smithsonian Magazine: Bell at the Centennial Exhibition",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/everyone-wanted-alexander-graham-bell-to-debut-the-telephone-at-the-philadelphia-centennial-exhibition-he-almost-avoided-it-entirely-180989016/"
     },
     {
-     "title": "Computer History Museum: What happened on December 23rd",
-     "url": "https://www.computerhistory.org/tdih/december/23/"
+     "title": "Library of Congress Magazine: Inventing Telephones at the Centennial",
+     "url": "https://lcm.loc.gov/issue/may-june-2026/inventing-telephones-at-the-centennial/"
     }
    ],
-   "lesson": "A first version is allowed to be clumsy. What matters is that it shows the thing can be done, so others can make it better.",
+   "lesson": "An idea often arrives in more than one mind. Finishing, documenting and showing it can matter as much as thinking of it, and history is rarely as tidy as the legend.",
    "meta": {
-    "Story": "The Crude Little Triangle",
-    "ID": "inv-transistor-1947",
+    "Story": "Mr. Watson, Come Here",
+    "ID": "inv-first-phone-call-1876",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Inventions",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg); Library of Congress (https://www.loc.gov/item/2016885631/); NASA (https://images.nasa.gov/details/GRC-1955-C-39782); NASA (https://images.nasa.gov/details/GRC-2011-C-03754)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/magbell.25300201/); Library of Congress (https://www.loc.gov/item/magbell.27300105/); Library of Congress (https://www.loc.gov/item/2001702133/); Library of Congress (https://www.loc.gov/item/2014645960/)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
    },
    "gallery": [
     {
-     "src": "media/inv-transistor-1947-0.jpg",
-     "caption": "A replica of the first transistor, at a computer museum in Paderborn, Germany.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg"
-     }
-    },
-    {
-     "src": "media/inv-transistor-1947-1.jpg",
-     "caption": "A vacuum tube marked as property of American Telephone and Telegraph, about 1921.",
+     "src": "media/inv-first-phone-call-1876-0.jpg",
+     "caption": "Bell's notebook for March 10, 1876, with a sketch and the famous sentence.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2016885631/"
+      "url": "https://www.loc.gov/item/magbell.25300201/"
      }
     },
     {
-     "src": "media/inv-transistor-1947-2.jpg",
-     "caption": "Operators at a vacuum-tube computer, the ERA 1103, in 1955.",
+     "src": "media/inv-first-phone-call-1876-1.jpg",
+     "caption": "Bell's later sketch of what he recalled as his first telephones.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/GRC-1955-C-39782"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/magbell.27300105/"
      }
     },
     {
-     "src": "media/inv-transistor-1947-3.jpg",
-     "caption": "Two modern semiconductor wafers held at NASA's Glenn Research Center.",
+     "src": "media/inv-first-phone-call-1876-2.jpg",
+     "caption": "The Main Building of the 1876 Centennial Exhibition in Philadelphia.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/GRC-2011-C-03754"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001702133/"
+     }
+    },
+    {
+     "src": "media/inv-first-phone-call-1876-3.jpg",
+     "caption": "A crowd in Salem, Massachusetts, watches a telephone demonstration linked to Boston, 1877.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014645960/"
      }
     }
    ],
    "body": [
-    "In December 1947, two scientists at Bell Labs built something that looked like a school project. It was a small plastic triangle with strips of gold foil, pressed against a lump of germanium. John Bardeen and Walter Brattain's crude little device could make an electric signal stronger. That simple trick, making a small signal into a bigger one, would reshape the modern world. Nothing about the gadget on the bench suggested it.",
-    "Until then, the job belonged to the vacuum tube. A tube is a glass bulb with metal parts inside, and it controls electricity by sending it through empty space. Tubes made radios, long-distance telephone calls and early computers possible. For the telephone company that owned Bell Labs, boosting weak signals over long wires was everyday business.",
-    "But they were a headache. They were bulky and fragile. They needed a heated part to work, so they swallowed power and gave off heat. And that heated part eventually burned out. A machine filled with tubes was only as dependable as its weakest bulb, and every dead one had to be found and replaced.",
-    "Bell Labs wanted something better, something solid. Germanium is a semiconductor, a material that lets electricity through only under the right conditions. Bardeen and Brattain pressed two gold contacts very close together on its surface, held in place by the plastic wedge. By December 16, they had a working amplifier. It could boost a signal and send it out stronger. On December 23, they demonstrated it to the lab's officials, speaking into a microphone and letting the device make their voices louder. It had no vacuum tube, no glass bulb and no glowing filament. The work was done inside a small solid piece of material.",
-    "The news stayed private for months. Bell Labs announced the invention at a press conference in New York on June 30, 1948.",
-    "William Shockley, who led the research group, was not satisfied. The point-contact design was delicate and hard to manufacture reliably. In January 1948, he worked out a different idea: a sandwich of semiconductor layers, with no fragile points touching the surface. It was called the junction transistor. Turning it into a practical product took until 1951, when Bell Labs found processes that could make it in quantity.",
-    "The junction design became the basis of the bipolar transistors still used today, and other kinds of transistors followed. The change did not happen overnight, but the advantages were plain. Transistors had no heated part to burn out. They could be made very small, and they used far less power. That meant electronics could leave the big cabinet and go into a pocket, a car or a spacecraft.",
-    "In 1956, Bardeen, Brattain and Shockley shared the Nobel Prize in Physics. Today a single computer chip can hold billions of transistors. They are far smaller and work differently from the first one, but the family line runs straight back to a crude plastic triangle on a lab bench, just before Christmas."
+    "On the evening of March 10, 1876, Alexander Graham Bell shouted a sentence into a mouthpiece. In another room, behind closed doors, his assistant Thomas Watson pressed the receiver to his ear. Nobody knew yet whether words could travel that way.",
+    "\"Mr. Watson, come here, I want to see you,\" Bell had called. Watson came. He said he had heard and understood the words. Bell wrote it all down in his notebook that day, with a sketch of the equipment. The transmitter was a simple-looking thing: a mouthpiece over a cup of liquid, wired to a receiver. As Bell spoke, the sound shook the parts and changed the current in the wire.",
+    "A popular version adds that Bell had just spilled acid and was calling for help. His notebook entry says nothing about a spill. It reads like a lab test: the two men swapped places, Watson read from a book, and Bell reported that the sound was loud but muffled. He caught only a word here and there, until one sentence came through clearly.",
+    "Three days earlier, on March 7, the government had granted Bell a patent. The timing of his application is still argued over. On February 14, Bell's lawyer delivered it to the Patent Office. The same day, an inventor named Elisha Gray filed a caveat, a formal notice that he was working on a similar idea and meant to file for a patent. Gray was an experienced electrical inventor, not a newcomer, and the overlap was no small matter.",
+    "Who got there first? Bell's fee was logged earlier that day, though Gray's side said his papers had arrived early and sat waiting. Years later, the patent examiner swore he had taken money from Bell and shown him Gray's papers. Bell denied it under oath, and the examiner had also sworn the opposite. In the long court fights, the courts sided with Bell. Historians still debate how much Bell may have learned from Gray's work.",
+    "Winning on paper was not the same as convincing the world. That summer, Philadelphia held the Centennial Exhibition, a huge fair for the nation's hundredth birthday. Bell was busy with exams in Boston and nearly stayed home.",
+    "On June 25, tired judges were working through the telegraph exhibits. Brazil's emperor, Dom Pedro the Second, who knew Bell, led them over to try the telephone. Bell spoke lines from Hamlet into the wire. Listening at the other end, the emperor exclaimed that it spoke. The judges crowded in to hear for themselves. The physicist later known as Lord Kelvin reported catching words, too. A machine that had worked between two rooms in a private lab now had witnesses whose opinions carried weight.",
+    "Gray was at the fair too, showing how wires could carry musical tones. He even came to listen to Bell's device.",
+    "The next year Bell was demonstrating the telephone to packed halls. It had all started with a short, practical request to a man one room away, carefully written down the same day."
    ],
    "minutes": 2,
-   "audio": "media/inv-transistor-1947.m4a",
-   "secs": 183
+   "audio": "media/inv-first-phone-call-1876.m4a",
+   "secs": 174
+  },
+  {
+   "id": "ocean-franklin-gulf-stream",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The River in the Ocean",
+   "hook": "Mail to America was weeks slow. A Nantucket sea captain knew why.",
+   "year": "1768\u20131978",
+   "added": "2026-12-27",
+   "tags": [
+    "gulf stream",
+    "benjamin franklin",
+    "ocean currents",
+    "maps",
+    "navigation"
+   ],
+   "sources": [
+    {
+     "title": "Library of Congress blog: Charting the Gulf Stream",
+     "url": "https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/"
+    },
+    {
+     "title": "Richardson (1980), Woods Hole: The Franklin and Folger charts",
+     "url": "https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf"
+    },
+    {
+     "title": "Founders Online: Franklin to Anthony Todd, October 29, 1768",
+     "url": "https://founders.archives.gov/documents/Franklin/01-15-02-0138"
+    },
+    {
+     "title": "Library of Congress: A chart of the Gulf Stream",
+     "url": "https://www.loc.gov/item/2004627238/"
+    }
+   ],
+   "lesson": "The person with the answer may not be the one with the title. Ask the people who do the work every day, and then make sure the right people actually listen.",
+   "meta": {
+    "Story": "The River in the Ocean",
+    "ID": "ocean-franklin-gulf-stream",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2004627238/); NASA (https://images.nasa.gov/details/sts046-86-064); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001761); Library of Congress (https://www.loc.gov/item/88696412/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-franklin-gulf-stream-0.jpg",
+     "caption": "A later printing of Franklin's Gulf Stream chart, with his remarks to navigators, 1786.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2004627238/"
+     }
+    },
+    {
+     "src": "media/ocean-franklin-gulf-stream-1.jpg",
+     "caption": "Florida, the Bahamas and the deep blue Gulf Stream, seen from the space shuttle in 1992.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/sts046-86-064"
+     }
+    },
+    {
+     "src": "media/ocean-franklin-gulf-stream-2.jpg",
+     "caption": "A NASA visualization of surface currents, showing the Gulf Stream's swirls, 2005 to 2007.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001761"
+     }
+    },
+    {
+     "src": "media/ocean-franklin-gulf-stream-3.jpg",
+     "caption": "The first Franklin-Folger chart, dated 1768 by the Library of Congress.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/88696412/"
+     }
+    }
+   ],
+   "body": [
+    "In the 1760s, a letter from England to America often seemed to drag its feet. Mail ships heading west took weeks longer than you would expect, and some merchant ships were beating them. The ocean, it turned out, was not the same in both directions. Somewhere out there, something was holding ships back.",
+    "The man puzzling over this in London was Benjamin Franklin, who was then a deputy postmaster general for the American colonies. He had wondered about slow voyages before. Back in 1746 he had guessed that the spin of the Earth made eastward trips quicker. In 1768, he put the question to a relative who knew the sea: his cousin Timothy Folger, a ship captain from Nantucket.",
+    "Folger had an answer. Nantucket men hunted whales, and whales gathered along the edges of a powerful warm current flowing north and east from the coast of America. Franklin knew it as the Gulf Stream. Whalers crossed it and skirted it so often that they knew its path by heart.",
+    "The British mail captains, Folger explained, were sailing straight into it. In places it pushed against them at around 3 miles an hour, and it could carry a drifting ship 60 to 70 miles in a single day. When the wind died, a ship could actually slide backward. Some crossings stretched to eight, nine or ten weeks. The whalers said they had even met these ships and advised the captains to get out of the current.",
+    "The fix was simple. Know where the river runs, and do not sail against it. Folger sketched the Stream on a chart and added directions for avoiding it. Franklin sent both to the secretary of the British Post Office and suggested copies be given to the mail captains. A chart was printed in London around 1769.",
+    "Then came the frustrating part. The captains largely ignored it. Advice from colonial fishermen did not carry much weight with men who considered themselves professionals.",
+    "Franklin did not drop the subject. Versions of the chart appeared again, including one he published in 1786, showing the current as a broad dark ribbon bending up the American coast and out into the Atlantic. Meanwhile, copies of that first London printing seemed to vanish. For many years it was considered lost.",
+    "In 1978, an oceanographer named Philip Richardson found two copies in the French national library in Paris. A third turned up the next year in London.",
+    "Today satellites can see the Gulf Stream's swirls and loops, which turn out to be far more restless than a neat ribbon. It meanders, throws off great rotating eddies, and shifts from week to week. Instruments on spacecraft can even measure the slight hills and dips in the sea surface that reveal where the water is moving. But the broad river on that old map is recognizably real. It was drawn from what working sailors had noticed, simply because they were out there watching the water."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-franklin-gulf-stream.m4a",
+   "secs": 170
+  },
+  {
+   "id": "animal-cher-ami",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Pigeon Behind the Legend",
+   "hook": "Cher Ami is famous for saving a lost battalion. The records are less certain.",
+   "year": "1918\u20132021",
+   "added": "2026-12-27",
+   "tags": [
+    "cher ami",
+    "carrier pigeon",
+    "world war i",
+    "lost battalion",
+    "myths"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine / National Museum of American History: Cher Ami",
+     "url": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/"
+    },
+    {
+     "title": "Wikipedia: Cher Ami",
+     "url": "https://en.wikipedia.org/wiki/Cher_Ami"
+    },
+    {
+     "title": "National Archives Prologue: The Carrier Pigeons",
+     "url": "https://prologue.blogs.archives.gov/2023/04/05/unsung-heroes-of-world-war-i-the-carrier-pigeons-2/"
+    }
+   ],
+   "lesson": "A good story can be partly true. Keep what the evidence shows, say what it does not, and the real animal is still remarkable.",
+   "meta": {
+    "Story": "The Pigeon Behind the Legend",
+    "ID": "animal-cher-ami",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2016651603/); Library of Congress (https://www.loc.gov/item/2014697657/); Library of Congress (https://www.loc.gov/item/2023637928/); Library of Congress (https://www.loc.gov/item/2014715433/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-cher-ami-0.jpg",
+     "caption": "Soldiers show a U.S. Army pigeon's wing with its identification stamp, 1918. Not Cher Ami.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016651603/"
+     }
+    },
+    {
+     "src": "media/animal-cher-ami-1.jpg",
+     "caption": "French soldiers load baskets of carrier pigeons onto a train at Dunkirk.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014697657/"
+     }
+    },
+    {
+     "src": "media/animal-cher-ami-2.jpg",
+     "caption": "A soldier tends a mobile pigeon loft built on a wagon.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2023637928/"
+     }
+    },
+    {
+     "src": "media/animal-cher-ami-3.jpg",
+     "caption": "Japanese army pigeon troops release birds beside their baskets, about 1922.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014715433/"
+     }
+    }
+   ],
+   "body": [
+    "In October 1918, a small gray bird with a shattered leg became one of the most famous heroes of the First World War. The story you may have heard is stirring. The true one is a little stranger.",
+    "Armies in that war relied on homing pigeons. Telephone wires could be cut, and runners could be shot. A pigeon released from the front would simply fly home to its loft, carrying a note in a tiny capsule. Crews in airplanes released them to report what they had seen. Tank crews used them to say how far they had advanced. Near the front, they traveled with the troops in mobile lofts, some made from converted wagons or even double-decker buses.",
+    "Early that October, in the Argonne forest of France, a group of American soldiers under Major Charles Whittlesey was cut off and surrounded. It became known as the Lost Battalion. By one count there were about 554 men. Then, on October 4th, American artillery began falling on them by mistake.",
+    "Whittlesey sent word back by pigeon. The note gave their position and ended with a plea: \"For heaven's sake stop it.\" The shelling eventually stopped. Help reached the survivors on the night of October 7th, and only about 194 men walked out.",
+    "The legend says Cher Ami, French for \"dear friend,\" carried that note through a storm of fire, arriving shot through the breast with the capsule dangling from a ruined leg. The bird's wounds were real. Cher Ami lived through them for months and died in June 1919. The Signal Corps gave the body to the Smithsonian, where it was mounted and put on display in 1921. Generations of visitors have stopped to look at the little one-legged bird and heard how it saved nearly two hundred men.",
+    "But when historians looked for proof that this pigeon carried that message, they could not find it. Even in 1920, a Signal Corps officer admitted he had no record showing it. Some researchers think Cher Ami was wounded on a different flight later that month. Newspaper accounts after the war added dramatic details, and the deeds of other injured birds may have been folded into one. That does not mean anyone's courage was invented. The soldiers in the ravine were real, the friendly fire was real, and so was the message. The weak link is the name on the bird that carried it.",
+    "There was one more surprise. Army records had listed Cher Ami as a hen, yet the museum called the bird a male for a century. In 2021, scientists tested its DNA and settled it: Cher Ami was male.",
+    "So what is left? A commander's plea that really did fly out of that forest, and a pigeon that really did come home badly hurt. We cannot be sure they are the same flight. Both still happened. And far from the headlines, many other birds quietly did the same dangerous work, with no museum case and no name anyone remembers."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-cher-ami.m4a",
+   "secs": 187
   }
  ]
 }

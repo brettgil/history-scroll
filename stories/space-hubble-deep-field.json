@@ -1,0 +1,101 @@
+{
+  "id": "space-hubble-deep-field",
+  "type": "text",
+  "category": "Space",
+  "title": "Ten Days Staring at Nothing",
+  "hook": "Hubble aimed at a blank speck of sky. It came back crowded with galaxies.",
+  "year": "1995",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "hubble",
+    "deep field",
+    "galaxies",
+    "astronomy",
+    "universe"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA Science: Hubble Deep Fields",
+      "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/"
+    },
+    {
+      "title": "Wikipedia: Hubble Deep Field",
+      "url": "https://en.wikipedia.org/wiki/Hubble_Deep_Field"
+    },
+    {
+      "title": "NASA image PIA12110: Hubble Deep Field",
+      "url": "https://images.nasa.gov/details/PIA12110"
+    },
+    {
+      "title": "NASA: Hubble Ultra Deep Field 2014 image",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
+    }
+  ],
+  "lesson": "Looking carefully at something that seems empty can be worth the risk, especially when you share what you find so others can check it and build on it.",
+  "claims": [
+    "Robert Williams, director of the Space Telescope Science Institute, used part of his discretionary observing time, about 10 percent of Hubble's time, and released the data immediately (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/)",
+    "342 exposures taken December 18-28, 1995, over 10 days and about 150 orbits, at wavelengths of 300, 450, 606 and 814 nm (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/; https://en.wikipedia.org/wiki/Hubble_Deep_Field)",
+    "In 1994 Williams saw WFPC2 images full of unusual objects; the team spent nearly a year preparing, with test exposures (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/)",
+    "The patch is in Ursa Major near the handle of the Big Dipper, away from the Milky Way's plane, about the size of a pinhead at arm's length (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/)",
+    "About 3,000 galaxies; fewer than twenty foreground stars (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/; https://en.wikipedia.org/wiki/Hubble_Deep_Field)",
+    "A 1990 Science paper co-written by John Bahcall argued Hubble would not reveal galaxies not already seen from the ground (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/)",
+    "Results released in January 1996 at an American Astronomical Society meeting (https://en.wikipedia.org/wiki/Hubble_Deep_Field)",
+    "Hubble Deep Field South was observed in 1998 in Tucana (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/)",
+    "The Ultra Deep Field, a million-second exposure released in 2004 with the Advanced Camera for Surveys in Fornax, holds about 10,000 galaxies (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/)"
+  ],
+  "body": [
+    "In December 1995, one of the most sought-after telescopes ever built spent ten days staring at what looked like nothing.",
+    "The idea came from Robert Williams, who ran the Space Telescope Science Institute in Baltimore, the place that manages Hubble's science. Time on the telescope was precious, and astronomers competed hard for it. But the director had a share of his own, about 10 percent, to spend as he saw fit. In 1994 he saw pictures from Hubble's newer camera crowded with odd, faint objects, and wondered what a much longer exposure would show. Williams decided to put a large piece of it into one long look at an ordinary, empty-seeming patch of sky.",
+    "It was a gamble. A few years earlier, a respected group of astronomers, including John Bahcall, had argued that Hubble would not reveal galaxies that could not already be seen from the ground. The exposure might simply come back dark, and ten days of a very expensive machine would have been spent on nothing much.",
+    "His team chose the spot with care. It sat in Ursa Major, near the handle of the Big Dipper, well away from the crowded band of the Milky Way. It had no bright nearby objects to get in the way, and Hubble could watch it for long stretches without the Earth, sun or moon interfering. The team spent nearly a year getting ready, including test shots to make sure no big cluster of galaxies was hiding there. The patch was tiny, about the size of a pinhead held at arm's length.",
+    "Then Hubble stared. From December 18th to 28th, it took 342 separate exposures, collecting faint light orbit after orbit, about 150 trips around Earth in all. The camera recorded ultraviolet, blue, red and near-infrared light. Astronomers then combined the frames into a single image.",
+    "The empty patch was packed. There were spirals, ovals, ragged blobs and tiny red dots. In all, the field holds roughly 3,000 galaxies, and only a handful of the points of light are stars in our own galaxy. Many of those galaxies were about four billion times too faint for the human eye to see. Because their light had traveled for billions of years, the picture also showed what galaxies looked like long ago. A telescope that sees very faint things is also, in a way, looking back in time.",
+    "Williams also made another unusual choice. The data was released right away, so astronomers anywhere could start working on it. The results were presented to the public in January 1996.",
+    "Hubble went on to repeat the experiment in the southern sky in 1998. Then, with a better camera installed in 2002, it went deeper still. The Ultra Deep Field, unveiled in 2004, gathered about a million seconds of light from a patch in the southern constellation Fornax and found around 10,000 galaxies.",
+    "All of that was hiding in a speck of darkness you could cover with a pin. The only way to know it was there was to look, and to keep looking."
+  ],
+  "gallery": [
+    {
+      "caption": "Part of the Hubble Deep Field: a 'blank' patch of sky full of galaxies.",
+      "photo": "/home/user/work/photos/space-hubble-deep-field-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA12110"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL/STScI Hubble Deep Field Team"
+    },
+    {
+      "caption": "Hubble being deployed from the space shuttle Discovery, April 25, 1990.",
+      "photo": "/home/user/work/photos/space-hubble-deep-field-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/9015550"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The Hubble Ultra Deep Field, a later and deeper view, in its 2014 version.",
+      "photo": "/home/user/work/photos/space-hubble-deep-field-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
+      },
+      "license": "Public domain",
+      "author": "NASA/ESA"
+    },
+    {
+      "caption": "Hubble, a small bright shape above Earth's edge, after servicing in March 2002.",
+      "photo": "/home/user/work/photos/space-hubble-deep-field-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/sts109-729-072"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}

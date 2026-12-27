@@ -1,0 +1,105 @@
+{
+  "id": "inv-first-phone-call-1876",
+  "type": "text",
+  "category": "Inventions",
+  "title": "Mr. Watson, Come Here",
+  "hook": "Three days after getting a patent, Bell finally heard his machine work.",
+  "year": "1876",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "telephone",
+    "alexander graham bell",
+    "elisha gray",
+    "patents",
+    "1876"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Library of Congress: Bell's notebook, 1875-1876",
+      "url": "https://www.loc.gov/item/magbell.25300201/"
+    },
+    {
+      "title": "Oxford University Press blog: Bell's first telephone call",
+      "url": "https://blog.oup.com/2012/03/alexander-graham-bell-first-telephone-call/"
+    },
+    {
+      "title": "Wikipedia: Gray and Bell telephone controversy",
+      "url": "https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy"
+    },
+    {
+      "title": "Smithsonian Magazine: Bell at the Centennial Exhibition",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/everyone-wanted-alexander-graham-bell-to-debut-the-telephone-at-the-philadelphia-centennial-exhibition-he-almost-avoided-it-entirely-180989016/"
+    },
+    {
+      "title": "Library of Congress Magazine: Inventing Telephones at the Centennial",
+      "url": "https://lcm.loc.gov/issue/may-june-2026/inventing-telephones-at-the-centennial/"
+    }
+  ],
+  "lesson": "An idea often arrives in more than one mind. Finishing, documenting and showing it can matter as much as thinking of it, and history is rarely as tidy as the legend.",
+  "claims": [
+    "Bell's lawyer delivered his application and Gray's lawyer filed a caveat on February 14, 1876 (https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy)",
+    "Patent No. 174,465 was issued March 7, 1876 (https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy; https://blog.oup.com/2012/03/alexander-graham-bell-first-telephone-call/)",
+    "March 10, 1876: Bell's notebook records the words 'Mr. Watson - Come here - I want to see you' and that Watson came and repeated them (https://www.loc.gov/item/magbell.25300201/)",
+    "Watson was in another room with doors closed; Bell wrote that Watson's reading was loud but indistinct and muffled (https://www.loc.gov/item/magbell.25300201/)",
+    "The March 10 test used a liquid transmitter; whether it matched Gray's design is disputed (https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy)",
+    "Wilber's 1886 affidavit claimed he took money from Bell and showed him Gray's caveat; Bell denied it; he had earlier sworn the opposite; courts ruled for Bell (https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy)",
+    "June 25, 1876: at the Centennial Exhibition, Dom Pedro II heard Bell recite from Hamlet and exclaimed it speaks; Bell had nearly not attended (https://www.smithsonianmag.com/smithsonian-institution/everyone-wanted-alexander-graham-bell-to-debut-the-telephone-at-the-philadelphia-centennial-exhibition-he-almost-avoided-it-entirely-180989016/)",
+    "In 1877 Bell demonstrated the telephone at Lyceum Hall, Salem, in a link with Boston (https://www.loc.gov/item/2014645960/)",
+    "The physicist later known as Lord Kelvin reported hearing words at the Centennial; Gray was also there (https://lcm.loc.gov/issue/may-june-2026/inventing-telephones-at-the-centennial/)"
+  ],
+  "body": [
+    "On the evening of March 10, 1876, Alexander Graham Bell shouted a sentence into a mouthpiece. In another room, behind closed doors, his assistant Thomas Watson pressed the receiver to his ear. Nobody knew yet whether words could travel that way.",
+    "\"Mr. Watson, come here, I want to see you,\" Bell had called. Watson came. He said he had heard and understood the words. Bell wrote it all down in his notebook that day, with a sketch of the equipment. The transmitter was a simple-looking thing: a mouthpiece over a cup of liquid, wired to a receiver. As Bell spoke, the sound shook the parts and changed the current in the wire.",
+    "A popular version adds that Bell had just spilled acid and was calling for help. His notebook entry says nothing about a spill. It reads like a lab test: the two men swapped places, Watson read from a book, and Bell reported that the sound was loud but muffled. He caught only a word here and there, until one sentence came through clearly.",
+    "Three days earlier, on March 7, the government had granted Bell a patent. The timing of his application is still argued over. On February 14, Bell's lawyer delivered it to the Patent Office. The same day, an inventor named Elisha Gray filed a caveat, a formal notice that he was working on a similar idea and meant to file for a patent. Gray was an experienced electrical inventor, not a newcomer, and the overlap was no small matter.",
+    "Who got there first? Bell's fee was logged earlier that day, though Gray's side said his papers had arrived early and sat waiting. Years later, the patent examiner swore he had taken money from Bell and shown him Gray's papers. Bell denied it under oath, and the examiner had also sworn the opposite. In the long court fights, the courts sided with Bell. Historians still debate how much Bell may have learned from Gray's work.",
+    "Winning on paper was not the same as convincing the world. That summer, Philadelphia held the Centennial Exhibition, a huge fair for the nation's hundredth birthday. Bell was busy with exams in Boston and nearly stayed home.",
+    "On June 25, tired judges were working through the telegraph exhibits. Brazil's emperor, Dom Pedro the Second, who knew Bell, led them over to try the telephone. Bell spoke lines from Hamlet into the wire. Listening at the other end, the emperor exclaimed that it spoke. The judges crowded in to hear for themselves. The physicist later known as Lord Kelvin reported catching words, too. A machine that had worked between two rooms in a private lab now had witnesses whose opinions carried weight.",
+    "Gray was at the fair too, showing how wires could carry musical tones. He even came to listen to Bell's device.",
+    "The next year Bell was demonstrating the telephone to packed halls. It had all started with a short, practical request to a man one room away, carefully written down the same day."
+  ],
+  "gallery": [
+    {
+      "caption": "Bell's notebook for March 10, 1876, with a sketch and the famous sentence.",
+      "photo": "/home/user/work/photos/inv-first-phone-call-1876-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/magbell.25300201/"
+      },
+      "license": "Public domain",
+      "author": "Alexander Graham Bell"
+    },
+    {
+      "caption": "Bell's later sketch of what he recalled as his first telephones.",
+      "photo": "/home/user/work/photos/inv-first-phone-call-1876-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/magbell.27300105/"
+      },
+      "license": "Public domain",
+      "author": "Alexander Graham Bell"
+    },
+    {
+      "caption": "The Main Building of the 1876 Centennial Exhibition in Philadelphia.",
+      "photo": "/home/user/work/photos/inv-first-phone-call-1876-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2001702133/"
+      },
+      "license": "Public domain",
+      "author": "Currier & Ives"
+    },
+    {
+      "caption": "A crowd in Salem, Massachusetts, watches a telephone demonstration linked to Boston, 1877.",
+      "photo": "/home/user/work/photos/inv-first-phone-call-1876-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2014645960/"
+      },
+      "license": "Public domain",
+      "author": "From sketches by E. R. Morse"
+    }
+  ]
+}

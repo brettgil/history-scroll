@@ -1,0 +1,66 @@
+{
+  "id": "book-subtle-art-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Do Something First",
+  "hook": "Waiting to feel motivated can keep you waiting. A tiny action may come first.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "motivation",
+    "action",
+    "habits",
+    "mustaine",
+    "music",
+    "self-help"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Do Something Principle (Mark Manson)",
+      "url": "https://markmanson.net/do-something"
+    },
+    {
+      "title": "Behavioural activation for depression (Cochrane)",
+      "url": "https://www.cochrane.org/CD013305/DEPRESSN_behavioural-activation-therapy-depression-adults"
+    },
+    {
+      "title": "Dave Mustaine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dave_Mustaine"
+    },
+    {
+      "title": "Set the World Afire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Set_the_World_Afire"
+    },
+    {
+      "title": "Megadeth release with sales figure (PR Newswire)",
+      "url": "https://prnewswire.com/news-releases/global-metal-pioneers-megadeth-wrap-up-the-year-with-grammy-nomination-lifetime-achievement-award-and-tv-performance-300381826.html"
+    }
+  ],
+  "claims": [
+    "Manson's principle: take any small action; it produces motivation (https://markmanson.net/do-something)",
+    "Behavioural activation may be effective for adult depression; certainty mostly low to moderate (https://www.cochrane.org/CD013305/DEPRESSN_behavioural-activation-therapy-depression-adults)",
+    "Fired April 11, 1983, over drinking, drugs, aggression and clashes; Greyhound to Los Angeles; lyric ideas on a cake wrapper; formed Megadeth; later emotional film interview comparing careers (https://en.wikipedia.org/wiki/Dave_Mustaine)",
+    "Set the World Afire written on the way back from New York (https://en.wikipedia.org/wiki/Set_the_World_Afire)",
+    "Megadeth sold more than 38 million albums (https://prnewswire.com/news-releases/global-metal-pioneers-megadeth-wrap-up-the-year-with-grammy-nomination-lifetime-achievement-award-and-tv-performance-300381826.html)",
+    "Mustaine said Metallica and the filmmakers set him up in Some Kind of Monster (https://blabbermouth.net/news/dave-mustaine-says-metallica-set-him-up-in-monster-documentary)"
+  ],
+  "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Do Something First",
+  "story": "Most of us picture a neat order: first we feel inspired, then we act. Manson says the arrow also runs the other way. Act, even badly, and the action produces a little energy, which makes the next action easier.\n\nSo when you are stuck, shrink the first step until it is almost silly. Do not write the report; write one rough heading. Do not clean the house; clear one chair. Manson says he used this as a consultant with clients frozen by fear or apathy, and uses it on his own projects. The bar for success is simply that something got done. That removes much of the fear, because a tiny draft cannot ruin much.\n\nThere is a respectable cousin of this idea in psychology. A treatment for depression called behavioral activation has people schedule activities without waiting to feel like it. A Cochrane review found it may be effective for adults, with certainty mostly low to moderate. That studied a structured therapy, not Manson's slogan, so it supports the general direction only.\n\nAction is not automatically wise. Motion can be a way to avoid thinking: answering easy email instead of facing the hard call, or rushing into a purchase. Some steps cannot be undone, so those deserve a pause. Exhaustion may need sleep rather than a push. And if nothing moves for weeks, the obstacle may be health, money or a task that should be dropped.\n\nUse the principle for starts that are small, safe and reversible. After ten minutes, look up and ask whether this is the right direction.",
+  "lesson": "Motivation often follows a start instead of preceding it. Make the first step small and safe, then check your direction.",
+  "try": "Choose a stalled task and work on its smallest possible piece for five minutes.",
+  "art": "subtle-art/do-something",
+  "anecdote": {
+    "title": "A bus ride and a new band",
+    "fromBook": true,
+    "text": "On April 11, 1983, in New York, Metallica fired guitarist Dave Mustaine before recording its first album. Drinking, drugs, aggression and clashes with bandmates lay behind it. He was put on a Greyhound bus home to Los Angeles.\n\nHe did not wait to feel better. During that long ride he scribbled lyric ideas on a cake wrapper, ideas that later became the song \"Set the World Afire.\" Back in California he tried one band that did not last, then teamed up with bassist David Ellefson and built Megadeth. The group has sold more than 38 million albums, by its own publicity.\n\nManson tells the story for a different reason. Mustaine's measure of success was Metallica, which grew even bigger, so by that yardstick he could still feel he had lost. In the 2004 film Some Kind of Monster, he spoke to drummer Lars Ulrich with obvious pain.\n\nBe fair to him. Mustaine has said the film set him up, showing only a few minutes of a much longer session against his wishes. One clip cannot sum up how anyone feels about a life. Still, the two halves make a useful pair. Action can carry you a long way from a bad day. It does not choose the yardstick you use when you get there."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

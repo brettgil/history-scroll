@@ -1,0 +1,100 @@
+{
+  "id": "history-terracotta-army",
+  "type": "text",
+  "category": "History",
+  "title": "The Well That Hit an Army",
+  "hook": "Farmers wanted water. They found soldiers made of clay, thousands of them.",
+  "year": "210 BC–1974",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "terracotta army",
+    "china",
+    "qin shi huang",
+    "archaeology",
+    "xian"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "UNESCO: Mausoleum of the First Qin Emperor",
+      "url": "https://whc.unesco.org/en/list/441"
+    },
+    {
+      "title": "Smithsonian Magazine: Terra-Cotta Soldiers on the March",
+      "url": "https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/"
+    },
+    {
+      "title": "HISTORY: Xi'an Tombs",
+      "url": "https://www.history.com/topics/ancient-china/xian-tombs"
+    },
+    {
+      "title": "Scientific Reports via PMC: mercury over the Qin mausoleum",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949"
+    }
+  ],
+  "lesson": "Big discoveries can sit under ordinary ground. And when you cannot yet study something without damaging it, waiting is a real choice, not a failure.",
+  "claims": [
+    "In March 1974, people digging a well found fragments of a clay figure near Xi'an (https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/; https://www.history.com/topics/ancient-china/xian-tombs)",
+    "Qin Shi Huang founded China's first unified empire in 221 BC and died in 210 BC; construction of the mausoleum began in 246 BC (https://whc.unesco.org/en/list/441)",
+    "An estimated 8,000 soldiers; more than 2,000 had been unearthed at the time of the article (https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/)",
+    "The wider site covers about 56 square kilometers (about 22 square miles) (https://whc.unesco.org/en/list/441; https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/)",
+    "The tomb mound has not been excavated, out of reverence and concern for preservation (https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/)",
+    "An account written about a century after the emperor's death describes rivers of mercury and a ceiling showing the heavens (https://www.history.com/topics/ancient-china/xian-tombs; https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/)",
+    "Soil surveys found elevated mercury on the mound; a 2016 laser study measured up to 27 ng per cubic meter of mercury in air against a 5-10 background, with large uncertainties (https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949)",
+    "An estimated 700,000 laborers worked on the complex (https://www.history.com/topics/ancient-china/xian-tombs)"
+  ],
+  "body": [
+    "In March 1974, a few farmers near the Chinese city of Xi'an were digging a well. They were looking for water. What came up with the dirt was broken clay: pieces of a figure shaped like a man.",
+    "Archaeologists came to look. What they uncovered was an army. Rank after rank of life-size soldiers stood in long trenches, along with clay horses. Bronze chariots and real weapons turned up at the site too. The estimate most often given is about 8,000 soldiers, though that is a projection. Only a portion has been dug out, and many figures came out of the ground in pieces that had to be fitted back together. Putting a single soldier right is slow, careful work, a little like solving a puzzle with no picture on the box.",
+    "The army belongs to Qin Shi Huang, the ruler who in 221 BC joined China's warring states into its first unified empire. He took the title of first emperor. He also prepared for death on a giant scale. Work on his burial complex began in 246 BC, when he was still a young king, and by one estimate some 700,000 laborers worked on it over the decades. Many were forced to be there. He died in 210 BC. Afterward his dynasty quickly fell, and over the centuries the army was forgotten under the soil.",
+    "The soldiers are only the edge of it. The complex spreads over about 22 square miles, with hundreds of pits and structures. At its heart is a tall earthen mound, less than a mile from the museum that now covers the main pits. The mound still rises more than 160 feet above the ground, with the Lishan mountains behind it. Under that mound is the emperor's tomb.",
+    "Nobody has opened it. Chinese authorities have left it alone, out of respect and because digging could destroy what is inside. Once air, light and water reach ancient paint and wood, the damage can be fast and permanent.",
+    "So what is down there? An account written about a century after the emperor's death describes an underground palace, with a ceiling showing the heavens and rivers of flowing mercury below. It sounds like pure legend.",
+    "Science has found a hint that it may not be. Soil surveys on the mound measured unusually high levels of mercury. In 2016, researchers scanned the air above it with a laser instrument and found patches with more mercury vapor than normal. The amounts were small, and the authors warned that their estimates were rough. Still, the readings fit the old story better than anyone might expect.",
+    "That is not proof of rivers. No one has seen the chamber, and soil readings cannot show what shape the mercury takes, or how much remains.",
+    "For now, the army stands guard in the open, where visitors can look down on it. The man it was built to protect still lies out of sight, just as he planned, under a hill that a well digger could have walked past for years."
+  ],
+  "gallery": [
+    {
+      "caption": "Clay soldiers and a horse standing between earth walls in Pit 1.",
+      "photo": "/home/user/work/photos/history-terracotta-army-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg"
+      },
+      "license": "CC0",
+      "author": "Gary Todd"
+    },
+    {
+      "caption": "Restored soldiers and horses lined up in a trench in Pit 1.",
+      "photo": "/home/user/work/photos/history-terracotta-army-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Warriors_%26_Horses.jpg"
+      },
+      "license": "CC0",
+      "author": "Gary Todd"
+    },
+    {
+      "caption": "Figures in the Pit 1 restoration area, under the museum's huge roof.",
+      "photo": "/home/user/work/photos/history-terracotta-army-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Restoration_Area.jpg"
+      },
+      "license": "CC0",
+      "author": "Gary Todd"
+    },
+    {
+      "caption": "Clay horses in Pit 3, a smaller pit at the site.",
+      "photo": "/home/user/work/photos/history-terracotta-army-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army_Horses,_Pit_3.jpg"
+      },
+      "license": "CC0",
+      "author": "Gary Todd"
+    }
+  ]
+}

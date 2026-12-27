@@ -1,0 +1,60 @@
+{
+  "id": "book-stillness-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Know Your Enough",
+  "hook": "If there is no finish line, more can never feel like enough.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "stillness",
+    "enough",
+    "saying no",
+    "joseph heller",
+    "money",
+    "contentment"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Stillness Is the Key: summary (SuperSummary)",
+      "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+      "title": "Stillness Is the Key: notes (Sloww)",
+      "url": "https://www.sloww.co/stillness-is-the-key-ryan-holiday/"
+    },
+    {
+      "title": "Joe Heller, Kurt Vonnegut's poem, described (Bob Sutton)",
+      "url": "https://medium.com/@bobsutton/kurt-vonnegut-joe-heller-and-a-thanksgiving-message-8a31ca397888"
+    },
+    {
+      "title": "Joseph Heller at 100 (Common Reader, Washington University)",
+      "url": "https://commonreader.wustl.edu/joseph-heller-at-100/"
+    }
+  ],
+  "claims": [
+    "Holiday uses Heller's line about having enough, and Tiger Woods, and advises saying no (https://www.supersummary.com/stillness-is-the-key/summary/)",
+    "Holiday ties enough to temperance rather than accumulation (https://www.sloww.co/stillness-is-the-key-ryan-holiday/)",
+    "Vonnegut's poem appeared in The New Yorker on May 16, 2005; party at a billionaire's house on Shelter Island; Heller says he has the knowledge that he has enough (https://medium.com/@bobsutton/kurt-vonnegut-joe-heller-and-a-thanksgiving-message-8a31ca397888)",
+    "Catch-22 published 1961, slow to catch on, made Heller rich; Heller died 1999; both men served in World War II (https://commonreader.wustl.edu/joseph-heller-at-100/)"
+  ],
+  "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Know Your Enough",
+  "story": "The second part of the book turns to the spirit, and one of its sharpest points concerns appetite. A mind can be well informed and clever and still never rest, because it always wants one more thing: more money, praise, wins or proof.\n\nHoliday argues that this hunger does not end when you feed it. Reach a goal and the target moves. The remedy he offers is to decide what is enough, which he ties to the old virtue of temperance. Enough is not giving up on work. It means working from interest and care rather than from a sense that you are not yet acceptable.\n\nKnowing your limit also makes refusal easier. In the part on the body, Holiday urges readers to say no more often. Every yes spends hours that cannot be spent again. If you know what matters and how much is sufficient, you can turn down a flattering invitation without feeling you have lost something.\n\nThis is wisdom drawn from philosophy and life stories, not a tested method. It also needs a caution. \"Be content\" lands very differently on someone who cannot cover rent than on someone choosing between a second and third home. Wanting fair pay, safety or a better job is not greed. Nor is saying no equally easy for everyone; a new employee may have less room than a manager.\n\nA workable version is specific. Name the amount of income, hours or achievement that would meet your real needs. Revisit it when life changes, but not every time you meet someone with more.",
+  "lesson": "Decide what enough looks like before comparison decides for you. It should cover real needs, and it can change for good reasons.",
+  "try": "Write down what \"enough\" means for one area of your life, then decline one thing that pushes past it.",
+  "art": "stillness/enough",
+  "anecdote": {
+    "title": "Heller and the billionaire",
+    "fromBook": true,
+    "text": "Joseph Heller's war novel Catch-22 came out in 1961. It was slow to catch on in the United States, but in time it became a classic and made him rich.\n\nHis friend Kurt Vonnegut, another novelist who had lived through World War II, later wrote a short piece about him called \"Joe Heller.\" The New Yorker published it on May 16, 2005, several years after Heller's death in 1999. In it, the two writers are at a party at a billionaire's house on Shelter Island, off Long Island. Vonnegut needles his friend: their host may have made more money in one day than Catch-22 had earned in its whole history. Heller answers that he has something the rich man can never have, \"the knowledge that I've got enough.\"\n\nHoliday borrows the line because it flips the scoreboard. By money, the novelist loses badly. By peace of mind, he claims to be ahead.\n\nKeep two things in view. This is one friend's affectionate telling, set in verse form and published after Heller could no longer add to it. And Heller could say it from a comfortable position, with a famous book behind him. The story does not prove that contentment is easy. It shows what it sounds like when someone stops measuring life against the richest person in the room."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

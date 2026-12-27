@@ -1,0 +1,64 @@
+{
+  "id": "book-subtle-art-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Not Your Fault, Still Yours",
+  "hook": "Who caused a problem and who must deal with it can be two different people.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "responsibility",
+    "resilience",
+    "pete best",
+    "beatles",
+    "music",
+    "self-help"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Fault versus responsibility (Shortform)",
+      "url": "https://www.shortform.com/blog/learn-responsibility/"
+    },
+    {
+      "title": "Pete Best on being sacked (The Irish Times)",
+      "url": "https://www.irishtimes.com/culture/music/there-s-nothing-to-forgive-pete-best-on-being-sacked-from-the-beatles-1.4199732"
+    },
+    {
+      "title": "Pete Best biography (The Beatles Bible)",
+      "url": "https://beatlesbible.com/people/pete-best/3"
+    },
+    {
+      "title": "Pete Best (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pete_Best"
+    },
+    {
+      "title": "The Pete Best interview, 1994",
+      "url": "https://www.rickresource.com/rrp/petebest1994.html"
+    }
+  ],
+  "claims": [
+    "Manson separates fault (past) from responsibility (present) (https://www.shortform.com/blog/learn-responsibility/)",
+    "Best was told in 1962 the others thought his drumming not good enough; he recalls crying at home after the sacking; calls himself the fall guy; Anthology payment (https://www.irishtimes.com/culture/music/there-s-nothing-to-forgive-pete-best-on-being-sacked-from-the-beatles-1.4199732)",
+    "Married Kathy in 1963; played in other groups including the Pete Best Combo; left music in 1968; civil servant about 20 years; two daughters; formed the Pete Best Band in 1988 (https://en.wikipedia.org/wiki/Pete_Best; https://beatlesbible.com/people/pete-best/3)",
+    "1994 interview: happier than he would have been with the Beatles (https://www.rickresource.com/rrp/petebest1994.html)"
+  ],
+  "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Not Your Fault, Still Yours",
+  "story": "Manson draws a line that is simple to state and hard to live by. Fault is about the past: who caused this? Responsibility is about now: what will I do with it? The two often point to different people.\n\nIf a driver runs a red light and hits you, the driver is at fault. You are still the one who has to get through the physical therapy. A difficult childhood is not a child's fault, yet the adult decides, over time, how to respond. Manson argues that we always choose something, including how we interpret what happened, and that refusing responsibility because we are blameless leaves us waiting for someone else to repair our lives.\n\nThe idea can restore a sense of agency. Blame may be fully deserved and still change nothing by itself.\n\nIt needs careful handling. Taken too far, \"you are responsible for your response\" becomes a way to scold people who are hurting, or to excuse whoever hurt them. It should never do either. The wrongdoer can still owe an apology, repair or a legal penalty. Choices are also uneven. Grief, depression, money and discrimination can narrow them sharply, and no one picks every reaction. Taking responsibility may mean asking for help, reporting a harm or resting, not handling it alone.\n\nManson offers this as a way of seeing, supported by stories rather than experiments. A practical use is to split a problem into two lists: what others did, which is theirs, and what you can do next, which is yours, however small.",
+  "lesson": "You can refuse blame for what happened and still claim a say in what comes next. This never lets a wrongdoer off.",
+  "try": "Take one unfair problem and write one step you can take this week, including asking someone for help.",
+  "art": "subtle-art/responsibility",
+  "anecdote": {
+    "title": "Dropped just before the fame",
+    "fromBook": true,
+    "text": "Pete Best was the Beatles' drummer until August 1962, weeks before their rise. Manager Brian Epstein told him the others did not think his drumming was good enough. Ringo Starr took his place. Best then watched the band become the most famous in the world.\n\nThe years that followed were hard. He has recalled going home, telling his mother and crying like a baby. He played on with other groups, including his own Pete Best Combo, without much commercial success, and left the music business in 1968. He had married Kathy in 1963. They raised two daughters while he worked for about 20 years as a civil servant. In 1988 he returned to music with a new band.\n\nManson highlights a 1994 interview in which Best said, \"I'm happier than I would have been with the Beatles.\" In his reading, Best came to value family and stability over fame.\n\nThat is what Best said, and there is no reason to overrule him. But avoid tying it with too neat a bow. He has also spoken of the hurt and of being the fall guy. In 1995, the Beatles' Anthology release included early recordings with his drumming, bringing him a large payment. His peace seems to have taken decades, and family had a big part in it. Nobody should be expected to feel grateful for a blow like this on schedule."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

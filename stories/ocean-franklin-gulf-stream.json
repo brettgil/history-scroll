@@ -1,0 +1,102 @@
+{
+  "id": "ocean-franklin-gulf-stream",
+  "type": "text",
+  "category": "Oceans",
+  "title": "The River in the Ocean",
+  "hook": "Mail to America was weeks slow. A Nantucket sea captain knew why.",
+  "year": "1768–1978",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "gulf stream",
+    "benjamin franklin",
+    "ocean currents",
+    "maps",
+    "navigation"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Library of Congress blog: Charting the Gulf Stream",
+      "url": "https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/"
+    },
+    {
+      "title": "Richardson (1980), Woods Hole: The Franklin and Folger charts",
+      "url": "https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf"
+    },
+    {
+      "title": "Founders Online: Franklin to Anthony Todd, October 29, 1768",
+      "url": "https://founders.archives.gov/documents/Franklin/01-15-02-0138"
+    },
+    {
+      "title": "Library of Congress: A chart of the Gulf Stream",
+      "url": "https://www.loc.gov/item/2004627238/"
+    }
+  ],
+  "lesson": "The person with the answer may not be the one with the title. Ask the people who do the work every day, and then make sure the right people actually listen.",
+  "claims": [
+    "As a deputy postmaster general in London, Franklin learned mail took weeks longer westbound (https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/)",
+    "Packets from Falmouth to New York took weeks longer than merchant ships from London to Rhode Island; the 1786 account says a fortnight (https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf)",
+    "Franklin asked his cousin Timothy Folger, a Nantucket captain, in 1768; whalers cruised the Stream's edges and knew it (https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/; https://founders.archives.gov/documents/Franklin/01-15-02-0138)",
+    "Folger said packets were sailing against a current of up to about 3 miles an hour, and passages could run 8 to 10 weeks (https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf; https://founders.archives.gov/documents/Franklin/01-15-02-0138)",
+    "Franklin sent the chart and directions to Anthony Todd, secretary of the Post Office, on October 29, 1768; it was printed but packet captains ignored it (https://founders.archives.gov/documents/Franklin/01-15-02-0138)",
+    "The first printed version was by Mount and Page in London, about 1769 (https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf; https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/)",
+    "Franklin published a version in 1786 (https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/; https://www.loc.gov/item/2004627238/)",
+    "Franklin attributed the difference to the Earth's rotation in 1746 and was using the name Gulph Stream by 1762 (https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/)",
+    "Folger said the current could carry ships 60 to 70 miles a day (https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf)",
+    "In 1978 Philip Richardson found two prints of the first chart in the Bibliotheque Nationale in Paris (https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf)"
+  ],
+  "body": [
+    "In the 1760s, a letter from England to America often seemed to drag its feet. Mail ships heading west took weeks longer than you would expect, and some merchant ships were beating them. The ocean, it turned out, was not the same in both directions. Somewhere out there, something was holding ships back.",
+    "The man puzzling over this in London was Benjamin Franklin, who was then a deputy postmaster general for the American colonies. He had wondered about slow voyages before. Back in 1746 he had guessed that the spin of the Earth made eastward trips quicker. In 1768, he put the question to a relative who knew the sea: his cousin Timothy Folger, a ship captain from Nantucket.",
+    "Folger had an answer. Nantucket men hunted whales, and whales gathered along the edges of a powerful warm current flowing north and east from the coast of America. Franklin knew it as the Gulf Stream. Whalers crossed it and skirted it so often that they knew its path by heart.",
+    "The British mail captains, Folger explained, were sailing straight into it. In places it pushed against them at around 3 miles an hour, and it could carry a drifting ship 60 to 70 miles in a single day. When the wind died, a ship could actually slide backward. Some crossings stretched to eight, nine or ten weeks. The whalers said they had even met these ships and advised the captains to get out of the current.",
+    "The fix was simple. Know where the river runs, and do not sail against it. Folger sketched the Stream on a chart and added directions for avoiding it. Franklin sent both to the secretary of the British Post Office and suggested copies be given to the mail captains. A chart was printed in London around 1769.",
+    "Then came the frustrating part. The captains largely ignored it. Advice from colonial fishermen did not carry much weight with men who considered themselves professionals.",
+    "Franklin did not drop the subject. Versions of the chart appeared again, including one he published in 1786, showing the current as a broad dark ribbon bending up the American coast and out into the Atlantic. Meanwhile, copies of that first London printing seemed to vanish. For many years it was considered lost.",
+    "In 1978, an oceanographer named Philip Richardson found two copies in the French national library in Paris. A third turned up the next year in London.",
+    "Today satellites can see the Gulf Stream's swirls and loops, which turn out to be far more restless than a neat ribbon. It meanders, throws off great rotating eddies, and shifts from week to week. Instruments on spacecraft can even measure the slight hills and dips in the sea surface that reveal where the water is moving. But the broad river on that old map is recognizably real. It was drawn from what working sailors had noticed, simply because they were out there watching the water."
+  ],
+  "gallery": [
+    {
+      "caption": "A later printing of Franklin's Gulf Stream chart, with his remarks to navigators, 1786.",
+      "photo": "/home/user/work/photos/ocean-franklin-gulf-stream-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2004627238/"
+      },
+      "license": "Public domain",
+      "author": "Benjamin Franklin; engraved by James Poupard"
+    },
+    {
+      "caption": "Florida, the Bahamas and the deep blue Gulf Stream, seen from the space shuttle in 1992.",
+      "photo": "/home/user/work/photos/ocean-franklin-gulf-stream-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/sts046-86-064"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "A NASA visualization of surface currents, showing the Gulf Stream's swirls, 2005 to 2007.",
+      "photo": "/home/user/work/photos/ocean-franklin-gulf-stream-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001761"
+      },
+      "license": "Public domain",
+      "author": "NASA/Goddard Scientific Visualization Studio"
+    },
+    {
+      "caption": "The first Franklin-Folger chart, dated 1768 by the Library of Congress.",
+      "photo": "/home/user/work/photos/ocean-franklin-gulf-stream-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/88696412/"
+      },
+      "license": "Public domain",
+      "author": "Franklin and Folger; printed by Mount and Page"
+    }
+  ]
+}
