@@ -1,0 +1,97 @@
+{
+  "id": "med-roentgen-xray",
+  "type": "text",
+  "category": "Medicine",
+  "title": "The Glow Across the Room",
+  "hook": "A screen lit up where nothing should have. Weeks later, we could see inside ourselves.",
+  "year": "1895–1901",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "x-rays",
+    "roentgen",
+    "radiation",
+    "medical-discovery",
+    "nobel"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Linda Hall Library: Wilhelm Röntgen",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2"
+    },
+    {
+      "title": "HISTORY: German scientist discovers X-rays",
+      "url": "https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays"
+    },
+    {
+      "title": "PubMed Central: early X-ray use and injuries",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/3520298"
+    }
+  ],
+  "lesson": "A new tool can spread faster than the knowledge of its dangers. Enthusiasm is not the same as safety.",
+  "claims": [
+    "November 8, 1895: Röntgen noticed a coated screen glowing across the room while working with a covered cathode-ray tube (https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2; https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays)",
+    "He called them X-rays because their nature was unknown (https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays)",
+    "December 22, 1895: he imaged his wife's hand showing bones (https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2)",
+    "December 28, 1895: first paper, on a new kind of rays, to the Würzburg Physical-Medical Society (https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2)",
+    "January 23, 1896: he imaged Albert von Kölliker's hand; Kölliker proposed calling them Röntgen rays (https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2)",
+    "A dental radiograph was taken about 14 days after the announcement, with a 25-minute exposure (https://pmc.ncbi.nlm.nih.gov/articles/3520298)",
+    "X-rays used in battlefield medicine by 1897 (https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays)",
+    "Injuries in 1896 included hair loss; a 1902 review counted 88 published injuries, 55 of them in 1896 (https://pmc.ncbi.nlm.nih.gov/articles/3520298)",
+    "Edison assistant Clarence Dally died in 1904 after heavy exposure (https://pmc.ncbi.nlm.nih.gov/articles/3520298; https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays)",
+    "Röntgen received the first Nobel Prize in physics in 1901 (https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays)"
+  ],
+  "body": [
+    "On the evening of November 8, 1895, a German physicist named Wilhelm Röntgen saw something glow where nothing should have. He was working with a glass tube that fired electric discharges, and he had covered it with cardboard. Yet across the room, a screen coated with a fluorescent chemical began to shine. The cardboard should have kept any light from the tube out of the room.",
+    "Something invisible was getting out of the covered tube and crossing the room. Röntgen did not know what it was. So he gave it the name scientists use for an unknown: X. A less careful person might have shrugged and moved on. He stayed with the puzzle.",
+    "He tested it carefully over the following weeks. The rays passed through paper and other materials, but some things blocked them more than others. On December 22, he aimed them at his wife's hand. The picture showed her bones, ghostly and clear, with her ring around one finger. It was a startling thing to see. The inside of a living body had appeared on a plate without anyone cutting it open.",
+    "On December 28, Röntgen submitted a short paper about \"a new kind of rays.\" The news moved fast. In January 1896 he made an image of the hand of a colleague, the anatomist Albert von Kölliker, in front of an audience. Kölliker proposed calling them Röntgen rays, and the room cheered.",
+    "Doctors and experimenters grabbed the idea almost at once. A dental X-ray was taken only about two weeks after the announcement, with an exposure of 25 minutes. By 1897, the rays were being used to help care for wounded soldiers. Surgeons could look for a bullet or a broken bone before picking up a knife. For a doctor, that was the difference between searching blindly and knowing where to go. Entertainers and cartoonists seized on them too.",
+    "But nobody yet understood what the rays did to living tissue. People sat under them for long stretches, because early pictures could need long exposures. The rays could not be seen or felt as they passed, so there was nothing to warn anyone to stop. In 1896, one experimenter at Vanderbilt lost a patch of hair about three weeks after an hour-long exposure. Others suffered burns and skin damage, sometimes showing up long after the exposure, which made the cause easy to miss. A later review counted 88 published injuries, 55 of them from 1896 alone.",
+    "Some paid far more. Clarence Dally, who worked with Thomas Edison's X-ray equipment, suffered terrible damage from heavy exposure and died of cancer in 1904.",
+    "In 1901, Röntgen received the very first Nobel Prize in physics. His discovery remains one of medicine's most useful tools. Hospitals around the world rely on X-ray images every day. Today we use them with shields, short exposures and dose limits, lessons learned the hard way by the people who first looked inside. The same glow that surprised one man in a dark laboratory still helps find the break, the swallowed coin and the shadow in a lung."
+  ],
+  "gallery": [
+    {
+      "caption": "X-ray of anatomist Albert von Kölliker's hand, made by Röntgen in January 1896.",
+      "photo": "/home/user/work/photos/med-roentgen-xray-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/92519048/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Wilhelm Conrad Röntgen"
+    },
+    {
+      "caption": "\"Look pleasant, please\": an 1896 cartoon about Röntgen's new photography.",
+      "photo": "/home/user/work/photos/med-roentgen-xray-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2007680190/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Huggins (Life, 1896)"
+    },
+    {
+      "caption": "A comic stereo card, \"Our Latest in X Rays,\" plays with the craze.",
+      "photo": "/home/user/work/photos/med-roentgen-xray-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2022631910/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Littleton View Co. / Underwood & Underwood"
+    },
+    {
+      "caption": "A novelty \"X-Ray Photo\" card from the 1890s, pairing a woman with a skeleton view.",
+      "photo": "/home/user/work/photos/med-roentgen-xray-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2006685434/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "E. Stevens"
+    }
+  ]
+}

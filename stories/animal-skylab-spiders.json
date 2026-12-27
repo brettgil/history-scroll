@@ -1,0 +1,105 @@
+{
+  "id": "animal-skylab-spiders",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Spider That Learned to Spin in Space",
+  "hook": "A teenager's question sent two spiders into orbit. Could they still build a web?",
+  "year": "1973",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "spiders",
+    "skylab",
+    "nasa",
+    "student-science",
+    "animals-in-space"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: Judith's Web, student experiment aboard Skylab 3",
+      "url": "https://www.nasa.gov/image-article/judiths-web-student-experiment-aboard-skylab-3"
+    },
+    {
+      "title": "NASA image: Arabella and her web (SL3-108-1307)",
+      "url": "https://images.nasa.gov/details/sl3-108-1307"
+    },
+    {
+      "title": "NASA image: Arabella's first attempt (9513727)",
+      "url": "https://images.nasa.gov/details/9513727"
+    },
+    {
+      "title": "Smithsonian Education: Spiders in Space",
+      "url": "https://smithsonianeducation.org/students/secrets_of_the_smithsonian/spiders_in_space.html"
+    },
+    {
+      "title": "Atlas Obscura: The spiders who spun in space",
+      "url": "https://atlasobscura.com/articles/objects-of-intrigue-the-spiders-who-spun-in-space"
+    }
+  ],
+  "lesson": "A clumsy first try is not the verdict. Living things, including us, often need a little time to learn a new place.",
+  "claims": [
+    "Judith S. Miles, 17, of Lexington, Massachusetts, proposed the Skylab web experiment (ED52) after reading a National Geographic article (https://www.nasa.gov/image-article/judiths-web-student-experiment-aboard-skylab-3; https://images.nasa.gov/details/sl3-108-1307)",
+    "25 student experiments were selected from more than 3,400 proposals (https://images.nasa.gov/details/sl3-108-1307)",
+    "Two common cross spiders, Araneus diadematus, Arabella and Anita, flew on the 59-day Skylab 3 mission in 1973, in an enclosure with cameras (https://images.nasa.gov/details/sl3-108-1307)",
+    "Web shape reflects the state of a spider's nervous system; the spider senses its own weight to set thread thickness and uses gravity and wind to start a web (https://images.nasa.gov/details/9513727)",
+    "Marshall Space Flight Center advisors helped develop the student proposals; Dr. Ray Gause was the advisor and was photographed giving Arabella a housefly before the mission (https://images.nasa.gov/details/s73-32499; https://images.nasa.gov/details/0102080)",
+    "Researchers used spider web geometry to study drug effects (https://www.nasa.gov/image-article/judiths-web-student-experiment-aboard-skylab-3)",
+    "Arabella's early attempts were disoriented and sloppy; after adapting, both spiders made almost Earth-like webs (https://images.nasa.gov/details/9513727; https://smithsonianeducation.org/students/secrets_of_the_smithsonian/spiders_in_space.html)",
+    "By the third day Arabella's webs were much like those at home, but with finer thread (https://smithsonianeducation.org/students/secrets_of_the_smithsonian/spiders_in_space.html)",
+    "Anita died during the last week of the mission; neither spider returned alive (https://images.nasa.gov/details/sl3-108-1307; https://atlasobscura.com/articles/objects-of-intrigue-the-spiders-who-spun-in-space)",
+    "The bodies of the spiders are preserved in museum collections (https://smithsonianeducation.org/students/secrets_of_the_smithsonian/spiders_in_space.html; https://atlasobscura.com/articles/objects-of-intrigue-the-spiders-who-spun-in-space)"
+  ],
+  "body": [
+    "In the summer of 1973, a spider named Arabella found herself in a place no spider had ever had to understand. She was aboard Skylab, America's first space station, circling Earth. There was no up and no down. The crew had a whole laboratory to run, with the Sun and Earth to study. And the question riding on her eight legs had come from a high school student.",
+    "Judith Miles, 17, of Lexington, Massachusetts, had read a magazine article about spider behavior. NASA was inviting students to suggest experiments for Skylab. She asked whether a spider could spin a web without gravity. Her idea was one of just 25 chosen from more than 3,400 proposals. Science advisors at NASA's Marshall Space Flight Center helped turn it into hardware that could fly. One of them, Dr. Ray Gause, served as her advisor and even fed a housefly to Arabella before the mission.",
+    "It was a clever test. Orb-weaving spiders use gravity to get oriented, and a spider senses its own weight when deciding how thick to make its thread. The shape of the web also offers clues to how well the spider's nervous system is working. Researchers on Earth had already used webs to study how drugs affect spiders, because a troubled nervous system can show up as a troubled web. So the web would work like a report card. Take away weight, and what happens?",
+    "Two common cross spiders made the trip: Arabella and a second spider named Anita. They lived in a box fitted with cameras, so their work could be recorded. Each had been chosen for the same skill that garden spiders show every evening, turning loose threads into a neat wheel. A spider does this without lessons or plans. It follows habits shaped on a planet where a falling thread always falls the same way.",
+    "Arabella's first effort was a mess. The threads were uneven and tangled in places, the work of an animal that seemed thoroughly confused. Arabella had no way to know why her old habits were suddenly failing her. If the experiment had stopped there, the answer might have looked like no.",
+    "It did not stop there. By about her third day in space, Arabella was building webs that looked much like the ones spiders make on the ground. The pattern was back. One difference remained. Her thread was finer. Anita adapted too, and both spiders ended up spinning nearly Earth-like webs.",
+    "Neither spider made it home alive. Anita died during the last week of the 59-day mission. Their bodies are preserved in museum collections, small reminders of an unusual crew.",
+    "Judith's question got a clear answer. A spider does not need gravity to remember what a web should look like. It needs a little time to work out how to build one somewhere new. That answer came from a student who was curious enough to ask, and from a spider that kept spinning."
+  ],
+  "gallery": [
+    {
+      "caption": "Arabella at the center of a web she spun aboard Skylab, August 1973.",
+      "photo": "/home/user/work/photos/animal-skylab-spiders-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/sl3-108-1307"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Arabella's first, uneven attempt at a web in weightlessness.",
+      "photo": "/home/user/work/photos/animal-skylab-spiders-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/9513727"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "A close view of Arabella, taken from Skylab's television camera.",
+      "photo": "/home/user/work/photos/animal-skylab-spiders-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/s73-34206"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "NASA's chart for student experiment ED52, Web Formation.",
+      "photo": "/home/user/work/photos/animal-skylab-spiders-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/0102080"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}

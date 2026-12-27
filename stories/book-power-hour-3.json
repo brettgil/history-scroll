@@ -1,0 +1,64 @@
+{
+  "id": "book-power-hour-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Pay for it with an early night",
+  "hook": "An extra hour in the morning has to come from somewhere.",
+  "year": "2020",
+  "added": "2026-12-27",
+  "tags": [
+    "sleep",
+    "health",
+    "exercise",
+    "morning routine",
+    "chronotype"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Introducing the power hour (Marie Claire)",
+      "url": "https://www.marieclaire.co.uk/life/health-fitness/power-hour-adrienne-herbert-725052"
+    },
+    {
+      "title": "Recommended amount of sleep for a healthy adult (AASM/SRS)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/"
+    },
+    {
+      "title": "COVID-19-mandated social restrictions unveil the impact of social time pressure on sleep (Scientific Reports, 2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7746700"
+    },
+    {
+      "title": "Every move counts towards better health (WHO)",
+      "url": "https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who"
+    },
+    {
+      "title": "Power Hour summary (Blinkist)",
+      "url": "https://www.blinkist.com/en/books/power-hour-en"
+    }
+  ],
+  "claims": [
+    "The book covers movement and sleep (https://www.blinkist.com/en/books/power-hour-en)",
+    "Herbert's tips include going to bed before 10 p.m. and keeping tech out of the bedroom (https://www.marieclaire.co.uk/life/health-fitness/power-hour-adrienne-herbert-725052)",
+    "Adults 18 to 60 should regularly sleep 7 or more hours (https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/)",
+    "WHO recommends 150 to 300 minutes of moderate to vigorous aerobic activity a week for adults (https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who)",
+    "About 7,517 adults in 40 countries analyzed; workday midsleep about 50 minutes later, workday sleep up about 26 minutes, alarm use 84% to 56% (https://pmc.ncbi.nlm.nih.gov/articles/PMC7746700)"
+  ],
+  "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Pay for it with an early night",
+  "story": "Herbert gives movement and sleep their own chapters, and the two have to be read together. A Power Hour is meant to add energy. If it is carved out of the night, it takes energy away.\n\nOn movement, her message is broad: it does not have to mean hard training. Walking the dog, Pilates, lifting weights or stretching all count, and the morning is a handy time because nothing has yet had a chance to cancel it. Health agencies agree on the value of moving. The World Health Organization advises adults to get at least 150 to 300 minutes of moderate to vigorous activity a week, and it need not be done before sunrise.\n\nOn sleep, her advice is to make it a priority: go to bed early, keep screens out of the bedroom and skip late-night news. She suggests before 10 p.m. The exact bedtime matters less than the total. A joint statement from American sleep experts says adults should regularly get at least seven hours. Someone who sleeps at midnight and wakes at five to be productive falls well short.\n\nBodies also differ. Some people are built to wake early and others to stay up late, and that tendency shifts with age; teenagers and young adults often run late. Forcing a night owl into a dawn routine can leave them foggy and short of rest. Evening or lunchtime may serve them better.\n\nSo work backward. Choose the wake time, count at least seven hours back, then add time to fall asleep. If that bedtime is impossible with your shift, children or health, change the hour, not the sleep.",
+  "lesson": "Never fund a morning routine with lost sleep. Move the hour to another time if your body or your life needs it.",
+  "try": "Count back seven and a half hours from your wake time and set a bedtime reminder for tonight.",
+  "art": "power-hour/night",
+  "anecdote": {
+    "title": "When the alarms went quiet",
+    "fromBook": false,
+    "text": "In spring 2020, pandemic restrictions changed daily schedules almost overnight. Many people stopped commuting and could wake later. For sleep researchers, it was an unplanned experiment.\n\nA team including Till Roenneberg of Germany analyzed responses from 7,517 adults in 40 countries and compared sleep before and during the restrictions. The results appeared in Scientific Reports that year.\n\nWith looser schedules, people's sleep moved later, especially on workdays, when the midpoint of sleep shifted by about 50 minutes. Workday sleep grew by about 26 minutes, while free-day sleep fell slightly, as there was less to catch up on. The gap between workday and weekend timing, sometimes called social jetlag, narrowed. Use of alarm clocks on workdays dropped from 84 percent to 56 percent. The authors argued that alarms often work against the body clock rather than with it.\n\nThis does not mean that every early riser is harming themselves. The study relied on people's own memory and reports, took place during a stressful and unusual time, and was not designed to test morning routines. Respondents also may not represent everyone.\n\nIt does offer a useful warning. A lot of people were apparently being woken before their bodies were ready even before anyone suggested getting up an hour sooner. If you need an alarm to drag you out and you crash on weekends, adding a Power Hour at dawn may deepen the debt. Fix the sleep first, then decide where the hour goes."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

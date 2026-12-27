@@ -1,0 +1,58 @@
+{
+  "id": "book-power-hour-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "People and purpose",
+  "hook": "The hour is for you, but you are not living it alone.",
+  "year": "2020",
+  "added": "2026-12-27",
+  "tags": [
+    "relationships",
+    "purpose",
+    "social networks",
+    "happiness",
+    "research"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Power Hour summary (Blinkist)",
+      "url": "https://www.blinkist.com/en/books/power-hour-en"
+    },
+    {
+      "title": "Meets: Adrienne Herbert (SheerLuxe)",
+      "url": "https://sheerluxe.com/life/sl-meets-adrienne-herbert-motivational-speaker-mentor-podcaster"
+    },
+    {
+      "title": "Dynamic spread of happiness in a large social network (BMJ, 2008)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2600606/"
+    },
+    {
+      "title": "Detecting implausible social network effects (BMJ, 2008)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2600605"
+    }
+  ],
+  "claims": [
+    "The book covers people and purpose (https://www.blinkist.com/en/books/power-hour-en)",
+    "Blinkist headings: social connections affect who we are, how we feel and what we do; time, money and fear keep people from pursuing passions (https://www.blinkist.com/en/books/power-hour-en)",
+    "Herbert created the Power Hour podcast (https://sheerluxe.com/life/sl-meets-adrienne-herbert-motivational-speaker-mentor-podcaster)"
+  ],
+  "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "People and purpose",
+  "story": "A book about a solitary morning hour ends up spending a good deal of time on other people and on why you got up at all. Herbert argues that the people around us shape how we feel and what we attempt, and that a routine needs a reason bigger than the routine.\n\nOn people, the practical questions are simple. Who leaves you with more energy after you have seen them? Who would notice if you gave up on a goal? A running partner, a study group or a friend who asks how the writing is going can turn a private intention into something shared. Herbert's own project grew through conversation, with a podcast on which she interviews guests.\n\nOn purpose, she encourages readers to look at what they keep returning to, and at what stops them. Time, money and fear are the familiar barriers. The hour is offered as a small, low-cost way to test an interest before betting your job or savings on it. Twenty minutes on a business idea each morning will tell you whether you enjoy the dull parts too.\n\nThe limits are plain. Much of this rests on personal stories, including those of guests who succeeded, and we hear less from people who rose early, tried hard and got nowhere. Not everyone has a grand calling, and it is fine for the hour to hold something that is merely enjoyable. Nor should people be sorted only by how useful they are to your goals. Friends going through a bad patch may lower your energy. That can be exactly when you should show up.",
+  "lesson": "Share the goal with someone who will cheer honestly, give the same back, and let the hour serve something you care about.",
+  "try": "Tell one friend what you are using your hour for, and ask what they are working on.",
+  "art": "power-hour/people",
+  "anecdote": {
+    "title": "Is happiness catching?",
+    "fromBook": false,
+    "text": "In 2008 James Fowler and Nicholas Christakis published a striking analysis in the BMJ. They traced 4,739 people in the long-running Framingham Heart Study in Massachusetts from 1983 to 2003, using records of who was connected to whom.\n\nHappy people tended to cluster. A friend living within a mile who became happy was linked to about a 25 percent higher chance that a person was happy too, though the uncertainty around that number was wide. The pattern seemed to reach three steps out, to friends of friends of friends. Coworkers showed no significant effect. The finding made headlines around the world.\n\nThe same journal issue carried a challenge. Economists Ethan Cohen-Cole and Jason Fletcher used similar methods on data about American teenagers and found apparent network effects for acne, headaches and height. Friends cannot plausibly make each other taller. Once they accounted for shared school surroundings, those effects shrank and were no longer significant.\n\nThe problem is that friends are alike for many reasons. People choose others like themselves, and they share neighborhoods, events and pressures. Separating that from true contagion is very hard with observation alone, and Fowler and Christakis acknowledged that their data could not identify the mechanism.\n\nSo the sensible reading is that moods and habits may well pass between people, but the size of the effect is uncertain. You do not need a percentage to act on it. Spending time with people who encourage you, and being one of them, is a reasonable bet."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

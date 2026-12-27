@@ -1,0 +1,103 @@
+{
+  "id": "space-apollo-11-landing",
+  "type": "text",
+  "category": "Space",
+  "title": "Apollo 11: Seconds to Spare",
+  "hook": "Alarms were flashing and fuel was running low as Eagle searched for a place to land.",
+  "year": "1969",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "apollo-11",
+    "moon-landing",
+    "nasa",
+    "armstrong",
+    "aldrin"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: Apollo 11 Lunar Surface Journal, The First Lunar Landing",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html"
+    },
+    {
+      "title": "NASA: Apollo Expeditions to the Moon, chapter 11",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html"
+    },
+    {
+      "title": "HISTORY: Armstrong walks on the moon",
+      "url": "https://www.history.com/this-day-in-history/July-20/armstrong-walks-on-moon"
+    },
+    {
+      "title": "PBS NewsHour: Apollo 11's message of peace",
+      "url": "https://www.pbs.org/newshour/science/apollo-11-carried-a-message-of-peace-to-the-moon-but-neil-and-buzz-almost-forgot-to-leave-it-behind"
+    },
+    {
+      "title": "NASA JPL: Apollo 11 experiment still going",
+      "url": "https://www.jpl.nasa.gov/news/apollo-11-experiment-still-going-strong-after-35-years/"
+    }
+  ],
+  "lesson": "Alarms are not all equal. A team that has studied them in advance can tell which one means stop and which one means keep going.",
+  "claims": [
+    "Program alarms 1202 and 1201 sounded during descent; Houston called them Go; Steve Bales was the LM guidance expert (https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html; https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html)",
+    "1202 meant an executive overflow: the computer had too many tasks (https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html; https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html)",
+    "The automatic target led toward a large crater with boulders; Armstrong flew manually past it (https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html; https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html)",
+    "Houston called 30 seconds (to the abort-or-land fuel limit) shortly before touchdown; the low-level sensor latched early, so there was somewhat more (https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html; https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html)",
+    "First step about 10:56 p.m. EDT, July 20, 1969; Armstrong said he meant 'for a man' (https://www.history.com/this-day-in-history/July-20/armstrong-walks-on-moon)",
+    "Plaque: We came in peace for all mankind (https://www.history.com/this-day-in-history/July-20/armstrong-walks-on-moon)",
+    "Silicon disc with messages from leaders of many nations was left; Apollo 1 patch, Soviet medals and gold olive branch were carried to be left (https://www.pbs.org/newshour/science/apollo-11-carried-a-message-of-peace-to-the-moon-but-neil-and-buzz-almost-forgot-to-leave-it-behind)",
+    "Laser retroreflector of 100 prisms still used to measure Earth-Moon distance (https://www.jpl.nasa.gov/news/apollo-11-experiment-still-going-strong-after-35-years/)"
+  ],
+  "body": [
+    "On July 20, 1969, with two men descending toward the Moon, the computer on their spacecraft raised an alarm. The code was 1202. Neil Armstrong and Buzz Aldrin were inside the lunar module, Eagle, and the ground was coming up. Michael Collins circled overhead in the command ship. There was no runway below, no one to help, and very little room for a mistake.",
+    "The number meant the computer had more work than it could finish in time. That sounds like a reason to quit. But the computer was built to drop less urgent jobs and keep doing the vital ones. In Houston, guidance officer Steve Bales and his support team judged that the landing was not in danger. The answer went up: go.",
+    "Then it happened again. Another overflow code, 1201, appeared, along with more alarms. Each time, Houston said to continue. The people on the ground had to decide in seconds, while the lander kept falling toward the surface. A wrong call one way could have ended the attempt for nothing. A wrong call the other way could have cost two lives.",
+    "There was a second problem, and it was outside the window. The automatic system was steering Eagle toward a large crater ringed with boulders. Armstrong took over and flew by hand, skimming past the rocks in search of smoother ground. That used extra time, and time meant fuel. There was no extra fuel to be had and no way to circle back for another try.",
+    "Mission Control began counting down what was left. Shortly before touchdown came the call: 30 seconds. Later analysis showed a low-fuel sensor had tripped early, so there was somewhat more in the tanks. The crew and controllers did not know that then. At last Armstrong's voice came through: \"Houston, Tranquility Base here. The Eagle has landed.\"",
+    "Hours later, at about 10:56 p.m. Eastern time, Armstrong stepped off the ladder. \"That's one small step for man, one giant leap for mankind,\" listeners heard. He later said he meant \"a man.\" Aldrin soon joined him. Hundreds of millions of people watched the grainy television pictures.",
+    "The two worked quickly. They planted a flag, gathered rocks and set out experiments, moving through a gray landscape under a black sky. When they left, much of their gear stayed behind. A plaque on Eagle's lower stage reads in part, \"We came in peace for all mankind.\" A small silicon disc carried messages from leaders around the world. They also brought mementos honoring astronauts and cosmonauts who had died, along with a tiny gold olive branch.",
+    "One item is still working. It is a panel of 100 small prisms that bounces light back the way it came. It needs no power. Observatories on Earth fire lasers at it and time the return, measuring the distance to the Moon to within about an inch. More than half a century later, long after the alarms went quiet, that small panel is still answering."
+  ],
+  "gallery": [
+    {
+      "caption": "An astronaut's bootprint in the lunar soil, July 20, 1969.",
+      "photo": "/home/user/work/photos/space-apollo-11-landing-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/as11-40-5877"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The lunar module Eagle in flight, seen from the command ship.",
+      "photo": "/home/user/work/photos/space-apollo-11-landing-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/as11-44-6581"
+      },
+      "license": "Public domain",
+      "author": "NASA / Michael Collins"
+    },
+    {
+      "caption": "Aldrin unpacks experiments from Eagle's descent stage.",
+      "photo": "/home/user/work/photos/space-apollo-11-landing-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/as11-40-5927"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Experiments set out on the Sea of Tranquility, with Eagle behind.",
+      "photo": "/home/user/work/photos/space-apollo-11-landing-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/as11-40-5948"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}

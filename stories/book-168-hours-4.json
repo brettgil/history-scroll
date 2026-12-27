@@ -1,0 +1,58 @@
+{
+  "id": "book-168-hours-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Plan the whole week",
+  "hook": "A day can look hopelessly full while the week still has room.",
+  "year": "2010",
+  "added": "2026-12-27",
+  "tags": [
+    "time management",
+    "planning",
+    "leisure",
+    "work",
+    "family"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Build the life you want in the hours you have (NIH Record)",
+      "url": "https://nihrecord.nih.gov/2024/07/19/build-life-you-want-hours-you-have-says-time-management-expert"
+    },
+    {
+      "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+      "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    },
+    {
+      "title": "American Time Use Survey technical note (BLS)",
+      "url": "https://www.bls.gov/news.release/atus.tn.htm"
+    },
+    {
+      "title": "168 Hours chapter outline (Laura Vanderkam)",
+      "url": "https://lauravanderkam.com/?p=36"
+    }
+  ],
+  "claims": [
+    "Vanderkam suggests planning each Friday, listing priorities for career, relationships and self, and doing key items early in the week (https://nihrecord.nih.gov/2024/07/19/build-life-you-want-hours-you-have-says-time-management-expert)",
+    "Think of time as 168 hours a week; many trade-offs balance out across the week (https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/)",
+    "ATUS records one previous day per respondent and mostly counts only the primary activity; about 6,100 people were interviewed in 2025 (https://www.bls.gov/news.release/atus.tn.htm)"
+  ],
+  "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Plan the whole week",
+  "story": "Most advice plans the day. Vanderkam plans the week, and the change of scale is perhaps her most useful idea. Seen one day at a time, a late meeting means you failed your family, and a missed run means you are not a runner. Seen across 168 hours, there is another evening, a free lunch hour and a weekend.\n\nIn talks since the book, she suggests a short session each Friday. List what you want to do next week in three columns: career, relationships and self. Put the most important items on the calendar, ideally early in the week, before surprises pile up. Leave open space, because things take longer than expected.\n\nA weekly view also allows trades. A parent might leave early on two afternoons and catch up one evening. Three runs a week can count as a habit even if they never fall on the same days. Weekends and leisure get planned too, so they are not handed over to whatever is nearest. She argues that many people have more free time than they think and that much of it goes to television, or today, a phone.\n\nThe limits: a weekly puzzle needs flexibility. Workers with rotating shifts posted at short notice, single parents without backup and people with health problems may not be able to move the pieces. Energy matters as well as hours; a free slot at 10 p.m. after a hard shift is not the same as a free Saturday morning. And planning every gap can turn rest into another job. Plan the few things you would regret missing, and let some hours stay empty.",
+  "lesson": "Plan by the week and you gain room to trade. Keep slack, and be honest about weeks that truly have none.",
+  "try": "On Friday, list one career, one relationship and one personal priority for next week. Schedule all three.",
+  "art": "168-hours/week",
+  "anecdote": {
+    "title": "What a national time survey can't tell you",
+    "fromBook": false,
+    "text": "Claims that people have plenty of free time often lean on the American Time Use Survey, run by the U.S. Bureau of Labor Statistics. It is a serious, careful source. It helps to know what it actually measures.\n\nInterviewers phone one person age 15 or older in a sampled household and ask them to go through the previous day, from 4 a.m. to 4 a.m., activity by activity. About 6,100 people were interviewed in 2025. Because each person reports only one day, the survey does not watch anyone's whole week. Weekly figures are built from many different people's days.\n\nIt also mostly records one activity at a time. Someone who cooks while answering work messages and keeping an eye on a toddler is logged mainly as doing one of those things. The survey asks separately about childcare done on the side, but other overlapping activities are not collected.\n\nAverages hide people, too. A retiree with long free afternoons and a parent with two jobs can average out to a comfortable-looking figure that describes neither of them. And anyone who never takes the call is missing from the picture altogether.\n\nNone of this makes the data wrong. It shows that a large average of free hours is not a promise about your own. Vanderkam's weekly view is best treated as a question to test: take your own week, with its real shifts and duties, and see what room is there."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

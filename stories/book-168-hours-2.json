@@ -1,0 +1,58 @@
+{
+  "id": "book-168-hours-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Core competencies",
+  "hook": "Spend your best hours on the things only you can do well.",
+  "year": "2010",
+  "added": "2026-12-27",
+  "tags": [
+    "time management",
+    "career",
+    "priorities",
+    "family",
+    "work"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "168 Hours chapter outline (Laura Vanderkam)",
+      "url": "https://lauravanderkam.com/?p=36"
+    },
+    {
+      "title": "168 Hours, book excerpt (TODAY)",
+      "url": "https://www.today.com/popculture/make-most-your-week-s-168-hours-wbna37927684"
+    },
+    {
+      "title": "Building a business (The Washington Times, 2008)",
+      "url": "https://www.washingtontimes.com/news/2008/jun/30/building-a-business/"
+    },
+    {
+      "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+      "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    }
+  ],
+  "claims": [
+    "The book has a chapter on core competencies: focus on what you do best and outsource or minimize the rest (https://lauravanderkam.com/?p=36)",
+    "Theresa Daytner, with six children, names her business, her family and herself as priorities (https://www.today.com/popculture/make-most-your-week-s-168-hours-wbna37927684)",
+    "Daytner founded Daytner Construction Group in 2003; it reached $1 million in revenue in 2007; her husband is her business partner (https://www.washingtontimes.com/news/2008/jun/30/building-a-business/)"
+  ],
+  "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Core competencies",
+  "story": "Companies talk about their core competencies, the few things they do better than others, and Vanderkam borrows the phrase for a life. Your core competencies are the activities that matter most to you, that you do well, and that other people cannot easily do in your place.\n\nFor many of the people she profiles, the list is short: doing excellent work, being close to family and friends, and looking after their own body and mind. Someone else can fold your towels. Nobody else can be your child's parent, get your sleep, or train for your race.\n\nThe reason it works, in her view, is that time cannot be stored or made. If you do not choose what comes first, small requests and habits choose for you. Once you name the few things that count, you can give them more hours and judge everything else by a harder test. Does it need doing at all? If so, does it need doing by me, or to this standard?\n\nThe same test applies at work. A meeting, report or email chain that does nothing for your main goals is a candidate to shorten, hand on or drop. Vanderkam argues that the right job makes heavy use of what you do best, and that you often have to shape it that way yourself.\n\nThe limits are real. Choosing your tasks is far easier for a manager or business owner than for a cashier on a fixed shift. Caring for a relative may not feel like a strength, yet it still has to be done. And life includes duties that no framework removes. Treat the idea as a guide for the hours you do control, not a license to leave every dull job to somebody else.",
+  "lesson": "Name the few things only you can do, then protect time for them before the rest of the week fills up.",
+  "try": "Write three things only you can do well. Put one hour for each on next week's calendar.",
+  "art": "168-hours/core",
+  "anecdote": {
+    "title": "A builder's full week",
+    "fromBook": true,
+    "text": "One of the people Vanderkam holds up is Theresa Daytner, who runs a construction management firm in Maryland. On paper she looks like someone with no spare time at all. She has six children, including a pair of twins, and a business to lead.\n\nYet in the book she still hikes, reads and gets at least seven hours of sleep. She describes three priorities: nurturing her business, her family and herself. The point of the portrait is that she treats those as her own jobs and is careful about what else gets in.\n\nAn independent newspaper profile from 2008 fills in the business side. Daytner had founded Daytner Construction Group in 2003, when her twin boys were still toddlers. The firm oversaw multimillion-dollar projects around Maryland, Virginia and Washington, including work at George Mason University. It reached $1 million in revenue in 2007, and she hoped to grow it much further. Her husband worked with her as a business partner.\n\nThose details matter. The newspaper confirms the company and the large family. It cannot check how her hours are spent or how much she sleeps, which rest on her own account. She also had advantages that many parents lack: she owned the business, could shape her schedule and had a partner involved in it.\n\nSo read her as an example of what is possible with control and clear priorities, not as proof that everyone with six children can do the same."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

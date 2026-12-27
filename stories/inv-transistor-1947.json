@@ -1,0 +1,103 @@
+{
+  "id": "inv-transistor-1947",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Crude Little Triangle",
+  "hook": "A plastic wedge and some gold at Bell Labs ended the reign of the vacuum tube.",
+  "year": "1947–1956",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "transistor",
+    "bell-labs",
+    "electronics",
+    "vacuum-tube",
+    "invention"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Computer History Museum: Invention of the point-contact transistor",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "Computer History Museum: Conception of the junction transistor",
+      "url": "https://www.computerhistory.org/siliconengine/conception-of-the-junction-transistor/"
+    },
+    {
+      "title": "APS News: This Month in Physics History",
+      "url": "https://www.aps.org/apsnews/2000/11/this-month-in-physics-history"
+    },
+    {
+      "title": "IEEE Spectrum: Honoring the trailblazing transistor",
+      "url": "https://spectrum.ieee.org/honoring-the-trailblazing-transistor"
+    },
+    {
+      "title": "Computer History Museum: What happened on December 23rd",
+      "url": "https://www.computerhistory.org/tdih/december/23/"
+    }
+  ],
+  "lesson": "A first version is allowed to be clumsy. What matters is that it shows the thing can be done, so others can make it better.",
+  "claims": [
+    "Vacuum tubes used much power, gave off heat, took up space and burned out (https://www.aps.org/apsnews/2000/11/this-month-in-physics-history; https://spectrum.ieee.org/honoring-the-trailblazing-transistor)",
+    "Bardeen and Brattain had a working solid-state amplifier by December 16, 1947, and showed it to lab officials December 23 (https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/)",
+    "It used germanium with two closely spaced gold contacts held by a plastic wedge; strips of gold foil on a plastic triangle (https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/; https://spectrum.ieee.org/honoring-the-trailblazing-transistor)",
+    "Public announcement in New York on June 30, 1948 (https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/)",
+    "Shockley conceived the junction transistor January 23, 1948; the point-contact design was delicate and hard to make reliably (https://www.computerhistory.org/siliconengine/conception-of-the-junction-transistor/)",
+    "The junction transistor could not be made in production quantities until 1951 (https://www.computerhistory.org/siliconengine/conception-of-the-junction-transistor/)",
+    "Bardeen, Brattain and Shockley received the 1956 Nobel Prize in Physics (https://www.aps.org/apsnews/2000/11/this-month-in-physics-history)",
+    "At the December 23, 1947 demonstration, a voice spoken into a microphone came out amplified (https://www.computerhistory.org/tdih/december/23/)"
+  ],
+  "body": [
+    "In December 1947, two scientists at Bell Labs built something that looked like a school project. It was a small plastic triangle with strips of gold foil, pressed against a lump of germanium. John Bardeen and Walter Brattain's crude little device could make an electric signal stronger. That simple trick, making a small signal into a bigger one, would reshape the modern world. Nothing about the gadget on the bench suggested it.",
+    "Until then, the job belonged to the vacuum tube. A tube is a glass bulb with metal parts inside, and it controls electricity by sending it through empty space. Tubes made radios, long-distance telephone calls and early computers possible. For the telephone company that owned Bell Labs, boosting weak signals over long wires was everyday business.",
+    "But they were a headache. They were bulky and fragile. They needed a heated part to work, so they swallowed power and gave off heat. And that heated part eventually burned out. A machine filled with tubes was only as dependable as its weakest bulb, and every dead one had to be found and replaced.",
+    "Bell Labs wanted something better, something solid. Germanium is a semiconductor, a material that lets electricity through only under the right conditions. Bardeen and Brattain pressed two gold contacts very close together on its surface, held in place by the plastic wedge. By December 16, they had a working amplifier. It could boost a signal and send it out stronger. On December 23, they demonstrated it to the lab's officials, speaking into a microphone and letting the device make their voices louder. It had no vacuum tube, no glass bulb and no glowing filament. The work was done inside a small solid piece of material.",
+    "The news stayed private for months. Bell Labs announced the invention at a press conference in New York on June 30, 1948.",
+    "William Shockley, who led the research group, was not satisfied. The point-contact design was delicate and hard to manufacture reliably. In January 1948, he worked out a different idea: a sandwich of semiconductor layers, with no fragile points touching the surface. It was called the junction transistor. Turning it into a practical product took until 1951, when Bell Labs found processes that could make it in quantity.",
+    "The junction design became the basis of the bipolar transistors still used today, and other kinds of transistors followed. The change did not happen overnight, but the advantages were plain. Transistors had no heated part to burn out. They could be made very small, and they used far less power. That meant electronics could leave the big cabinet and go into a pocket, a car or a spacecraft.",
+    "In 1956, Bardeen, Brattain and Shockley shared the Nobel Prize in Physics. Today a single computer chip can hold billions of transistors. They are far smaller and work differently from the first one, but the family line runs straight back to a crude plastic triangle on a lab bench, just before Christmas."
+  ],
+  "gallery": [
+    {
+      "caption": "A replica of the first transistor, at a computer museum in Paderborn, Germany.",
+      "photo": "/home/user/work/photos/inv-transistor-1947-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Stahlkocher"
+    },
+    {
+      "caption": "A vacuum tube marked as property of American Telephone and Telegraph, about 1921.",
+      "photo": "/home/user/work/photos/inv-transistor-1947-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016885631/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Harris & Ewing"
+    },
+    {
+      "caption": "Operators at a vacuum-tube computer, the ERA 1103, in 1955.",
+      "photo": "/home/user/work/photos/inv-transistor-1947-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/GRC-1955-C-39782"
+      },
+      "license": "Public domain",
+      "author": "NASA Glenn Research Center"
+    },
+    {
+      "caption": "Two modern semiconductor wafers held at NASA's Glenn Research Center.",
+      "photo": "/home/user/work/photos/inv-transistor-1947-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/GRC-2011-C-03754"
+      },
+      "license": "Public domain",
+      "author": "NASA Glenn Research Center"
+    }
+  ]
+}

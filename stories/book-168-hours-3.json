@@ -1,0 +1,58 @@
+{
+  "id": "book-168-hours-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Shrink the rest",
+  "hook": "Not every task deserves your own hands, or to be done at all.",
+  "year": "2010",
+  "added": "2026-12-27",
+  "tags": [
+    "time management",
+    "chores",
+    "money",
+    "happiness",
+    "family"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "168 Hours chapter outline (Laura Vanderkam)",
+      "url": "https://lauravanderkam.com/?p=36"
+    },
+    {
+      "title": "Spend some money on avoiding household chores (HBS Working Knowledge)",
+      "url": "https://www.library.hbs.edu/working-knowledge/want-to-be-happier-spend-some-money-on-avoiding-household-chores"
+    },
+    {
+      "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+      "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    },
+    {
+      "title": "168 Hours, book excerpt (TODAY)",
+      "url": "https://www.today.com/popculture/make-most-your-week-s-168-hours-wbna37927684"
+    }
+  ],
+  "claims": [
+    "The book argues for outsourcing most domestic work and notes mothers cut housework time while spending more time with children (https://lauravanderkam.com/?p=36)",
+    "Field experiment: 60 adults in Vancouver, $40 on time-saving or material purchases; happiness 4.0 vs 3.7 on a 5-point scale (https://www.library.hbs.edu/working-knowledge/want-to-be-happier-spend-some-money-on-avoiding-household-chores)",
+    "Some readers objected that the outsourcing advice reflects privilege (https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/)"
+  ],
+  "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Shrink the rest",
+  "story": "Once you know what matters most, Vanderkam asks what to do about everything else. Her answer is to ignore it, shrink it or hand it to someone else. One chapter title puts it bluntly: don't do your own laundry.\n\nThe argument is about trade. If a cleaner, a laundry service or grocery delivery frees three hours, and you use those hours for sleep, your children or work that pays more than the service costs, you come out ahead. She points out that mothers found more time for their children even as more of them took paid jobs, partly by doing less housework. Standards are choices too. A house can be clean enough, and dinner can be simple.\n\nWhy does it work? Chores expand to fill the space they are given. Deciding in advance that some will be done less often, or by others, stops them from quietly eating the evening. The freed time only helps if you give it a purpose. Otherwise it can drain into scrolling or more tidying.\n\nThis is the part of the book that draws the sharpest complaint: it sounds like advice for people with money. Paid help is out of reach for many households, and the workers who do the outsourced chores have 168 hours too, often with less pay and less choice. Cheaper versions exist, such as sharing tasks more fairly at home, trading favors with neighbors, batching errands or simply dropping a task. Fair sharing matters most where one partner has been carrying the load unseen. Before paying anyone, check whether the job needs doing, and whether you would pay a decent rate for it.",
+  "lesson": "Drop or lower what you can before you pay for it, and share the load fairly. Saved time needs a destination.",
+  "try": "Pick one chore to do less often, share or drop this week, and decide now what the time is for.",
+  "art": "168-hours/rest",
+  "anecdote": {
+    "title": "Forty dollars to buy back time",
+    "fromBook": false,
+    "text": "Does paying to avoid a chore make anyone happier? Researchers including Ashley Whillans, then studying in Vancouver, and Elizabeth Dunn of the University of British Columbia tested the question, publishing their results in 2017, seven years after Vanderkam's book.\n\nFirst they surveyed more than 6,000 people in North America and Europe. Those who spent money to save time reported higher life satisfaction. A survey cannot show cause, though. Happier or richer people might simply buy more help.\n\nSo the team ran an experiment with 60 working adults in Vancouver over two weekends. On one weekend each person received $40 to spend on something that would save time, such as grocery delivery, housecleaning or paying a neighbor to run errands. On the other they received $40 for a material purchase, such as clothes, board games or wine.\n\nPeople felt somewhat better after buying time. On a five-point scale of happiness, the time-saving purchases averaged 4.0 and the material ones 3.7. The researchers linked part of the benefit to feeling less pressed for time.\n\nKeep the size of this in view. The difference was small, the group was small, and it covered only two weekends in one city. It does not show that a permanent cleaner will change your life, and it says nothing for someone who cannot spare the $40. It does suggest that when you have a little money to spend, an hour back may be worth more than another object."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}
