@@ -1,0 +1,105 @@
+{
+  "id": "history-statue-of-liberty",
+  "type": "text",
+  "category": "History",
+  "title": "Lady Liberty Arrived Arm First",
+  "hook": "Before there was a statue, there was a giant hand holding a torch in a Philadelphia park.",
+  "year": "1876–1886",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "statue-of-liberty",
+    "new-york",
+    "bartholdi",
+    "eiffel",
+    "pulitzer"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "National Park Service: Liberty Island Chronology",
+      "url": "https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm"
+    },
+    {
+      "title": "National Park Service: Creating the Statue of Liberty",
+      "url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm"
+    },
+    {
+      "title": "National Park Service: Joseph Pulitzer",
+      "url": "https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm"
+    },
+    {
+      "title": "Library of Congress: Colossal hand and torch, 1876",
+      "url": "https://www.loc.gov/item/97502738/"
+    },
+    {
+      "title": "Library of Congress: Eiffel framework drawing",
+      "url": "https://www.loc.gov/item/2010649598/"
+    }
+  ],
+  "lesson": "Big projects often need a visible first piece and many small backers. Showing part of the thing can help people believe in the whole.",
+  "claims": [
+    "Edouard de Laboulaye proposed a French gift of a liberty statue in 1865; Bartholdi took it up (https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm)",
+    "Bartholdi traveled to the US in 1871 and chose Bedloe's Island (https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm)",
+    "The torch and hand were shown at the 1876 Centennial Exposition in Philadelphia (https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm)",
+    "The torch then went on display in Madison Square, New York (https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm)",
+    "Head and shoulders shown in Paris in 1878 (https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm)",
+    "Eiffel was brought in after Viollet-le-Duc died in 1879 and designed a 98-foot iron inner framework (https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm)",
+    "Statue assembled in Paris, presented July 4, 1884, taken apart and shipped on the Isere; reached New York June 17, 1885 (https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm)",
+    "American pedestal funds ran out in 1884; the World appealed on March 16, 1885; over $100,000 from about 125,000 people by August 11, 1885, most gifts about $1 or less, names printed (https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm)",
+    "Emma Lazarus wrote The New Colossus in 1883 to raise pedestal money (https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm)",
+    "Frame was the first part rebuilt on the island in 1886 (https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm); statue completed October 23 and dedicated October 28, 1886 (https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm)"
+  ],
+  "body": [
+    "In 1876, visitors to a fair in Philadelphia found a giant hand rising out of the park. It gripped a torch, and people could stand on the little balcony just below the flame. There was no body and no face. The rest of the statue had not yet been assembled. It was a strange sight: a piece of a giant, waiting for everything else.",
+    "The idea had started in France. In 1865, the scholar Edouard de Laboulaye proposed a monument to liberty as a gift to the United States. The sculptor Frédéric Auguste Bartholdi took up the project. On a trip in 1871, he picked a small island in New York Harbor, then called Bedloe's Island, as the place. Laboulaye admired the United States, and the gift was meant to mark its hundredth birthday.",
+    "Money was the problem. The French would pay for the statue, and Americans were expected to pay for the pedestal it stood on. So Bartholdi showed off pieces. After Philadelphia, the arm and torch moved to Madison Square in New York. The head and shoulders appeared at a world's fair in Paris in 1878. A visible hand could do what a drawing could not. It let people stand beneath the thing they were being asked to help build.",
+    "A figure that large also had to survive harbor winds. After his first engineering adviser died in 1879, Bartholdi turned to Gustave Eiffel, who later became famous for his Paris tower. Eiffel designed an iron frame about 98 feet tall to stand inside the statue. The copper is only the skin. The iron does the heavy work of holding it up. That design matters in a windy harbor, where a huge sheet of metal would otherwise take a beating.",
+    "In Paris, workers hammered and assembled the copper pieces until the whole figure towered over the neighborhood. France formally presented it on July 4, 1884. Then it was taken apart, packed in crates and loaded onto a French navy ship, the Isère. It reached New York on June 17, 1885.",
+    "There was nowhere to put it. The American committee had run out of pedestal money in 1884, and work had stopped. Then the newspaper publisher Joseph Pulitzer stepped in. On March 16, 1885, his New York World began asking ordinary readers to give. The paper promised to print the name of every donor, however small the gift. When the statue arrived that June, it had to wait in its crates.",
+    "About 125,000 people answered. Most gave a dollar or less. By August 11, the World had collected more than $100,000, enough to finish the job. An 1883 poem written to help the fundraising, Emma Lazarus's “The New Colossus,” would later become closely tied to the statue's meaning. Small gifts added up to what the committee had not managed to raise.",
+    "In 1886, the iron skeleton went up on the finished pedestal, and the copper followed. On October 28, the statue was dedicated, and harbor boats crowded around it in clouds of salute smoke. The hand that once stood alone in a park had finally found the rest of itself. Today most visitors see one seamless figure. It began as parts, shown off one at a time, to people who had to imagine the rest."
+  ],
+  "gallery": [
+    {
+      "caption": "Liberty's hand and torch on display at the Centennial Exhibition in Philadelphia, 1876.",
+      "photo": "/home/user/work/photos/history-statue-of-liberty-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/97502738/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Centennial Photographic Co."
+    },
+    {
+      "caption": "Workers in Paris hammer copper for the statue, with the left hand and head nearby, about 1883.",
+      "photo": "/home/user/work/photos/history-statue-of-liberty-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/97502750/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Pierre Petit"
+    },
+    {
+      "caption": "A drawing of the iron frame, sent by Eiffel's office to the pedestal architect, 1881.",
+      "photo": "/home/user/work/photos/history-statue-of-liberty-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2010649598/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Gustave Eiffel's office"
+    },
+    {
+      "caption": "Steamboats and salute smoke at the dedication, October 28, 1886.",
+      "photo": "/home/user/work/photos/history-statue-of-liberty-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/97502746/"
+      },
+      "license": "Public domain",
+      "author": "H. O'Neil"
+    }
+  ]
+}

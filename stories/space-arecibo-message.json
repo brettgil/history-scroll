@@ -1,0 +1,94 @@
+{
+  "id": "space-arecibo-message",
+  "type": "text",
+  "category": "Space",
+  "title": "The Message We Beamed to the Stars",
+  "hook": "In 1974, a giant dish in Puerto Rico sent 1,679 bits toward a cluster of stars.",
+  "year": "1974–2020",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "arecibo",
+    "seti",
+    "frank-drake",
+    "carl-sagan",
+    "radio-astronomy"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Cornell Chronicle: Arecibo message",
+      "url": "https://news.cornell.edu/index.php/node/282623"
+    },
+    {
+      "title": "National Academies: Failure and collapse of the Arecibo telescope",
+      "url": "https://www.nationalacademies.org/news/failure-and-collapse-of-the-arecibo-observatory-telescope-assessed-by-new-report"
+    },
+    {
+      "title": "NPR: Arecibo Observatory telescope collapses (December 1, 2020)",
+      "url": "https://www.npr.org/2020/12/01/940767001/arecibo-observatory-telescope-collapses-ending-an-era-of-world-class-research"
+    },
+    {
+      "title": "NASA image: Arecibo radar images of asteroid Phaethon",
+      "url": "https://images.nasa.gov/details/PIA22185"
+    },
+    {
+      "title": "NASA image: Arecibo and Magellan views of Venus",
+      "url": "https://images.nasa.gov/details/PIA00207"
+    }
+  ],
+  "lesson": "Some efforts are worth making even when no answer can come in your lifetime. And the things that carry them need steady care.",
+  "claims": [
+    "Sent November 16, 1974 at the dedication of a major upgrade, once, over about three minutes, at 2380 MHz (https://news.cornell.edu/index.php/node/282623)",
+    "1,679 bits forming a picture 23 wide by 73 long (https://news.cornell.edu/index.php/node/282623)",
+    "Aimed at globular cluster M13, about 25,000 light-years away, about 300,000 stars (https://news.cornell.edu/index.php/node/282623)",
+    "Contents: chemicals of life, DNA, solar system diagram, a human figure and the telescope (https://news.cornell.edu/index.php/node/282623)",
+    "Authors Frank Drake, Richard Isaacman, Linda May, James Walker, with Carl Sagan and others contributing (https://news.cornell.edu/index.php/node/282623)",
+    "The cluster will have moved out of the beam by the time the message arrives (https://news.cornell.edu/index.php/node/282623)",
+    "305-meter dish, 57 years old; cables pulled out of zinc-filled sockets and the platform fell; failures began after Hurricane Maria; report published 2024 (https://www.nationalacademies.org/news/failure-and-collapse-of-the-arecibo-observatory-telescope-assessed-by-new-report)",
+    "Telescope platform collapsed December 1, 2020 (https://www.npr.org/2020/12/01/940767001/arecibo-observatory-telescope-collapses-ending-an-era-of-world-class-research)",
+    "Golden Record carried on both Voyagers, launched 1977 (https://images.nasa.gov/details/PIA14113)"
+  ],
+  "body": [
+    "On November 16, 1974, a giant radio dish set into the hills of Puerto Rico did something new. It was the day the Arecibo telescope celebrated a major upgrade. To mark it, the telescope did not only listen to the sky. It spoke. For about three minutes, it sent a message toward the stars.",
+    "The message was tiny by today's standards: 1,679 bits, each a simple one or zero, sent by shifting the radio signal between two close pitches. That odd number was chosen for a reason. It can be arranged as a grid 23 squares wide and 73 squares tall. Fill in the ones, leave the zeros blank, and a picture appears. A clever receiver might notice that 1,679 can only be split into 23 times 73, and try that shape.",
+    "The picture was a kind of postcard. It showed chemicals of life, the shape of DNA, a rough map of our solar system, a human figure and the telescope itself. Frank Drake, a pioneer in the search for alien signals, led the work with colleagues. Carl Sagan was among others who contributed. Each part had to be drawn with small squares, so the result looks a bit like an old video game.",
+    "The target was M13, a ball of roughly 300,000 stars in the constellation Hercules, about 25,000 light-years away. A light-year is the distance light travels in a year. So the message will need about 25,000 years to get there, and any reply would take about as long to come back. That is longer than all of recorded human history.",
+    "There is another catch. The cluster is moving. By the time the signal arrives, the stars will have shifted out of the beam's path. The message was never a serious attempt at a phone call. It was a demonstration of what the upgraded telescope could do, and of what people might one day send. Still, the gesture caught the public imagination and has been talked about ever since.",
+    "Arecibo spent decades doing serious science after that. It bounced radar off planets and asteroids and helped map the hidden surface of Venus. Scientists could learn an asteroid's shape without ever leaving Earth. Few instruments on Earth could send or catch radio so powerfully.",
+    "Then the dish began to fail. After Hurricane Maria in 2017, engineers later concluded, cables were slowly slipping out of their sockets, where zinc was losing its grip. Cables broke loose, and on December 1, 2020, the heavy platform hanging above the dish crashed down into it. The 305-meter telescope, about 1,000 feet across, was gone. A later review said warning signs after the hurricane should have led to action. Scientists around the world mourned the loss.",
+    "The message is still on its way. It left a telescope that no longer exists, headed for a place where the stars will have moved on. It is still a remarkable thing to have done: a few minutes of radio that say, to whoever might someday listen, that someone was here and was curious."
+  ],
+  "gallery": [
+    {
+      "caption": "NASA graphic of the Golden Record, a later message to space carried by both Voyager probes (1977).",
+      "photo": "/home/user/work/photos/space-arecibo-message-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA14113"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
+    },
+    {
+      "caption": "Radar images of the asteroid Phaethon made with the Arecibo telescope, 2017.",
+      "photo": "/home/user/work/photos/space-arecibo-message-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA22185"
+      },
+      "license": "Public domain",
+      "author": "NASA/NSF/Arecibo Observatory"
+    },
+    {
+      "caption": "Venus seen by Arecibo's radar, left, compared with a strip from NASA's Magellan.",
+      "photo": "/home/user/work/photos/space-arecibo-message-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA00207"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "recent-dart-asteroid-2022",
+  "type": "text",
+  "category": "Recent",
+  "title": "The Day We Moved an Asteroid",
+  "hook": "NASA flew a spacecraft into a space rock on purpose. Then it checked the clock.",
+  "year": "2022–2026",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "dart",
+    "asteroids",
+    "planetary-defense",
+    "nasa",
+    "hera"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: DART mission impact changed asteroid's motion",
+      "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space"
+    },
+    {
+      "title": "Universe Today: DART created a huge crater on Dimorphos (December 2026)",
+      "url": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos"
+    },
+    {
+      "title": "NASA image: DART at the Didymos system",
+      "url": "https://images.nasa.gov/details/PIA25329"
+    },
+    {
+      "title": "NASA image: DART launch",
+      "url": "https://images.nasa.gov/details/NHQ202111230025"
+    }
+  ],
+  "lesson": "Test the plan before you need it. A small, safe trial can show whether an idea works while there is still time to improve it.",
+  "claims": [
+    "DART hit Dimorphos on September 26, 2022, at about 14,000 mph (https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space)",
+    "Dimorphos's orbit around Didymos went from 11 hours 55 minutes to 11 hours 23 minutes, a change of 32 minutes, give or take 2; minimum success was 73 seconds; exceeded more than 25 times (https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space)",
+    "Italian Space Agency's LICIACube provided imagery used to estimate mass and shape (https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space)",
+    "DART launched November 2021 on a SpaceX Falcon 9 (https://images.nasa.gov/details/NHQ202111230025)",
+    "As of early December 2026, ESA's Hera had reached Didymos and returned first images; holding 25-30 km orbit, to approach about 13 km; CubeSats Juventas and Milani due to deploy in January, or early 2027 per ESA (https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos)",
+    "Hera shows a stadium-sized crater across Dimorphos's width, a flattened struck side, boulders and a tumbling Dimorphos (https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos)"
+  ],
+  "body": [
+    "On September 26, 2022, people in a control room in Maryland watched a rocky surface grow larger and larger on their screens. Boulders filled the view. Then the picture stopped. That was exactly what they wanted. Their spacecraft had just crashed into an asteroid. It was a crash that the team had spent years hoping for.",
+    "The mission was called DART, short for Double Asteroid Redirection Test. It had lifted off on a SpaceX Falcon 9 rocket in November 2021. Its job was to answer a practical question. If an asteroid were ever headed our way, could we nudge it off course? Films usually picture a giant bomb. This was much simpler: hit it, using nothing but the speed and weight of the spacecraft.",
+    "The target was not a threat to Earth. It was a small moonlet called Dimorphos, which circles a larger asteroid named Didymos. That pairing was the clever part. Astronomers could time how long the little one took to go around the big one, then time it again after the hit. A change in the clock would show a change in the motion. Because the pair travel together around the Sun, nudging the small one changed its path around its partner, and that was far easier to measure from Earth.",
+    "DART struck at about 14,000 miles per hour. A tiny Italian companion craft called LICIACube, carried along for the ride, took pictures of the event, which helped scientists study the asteroid's mass and shape.",
+    "Before the impact, one orbit took 11 hours and 55 minutes. Afterward it took 11 hours and 23 minutes. That is 32 minutes shorter, give or take 2. NASA had said that even a change of 73 seconds would count as success. The result beat that bar more than 25 times over. For the first time, people had deliberately changed the motion of a natural object in space. A half hour may not sound like much, but in space small changes keep adding up with every orbit.",
+    "A test like this does not mean the planet is now safe from every rock. Asteroids differ in size and makeup, and a nudge works best with plenty of warning. To use the trick well, scientists need to know exactly what happened to Dimorphos. That is why planners talk about finding risky objects early.",
+    "So the European Space Agency sent a follow-up mission, Hera, which launched in 2024. It arrived in 2026. By early December, it had reached the pair and sent back first close views. They showed a crater about the size of a sports stadium, a flattened face where DART hit, loose boulders, and a moonlet now tumbling. Those details matter, because they will help scientists judge how a future push might work on a different rock.",
+    "Hera still has work to do. It is due to move closer and to release two small companion craft in early 2027. The spacecraft that did the hitting is gone. The careful look at the damage is only beginning. It is an unusual experiment, with the second visit arriving years after the first to see what changed."
+  ],
+  "gallery": [
+    {
+      "caption": "Artist's illustration of DART approaching the Didymos asteroid system.",
+      "photo": "/home/user/work/photos/recent-dart-asteroid-2022-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA25329"
+      },
+      "license": "Public domain",
+      "author": "NASA/Johns Hopkins APL"
+    },
+    {
+      "caption": "Team members watch DART's final images of Dimorphos on impact night, September 2022.",
+      "photo": "/home/user/work/photos/recent-dart-asteroid-2022-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/LRC-2022-0926-H1_P_DART-000426"
+      },
+      "license": "Public domain",
+      "author": "NASA/Dave C. Bowman"
+    },
+    {
+      "caption": "Technicians work on the DART spacecraft in a clean room, October 2021.",
+      "photo": "/home/user/work/photos/recent-dart-asteroid-2022-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-20211004-PH-ANT01_0057"
+      },
+      "license": "Public domain",
+      "author": "NASA / USSF 30th Space Wing"
+    },
+    {
+      "caption": "A Falcon 9 rocket lifts off with DART, November 2021.",
+      "photo": "/home/user/work/photos/recent-dart-asteroid-2022-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/NHQ202111230025"
+      },
+      "license": "Public domain",
+      "author": "NASA/Bill Ingalls"
+    }
+  ]
+}

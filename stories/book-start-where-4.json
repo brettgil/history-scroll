@@ -1,0 +1,58 @@
+{
+  "id": "book-start-where-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Stay With What Scares You",
+  "hook": "Chödrön's counsel for hard emotions: stop fighting long enough to find out what they are.",
+  "year": "1994",
+  "added": "2026-12-27",
+  "tags": [
+    "emotions",
+    "fear",
+    "buddhism",
+    "meditation",
+    "legend"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Start Where You Are (Shambhala)",
+      "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+      "title": "Review of Start Where You Are (Tricycle, 1994)",
+      "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+      "title": "Reversing ego's logic, by Pema Chödrön (Lion's Roar)",
+      "url": "https://www.lionsroar.com/reversing-egos-logic/"
+    },
+    {
+      "title": "Meditation programs for psychological stress: a meta-analysis (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24395196/"
+    }
+  ],
+  "claims": [
+    "Difficulties as openings to the soft spot; idiot compassion versus true compassion (https://tricycle.org/magazine/start-where-you-are/)",
+    "2014 review: 47 trials, 3,515 participants; moderate evidence for anxiety, depression, pain; not better than active treatments (https://pubmed.ncbi.nlm.nih.gov/24395196/)",
+    "Chödrön tells the story of Milarepa and the demons (https://www.lionsroar.com/reversing-egos-logic/)"
+  ],
+  "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Chödrön",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Working with difficult emotions",
+  "story": "When fear, anger or shame arrives, most of us do one of two things. We act it out, sending the sharp message or slamming the door, or we push it down and distract ourselves. Chödrön points to a third option: feel it without feeding it.\n\nIn practice that means noticing the story and letting it go for a moment. The story is \"He always does this\" or \"I will never manage.\" Underneath is something more physical: heat in the face, a tight chest, a sinking stomach. Stay with that for a few breaths. You are not trying to make it go away, only to stop adding to it.\n\nShe teaches that difficulty, met this way, can open what the tradition calls the soft spot, the tender part of us that hard feelings usually cover. A moment of humiliation can become a glimpse of how humiliation feels to anyone.\n\nShe also separates real compassion from what she and her teachers call idiot compassion, which smooths things over to avoid a confrontation. Being open to your anger does not mean giving in to others. You may speak more clearly once you are less swept away.\n\nThis is teaching drawn from contemplative practice. A large 2014 review of meditation trials found moderate evidence that mindfulness programs eased anxiety, depression and pain, with no sign that they beat other active treatments. That is not a test of this particular approach.\n\nGo gently, in small doses. With trauma, panic or thoughts of self-harm, do not sit alone with overwhelming feelings. Contact a qualified professional or a crisis line.",
+  "lesson": "A feeling can be present without being in charge. Drop the storyline briefly, feel what is in the body, then decide what to do.",
+  "try": "When irritation rises, pause for three breaths, find where you feel it in your body, and reply only after that.",
+  "art": "start-where/demons",
+  "anecdote": {
+    "title": "Milarepa and the demons in the cave",
+    "fromBook": false,
+    "text": "Milarepa, a beloved Tibetan yogi and poet, lived around the 11th century. Many stories about him reached us through accounts written centuries later, so read this one as legend, a teaching tale rather than history. Chödrön is among the modern teachers who tell it.\n\nMilarepa returned to his cave after gathering firewood and found it taken over by demons. They were cooking his food, reading his books and sleeping in his bed. He tried being a good Buddhist and taught them the dharma. They ignored him. Then he lost his temper and charged at them. They laughed.\n\nFinally he gave up trying to get rid of them. He sat down and said, in effect, that since they were staying, they might as well all live there together. At that, all but one left.\n\nThe last was especially fierce. Milarepa went further and put his head in its mouth, inviting it to eat him if it wished. It vanished too. Chödrön's moral is that when resistance goes, the demons go.\n\nAs a picture of the inner life, it is memorable. Lecturing an emotion often fails, and so does attacking it. Making room sometimes takes away its force.\n\nThe key word is sometimes. A feeling you allow may stay for a long while, and allowing it only as a trick to make it leave is another form of resistance. The story also concerns demons in one's own cave. It is not advice to tolerate a dangerous person."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

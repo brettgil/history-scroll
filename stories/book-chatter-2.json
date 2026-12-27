@@ -1,0 +1,64 @@
+{
+  "id": "book-chatter-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Be the Fly on the Wall",
+  "hook": "Replaying a painful scene from outside yourself can change what you learn from it.",
+  "year": "2021",
+  "added": "2026-12-27",
+  "tags": [
+    "rumination",
+    "perspective",
+    "psychology",
+    "Lincoln",
+    "emotions"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Chatter (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/575664/chatter-by-ethan-kross/9780525575252/"
+    },
+    {
+      "title": "Ethan Kross: five key insights from Chatter (Next Big Idea Club)",
+      "url": "https://nextbigideaclub.com/magazine/chatter-voice-head-matters-harness-bookbite/26713/"
+    },
+    {
+      "title": "Enhancing the pace of recovery (Ayduk and Kross, 2008)",
+      "url": "https://rascl.studentorg.berkeley.edu/assets/files/ayduk_kross_2008_ps.pdf"
+    },
+    {
+      "title": "Self-distanced versus self-immersed reflection: meta-analysis (Macquarie University)",
+      "url": "https://researchers.mq.edu.au/en/publications/the-effectiveness-of-self-distanced-versus-self-immersed-reflecti/"
+    },
+    {
+      "title": "Lincoln to Joshua Speed, February 3, 1842 (Papers of Abraham Lincoln)",
+      "url": "https://papersofabrahamlincoln.org/documents/D200290"
+    }
+  ],
+  "claims": [
+    "2008 experiment with undergraduates: distanced group showed lower blood-pressure reactivity and lower emotional reactivity (https://rascl.studentorg.berkeley.edu/assets/files/ayduk_kross_2008_ps.pdf)",
+    "Meta-analysis of 25 experiments, N = 2,397, g = 0.19; authors note uncertainty from study quality (https://researchers.mq.edu.au/en/publications/the-effectiveness-of-self-distanced-versus-self-immersed-reflecti/)",
+    "February 3, 1842: Lincoln told Speed his anxiety showed he loved Fanny (https://papersofabrahamlincoln.org/documents/D200290)",
+    "February 25, 1842: called their worrying nonsense and urged patience (https://papersofabrahamlincoln.org/documents/D200296)",
+    "March 27, 1842: still troubled that he had helped make a woman unhappy (https://papersofabrahamlincoln.org/documents/D200298)"
+  ],
+  "book": {
+    "id": "chatter",
+    "title": "Chatter",
+    "author": "Ethan Kross",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "The observer's view",
+  "story": "When something hurts, we often go back over it from inside our own eyes. We see the other person's face, hear the remark and feel the sting again. Kross argues that asking \"why\" from that position easily turns into rumination.\n\nHis alternative is to step back. Picture the scene as a fly on the wall would see it, or as a stranger across the room: there is a person who looks a lot like you, having an argument. Then ask why that person felt as they did.\n\nIn experiments with colleagues including Özlem Ayduk, people who took this view tended to report less emotional pain and to describe the event with less blow-by-blow replay and more fresh understanding. In one 2008 study of undergraduates recalling an anger experience, the distanced group also showed a smaller rise in blood pressure.\n\nThe wider evidence is encouraging but modest. A review of 25 experiments with about 2,400 participants found a small to moderate advantage for distanced over immersed reflection. Its authors added that the quality of the studies left real uncertainty.\n\nDistance is also not the same as avoidance. The point is to look at the event, including your own part in it, from far enough away that you can think. If a memory is traumatic and replaying it floods you, work with a trained professional instead of practicing alone.\n\nA practical test is to imagine a friend had brought you this exact story. You would probably ask what else was going on for everyone involved, and what matters now. Kross's advice is to put those questions to yourself.",
+  "lesson": "Looking again is useful only if you can see something new. Step far enough back to include yourself in the picture.",
+  "try": "Replay one recent irritation as if filmed from across the room. Write two sentences about what \"that person\" needed.",
+  "art": "chatter/fly-on-wall",
+  "anecdote": {
+    "title": "Lincoln's advice to a worried groom",
+    "fromBook": true,
+    "text": "Kross writes about \"Solomon's paradox,\" named for the biblical king famous for judging other people's cases: we often reason more wisely about someone else's troubles than about our own. Abraham Lincoln offers a human example.\n\nAround the start of 1841, Lincoln broke off his courtship of Mary Todd and sank into a deep depression. About a year later his close friend Joshua Speed was marrying Fanny Henning and was tormented by doubts about whether he really loved her.\n\nLincoln's letters to Speed survive, and they are strikingly clear-headed. When Speed panicked over Fanny's health, Lincoln pointed out on February 3, 1842, that such fear was itself evidence of love: a man who did not care would not suffer so. On February 25, after the wedding, he called the pair's habit of worry the worst kind of nonsense and urged patience until Speed's nerves settled.\n\nHis own case was another matter. In March he told Speed that the thought of having helped make a woman unhappy still tormented him. The man who could untangle his friend's fears could not yet untangle his own.\n\nLincoln did marry Mary Todd, on November 4, 1842. The letters do not show that any distancing exercise got him there. They show the gap Kross describes, and a reason to ask what you would write to a friend in your position."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

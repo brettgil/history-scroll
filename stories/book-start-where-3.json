@@ -1,0 +1,58 @@
+{
+  "id": "book-start-where-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Slogans for a Bad Day",
+  "hook": "Short old phrases, such as \"Be grateful to everyone,\" meant to interrupt you mid-reaction.",
+  "year": "1994",
+  "added": "2026-12-27",
+  "tags": [
+    "buddhism",
+    "lojong",
+    "conflict",
+    "compassion",
+    "mindfulness"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Start Where You Are (Shambhala)",
+      "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+      "title": "Review of Start Where You Are (Tricycle, 1994)",
+      "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+      "title": "Be grateful to everyone, by Pema Chödrön (Beliefnet)",
+      "url": "https://www.beliefnet.com/faiths/buddhism/2000/11/be-grateful-to-everyone.aspx"
+    },
+    {
+      "title": "Start Where You Are (Publishers Weekly)",
+      "url": "https://www.publishersweekly.com/9781590301425"
+    }
+  ],
+  "claims": [
+    "59 slogans, including 'Be grateful to everyone' and 'Don't expect applause' (https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living)",
+    "Seven Points text by Chekawa Yeshe Dorje; also called Atisha's slogans; dishes story with the name Pema; nicknames Mortimer, Juan and Juanita criticized as corny (https://tricycle.org/magazine/start-where-you-are/)",
+    "Chödrön: difficult people reveal where we are stuck; not passive acceptance of abuse (https://www.beliefnet.com/faiths/buddhism/2000/11/be-grateful-to-everyone.aspx)"
+  ],
+  "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Chödrön",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Lojong slogans",
+  "story": "Much of the book walks through 59 short sayings from a Tibetan mind-training text, the Seven Points of Training the Mind, compiled by the teacher Chekawa in the 12th century and linked to the earlier master Atisha. The idea is practical. In the middle of an argument you will not recall a philosophy, but you might recall five words.\n\n\"Be grateful to everyone\" is one of the hardest. Chödrön does not ask you to enjoy mistreatment or keep quiet about it. Her point is that the people who irritate you show you where you are stuck, which pleasant company rarely does. She gives these provocateurs nicknames, such as Juan and Juanita.\n\nAnother saying, \"Drive all blames into one,\" sounds alarming. Taken as self-blame it would be harmful. In this tradition it aims at our habit of defending a fixed self: before building the case against someone else, look at what you are protecting. A third, \"Don't expect applause,\" is nearly self-explanatory.\n\nTo use them, pick one and carry it for a day or a week. Let it surface when you are annoyed, and notice what you were about to do.\n\nThese are teachings, not findings. No research shows that reciting slogans changes character, and a short phrase can be misused. \"Be grateful\" must never be turned on someone who is being harmed, as a reason to stay. If someone is hurting you, safety comes first, and you can set firm limits or leave. A slogan is a mirror for your own reactions, not a rule for judging how others should take theirs.",
+  "lesson": "A phrase you can remember under pressure can buy a pause. Use it to examine your own reaction, never to excuse someone's harmful behavior.",
+  "try": "Choose \"Don't expect applause,\" do one helpful thing today without mentioning it, and notice how that feels.",
+  "art": "start-where/slogans",
+  "anecdote": {
+    "title": "Whose dishes are these?",
+    "fromBook": true,
+    "text": "Chödrön illustrates her teaching with small, unflattering moments, and one of the best takes place on a retreat.\n\nDirty dishes had been left out, and she was annoyed. Anyone who has shared a kitchen knows the feeling: who does this, and why should the rest of us put up with it? Full of righteousness, she walked over to look. The name on the dishes was Pema. The offender she had been preparing to judge was herself.\n\nNothing dramatic follows, which is why the story works. In a few seconds you can watch the whole pattern that the slogans are meant to catch. First comes the irritation, then a story about the sort of person responsible, then a warm sense of being in the right. All of it was built before she had the facts.\n\nIt sits neatly beside the advice to look at yourself before assigning blame. It also shows why humor matters in this practice. Discovering your own name on the dirty plate could lead to a round of self-attack, but it can just as well lead to a laugh.\n\nNot every complaint ends this way, of course. Sometimes the dishes really are someone else's, and it is fair to ask them to wash up. The useful habit is narrower: check the name before delivering the speech. A 1994 review picked out this story, though it found some of the book's running nicknames corny."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

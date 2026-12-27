@@ -1,0 +1,97 @@
+{
+  "id": "animal-panda-downlisting",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Panda Stepped Back From the Edge",
+  "hook": "Good news came in 2016, with a warning label attached.",
+  "year": "2016–2021",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "pandas",
+    "conservation",
+    "china",
+    "wildlife",
+    "bamboo"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "PBS NewsHour: Giant panda is off the endangered species list",
+      "url": "https://www.pbs.org/newshour/world/giant-panda-off-endangered-species-list"
+    },
+    {
+      "title": "World Economic Forum: Giant pandas no longer endangered (2021)",
+      "url": "https://weforum.org/agenda/2021/07/giant-pandas-endangered-species-conservation-efforts-china-animals"
+    },
+    {
+      "title": "Duke Nicholas School: Extinction risks remain high for isolated giant pandas",
+      "url": "https://nicholas.duke.edu/news/extinction-risks-remain-high-giant-pandas-isolated-populations"
+    },
+    {
+      "title": "Library of Congress: National Zoo pandas, Carol M. Highsmith",
+      "url": "https://www.loc.gov/item/2011633934/"
+    }
+  ],
+  "lesson": "A comeback is a reason to keep going, not to stop. Better numbers can hide weak spots that still need work.",
+  "claims": [
+    "IUCN moved the giant panda from Endangered to Vulnerable in 2016; listed Endangered since 1990 (https://www.pbs.org/newshour/world/giant-panda-off-endangered-species-list)",
+    "China's survey counted 1,864 wild adults, up 17% over a decade; IUCN estimated about 2,060 including cubs (https://www.pbs.org/newshour/world/giant-panda-off-endangered-species-list)",
+    "IUCN credited forest protection and reforestation (https://www.pbs.org/newshour/world/giant-panda-off-endangered-species-list)",
+    "IUCN warned climate change could eliminate more than 35% of panda bamboo habitat within 80 years (https://www.pbs.org/newshour/world/giant-panda-off-endangered-species-list; https://weforum.org/agenda/2021/07/giant-pandas-endangered-species-conservation-efforts-china-animals)",
+    "Chinese officials argued in 2016 the downgrade could reduce conservation effort; in July 2021 China moved pandas to vulnerable, citing about 1,800 wild pandas and nature reserves (https://weforum.org/agenda/2021/07/giant-pandas-endangered-species-conservation-efforts-china-animals)",
+    "Researchers found 14 isolated populations with about 59 pandas outside the national park boundaries and four more inside cut off by roads and barriers; populations under 30 have at least about one in five chance of extinction in 100 years; they urged corridors (https://nicholas.duke.edu/news/extinction-risks-remain-high-giant-pandas-isolated-populations)"
+  ],
+  "body": [
+    "For years the giant panda was the face of animals in trouble. Its black eye patches showed up on posters, logos and toy shelves. Then, in September 2016, came a surprise. The world's main authority on threatened species said the panda was no longer classed as endangered. It was not a claim that the job was done. It was a sign that the job could be done.",
+    "The group was the International Union for Conservation of Nature, known as IUCN. It moved the panda down one step, to vulnerable. The species had been listed as endangered since 1990. Vulnerable still means at risk. But it is a move in the right direction, and those are rare. The IUCN keeps the Red List, a running record of which plants and animals are in danger and how badly.",
+    "The change rested on counting. China's national survey, finished around 2014, found about 1,864 adult pandas in the wild, roughly 17 percent more than a decade before. With cubs included, the IUCN estimated about 2,060. Counting shy animals in steep bamboo forest is hard, so treat those figures as careful estimates, not an exact head count. Still, the direction of the trend was encouraging after many years of worry.",
+    "What helped? The IUCN pointed to protected forests and new tree planting. A panda lives on bamboo and needs a great deal of it, so saving the forest saves the dinner table too. China also built large mountain reserves where the animals can roam. Keeping a forest standing helps far more than one species, since many other animals share those slopes.",
+    "Not everyone cheered at first. Chinese officials worried that a better label might lead people to ease off. That is a fair concern. A new label can change how people feel, even though it changes nothing about the animals on the ground that day. Five years later, in July 2021, China made the same move in its own classification. Officials said the wild population had reached about 1,800 and credited its reserves and habitat work.",
+    "The warnings are serious. The IUCN said climate change could wipe out more than 35 percent of panda bamboo habitat within 80 years. And pandas do not all live in one big, connected home. Roads and rough ground split them into small groups. Bamboo matters because a panda cannot simply switch to a new menu when the forest changes around it.",
+    "One research team counted 14 isolated populations outside the planned national park, holding only about 59 pandas, plus four more cut off inside it. In their models, a group of fewer than 30 had, even in the best case, about a one in five chance of dying out within a century. Their advice was to build corridors, strips of protected land that let pandas reach one another and find mates. Small groups are fragile. A bad season, a disease or a run of bad luck can hit hard when there are few animals and no newcomers to help.",
+    "So the panda's story is not finished. It is something better than a happy ending: proof that steady work can turn a trend around, along with a clear list of what still needs doing. The next chapter depends on whether people keep protecting the forest, and keep connecting the pieces of it."
+  ],
+  "gallery": [
+    {
+      "caption": "Two giant pandas eat bamboo at the Smithsonian's National Zoo in Washington.",
+      "photo": "/home/user/work/photos/animal-panda-downlisting-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011633934/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "A giant panda among fallen logs at the National Zoo.",
+      "photo": "/home/user/work/photos/animal-panda-downlisting-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011633937/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "Two pandas clamber over a log at the National Zoo.",
+      "photo": "/home/user/work/photos/animal-panda-downlisting-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011634169/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "A panda at play under a willow at the National Zoo.",
+      "photo": "/home/user/work/photos/animal-panda-downlisting-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011632715/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "book-chatter-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Talk to Yourself by Name",
+  "hook": "Swapping \"I\" for your own name can turn a spiral into something closer to coaching.",
+  "year": "2021",
+  "added": "2026-12-27",
+  "tags": [
+    "self-talk",
+    "stress",
+    "psychology",
+    "anxiety",
+    "Malala"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Chatter (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/575664/chatter-by-ethan-kross/9780525575252/"
+    },
+    {
+      "title": "Self-talk as a regulatory mechanism: how you do it matters (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24467424/"
+    },
+    {
+      "title": "Ethan Kross on self-talk (Philadelphia Inquirer)",
+      "url": "https://www.inquirer.com/life/ethan--20210131.html"
+    },
+    {
+      "title": "On U.S. TV, Malala wows with compassion (RFE/RL)",
+      "url": "https://www.rferl.org/a/malala-stewart-daily-show-clip/25133026.html"
+    }
+  ],
+  "claims": [
+    "2014 paper: seven studies, total N = 585; non-first-person self-talk and own name increased self-distancing, reduced distress, improved rated performance, challenge over threat appraisals (https://pubmed.ncbi.nlm.nih.gov/24467424/)",
+    "Kross cites Malala asking herself by name what she would do (https://www.inquirer.com/life/ethan--20210131.html)",
+    "On The Daily Show she described imagining a Talib, rejecting the idea of hitting him with a shoe (https://www.rferl.org/a/malala-stewart-daily-show-clip/25133026.html)"
+  ],
+  "book": {
+    "id": "chatter",
+    "title": "Chatter",
+    "author": "Ethan Kross",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Distanced self-talk",
+  "story": "Kross, a psychologist at the University of Michigan, calls it chatter: the loop in which your inner voice replays a mistake, rehearses a disaster and criticizes you for both. Telling yourself to stop rarely works. One of his simplest suggestions is to change the grammar.\n\nInstead of \"Why am I so nervous?\", ask \"Why are you nervous?\" or use your own name: \"Sam, what is the next thing to do?\" These are words we normally aim at other people. Kross argues that aiming them at ourselves nudges the mind into the position of an adviser, who can usually see a friend's problem more calmly than their own.\n\nHis team tested this. A 2014 paper reported seven studies with 585 people in total. Those told to reflect using their name or other pronouns, not \"I,\" gained more distance. Before stressful tasks such as making a first impression or giving a speech, they felt less distress, were rated as performing better and dwelled on it less afterward. They also tended to see the task as a challenge more than a threat.\n\nKeep the size of the claim in view. These were mostly short lab exercises, and a shift of pronoun is a nudge, not a cure. It will not remove a real problem, and it is no substitute for treatment if anxiety or low mood is taking over your life.\n\nIt costs almost nothing, though. You can do it silently on a train or outside a meeting room. The aim is not to cheer yourself on with slogans. It is to speak as fairly and practically as you would to someone you wanted to help.",
+  "lesson": "You already know how to steady a friend. Addressing yourself by name can help you borrow that voice when your own is too loud.",
+  "try": "Before your next stressful moment, silently ask, using your own name, what one thing you should do next.",
+  "art": "chatter/own-name",
+  "anecdote": {
+    "title": "Malala asks Malala",
+    "fromBook": true,
+    "text": "Malala Yousafzai grew up in Pakistan's Swat Valley and spoke out for girls' right to go to school while the Taliban were trying to stop it. She knew that this put her in danger. Kross uses the way she described facing that fear as a vivid example of distanced self-talk.\n\nIn October 2013, a year after a Taliban gunman shot her in the head on her way home from school, she appeared on The Daily Show with Jon Stewart. She said she used to imagine a member of the Taliban coming to kill her, and she asked herself what she would do, calling herself by name.\n\nHer first answer was to take off a shoe and hit him. Then she argued herself out of it. If she did that, she said, there would be no difference between her and the attacker. She decided she would tell him that education mattered, even for his own children.\n\nNotice what the name did in her telling. It turned a moment of dread into a question put to someone, and a question can be answered.\n\nOne caution. This is a remembered inner conversation from an extraordinary person, not an experiment. We cannot know how much the wording caused her calm, and her courage clearly rested on much more than a pronoun."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}
