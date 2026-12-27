@@ -1,0 +1,64 @@
+{
+ "id": "book-48-laws-34",
+ "type": "idea",
+ "category": "Books",
+ "title": "Be Royal in Your Own Fashion",
+ "hook": "Greene argues that people often take you at the value you set on yourself.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "confidence",
+  "negotiation",
+  "exploration",
+  "columbus",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 34 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-34-be-royal-in-your-own-fashion-act-like-a-king-to-be-treated-like-one/"
+  },
+  {
+   "title": "Christopher Columbus (World History Encyclopedia)",
+   "url": "https://www.worldhistory.org/Christopher_Columbus/"
+  },
+  {
+   "title": "Capitulations of Santa Fe (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Capitulations_of_Santa_Fe"
+  },
+  {
+   "title": "1492: An Ongoing Voyage (Library of Congress)",
+   "url": "https://loc.gov/exhibits/1492/columbus.html"
+  }
+ ],
+ "claims": [
+  "Law 34 uses Columbus as an example (https://www.shortform.com/blog/48-laws-of-power-law-34-be-royal-in-your-own-fashion-act-like-a-king-to-be-treated-like-one/)",
+  "Columbus: father a weaver; years at sea including Iceland and West Africa; Portugal rejected plan c. 1484; distance estimate too small (https://www.worldhistory.org/Christopher_Columbus/)",
+  "April 1492 agreement: admiral, viceroy, governor, tenth of riches (https://en.wikipedia.org/wiki/Capitulations_of_Santa_Fe)",
+  "Columbus's rule and removal in 1500 (https://loc.gov/exhibits/1492/columbus.html)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 34,
+  "of": 48
+ },
+ "idea": "Be Royal in Your Own Fashion",
+ "story": "Greene's thirty-fourth law holds that the way you carry yourself teaches others how to treat you. If you act as though you expect little, apologize for taking up room and accept the first offer, people tend to conclude that little is what you are worth. If you behave with calm self-respect and ask for something substantial, they may assume you have reasons.\n\nHe is not mainly talking about luxury or noise. The royal bearing he describes is composure. Such a person does not beg, does not sulk when refused and does not rush to fill a silence. Greene suggests making a bold request without sounding anxious about the answer, and dealing with people at the top as a peer. He contrasts this with a ruler who tries so hard to seem ordinary that he loses the respect his position needs.\n\nThere is support for part of this. In negotiation research, an opening number often pulls the final result toward it, and confident speakers are frequently judged more capable, sometimes more than their record justifies. That last point is also the danger. Confidence is easy to mistake for competence, by listeners and by the confident person.\n\nThe law backfires when the bearing has nothing behind it. A grand manner plus thin results reads as arrogance, and invented credentials can end a career or break the law. Treating others as subjects rather than equals loses allies quickly.\n\nA decent version is still useful. Know what your work is worth, state your request plainly and do not shrink while you wait. Dignity does not require anyone else to be smaller. You can be steady about your own value and generous about theirs.",
+ "lesson": "Self-respect shapes how others respond, so ask for fair worth without apology. Presence cannot replace competence or decent treatment of people.",
+ "try": "Before your next request, write the number or outcome you actually want. Say it once, plainly, then stay quiet.",
+ "art": "48-laws/law-34",
+ "anecdote": {
+  "title": "Columbus names his price",
+  "fromBook": true,
+  "text": "Christopher Columbus, the son of a weaver from Genoa, spent years trying to sell a plan to reach Asia by sailing west. King John II of Portugal turned him down in the mid-1480s. Ferdinand and Isabella of Spain also hesitated for a long time, though they kept him on a retainer.\n\nGreene's point is what Columbus asked for. He did not present himself as a grateful job seeker. He wanted to be an admiral, to govern whatever lands he claimed, and to keep a tenth of the wealth gained. In April 1492, after Granada fell, the monarchs signed an agreement granting him those titles and that share.\n\nThe story needs two cautions. Columbus was no landsman bluffing about the sea. He had sailed for years, in the Atlantic and along West Africa. And boldness did not make him right. His estimate of the distance to Asia was far too small, which is one reason experts doubted him. Had the Americas not been in the way, his crews would probably not have survived.\n\nHis grand manner also did not make him a good ruler. His government in the Caribbean was harsh, including the enslavement of Indigenous people, and complaints from colonists piled up. In 1500 a royal investigator arrested him and sent him back to Spain in chains. The crown never restored all the powers it had promised. A high price can be won with presence. Keeping it takes conduct."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

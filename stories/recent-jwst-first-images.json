@@ -1,0 +1,107 @@
+{
+  "id": "recent-jwst-first-images",
+  "type": "text",
+  "category": "Recent",
+  "title": "The Christmas Telescope's First Look",
+  "hook": "Five years ago it left Earth folded up. Then it showed us thousands of galaxies.",
+  "year": "2021–2026",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "james-webb",
+    "space-telescope",
+    "nasa",
+    "galaxies",
+    "exoplanets"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: Webb's first images",
+      "url": "https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe"
+    },
+    {
+      "title": "NASA: Webb fact sheet",
+      "url": "https://science.nasa.gov/mission/webb/fact-sheet"
+    },
+    {
+      "title": "NASA: Webb's First Deep Field",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet"
+    },
+    {
+      "title": "NASA: Cosmic Cliffs",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+    },
+    {
+      "title": "NASA: carbon dioxide in an exoplanet atmosphere",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere"
+    },
+    {
+      "title": "STScI: MoM-z14 release, January 2026",
+      "url": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107"
+    }
+  ],
+  "lesson": "Patient, careful work before launch is what makes the spectacular moment possible. Build for the view you cannot yet see.",
+  "claims": [
+    "Launched December 25, 2021 on an Ariane 5 from French Guiana (https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe)",
+    "Primary mirror about 21.3 feet with 18 segments; five-layer sunshield about 69.5 by 46.5 feet; orbits about 1.5 million km (about 1 million miles) away (https://science.nasa.gov/mission/webb/fact-sheet)",
+    "First full-color images released July 12, 2022 (https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe)",
+    "Deep field: SMACS 0723 as it was 4.6 billion years ago; 12.5 hours of exposure where Hubble's deepest took weeks; grain of sand at arm's length; one galaxy's light traveled 13.1 billion years (https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet)",
+    "Cosmic Cliffs in NGC 3324, about 7,600 light-years away, peaks about 7 light-years high (https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/)",
+    "Southern Ring Nebula about 2,000 light-years away; second star revealed; water detected on WASP-96b (https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe)",
+    "August 2022: first clear evidence of carbon dioxide in an exoplanet atmosphere, WASP-39 b (https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere)",
+    "January 2026: MoM-z14, seen about 280 million years after the big bang, one of a group of unexpectedly bright early galaxies (https://www.stsci.edu/contents/news-releases/2026/news-2026-107)"
+  ],
+  "body": [
+    "On Christmas morning in 2021, a rocket rose from a jungle coast in French Guiana carrying a telescope folded up like a paper puzzle. The James Webb Space Telescope was headed about a million miles from Earth, far beyond the reach of any astronaut repair crew. If it failed to open, there would be no easy second chance. Scientists and engineers had spent decades building it, and now they could only watch and send commands.",
+    "Once in space, it had to unfold. Its gold-coated mirror, about 21 feet across, is made of 18 segments. Its sunshield, five thin layers about the size of a tennis court, keeps the instruments cold. That cold matters, because Webb looks mainly in infrared light, the kind we feel as heat. Infrared can slip through clouds of dust that block ordinary light. It can also catch light from very distant galaxies, stretched by the expanding universe.",
+    "On July 12, 2022, NASA unveiled Webb's first set of full-color images. One showed a cluster of galaxies called SMACS 0723, seen as it was 4.6 billion years ago. The patch of sky is about the size of a grain of sand held at arm's length. It is crowded with thousands of galaxies. Some appear as smears and arcs, bent out of shape.",
+    "The cluster's gravity acts like a lens, magnifying objects far behind it. Light from one of those galaxies had traveled for 13.1 billion years. Webb gathered the whole picture in 12.5 hours. Hubble's deepest views had taken weeks.",
+    "Another image looked like mountains at night. These \"Cosmic Cliffs\" are the edge of a cavity of gas and dust in the Carina Nebula, about 7,600 light-years away. The tallest peaks are about 7 light-years high. Fierce light from young stars is carving them, and Webb's infrared eyes reveal stars still hidden inside. What looks like solid rock is thin gas and dust on a scale almost impossible to picture.",
+    "There was more: a ring of gas thrown off by a dying star, about 2,000 light-years away, and signs of water in the atmosphere of a planet orbiting another star. A month later, scientists reported the first clear evidence of carbon dioxide in an exoplanet's atmosphere, on a world called WASP-39 b. It is a puffy giant about 700 light-years away. Webb read the gas from the starlight that filtered through the planet's air.",
+    "Webb also keeps looking deeper. In January 2026, astronomers reported a galaxy called MoM-z14, seen as it was about 280 million years after the big bang. It belongs to a surprising group of early galaxies that look brighter than scientists expected. Astronomers are still working out why. It is the kind of puzzle a new instrument is built to find.",
+    "So the telescope that left on Christmas has done what good tools do. It answered some questions and raised better ones. Much of the sky it can reach has not been studied yet. And every picture began with engineers making sure, long before launch, that a folded machine would open in the dark."
+  ],
+  "gallery": [
+    {
+      "caption": "The \"Cosmic Cliffs\" in the Carina Nebula, one of Webb's first images.",
+      "photo": "/home/user/work/photos/recent-jwst-first-images-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/carina_nebula"
+      },
+      "license": "Public domain",
+      "author": "NASA, ESA, CSA, STScI"
+    },
+    {
+      "caption": "Webb's First Deep Field: galaxy cluster SMACS 0723.",
+      "photo": "/home/user/work/photos/recent-jwst-first-images-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/webb_first_deep_field"
+      },
+      "license": "Public domain",
+      "author": "NASA, ESA, CSA, STScI"
+    },
+    {
+      "caption": "Webb lifts off on an Ariane 5 from French Guiana, December 25, 2021.",
+      "photo": "/home/user/work/photos/recent-jwst-first-images-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/NHQ202112250008"
+      },
+      "license": "Public domain",
+      "author": "NASA/Chris Gunn"
+    },
+    {
+      "caption": "The Southern Ring Nebula in near-infrared and mid-infrared light.",
+      "photo": "/home/user/work/photos/recent-jwst-first-images-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/southern_ring_nebula"
+      },
+      "license": "Public domain",
+      "author": "NASA, ESA, CSA, STScI"
+    }
+  ]
+}

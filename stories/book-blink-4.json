@@ -1,0 +1,59 @@
+{
+ "id": "book-blink-4",
+ "type": "idea",
+ "category": "Books",
+ "title": "Less Can Be More",
+ "hook": "When attention is scarce, a few well-chosen facts may beat a mountain of data.",
+ "year": "2005",
+ "added": "2026-12-26",
+ "tags": [
+  "decision making",
+  "medicine",
+  "checklists",
+  "military",
+  "chicago",
+  "intuition"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "Blink (Hachette / Little, Brown)",
+   "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+  },
+  {
+   "title": "Clinical decision rule and chest pain triage, JAMA 2002 abstract",
+   "url": "https://read.qxmd.com/read/12117399/impact-of-a-clinical-decision-rule-on-hospital-triage-of-patients-with-suspected-acute-cardiac-ischemia-in-the-emergency-department"
+  },
+  {
+   "title": "Millennium Challenge: the real story (War on the Rocks)",
+   "url": "https://warontherocks.com/2015/11/millennium-challenge-the-real-story-of-a-corrupted-military-exercise-and-its-legacy/"
+  },
+  {
+   "title": "Decision rule improves cardiac triage (Clinical Advisor)",
+   "url": "https://www.clinician.com/articles/28110-decision-rule-improves-cardiac-triage"
+  }
+ ],
+ "claims": [
+  "Reilly et al.: 207 before, 1,008 after; efficiency 21% to 36%; safety 89% to 94%, not significant (https://read.qxmd.com/read/12117399/impact-of-a-clinical-decision-rule-on-hospital-triage-of-patients-with-suspected-acute-cardiac-ischemia-in-the-emergency-department)",
+  "Millennium Challenge 2002: ships refloated, red team constrained, officials deny rigging, final report says end state was scripted (https://warontherocks.com/2015/11/millennium-challenge-the-real-story-of-a-corrupted-military-exercise-and-its-legacy/)",
+  "Rule uses ECG plus systolic pressure below 100, rales above both lung bases and known unstable ischemic heart disease, at Cook County (https://www.clinician.com/articles/28110-decision-rule-improves-cardiac-triage)"
+ ],
+ "book": {
+  "id": "blink",
+  "title": "Blink",
+  "author": "Malcolm Gladwell",
+  "n": 4,
+  "of": 4
+ },
+ "idea": "Less Can Be More",
+ "story": "Gladwell's last lesson here is about helping good judgment along. In a crisis or a crowded room, people can drown in information. Each extra item seems useful, yet together they blur what matters. The better course may be to find the few signals that carry most of the weight and act on those.\n\nHe pairs a hospital with a war game. The war game was Millennium Challenge 2002, a large American military exercise. A retired Marine general, Paul Van Riper, led the opposing side. While the favored team relied on elaborate analysis, he gave his commanders room to act, struck suddenly and sank much of the simulated fleet.\n\nThe exercise was then restarted with the ships restored and limits placed on his side, which led to his protest. Officials denied that it was rigged and said it had to test particular plans within fixed schedules and safety rules. A later official report acknowledged that the opposing force had been constrained so far that the outcome was effectively scripted. It was also a messy, artificial event, so it cannot prove that instinct beats analysis.\n\nThe broader idea has support when the simple rule comes from careful research. That is the key. A short checklist built from many cases is not the same as a gut feeling. It is slow thinking done in advance, so that fast decisions go better.\n\nIt can also go wrong. Leave out a fact that matters and a simple rule fails confidently. Rules need testing on real outcomes, room for unusual cases and someone willing to say that this one does not fit.",
+ "lesson": "Decide in calm moments which few facts matter most, test that rule against results, and stay alert for cases it misses.",
+ "try": "For a decision you repeat, write the three facts that matter most and check them first.",
+ "art": "blink/triage",
+ "anecdote": {
+  "title": "Chest pain at Cook County",
+  "fromBook": true,
+  "text": "Cook County Hospital in Chicago was a crowded public hospital with limited money and beds. Patients arrived with chest pain, and doctors had to decide quickly who might be having a heart attack. Judgments varied widely, and intensive care space was scarce.\n\nBrendan Reilly, who led the department of medicine, turned to work by the physician Lee Goldman. Goldman's rule combined the electrocardiogram with three questions: Is the pain unstable angina? Is there fluid in the lungs? Is the top blood pressure reading below 100? The answers sorted patients into levels of risk.\n\nSome doctors resisted the idea that so short a list could rival their own assessment. The hospital tried it and measured the results. Reilly's team published them in 2002, comparing 207 patients seen before the change with 1,008 seen afterward.\n\nThe clearest gain was in efficiency, a measure of how well intensive beds were kept for those who needed them. It rose from 21 percent to 36 percent, mainly because very low-risk patients were handled differently. Safety, the share of patients with serious complications who got cardiac care beds, went from 89 to 94 percent. That difference was too small to rule out chance.\n\nSo the honest summary is that the rule saved resources without evident harm. It did not replace doctors, who still had to examine patients, gather the answers and watch for the unusual case. It was one hospital, compared before and after, not a randomized trial. Even so, it shows how a few good questions can steady a rushed decision."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

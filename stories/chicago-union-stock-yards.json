@@ -1,0 +1,108 @@
+{
+  "id": "chicago-union-stock-yards",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The City Built on a Stockyard",
+  "hook": "It opened on Christmas Day, 1865, and changed how America ate and how it worked.",
+  "year": "1865–1971",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "chicago",
+    "stock-yards",
+    "meatpacking",
+    "assembly-line",
+    "the-jungle"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Encyclopedia of Chicago: Union Stock Yard",
+      "url": "https://encyclopedia.chicagohistory.org/pages/2218.html"
+    },
+    {
+      "title": "Wikipedia: Union Stock Yards",
+      "url": "https://en.wikipedia.org/wiki/Union_Stock_Yards"
+    },
+    {
+      "title": "History of Information: Ford and the assembly line",
+      "url": "https://historyofinformation.com/detail.php?entryid=3568"
+    },
+    {
+      "title": "HISTORY: 7 Things You May Not Know About The Jungle",
+      "url": "https://www.history.com/articles/7-things-you-may-not-know-about-the-jungle"
+    },
+    {
+      "title": "HISTORY: Upton Sinclair and US food safety reforms",
+      "url": "https://www.history.com/articles/upton-sinclair-the-jungle-us-food-safety-reforms"
+    },
+    {
+      "title": "National Park Service: Carl Sandburg and Chicago",
+      "url": "https://www.nps.gov/articles/000/carl-sandburg-and-chicago.htm"
+    }
+  ],
+  "lesson": "A system that is brilliant at speed can still fail the people inside it and the people it serves. Measure more than output.",
+  "claims": [
+    "Opened December 25, 1865; consolidated several small stockyards; 475 acres; handled more than 1 billion animals; packers moved next door in the mid-1870s; closed August 1, 1971 (https://encyclopedia.chicagohistory.org/pages/2218.html); another account gives July 30 (https://en.wikipedia.org/wiki/Union_Stock_Yards)",
+    "Pens held 75,000 hogs, 21,000 cattle and 22,000 sheep; about 9 million animals a year by 1890; about 25,000 workers in the early 1900s (https://en.wikipedia.org/wiki/Union_Stock_Yards)",
+    "Armour's mechanized disassembly line helped inspire Ford's moving assembly line (https://en.wikipedia.org/wiki/Union_Stock_Yards)",
+    "Ford wrote that the idea came in a general way from the overhead trolley Chicago packers used in dressing beef; Ford line operating December 1, 1913 (https://historyofinformation.com/detail.php?entryid=3568)",
+    "Sandburg's poem Chicago, with the phrase Hog Butcher for the World, appeared in Poetry in March 1914 (https://www.nps.gov/articles/000/carl-sandburg-and-chicago.htm; https://en.wikipedia.org/wiki/Union_Stock_Yards)",
+    "Sinclair spent seven weeks in Chicago; The Jungle was serialized in 1905 and then published as a book; Roosevelt's investigators confirmed unsanitary conditions (https://www.history.com/articles/7-things-you-may-not-know-about-the-jungle)",
+    "Meat Inspection Act and Pure Food and Drug Act signed June 30, 1906; Sinclair's quote about heart and stomach (https://www.history.com/articles/upton-sinclair-the-jungle-us-food-safety-reforms)",
+    "The stone gate is a Chicago Landmark (1972) and National Historic Landmark (1981) (https://en.wikipedia.org/wiki/Union_Stock_Yards)"
+  ],
+  "body": [
+    "On Christmas Day in 1865, Chicago opened a new kind of town. Its streets were lined with wooden pens, and most of its visitors arrived on four legs. This was the Union Stock Yard, built to gather the city's scattered small cattle yards into one giant market beside the railroads.",
+    "Animals rode in from the farms and ranges of the West. Buyers walked the raised walkways and looked down on a sea of backs. Cattle, hogs and sheep were sorted, fed, watered, sold and moved on, day after day. The yards grew to about 475 acres. At their height the pens could hold 75,000 hogs, 21,000 cattle and 22,000 sheep at once.",
+    "In the mid-1870s, big meatpackers began settling next door. By 1890, about nine million animals a year passed through. In the early 1900s, about 25,000 people worked there. Many were immigrants, and many lived in the crowded neighborhoods nearby. In 1914 the poet Carl Sandburg gave Chicago a nickname that stuck: \"Hog Butcher for the World.\"",
+    "Inside the packing houses, speed came from a simple idea. Instead of one butcher handling a whole animal, the carcass moved along on overhead rails. Each worker made the same cut, again and again. The job that once took a skilled hand from start to finish was broken into small steps that a newcomer could learn quickly. It was an assembly line running in reverse.",
+    "Carmakers noticed. Henry Ford later said the idea for his moving assembly line came, in a general way, from the overhead trolley that Chicago packers used to dress beef. In 1913 his Detroit line began building cars piece by piece as they rolled past the workers. The car and the side of beef had something surprising in common: in both places, the work came to the worker.",
+    "The speed had a cost. A young writer named Upton Sinclair spent seven weeks around the yards, then wrote a novel called The Jungle. He meant to expose how immigrant workers suffered. Readers fixed instead on the filth in their food. The book appeared first as a serial in 1905, then as a book in 1906, and it caused an uproar.",
+    "President Theodore Roosevelt sent investigators, and they confirmed unsanitary conditions. On June 30, 1906, he signed the Meat Inspection Act and the Pure Food and Drug Act. Sinclair later said he had aimed at the public's heart and by accident hit it in the stomach.",
+    "The yards did not last forever. The big packers left by the late 1950s, and the pens closed in the summer of 1971, after handling more than a billion animals. The land became an industrial park. The wooden pens and raised walkways that once covered it are gone.",
+    "One piece still stands. A limestone gate, with a steer's head carved above its arch, rises over the old entrance. Drive past it today and you are passing the front door of a place that helped teach the modern world how to work on a line."
+  ],
+  "gallery": [
+    {
+      "caption": "Cattle fill the pens of the Union Stock Yards, with the packing houses behind.",
+      "photo": "/home/user/work/photos/chicago-union-stock-yards-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/89711602/"
+      },
+      "license": "No known restrictions",
+      "author": "Unknown"
+    },
+    {
+      "caption": "A panorama of the pens and walkways, about 1907.",
+      "photo": "/home/user/work/photos/chicago-union-stock-yards-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2007660844/"
+      },
+      "license": "No known restrictions",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Beef cattle in a pen at the yards, on a postcard dated 1908.",
+      "photo": "/home/user/work/photos/chicago-union-stock-yards-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2025665533/"
+      },
+      "license": "No known restrictions",
+      "author": "Swift & Company"
+    },
+    {
+      "caption": "The stone entrance gate that survives today.",
+      "photo": "/home/user/work/photos/chicago-union-stock-yards-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011630451/"
+      },
+      "license": "No known restrictions",
+      "author": "Carol M. Highsmith"
+    }
+  ]
+}

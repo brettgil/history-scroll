@@ -1,0 +1,59 @@
+{
+ "id": "book-48-laws-35",
+ "type": "idea",
+ "category": "Books",
+ "title": "Master the Art of Timing",
+ "hook": "Greene's advice: never look hurried, read the moment, and move firmly when it comes.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "timing",
+  "patience",
+  "french revolution",
+  "napoleon",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 35 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/?p=1369"
+  },
+  {
+   "title": "Joseph Fouché (Fondation Napoléon, napoleon.org)",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/fouche-joseph-duc-dotrante-1759-1820/"
+  },
+  {
+   "title": "Joseph Fouché (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Fouch%C3%A9"
+  }
+ ],
+ "claims": [
+  "Law 35 examples include Fouché, Tokugawa Ieyasu and Sultan Mehmed (https://www.shortform.com/blog/?p=1369)",
+  "Fouché: elected 1792, voted for Louis XVI's death 1793, police minister 1799, removed 1810, Hundred Days, banished January 1816, died at Trieste 1820 (https://www.napoleon.org/histoire-des-2-empires/biographies/fouche-joseph-duc-dotrante-1759-1820/)",
+  "Repression at Lyon, conflict with Robespierre in 1794 (https://en.wikipedia.org/wiki/Joseph_Fouch%C3%A9)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 35,
+  "of": 48
+ },
+ "idea": "Master the Art of Timing",
+ "story": "Greene's thirty-fifth law is about time as much as action. Hurry, he argues, gives you away. It tells people you are not in control, and it pushes you into mistakes that create new hurries. Patience suggests that you expect events to come round your way.\n\nHe describes three kinds of timing. The first is long: reading where things are heading and waiting through a bad season without forcing it. The second is the clock you set for others, for example by delaying an answer until an impatient opponent offers more, or by setting a deadline so someone else must decide. The third is the finish. When the moment arrives, act quickly and completely, because long patience is wasted by a hesitant ending.\n\nMuch of this is plain good sense. A request made the week after a team loses its budget will likely fail, however good it is. An angry reply written at midnight usually reads worse at nine. Waiting can bring information that no amount of effort would.\n\nThe limits are real too. Hindsight makes timing look like genius, since we remember the patient person who won and forget the one who waited until the chance was gone. Waiting can also be an excuse for avoiding a hard choice. And some things should not be timed at all. If someone is being harmed, the right moment to speak up is now.\n\nManufactured pressure deserves suspicion. A false deadline is a common sales trick, and using one is dishonest. When someone else insists you must decide this instant, that is often the best reason to slow down.",
+ "lesson": "Haste clouds judgment, and patience often reveals the opening. But waiting is no virtue when someone needs help, and endless repositioning costs trust.",
+ "try": "Pick one reply you are itching to send. Draft it, wait until tomorrow morning, then reread before sending.",
+ "art": "48-laws/law-35",
+ "anecdote": {
+  "title": "The man who outlasted them all",
+  "fromBook": true,
+  "text": "Joseph Fouché began as a teacher in church-run schools and became one of the great survivors of French politics. Elected to the revolutionary Convention in 1792, he voted to execute Louis XVI. In 1793 he helped carry out a brutal repression in Lyon, where many people were killed.\n\nBy 1794 he was at odds with Robespierre, a dangerous place to be. Fouché worked quietly among frightened deputies, and Robespierre fell that July. Fouché's own past then caught up with him, and he spent a lean stretch out of favor. In 1799 he became minister of police, backed Napoleon's seizure of power that November and kept his post. Napoleon removed him, brought him back, then removed him again in 1810 after learning of his secret contacts with England.\n\nIn 1815 he served Napoleon once more during the Hundred Days, then pressed him to abdicate after Waterloo while opening lines to Louis XVIII. Remarkably, the brother of the king he had voted to kill took him on as a minister.\n\nGreene admires the sense of when to lie low and when to switch. But look at the ending. The royalists had not forgotten. Within months Fouché was pushed out, and in early 1816 he was banished as a regicide. He died in Trieste in 1820. His timing bought him many years, yet it could not buy trust. People who change sides at exactly the right moment are often useful and seldom loved."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "lesson-piper-alpha",
+  "type": "text",
+  "category": "Lessons",
+  "title": "Piper Alpha: The Note That Got Lost",
+  "hook": "A missing piece of paperwork helped turn a night shift into Britain's worst rig disaster.",
+  "year": "1988–1992",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "piper-alpha",
+    "safety",
+    "north-sea",
+    "handover",
+    "checklists"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "The Chemical Engineer: Piper Alpha, the disaster in detail",
+      "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
+    },
+    {
+      "title": "Wikipedia: Piper Alpha",
+      "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
+    },
+    {
+      "title": "Journal of Petroleum Technology: 30 years after Piper Alpha",
+      "url": "https://jpt.spe.org/process-safety-thirty-years-after-piper-alpha-disaster"
+    },
+    {
+      "title": "UK Parliament (Hansard): Piper Alpha, November 12, 1990",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1990/nov/12/piper-alpha"
+    }
+  ],
+  "lesson": "When work passes from one person to the next, say the dangerous part out loud and make it impossible to miss. Do not assume the paperwork will carry it.",
+  "claims": [
+    "July 6, 1988: 167 people died, including two crew of a rescue boat; 226 on board, 61 survived (https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/; https://jpt.spe.org/process-safety-thirty-years-after-piper-alpha-disaster)",
+    "Operated by Occidental; about 10% of North Sea oil and gas production; built for oil, later converted to handle gas (https://en.wikipedia.org/wiki/Piper_Alpha)",
+    "Pump A isolated for maintenance; its pressure safety valve removed under a separate permit; a blind flange fitted and not leak tested (https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/; https://en.wikipedia.org/wiki/Piper_Alpha)",
+    "Permits filed by trade, not location; at the 18:00 handover the custodian was not told and the valve permit went missing (https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/; https://en.wikipedia.org/wiki/Piper_Alpha)",
+    "About 21:45 Pump B tripped; about 22:00 first explosion; inquiry's most likely cause was condensate leaking from the unsecured flange (https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/)",
+    "Firewalls not designed for explosions (https://en.wikipedia.org/wiki/Piper_Alpha); fire pumps usually on manual while divers in the water; no water applied (https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/)",
+    "Connected platforms kept producing for a time; gas lines ruptured and fed the fire (https://en.wikipedia.org/wiki/Piper_Alpha; https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/)",
+    "Survivors jumped into the sea or climbed down ropes (https://en.wikipedia.org/wiki/Piper_Alpha)",
+    "Lord Cullen's inquiry made 106 recommendations, all accepted; safety case; regulation moved to the Health and Safety Executive (https://api.parliament.uk/historic-hansard/commons/1990/nov/12/piper-alpha)",
+    "Offshore Installations (Safety Case) Regulations 1992 (https://jpt.spe.org/process-safety-thirty-years-after-piper-alpha-disaster)"
+  ],
+  "body": [
+    "On the evening of July 6, 1988, the night shift on Piper Alpha did something ordinary. A pump had stopped, so they tried to start the spare one. They did not know that a safety valve was missing from it. Within minutes, the platform was on fire.",
+    "Piper Alpha stood in the North Sea off Scotland, run by Occidental. At the time it produced about a tenth of the North Sea's oil and gas. It had been built for oil and later changed to handle gas as well. On board that night were 226 people. It was a workplace and a home at once, far from shore. Pipes linked it to other platforms, so oil and gas from neighbors flowed through the same system.",
+    "Earlier that day, the spare pump, called Pump A, had been shut down for maintenance. In a separate job, its pressure safety valve was taken off. The open pipe was closed with a flat metal cover, which was not leak tested. The work was not finished when the shift ended. It was left to be finished later.",
+    "The platform used written permits to control risky jobs. But permits were filed by the type of work, not by the piece of equipment. At the evening handover, the person in charge of permits was not told about the valve. The paper describing its removal went missing among others. The next crew saw one permit for Pump A and not the other. From where they stood, starting the spare looked like a reasonable thing to do.",
+    "At about 9:45 p.m., the working pump tripped. The crew turned to Pump A. The public inquiry concluded that the most likely cause of what followed was gas condensate leaking from the loosely secured cover. At about 10 p.m., it exploded. The blast knocked out the control room, the place that was supposed to direct the response.",
+    "Other defenses failed too. The walls between sections were not built to stop a blast. The fire pumps were usually set to manual while divers were in the water, and no water from the platform reached the flames. Nearby platforms kept sending fuel for a time, and large gas lines later burst.",
+    "Smoke filled the living quarters and cut off the lifeboats. Many men had gathered there to wait for instructions. No lifeboat or life raft was successfully launched. Men who survived did so by jumping into the sea or climbing down ropes. Only 61 lived. In all, 167 people died, including two rescue boat crew.",
+    "A judge, Lord Cullen, led a public inquiry. His 1990 report made 106 recommendations, and the government accepted them. The biggest change was the safety case. Operators now had to show, in advance and in writing, that they understood their major hazards and had reduced the risks. Oversight moved to the Health and Safety Executive. A rule on the safety case followed in 1992.",
+    "The deeper lesson fits far from any oil rig. A warning only protects people if it reaches the one who is about to act. Before you hand over a task, name what is unfinished, what is unsafe and who needs to know. Then check that they heard you."
+  ],
+  "gallery": [
+    {
+      "caption": "A North Sea oil and gas installation, Beryl Alpha, seen from the air. This is not Piper Alpha.",
+      "photo": "/home/user/work/photos/lesson-piper-alpha-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Beryl_alpha_from_air.jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Stephen (danrandom)"
+    },
+    {
+      "caption": "A drilling rig working in the North Sea, photographed years later.",
+      "photo": "/home/user/work/photos/lesson-piper-alpha-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_SeaPros.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Erik Christensen, processed by Roarjo"
+    },
+    {
+      "caption": "Offshore platforms are workplaces and homes far from shore.",
+      "photo": "/home/user/work/photos/lesson-piper-alpha-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Gary Bembridge"
+    }
+  ]
+}

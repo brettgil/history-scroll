@@ -1,0 +1,59 @@
+{
+ "id": "book-48-laws-37",
+ "type": "idea",
+ "category": "Books",
+ "title": "Create Compelling Spectacles",
+ "hook": "A striking image can say in a second what a speech cannot, Greene argues.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "image",
+  "symbols",
+  "france",
+  "renaissance",
+  "women in history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 37 notes (bjpcjp)",
+   "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/37-spectacles.pdf"
+  },
+  {
+   "title": "Diane de Poitiers (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Diane_de_Poitiers"
+  },
+  {
+   "title": "Diane de Poitiers (Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/diane-de-poitiers-1499-1566"
+  }
+ ],
+ "claims": [
+  "Law 37 examples include Cleopatra's barge, Louis XIV's sun emblem and Diane de Poitiers (https://bjpcjp.github.io/pdfs/behavior/48-laws-power/37-spectacles.pdf)",
+  "Widowed 1531; black and white for life; Diana fountain at Anet; about 20 years older than Henry; gave up Chenonceau for Chaumont after 1559 (https://en.wikipedia.org/wiki/Diane_de_Poitiers)",
+  "Biography of Diane de Poitiers, died 1566 (https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/diane-de-poitiers-1499-1566)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 37,
+  "of": 48
+ },
+ "idea": "Create Compelling Spectacles",
+ "story": "Greene's thirty-seventh law is about the eye. Words invite people to argue, he says, while a powerful image is felt before it is examined. A grand entrance, a simple emblem, a carefully staged scene or a repeated color can tie you to ideas far bigger than anything you could claim out loud. Call yourself wise and people may smirk. Surround yourself with symbols of wisdom and the thought arrives on its own.\n\nHis examples run from Cleopatra gliding up a river on a golden barge to meet Mark Antony, to Louis XIV choosing the sun as his emblem. The common thread is that the picture does the persuading. Because no sentence has been spoken, there is nothing obvious to disagree with.\n\nThis is why it works, and why it deserves care. Modern life is full of staged images: product launches, campaign backdrops, a company photograph of smiling staff planting trees. A good visual can honestly make an idea clear. A chart that shows a rising cost, or a simple demonstration of how a safety catch works, helps people understand.\n\nThe same tool can stand in for substance. When the show is larger than the facts, the gap eventually shows, and the audience feels tricked. Spectacle also costs money and sets an expectation that the next one must be bigger. Plenty of grand displays have been mocked.\n\nThe practical reading is twofold. When you have something true to say, give people a clear picture to hold. When someone shows you a dazzling picture, ask what sentence it is trying to plant, and whether you would accept that sentence if it were simply said.",
+ "lesson": "Images persuade before reason gets involved. Use them to make true things clear, and question any display that asks you to feel without checking.",
+ "try": "Turn one important point into a simple picture or demonstration, and make sure it claims no more than the facts do.",
+ "art": "48-laws/law-37",
+ "anecdote": {
+  "title": "Diane, goddess of her own court",
+  "fromBook": true,
+  "text": "Diane de Poitiers was a French noblewoman, widowed in 1531, who became the longtime companion of King Henry II. She was about twenty years older than he was. At court, where youth and alliances mattered, that might have looked like a weak position.\n\nShe had a strong image to work with. Her name echoed Diana, the Roman goddess of the hunt and the moon. After her husband died she dressed in black and white, which were accepted mourning colors and also suggested the light and dark of the moon. She kept to them for the rest of her life. At her château of Anet, rebuilt in high style, a great fountain showed the goddess reclining with a stag and hounds. Henry embraced the imagery too.\n\nGreene sees a woman who turned herself into a living emblem and so seemed to stand above ordinary rivals. The symbols surely added to her aura. But they were not the source of her power. That rested on the king's deep and lasting attachment, along with her own ability in managing property and politics.\n\nThe limit showed in 1559. Henry was badly injured in a joust and died. The spectacle remained, but the support behind it was gone. His widow, Catherine de' Medici, took charge and made Diane give up the beautiful château of Chenonceau in exchange for Chaumont. Diane withdrew to Anet and lived quietly until her death in 1566. A brilliant image can magnify a position. It cannot hold one up alone."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

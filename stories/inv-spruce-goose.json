@@ -1,0 +1,101 @@
+{
+  "id": "inv-spruce-goose",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Spruce Goose Flew Just Once",
+  "hook": "A giant wooden flying boat, a skeptical Congress, and one very short flight.",
+  "year": "1942–2001",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "spruce-goose",
+    "howard-hughes",
+    "aviation",
+    "flying-boat",
+    "wood"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "ASME Landmark: Howard Hughes Flying Boat",
+      "url": "https://www.asme.org/about-asme/engineering-history/landmarks/219-howard-hughes-flying-boat-hk-1"
+    },
+    {
+      "title": "HISTORY: Spruce Goose flies",
+      "url": "https://www.history.com/this-day-in-history/november-2/spruce-goose-flies"
+    },
+    {
+      "title": "Evergreen Aviation & Space Museum: The Spruce Goose",
+      "url": "https://evergreenmuseum.org/exhibit/the-spruce-goose/"
+    },
+    {
+      "title": "Wikipedia: Hughes H-4 Hercules",
+      "url": "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+    }
+  ],
+  "lesson": "A project can arrive too late for its original job and still teach something. Be honest about which problem it solved and which it did not.",
+  "claims": [
+    "Henry Kaiser conceived the flying cargo ship and teamed with Hughes; Kaiser later left (https://en.wikipedia.org/wiki/Hughes_H-4_Hercules; https://www.history.com/this-day-in-history/november-2/spruce-goose-flies)",
+    "Design contract signed November 16, 1942 (https://evergreenmuseum.org/exhibit/the-spruce-goose/)",
+    "Meant to carry troops and materiel across the Atlantic despite U-boats; designed for 750 troops or two Sherman tanks (https://en.wikipedia.org/wiki/Hughes_H-4_Hercules)",
+    "Built of laminated wood, mostly birch, because of limits on metal; eight 3,000-horsepower Pratt & Whitney engines (https://www.asme.org/about-asme/engineering-history/landmarks/219-howard-hughes-flying-boat-hk-1; https://www.history.com/this-day-in-history/november-2/spruce-goose-flies)",
+    "Wingspan 319 feet 11 inches (https://evergreenmuseum.org/exhibit/the-spruce-goose/; https://en.wikipedia.org/wiki/Hughes_H-4_Hercules)",
+    "Finished after the war; about $23 million (https://www.history.com/this-day-in-history/november-2/spruce-goose-flies)",
+    "Hughes testified to a Senate committee in August 1947 and said his reputation was wrapped up in it (https://en.wikipedia.org/wiki/Hughes_H-4_Hercules)",
+    "November 2, 1947, Long Beach Harbor: about one mile at about 70 feet (https://www.asme.org/about-asme/engineering-history/landmarks/219-howard-hughes-flying-boat-hk-1; https://www.history.com/this-day-in-history/november-2/spruce-goose-flies); the museum page gives 25 feet and under half a mile (https://evergreenmuseum.org/exhibit/the-spruce-goose/)",
+    "Kept flight-ready in a climate-controlled hangar until Hughes died in 1976, about $1 million a year (https://www.history.com/this-day-in-history/november-2/spruce-goose-flies)",
+    "Displayed by the Queen Mary in Long Beach, moved to Oregon in 1992-93; museum opened June 6, 2001 (https://evergreenmuseum.org/exhibit/the-spruce-goose/; https://en.wikipedia.org/wiki/Hughes_H-4_Hercules)"
+  ],
+  "body": [
+    "On November 2, 1947, a flying boat with wings wider than a football field is long lifted off the water at Long Beach, California. Howard Hughes was at the controls. It stayed up for less than a minute. It never flew again.",
+    "The idea came from wartime. German submarines were sinking Allied ships in the Atlantic. Henry Kaiser, famous for building Liberty ships, proposed flying cargo over the danger instead. A flying ship could cross the ocean where no torpedo could reach it. He teamed up with Hughes, and in November 1942 they signed a design contract. Kaiser later left the project.",
+    "The plane was enormous. It was designed to carry about 750 troops or two Sherman tanks. Its wingspan reached almost 320 feet, and eight engines of 3,000 horsepower each drove it. Because metal was precious in wartime, it was built of thin layers of wood glued together. The process shaped plywood with resin into strong, curved parts. It saved aluminum, but building something this large from wood meant solving problems few engineers had faced.",
+    "Critics called it the Spruce Goose. The name stuck, though it was mostly birch, not spruce. The nickname was catchy enough to outlive the correction, and many people still know the plane only by it.",
+    "Time worked against it. The war ended before the plane was ready. Development cost about $23 million, and a Senate committee wanted to know what the public had paid for. The question was fair. Public money had gone into an aircraft that had missed its war. In August 1947, Hughes told senators his reputation was wrapped up in the machine.",
+    "That November, he ran taxi tests in the harbor. Then, without announcing it, he took off. By most accounts, the giant rose about 70 feet, flew about a mile and settled back onto the water. The museum that holds it today gives smaller figures, so treat the exact numbers with care. Either way, it did fly. There were 36 people aboard, according to later accounts. The flight lasted under a minute, and for Hughes it answered the critics who said it would never leave the water.",
+    "Hughes did not let it go. A crew kept it ready to fly in a climate-controlled hangar until he died in 1976, at a cost of about $1 million a year. It never carried a soldier or a tank. No second and third aircraft followed. Aviation moved on, with metal airframes and more runways around the world.",
+    "Later it was shown in a dome beside the ocean liner Queen Mary. In the early 1990s it traveled north by barge and truck to McMinnville, Oregon. The Evergreen museum opened its new building around it in 2001. You can walk under its wings there today. The plane failed at the job it was designed for. It survives as proof that a huge wooden aircraft could get into the air, and as a reminder that timing matters as much as engineering."
+  ],
+  "gallery": [
+    {
+      "caption": "The Hughes H-4 Hercules on the water.",
+      "photo": "/home/user/work/photos/inv-spruce-goose-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg"
+      },
+      "license": "Public domain",
+      "author": "SDASM Archives"
+    },
+    {
+      "caption": "The giant flying boat being assembled at the water's edge.",
+      "photo": "/home/user/work/photos/inv-spruce-goose-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Spruce_Goose.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Four of its eight engines, at the Evergreen museum in Oregon.",
+      "photo": "/home/user/work/photos/inv-spruce-goose-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(%22Spruce_Goose%22).jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Steven Fine"
+    },
+    {
+      "caption": "Visitors and smaller aircraft sit beneath its wing and tail.",
+      "photo": "/home/user/work/photos/inv-spruce-goose-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(6586539971).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Clemens Vasters"
+    }
+  ]
+}

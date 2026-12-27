@@ -1,0 +1,65 @@
+{
+ "id": "book-48-laws-36",
+ "type": "idea",
+ "category": "Books",
+ "title": "Disdain Things You Cannot Have",
+ "hook": "Greene says the attention you give a problem can be the very thing that makes it grow.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "attention",
+  "self-control",
+  "mexico",
+  "military history",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 36 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-36-disdain-things-you-cannot-have-ignoring-them-is-the-best-revenge/"
+  },
+  {
+   "title": "Mexican Punitive Expedition (National Archives, Prologue)",
+   "url": "https://www.archives.gov/publications/prologue/1997/winter/mexican-punitive-expedition-2.html"
+  },
+  {
+   "title": "Pancho Villa Expedition (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Villa_Expedition"
+  },
+  {
+   "title": "Pershing's Punitive Expedition (Harding University)",
+   "url": "https://scholarworks.harding.edu/cgi/viewcontent.cgi?article=1277&context=tenor"
+  }
+ ],
+ "claims": [
+  "Law 36 uses Wilson's pursuit of Villa as a transgression of the law (https://www.shortform.com/blog/48-laws-of-power-law-36-disdain-things-you-cannot-have-ignoring-them-is-the-best-revenge/)",
+  "About eleven thousand regulars; locals gave few leads; Villa not captured; expedition ended February 5, 1917 (https://www.archives.gov/publications/prologue/1997/winter/mexican-punitive-expedition-2.html)",
+  "Columbus raid March 9, 1916: 10 civilians and 8 soldiers killed (https://en.wikipedia.org/wiki/Villa_Expedition)",
+  "Villa's forces reduced, then rebuilt to about 5,000 (https://scholarworks.harding.edu/cgi/viewcontent.cgi?article=1277&context=tenor)",
+  "The 1916 raids re-established Villa's status as a hero (http://www.fsmitha.com/h2/ch03mex4.htm)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 36,
+  "of": 48
+ },
+ "idea": "Disdain Things You Cannot Have",
+ "story": "Greene's thirty-sixth law warns that attention is a kind of fuel. Chase something you cannot get, and you show that it matters and that you lack it. Attack a minor critic, and you introduce them to a much larger audience. Fuss over a small mistake, and it becomes the thing people remember.\n\nHis advice is to treat such things with cool indifference. If you cannot have it, act as though you do not want it. If an irritation cannot be fixed, or an opponent is small, do not dignify them with a fight. Silence leaves them with nothing to push against, while a public struggle puts you on the same level.\n\nAnyone who has watched an online quarrel knows the pattern. A rude comment seen by a dozen people gets a furious reply and is soon seen by thousands. There is even a popular name for the effect, the Streisand effect, after an attempt to suppress a photo of the singer's house drew huge attention to it.\n\nThe law also has a sour side. Pretending to scorn what you secretly want can turn into self-deception, and you may stop working for something that was actually within reach. Indifference can also be cruel when it is aimed at a person with a fair complaint.\n\nAnd some problems do not fade when ignored. A safety fault, a real accusation or a bully who keeps escalating needs a calm, direct response. The skill lies in sorting them. Ask whether this will grow by itself, or only if you feed it. Then spend your energy accordingly, on the things you can actually change.",
+ "lesson": "Not every slight deserves your energy, and chasing can enlarge what you chase. Real harm and fair complaints still need a direct answer.",
+ "try": "List one irritation you keep feeding. For one week, give it no replies and no retelling, then judge its size.",
+ "art": "48-laws/law-36",
+ "anecdote": {
+  "title": "The hunt for Pancho Villa",
+  "fromBook": true,
+  "text": "Before dawn on March 9, 1916, Pancho Villa's fighters attacked the town of Columbus, New Mexico, and the army camp beside it. Eighteen Americans were killed. Villa had recently been badly weakened in Mexico's civil war.\n\nPresident Woodrow Wilson sent troops across the border under General John J. Pershing. The force eventually numbered around 11,000 regulars, with trucks and even a few airplanes. Its quarry knew the country, and most local people who might have helped resented the invaders more than they disliked him. Clashes did cost Villa many men early on, but Pershing never caught him. Tension with the Mexican government nearly led to war. By early February 1917 the Americans had marched home.\n\nGreene presents this as a failure to follow the law. A great power poured its attention onto one raider and made him look like a giant who had defied it and survived. Historians note that the raid and its aftermath helped restore Villa's image as a hero, and his following recovered strongly once the pressure eased.\n\nThe case is less tidy than the lesson. A government cannot simply shrug when its citizens are killed, and the expedition did scatter Villa's forces for a time. It also gave the army field experience shortly before the United States entered the First World War. The fair question is not whether to respond, but what kind of response matches the goal, and what a very public chase does if it fails."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}
