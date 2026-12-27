@@ -1,0 +1,63 @@
+{
+  "id": "book-dare-to-lead-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Trust Is Built in Small Moments",
+  "hook": "Brown breaks trust into seven behaviors, remembered with the word BRAVING.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "trust",
+    "relationships",
+    "leadership",
+    "parenting",
+    "teams",
+    "friendship"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Dare to Lead (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+      "title": "The Anatomy of Trust, talk transcript (James Clear)",
+      "url": "https://jamesclear.com/great-speeches/the-anatomy-of-trust-by-brene-brown"
+    },
+    {
+      "title": "Braving Trust, part 1 (Brené Brown podcast)",
+      "url": "https://brenebrown.com/podcast/braving-trust-part-1-of-2"
+    },
+    {
+      "title": "Dare to Lead hub (Brené Brown)",
+      "url": "https://brenebrown.com/hubs/dare-to-lead/"
+    },
+    {
+      "title": "The Research (Brené Brown)",
+      "url": "https://brenebrown.com/the-research/"
+    }
+  ],
+  "claims": [
+    "BRAVING: boundaries, reliability, accountability, vault, integrity, non-judgment, generosity (https://jamesclear.com/great-speeches/the-anatomy-of-trust-by-brene-brown)",
+    "Marble jar: daughter Ellen in third grade, a confided secret spread, the teacher's marble jar; Lorna scooted over, Hannah helped after a soccer injury and remembered her grandparents' names (https://jamesclear.com/great-speeches/the-anatomy-of-trust-by-brene-brown)",
+    "Braving Trust is one of the four skill sets (https://brenebrown.com/hubs/dare-to-lead/)"
+  ],
+  "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Brené Brown",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Trust Is Built in Small Moments",
+  "story": "\"I don't trust you\" is hard to hear and hard to act on. Brown's answer is to split trust into parts you can discuss one at a time. Her acronym is BRAVING.\n\nBoundaries: you respect mine and state yours. Reliability: you do what you said, repeatedly, and do not overpromise. Accountability: you own mistakes, apologize and repair. Vault: what I tell you stays put, and you do not bring me other people's secrets either. Integrity: you choose what is right over what is easy. Non-judgment: either of us can ask for help without being thought less of. Generosity: you assume a decent motive and check before concluding the worst.\n\nThe practical gain is precision. Instead of calling a teammate untrustworthy, you might say that the last two deadlines slipped without warning. That is a reliability problem, and it can be fixed. The same list works on yourself. Do you keep promises to yourself, or forgive your own errors and learn from them?\n\nBrown's main point is that trust usually grows from small acts, such as remembering that someone's parent is ill, more than from dramatic rescues.\n\nBRAVING is a checklist drawn from her qualitative analysis, not a validated scoring test. People may weigh the parts differently, and one severe betrayal can undo many small deposits. Generosity also has limits: assuming good intent should not mean explaining away repeated harm. Where someone has been unsafe, the boundary comes first. Trust also runs both ways, so a leader cannot demand it while withholding it.",
+  "lesson": "Trust is specific. Name which behavior is missing, and add small deposits of your own.",
+  "try": "Pick one letter of BRAVING you've neglected with someone, and do one small thing today to repair it.",
+  "art": "dare-to-lead/marbles",
+  "anecdote": {
+    "title": "The marble jar",
+    "fromBook": true,
+    "text": "Brown's daughter Ellen was in third grade when she came home sobbing. At recess she had told a few friends something embarrassing. By the time class started again, it had spread, and children were laughing, pointing and calling her names. Her teacher kept a jar of marbles, adding some when the class behaved well and removing some when it did not. The uproar cost the class marbles.\n\nEllen said she would never trust anyone again. Looking for a way to help, her mother used the jar. Friends, she explained, are like that. You share hard things with people whose jars are already full, filled a little at a time by what they have done.\n\nBrown asked whether Ellen had any marble jar friends. She did. One, Lorna, would scoot over at lunch to make room for her. Another, Hannah, had helped her get first aid after a soccer injury, then noticed that Ellen's grandparents had arrived and remembered their names.\n\nNone of this was heroic. That was what struck Brown, because it matched what she was seeing in her research: trust was tied to small, ordinary acts of attention.\n\nThe picture has limits. A jar suggests that trust is a simple count, and real relationships are messier. Some people perform small kindnesses precisely to gain access they will misuse. Still, it gives a child, or an adult, a gentler rule than trusting everyone or no one: share a little, watch what happens, then share more."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

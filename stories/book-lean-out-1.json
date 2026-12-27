@@ -1,0 +1,67 @@
+{
+  "id": "book-lean-out-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Question the Game, Not the Women",
+  "hook": "Orr asks why women should fix themselves to fit a workplace that may be broken.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "work",
+    "gender",
+    "negotiation",
+    "australia",
+    "careers",
+    "research"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {"title": "Why I wrote Lean Out (Marissa Orr, Medium)", "url": "https://medium.com/@MarissaOrr/why-working-at-facebook-inspired-me-to-write-lean-out-5849eb48af21"},
+    {
+      "title": "Lean Out, publisher description (Apple Books)",
+      "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+      "title": "Spotlight on Marissa Orr (Publishers Weekly)",
+      "url": "https://publishersweekly.com/pw/print/20190506/79961-lean-out-spotlight-on-marissa-orr.html"
+    },
+    {
+      "title": "Lean In: Sandberg explains (NPR)",
+      "url": "https://www.npr.org/2013/03/11/173740524/lean-in-facebooks-sheryl-sandberg-explains-whats-holding-women-back"
+    },
+    {
+      "title": "Women do ask for pay rises (University of Warwick)",
+      "url": "https://warwick.ac.uk/fac/soc/economics/news/2016/9/new_study_suggests_women_do_ask_for_pay_rises_but_dont_get_them/"
+    },
+    {
+      "title": "A critical response by Lila Krishna",
+      "url": "https://lila.substack.com/p/marissa-orr-is-not-like-other-girls"
+    }
+  ],
+  "claims": [
+    "Orr's book (June 2019) argues career advice asks women to change their behavior instead of the system (https://books.apple.com/us/book/lean-out/id1441925498)",
+    "Sheryl Sandberg's 2013 book Lean In focused on what holds women back (https://www.npr.org/2013/03/11/173740524/lean-in-facebooks-sheryl-sandberg-explains-whats-holding-women-back)",
+    "Orr worked at Google and Facebook and argues the gap persists mainly because of corporate dysfunction and competition (https://publishersweekly.com/pw/print/20190506/79961-lean-out-spotlight-on-marissa-orr.html)",
+    "Australian data, 2013-14, 4,600 workers at more than 800 employers: men who asked got a raise 20% of the time, women 16% (https://warwick.ac.uk/fac/soc/economics/news/2016/9/new_study_suggests_women_do_ask_for_pay_rises_but_dont_get_them/)",
+    "The study reported that women asked for raises about as often as men (https://warwick.ac.uk/fac/soc/economics/news/2016/9/new_study_suggests_women_do_ask_for_pay_rises_but_dont_get_them/)",
+    "A critic argues Orr generalizes from narrow experience at two tech companies (https://lila.substack.com/p/marissa-orr-is-not-like-other-girls)"
+  ],
+  "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Question the Game, Not the Women",
+  "story": "In 2013 Sheryl Sandberg's \"Lean In\" urged women to sit at the table, speak up and stop holding themselves back. Sandberg acknowledged outside barriers but put much of the spotlight on what women could change. Marissa Orr, who spent years at Google and Facebook, came to think that spotlight was pointed the wrong way.\n\nHer argument in \"Lean Out\" is that advice to be bolder, louder and more competitive quietly treats a male-leaning style as the standard and women as the thing needing repair. She says she attended training programs at Google meant to help women succeed, and came away finding the talk less than honest and hard to apply. If many capable people are unhappy in a system, she suggests, examine the system.\n\nShe has a fair point about where effort goes. Confidence workshops are cheap and flattering to an employer. Changing how raises and promotions are decided is harder. Research offers some support for looking there, as the story below shows.\n\nThe argument has weak spots. Individual skills and organizational reform are not rivals, and many women find practical advice useful while waiting for institutions to change. Sandberg's readers were not wrong to negotiate. Orr also draws heavily on her own experience in two technology giants, and one critic argues that this is too narrow a base for claims about work in general. The same critic also challenges her remarks about natural differences between men and women.\n\nRead the book as a challenge to an assumption, not as proof that personal effort is pointless. The question worth keeping is simple: who is being asked to change, and why?",
+  "lesson": "Before asking people to change themselves, check how decisions are made. Skills and fairer systems can both matter.",
+  "try": "Ask who gets a yes at your workplace, not only who asks. Start by writing down the criteria.",
+  "art": "lean-out/ask",
+  "anecdote": {
+    "title": "Women who asked",
+    "fromBook": false,
+    "text": "A familiar explanation for the pay gap goes like this: men ask for raises, women do not. If true, the cure is obvious. Teach women to ask.\n\nEconomists Benjamin Artz, Amanda Goodall and Andrew Oswald checked it against an unusual source, an Australian workplace survey from 2013 and 2014 that recorded not only pay but whether employees had asked for a raise. It covered about 4,600 workers at more than 800 employers.\n\nThat detail matters. Many earlier discussions had to guess at who asked. Here the researchers could compare men and women in similar situations. They reported that women asked about as often as men did. The difference lay in the answer. Men who asked got a raise about 20% of the time, against 16% for women, which made men roughly a quarter more likely to succeed.\n\nSo in this sample, telling women to speak up would have addressed a problem that was not the main one. Something was happening on the other side of the desk.\n\nOne study cannot settle the question. It describes one country in one period, it relies on what people reported, and it cannot show exactly why managers said yes or no. Other research, often in laboratories or particular job markets, has reached different conclusions about how willingly women negotiate.\n\nThe sensible takeaway is to check before prescribing. An employer can count who asks and who receives. Without the second number, advice to lean harder is a guess."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "book-dare-to-lead-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Clear Is Kind",
+  "hook": "Dodging the hard sentence can feel polite. Brown says it is often unkind.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "feedback",
+    "communication",
+    "leadership",
+    "google",
+    "management",
+    "candor"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Dare to Lead (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+      "title": "Clear Is Kind. Unclear Is Unkind. (Brené Brown)",
+      "url": "https://brenebrown.com/blog/2018/10/15/clear-is-kind-unclear-is-unkind"
+    },
+    {
+      "title": "Radical Candor (First Round Review)",
+      "url": "https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss"
+    },
+    {
+      "title": "Sandberg's feedback to Kim Scott (Business Insider)",
+      "url": "https://www.businessinsider.in/Sheryl-Sandberg-once-told-an-employee-she-sounded-stupid-and-the-reason-why-is-a-great-management-lesson-for-everyone/articleshow/50048757.cms"
+    }
+  ],
+  "claims": [
+    "Brown first heard the saying at a 12-step meeting; leaders she interviewed named avoiding tough conversations as a top concern, and more than half cited a nice-and-polite culture (https://brenebrown.com/blog/2018/10/15/clear-is-kind-unclear-is-unkind)",
+    "Sandberg told Kim Scott that saying um every third word made her sound stupid; Scott then worked with a speaking coach (https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss)"
+  ],
+  "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Brené Brown",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Clear Is Kind",
+  "story": "Brown first heard \"clear is kind, unclear is unkind\" at a twelve-step meeting and, she says, brushed it off. It came back to her when her research team asked senior leaders what got in the way of courage. Avoiding tough conversations, including honest feedback, stood out. More than half pointed to a workplace culture of being nice and polite that gave people an excuse.\n\nHer argument is that vagueness mostly protects the speaker. Telling a colleague half the truth spares you an awkward moment and leaves them unable to improve. Handing over a task without saying what \"done\" looks like, then blaming the person for missing it, is unfair. So is discussing someone with everyone except that person. She links this habit to lost trust, gossip, passive resistance and the grudging yes that means no.\n\nClear does not mean harsh. The goal is to say what you expect, what you saw and why it matters, while treating the other person as someone who can handle it. It includes asking for their view and being ready to hear that you were the unclear one.\n\nThe support for this comes from interviews and Brown's reading of them, not from trials comparing blunt teams with gentle ones. And directness lands differently across cultures and power gaps. A remark that sounds refreshing from a friend can sound like a threat from a boss. Choose private settings for personal feedback, be specific about behavior instead of character, and check what the person actually heard. Clarity without care is only bluntness.",
+  "lesson": "Vague kindness can leave people stuck. Say the specific thing privately, with respect and an offer of help.",
+  "try": "Before assigning a task today, write one sentence describing what finished looks like, and share it.",
+  "art": "dare-to-lead/clear",
+  "anecdote": {
+    "title": "Say the um thing",
+    "fromBook": false,
+    "text": "Kim Scott, who later wrote the management book \"Radical Candor,\" had not been at Google long when she presented results for the AdSense advertising business to the company's founders and chief executive. She thought it had gone fairly well.\n\nAfterward her boss, Sheryl Sandberg, suggested a walk. Sandberg praised what had worked, then mentioned that Scott had said \"um\" a lot. Scott waved it off. Sandberg asked whether nerves were the cause and offered to arrange a speaking coach. Scott still treated it as a small verbal habit.\n\nSo Sandberg stopped softening. She said, in effect, that she was not getting through, and that saying \"um\" every third word made Scott sound stupid. That got her attention. Scott saw the coach and worked on the habit.\n\nScott has described it as one of the kindest things Sandberg could have done. She also points to the details. The criticism was about how Scott sounded, not about what Scott was. It was given in private, by someone who had first shown she was on Scott's side, and it came with concrete help.\n\nThe story is one person's memory of one exchange, and Scott was well placed to take it. The same words from a distant or hostile manager could have done harm. What carries over is the sequence: say the useful thing plainly, once the gentle version has clearly failed, and offer a way to fix it."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

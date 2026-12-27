@@ -1,0 +1,108 @@
+{
+  "id": "inv-gps-origins",
+  "type": "text",
+  "category": "Inventions",
+  "title": "GPS Began With a Beep",
+  "hook": "Two scientists listened to Sputnik for fun. Their puzzle led to the map in your pocket.",
+  "year": "1957–2000",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "gps",
+    "sputnik",
+    "navigation",
+    "satellites",
+    "cold-war"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Johns Hopkins APL Technical Digest: Guier and Weiffenbach",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf"
+    },
+    {
+      "title": "Smithsonian Time and Navigation: Transit satellites",
+      "url": "https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system/transit-satellites"
+    },
+    {
+      "title": "HISTORY: Navstar 1 launches",
+      "url": "https://www.history.com/this-day-in-history/February-22/navstar-1-first-operational-gps-satellite-launches"
+    },
+    {
+      "title": "Reagan Library: statement of September 16, 1983",
+      "url": "https://www.reaganlibrary.gov/research/speeches/91683c"
+    },
+    {
+      "title": "GPS.gov: Selective Availability",
+      "url": "https://gps.gov/selective-availability"
+    },
+    {
+      "title": "Space Systems Command: GPS, a generation of service",
+      "url": "https://www.losangeles.spaceforce.mil/News/Article-Display/Article/734691/global-positioning-system-a-generation-of-service-to-the-world/"
+    }
+  ],
+  "lesson": "Ask what a problem looks like backwards. Two researchers used a known position to find a satellite; flipping it let a satellite find you.",
+  "claims": [
+    "Sputnik launched October 1957; William Guier and George Weiffenbach listened on a 20 MHz receiver and used the Doppler shift to work out the orbit (https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf)",
+    "On March 17, 1958, Frank McClure asked whether the station position could be solved if the orbit were known (https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf; https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system/transit-satellites)",
+    "Transit was built initially for Polaris submarines; fixes taken during a pass of about 15 minutes (https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system/transit-satellites)",
+    "Transit 1B first success April 13, 1960; in Navy service 1964; fix only every hour or more; retired from navigation 1996 (https://en.wikipedia.org/wiki/Transit_(satellite))",
+    "First Navstar GPS satellite launched February 22, 1978; receivers use at least four satellites (https://www.history.com/this-day-in-history/February-22/navstar-1-first-operational-gps-satellite-launches)",
+    "KAL 007 shot down September 1, 1983 after straying into Soviet airspace; 269 killed (https://www.history.com/this-day-in-history/september-1/korean-airlines-flight-shot-down-by-soviet-union)",
+    "September 16, 1983: GPS to be made available to civil aircraft once operational (https://www.reaganlibrary.gov/research/speeches/91683c)",
+    "July 17, 1995: full operational capability, 24 satellites (https://www.losangeles.spaceforce.mil/News/Article-Display/Article/734691/global-positioning-system-a-generation-of-service-to-the-world/)",
+    "Selective Availability turned off May 2000 at President Clinton's direction; accuracy 10-20 meters or better (https://gps.gov/selective-availability)"
+  ],
+  "body": [
+    "In October 1957, the Soviet Union put a small metal ball into orbit. It was called Sputnik, and it sent out a steady radio beep. At a Johns Hopkins laboratory in Maryland, two researchers, William Guier and George Weiffenbach, decided to listen. Weiffenbach had a radio receiver that could pick it up. All they needed was a short piece of wire for an antenna. That afternoon, they heard it.",
+    "Soon they were recording the beeps as Sputnik passed overhead. They noticed the pitch of the signal changing as the satellite passed. It was the Doppler effect, the same thing that makes a siren drop in tone as it races by. By measuring that shift carefully, they could work out the satellite's path around Earth. Over the following months, they got very good at it, using math and early computing to squeeze an orbit out of a single pass.",
+    "In March 1958, their research director, Frank McClure, asked them to turn the problem around. If you already knew where the satellite was, could its signal tell you where you were? The answer was yes, and it was actually an easier problem than the first one. With the orbit known, there were fewer unknowns to solve for.",
+    "The Navy wanted exactly that for its new missile submarines, which needed to know their position before they could aim. The result was a system called Transit. Its first successful satellite flew in 1960, and it was in Navy service by 1964. It worked, but slowly. A navigator listened while a satellite crossed the sky, and might wait an hour or more for the next one.",
+    "The military wanted something better: an answer anywhere, at any moment. The first satellite of the Global Positioning System launched in 1978. Each one carried very precise clocks. A receiver compares the timing of signals from at least four satellites and works out where it is, and what time it is. Unlike Transit, it can do this for a moving airplane or car, almost continuously.",
+    "Then came a tragedy. On September 1, 1983, a Korean airliner that had strayed into Soviet airspace was shot down, killing 269 people. Two weeks later, the White House announced that GPS would be available to civilian aircraft once it was working. The hope was that better navigation would help airliners avoid such deadly mistakes.",
+    "The full set of 24 satellites was in place by 1995. But the government deliberately blurred the civilian signal for security. In May 2000, President Clinton ordered that switched off. The change took effect just after midnight. Ordinary receivers became far more accurate, good to about 10 to 20 meters, roughly 30 to 65 feet, or better.",
+    "Today that signal, free to anyone with a receiver, guides phones, tractors, and ambulances, and times bank networks. Most people never think about the satellites overhead. It all started with two curious people, a wire antenna, and a beep from a rival's satellite."
+  ],
+  "gallery": [
+    {
+      "caption": "A model of Sputnik 1, the satellite whose radio beep started it all.",
+      "photo": "/home/user/work/photos/inv-gps-origins-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/9248168"
+      },
+      "license": "Public domain",
+      "author": "NASA/MSFC"
+    },
+    {
+      "caption": "Visitors pass a model of a later Soviet satellite, Sputnik 3, at a Moscow exhibit in 1959.",
+      "photo": "/home/user/work/photos/inv-gps-origins-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2012646639/"
+      },
+      "license": "No known restrictions",
+      "author": "Thomas J. O'Halloran"
+    },
+    {
+      "caption": "A Delta II lifts a Navstar GPS satellite into orbit in 1993.",
+      "photo": "/home/user/work/photos/inv-gps-origins-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/9303730"
+      },
+      "license": "Public domain",
+      "author": "NASA/U.S. Air Force"
+    },
+    {
+      "caption": "A compact atomic clock built by NASA. GPS also depends on very precise clocks in space.",
+      "photo": "/home/user/work/photos/inv-gps-origins-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA24573"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
+    }
+  ]
+}

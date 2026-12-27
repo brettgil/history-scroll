@@ -13245,6 +13245,691 @@
    "secs": 187
   },
   {
+   "id": "history-magna-carta",
+   "type": "text",
+   "category": "History",
+   "title": "The Peace Deal That Failed, Then Lasted",
+   "hook": "King John sealed Magna Carta in June 1215. Within weeks he had it thrown out.",
+   "year": "1215\u20131225",
+   "added": "2026-12-27",
+   "tags": [
+    "magna carta",
+    "king john",
+    "runnymede",
+    "law",
+    "england"
+   ],
+   "sources": [
+    {
+     "title": "The Magna Carta Project: historical introduction",
+     "url": "https://magnacarta.cmp.uea.ac.uk/about/historical_intro"
+    },
+    {
+     "title": "Wikipedia: Magna Carta",
+     "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+    },
+    {
+     "title": "History.com: Magna Carta is sealed",
+     "url": "https://www.history.com/this-day-in-history/June-15/magna-carta-sealed"
+    },
+    {
+     "title": "Library of Congress: the Lincoln Magna Carta",
+     "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/lincoln-magna-carta.html"
+    },
+    {
+     "title": "Library of Congress: Confirmation by Kings and Parliament",
+     "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/confirmation-by-kings-and-parliament.html"
+    }
+   ],
+   "lesson": "A first version can fail and still matter. Ideas that are written down can be picked up again by people who need them.",
+   "meta": {
+    "Story": "The Peace Deal That Failed, Then Lasted",
+    "ID": "history-magna-carta",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2004574702/); Library of Congress (https://www.loc.gov/item/2006684007/); Library of Congress (https://www.loc.gov/item/2017659714/); Library of Congress (https://www.loc.gov/item/2014636141/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/history-magna-carta-0.jpg",
+     "caption": "A manuscript of about 1300 opens its list of Magna Carta's chapters.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2004574702/"
+     }
+    },
+    {
+     "src": "media/history-magna-carta-1.jpg",
+     "caption": "A 1770 political print shows King John with Magna Carta and the 'thread of English Liberty.'",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006684007/"
+     }
+    },
+    {
+     "src": "media/history-magna-carta-2.jpg",
+     "caption": "Lincoln Cathedral, keeper of one of the four 1215 copies, in a color print from the 1890s.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017659714/"
+     }
+    },
+    {
+     "src": "media/history-magna-carta-3.jpg",
+     "caption": "An 1895 theater poster imagines Robin Hood defying King John at Runnymede.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014636141/"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1215, the King of England stood in a meadow beside the Thames and agreed to obey rules. He did not want to. Within weeks, he had found a way out. Yet the document he tried to destroy is still remembered more than 800 years later.",
+    "King John had made many enemies. In 1204 he lost Normandy, and he spent years trying to pay for winning it back. He squeezed money from his barons with heavy taxes, large fees and fines. Then in 1214 his campaign in France collapsed. In May 1215, rebel barons renounced their loyalty to him and took London. John had little choice but to talk. A king who has lost his capital is in a weak position to say no.",
+    "They met at Runnymede, west of the city. On June 15, John's agreement was sealed, not signed, with wax. The result, later called Magna Carta, was mostly about practical complaints: inheritance, debts, fees and the king's officials. It was not a modern constitution or a list of rights for everyone. It was a deal to stop a fight.",
+    "A few lines reached much further. The one now known as clause 39 said that no free man could be seized or imprisoned except by the lawful judgment of his peers or by the law of the land. In 1215, many people were not free men, so the promise was narrower than it sounds. But the idea that a king must follow the law was on parchment. Rulers could be told, in writing, that there were things they were not allowed to do to people on a whim.",
+    "The charter also let a council of barons hold the king to it. John hated that. He asked Pope Innocent III for help, and the pope declared the charter null and void. As a peace treaty, it had failed almost at once. England slid into civil war. Anyone watching in the autumn of 1215 could fairly have said that the charter was finished.",
+    "Then John died in October 1216. His son, Henry III, was only nine. The men governing for the boy needed support, so they reissued the charter with the sharpest parts removed, including the council of barons. A weapon used against the father became a promise offered in the name of the son. They issued it again in 1217, and Henry confirmed a new version in 1225. That is the form that passed into English law.",
+    "Today four copies from 1215 survive. Two are in the British Library, one belongs to Lincoln Cathedral and one to Salisbury Cathedral. In late 2014, the Lincoln copy crossed the Atlantic for an exhibit at the Library of Congress in Washington.",
+    "American colonists had long pointed to Magna Carta when they argued that rulers have limits, especially when they objected to being taxed without representation. John's escape lasted only a little while. The words he tried to cancel kept finding new readers."
+   ],
+   "minutes": 2,
+   "audio": "media/history-magna-carta.m4a",
+   "secs": 182
+  },
+  {
+   "id": "space-cassini-finale",
+   "type": "text",
+   "category": "Space",
+   "title": "Why Cassini Dove Into Saturn",
+   "hook": "After 13 years at Saturn, NASA sent its own spacecraft to burn up. On purpose.",
+   "year": "1997\u20132017",
+   "added": "2026-12-27",
+   "tags": [
+    "cassini",
+    "saturn",
+    "enceladus",
+    "titan",
+    "nasa"
+   ],
+   "sources": [
+    {
+     "title": "NASA History: Cassini-Huygens begins its journey",
+     "url": "https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets"
+    },
+    {
+     "title": "JPL: Cassini ends its historic exploration of Saturn",
+     "url": "https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/"
+    },
+    {
+     "title": "NASA Science: The Moon With the Plume",
+     "url": "https://science.nasa.gov/missions/cassini/the-moon-with-the-plume/"
+    }
+   ],
+   "lesson": "Plan the ending while you still control it. The team used the last of its fuel to protect what it had found.",
+   "meta": {
+    "Story": "Why Cassini Dove Into Saturn",
+    "ID": "space-cassini-finale",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA14934); NASA (https://images.nasa.gov/details/9710527); NASA (https://images.nasa.gov/details/PIA07232); NASA (https://images.nasa.gov/details/PIA08921)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/space-cassini-finale-0.jpg",
+     "caption": "Saturn backlit by the Sun, seen by Cassini from inside the planet's shadow.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA14934"
+     }
+    },
+    {
+     "src": "media/space-cassini-finale-1.jpg",
+     "caption": "A Titan IVB/Centaur lifts Cassini and Huygens off from Florida in October 1997.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9710527"
+     }
+    },
+    {
+     "src": "media/space-cassini-finale-2.jpg",
+     "caption": "The surface of Titan, returned by the Huygens probe on January 14, 2005.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA07232"
+     }
+    },
+    {
+     "src": "media/space-cassini-finale-3.jpg",
+     "caption": "The plume of Enceladus glows in sunlight as the moon casts a shadow on a Saturn ring.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA08921"
+     }
+    }
+   ],
+   "body": [
+    "On September 15, 2017, a spacecraft that had worked faithfully for nearly 20 years flew straight into Saturn and burned up. Nothing had gone wrong with its aim. The people who built and flew it had chosen this ending.",
+    "Cassini left Cape Canaveral on October 15, 1997, on top of a Titan rocket. It weighed more than 12,000 pounds, too heavy to fly directly to Saturn. So it took the long way, stealing speed from the gravity of Venus twice, then Earth, then Jupiter. The trip lasted about seven years. In the summer of 2004, it fired its way into orbit and became the first spacecraft to circle Saturn. Flying past the planet had been done before. Staying had not.",
+    "It carried a passenger. Huygens, a probe built by the European Space Agency, separated on December 24, 2004. Three weeks later, on January 14, 2005, it dropped through the hazy orange sky of Titan, Saturn's largest moon, and made a soft landing. It sent back hundreds of images from a world no one had ever touched. One of them shows a flat, dim plain scattered with rounded rocks and chunks under a soft orange light.",
+    "Cassini itself kept circling, loop after loop. The mission was supposed to be shorter, but NASA extended it twice, first by two years and then by seven more. Those extra years meant dozens of close passes by the icy moons.",
+    "One of the biggest surprises came early, from a small moon. In early 2005, Cassini's instruments noticed something odd above the south pole of Enceladus. Closer passes confirmed it. Jets of water vapor and ice were spraying into space from long cracks nicknamed tiger stripes. The spray also held organic materials. Later measurements pointed to a global ocean hidden under the ice.",
+    "A tiny frozen moon had become one of the most interesting places to look for life. That created a problem. Cassini was running low on the fuel it used to steer. A dead spacecraft drifting around Saturn might someday strike Enceladus or Titan, and it could still carry hardy microbes from Earth.",
+    "So the team wrote a finale. Starting in April 2017, Cassini made 22 weekly dives through the gap between Saturn and its rings, a place no spacecraft had gone. It got closer views than ever before. The dives were a way to spend a doomed spacecraft well, taking risks that would have been foolish earlier in the mission.",
+    "On the last morning, it turned toward the planet and kept sending data as it fell into the atmosphere. Its thrusters fired to hold the antenna toward Earth for as long as they could. At 4:55 a.m. Pacific time, the signal stopped. An antenna in Canberra, Australia, caught the last of it. It was on its 294th orbit.",
+    "Cassini was gone, but the moons were left clean. Whatever is in the ocean of Enceladus, the next explorers can study it knowing Cassini did not put it there."
+   ],
+   "minutes": 2,
+   "audio": "media/space-cassini-finale.m4a",
+   "secs": 167
+  },
+  {
+   "id": "inv-kevlar-kwolek",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Cloudy Liquid That Became Kevlar",
+   "hook": "A DuPont chemist's solution looked like a failure. She asked to spin it anyway.",
+   "year": "1964\u20131971",
+   "added": "2026-12-27",
+   "tags": [
+    "kevlar",
+    "kwolek",
+    "dupont",
+    "chemistry",
+    "materials"
+   ],
+   "sources": [
+    {
+     "title": "Science History Institute: Stephanie L. Kwolek",
+     "url": "https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/"
+    },
+    {
+     "title": "PBS NewsHour: Stephanie Kwolek, inventor of Kevlar",
+     "url": "https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar"
+    },
+    {
+     "title": "Lemelson-MIT: Stephanie Kwolek",
+     "url": "https://lemelson.mit.edu/resources/stephanie-kwolek"
+    },
+    {
+     "title": "Wikipedia: Stephanie Kwolek",
+     "url": "https://en.wikipedia.org/wiki/Stephanie_Kwolek"
+    },
+    {
+     "title": "NASA Spinoff: Kevlar in Orion's parachutes",
+     "url": "https://spinoff.nasa.gov/node/10940"
+    }
+   ],
+   "lesson": "A result that looks wrong is still a result. Test the odd one before you pour it out.",
+   "meta": {
+    "Story": "The Cloudy Liquid That Became Kevlar",
+    "ID": "inv-kevlar-kwolek",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001); NASA (https://images.nasa.gov/details/1301115); Library of Congress (https://www.loc.gov/item/2026160487/); NASA (https://images.nasa.gov/details/jsc2022e043518)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-kevlar-kwolek-0.jpg",
+     "caption": "Orion's parachutes, rigged with Kevlar lines, lower the Artemis II capsule, April 10, 2026.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001"
+     }
+    },
+    {
+     "src": "media/inv-kevlar-kwolek-1.jpg",
+     "caption": "Kevlar balloon material set up as a target in a NASA impact-test gas gun.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/1301115"
+     }
+    },
+    {
+     "src": "media/inv-kevlar-kwolek-2.jpg",
+     "caption": "A police mannequin wears a lightweight bulletproof vest in 1975.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2026160487/"
+     }
+    },
+    {
+     "src": "media/inv-kevlar-kwolek-3.jpg",
+     "caption": "A 2012 NASA drop test of Orion's parachute system over the Arizona desert.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/jsc2022e043518"
+     }
+    }
+   ],
+   "body": [
+    "In 1965, a chemist at DuPont looked into a flask and saw something that seemed to be a mistake. The liquid was thin and cloudy. A good polymer solution was supposed to be thick and clear, a bit like syrup. Most people would have thrown this one away. She decided to find out what it could do.",
+    "The chemist was Stephanie Kwolek. She had joined DuPont in 1946, planning to work just long enough to pay for medical school. The research turned out to be so interesting that she gave up that plan and made chemistry her life. In 1950 she moved with her group to a DuPont research lab in Wilmington, Delaware. She stayed with the company until 1986.",
+    "Her group had a practical job. In 1964, worried about a future gasoline shortage, DuPont wanted a light, strong fiber that could replace some of the steel in car tires. Lighter tires would mean better mileage. Kwolek worked with long, stiff molecules that were hard to dissolve and fussy to handle. Heat and moisture could spoil her ingredients, so she had to hunt for the right solvent and work at low temperatures.",
+    "To make a fiber, a solution is forced through a device with tiny holes, called a spinneret. When Kwolek brought over her cloudy liquid, the technician who ran the machine, Charles Smullen, did not want it there. It looked as if it had particles in it that would clog the holes. Kwolek knew it could pass through a fine filter. She kept asking, and he finally agreed.",
+    "It spun beautifully. The cloudiness was not dirt. The rod-shaped molecules were lining up side by side inside the liquid, forming what chemists call a liquid crystal. When the solution was spun, that order carried into the fiber. It did not give way easily, the way nylon did. Tests showed something remarkably stiff and strong, far beyond what she had expected. By weight, it is often described as about five times stronger than steel.",
+    "One surprising fiber was not yet something a factory could sell. A team effort followed to turn the discovery into a product. One DuPont colleague who was hunting for better vest material asked for a small sample. DuPont put Kevlar on the market in 1971.",
+    "Since then it has gone into protective vests, tires, ropes, cables, helmets, boats and aircraft. It is prized because it is strong without being heavy, which matters on a person's chest and matters even more on a spacecraft. Kevlar lines also help suspend NASA's Orion capsule under its parachutes as it drops toward the ocean.",
+    "Kwolek received the National Medal of Technology and a place in the National Inventors Hall of Fame. She once said that nothing matched the satisfaction of saving someone's life. She had wanted to be a doctor. In a way she had not planned, her work has helped protect people all the same. The start of it was a cloudy flask that she refused to pour out."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-kevlar-kwolek.m4a",
+   "secs": 182
+  },
+  {
+   "id": "geo-tambora-1815",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Volcano That Stole a Summer",
+   "hook": "A mountain exploded in Indonesia. A year later, it snowed in New England in June.",
+   "year": "1815\u20131816",
+   "added": "2026-12-27",
+   "tags": [
+    "tambora",
+    "volcano",
+    "climate",
+    "1816",
+    "frankenstein"
+   ],
+   "sources": [
+    {
+     "title": "NASA Earth Observatory: Mount Tambora Volcano",
+     "url": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/"
+    },
+    {
+     "title": "NOAA NESDIS: Mount Tambora explosively erupts",
+     "url": "https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815"
+    },
+    {
+     "title": "Smithsonian: Tambora's effects linger",
+     "url": "https://www.smithsonianmag.com/science-nature/200-years-after-tambora-volcano-eruption-unusual-effects-linger-180954918/"
+    },
+    {
+     "title": "UCAR SciEd: Tambora and the Year Without a Summer",
+     "url": "https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer"
+    },
+    {
+     "title": "Mary Shelley's 1831 introduction to Frankenstein",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/authors-introduction/"
+    }
+   ],
+   "lesson": "Causes can sit half a world away from their effects. When something strange happens at home, the answer may not be local.",
+   "meta": {
+    "Story": "The Volcano That Stole a Summer",
+    "ID": "geo-tambora-1815",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/iss020e006563); NASA (https://images.nasa.gov/details/s26-38-056); Library of Congress (https://www.loc.gov/item/20023173/); Library of Congress (https://www.loc.gov/item/2001702424/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-tambora-1815-0.jpg",
+     "caption": "Tambora's huge summit crater, photographed from the International Space Station in 2009.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss020e006563"
+     }
+    },
+    {
+     "src": "media/geo-tambora-1815-1.jpg",
+     "caption": "Sumbawa's Sanggar Peninsula and Tambora, seen from the space shuttle in 1988.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/s26-38-056"
+     }
+    },
+    {
+     "src": "media/geo-tambora-1815-2.jpg",
+     "caption": "The frontispiece of Frankenstein, first made for the 1831 edition, in an 1849 printing.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/20023173/"
+     }
+    },
+    {
+     "src": "media/geo-tambora-1815-3.jpg",
+     "caption": "Chillon Castle on Lake Geneva, in a color print from around 1900. Mary Shelley spent the summer of 1816 near this lake.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001702424/"
+     }
+    }
+   ],
+   "body": [
+    "In April 1815, a mountain on the Indonesian island of Sumbawa tore itself apart. It is the largest volcanic eruption in recorded history. More than a year later, people on the other side of the world were still paying for it, and almost none of them knew why.",
+    "Mount Tambora began rumbling on April 5. Then the great blast came on April 10. It was not a single puff of smoke. About 36 cubic miles of shattered rock and ash burst out. The summit, roughly 13,000 feet high or more, collapsed into its own emptied insides. It left a crater nearly four miles across and more than half a mile deep. Ash from the eruption has been identified hundreds of miles away. Astronauts can still pick out that enormous hole from orbit today, a round scar on a green and brown mountain.",
+    "The toll nearby was terrible. About 11,000 people died in the rush of hot ash and gas. Ash buried roofs until houses fell in, and so much floated on the sea that ships had to push through it. Ruined fields brought hunger, and by some estimates more than 100,000 others died in the years that followed.",
+    "The part that traveled farthest was almost invisible. The blast threw fine particles high into the stratosphere, above the rain that might have washed them out. They spread around the globe and stayed for about two years, turning back some of the sunlight. The planet cooled. A few degrees may not sound like much, but farming depends on warmth arriving on time.",
+    "Then came 1816. In New England, snow fell in June, and freezes struck during the growing season. In Europe, cold and gloomy rain went on and on. Crops failed and food prices climbed. Even oats grew costly, and oats were what horses ran on, so getting around cost more too. People called it the Year Without a Summer. News traveled slowly, and no one then tied the cold to a volcano in Indonesia.",
+    "In Switzerland that summer, a young woman named Mary Godwin, soon to be Mary Shelley, was staying near Lake Geneva with Percy Shelley. Lord Byron was their neighbor. She later remembered a wet, miserable summer that kept them indoors for days. The rain that was ruining harvests across Europe was also shutting a house full of writers inside with one another.",
+    "One evening Byron proposed that they each write a ghost story. At first she could not think of one. Then, lying awake, she saw in her mind a pale student kneeling beside the creature he had put together. That waking vision gave her a beginning. With encouragement, she expanded it, and it grew into Frankenstein.",
+    "Did a volcano write the novel? Not by itself. The talent and the idea were hers. But Tambora's weather may well have kept that group inside, talking, long enough for the challenge to be made. A mountain she never mentioned helped set the scene."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-tambora-1815.m4a",
+   "secs": 170
+  },
+  {
+   "id": "med-lister-antisepsis",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Surgeon Who Fought Invisible Germs",
+   "hook": "In 1865 a boy's broken leg was likely to turn deadly. Lister tried something new.",
+   "year": "1865\u20131879",
+   "added": "2026-12-27",
+   "tags": [
+    "lister",
+    "antiseptic",
+    "surgery",
+    "germ theory",
+    "carbolic acid"
+   ],
+   "sources": [
+    {
+     "title": "History Today: Lister pioneers antiseptic surgery in Glasgow",
+     "url": "https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow"
+    },
+    {
+     "title": "PMC: Lister's 1867 antiseptic system and its reception",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3744349"
+    },
+    {
+     "title": "Lister: On the Antiseptic Principle (1867)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849"
+    },
+    {
+     "title": "JSTOR Daily: Joseph Lister's antiseptic revolution",
+     "url": "https://daily.jstor.org/joseph-lister-antiseptic-revolution/"
+    },
+    {
+     "title": "Royal College of Physicians and Surgeons of Glasgow: Lister at the Royal Infirmary",
+     "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-gri"
+    },
+    {
+     "title": "Wikipedia: Listerine",
+     "url": "https://en.wikipedia.org/wiki/Listerine"
+    },
+    {
+     "title": "James Lind Library: statistics and the controversy over Lister's antisepsis",
+     "url": "https://www.jameslindlibrary.org/articles/statistics-and-the-british-controversy-about-the-effects-of-joseph-listers-system-of-antisepsis-for-surgery-1867-1890/"
+    }
+   ],
+   "lesson": "Being right is only the start. A new method spreads when people can see it work and follow it carefully.",
+   "meta": {
+    "Story": "The Surgeon Who Fought Invisible Germs",
+    "ID": "med-lister-antisepsis",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/07000386/); Library of Congress (https://www.loc.gov/item/2001706003/); Library of Congress (https://www.loc.gov/item/06045931/); Library of Congress (https://www.loc.gov/item/07000386/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/med-lister-antisepsis-0.jpg",
+     "caption": "An 1881 engraving of a steam spray that misted antiseptic over operations.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/07000386/"
+     }
+    },
+    {
+     "src": "media/med-lister-antisepsis-1.jpg",
+     "caption": "Glasgow Cathedral, with the old Royal Infirmary to its left, in a print from the 1890s.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001706003/"
+     }
+    },
+    {
+     "src": "media/med-lister-antisepsis-2.jpg",
+     "caption": "An 1886 surgical guide shows bowls and bottles set out for antiseptic work.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/06045931/"
+     }
+    },
+    {
+     "src": "media/med-lister-antisepsis-3.jpg",
+     "caption": "Spray devices in an 1881 textbook, including a cheaper version of Lister's apparatus.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/07000386/"
+     }
+    }
+   ],
+   "body": [
+    "In August 1865, an 11-year-old boy named James Greenlees was carried into the Glasgow Royal Infirmary. A cart had run over his leg. The bone had broken and pushed through the skin. In those days, a wound like that could easily rot, and surgeons often cut off the limb to save the life. Even then, the patient might not survive.",
+    "His surgeon, Joseph Lister, had another idea. Hospital wards then were dangerous places. Wounds turned foul, and fevers spread. A patient could come through an operation and then die days later from what had crept into the cut. Many doctors blamed bad air. Lister had been reading the work of the French scientist Louis Pasteur, who showed that tiny living things could make matter ferment and spoil. What if the same kind of thing was getting into wounds? Nobody could see it happen, but it would explain a great deal.",
+    "If so, the answer was to kill it before it took hold. Lister chose carbolic acid. On August 12 he put the boy to sleep with chloroform, cleaned the wound, and covered it with a dressing soaked in the chemical. Then he kept renewing the dressing and watched. Carbolic acid is harsh stuff, but the goal was clear: a barrier between the open bone and anything living that might reach it.",
+    "The leg did not turn bad. After six weeks, James went home recovered, with his leg saved. One patient does not prove a method. It does give a reason to try again.",
+    "Lister tried the method on more patients and, in 1867, published his cases in The Lancet, a leading medical journal. Later that year he reported that for nine months his wards had not had a single case of three dreaded hospital infections. By his own 1870 count, deaths after amputation fell from about 45 percent to 15 percent, though the numbers were small and critics disputed them.",
+    "You might expect surgeons to rush to copy him. Many did not. The method was fussy, his explanations could be hard to follow, and the idea of invisible germs was new. Some tried bits of it and gave up. Historians say nearly every part of his system was argued over. Lister kept refining it, adding careful hand washing, clean instruments and, for a time, a fine carbolic spray that filled the air around the operation.",
+    "Gradually the principle won. Lister's own skill helped. He operated in front of other doctors, so that they could watch the method work. Modern surgery goes further and tries to keep germs out altogether, but it grew from the same insight.",
+    "Lister was later made a baron. His name also turned up somewhere he might not have expected. In 1879 in St. Louis, Joseph Lawrence made an antiseptic and called it Listerine in his honor. It was first meant to help surgeons. Today it is still on bathroom shelves, a small everyday reminder of a man who taught doctors to fear what they could not see."
+   ],
+   "minutes": 2,
+   "audio": "media/med-lister-antisepsis.m4a",
+   "secs": 159
+  },
+  {
+   "id": "animal-turtle-egg-rescue-2010",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Turtle Eggs That Rode to Florida",
+   "hook": "Oil was waiting in the Gulf. So rescuers moved thousands of turtle eggs to NASA.",
+   "year": "2010",
+   "added": "2026-12-27",
+   "tags": [
+    "sea turtles",
+    "loggerhead",
+    "oil spill",
+    "rescue",
+    "nasa"
+   ],
+   "sources": [
+    {
+     "title": "U.S. Department of the Interior: hatchlings relocated from the Gulf",
+     "url": "https://www.doi.gov/news/pressreleases/Sea-turtle-hatchlings-relocated-from-the-Gulf"
+    },
+    {
+     "title": "NBC News: Turtle egg rescue at space center",
+     "url": "https://www.nbcnews.com/id/wbna39065927"
+    },
+    {
+     "title": "Audubon: Was the sea turtle rescue a success?",
+     "url": "https://audubon.org/news/was-sea-turtle-rescue-operation-gulf-success"
+    },
+    {
+     "title": "NASA: eggs arrive at Kennedy Space Center",
+     "url": "https://images.nasa.gov/details/2010-4135"
+    },
+    {
+     "title": "Scientific American: Turtle rescue plan after the Gulf spill",
+     "url": "https://www.scientificamerican.com/article/good-news-after-the-gulf-spill/"
+    }
+   ],
+   "lesson": "Sometimes a risky plan is better than a sure loss. Say what you don't know, and act with care anyway.",
+   "meta": {
+    "Story": "The Turtle Eggs That Rode to Florida",
+    "ID": "animal-turtle-egg-rescue-2010",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/2010-4191); NASA (https://images.nasa.gov/details/2010-4135); NASA (https://images.nasa.gov/details/2010-4013); NASA (https://images.nasa.gov/details/2010-4249)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-turtle-egg-rescue-2010-0.jpg",
+     "caption": "Loggerhead hatchlings break out of their eggs at Kennedy Space Center, July 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4191"
+     }
+    },
+    {
+     "src": "media/animal-turtle-egg-rescue-2010-1.jpg",
+     "caption": "Foam boxes of turtle eggs from Gulf beaches arrive by truck in Florida, July 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4135"
+     }
+    },
+    {
+     "src": "media/animal-turtle-egg-rescue-2010-2.jpg",
+     "caption": "Nest boxes incubate in a climate-controlled room at Kennedy, July 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4013"
+     }
+    },
+    {
+     "src": "media/animal-turtle-egg-rescue-2010-3.jpg",
+     "caption": "Workers release hatchlings at night on Playalinda Beach, August 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4249"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 2010, baby sea turtles on the Gulf Coast were about to crawl out of the sand and head straight into an oil spill. The turtles had no way to know. The people watching the beaches did, and they had only a short time to decide what to do about it.",
+    "That April, the Deepwater Horizon drilling rig had exploded. Oil poured into the Gulf of Mexico for months. Meanwhile, it was nesting season, and female sea turtles had done what they always do. They had hauled themselves up the beaches of Florida and Alabama, buried their eggs in warm sand and gone back to sea. The eggs incubate on their own. No parent comes back to help.",
+    "A hatchling's first job is to reach the water and swim. Here, that meant swimming into crude oil. So wildlife agencies agreed on something drastic. They would dig up the nests before the eggs hatched and move them to the other side of Florida. It was something no one would choose to do in a normal year, because nests are usually best left exactly where the mother put them.",
+    "Moving turtle eggs is delicate work, and a rough ride could do harm. Each nest was lifted by hand and packed with moist sand into a foam box. The sand kept the eggs cushioned and damp on the road. FedEx donated trucks that could ride gently and hold a steady temperature. The destination was an unusual one for a nursery: NASA's Kennedy Space Center, beside a wildlife refuge on the Atlantic coast. There, in a guarded, climate-controlled building, the boxes waited. Biologists and hatchery workers checked on them while nature did the rest.",
+    "Then the sand began to stir. Little flippers pushed up past broken shells. At night, workers carried hatchlings to dark Atlantic beaches and let them scramble for the surf, far from the oil. From there the turtles were on their own, as hatchlings always are.",
+    "By the end of the summer, more than 270 nests holding upwards of 25,000 eggs had made the trip. Nearly 15,000 hatchlings reached the sea. Most were loggerheads, along with some green turtles and rare Kemp's ridleys. Planners had braced for many more nests, but once the Gulf was judged safe, the shipments stopped.",
+    "Was it a success? The honest answer has two parts. Many animals that would likely have met the oil did not. But some scientists worried that sea turtles learn the magnetic signature of their home beach while still in the egg. Moving them might confuse their sense of direction. The hatchlings were not marked, so nobody can follow them. What became of them in the open ocean is unknown.",
+    "The rescuers knew the plan was imperfect. They also knew what was in the water. Faced with a likely disaster and an uncertain remedy, they chose the remedy. Thousands of small turtles got at least a chance at a clean start."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-turtle-egg-rescue-2010.m4a",
+   "secs": 195
+  },
+  {
+   "id": "lego-juno-figures",
+   "type": "text",
+   "category": "LEGO",
+   "title": "The Three Toy Figures at Jupiter",
+   "hook": "In 2011, three tiny LEGO figures left Earth. In 2016, they reached Jupiter.",
+   "year": "2011\u20132016",
+   "added": "2026-12-27",
+   "tags": [
+    "lego",
+    "juno",
+    "jupiter",
+    "nasa",
+    "galileo"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Galileo discovers Jupiter's moons",
+     "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons"
+    },
+    {
+     "title": "JPL: Juno spacecraft to carry three figurines",
+     "url": "https://www.jpl.nasa.gov/news/juno-spacecraft-to-carry-three-figurines-to-jupiter-orbit/"
+    },
+    {
+     "title": "Space.com: LEGO minifigures fly on Juno",
+     "url": "https://www.space.com/33337-lego-minifigures-fly-on-juno.html"
+    },
+    {
+     "title": "NASA: Juno launch photo and caption",
+     "url": "https://images.nasa.gov/details/KSC-2011-6306"
+    },
+    {
+     "title": "NASA/JPL: LEGO figurines aboard Juno",
+     "url": "https://images.nasa.gov/details/PIA14413"
+    },
+    {
+     "title": "NASA Science: Juno mission",
+     "url": "https://science.nasa.gov/mission/juno/"
+    }
+   ],
+   "lesson": "A small, friendly detail can open the door to a hard subject. Give people something they can picture, then show them the rest.",
+   "meta": {
+    "Story": "The Three Toy Figures at Jupiter",
+    "ID": "lego-juno-figures",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 LEGO",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA14413); NASA (https://images.nasa.gov/details/KSC-2011-6306); NASA (https://images.nasa.gov/details/PIA13934); Kevin M. Gill / NASA \u00b7 CC BY (https://images.nasa.gov/details/PIA22946)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/lego-juno-figures-0.jpg",
+     "caption": "The Jupiter, Juno and Galileo figurines mounted aboard the Juno spacecraft.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA14413"
+     }
+    },
+    {
+     "src": "media/lego-juno-figures-1.jpg",
+     "caption": "Juno lifts off on an Atlas V rocket from Florida, August 5, 2011.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-2011-6306"
+     }
+    },
+    {
+     "src": "media/lego-juno-figures-2.jpg",
+     "caption": "Technicians below the Juno spacecraft as it is readied for launch vibration tests, 2011.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA13934"
+     }
+    },
+    {
+     "src": "media/lego-juno-figures-3.jpg",
+     "caption": "Jupiter's Great Red Spot and southern half, imaged by Juno in February 2019.",
+     "credit": {
+      "label": "Kevin M. Gill / NASA \u00b7 CC BY",
+      "url": "https://images.nasa.gov/details/PIA22946"
+     }
+    }
+   ],
+   "body": [
+    "Hundreds of millions of miles from the nearest toy box, three little figures set out for Jupiter with their round heads and hooked hands. They are about an inch and a half tall, small enough to hide in a closed hand. They left Earth in 2011 on a one-way trip.",
+    "They rode aboard Juno, a NASA spacecraft built to study the largest planet in our solar system. The figures were part of a partnership between NASA and the LEGO Group. The goal was simple: get children curious about science, technology, engineering and math. A spacecraft full of instruments can be hard to explain. A little person holding a tool is not.",
+    "Ordinary plastic toys were not what flew. Space is a harsh place, and everything riding on a spacecraft has to meet strict rules. The LEGO Group made these three from spacecraft-grade aluminum, under a special agreement with NASA. They are toys in shape, but flight hardware in material.",
+    "Each one is a character. The first is the Roman god Jupiter, holding a lightning bolt. The second is Juno, his wife, holding a magnifying glass. The third is Galileo Galilei, the Italian scientist, with his telescope. In 1610, Galileo turned a telescope on Jupiter and found moons circling it. It was a world-changing sight, because it showed that not everything in the sky circles Earth. Sending him to see the planet up close has a nice justice to it.",
+    "The choice of Juno for the spacecraft has a story behind it. In the old myth, Jupiter drew a veil of clouds around himself to hide his mischief. Juno could see through the clouds. The real Juno was built for a similar job: to look beneath Jupiter's thick clouds and learn what the planet is like inside. Scientists wanted to know how the giant formed, and whether something solid sits at its center.",
+    "On August 5, 2011, an Atlas V rocket carried Juno and its tiny passengers off from Cape Canaveral. The trip took almost five years. The spacecraft runs on sunlight, collected by three very long solar panels, even though the Sun is far weaker out there. Those panels give Juno its familiar shape, like a windmill with three blades.",
+    "On July 4, 2016, Juno fired its main engine to slow down, and Jupiter's gravity caught it. Since then its instruments have studied the planet's atmosphere and magnetic field, and its camera has sent back swirling storms, including cyclones near the poles that people had never seen so clearly. As of late 2026, NASA still listed the mission as active.",
+    "Think of what that means for a child who builds with bricks. The same kind of figure that stands on the bedroom floor has crossed the solar system.",
+    "Back on Earth, children were invited to build their own space missions out of bricks. The figures had done their real job by then. A distant, difficult planet, too big and too strange to imagine easily, had become a place where you could picture someone standing."
+   ],
+   "minutes": 2,
+   "audio": "media/lego-juno-figures.m4a",
+   "secs": 194
+  },
+  {
    "id": "book-12-rules-1",
    "type": "idea",
    "category": "Books",
@@ -17769,6 +18454,278 @@
    "secs": 215
   },
   {
+   "id": "book-dare-to-lead-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Rumbling With Vulnerability",
+   "hook": "Brown argues that courage starts where you cannot control the outcome.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "leadership",
+    "courage",
+    "vulnerability",
+    "theodore roosevelt",
+    "paris",
+    "speeches"
+   ],
+   "sources": [
+    {
+     "title": "Dare to Lead (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+     "title": "The Research (Bren\u00e9 Brown)",
+     "url": "https://brenebrown.com/the-research/"
+    },
+    {
+     "title": "African and European Addresses (Project Gutenberg)",
+     "url": "https://gutenberg.org/cache/epub/13930/pg13930-images.html"
+    },
+    {
+     "title": "Man in the Arena (TR Presidential Library)",
+     "url": "https://www.trlibrary.com/tr/post-presidency/man-in-the-arena"
+    }
+   ],
+   "lesson": "Courage often means acting without a guarantee. Keep boundaries, and remember that openness is a tool for honest work, not a performance.",
+   "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Bren\u00e9 Brown",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Rumbling With Vulnerability",
+   "story": "Brown's starting point is that brave leadership cannot be done from behind armor. By vulnerability she means the feeling that comes with uncertainty, risk and emotional exposure: admitting you do not know, asking for help, giving hard news, backing an idea that may fail. She treats it as the foundation of four skill sets she says can be taught, watched and measured.\n\nHer word \"rumble\" means a conversation in which people agree to stay curious, stay with the messy part, listen as hard as they speak and return to it if they need a break. The point is to get the real problem onto the table before reaching for a fix.\n\nShe argues that the armor people wear instead, such as perfectionism, cynicism or always having the answer, protects the ego while costing trust and new ideas.\n\nKnow what kind of evidence this is. Brown's work is qualitative. She uses grounded theory, which builds explanations from patterns in interviews and other accounts, and for this book she interviewed 150 senior leaders. That method is good at naming experiences people recognize. It does not test, in a controlled experiment, whether training in vulnerability makes teams perform better. Treat her claims as a well-informed framework, not a proven effect.\n\nThere are limits in practice too. Vulnerability is not telling everyone everything. A manager who unloads private fears on a junior employee puts a burden on them. It also carries more risk for people with little power or job security. Openness works better with boundaries, a purpose and leaders who go first.",
+   "try": "In your next hard meeting, say one true thing you're unsure about, then ask what others see.",
+   "anecdote": {
+    "title": "The man in the arena",
+    "fromBook": true,
+    "text": "Brown takes her favorite image from Theodore Roosevelt. On April 23, 1910, about a year after leaving the White House and fresh from an African expedition, he spoke at the Sorbonne in Paris. The amphitheatre held about 3,000 people, crowds filled the streets outside, and even some ticket holders struggled to get in.\n\nThe address was called \"Citizenship in a Republic.\" Much of it dealt with the duties of citizens, from work and war to rights and family. Partway through, Roosevelt turned on the clever onlooker who only criticizes. Credit, he said, belongs to the person actually in the arena, marked with dust, sweat and blood, who tries, makes mistakes and at worst fails while \"daring greatly.\"\n\nThe speech was well received, and a pocket edition reportedly sold 5,000 copies in five days. Yet the arena passage, now quoted almost everywhere, was largely overlooked for decades before it became famous in the late twentieth century. Richard Nixon helped by quoting it. Brown borrowed two of its words for an earlier book, \"Daring Greatly.\"\n\nFor Brown the lesson is about feedback and risk: if you are never in the arena yourself, your jeers count for less. That is a useful filter for cruel commentary. It should not become a shield against all criticism, since people watching from the stands sometimes see the danger first."
+   },
+   "image": "media/book-dare-to-lead-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Rumbling With Vulnerability",
+    "ID": "book-dare-to-lead-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Dare to Lead by Bren\u00e9 Brown (2018), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-dare-to-lead-1.m4a",
+   "secs": 208
+  },
+  {
+   "id": "book-dare-to-lead-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Clear Is Kind",
+   "hook": "Dodging the hard sentence can feel polite. Brown says it is often unkind.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "feedback",
+    "communication",
+    "leadership",
+    "google",
+    "management",
+    "candor"
+   ],
+   "sources": [
+    {
+     "title": "Dare to Lead (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+     "title": "Clear Is Kind. Unclear Is Unkind. (Bren\u00e9 Brown)",
+     "url": "https://brenebrown.com/blog/2018/10/15/clear-is-kind-unclear-is-unkind"
+    },
+    {
+     "title": "Radical Candor (First Round Review)",
+     "url": "https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss"
+    },
+    {
+     "title": "Sandberg's feedback to Kim Scott (Business Insider)",
+     "url": "https://www.businessinsider.in/Sheryl-Sandberg-once-told-an-employee-she-sounded-stupid-and-the-reason-why-is-a-great-management-lesson-for-everyone/articleshow/50048757.cms"
+    }
+   ],
+   "lesson": "Vague kindness can leave people stuck. Say the specific thing privately, with respect and an offer of help.",
+   "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Bren\u00e9 Brown",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Clear Is Kind",
+   "story": "Brown first heard \"clear is kind, unclear is unkind\" at a twelve-step meeting and, she says, brushed it off. It came back to her when her research team asked senior leaders what got in the way of courage. Avoiding tough conversations, including honest feedback, stood out. More than half pointed to a workplace culture of being nice and polite that gave people an excuse.\n\nHer argument is that vagueness mostly protects the speaker. Telling a colleague half the truth spares you an awkward moment and leaves them unable to improve. Handing over a task without saying what \"done\" looks like, then blaming the person for missing it, is unfair. So is discussing someone with everyone except that person. She links this habit to lost trust, gossip, passive resistance and the grudging yes that means no.\n\nClear does not mean harsh. The goal is to say what you expect, what you saw and why it matters, while treating the other person as someone who can handle it. It includes asking for their view and being ready to hear that you were the unclear one.\n\nThe support for this comes from interviews and Brown's reading of them, not from trials comparing blunt teams with gentle ones. And directness lands differently across cultures and power gaps. A remark that sounds refreshing from a friend can sound like a threat from a boss. Choose private settings for personal feedback, be specific about behavior instead of character, and check what the person actually heard. Clarity without care is only bluntness.",
+   "try": "Before assigning a task today, write one sentence describing what finished looks like, and share it.",
+   "anecdote": {
+    "title": "Say the um thing",
+    "fromBook": false,
+    "text": "Kim Scott, who later wrote the management book \"Radical Candor,\" had not been at Google long when she presented results for the AdSense advertising business to the company's founders and chief executive. She thought it had gone fairly well.\n\nAfterward her boss, Sheryl Sandberg, suggested a walk. Sandberg praised what had worked, then mentioned that Scott had said \"um\" a lot. Scott waved it off. Sandberg asked whether nerves were the cause and offered to arrange a speaking coach. Scott still treated it as a small verbal habit.\n\nSo Sandberg stopped softening. She said, in effect, that she was not getting through, and that saying \"um\" every third word made Scott sound stupid. That got her attention. Scott saw the coach and worked on the habit.\n\nScott has described it as one of the kindest things Sandberg could have done. She also points to the details. The criticism was about how Scott sounded, not about what Scott was. It was given in private, by someone who had first shown she was on Scott's side, and it came with concrete help.\n\nThe story is one person's memory of one exchange, and Scott was well placed to take it. The same words from a distant or hostile manager could have done harm. What carries over is the sequence: say the useful thing plainly, once the gentle version has clearly failed, and offer a way to fix it."
+   },
+   "image": "media/book-dare-to-lead-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Clear Is Kind",
+    "ID": "book-dare-to-lead-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Dare to Lead by Bren\u00e9 Brown (2018), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-dare-to-lead-2.m4a",
+   "secs": 157
+  },
+  {
+   "id": "book-dare-to-lead-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Live Into Your Values",
+   "hook": "Pick two values, Brown says, then spell out what they look like on a bad day.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "values",
+    "leadership",
+    "ethics",
+    "business",
+    "tylenol",
+    "decisions"
+   ],
+   "sources": [
+    {
+     "title": "Dare to Lead (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+     "title": "Living Into Our Values (Bren\u00e9 Brown podcast)",
+     "url": "https://brenebrown.com/podcast/living-into-our-values/"
+    },
+    {
+     "title": "8 facts about Our Credo (Johnson & Johnson)",
+     "url": "https://jnj.com/our-heritage/8-fun-facts-about-the-johnson-johnson-credo"
+    },
+    {
+     "title": "Tylenol and James Burke's legacy (Knowledge at Wharton)",
+     "url": "https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/"
+    },
+    {
+     "title": "With Tylenol recall 2010, a corporate icon stumbles (Christian Science Monitor)",
+     "url": "https://www.csmonitor.com/Money/new-economy/2010/0115/With-Tylenol-recall-2010-a-corporate-icon-stumbles"
+    }
+   ],
+   "lesson": "A value counts when it shows up in what you do, especially when it costs something. Words alone are not evidence.",
+   "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Bren\u00e9 Brown",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Live Into Your Values",
+   "story": "Many organizations print values on a wall. Brown's second skill set asks a harder thing: turning a value into behavior you could actually observe.\n\nStart by choosing. From a long list, circle ten or fifteen words that matter to you, then cut to one or two. Brown's reason is that a list of ten priorities gives no guidance when they collide. Her test is whether a value describes you at your best and helps you make hard decisions. Her own two are courage and faith.\n\nNext, name the actions. If your value is honesty, a supporting behavior might be correcting your own mistake before anyone notices. A slippery behavior, one that pulls you away, might be laughing along with a claim you know is wrong. Writing both down gives you a warning light. It also helps to learn a colleague's two values, because an argument often makes more sense once you see what each person is protecting.\n\nThe method is practical, but its promise should be kept modest. It rests on Brown's qualitative research and coaching experience. There is no good basis for saying that picking two values, rather than three or six, produces better results. Values can also conflict: loyalty and fairness pull apart when a friend does something wrong. Writing them down will not settle that for you.\n\nAnd a stated value is only a claim. The test comes when living it costs money, comfort or approval. Ask the people who work with you which behaviors they actually see. Their answer is better evidence than your list.",
+   "try": "Pick two values. For each, write one behavior that shows it and one that betrays it.",
+   "anecdote": {
+    "title": "A credo under pressure",
+    "fromBook": false,
+    "text": "In 1943 Robert Wood Johnson, son of a founder of Johnson & Johnson, wrote a statement of responsibilities called Our Credo. It put the people who use the company's products ahead of employees and communities, with stockholders last.\n\nIn 1982 it was tested. Seven people in the Chicago area died after taking Extra-Strength Tylenol capsules that had been laced with cyanide. Tylenol was one of the company's most important products. Johnson & Johnson warned the public and recalled about 31 million bottles, at a cost of roughly $100 million. Its share of the painkiller market collapsed from about 35% to 7%. The medicine returned in tamper-resistant packaging, and the share largely recovered. The poisoner was never found.\n\nThe chief executive, James Burke, later said the Credo gave him the support he needed to argue for the recall. The case is still taught as a model of a company acting on what it had written.\n\nIt is not a permanent halo. In 2010 the Food and Drug Administration sharply criticized the company's McNeil unit for reacting too slowly to complaints about a musty odor in Tylenol and other medicines, a problem that led to large recalls. The same Credo was still in place.\n\nThat is the useful part. A written value can steady people in a crisis, yet it does nothing by itself. Each generation of managers has to turn it into behavior again, including on dull days when the complaints look minor."
+   },
+   "image": "media/book-dare-to-lead-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Live Into Your Values",
+    "ID": "book-dare-to-lead-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Dare to Lead by Bren\u00e9 Brown (2018), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-dare-to-lead-3.m4a",
+   "secs": 170
+  },
+  {
+   "id": "book-dare-to-lead-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Trust Is Built in Small Moments",
+   "hook": "Brown breaks trust into seven behaviors, remembered with the word BRAVING.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "trust",
+    "relationships",
+    "leadership",
+    "parenting",
+    "teams",
+    "friendship"
+   ],
+   "sources": [
+    {
+     "title": "Dare to Lead (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+     "title": "The Anatomy of Trust, talk transcript (James Clear)",
+     "url": "https://jamesclear.com/great-speeches/the-anatomy-of-trust-by-brene-brown"
+    },
+    {
+     "title": "Braving Trust, part 1 (Bren\u00e9 Brown podcast)",
+     "url": "https://brenebrown.com/podcast/braving-trust-part-1-of-2"
+    },
+    {
+     "title": "Dare to Lead hub (Bren\u00e9 Brown)",
+     "url": "https://brenebrown.com/hubs/dare-to-lead/"
+    },
+    {
+     "title": "The Research (Bren\u00e9 Brown)",
+     "url": "https://brenebrown.com/the-research/"
+    }
+   ],
+   "lesson": "Trust is specific. Name which behavior is missing, and add small deposits of your own.",
+   "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Bren\u00e9 Brown",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Trust Is Built in Small Moments",
+   "story": "\"I don't trust you\" is hard to hear and hard to act on. Brown's answer is to split trust into parts you can discuss one at a time. Her acronym is BRAVING.\n\nBoundaries: you respect mine and state yours. Reliability: you do what you said, repeatedly, and do not overpromise. Accountability: you own mistakes, apologize and repair. Vault: what I tell you stays put, and you do not bring me other people's secrets either. Integrity: you choose what is right over what is easy. Non-judgment: either of us can ask for help without being thought less of. Generosity: you assume a decent motive and check before concluding the worst.\n\nThe practical gain is precision. Instead of calling a teammate untrustworthy, you might say that the last two deadlines slipped without warning. That is a reliability problem, and it can be fixed. The same list works on yourself. Do you keep promises to yourself, or forgive your own errors and learn from them?\n\nBrown's main point is that trust usually grows from small acts, such as remembering that someone's parent is ill, more than from dramatic rescues.\n\nBRAVING is a checklist drawn from her qualitative analysis, not a validated scoring test. People may weigh the parts differently, and one severe betrayal can undo many small deposits. Generosity also has limits: assuming good intent should not mean explaining away repeated harm. Where someone has been unsafe, the boundary comes first. Trust also runs both ways, so a leader cannot demand it while withholding it.",
+   "try": "Pick one letter of BRAVING you've neglected with someone, and do one small thing today to repair it.",
+   "anecdote": {
+    "title": "The marble jar",
+    "fromBook": true,
+    "text": "Brown's daughter Ellen was in third grade when she came home sobbing. At recess she had told a few friends something embarrassing. By the time class started again, it had spread, and children were laughing, pointing and calling her names. Her teacher kept a jar of marbles, adding some when the class behaved well and removing some when it did not. The uproar cost the class marbles.\n\nEllen said she would never trust anyone again. Looking for a way to help, her mother used the jar. Friends, she explained, are like that. You share hard things with people whose jars are already full, filled a little at a time by what they have done.\n\nBrown asked whether Ellen had any marble jar friends. She did. One, Lorna, would scoot over at lunch to make room for her. Another, Hannah, had helped her get first aid after a soccer injury, then noticed that Ellen's grandparents had arrived and remembered their names.\n\nNone of this was heroic. That was what struck Brown, because it matched what she was seeing in her research: trust was tied to small, ordinary acts of attention.\n\nThe picture has limits. A jar suggests that trust is a simple count, and real relationships are messier. Some people perform small kindnesses precisely to gain access they will misuse. Still, it gives a child, or an adult, a gentler rule than trusting everyone or no one: share a little, watch what happens, then share more."
+   },
+   "image": "media/book-dare-to-lead-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Trust Is Built in Small Moments",
+    "ID": "book-dare-to-lead-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Dare to Lead by Bren\u00e9 Brown (2018), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-dare-to-lead-4.m4a",
+   "secs": 192
+  },
+  {
    "id": "book-david-and-goliath-1",
    "type": "idea",
    "category": "Books",
@@ -19942,6 +20899,290 @@
    },
    "audio": "media/book-ikigai-4.m4a",
    "secs": 189
+  },
+  {
+   "id": "book-lean-out-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Question the Game, Not the Women",
+   "hook": "Orr asks why women should fix themselves to fit a workplace that may be broken.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "work",
+    "gender",
+    "negotiation",
+    "australia",
+    "careers",
+    "research"
+   ],
+   "sources": [
+    {
+     "title": "Why I wrote Lean Out (Marissa Orr, Medium)",
+     "url": "https://medium.com/@MarissaOrr/why-working-at-facebook-inspired-me-to-write-lean-out-5849eb48af21"
+    },
+    {
+     "title": "Lean Out, publisher description (Apple Books)",
+     "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+     "title": "Spotlight on Marissa Orr (Publishers Weekly)",
+     "url": "https://publishersweekly.com/pw/print/20190506/79961-lean-out-spotlight-on-marissa-orr.html"
+    },
+    {
+     "title": "Lean In: Sandberg explains (NPR)",
+     "url": "https://www.npr.org/2013/03/11/173740524/lean-in-facebooks-sheryl-sandberg-explains-whats-holding-women-back"
+    },
+    {
+     "title": "Women do ask for pay rises (University of Warwick)",
+     "url": "https://warwick.ac.uk/fac/soc/economics/news/2016/9/new_study_suggests_women_do_ask_for_pay_rises_but_dont_get_them/"
+    },
+    {
+     "title": "A critical response by Lila Krishna",
+     "url": "https://lila.substack.com/p/marissa-orr-is-not-like-other-girls"
+    }
+   ],
+   "lesson": "Before asking people to change themselves, check how decisions are made. Skills and fairer systems can both matter.",
+   "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Question the Game, Not the Women",
+   "story": "In 2013 Sheryl Sandberg's \"Lean In\" urged women to sit at the table, speak up and stop holding themselves back. Sandberg acknowledged outside barriers but put much of the spotlight on what women could change. Marissa Orr, who spent years at Google and Facebook, came to think that spotlight was pointed the wrong way.\n\nHer argument in \"Lean Out\" is that advice to be bolder, louder and more competitive quietly treats a male-leaning style as the standard and women as the thing needing repair. She says she attended training programs at Google meant to help women succeed, and came away finding the talk less than honest and hard to apply. If many capable people are unhappy in a system, she suggests, examine the system.\n\nShe has a fair point about where effort goes. Confidence workshops are cheap and flattering to an employer. Changing how raises and promotions are decided is harder. Research offers some support for looking there, as the story below shows.\n\nThe argument has weak spots. Individual skills and organizational reform are not rivals, and many women find practical advice useful while waiting for institutions to change. Sandberg's readers were not wrong to negotiate. Orr also draws heavily on her own experience in two technology giants, and one critic argues that this is too narrow a base for claims about work in general. The same critic also challenges her remarks about natural differences between men and women.\n\nRead the book as a challenge to an assumption, not as proof that personal effort is pointless. The question worth keeping is simple: who is being asked to change, and why?",
+   "try": "Ask who gets a yes at your workplace, not only who asks. Start by writing down the criteria.",
+   "anecdote": {
+    "title": "Women who asked",
+    "fromBook": false,
+    "text": "A familiar explanation for the pay gap goes like this: men ask for raises, women do not. If true, the cure is obvious. Teach women to ask.\n\nEconomists Benjamin Artz, Amanda Goodall and Andrew Oswald checked it against an unusual source, an Australian workplace survey from 2013 and 2014 that recorded not only pay but whether employees had asked for a raise. It covered about 4,600 workers at more than 800 employers.\n\nThat detail matters. Many earlier discussions had to guess at who asked. Here the researchers could compare men and women in similar situations. They reported that women asked about as often as men did. The difference lay in the answer. Men who asked got a raise about 20% of the time, against 16% for women, which made men roughly a quarter more likely to succeed.\n\nSo in this sample, telling women to speak up would have addressed a problem that was not the main one. Something was happening on the other side of the desk.\n\nOne study cannot settle the question. It describes one country in one period, it relies on what people reported, and it cannot show exactly why managers said yes or no. Other research, often in laboratories or particular job markets, has reached different conclusions about how willingly women negotiate.\n\nThe sensible takeaway is to check before prescribing. An employer can count who asks and who receives. Without the second number, advice to lean harder is a guess."
+   },
+   "image": "media/book-lean-out-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Question the Game, Not the Women",
+    "ID": "book-lean-out-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Lean Out: The Truth About Women, Power, and the Workplace by Marissa Orr (2019), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-lean-out-1.m4a",
+   "secs": 195
+  },
+  {
+   "id": "book-lean-out-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "One Ladder Doesn't Fit All",
+   "hook": "Orr says success got defined as climbing, and not everyone wants that climb.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "work",
+    "competition",
+    "gender",
+    "careers",
+    "well-being",
+    "psychology"
+   ],
+   "sources": [
+    {
+     "title": "Lean Out, publisher description (Apple Books)",
+     "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+     "title": "Spotlight on Marissa Orr (Publishers Weekly)",
+     "url": "https://publishersweekly.com/pw/print/20190506/79961-lean-out-spotlight-on-marissa-orr.html"
+    },
+    {
+     "title": "Interview with Marissa Orr (Daily Stoic)",
+     "url": "https://dailystoic.com/marissa-orr-interview/"
+    },
+    {
+     "title": "Do women shy away from competition? (Harvard Gender Action Portal)",
+     "url": "https://www.gap.hks.harvard.edu/do-women-shy-away-competition-do-men-compete-too-much"
+    },
+    {
+     "title": "A critical response by Lila Krishna",
+     "url": "https://lila.substack.com/p/marissa-orr-is-not-like-other-girls"
+    }
+   ],
+   "lesson": "Ambition has more than one shape. Define yours, then check whether it is a free choice or a workaround.",
+   "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "One Ladder Doesn't Fit All",
+   "story": "A company announces that it wants more women in senior jobs. It counts titles, sponsors programs and treats each promotion as a win. Orr asks an awkward question: a win by whose definition?\n\nShe argues that corporate life is often a zero-sum contest for a few seats of power, with rules nobody states. Success means moving up, and someone who prefers skilled work, useful influence, stable hours or time for family gets read as lacking ambition. In her view, efforts that push women up the ladder while ignoring how they feel on it can narrow a gap on paper at the cost of well-being.\n\nBy \"leaning out,\" she says, she does not mean quitting or giving up. She means refusing to accept someone else's picture of who you should be. One woman might aim for chief executive. Another might aim to be the best engineer in the building and go home on time.\n\nThis is a humane idea, and it has a catch. Preferences are shaped by conditions. If senior jobs punish anyone who does the school pickup, a woman who turns one down may be choosing freely, or choosing among bad options. Who holds power also matters, since those at the top set pay and policy for everyone else. Saying women simply want different things can become an excuse to change nothing.\n\nThis is a serious objection to the argument. Her point still has value as a check: ask people what they want before deciding what progress looks like for them. Then ask what made them want it.",
+   "try": "Write your own definition of a good career in two lines, without using any job title.",
+   "anecdote": {
+    "title": "Who steps into the tournament",
+    "fromBook": false,
+    "text": "Economists Muriel Niederle and Lise Vesterlund ran a neat experiment at the University of Pittsburgh. Forty women and forty men, working in groups of two and two, added up sets of numbers for five minutes at a time.\n\nFirst they were paid for each correct answer. Then they competed in a tournament, where only the top scorer in the group was paid, but at a higher rate. Men and women performed about equally well under both. Finally, participants chose which pay scheme they wanted for the next round.\n\nAbout 73% of the men picked the tournament. About 35% of the women did. Ability did not explain the split. Many weaker men entered contests they were likely to lose, while many strong women stayed out of contests they could have won. The authors pointed to two causes: men were more overconfident, and the sexes differed in their taste for competing at all.\n\nSome read such results as a reason to coach women to compete. Others draw a conclusion closer to Orr's: if a workplace picks leaders through contests, it will sort people by appetite for contests, which is not the same as talent for the job.\n\nThe experiment cannot choose between those readings. It was a small group of students doing arithmetic for modest sums, and it did not measure whether the preference comes from nature, upbringing or experience of how competitive women are treated. It does show that who enters a race can differ sharply from who could win."
+   },
+   "image": "media/book-lean-out-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "One Ladder Doesn't Fit All",
+    "ID": "book-lean-out-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Lean Out: The Truth About Women, Power, and the Workplace by Marissa Orr (2019), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-lean-out-2.m4a",
+   "secs": 179
+  },
+  {
+   "id": "book-lean-out-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Loud Is Not the Same as Good",
+   "hook": "Workplaces can reward the person who describes the work best, not who does it.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "work",
+    "self-promotion",
+    "gender",
+    "performance reviews",
+    "research",
+    "careers"
+   ],
+   "sources": [
+    {
+     "title": "Lean Out summary (Blinkist)",
+     "url": "https://www.blinkist.com/en/books/lean-out-en"
+    },
+    {
+     "title": "Interview with Marissa Orr (Daily Stoic)",
+     "url": "https://dailystoic.com/marissa-orr-interview/"
+    },
+    {
+     "title": "The Gender Gap in Self-Promotion (Quarterly Journal of Economics)",
+     "url": "https://academic.oup.com/qje/article-pdf/137/3/1345/44839891/qjac003.pdf"
+    },
+    {
+     "title": "Lean Out, publisher description (Apple Books)",
+     "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+     "title": "A critical response by Lila Krishna",
+     "url": "https://lila.substack.com/p/marissa-orr-is-not-like-other-girls"
+    }
+   ],
+   "lesson": "Make good work visible, and, if you judge others, look past how confidently it is described.",
+   "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Loud Is Not the Same as Good",
+   "story": "Orr tells of a Google manager who treated work like an iceberg, showing leaders only a small polished tip, about 2% by his reckoning. He rose faster than anyone she had seen. The point of the story is not that he was bad at his job. It is that promotion depended heavily on what people above could see.\n\nHer broader complaint is that school and office reward different things. In class, doing the work well usually earns the grade. At work, results are often shared and fuzzy, so visibility, alliances and self-description start to count. People who dislike that game can fall behind, whatever their ability. Orr argues that telling women to play it harder leaves the game intact.\n\nEven a critic of her book grants that workplaces can reward self-presentation over competence. That problem hurts quiet people of every gender. It also hurts employers, who may hand authority to their best advertisers.\n\nStill, communicating your work is part of many jobs. A manager cannot support a project they have never heard about, and explaining what you did is not vanity. The fair remedy has two halves. Individuals can report results plainly and regularly. Organizations can stop relying on self-description alone, by agreeing on criteria in advance, looking at actual work, asking peers, and giving everyone the same prompts and chances to present.\n\nEvidence that the second half matters comes from the study below. Orr's own examples are personal observations, which can show that something happens but not how often.",
+   "try": "Send a three-line note on something you finished: what it was, the result, and who helped.",
+   "anecdote": {
+    "title": "The test and the self-rating",
+    "fromBook": false,
+    "text": "Economists Christine Exley and Judd Kessler set out to measure self-promotion where they could see what people had really done. In online experiments, adults took a short math and science test. Then they described how well they had performed, sometimes knowing that a potential employer would use the answer when deciding whom to hire and what to pay.\n\nThe women did slightly better on the test, averaging 9.94 correct against 9.34 for the men. Yet when asked, on a scale of 100, how strongly they agreed that they had performed well, women answered about 13 points lower than equally performing men.\n\nThe gap did not vanish when answers were private, so it was not only a strategy aimed at employers. It shrank but remained when people were told their actual scores. It also appeared among middle and high school students, as early as sixth grade. On a verbal test, though, there was no significant gap, a useful warning against saying that women always undersell themselves.\n\nIt mattered because employers leaned on these self-ratings. Women were less likely to be hired than men who had scored the same.\n\nThe findings come from short tasks and online participants, not careers. Even so, they suggest a plain design fix: if you ask people to grade themselves and then treat the grade as fact, you may be measuring modesty along with skill. Look at the work too."
+   },
+   "image": "media/book-lean-out-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Loud Is Not the Same as Good",
+    "ID": "book-lean-out-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Lean Out: The Truth About Women, Power, and the Workplace by Marissa Orr (2019), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-lean-out-3.m4a",
+   "secs": 184
+  },
+  {
+   "id": "book-lean-out-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Change the Conditions",
+   "hook": "Instead of retraining women, Orr says, redesign how people are judged and chosen.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "work",
+    "hiring",
+    "orchestras",
+    "music",
+    "gender",
+    "fairness"
+   ],
+   "sources": [
+    {
+     "title": "Lean Out summary (Blinkist)",
+     "url": "https://www.blinkist.com/en/books/lean-out-en"
+    },
+    {
+     "title": "Lean Out, publisher description (Apple Books)",
+     "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+     "title": "Orchestrating Impartiality (Goldin and Rouse, American Economic Review)",
+     "url": "https://dash.harvard.edu/bitstream/handle/1/30703974/aer.90.4.715.pdf?sequence=1"
+    },
+    {
+     "title": "A critique of the orchestra study (Reason)",
+     "url": "https://reason.com/2019/10/22/orchestra-study-blind-auditions-gelman/"
+    },
+    {
+     "title": "Potential and the promotion gap (Yale Insights)",
+     "url": "https://insights.som.yale.edu/insights/women-arent-promoted-because-managers-underestimate-their-potential"
+    }
+   ],
+   "lesson": "Good design can beat good intentions, but only if you measure it. Test a change before celebrating it.",
+   "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Change the Conditions",
+   "story": "Orr's prescription is to change the conditions people work in instead of coaching them to act differently. She also calls for rethinking how companies pick leaders, since the appetite to win a contest for power is a poor stand-in for the ability to guide people.\n\nHer book is more diagnosis than instruction manual, so it helps to look at what changing conditions can mean. Criteria can be written before candidates are compared. Reviews can rest on specific work. Flexibility can be normal instead of a favor that quietly counts against you. Influence, teaching and keeping a team healthy can be rewarded, not only commanding it.\n\nOne study shows why design matters. At a large North American retailer, researchers looked at records for nearly 30,000 employees. Women received higher performance ratings than men on average, but lower ratings for \"potential,\" a fuzzier judgment about the future. They were 14% less likely to be promoted in a given year, and the potential scores explained up to half of that gap. No amount of confidence training directly fixes a lopsided forecast.\n\nRedesign is not automatically better. A fix that sounds fair can do nothing or backfire, so it should be tried, measured and revised. Rules can be gamed, and discretion does not disappear because a form exists.\n\nIt is also fair to ask who will do the changing. Employees rarely control promotion systems. Raising the issue is still worthwhile, but Orr's reader may need both a better system to argue for and a way to cope with the current one in the meantime.",
+   "try": "Before your next hiring or review decision, write the criteria down before looking at any names.",
+   "anecdote": {
+    "title": "The screen on the stage",
+    "fromBook": false,
+    "text": "Top American orchestras were once overwhelmingly male. None of the five most prestigious had more than about 12% women until around 1980. Many began holding auditions with a screen between player and jury, so judges heard the music without seeing the musician. Boston used one for early rounds as far back as 1952.\n\nEconomists Claudia Goldin and Cecilia Rouse studied audition records from eight major orchestras, from the late 1950s through 1995, along with orchestra rosters. They concluded that the screen improved women's chances of advancing and being hired, and that it may explain about a quarter of the rise in women's share of players. By then the New York Philharmonic, once nearly all male, was about 35% women.\n\nIt became one of the most quoted studies on bias, often boiled down to a screen raising women's odds by half. That deserves caution. The authors themselves said some estimates were imprecise, and one result ran the other way. Later critics, including the statistician Andrew Gelman, argued that the uncertainty was too large for the bold headline numbers.\n\nHiding identity is also no cure-all. In a 2017 Australian government trial, removing names and other clues from applications made reviewers less likely to shortlist women, because they had been giving women a modest boost.\n\nThe idea survives in a humbler form. Change what judges see, then check what actually happens. A screen is a test of a process, not a guarantee of its result."
+   },
+   "image": "media/book-lean-out-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Change the Conditions",
+    "ID": "book-lean-out-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Lean Out: The Truth About Women, Power, and the Workplace by Marissa Orr (2019), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-lean-out-4.m4a",
+   "secs": 218
   },
   {
    "id": "book-mindset-1",
@@ -22896,688 +24137,695 @@
    "secs": 184
   },
   {
-   "id": "history-magna-carta",
+   "id": "history-transcontinental-railroad",
    "type": "text",
    "category": "History",
-   "title": "The Peace Deal That Failed, Then Lasted",
-   "hook": "King John sealed Magna Carta in June 1215. Within weeks he had it thrown out.",
-   "year": "1215\u20131225",
+   "title": "The Day the Rails Met",
+   "hook": "A golden spike got the glory. Thousands of Chinese workers had done the hardest miles.",
+   "year": "1869",
    "added": "2026-12-27",
    "tags": [
-    "magna carta",
-    "king john",
-    "runnymede",
-    "law",
-    "england"
+    "railroad",
+    "golden-spike",
+    "utah",
+    "chinese-workers",
+    "photography"
    ],
    "sources": [
     {
-     "title": "The Magna Carta Project: historical introduction",
-     "url": "https://magnacarta.cmp.uea.ac.uk/about/historical_intro"
+     "title": "National Park Service: Chinese Labor and the Iron Road",
+     "url": "https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm"
     },
     {
-     "title": "Wikipedia: Magna Carta",
-     "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+     "title": "Stanford: Chinese Railroad Workers in North America Project, FAQs",
+     "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs"
     },
     {
-     "title": "History.com: Magna Carta is sealed",
-     "url": "https://www.history.com/this-day-in-history/June-15/magna-carta-sealed"
+     "title": "Utah History to Go: Golden Spike",
+     "url": "https://historytogo.utah.gov/golden-spike/"
     },
     {
-     "title": "Library of Congress: the Lincoln Magna Carta",
-     "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/lincoln-magna-carta.html"
+     "title": "National Archives: Pacific Railroad Acts",
+     "url": "https://www.archives.gov/exhibits/treasures_of_congress/text/page15_text.html"
     },
     {
-     "title": "Library of Congress: Confirmation by Kings and Parliament",
-     "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/confirmation-by-kings-and-parliament.html"
+     "title": "National Park Service: A Moment in Time",
+     "url": "https://home.nps.gov/gosp/learn/historyculture/a-moment-in-time.htm"
+    },
+    {
+     "title": "PBS American Experience: Chinese workers' strike",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/"
     }
    ],
-   "lesson": "A first version can fail and still matter. Ideas that are written down can be picked up again by people who need them.",
+   "lesson": "Big finishes get one famous picture. Ask who did the work that the picture leaves out, and what it cost them.",
    "meta": {
-    "Story": "The Peace Deal That Failed, Then Lasted",
-    "ID": "history-magna-carta",
+    "Story": "The Day the Rails Met",
+    "ID": "history-transcontinental-railroad",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2004574702/); Library of Congress (https://www.loc.gov/item/2006684007/); Library of Congress (https://www.loc.gov/item/2017659714/); Library of Congress (https://www.loc.gov/item/2014636141/)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg); Library of Congress (https://www.loc.gov/item/2005682913/); Library of Congress (https://www.loc.gov/item/2005683008/); Library of Congress (https://www.loc.gov/item/2011631570/)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
    },
    "gallery": [
     {
-     "src": "media/history-magna-carta-0.jpg",
-     "caption": "A manuscript of about 1300 opens its list of Magna Carta's chapters.",
+     "src": "media/history-transcontinental-railroad-0.jpg",
+     "caption": "Andrew J. Russell's photo of the two engines meeting at Promontory Summit, May 10, 1869.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2004574702/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg"
      }
     },
     {
-     "src": "media/history-magna-carta-1.jpg",
-     "caption": "A 1770 political print shows King John with Magna Carta and the 'thread of English Liberty.'",
+     "src": "media/history-transcontinental-railroad-1.jpg",
+     "caption": "Chinese laborers at work in the rocks near the Summit Tunnel, in a stereograph by Alfred A. Hart.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2006684007/"
+      "url": "https://www.loc.gov/item/2005682913/"
      }
     },
     {
-     "src": "media/history-magna-carta-2.jpg",
-     "caption": "Lincoln Cathedral, keeper of one of the four 1215 copies, in a color print from the 1890s.",
+     "src": "media/history-transcontinental-railroad-2.jpg",
+     "caption": "A Chinese workers' camp beside the Central Pacific tracks in Nevada.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2017659714/"
+      "url": "https://www.loc.gov/item/2005683008/"
      }
     },
     {
-     "src": "media/history-magna-carta-3.jpg",
-     "caption": "An 1895 theater poster imagines Robin Hood defying King John at Runnymede.",
+     "src": "media/history-transcontinental-railroad-3.jpg",
+     "caption": "Replica locomotives Jupiter and No. 119 at today's Golden Spike site in Utah.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2014636141/"
+      "url": "https://www.loc.gov/item/2011631570/"
      }
     }
    ],
    "body": [
-    "In the summer of 1215, the King of England stood in a meadow beside the Thames and agreed to obey rules. He did not want to. Within weeks, he had found a way out. Yet the document he tried to destroy is still remembered more than 800 years later.",
-    "King John had made many enemies. In 1204 he lost Normandy, and he spent years trying to pay for winning it back. He squeezed money from his barons with heavy taxes, large fees and fines. Then in 1214 his campaign in France collapsed. In May 1215, rebel barons renounced their loyalty to him and took London. John had little choice but to talk. A king who has lost his capital is in a weak position to say no.",
-    "They met at Runnymede, west of the city. On June 15, John's agreement was sealed, not signed, with wax. The result, later called Magna Carta, was mostly about practical complaints: inheritance, debts, fees and the king's officials. It was not a modern constitution or a list of rights for everyone. It was a deal to stop a fight.",
-    "A few lines reached much further. The one now known as clause 39 said that no free man could be seized or imprisoned except by the lawful judgment of his peers or by the law of the land. In 1215, many people were not free men, so the promise was narrower than it sounds. But the idea that a king must follow the law was on parchment. Rulers could be told, in writing, that there were things they were not allowed to do to people on a whim.",
-    "The charter also let a council of barons hold the king to it. John hated that. He asked Pope Innocent III for help, and the pope declared the charter null and void. As a peace treaty, it had failed almost at once. England slid into civil war. Anyone watching in the autumn of 1215 could fairly have said that the charter was finished.",
-    "Then John died in October 1216. His son, Henry III, was only nine. The men governing for the boy needed support, so they reissued the charter with the sharpest parts removed, including the council of barons. A weapon used against the father became a promise offered in the name of the son. They issued it again in 1217, and Henry confirmed a new version in 1225. That is the form that passed into English law.",
-    "Today four copies from 1215 survive. Two are in the British Library, one belongs to Lincoln Cathedral and one to Salisbury Cathedral. In late 2014, the Lincoln copy crossed the Atlantic for an exhibit at the Library of Congress in Washington.",
-    "American colonists had long pointed to Magna Carta when they argued that rulers have limits, especially when they objected to being taxed without representation. John's escape lasted only a little while. The words he tried to cancel kept finding new readers."
+    "On May 10, 1869, two locomotives rolled toward each other in the empty hills of Utah. They stopped almost nose to nose. Between them lay the last gap in a railroad that would join the eastern United States to California.",
+    "Congress had set the race in motion in 1862. The Union Pacific built west from Omaha. The Central Pacific built east from Sacramento. Both started work in 1863. Each company earned land and government loans for the track it laid, so both wanted to lay it fast. Ahead of the western crews stood the Sierra Nevada, a wall of granite and deep snow. The eastern crews, many of them Irish immigrants and Civil War veterans, faced the long open plains and then the Rocky Mountains.",
+    "The Central Pacific struggled to keep enough workers, so it turned to Chinese immigrants. By early 1867, about 11,000 of them were digging tunnels and laying track. That was roughly 90 percent of the company's workforce. They drilled and blasted through solid rock, sometimes with nitroglycerin. Explosions, avalanches, and rockslides killed many. Winter storms buried whole camps. Nobody kept a proper count. Estimates run from about 50 to more than 1,000.",
+    "Their pay was lower, and their costs were higher. Many started at $24 to $31 a month. White workers received food and shelter. Chinese workers had to buy their own, along with their tools. They organized their own meals, with rice, dried vegetables, and dried seafood shipped up the line. In June 1867, about 5,000 of them stopped work. They asked for $40 a month and shorter days. The company cut off their food. After about eight days, hunger ended the strike.",
+    "They kept building. On April 28, 1869, crews laid more than 10 miles of track in a single day. Eight Irish workers handled the heavy rails, backed by at least 400 Chinese workers who laid ties, drove spikes, and bolted joints.",
+    "At Promontory Summit on May 10, eight Chinese workers moved the final rail into place. Then came the ceremony, with officials from both companies and a crowd of workers gathered in the desert. A ceremonial golden spike was presented, engraved for the occasion. It was not left in the ground. The spike that stayed was plain iron. A telegraph carried one word across the country: done.",
+    "Photographer Andrew J. Russell, who had been working for the Union Pacific, captured the scene on a glass plate about 10 by 13 inches. Two chief engineers clasp hands while workers crowd both engines. The picture became one of the most famous in American history. Look closely and you can feel the noise, the dust, and the relief of a job finished.",
+    "For generations, the Chinese role was easy to overlook in the retelling. In recent years, historians and descendants of the workers have worked hard to put it back. The golden spike went to Stanford University. The harder legacy is the track itself, and the thousands of people who built it for less than others were paid."
    ],
    "minutes": 2,
-   "audio": "media/history-magna-carta.m4a",
-   "secs": 182
+   "audio": "media/history-transcontinental-railroad.m4a",
+   "secs": 185
   },
   {
-   "id": "space-cassini-finale",
+   "id": "space-mars-pathfinder",
    "type": "text",
    "category": "Space",
-   "title": "Why Cassini Dove Into Saturn",
-   "hook": "After 13 years at Saturn, NASA sent its own spacecraft to burn up. On purpose.",
-   "year": "1997\u20132017",
+   "title": "Bouncing Onto Mars",
+   "hook": "It landed like a beach ball; a tiny rover drove off. Then its computer kept resetting.",
+   "year": "1997",
    "added": "2026-12-27",
    "tags": [
-    "cassini",
-    "saturn",
-    "enceladus",
-    "titan",
-    "nasa"
+    "mars",
+    "nasa",
+    "rover",
+    "pathfinder",
+    "software"
    ],
    "sources": [
     {
-     "title": "NASA History: Cassini-Huygens begins its journey",
-     "url": "https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets"
+     "title": "NASA History: Mars Pathfinder launches with Sojourner",
+     "url": "https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2"
     },
     {
-     "title": "JPL: Cassini ends its historic exploration of Saturn",
-     "url": "https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/"
+     "title": "NASA Science: Mars Pathfinder",
+     "url": "https://science.nasa.gov/mission/mars-pathfinder"
     },
     {
-     "title": "NASA Science: The Moon With the Plume",
-     "url": "https://science.nasa.gov/missions/cassini/the-moon-with-the-plume/"
+     "title": "JPL: 25 years since Pathfinder touched down",
+     "url": "https://www.jpl.nasa.gov/news/nasa-marks-25-years-since-pathfinder-touched-down-on-mars/"
+    },
+    {
+     "title": "Glenn Reeves (JPL) on the Pathfinder reset problem",
+     "url": "https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html"
     }
    ],
-   "lesson": "Plan the ending while you still control it. The team used the last of its fuel to protect what it had found.",
+   "lesson": "When something fails in the field, keep a way to see what happened and a way to change it. A logging tool left switched on helped save this mission's days.",
    "meta": {
-    "Story": "Why Cassini Dove Into Saturn",
-    "ID": "space-cassini-finale",
+    "Story": "Bouncing Onto Mars",
+    "ID": "space-mars-pathfinder",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Space",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/PIA14934); NASA (https://images.nasa.gov/details/9710527); NASA (https://images.nasa.gov/details/PIA07232); NASA (https://images.nasa.gov/details/PIA08921)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA01120); NASA (https://images.nasa.gov/details/PIA00611); NASA (https://images.nasa.gov/details/PIA00766); NASA (https://images.nasa.gov/details/PIA04754)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
    },
    "gallery": [
     {
-     "src": "media/space-cassini-finale-0.jpg",
-     "caption": "Saturn backlit by the Sun, seen by Cassini from inside the planet's shadow.",
+     "src": "media/space-mars-pathfinder-0.jpg",
+     "caption": "Sojourner roams among the rocks at Ares Vallis, seen from the Pathfinder lander.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA14934"
+      "url": "https://images.nasa.gov/details/PIA01120"
      }
     },
     {
-     "src": "media/space-cassini-finale-1.jpg",
-     "caption": "A Titan IVB/Centaur lifts Cassini and Huygens off from Florida in October 1997.",
+     "src": "media/space-mars-pathfinder-1.jpg",
+     "caption": "The rover still on the lander, with deflated airbags around it, soon after touchdown.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/9710527"
+      "url": "https://images.nasa.gov/details/PIA00611"
      }
     },
     {
-     "src": "media/space-cassini-finale-2.jpg",
-     "caption": "The surface of Titan, returned by the Huygens probe on January 14, 2005.",
+     "src": "media/space-mars-pathfinder-2.jpg",
+     "caption": "Sojourner places its X-ray instrument against the rock nicknamed Yogi.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA07232"
+      "url": "https://images.nasa.gov/details/PIA00766"
      }
     },
     {
-     "src": "media/space-cassini-finale-3.jpg",
-     "caption": "The plume of Enceladus glows in sunlight as the moon casts a shadow on a Saturn ring.",
+     "src": "media/space-mars-pathfinder-3.jpg",
+     "caption": "A Delta II rocket lifts off carrying Mars Pathfinder, December 1996.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA08921"
+      "url": "https://images.nasa.gov/details/PIA04754"
      }
     }
    ],
    "body": [
-    "On September 15, 2017, a spacecraft that had worked faithfully for nearly 20 years flew straight into Saturn and burned up. Nothing had gone wrong with its aim. The people who built and flew it had chosen this ending.",
-    "Cassini left Cape Canaveral on October 15, 1997, on top of a Titan rocket. It weighed more than 12,000 pounds, too heavy to fly directly to Saturn. So it took the long way, stealing speed from the gravity of Venus twice, then Earth, then Jupiter. The trip lasted about seven years. In the summer of 2004, it fired its way into orbit and became the first spacecraft to circle Saturn. Flying past the planet had been done before. Staying had not.",
-    "It carried a passenger. Huygens, a probe built by the European Space Agency, separated on December 24, 2004. Three weeks later, on January 14, 2005, it dropped through the hazy orange sky of Titan, Saturn's largest moon, and made a soft landing. It sent back hundreds of images from a world no one had ever touched. One of them shows a flat, dim plain scattered with rounded rocks and chunks under a soft orange light.",
-    "Cassini itself kept circling, loop after loop. The mission was supposed to be shorter, but NASA extended it twice, first by two years and then by seven more. Those extra years meant dozens of close passes by the icy moons.",
-    "One of the biggest surprises came early, from a small moon. In early 2005, Cassini's instruments noticed something odd above the south pole of Enceladus. Closer passes confirmed it. Jets of water vapor and ice were spraying into space from long cracks nicknamed tiger stripes. The spray also held organic materials. Later measurements pointed to a global ocean hidden under the ice.",
-    "A tiny frozen moon had become one of the most interesting places to look for life. That created a problem. Cassini was running low on the fuel it used to steer. A dead spacecraft drifting around Saturn might someday strike Enceladus or Titan, and it could still carry hardy microbes from Earth.",
-    "So the team wrote a finale. Starting in April 2017, Cassini made 22 weekly dives through the gap between Saturn and its rings, a place no spacecraft had gone. It got closer views than ever before. The dives were a way to spend a doomed spacecraft well, taking risks that would have been foolish earlier in the mission.",
-    "On the last morning, it turned toward the planet and kept sending data as it fell into the atmosphere. Its thrusters fired to hold the antenna toward Earth for as long as they could. At 4:55 a.m. Pacific time, the signal stopped. An antenna in Canberra, Australia, caught the last of it. It was on its 294th orbit.",
-    "Cassini was gone, but the moons were left clean. Whatever is in the ocean of Enceladus, the next explorers can study it knowing Cassini did not put it there."
+    "On July 4, 1997, a spacecraft hit Mars at about 31 miles per hour and bounced. Then it bounced again. It did this at least 15 times, wrapped in a giant cluster of airbags, before it finally rolled to a stop.",
+    "This was Mars Pathfinder, launched from Florida the previous December. It was the first mission to land on Mars this way. It slammed into the thin atmosphere at about 14,000 miles per hour. The whole landing, from the top of the atmosphere to the ground, took about four minutes, and no one on Earth could steer it. A heat shield took the first blow, then a parachute opened. Small rockets fired near the ground. The lander was cut loose 71 feet up and dropped. The airbags did the rest. Some bounces reached about 50 feet high.",
+    "When the bags deflated, the lander opened its petals like a flower. Strapped to one of them sat a six-wheeled rover called Sojourner. It weighed 23 pounds and was no bigger than a microwave oven. On July 6, it stood up, backed down a ramp, and became the first wheeled vehicle ever driven on another planet.",
+    "Back on Earth, people followed along as pictures arrived from a rocky, rust-colored plain. The landing site, called Ares Vallis, was strewn with boulders, which gave the little explorer plenty to study. It was not fast. Its top speed was less than half an inch per second. It crept from rock to rock, giving them nicknames like Yogi, and pressed an instrument against them to learn what they were made of. In all, it covered about 330 feet and never strayed more than 39 feet from home.",
+    "Then trouble started. The lander's computer began resetting itself. Each reset cut short the day's work. The cause was a classic software trap called priority inversion. A low-priority job that handled weather data held a kind of lock. An urgent job needed that lock and had to wait. Meanwhile, medium-priority jobs kept running, so the low job could not finish and let go. The urgent work stalled, and the computer restarted. The team had actually glimpsed the problem before landing, but could not make it happen again.",
+    "Engineers at NASA's Jet Propulsion Laboratory had left a logging tool switched on. They reran the same activities on a copy of the system on Earth and triggered the failure in under 18 hours. The fix was a setting that lets the low job temporarily borrow the urgent job's priority, so it can finish and release the lock. They tested it, then sent the patch across space to Mars.",
+    "The resets stopped being a threat. Planned to work for one week, Sojourner explored for 83 days. The lander, built for a month, sent home more than 16,500 pictures.",
+    "Contact was lost on September 27, 1997. By then a machine you could carry in your arms had shown that a rover could roam Mars. Later rovers, much larger and far more capable, followed in its tracks."
    ],
    "minutes": 2,
-   "audio": "media/space-cassini-finale.m4a",
-   "secs": 167
+   "audio": "media/space-mars-pathfinder.m4a",
+   "secs": 201
   },
   {
-   "id": "inv-kevlar-kwolek",
+   "id": "chicago-burnham-plan-1909",
    "type": "text",
-   "category": "Inventions",
-   "title": "The Cloudy Liquid That Became Kevlar",
-   "hook": "A DuPont chemist's solution looked like a failure. She asked to spin it anyway.",
-   "year": "1964\u20131971",
+   "category": "Chicago",
+   "title": "The Plan That Claimed the Lake",
+   "hook": "A 1909 book of paintings imagined a new Chicago. The city built a surprising amount of it.",
+   "year": "1909",
    "added": "2026-12-27",
    "tags": [
-    "kevlar",
-    "kwolek",
-    "dupont",
-    "chemistry",
-    "materials"
+    "burnham",
+    "city-planning",
+    "lakefront",
+    "michigan-avenue",
+    "architecture"
    ],
    "sources": [
     {
-     "title": "Science History Institute: Stephanie L. Kwolek",
-     "url": "https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/"
+     "title": "Library of Congress: Plan of Chicago (1909)",
+     "url": "https://www.loc.gov/item/09017454/"
     },
     {
-     "title": "PBS NewsHour: Stephanie Kwolek, inventor of Kevlar",
-     "url": "https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar"
+     "title": "Encyclopedia of Chicago: The Plan of Chicago, implementation",
+     "url": "https://encyclopedia.chicagohistory.org/pages/300008.html"
     },
     {
-     "title": "Lemelson-MIT: Stephanie Kwolek",
-     "url": "https://lemelson.mit.edu/resources/stephanie-kwolek"
+     "title": "Encyclopedia of Chicago: The Plan's legacy",
+     "url": "https://encyclopedia.chicagohistory.org/pages/300009.html"
     },
     {
-     "title": "Wikipedia: Stephanie Kwolek",
-     "url": "https://en.wikipedia.org/wiki/Stephanie_Kwolek"
+     "title": "NEH Humanities: Taming the Savage City",
+     "url": "https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city"
     },
     {
-     "title": "NASA Spinoff: Kevlar in Orion's parachutes",
-     "url": "https://spinoff.nasa.gov/node/10940"
+     "title": "Transportation History: 1920, Chicago gets a new bridge",
+     "url": "https://transportationhistory.org/2021/05/14/1920-chicago-gets-a-new-bridge"
     }
    ],
-   "lesson": "A result that looks wrong is still a result. Test the odd one before you pour it out.",
+   "lesson": "A big plan spreads when people can picture it. Paint the result, then keep asking for it, one piece at a time.",
    "meta": {
-    "Story": "The Cloudy Liquid That Became Kevlar",
-    "ID": "inv-kevlar-kwolek",
+    "Story": "The Plan That Claimed the Lake",
+    "ID": "chicago-burnham-plan-1909",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/09017454/); Library of Congress (https://www.loc.gov/item/09017454/); Library of Congress (https://www.loc.gov/item/2011631067/); Library of Congress (https://www.loc.gov/item/2011631069/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-burnham-plan-1909-0.jpg",
+     "caption": "Jules Gu\u00e9rin's view over the lagoons of the proposed South Shore park, from the 1909 Plan.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/09017454/"
+     }
+    },
+    {
+     "src": "media/chicago-burnham-plan-1909-1.jpg",
+     "caption": "Gu\u00e9rin's painting of a proposed grand boulevard linking the North and South Sides.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/09017454/"
+     }
+    },
+    {
+     "src": "media/chicago-burnham-plan-1909-2.jpg",
+     "caption": "Chicago's skyline and lakefront parks and harbors today, seen from over Lake Michigan.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011631067/"
+     }
+    },
+    {
+     "src": "media/chicago-burnham-plan-1909-3.jpg",
+     "caption": "Along Wacker Drive, the riverfront street that replaced an old market district.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011631069/"
+     }
+    }
+   ],
+   "body": [
+    "In 1909, Chicago was loud, smoky, crowded, and growing at a furious pace. Railroads crisscrossed it. Traffic choked its downtown streets. Much of the lakefront was not a place you would choose to spend a Sunday. Then a group of business leaders published a book that asked readers to imagine it as something else: a city of broad avenues, green shores, and grand public buildings.",
+    "It was called the Plan of Chicago. The Commercial Club sponsored it, and architects Daniel Burnham and Edward Bennett led the work. Burnham had already helped create the dazzling White City for the 1893 World's Fair. The White City was a temporary dream of plaster and light. Now he wanted to reshape the real city, in stone, steel, and grass.",
+    "The book did not just argue. It showed. Artist Jules Gu\u00e9rin painted sweeping views in soft gold and blue: boulevards full of people, a long lagoon beside a new park, a towering civic center. The Plan declared that the lakeshore belonged to the people by right, and it pictured that shore as parkland. You could look at a page and imagine yourself strolling there.",
+    "A book alone does not move a brick. Then came the selling. The Chicago Plan Commission handed out 165,000 inexpensive copies. It turned the ideas into a civics textbook for eighth graders and even made a film. A generation of children grew up learning what their city was supposed to become. Many would grow up to be voters. Persuasion was part of the engineering.",
+    "The work took years of votes, lawsuits, and construction. Much of it happened. Michigan Avenue became a wide, two-level boulevard, and a double-deck bridge carried it across the river in 1920, after years of delay and property-owner fights. A crowded produce market along the river gave way to Wacker Drive, which opened in 1926. Workers filled in the lake edge to make miles of new parkland. Soldier Field, the Shedd Aquarium, and the Adler Planetarium later went up on filled land. Union Station rose, streets were widened, and forest preserves ringed the city.",
+    "Plenty did not. Money, politics, and changing times trimmed the dream. The giant civic center with its huge dome was never built. Most of the planned diagonal streets stayed on paper. The long lagoon never appeared, and even Michigan Avenue did not look quite like the paintings.",
+    "You may have heard Burnham's motto: \"Make no little plans.\" It suits him perfectly. But historians say the line has never been definitively traced to him. The Plan itself does urge citizens not to shrink from the largest undertakings.",
+    "More than a century later, visitors still stroll beside the water, sail from the harbors, and cross the bridge over the river. Walk the lakefront today and you are walking through an argument that was won. The city did not get every picture in the book. It got enough to change how Chicago meets its water, and how millions of people spend a summer afternoon."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-burnham-plan-1909.m4a",
+   "secs": 198
+  },
+  {
+   "id": "inv-gps-origins",
+   "type": "text",
+   "category": "Inventions",
+   "title": "GPS Began With a Beep",
+   "hook": "Two scientists listened to Sputnik for fun. Their puzzle led to the map in your pocket.",
+   "year": "1957\u20132000",
+   "added": "2026-12-27",
+   "tags": [
+    "gps",
+    "sputnik",
+    "navigation",
+    "satellites",
+    "cold-war"
+   ],
+   "sources": [
+    {
+     "title": "Johns Hopkins APL Technical Digest: Guier and Weiffenbach",
+     "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf"
+    },
+    {
+     "title": "Smithsonian Time and Navigation: Transit satellites",
+     "url": "https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system/transit-satellites"
+    },
+    {
+     "title": "HISTORY: Navstar 1 launches",
+     "url": "https://www.history.com/this-day-in-history/February-22/navstar-1-first-operational-gps-satellite-launches"
+    },
+    {
+     "title": "Reagan Library: statement of September 16, 1983",
+     "url": "https://www.reaganlibrary.gov/research/speeches/91683c"
+    },
+    {
+     "title": "GPS.gov: Selective Availability",
+     "url": "https://gps.gov/selective-availability"
+    },
+    {
+     "title": "Space Systems Command: GPS, a generation of service",
+     "url": "https://www.losangeles.spaceforce.mil/News/Article-Display/Article/734691/global-positioning-system-a-generation-of-service-to-the-world/"
+    }
+   ],
+   "lesson": "Ask what a problem looks like backwards. Two researchers used a known position to find a satellite; flipping it let a satellite find you.",
+   "meta": {
+    "Story": "GPS Began With a Beep",
+    "ID": "inv-gps-origins",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Inventions",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001); NASA (https://images.nasa.gov/details/1301115); Library of Congress (https://www.loc.gov/item/2026160487/); NASA (https://images.nasa.gov/details/jsc2022e043518)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/9248168); Library of Congress (https://www.loc.gov/item/2012646639/); NASA (https://images.nasa.gov/details/9303730); NASA (https://images.nasa.gov/details/PIA24573)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
    },
    "gallery": [
     {
-     "src": "media/inv-kevlar-kwolek-0.jpg",
-     "caption": "Orion's parachutes, rigged with Kevlar lines, lower the Artemis II capsule, April 10, 2026.",
+     "src": "media/inv-gps-origins-0.jpg",
+     "caption": "A model of Sputnik 1, the satellite whose radio beep started it all.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001"
+      "url": "https://images.nasa.gov/details/9248168"
      }
     },
     {
-     "src": "media/inv-kevlar-kwolek-1.jpg",
-     "caption": "Kevlar balloon material set up as a target in a NASA impact-test gas gun.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/1301115"
-     }
-    },
-    {
-     "src": "media/inv-kevlar-kwolek-2.jpg",
-     "caption": "A police mannequin wears a lightweight bulletproof vest in 1975.",
+     "src": "media/inv-gps-origins-1.jpg",
+     "caption": "Visitors pass a model of a later Soviet satellite, Sputnik 3, at a Moscow exhibit in 1959.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2026160487/"
+      "url": "https://www.loc.gov/item/2012646639/"
      }
     },
     {
-     "src": "media/inv-kevlar-kwolek-3.jpg",
-     "caption": "A 2012 NASA drop test of Orion's parachute system over the Arizona desert.",
+     "src": "media/inv-gps-origins-2.jpg",
+     "caption": "A Delta II lifts a Navstar GPS satellite into orbit in 1993.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/jsc2022e043518"
+      "url": "https://images.nasa.gov/details/9303730"
+     }
+    },
+    {
+     "src": "media/inv-gps-origins-3.jpg",
+     "caption": "A compact atomic clock built by NASA. GPS also depends on very precise clocks in space.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA24573"
      }
     }
    ],
    "body": [
-    "In 1965, a chemist at DuPont looked into a flask and saw something that seemed to be a mistake. The liquid was thin and cloudy. A good polymer solution was supposed to be thick and clear, a bit like syrup. Most people would have thrown this one away. She decided to find out what it could do.",
-    "The chemist was Stephanie Kwolek. She had joined DuPont in 1946, planning to work just long enough to pay for medical school. The research turned out to be so interesting that she gave up that plan and made chemistry her life. In 1950 she moved with her group to a DuPont research lab in Wilmington, Delaware. She stayed with the company until 1986.",
-    "Her group had a practical job. In 1964, worried about a future gasoline shortage, DuPont wanted a light, strong fiber that could replace some of the steel in car tires. Lighter tires would mean better mileage. Kwolek worked with long, stiff molecules that were hard to dissolve and fussy to handle. Heat and moisture could spoil her ingredients, so she had to hunt for the right solvent and work at low temperatures.",
-    "To make a fiber, a solution is forced through a device with tiny holes, called a spinneret. When Kwolek brought over her cloudy liquid, the technician who ran the machine, Charles Smullen, did not want it there. It looked as if it had particles in it that would clog the holes. Kwolek knew it could pass through a fine filter. She kept asking, and he finally agreed.",
-    "It spun beautifully. The cloudiness was not dirt. The rod-shaped molecules were lining up side by side inside the liquid, forming what chemists call a liquid crystal. When the solution was spun, that order carried into the fiber. It did not give way easily, the way nylon did. Tests showed something remarkably stiff and strong, far beyond what she had expected. By weight, it is often described as about five times stronger than steel.",
-    "One surprising fiber was not yet something a factory could sell. A team effort followed to turn the discovery into a product. One DuPont colleague who was hunting for better vest material asked for a small sample. DuPont put Kevlar on the market in 1971.",
-    "Since then it has gone into protective vests, tires, ropes, cables, helmets, boats and aircraft. It is prized because it is strong without being heavy, which matters on a person's chest and matters even more on a spacecraft. Kevlar lines also help suspend NASA's Orion capsule under its parachutes as it drops toward the ocean.",
-    "Kwolek received the National Medal of Technology and a place in the National Inventors Hall of Fame. She once said that nothing matched the satisfaction of saving someone's life. She had wanted to be a doctor. In a way she had not planned, her work has helped protect people all the same. The start of it was a cloudy flask that she refused to pour out."
+    "In October 1957, the Soviet Union put a small metal ball into orbit. It was called Sputnik, and it sent out a steady radio beep. At a Johns Hopkins laboratory in Maryland, two researchers, William Guier and George Weiffenbach, decided to listen. Weiffenbach had a radio receiver that could pick it up. All they needed was a short piece of wire for an antenna. That afternoon, they heard it.",
+    "Soon they were recording the beeps as Sputnik passed overhead. They noticed the pitch of the signal changing as the satellite passed. It was the Doppler effect, the same thing that makes a siren drop in tone as it races by. By measuring that shift carefully, they could work out the satellite's path around Earth. Over the following months, they got very good at it, using math and early computing to squeeze an orbit out of a single pass.",
+    "In March 1958, their research director, Frank McClure, asked them to turn the problem around. If you already knew where the satellite was, could its signal tell you where you were? The answer was yes, and it was actually an easier problem than the first one. With the orbit known, there were fewer unknowns to solve for.",
+    "The Navy wanted exactly that for its new missile submarines, which needed to know their position before they could aim. The result was a system called Transit. Its first successful satellite flew in 1960, and it was in Navy service by 1964. It worked, but slowly. A navigator listened while a satellite crossed the sky, and might wait an hour or more for the next one.",
+    "The military wanted something better: an answer anywhere, at any moment. The first satellite of the Global Positioning System launched in 1978. Each one carried very precise clocks. A receiver compares the timing of signals from at least four satellites and works out where it is, and what time it is. Unlike Transit, it can do this for a moving airplane or car, almost continuously.",
+    "Then came a tragedy. On September 1, 1983, a Korean airliner that had strayed into Soviet airspace was shot down, killing 269 people. Two weeks later, the White House announced that GPS would be available to civilian aircraft once it was working. The hope was that better navigation would help airliners avoid such deadly mistakes.",
+    "The full set of 24 satellites was in place by 1995. But the government deliberately blurred the civilian signal for security. In May 2000, President Clinton ordered that switched off. The change took effect just after midnight. Ordinary receivers became far more accurate, good to about 10 to 20 meters, roughly 30 to 65 feet, or better.",
+    "Today that signal, free to anyone with a receiver, guides phones, tractors, and ambulances, and times bank networks. Most people never think about the satellites overhead. It all started with two curious people, a wire antenna, and a beep from a rival's satellite."
    ],
    "minutes": 2,
-   "audio": "media/inv-kevlar-kwolek.m4a",
-   "secs": 182
+   "audio": "media/inv-gps-origins.m4a",
+   "secs": 195
   },
   {
-   "id": "geo-tambora-1815",
-   "type": "text",
-   "category": "Geography",
-   "title": "The Volcano That Stole a Summer",
-   "hook": "A mountain exploded in Indonesia. A year later, it snowed in New England in June.",
-   "year": "1815\u20131816",
-   "added": "2026-12-27",
-   "tags": [
-    "tambora",
-    "volcano",
-    "climate",
-    "1816",
-    "frankenstein"
-   ],
-   "sources": [
-    {
-     "title": "NASA Earth Observatory: Mount Tambora Volcano",
-     "url": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/"
-    },
-    {
-     "title": "NOAA NESDIS: Mount Tambora explosively erupts",
-     "url": "https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815"
-    },
-    {
-     "title": "Smithsonian: Tambora's effects linger",
-     "url": "https://www.smithsonianmag.com/science-nature/200-years-after-tambora-volcano-eruption-unusual-effects-linger-180954918/"
-    },
-    {
-     "title": "UCAR SciEd: Tambora and the Year Without a Summer",
-     "url": "https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer"
-    },
-    {
-     "title": "Mary Shelley's 1831 introduction to Frankenstein",
-     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/authors-introduction/"
-    }
-   ],
-   "lesson": "Causes can sit half a world away from their effects. When something strange happens at home, the answer may not be local.",
-   "meta": {
-    "Story": "The Volcano That Stole a Summer",
-    "ID": "geo-tambora-1815",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Geography",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/iss020e006563); NASA (https://images.nasa.gov/details/s26-38-056); Library of Congress (https://www.loc.gov/item/20023173/); Library of Congress (https://www.loc.gov/item/2001702424/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
-   },
-   "gallery": [
-    {
-     "src": "media/geo-tambora-1815-0.jpg",
-     "caption": "Tambora's huge summit crater, photographed from the International Space Station in 2009.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/iss020e006563"
-     }
-    },
-    {
-     "src": "media/geo-tambora-1815-1.jpg",
-     "caption": "Sumbawa's Sanggar Peninsula and Tambora, seen from the space shuttle in 1988.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/s26-38-056"
-     }
-    },
-    {
-     "src": "media/geo-tambora-1815-2.jpg",
-     "caption": "The frontispiece of Frankenstein, first made for the 1831 edition, in an 1849 printing.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/20023173/"
-     }
-    },
-    {
-     "src": "media/geo-tambora-1815-3.jpg",
-     "caption": "Chillon Castle on Lake Geneva, in a color print from around 1900. Mary Shelley spent the summer of 1816 near this lake.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2001702424/"
-     }
-    }
-   ],
-   "body": [
-    "In April 1815, a mountain on the Indonesian island of Sumbawa tore itself apart. It is the largest volcanic eruption in recorded history. More than a year later, people on the other side of the world were still paying for it, and almost none of them knew why.",
-    "Mount Tambora began rumbling on April 5. Then the great blast came on April 10. It was not a single puff of smoke. About 36 cubic miles of shattered rock and ash burst out. The summit, roughly 13,000 feet high or more, collapsed into its own emptied insides. It left a crater nearly four miles across and more than half a mile deep. Ash from the eruption has been identified hundreds of miles away. Astronauts can still pick out that enormous hole from orbit today, a round scar on a green and brown mountain.",
-    "The toll nearby was terrible. About 11,000 people died in the rush of hot ash and gas. Ash buried roofs until houses fell in, and so much floated on the sea that ships had to push through it. Ruined fields brought hunger, and by some estimates more than 100,000 others died in the years that followed.",
-    "The part that traveled farthest was almost invisible. The blast threw fine particles high into the stratosphere, above the rain that might have washed them out. They spread around the globe and stayed for about two years, turning back some of the sunlight. The planet cooled. A few degrees may not sound like much, but farming depends on warmth arriving on time.",
-    "Then came 1816. In New England, snow fell in June, and freezes struck during the growing season. In Europe, cold and gloomy rain went on and on. Crops failed and food prices climbed. Even oats grew costly, and oats were what horses ran on, so getting around cost more too. People called it the Year Without a Summer. News traveled slowly, and no one then tied the cold to a volcano in Indonesia.",
-    "In Switzerland that summer, a young woman named Mary Godwin, soon to be Mary Shelley, was staying near Lake Geneva with Percy Shelley. Lord Byron was their neighbor. She later remembered a wet, miserable summer that kept them indoors for days. The rain that was ruining harvests across Europe was also shutting a house full of writers inside with one another.",
-    "One evening Byron proposed that they each write a ghost story. At first she could not think of one. Then, lying awake, she saw in her mind a pale student kneeling beside the creature he had put together. That waking vision gave her a beginning. With encouragement, she expanded it, and it grew into Frankenstein.",
-    "Did a volcano write the novel? Not by itself. The talent and the idea were hers. But Tambora's weather may well have kept that group inside, talking, long enough for the challenge to be made. A mountain she never mentioned helped set the scene."
-   ],
-   "minutes": 2,
-   "audio": "media/geo-tambora-1815.m4a",
-   "secs": 170
-  },
-  {
-   "id": "med-lister-antisepsis",
+   "id": "med-aspirin-history",
    "type": "text",
    "category": "Medicine",
-   "title": "The Surgeon Who Fought Invisible Germs",
-   "hook": "In 1865 a boy's broken leg was likely to turn deadly. Lister tried something new.",
-   "year": "1865\u20131879",
+   "title": "Aspirin's Long, Bumpy Road",
+   "hook": "An old remedy, a disputed inventor, a lost trademark, and a 70-year mystery.",
+   "year": "1897\u20131982",
    "added": "2026-12-27",
    "tags": [
-    "lister",
-    "antiseptic",
-    "surgery",
-    "germ theory",
-    "carbolic acid"
+    "aspirin",
+    "bayer",
+    "chemistry",
+    "willow-bark",
+    "trademark"
    ],
    "sources": [
     {
-     "title": "History Today: Lister pioneers antiseptic surgery in Glasgow",
-     "url": "https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow"
+     "title": "Science History Institute: Aspirin, turn-of-the-century miracle drug",
+     "url": "https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug"
     },
     {
-     "title": "PMC: Lister's 1867 antiseptic system and its reception",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3744349"
+     "title": "BMJ: Sneader, The discovery of aspirin, a reappraisal",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/"
     },
     {
-     "title": "Lister: On the Antiseptic Principle (1867)",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849"
+     "title": "Bayer Co. v. United Drug Co. (1921), summary",
+     "url": "https://cyber.harvard.edu/metaschool/fisher/domain/tmcases/bayer.htm"
     },
     {
-     "title": "JSTOR Daily: Joseph Lister's antiseptic revolution",
-     "url": "https://daily.jstor.org/joseph-lister-antiseptic-revolution/"
+     "title": "Nobel Prize: John R. Vane facts",
+     "url": "https://www.nobelprize.org/prizes/medicine/1982/vane/facts/"
     },
     {
-     "title": "Royal College of Physicians and Surgeons of Glasgow: Lister at the Royal Infirmary",
-     "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-gri"
+     "title": "HISTORY: Bayer patents aspirin",
+     "url": "https://www.history.com/this-day-in-history/March-6/bayer-patents-aspirin"
     },
     {
-     "title": "Wikipedia: Listerine",
-     "url": "https://en.wikipedia.org/wiki/Listerine"
-    },
-    {
-     "title": "James Lind Library: statistics and the controversy over Lister's antisepsis",
-     "url": "https://www.jameslindlibrary.org/articles/statistics-and-the-british-controversy-about-the-effects-of-joseph-listers-system-of-antisepsis-for-surgery-1867-1890/"
+     "title": "Library of Congress: Aspirin trademark registration",
+     "url": "https://www.loc.gov/item/2024663596/"
     }
    ],
-   "lesson": "Being right is only the start. A new method spreads when people can see it work and follow it carefully.",
+   "lesson": "A thing can work long before anyone knows why, and credit can be messier than the official story. Check who was in the room.",
    "meta": {
-    "Story": "The Surgeon Who Fought Invisible Germs",
-    "ID": "med-lister-antisepsis",
+    "Story": "Aspirin's Long, Bumpy Road",
+    "ID": "med-aspirin-history",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Medicine",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/07000386/); Library of Congress (https://www.loc.gov/item/2001706003/); Library of Congress (https://www.loc.gov/item/06045931/); Library of Congress (https://www.loc.gov/item/07000386/)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2016823715/); Library of Congress (https://www.loc.gov/item/2019642094/); Library of Congress (https://www.loc.gov/item/2024663596/); Library of Congress (https://www.loc.gov/item/2016799154/)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
    },
    "gallery": [
     {
-     "src": "media/med-lister-antisepsis-0.jpg",
-     "caption": "An 1881 engraving of a steam spray that misted antiseptic over operations.",
+     "src": "media/med-aspirin-history-0.jpg",
+     "caption": "A Washington, D.C. drugstore about 1920, when aspirin was a household item.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/07000386/"
+      "url": "https://www.loc.gov/item/2016823715/"
      }
     },
     {
-     "src": "media/med-lister-antisepsis-1.jpg",
-     "caption": "Glasgow Cathedral, with the old Royal Infirmary to its left, in a print from the 1890s.",
+     "src": "media/med-aspirin-history-1.jpg",
+     "caption": "Chemists at the U.S. Bureau of Chemistry, in a laboratory of the early 1900s.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2001706003/"
+      "url": "https://www.loc.gov/item/2019642094/"
      }
     },
     {
-     "src": "media/med-lister-antisepsis-2.jpg",
-     "caption": "An 1886 surgical guide shows bowls and bottles set out for antiseptic work.",
+     "src": "media/med-aspirin-history-2.jpg",
+     "caption": "The 1899 U.S. trademark registration for the name Aspirin, later stamped cancelled.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/06045931/"
+      "url": "https://www.loc.gov/item/2024663596/"
      }
     },
     {
-     "src": "media/med-lister-antisepsis-3.jpg",
-     "caption": "Spray devices in an 1881 textbook, including a cheaper version of Lister's apparatus.",
+     "src": "media/med-aspirin-history-3.jpg",
+     "caption": "A New York drugstore at Pennsylvania Station, early 1900s.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/07000386/"
+      "url": "https://www.loc.gov/item/2016799154/"
      }
     }
    ],
    "body": [
-    "In August 1865, an 11-year-old boy named James Greenlees was carried into the Glasgow Royal Infirmary. A cart had run over his leg. The bone had broken and pushed through the skin. In those days, a wound like that could easily rot, and surgeons often cut off the limb to save the life. Even then, the patient might not survive.",
-    "His surgeon, Joseph Lister, had another idea. Hospital wards then were dangerous places. Wounds turned foul, and fevers spread. A patient could come through an operation and then die days later from what had crept into the cut. Many doctors blamed bad air. Lister had been reading the work of the French scientist Louis Pasteur, who showed that tiny living things could make matter ferment and spoil. What if the same kind of thing was getting into wounds? Nobody could see it happen, but it would explain a great deal.",
-    "If so, the answer was to kill it before it took hold. Lister chose carbolic acid. On August 12 he put the boy to sleep with chloroform, cleaned the wound, and covered it with a dressing soaked in the chemical. Then he kept renewing the dressing and watched. Carbolic acid is harsh stuff, but the goal was clear: a barrier between the open bone and anything living that might reach it.",
-    "The leg did not turn bad. After six weeks, James went home recovered, with his leg saved. One patient does not prove a method. It does give a reason to try again.",
-    "Lister tried the method on more patients and, in 1867, published his cases in The Lancet, a leading medical journal. Later that year he reported that for nine months his wards had not had a single case of three dreaded hospital infections. By his own 1870 count, deaths after amputation fell from about 45 percent to 15 percent, though the numbers were small and critics disputed them.",
-    "You might expect surgeons to rush to copy him. Many did not. The method was fussy, his explanations could be hard to follow, and the idea of invisible germs was new. Some tried bits of it and gave up. Historians say nearly every part of his system was argued over. Lister kept refining it, adding careful hand washing, clean instruments and, for a time, a fine carbolic spray that filled the air around the operation.",
-    "Gradually the principle won. Lister's own skill helped. He operated in front of other doctors, so that they could watch the method work. Modern surgery goes further and tries to keep germs out altogether, but it grew from the same insight.",
-    "Lister was later made a baron. His name also turned up somewhere he might not have expected. In 1879 in St. Louis, Joseph Lawrence made an antiseptic and called it Listerine in his honor. It was first meant to help surgeons. Today it is still on bathroom shelves, a small everyday reminder of a man who taught doctors to fear what they could not see."
+    "Long before there were pill bottles, people chewed on willow. Ancient Sumerian tablets mention willow for pain, and the Greek physician Hippocrates recommended the bark for fever and aches. In 1763, an English clergyman named Edward Stone reported testing powdered willow bark on patients with fevers.",
+    "Chemists later traced much of the effect to a family of compounds related to salicylic acid. It helped with pain and fever, but it was rough. It could upset the stomach and make people vomit. People needed relief, but many paid for it with their stomachs. Some patients with painful joints could hardly keep it down.",
+    "In Germany, the Bayer company, which had grown up making dyes and was moving into medicines, went looking for something gentler. The goal was to keep the relief and lose some of the misery. On August 10, 1897, a chemist there named Felix Hoffmann made a pure form of acetylsalicylic acid. The familiar story says he did it to help his father, who suffered from rheumatism and could no longer keep down the older medicine.",
+    "That story is disputed. Arthur Eichengr\u00fcn, a chemist who had worked at Bayer, said in 1949 that he had directed the work and that Hoffmann did not know its purpose. A British researcher who studied the records later concluded that Eichengr\u00fcn's account was the most reasonable one. Not every historian agrees, and Bayer has continued to credit Hoffmann, who is named on the American patent. Credit for a discovery can depend on who got to write it down, and when.",
+    "Either way, Bayer began selling the drug in 1899 under a new name: Aspirin. That spring it registered the name as a trademark in the United States. It became one of the most popular medicines in the world. A powder, and later small white tablets, offered cheap relief for headaches, fevers, and sore joints.",
+    "Then came World War I. After the United States joined the war in 1917, the government seized Bayer's American property. In 1919 it was auctioned, and another company bought the rights. In 1921, a federal judge ruled that ordinary shoppers now used \"aspirin\" to mean the drug itself, not one maker's brand. In the United States, a brand had slipped into everyday language. In many other countries, the name is still protected.",
+    "Meanwhile, millions of people swallowed it, and nobody could fully explain how it worked. Doctors knew what it did, but not why. That is an odd thing about medicine: a pill can be in nearly every cabinet while its inner workings remain a puzzle. The answer arrived in 1971. British pharmacologist John Vane showed that aspirin blocks the body from making prostaglandins, chemical messengers involved in pain, fever, and inflammation. In 1982, he shared a Nobel Prize for that work and related discoveries.",
+    "So a remedy rooted in ancient practice took thousands of years to explain itself. Familiar does not mean harmless, though. Aspirin can cause stomach bleeding, so ask a doctor before taking it every day."
    ],
    "minutes": 2,
-   "audio": "media/med-lister-antisepsis.m4a",
-   "secs": 159
+   "audio": "media/med-aspirin-history.m4a",
+   "secs": 166
   },
   {
-   "id": "animal-turtle-egg-rescue-2010",
+   "id": "ocean-deepwater-horizon",
    "type": "text",
-   "category": "Animals",
-   "title": "The Turtle Eggs That Rode to Florida",
-   "hook": "Oil was waiting in the Gulf. So rescuers moved thousands of turtle eggs to NASA.",
+   "category": "Oceans",
+   "title": "The Well That Would Not Stop",
+   "hook": "In 2010 a blowout in the Gulf killed 11 workers. Oil flowed for about 87 days.",
    "year": "2010",
    "added": "2026-12-27",
    "tags": [
-    "sea turtles",
-    "loggerhead",
-    "oil spill",
-    "rescue",
-    "nasa"
+    "oil-spill",
+    "gulf",
+    "offshore-drilling",
+    "safety",
+    "environment"
    ],
    "sources": [
     {
-     "title": "U.S. Department of the Interior: hatchlings relocated from the Gulf",
-     "url": "https://www.doi.gov/news/pressreleases/Sea-turtle-hatchlings-relocated-from-the-Gulf"
+     "title": "NOAA: Deepwater Horizon",
+     "url": "https://response.restoration.noaa.gov/deepwater-horizon"
     },
     {
-     "title": "NBC News: Turtle egg rescue at space center",
-     "url": "https://www.nbcnews.com/id/wbna39065927"
+     "title": "EPA: Deepwater Horizon enforcement",
+     "url": "https://epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill"
     },
     {
-     "title": "Audubon: Was the sea turtle rescue a success?",
-     "url": "https://audubon.org/news/was-sea-turtle-rescue-operation-gulf-success"
+     "title": "National Commission on the BP Deepwater Horizon Oil Spill: report",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-OILCOMMISSION/pdf/GPO-OILCOMMISSION-1.pdf"
     },
     {
-     "title": "NASA: eggs arrive at Kennedy Space Center",
-     "url": "https://images.nasa.gov/details/2010-4135"
+     "title": "BSEE: Organizational history",
+     "url": "https://www.bsee.gov/about-bsee/our-organization/organizational-history"
     },
     {
-     "title": "Scientific American: Turtle rescue plan after the Gulf spill",
-     "url": "https://www.scientificamerican.com/article/good-news-after-the-gulf-spill/"
+     "title": "BSEE: Five years after Deepwater Horizon",
+     "url": "https://www.bsee.gov/sites/bsee.gov/files/5-yr-dwh-fact-sheet.pdf"
     }
    ],
-   "lesson": "Sometimes a risky plan is better than a sure loss. Say what you don't know, and act with care anyway.",
+   "lesson": "Warning signs matter most when stopping would cost time and money. Build the pause in before you need it.",
    "meta": {
-    "Story": "The Turtle Eggs That Rode to Florida",
-    "ID": "animal-turtle-egg-rescue-2010",
+    "Story": "The Well That Would Not Stop",
+    "ID": "ocean-deepwater-horizon",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Animals",
+    "Type": "Article + gallery \u00b7 Oceans",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/2010-4191); NASA (https://images.nasa.gov/details/2010-4135); NASA (https://images.nasa.gov/details/2010-4013); NASA (https://images.nasa.gov/details/2010-4249)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001877); NASA (https://images.nasa.gov/details/PIA13174); NASA (https://images.nasa.gov/details/iss023e032397); NASA (https://images.nasa.gov/details/PIA13143)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/animal-turtle-egg-rescue-2010-0.jpg",
-     "caption": "Loggerhead hatchlings break out of their eggs at Kennedy Space Center, July 2010.",
+     "src": "media/ocean-deepwater-horizon-0.jpg",
+     "caption": "The oil slick near the Mississippi Delta, seen by the Landsat satellite on May 1, 2010.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/2010-4191"
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001877"
      }
     },
     {
-     "src": "media/animal-turtle-egg-rescue-2010-1.jpg",
-     "caption": "Foam boxes of turtle eggs from Gulf beaches arrive by truck in Florida, July 2010.",
+     "src": "media/ocean-deepwater-horizon-1.jpg",
+     "caption": "Oil reaching toward Louisiana's wildlife habitats, seen from NASA's Terra satellite May 24, 2010.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/2010-4135"
+      "url": "https://images.nasa.gov/details/PIA13174"
      }
     },
     {
-     "src": "media/animal-turtle-egg-rescue-2010-2.jpg",
-     "caption": "Nest boxes incubate in a climate-controlled room at Kennedy, July 2010.",
+     "src": "media/ocean-deepwater-horizon-2.jpg",
+     "caption": "The slick photographed from the International Space Station, May 4, 2010.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/2010-4013"
+      "url": "https://images.nasa.gov/details/iss023e032397"
      }
     },
     {
-     "src": "media/animal-turtle-egg-rescue-2010-3.jpg",
-     "caption": "Workers release hatchlings at night on Playalinda Beach, August 2010.",
+     "src": "media/ocean-deepwater-horizon-3.jpg",
+     "caption": "The slick glinting in an enhanced color satellite view, May 10, 2010.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/2010-4249"
+      "url": "https://images.nasa.gov/details/PIA13143"
      }
     }
    ],
    "body": [
-    "In the summer of 2010, baby sea turtles on the Gulf Coast were about to crawl out of the sand and head straight into an oil spill. The turtles had no way to know. The people watching the beaches did, and they had only a short time to decide what to do about it.",
-    "That April, the Deepwater Horizon drilling rig had exploded. Oil poured into the Gulf of Mexico for months. Meanwhile, it was nesting season, and female sea turtles had done what they always do. They had hauled themselves up the beaches of Florida and Alabama, buried their eggs in warm sand and gone back to sea. The eggs incubate on their own. No parent comes back to help.",
-    "A hatchling's first job is to reach the water and swim. Here, that meant swimming into crude oil. So wildlife agencies agreed on something drastic. They would dig up the nests before the eggs hatched and move them to the other side of Florida. It was something no one would choose to do in a normal year, because nests are usually best left exactly where the mother put them.",
-    "Moving turtle eggs is delicate work, and a rough ride could do harm. Each nest was lifted by hand and packed with moist sand into a foam box. The sand kept the eggs cushioned and damp on the road. FedEx donated trucks that could ride gently and hold a steady temperature. The destination was an unusual one for a nursery: NASA's Kennedy Space Center, beside a wildlife refuge on the Atlantic coast. There, in a guarded, climate-controlled building, the boxes waited. Biologists and hatchery workers checked on them while nature did the rest.",
-    "Then the sand began to stir. Little flippers pushed up past broken shells. At night, workers carried hatchlings to dark Atlantic beaches and let them scramble for the surf, far from the oil. From there the turtles were on their own, as hatchlings always are.",
-    "By the end of the summer, more than 270 nests holding upwards of 25,000 eggs had made the trip. Nearly 15,000 hatchlings reached the sea. Most were loggerheads, along with some green turtles and rare Kemp's ridleys. Planners had braced for many more nests, but once the Gulf was judged safe, the shipments stopped.",
-    "Was it a success? The honest answer has two parts. Many animals that would likely have met the oil did not. But some scientists worried that sea turtles learn the magnetic signature of their home beach while still in the egg. Moving them might confuse their sense of direction. The hatchlings were not marked, so nobody can follow them. What became of them in the open ocean is unknown.",
-    "The rescuers knew the plan was imperfect. They also knew what was in the water. Faced with a likely disaster and an uncertain remedy, they chose the remedy. Thousands of small turtles got at least a chance at a clean start."
+    "On the evening of April 20, 2010, an explosion tore through the Deepwater Horizon, a drilling rig working in the Gulf of Mexico. Eleven workers were killed. Two days later, the burning rig sank.",
+    "Far below, the BP well it had been drilling, called Macondo, was still open. The safety equipment meant to shut it off had failed. Oil began pouring into the sea from the floor of the Gulf, about a mile down, in dark, cold water where people could not go. Engineers had to work with remote-controlled machines.",
+    "Engineers tried one fix after another. Weeks went by. On the surface, crews laid floating booms, skimmed oil, and sprayed chemicals meant to break it into droplets. Fishing was closed across a huge area, at one point more than 88,000 square miles. From space, satellites and astronauts watched the slick spread and curl across the water, reaching toward the delicate marshes at the mouth of the Mississippi River.",
+    "Finally, on July 15, after nearly three months, a heavy device called a capping stack stopped the flow. It had been about 87 days. NOAA's figure is about 134 million gallons of oil; some other official estimates run higher. In September, the well was declared permanently sealed.",
+    "A national commission spent months asking how it happened. It studied the rig, the companies, and the regulators. Its answer was stark: the disaster could have been prevented. It found a chain of mistakes by BP and its contractors Halliburton and Transocean. Warning signs were missed. Puzzling results from a key pressure test were not properly followed up. Choices that saved time also added risk. No single villain or single broken part explained it. Many small failures lined up.",
+    "The commission also faulted the government. The agency overseeing offshore drilling was supposed to protect safety, but it also collected money from the industry's leases, and it was short on expertise.",
+    "Changes followed. That agency, the Minerals Management Service, was broken apart, and in 2011 a new Bureau of Safety and Environmental Enforcement took over safety oversight. New rules tightened well design and cementing standards and required companies to manage safety systematically. Inspectors must also watch blowout preventers being tested before drilling starts. Before drilling in deep water, operators now have to show they can reach equipment able to contain a blowout. BP later paid heavily. It pleaded guilty to criminal charges in 2012, agreeing to pay $4 billion, and in 2015 reached a civil settlement of $14.9 billion. Transocean also paid penalties.",
+    "The damage reached well beyond the rig. Scientists have linked the spill to deaths of seabirds, harm to dolphins, and injuries to marsh and deep-sea life. Researchers have kept studying the Gulf for years.",
+    "The oil eventually stopped. The loss of the eleven workers did not. Eleven families lost someone that night. Their story is a reason to take a strange test result seriously, even late at night, even when everyone wants to move on."
    ],
    "minutes": 2,
-   "audio": "media/animal-turtle-egg-rescue-2010.m4a",
-   "secs": 195
+   "audio": "media/ocean-deepwater-horizon.m4a",
+   "secs": 222
   },
   {
-   "id": "lego-juno-figures",
+   "id": "prehistoric-dinosaur-quarry",
    "type": "text",
-   "category": "LEGO",
-   "title": "The Three Toy Figures at Jupiter",
-   "hook": "In 2011, three tiny LEGO figures left Earth. In 2016, they reached Jupiter.",
-   "year": "2011\u20132016",
+   "category": "Prehistoric",
+   "title": "The Wall Full of Dinosaurs",
+   "hook": "Eight tail bones in a Utah ledge led to a cliff where the dinosaurs still wait.",
+   "year": "1909",
    "added": "2026-12-27",
    "tags": [
-    "lego",
-    "juno",
-    "jupiter",
-    "nasa",
-    "galileo"
+    "dinosaurs",
+    "fossils",
+    "utah",
+    "carnegie-museum",
+    "paleontology"
    ],
    "sources": [
     {
-     "title": "NASA: Galileo discovers Jupiter's moons",
-     "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons"
+     "title": "National Park Service: Quarry Exhibit Hall",
+     "url": "https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm"
     },
     {
-     "title": "JPL: Juno spacecraft to carry three figurines",
-     "url": "https://www.jpl.nasa.gov/news/juno-spacecraft-to-carry-three-figurines-to-jupiter-orbit/"
+     "title": "National Park Service: Earl Douglass",
+     "url": "https://www.nps.gov/dino/learn/historyculture/douglass.htm"
     },
     {
-     "title": "Space.com: LEGO minifigures fly on Juno",
-     "url": "https://www.space.com/33337-lego-minifigures-fly-on-juno.html"
+     "title": "National Park Service: Carnegie Quarry",
+     "url": "https://www.nps.gov/dino/learn/historyculture/carnegie_quarry.htm"
     },
     {
-     "title": "NASA: Juno launch photo and caption",
-     "url": "https://images.nasa.gov/details/KSC-2011-6306"
+     "title": "Wikipedia: Carnegie Quarry",
+     "url": "https://en.wikipedia.org/wiki/Carnegie_Quarry"
     },
     {
-     "title": "NASA/JPL: LEGO figurines aboard Juno",
-     "url": "https://images.nasa.gov/details/PIA14413"
+     "title": "Utah History to Go: Dinosaur National Monument",
+     "url": "https://historytogo.utah.gov/dinosaur-national-monument/"
     },
     {
-     "title": "NASA Science: Juno mission",
-     "url": "https://science.nasa.gov/mission/juno/"
+     "title": "Library of Congress: HABS Quarry Visitor Center",
+     "url": "https://www.loc.gov/item/ut0701/"
     }
    ],
-   "lesson": "A small, friendly detail can open the door to a hard subject. Give people something they can picture, then show them the rest.",
+   "lesson": "The first small clue is rarely the whole find. Look closely, keep digging, and think about what is worth leaving where it is.",
    "meta": {
-    "Story": "The Three Toy Figures at Jupiter",
-    "ID": "lego-juno-figures",
+    "Story": "The Wall Full of Dinosaurs",
+    "ID": "prehistoric-dinosaur-quarry",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 LEGO",
+    "Type": "Article + gallery \u00b7 Prehistoric",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/PIA14413); NASA (https://images.nasa.gov/details/KSC-2011-6306); NASA (https://images.nasa.gov/details/PIA13934); Kevin M. Gill / NASA \u00b7 CC BY (https://images.nasa.gov/details/PIA22946)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
    },
    "gallery": [
     {
-     "src": "media/lego-juno-figures-0.jpg",
-     "caption": "The Jupiter, Juno and Galileo figurines mounted aboard the Juno spacecraft.",
+     "src": "media/prehistoric-dinosaur-quarry-0.jpg",
+     "caption": "The dinosaur quarry wall inside the Quarry Visitor Center, photographed for a federal building survey.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA14413"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
      }
     },
     {
-     "src": "media/lego-juno-figures-1.jpg",
-     "caption": "Juno lifts off on an Atlas V rocket from Florida, August 5, 2011.",
+     "src": "media/prehistoric-dinosaur-quarry-1.jpg",
+     "caption": "The long rock face under the visitor center's roof, with a gantry crane above it.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/KSC-2011-6306"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
      }
     },
     {
-     "src": "media/lego-juno-figures-2.jpg",
-     "caption": "Technicians below the Juno spacecraft as it is readied for launch vibration tests, 2011.",
+     "src": "media/prehistoric-dinosaur-quarry-2.jpg",
+     "caption": "A large fossil bone resting in a work room at the visitor center.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA13934"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
      }
     },
     {
-     "src": "media/lego-juno-figures-3.jpg",
-     "caption": "Jupiter's Great Red Spot and southern half, imaged by Juno in February 2019.",
+     "src": "media/prehistoric-dinosaur-quarry-3.jpg",
+     "caption": "The road to the visitor center, tucked among the tilted ridges of Dinosaur National Monument.",
      "credit": {
-      "label": "Kevin M. Gill / NASA \u00b7 CC BY",
-      "url": "https://images.nasa.gov/details/PIA22946"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
      }
     }
    ],
    "body": [
-    "Hundreds of millions of miles from the nearest toy box, three little figures set out for Jupiter with their round heads and hooked hands. They are about an inch and a half tall, small enough to hide in a closed hand. They left Earth in 2011 on a one-way trip.",
-    "They rode aboard Juno, a NASA spacecraft built to study the largest planet in our solar system. The figures were part of a partnership between NASA and the LEGO Group. The goal was simple: get children curious about science, technology, engineering and math. A spacecraft full of instruments can be hard to explain. A little person holding a tool is not.",
-    "Ordinary plastic toys were not what flew. Space is a harsh place, and everything riding on a spacecraft has to meet strict rules. The LEGO Group made these three from spacecraft-grade aluminum, under a special agreement with NASA. They are toys in shape, but flight hardware in material.",
-    "Each one is a character. The first is the Roman god Jupiter, holding a lightning bolt. The second is Juno, his wife, holding a magnifying glass. The third is Galileo Galilei, the Italian scientist, with his telescope. In 1610, Galileo turned a telescope on Jupiter and found moons circling it. It was a world-changing sight, because it showed that not everything in the sky circles Earth. Sending him to see the planet up close has a nice justice to it.",
-    "The choice of Juno for the spacecraft has a story behind it. In the old myth, Jupiter drew a veil of clouds around himself to hide his mischief. Juno could see through the clouds. The real Juno was built for a similar job: to look beneath Jupiter's thick clouds and learn what the planet is like inside. Scientists wanted to know how the giant formed, and whether something solid sits at its center.",
-    "On August 5, 2011, an Atlas V rocket carried Juno and its tiny passengers off from Cape Canaveral. The trip took almost five years. The spacecraft runs on sunlight, collected by three very long solar panels, even though the Sun is far weaker out there. Those panels give Juno its familiar shape, like a windmill with three blades.",
-    "On July 4, 2016, Juno fired its main engine to slow down, and Jupiter's gravity caught it. Since then its instruments have studied the planet's atmosphere and magnetic field, and its camera has sent back swirling storms, including cyclones near the poles that people had never seen so clearly. As of late 2026, NASA still listed the mission as active.",
-    "Think of what that means for a child who builds with bricks. The same kind of figure that stands on the bedroom floor has crossed the solar system.",
-    "Back on Earth, children were invited to build their own space missions out of bricks. The figures had done their real job by then. A distant, difficult planet, too big and too strange to imagine easily, had become a place where you could picture someone standing."
+    "In August 1909, a paleontologist named Earl Douglass was searching the dry hills near Vernal, Utah. He worked for the Carnegie Museum in Pittsburgh, and he was looking for big bones to fill its halls. This was rough country, full of tilted rock layers that stick up like the backs of giant animals. On August 17, he spotted a line of them in a ledge of sandstone.",
+    "There were eight tail bones, still connected, from a giant plant eater called Apatosaurus. That was a thrilling sign. Bones lined up in order suggest that more of the animal may be waiting in the rock behind them. Loose, scattered pieces can come from anywhere. A tidy row suggests the body was buried before it could be pulled apart.",
+    "It was. The first find turned out to be part of one of the most complete Apatosaurus skeletons ever discovered. Around it were the remains of many other dinosaurs, jumbled together from the Late Jurassic, about 150 million years ago. The rock that holds them belongs to what geologists call the Morrison Formation, famous across the American West for its dinosaurs.",
+    "Then the digging began. Crews chipped and hauled for years, in summer heat and winter cold. Douglass ran the quarry until 1924. More than 350 tons of material left by train for Pittsburgh, and by 1915 the great skeleton stood in the museum's Dinosaur Hall. The quarry also gave up skulls, which are rare finds, along with several largely complete skeletons.",
+    "That same year, on October 4, President Woodrow Wilson proclaimed Dinosaur National Monument to protect the site. At first it covered only about 80 acres around the quarry. In 1938 it grew to more than 200,000 acres, taking in the canyons of the Green and Yampa rivers.",
+    "Then came a different idea. Instead of removing every bone, why not let people see them where they lay? The hope was to carve away just enough rock to show the bones, and leave them in place as an exhibit. In 1958, a building opened right over the steep rock face. One wall of the hall is the cliff itself. Visitors could stand inside and watch the fossils emerge from the stone, as workers slowly revealed them. It was a museum wrapped around the dig itself.",
+    "The building was bold, a tilted roof and tall glass set against raw rock. It needed major repairs, closed in 2006, and reopened in 2011. Today, the National Park Service says, about 1,500 bones still sit in the wall, exactly where they were found. The wall still needs care, so staff look after it as they would any museum treasure, except that this one is part of a mountain.",
+    "You can walk up and look at a jumble of legs, ribs, and backbones that has not moved in about 150 million years. A visit is a reminder that some discoveries are best shared as they are. Eight tail bones started it all."
    ],
    "minutes": 2,
-   "audio": "media/lego-juno-figures.m4a",
+   "audio": "media/prehistoric-dinosaur-quarry.m4a",
    "secs": 194
   }
  ]
