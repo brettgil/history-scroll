@@ -1,0 +1,64 @@
+{
+  "id": "book-ikigai-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Bend, Don't Break",
+  "hook": "Resilience means expecting change and keeping something steady through it.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "ikigai",
+    "resilience",
+    "stoicism",
+    "japan",
+    "change",
+    "wellbeing"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Ikigai (Penguin Random House)",
+      "url": "https://penguinrandomhouse.com/books/549469/ikigai-by-hector-garcia-and-francesc-miralles"
+    },
+    {
+      "title": "Ikigai, chapter summaries (SuperSummary)",
+      "url": "https://www.supersummary.com/ikigai/chapter-8-epilogue-summary"
+    },
+    {
+      "title": "Ise's 20-year rebuilding (National Geographic)",
+      "url": "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years"
+    },
+    {
+      "title": "Shikinen sengu (Kokugakuin Encyclopedia of Shinto)",
+      "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9063"
+    },
+    {
+      "title": "Emmy Werner and the Kauai study (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emmy_Werner"
+    }
+  ],
+  "claims": [
+    "The book's resilience chapter covers wabi-sabi, Buddhism, Stoicism, Seneca and antifragility (https://www.supersummary.com/ikigai/chapter-8-epilogue-summary)",
+    "Ise is rebuilt every 20 years for about 1,300 years; more than 2,000 artisans; current cycle is the 63rd, ending 2033; wood reused (https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years)",
+    "Rebuilding was suspended for 124 years, between 1462 and 1585 for the Inner Shrine, because of warfare (https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9063)",
+    "Kauai study: 698 children born in 1955; about one third of high-risk children became competent, caring adults (https://en.wikipedia.org/wiki/Emmy_Werner)"
+  ],
+  "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "Héctor García and Francesc Miralles",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Bend, Don't Break",
+  "story": "A life with purpose still runs into illness, loss and plain bad luck. The last part of the book asks how people keep going, and it draws on several traditions.\n\nFrom Japan comes wabi-sabi, an eye for beauty in things that are imperfect and passing, like a cracked teacup. From Buddhism and the Stoics comes the advice to expect change and to separate what you can control from what you cannot. The Stoic writer Seneca suggested practicing now and then for hardship. The authors also borrow Nassim Taleb's word antifragile, for things that grow stronger under some stress. Their practical tip is not to stake everything on one job, one income or one friendship.\n\nThese are philosophies, and the book offers them as wisdom more than as tested treatment. Stress does not reliably make people stronger. Severe or lasting hardship can do real damage, and telling someone to be resilient can sound like telling them to cope alone.\n\nResearch points to something the slogans can miss. Psychologist Emmy Werner followed children born on the Hawaiian island of Kauai in 1955 for about 40 years. Among those who faced serious early risks, roughly one third grew into capable, caring adults. They often had a close bond with at least one supportive adult and ties to a community group.\n\nThat study did not test the book's philosophies. It does suggest that bouncing back is not only a matter of private grit. Other people, and places that welcome you, are part of it.\n\nSo build resilience before you need it. Keep more than one source of meaning, stay close to people and let help in.",
+  "lesson": "Expect change, avoid resting everything on one thing and keep people close. Resilience is partly something others give you.",
+  "try": "List what your week depends on. Pick the most fragile item and line up one backup.",
+  "art": "ikigai/shrine",
+  "anecdote": {
+    "title": "The shrine that starts over",
+    "fromBook": false,
+    "text": "At Ise, in Mie Prefecture, stands one of the most revered sites in Shinto. It has an unusual way of lasting. About every 20 years its main buildings are built anew on an adjoining plot, following the old design, and the sacred mirror is moved across.\n\nThe custom is about 1,300 years old. The work takes years. Cypress is grown and cut for it, and more than 2,000 artisans remake buildings and ritual objects by traditional methods. A carpenter can learn the work in one cycle and teach it in a later one, so the skill stays alive in people's hands. Wood from the old buildings is not simply thrown away. Much of it is reused at other shrines.\n\nThe record is not spotless. Warfare interrupted the rebuilding for 124 years, between 1462 and 1585 for the Inner Shrine. The tradition was then revived. The rebuilding in 2013 was the 62nd, and work toward the 63rd, due in 2033, began in 2025.\n\nThere is a lesson here for resilience: what endures need not be a particular object. It can be a practice that people keep choosing to renew. That is a hopeful way to think about your own life after a setback. A job or a home may be gone while the habits, skills and values behind it remain. The comparison has limits, of course. Ise is rebuilt on a schedule, with planning and many helpers. Real losses often arrive without either."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

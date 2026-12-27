@@ -1,0 +1,113 @@
+{
+  "id": "med-lister-antisepsis",
+  "type": "text",
+  "category": "Medicine",
+  "title": "The Surgeon Who Fought Invisible Germs",
+  "hook": "In 1865 a boy's broken leg was likely to turn deadly. Lister tried something new.",
+  "year": "1865–1879",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "lister",
+    "antiseptic",
+    "surgery",
+    "germ theory",
+    "carbolic acid"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "History Today: Lister pioneers antiseptic surgery in Glasgow",
+      "url": "https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow"
+    },
+    {
+      "title": "PMC: Lister's 1867 antiseptic system and its reception",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3744349"
+    },
+    {
+      "title": "Lister: On the Antiseptic Principle (1867)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849"
+    },
+    {
+      "title": "JSTOR Daily: Joseph Lister's antiseptic revolution",
+      "url": "https://daily.jstor.org/joseph-lister-antiseptic-revolution/"
+    },
+    {
+      "title": "Royal College of Physicians and Surgeons of Glasgow: Lister at the Royal Infirmary",
+      "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-gri"
+    },
+    {
+      "title": "Wikipedia: Listerine",
+      "url": "https://en.wikipedia.org/wiki/Listerine"
+    },
+    {
+      "title": "James Lind Library: statistics and the controversy over Lister's antisepsis",
+      "url": "https://www.jameslindlibrary.org/articles/statistics-and-the-british-controversy-about-the-effects-of-joseph-listers-system-of-antisepsis-for-surgery-1867-1890/"
+    }
+  ],
+  "lesson": "Being right is only the start. A new method spreads when people can see it work and follow it carefully.",
+  "claims": [
+    "James Greenlees, 11, run over by a cart, compound fracture of the lower left leg; August 12, 1865; chloroform, wound washed, carbolic acid dressing; discharged after six weeks (https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow; https://pmc.ncbi.nlm.nih.gov/articles/PMC3744349)",
+    "Lister was professor of surgery at Glasgow and surgeon at the Royal Infirmary; wards 24 and 25 (https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-gri)",
+    "Influenced by Pasteur's work on microbes (https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow; https://daily.jstor.org/joseph-lister-antiseptic-revolution/)",
+    "Lancet series in spring 1867, covering Greenlees and seven other cases (https://pmc.ncbi.nlm.nih.gov/articles/PMC3744349; https://daily.jstor.org/joseph-lister-antiseptic-revolution/)",
+    "In August 1867 he reported no pyaemia, hospital gangrene or erysipelas in his wards for nine months (https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849)",
+    "By Lister's own 1870 figures, amputation deaths in his practice were 16 of 35 before antisepsis and 6 of 40 with it; critics said the numbers were too small (https://www.jameslindlibrary.org/articles/statistics-and-the-british-controversy-about-the-effects-of-joseph-listers-system-of-antisepsis-for-surgery-1867-1890/)",
+    "Many surgeons were never persuaded; some used parts of the method; critics called his writing confusing; 'Every aspect of the antiseptic system was contested' (https://pmc.ncbi.nlm.nih.gov/articles/PMC3744349; https://daily.jstor.org/joseph-lister-antiseptic-revolution/)",
+    "System included hand washing, clean dressings and instruments, carbolic spray (https://daily.jstor.org/joseph-lister-antiseptic-revolution/)",
+    "Joseph Lawrence of St. Louis named Listerine for Lister in 1879, first as a surgical antiseptic (https://en.wikipedia.org/wiki/Listerine)",
+    "Lister was made a baron in 1897; died 1912 (https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow)"
+  ],
+  "body": [
+    "In August 1865, an 11-year-old boy named James Greenlees was carried into the Glasgow Royal Infirmary. A cart had run over his leg. The bone had broken and pushed through the skin. In those days, a wound like that could easily rot, and surgeons often cut off the limb to save the life. Even then, the patient might not survive.",
+    "His surgeon, Joseph Lister, had another idea. Hospital wards then were dangerous places. Wounds turned foul, and fevers spread. A patient could come through an operation and then die days later from what had crept into the cut. Many doctors blamed bad air. Lister had been reading the work of the French scientist Louis Pasteur, who showed that tiny living things could make matter ferment and spoil. What if the same kind of thing was getting into wounds? Nobody could see it happen, but it would explain a great deal.",
+    "If so, the answer was to kill it before it took hold. Lister chose carbolic acid. On August 12 he put the boy to sleep with chloroform, cleaned the wound, and covered it with a dressing soaked in the chemical. Then he kept renewing the dressing and watched. Carbolic acid is harsh stuff, but the goal was clear: a barrier between the open bone and anything living that might reach it.",
+    "The leg did not turn bad. After six weeks, James went home recovered, with his leg saved. One patient does not prove a method. It does give a reason to try again.",
+    "Lister tried the method on more patients and, in 1867, published his cases in The Lancet, a leading medical journal. Later that year he reported that for nine months his wards had not had a single case of three dreaded hospital infections. By his own 1870 count, deaths after amputation fell from about 45 percent to 15 percent, though the numbers were small and critics disputed them.",
+    "You might expect surgeons to rush to copy him. Many did not. The method was fussy, his explanations could be hard to follow, and the idea of invisible germs was new. Some tried bits of it and gave up. Historians say nearly every part of his system was argued over. Lister kept refining it, adding careful hand washing, clean instruments and, for a time, a fine carbolic spray that filled the air around the operation.",
+    "Gradually the principle won. Lister's own skill helped. He operated in front of other doctors, so that they could watch the method work. Modern surgery goes further and tries to keep germs out altogether, but it grew from the same insight.",
+    "Lister was later made a baron. His name also turned up somewhere he might not have expected. In 1879 in St. Louis, Joseph Lawrence made an antiseptic and called it Listerine in his honor. It was first meant to help surgeons. Today it is still on bathroom shelves, a small everyday reminder of a man who taught doctors to fear what they could not see."
+  ],
+  "gallery": [
+    {
+      "caption": "An 1881 engraving of a steam spray that misted antiseptic over operations.",
+      "photo": "/home/user/work/photos/med-lister-antisepsis-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/07000386/"
+      },
+      "license": "Public domain",
+      "author": "From J. Lucas-Championnière, Antiseptic Surgery (1881)"
+    },
+    {
+      "caption": "Glasgow Cathedral, with the old Royal Infirmary to its left, in a print from the 1890s.",
+      "photo": "/home/user/work/photos/med-lister-antisepsis-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2001706003/"
+      },
+      "license": "Public domain",
+      "author": "Detroit Publishing Co."
+    },
+    {
+      "caption": "An 1886 surgical guide shows bowls and bottles set out for antiseptic work.",
+      "photo": "/home/user/work/photos/med-lister-antisepsis-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/06045931/"
+      },
+      "license": "Public domain",
+      "author": "From How We Treat Wounds To-day (1886)"
+    },
+    {
+      "caption": "Spray devices in an 1881 textbook, including a cheaper version of Lister's apparatus.",
+      "photo": "/home/user/work/photos/med-lister-antisepsis-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/07000386/"
+      },
+      "license": "Public domain",
+      "author": "From J. Lucas-Championnière, Antiseptic Surgery (1881)"
+    }
+  ]
+}

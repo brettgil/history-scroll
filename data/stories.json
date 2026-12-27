@@ -12576,6 +12576,675 @@
    "secs": 183
   },
   {
+   "id": "history-terracotta-army",
+   "type": "text",
+   "category": "History",
+   "title": "The Well That Hit an Army",
+   "hook": "Farmers wanted water. They found soldiers made of clay, thousands of them.",
+   "year": "210 BC\u20131974",
+   "added": "2026-12-27",
+   "tags": [
+    "terracotta army",
+    "china",
+    "qin shi huang",
+    "archaeology",
+    "xian"
+   ],
+   "sources": [
+    {
+     "title": "UNESCO: Mausoleum of the First Qin Emperor",
+     "url": "https://whc.unesco.org/en/list/441"
+    },
+    {
+     "title": "Smithsonian Magazine: Terra-Cotta Soldiers on the March",
+     "url": "https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/"
+    },
+    {
+     "title": "HISTORY: Xi'an Tombs",
+     "url": "https://www.history.com/topics/ancient-china/xian-tombs"
+    },
+    {
+     "title": "Scientific Reports via PMC: mercury over the Qin mausoleum",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949"
+    }
+   ],
+   "lesson": "Big discoveries can sit under ordinary ground. And when you cannot yet study something without damaging it, waiting is a real choice, not a failure.",
+   "meta": {
+    "Story": "The Well That Hit an Army",
+    "ID": "history-terracotta-army",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Warriors_%26_Horses.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Restoration_Area.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army_Horses,_Pit_3.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/history-terracotta-army-0.jpg",
+     "caption": "Clay soldiers and a horse standing between earth walls in Pit 1.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg"
+     }
+    },
+    {
+     "src": "media/history-terracotta-army-1.jpg",
+     "caption": "Restored soldiers and horses lined up in a trench in Pit 1.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Warriors_%26_Horses.jpg"
+     }
+    },
+    {
+     "src": "media/history-terracotta-army-2.jpg",
+     "caption": "Figures in the Pit 1 restoration area, under the museum's huge roof.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Restoration_Area.jpg"
+     }
+    },
+    {
+     "src": "media/history-terracotta-army-3.jpg",
+     "caption": "Clay horses in Pit 3, a smaller pit at the site.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army_Horses,_Pit_3.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In March 1974, a few farmers near the Chinese city of Xi'an were digging a well. They were looking for water. What came up with the dirt was broken clay: pieces of a figure shaped like a man.",
+    "Archaeologists came to look. What they uncovered was an army. Rank after rank of life-size soldiers stood in long trenches, along with clay horses. Bronze chariots and real weapons turned up at the site too. The estimate most often given is about 8,000 soldiers, though that is a projection. Only a portion has been dug out, and many figures came out of the ground in pieces that had to be fitted back together. Putting a single soldier right is slow, careful work, a little like solving a puzzle with no picture on the box.",
+    "The army belongs to Qin Shi Huang, the ruler who in 221 BC joined China's warring states into its first unified empire. He took the title of first emperor. He also prepared for death on a giant scale. Work on his burial complex began in 246 BC, when he was still a young king, and by one estimate some 700,000 laborers worked on it over the decades. Many were forced to be there. He died in 210 BC. Afterward his dynasty quickly fell, and over the centuries the army was forgotten under the soil.",
+    "The soldiers are only the edge of it. The complex spreads over about 22 square miles, with hundreds of pits and structures. At its heart is a tall earthen mound, less than a mile from the museum that now covers the main pits. The mound still rises more than 160 feet above the ground, with the Lishan mountains behind it. Under that mound is the emperor's tomb.",
+    "Nobody has opened it. Chinese authorities have left it alone, out of respect and because digging could destroy what is inside. Once air, light and water reach ancient paint and wood, the damage can be fast and permanent.",
+    "So what is down there? An account written about a century after the emperor's death describes an underground palace, with a ceiling showing the heavens and rivers of flowing mercury below. It sounds like pure legend.",
+    "Science has found a hint that it may not be. Soil surveys on the mound measured unusually high levels of mercury. In 2016, researchers scanned the air above it with a laser instrument and found patches with more mercury vapor than normal. The amounts were small, and the authors warned that their estimates were rough. Still, the readings fit the old story better than anyone might expect.",
+    "That is not proof of rivers. No one has seen the chamber, and soil readings cannot show what shape the mercury takes, or how much remains.",
+    "For now, the army stands guard in the open, where visitors can look down on it. The man it was built to protect still lies out of sight, just as he planned, under a hill that a well digger could have walked past for years."
+   ],
+   "minutes": 2,
+   "audio": "media/history-terracotta-army.m4a",
+   "secs": 194
+  },
+  {
+   "id": "space-hubble-deep-field",
+   "type": "text",
+   "category": "Space",
+   "title": "Ten Days Staring at Nothing",
+   "hook": "Hubble aimed at a blank speck of sky. It came back crowded with galaxies.",
+   "year": "1995",
+   "added": "2026-12-27",
+   "tags": [
+    "hubble",
+    "deep field",
+    "galaxies",
+    "astronomy",
+    "universe"
+   ],
+   "sources": [
+    {
+     "title": "NASA Science: Hubble Deep Fields",
+     "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/"
+    },
+    {
+     "title": "Wikipedia: Hubble Deep Field",
+     "url": "https://en.wikipedia.org/wiki/Hubble_Deep_Field"
+    },
+    {
+     "title": "NASA image PIA12110: Hubble Deep Field",
+     "url": "https://images.nasa.gov/details/PIA12110"
+    },
+    {
+     "title": "NASA: Hubble Ultra Deep Field 2014 image",
+     "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
+    }
+   ],
+   "lesson": "Looking carefully at something that seems empty can be worth the risk, especially when you share what you find so others can check it and build on it.",
+   "meta": {
+    "Story": "Ten Days Staring at Nothing",
+    "ID": "space-hubble-deep-field",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA12110); NASA (https://images.nasa.gov/details/9015550); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001061); NASA (https://images.nasa.gov/details/sts109-729-072)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/space-hubble-deep-field-0.jpg",
+     "caption": "Part of the Hubble Deep Field: a 'blank' patch of sky full of galaxies.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA12110"
+     }
+    },
+    {
+     "src": "media/space-hubble-deep-field-1.jpg",
+     "caption": "Hubble being deployed from the space shuttle Discovery, April 25, 1990.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9015550"
+     }
+    },
+    {
+     "src": "media/space-hubble-deep-field-2.jpg",
+     "caption": "The Hubble Ultra Deep Field, a later and deeper view, in its 2014 version.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
+     }
+    },
+    {
+     "src": "media/space-hubble-deep-field-3.jpg",
+     "caption": "Hubble, a small bright shape above Earth's edge, after servicing in March 2002.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/sts109-729-072"
+     }
+    }
+   ],
+   "body": [
+    "In December 1995, one of the most sought-after telescopes ever built spent ten days staring at what looked like nothing.",
+    "The idea came from Robert Williams, who ran the Space Telescope Science Institute in Baltimore, the place that manages Hubble's science. Time on the telescope was precious, and astronomers competed hard for it. But the director had a share of his own, about 10 percent, to spend as he saw fit. In 1994 he saw pictures from Hubble's newer camera crowded with odd, faint objects, and wondered what a much longer exposure would show. Williams decided to put a large piece of it into one long look at an ordinary, empty-seeming patch of sky.",
+    "It was a gamble. A few years earlier, a respected group of astronomers, including John Bahcall, had argued that Hubble would not reveal galaxies that could not already be seen from the ground. The exposure might simply come back dark, and ten days of a very expensive machine would have been spent on nothing much.",
+    "His team chose the spot with care. It sat in Ursa Major, near the handle of the Big Dipper, well away from the crowded band of the Milky Way. It had no bright nearby objects to get in the way, and Hubble could watch it for long stretches without the Earth, sun or moon interfering. The team spent nearly a year getting ready, including test shots to make sure no big cluster of galaxies was hiding there. The patch was tiny, about the size of a pinhead held at arm's length.",
+    "Then Hubble stared. From December 18th to 28th, it took 342 separate exposures, collecting faint light orbit after orbit, about 150 trips around Earth in all. The camera recorded ultraviolet, blue, red and near-infrared light. Astronomers then combined the frames into a single image.",
+    "The empty patch was packed. There were spirals, ovals, ragged blobs and tiny red dots. In all, the field holds roughly 3,000 galaxies, and only a handful of the points of light are stars in our own galaxy. Many of those galaxies were about four billion times too faint for the human eye to see. Because their light had traveled for billions of years, the picture also showed what galaxies looked like long ago. A telescope that sees very faint things is also, in a way, looking back in time.",
+    "Williams also made another unusual choice. The data was released right away, so astronomers anywhere could start working on it. The results were presented to the public in January 1996.",
+    "Hubble went on to repeat the experiment in the southern sky in 1998. Then, with a better camera installed in 2002, it went deeper still. The Ultra Deep Field, unveiled in 2004, gathered about a million seconds of light from a patch in the southern constellation Fornax and found around 10,000 galaxies.",
+    "All of that was hiding in a speck of darkness you could cover with a pin. The only way to know it was there was to look, and to keep looking."
+   ],
+   "minutes": 2,
+   "audio": "media/space-hubble-deep-field.m4a",
+   "secs": 212
+  },
+  {
+   "id": "chicago-loop-l-1897",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Loop That Still Goes Around",
+   "hook": "In 1897 Chicago put a ring of train tracks in the sky. It is still running.",
+   "year": "1897",
+   "added": "2026-12-27",
+   "tags": [
+    "chicago",
+    "the loop",
+    "elevated train",
+    "yerkes",
+    "transit"
+   ],
+   "sources": [
+    {
+     "title": "Library of Congress HAER: Union Elevated Railroad, Union Loop",
+     "url": "https://www.loc.gov/item/il0389/"
+    },
+    {
+     "title": "Encyclopedia of Chicago: Elevated Lines",
+     "url": "https://encyclopedia.chicagohistory.org/pages/1042.html"
+    },
+    {
+     "title": "WTTW: the Union Loop and Yerkes",
+     "url": "https://www.wttw.com/node/8124"
+    },
+    {
+     "title": "WTTW: how the Loop got its name",
+     "url": "https://www.wttw.com/node/68"
+    },
+    {
+     "title": "Wikipedia: The Loop (CTA)",
+     "url": "https://en.wikipedia.org/wiki/The_Loop_(CTA)"
+    }
+   ],
+   "lesson": "Connecting things that already exist can matter as much as building something new. Public works can also be useful and still have a messy history worth remembering.",
+   "meta": {
+    "Story": "The Loop That Still Goes Around",
+    "ID": "chicago-loop-l-1897",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2008679500/); Library of Congress (https://www.loc.gov/item/il0389/); Library of Congress (https://www.loc.gov/item/il0385/); Library of Congress (https://www.loc.gov/item/2016813808/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-loop-l-1897-0.jpg",
+     "caption": "Elevated trains run above Wabash Avenue, looking north from Adams Street, about 1900.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2008679500/"
+     }
+    },
+    {
+     "src": "media/chicago-loop-l-1897-1.jpg",
+     "caption": "A junction of the elevated tracks seen from above, with trains turning.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/il0389/"
+     }
+    },
+    {
+     "src": "media/chicago-loop-l-1897-2.jpg",
+     "caption": "Quincy station on Wells Street, part of the Loop since 1897.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/il0385/"
+     }
+    },
+    {
+     "src": "media/chicago-loop-l-1897-3.jpg",
+     "caption": "Elevated tracks and a signal tower over Wabash Avenue, around 1900.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016813808/"
+     }
+    }
+   ],
+   "body": [
+    "Every day, trains screech around a rectangle of steel above downtown Chicago. They have been doing it, in one form or another, since 1897.",
+    "Before then, getting downtown by elevated train was awkward. The first line, on the South Side, began running in 1892, in time to carry crowds headed to the World's Columbian Exposition. Other lines followed. But each one stopped short, at its own station on the edge of the business district. Riders climbed down and finished the trip on foot or by streetcar.",
+    "The obvious fix was to link them. The hard part was getting permission. Owners of buildings along downtown streets did not all want an iron structure, with rumbling trains, outside their windows. There were fights and lawsuits.",
+    "The man who pushed it through was Charles T. Yerkes, a financier who already controlled a large share of the city's streetcars and some of the elevated lines. He won over enough property owners, and the city, to build. His methods have a poor reputation. Accounts describe deception and bribery, and his dealings later helped drive him out of Chicago.",
+    "Still, the structure went up. Engineers ran tracks above Lake Street, Wabash Avenue, Van Buren Street and Wells Street, forming a box about 1.8 miles around. A bridge engineer named John Alexander Low Waddell is credited with the design: a long web of riveted steel standing on columns in the middle of busy streets, with stations perched above the traffic. In 1897, the Union Elevated Railroad opened. Trains from different parts of the city could now come in, circle the heart of downtown, and head back out. Four lines could finally deliver riders close to stores and offices. There was a catch. Yerkes charged the other companies to use his loop, and that cost found its way into fares.",
+    "Many people assume this is why downtown is called the Loop. The story is a little different. The name is usually traced to the loops made by cable cars that turned around downtown before the elevated existed. The big steel ring overhead then made the nickname stick, because you could see its edges just by looking up.",
+    "The new ring also shaped the city around it. The area inside it took its name, and the tracks still mark what many Chicagoans think of as downtown.",
+    "The separate companies did not stay separate forever. In 1911 they were brought together, and by 1913 riders could ride through downtown and transfer between routes. Over the years some stations were rebuilt or removed. There were once twelve on the Loop; now there are eight. Quincy is one of the originals. Today, five train lines use the tracks: Brown, Green, Orange, Pink and Purple.",
+    "More than a century later, the noise is the same complaint it always was. But look up at a train swinging around the corner, and you are watching an 1897 idea still doing its job."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-loop-l-1897.m4a",
+   "secs": 191
+  },
+  {
+   "id": "med-lind-scurvy",
+   "type": "text",
+   "category": "Medicine",
+   "title": "Two Sailors and a Bag of Oranges",
+   "hook": "A ship's surgeon tested six scurvy remedies. One worked. The Navy took 42 years.",
+   "year": "1747\u20131795",
+   "added": "2026-12-27",
+   "tags": [
+    "scurvy",
+    "james lind",
+    "clinical trial",
+    "vitamin c",
+    "royal navy"
+   ],
+   "sources": [
+    {
+     "title": "PubMed Central: James Lind and his trial on HMS Salisbury",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC539665"
+    },
+    {
+     "title": "U.S. Naval Institute, Naval History: Finding a Cure for Scurvy",
+     "url": "https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy"
+    },
+    {
+     "title": "Science History Institute: Albert Szent-Gy\u00f6rgyi",
+     "url": "https://www.sciencehistory.org/education/scientific-biographies/albert-szent-gyorgyi/"
+    },
+    {
+     "title": "Wikipedia: James Lind",
+     "url": "https://en.wikipedia.org/wiki/James_Lind"
+    },
+    {
+     "title": "Royal College of Surgeons of England: The many forms of sea sickness",
+     "url": "https://rcseng.ac.uk/library-and-publications/library/blog/the-many-forms-of-sea-sickness/"
+    },
+    {
+     "title": "Literary Hub: scurvy, limes and the gimlet",
+     "url": "https://lithub.com/how-trying-to-find-a-cure-for-scurvy-led-to-the-gimlet"
+    }
+   ],
+   "lesson": "A good test is only half the job. The result also has to be understood, explained clearly and acted on.",
+   "meta": {
+    "Story": "Two Sailors and a Bag of Oranges",
+    "ID": "med-lind-scurvy",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2009633680/); Library of Congress (https://www.loc.gov/item/2015650323/); Library of Congress (https://www.loc.gov/item/2005691174/); Library of Congress (https://www.loc.gov/item/2004670175/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/med-lind-scurvy-0.jpg",
+     "caption": "British warships and boats in the attack on Havana, 1762, fifteen years after Lind's trial.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2009633680/"
+     }
+    },
+    {
+     "src": "media/med-lind-scurvy-1.jpg",
+     "caption": "An 1854 cutaway of an American man-of-war: a crowded wooden world like the sailing navies.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2015650323/"
+     }
+    },
+    {
+     "src": "media/med-lind-scurvy-2.jpg",
+     "caption": "Workers grading lemons by hand in Lamanda Park, California, 1923.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2005691174/"
+     }
+    },
+    {
+     "src": "media/med-lind-scurvy-3.jpg",
+     "caption": "Rodney's British fleet defeats a Spanish fleet off Cape St. Vincent, a print of 1780.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2004670175/"
+     }
+    }
+   ],
+   "body": [
+    "In the spring of 1747, sailors on a British warship were falling apart. Their gums swelled and bled. They were weak and exhausted. Scurvy was one of the great killers of long voyages, and nobody knew what caused it.",
+    "The ship was HMS Salisbury, patrolling the Bay of Biscay. Its surgeon, James Lind, decided to stop guessing and compare. About eight weeks after leaving port, he picked 12 men with similar cases of scurvy, out of the 30 or 40 who had it. He put them in the same part of the ship and fed them the same basic diet. That detail matters. If everything else matched, then a difference between the men was more likely to come from the one thing he changed.",
+    "Then he divided them into six pairs, and gave each pair something different. One got cider. Another got a weak dose of sulfuric acid, a popular medicine then. Others got vinegar, sea water, or a paste of spices and other ingredients. The last pair got two oranges and a lemon every day.",
+    "The difference was hard to miss, even though the fruit ran out after about six days. The two men eating fruit recovered quickly. One was soon fit for duty, and the other was well enough to help nurse the rest.",
+    "It looks like the end of the story. It wasn't. Lind published his Treatise on the scurvy in 1753, but the experiment took up only a few paragraphs of a very long book. He tried to fit the result into the medical theories of the day, and listed poor diet as just one cause among several. He also boiled citrus juice into a syrup that would keep. Heating destroyed much of the very thing that made it work, so the syrup disappointed.",
+    "The Royal Navy was slow, too. It was a cautious, top-down organization, and other remedies were cheaper. Not until 1795, 42 years after the book, did it order a daily ration of lemon juice for its sailors: three-quarters of an ounce. A physician named Gilbert Blane, who pushed for it, had it mixed into the men's grog so they would actually drink it.",
+    "Scurvy faded from the fleet. The demand was enormous. In 1804 alone, the Navy went looking for 50,000 gallons. By the mid-1800s it had switched from Mediterranean lemons to limes from its Caribbean colonies, which turned out to have much less vitamin C. For the men at sea, a little sour juice in the daily drink had become an ordinary part of life.",
+    "Why fruit worked stayed a mystery for a very long time. In 1928 the scientist Albert Szent-Gy\u00f6rgyi isolated a mysterious acid, and by 1932 it was shown to be vitamin C. He received a Nobel Prize in 1937.",
+    "Lind's trial was tiny, with only two men eating the fruit. Yet it asked the right question in the right way: give similar people different things, and watch what happens. Medicine still works like that today."
+   ],
+   "minutes": 2,
+   "audio": "media/med-lind-scurvy.m4a",
+   "secs": 161
+  },
+  {
+   "id": "inv-first-phone-call-1876",
+   "type": "text",
+   "category": "Inventions",
+   "title": "Mr. Watson, Come Here",
+   "hook": "Three days after getting a patent, Bell finally heard his machine work.",
+   "year": "1876",
+   "added": "2026-12-27",
+   "tags": [
+    "telephone",
+    "alexander graham bell",
+    "elisha gray",
+    "patents",
+    "1876"
+   ],
+   "sources": [
+    {
+     "title": "Library of Congress: Bell's notebook, 1875-1876",
+     "url": "https://www.loc.gov/item/magbell.25300201/"
+    },
+    {
+     "title": "Oxford University Press blog: Bell's first telephone call",
+     "url": "https://blog.oup.com/2012/03/alexander-graham-bell-first-telephone-call/"
+    },
+    {
+     "title": "Wikipedia: Gray and Bell telephone controversy",
+     "url": "https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy"
+    },
+    {
+     "title": "Smithsonian Magazine: Bell at the Centennial Exhibition",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/everyone-wanted-alexander-graham-bell-to-debut-the-telephone-at-the-philadelphia-centennial-exhibition-he-almost-avoided-it-entirely-180989016/"
+    },
+    {
+     "title": "Library of Congress Magazine: Inventing Telephones at the Centennial",
+     "url": "https://lcm.loc.gov/issue/may-june-2026/inventing-telephones-at-the-centennial/"
+    }
+   ],
+   "lesson": "An idea often arrives in more than one mind. Finishing, documenting and showing it can matter as much as thinking of it, and history is rarely as tidy as the legend.",
+   "meta": {
+    "Story": "Mr. Watson, Come Here",
+    "ID": "inv-first-phone-call-1876",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/magbell.25300201/); Library of Congress (https://www.loc.gov/item/magbell.27300105/); Library of Congress (https://www.loc.gov/item/2001702133/); Library of Congress (https://www.loc.gov/item/2014645960/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-first-phone-call-1876-0.jpg",
+     "caption": "Bell's notebook for March 10, 1876, with a sketch and the famous sentence.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/magbell.25300201/"
+     }
+    },
+    {
+     "src": "media/inv-first-phone-call-1876-1.jpg",
+     "caption": "Bell's later sketch of what he recalled as his first telephones.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/magbell.27300105/"
+     }
+    },
+    {
+     "src": "media/inv-first-phone-call-1876-2.jpg",
+     "caption": "The Main Building of the 1876 Centennial Exhibition in Philadelphia.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001702133/"
+     }
+    },
+    {
+     "src": "media/inv-first-phone-call-1876-3.jpg",
+     "caption": "A crowd in Salem, Massachusetts, watches a telephone demonstration linked to Boston, 1877.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014645960/"
+     }
+    }
+   ],
+   "body": [
+    "On the evening of March 10, 1876, Alexander Graham Bell shouted a sentence into a mouthpiece. In another room, behind closed doors, his assistant Thomas Watson pressed the receiver to his ear. Nobody knew yet whether words could travel that way.",
+    "\"Mr. Watson, come here, I want to see you,\" Bell had called. Watson came. He said he had heard and understood the words. Bell wrote it all down in his notebook that day, with a sketch of the equipment. The transmitter was a simple-looking thing: a mouthpiece over a cup of liquid, wired to a receiver. As Bell spoke, the sound shook the parts and changed the current in the wire.",
+    "A popular version adds that Bell had just spilled acid and was calling for help. His notebook entry says nothing about a spill. It reads like a lab test: the two men swapped places, Watson read from a book, and Bell reported that the sound was loud but muffled. He caught only a word here and there, until one sentence came through clearly.",
+    "Three days earlier, on March 7, the government had granted Bell a patent. The timing of his application is still argued over. On February 14, Bell's lawyer delivered it to the Patent Office. The same day, an inventor named Elisha Gray filed a caveat, a formal notice that he was working on a similar idea and meant to file for a patent. Gray was an experienced electrical inventor, not a newcomer, and the overlap was no small matter.",
+    "Who got there first? Bell's fee was logged earlier that day, though Gray's side said his papers had arrived early and sat waiting. Years later, the patent examiner swore he had taken money from Bell and shown him Gray's papers. Bell denied it under oath, and the examiner had also sworn the opposite. In the long court fights, the courts sided with Bell. Historians still debate how much Bell may have learned from Gray's work.",
+    "Winning on paper was not the same as convincing the world. That summer, Philadelphia held the Centennial Exhibition, a huge fair for the nation's hundredth birthday. Bell was busy with exams in Boston and nearly stayed home.",
+    "On June 25, tired judges were working through the telegraph exhibits. Brazil's emperor, Dom Pedro the Second, who knew Bell, led them over to try the telephone. Bell spoke lines from Hamlet into the wire. Listening at the other end, the emperor exclaimed that it spoke. The judges crowded in to hear for themselves. The physicist later known as Lord Kelvin reported catching words, too. A machine that had worked between two rooms in a private lab now had witnesses whose opinions carried weight.",
+    "Gray was at the fair too, showing how wires could carry musical tones. He even came to listen to Bell's device.",
+    "The next year Bell was demonstrating the telephone to packed halls. It had all started with a short, practical request to a man one room away, carefully written down the same day."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-first-phone-call-1876.m4a",
+   "secs": 174
+  },
+  {
+   "id": "ocean-franklin-gulf-stream",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The River in the Ocean",
+   "hook": "Mail to America was weeks slow. A Nantucket sea captain knew why.",
+   "year": "1768\u20131978",
+   "added": "2026-12-27",
+   "tags": [
+    "gulf stream",
+    "benjamin franklin",
+    "ocean currents",
+    "maps",
+    "navigation"
+   ],
+   "sources": [
+    {
+     "title": "Library of Congress blog: Charting the Gulf Stream",
+     "url": "https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/"
+    },
+    {
+     "title": "Richardson (1980), Woods Hole: The Franklin and Folger charts",
+     "url": "https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf"
+    },
+    {
+     "title": "Founders Online: Franklin to Anthony Todd, October 29, 1768",
+     "url": "https://founders.archives.gov/documents/Franklin/01-15-02-0138"
+    },
+    {
+     "title": "Library of Congress: A chart of the Gulf Stream",
+     "url": "https://www.loc.gov/item/2004627238/"
+    }
+   ],
+   "lesson": "The person with the answer may not be the one with the title. Ask the people who do the work every day, and then make sure the right people actually listen.",
+   "meta": {
+    "Story": "The River in the Ocean",
+    "ID": "ocean-franklin-gulf-stream",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2004627238/); NASA (https://images.nasa.gov/details/sts046-86-064); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001761); Library of Congress (https://www.loc.gov/item/88696412/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-franklin-gulf-stream-0.jpg",
+     "caption": "A later printing of Franklin's Gulf Stream chart, with his remarks to navigators, 1786.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2004627238/"
+     }
+    },
+    {
+     "src": "media/ocean-franklin-gulf-stream-1.jpg",
+     "caption": "Florida, the Bahamas and the deep blue Gulf Stream, seen from the space shuttle in 1992.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/sts046-86-064"
+     }
+    },
+    {
+     "src": "media/ocean-franklin-gulf-stream-2.jpg",
+     "caption": "A NASA visualization of surface currents, showing the Gulf Stream's swirls, 2005 to 2007.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001761"
+     }
+    },
+    {
+     "src": "media/ocean-franklin-gulf-stream-3.jpg",
+     "caption": "The first Franklin-Folger chart, dated 1768 by the Library of Congress.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/88696412/"
+     }
+    }
+   ],
+   "body": [
+    "In the 1760s, a letter from England to America often seemed to drag its feet. Mail ships heading west took weeks longer than you would expect, and some merchant ships were beating them. The ocean, it turned out, was not the same in both directions. Somewhere out there, something was holding ships back.",
+    "The man puzzling over this in London was Benjamin Franklin, who was then a deputy postmaster general for the American colonies. He had wondered about slow voyages before. Back in 1746 he had guessed that the spin of the Earth made eastward trips quicker. In 1768, he put the question to a relative who knew the sea: his cousin Timothy Folger, a ship captain from Nantucket.",
+    "Folger had an answer. Nantucket men hunted whales, and whales gathered along the edges of a powerful warm current flowing north and east from the coast of America. Franklin knew it as the Gulf Stream. Whalers crossed it and skirted it so often that they knew its path by heart.",
+    "The British mail captains, Folger explained, were sailing straight into it. In places it pushed against them at around 3 miles an hour, and it could carry a drifting ship 60 to 70 miles in a single day. When the wind died, a ship could actually slide backward. Some crossings stretched to eight, nine or ten weeks. The whalers said they had even met these ships and advised the captains to get out of the current.",
+    "The fix was simple. Know where the river runs, and do not sail against it. Folger sketched the Stream on a chart and added directions for avoiding it. Franklin sent both to the secretary of the British Post Office and suggested copies be given to the mail captains. A chart was printed in London around 1769.",
+    "Then came the frustrating part. The captains largely ignored it. Advice from colonial fishermen did not carry much weight with men who considered themselves professionals.",
+    "Franklin did not drop the subject. Versions of the chart appeared again, including one he published in 1786, showing the current as a broad dark ribbon bending up the American coast and out into the Atlantic. Meanwhile, copies of that first London printing seemed to vanish. For many years it was considered lost.",
+    "In 1978, an oceanographer named Philip Richardson found two copies in the French national library in Paris. A third turned up the next year in London.",
+    "Today satellites can see the Gulf Stream's swirls and loops, which turn out to be far more restless than a neat ribbon. It meanders, throws off great rotating eddies, and shifts from week to week. Instruments on spacecraft can even measure the slight hills and dips in the sea surface that reveal where the water is moving. But the broad river on that old map is recognizably real. It was drawn from what working sailors had noticed, simply because they were out there watching the water."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-franklin-gulf-stream.m4a",
+   "secs": 170
+  },
+  {
+   "id": "animal-cher-ami",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Pigeon Behind the Legend",
+   "hook": "Cher Ami is famous for saving a lost battalion. The records are less certain.",
+   "year": "1918\u20132021",
+   "added": "2026-12-27",
+   "tags": [
+    "cher ami",
+    "carrier pigeon",
+    "world war i",
+    "lost battalion",
+    "myths"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine / National Museum of American History: Cher Ami",
+     "url": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/"
+    },
+    {
+     "title": "Wikipedia: Cher Ami",
+     "url": "https://en.wikipedia.org/wiki/Cher_Ami"
+    },
+    {
+     "title": "National Archives Prologue: The Carrier Pigeons",
+     "url": "https://prologue.blogs.archives.gov/2023/04/05/unsung-heroes-of-world-war-i-the-carrier-pigeons-2/"
+    }
+   ],
+   "lesson": "A good story can be partly true. Keep what the evidence shows, say what it does not, and the real animal is still remarkable.",
+   "meta": {
+    "Story": "The Pigeon Behind the Legend",
+    "ID": "animal-cher-ami",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2016651603/); Library of Congress (https://www.loc.gov/item/2014697657/); Library of Congress (https://www.loc.gov/item/2023637928/); Library of Congress (https://www.loc.gov/item/2014715433/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-cher-ami-0.jpg",
+     "caption": "Soldiers show a U.S. Army pigeon's wing with its identification stamp, 1918. Not Cher Ami.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016651603/"
+     }
+    },
+    {
+     "src": "media/animal-cher-ami-1.jpg",
+     "caption": "French soldiers load baskets of carrier pigeons onto a train at Dunkirk.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014697657/"
+     }
+    },
+    {
+     "src": "media/animal-cher-ami-2.jpg",
+     "caption": "A soldier tends a mobile pigeon loft built on a wagon.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2023637928/"
+     }
+    },
+    {
+     "src": "media/animal-cher-ami-3.jpg",
+     "caption": "Japanese army pigeon troops release birds beside their baskets, about 1922.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014715433/"
+     }
+    }
+   ],
+   "body": [
+    "In October 1918, a small gray bird with a shattered leg became one of the most famous heroes of the First World War. The story you may have heard is stirring. The true one is a little stranger.",
+    "Armies in that war relied on homing pigeons. Telephone wires could be cut, and runners could be shot. A pigeon released from the front would simply fly home to its loft, carrying a note in a tiny capsule. Crews in airplanes released them to report what they had seen. Tank crews used them to say how far they had advanced. Near the front, they traveled with the troops in mobile lofts, some made from converted wagons or even double-decker buses.",
+    "Early that October, in the Argonne forest of France, a group of American soldiers under Major Charles Whittlesey was cut off and surrounded. It became known as the Lost Battalion. By one count there were about 554 men. Then, on October 4th, American artillery began falling on them by mistake.",
+    "Whittlesey sent word back by pigeon. The note gave their position and ended with a plea: \"For heaven's sake stop it.\" The shelling eventually stopped. Help reached the survivors on the night of October 7th, and only about 194 men walked out.",
+    "The legend says Cher Ami, French for \"dear friend,\" carried that note through a storm of fire, arriving shot through the breast with the capsule dangling from a ruined leg. The bird's wounds were real. Cher Ami lived through them for months and died in June 1919. The Signal Corps gave the body to the Smithsonian, where it was mounted and put on display in 1921. Generations of visitors have stopped to look at the little one-legged bird and heard how it saved nearly two hundred men.",
+    "But when historians looked for proof that this pigeon carried that message, they could not find it. Even in 1920, a Signal Corps officer admitted he had no record showing it. Some researchers think Cher Ami was wounded on a different flight later that month. Newspaper accounts after the war added dramatic details, and the deeds of other injured birds may have been folded into one. That does not mean anyone's courage was invented. The soldiers in the ravine were real, the friendly fire was real, and so was the message. The weak link is the name on the bird that carried it.",
+    "There was one more surprise. Army records had listed Cher Ami as a hen, yet the museum called the bird a male for a century. In 2021, scientists tested its DNA and settled it: Cher Ami was male.",
+    "So what is left? A commander's plea that really did fly out of that forest, and a pigeon that really did come home badly hurt. We cannot be sure they are the same flight. Both still happened. And far from the headlines, many other birds quietly did the same dangerous work, with no museum case and no name anyone remembers."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-cher-ami.m4a",
+   "secs": 187
+  },
+  {
    "id": "book-12-rules-1",
    "type": "idea",
    "category": "Books",
@@ -18991,6 +19660,290 @@
    "secs": 189
   },
   {
+   "id": "book-ikigai-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Finding Your Ikigai",
+   "hook": "A reason to get up in the morning can be far smaller than a grand calling.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "ikigai",
+    "purpose",
+    "japan",
+    "psychology",
+    "wellbeing",
+    "meaning"
+   ],
+   "sources": [
+    {
+     "title": "Ikigai summary (SuperSummary)",
+     "url": "https://www.supersummary.com/ikigai/summary/"
+    },
+    {
+     "title": "Ikigai misunderstood (Ikigai Tribe)",
+     "url": "https://ikigaitribe.com/ikigai/ikigai-misunderstood/"
+    },
+    {
+     "title": "Mieko Kamiya (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mieko_Kamiya"
+    },
+    {
+     "title": "Mieko Kamiya (Ikigai Tribe)",
+     "url": "https://ikigaitribe.com/ikigai/mieko-kamiya/"
+    },
+    {
+     "title": "Ikigai and mortality: Ohsaki Study",
+     "url": "https://pure.fujita-hu.ac.jp/en/publications/sense-of-life-worth-living-ikigai-and-mortality-in-japan-ohsaki-s/"
+    }
+   ],
+   "lesson": "Look for meaning in ordinary things you already care about. A reason to get up can be small, unpaid and different next year.",
+   "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "H\u00e9ctor Garc\u00eda and Francesc Miralles",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Finding Your Ikigai",
+   "story": "Ikigai is a Japanese word for what makes life feel worth living. Garc\u00eda and Miralles describe it as your reason for getting up in the morning, and they suggest that everyone has one, though finding it may take patient self-examination. Their advice is to notice what absorbs you, what you do well and what you would miss, and then keep doing it for as long as you can.\n\nYou may have seen a diagram of four overlapping circles: what you love, what you are good at, what the world needs and what pays. Ikigai sits in the middle. That picture is a Western add-on. It began as a diagram about \"purpose\" by the Spanish author Andr\u00e9s Zuzunaga, and in 2014 the blogger Marc Winn swapped in the Japanese word. Everyday Japanese use does not require all four. A morning walk, a garden, a grandchild or a craft can count, paid or not.\n\nIs it good for you? A large study in Ohsaki, Japan, followed 43,391 adults for about seven years. People who said they had no sense of ikigai had about a 50 percent higher risk of dying in that period. That is a striking link, but not proof that purpose lengthens life. Illness can drain a person's sense of purpose, and researchers can only partly adjust for such things.\n\nSo treat the idea as a helpful question and not a test you can fail. You do not need one perfect calling, and your answer may change as your life does.",
+   "try": "Write down three things you looked forward to this week. Make time for one of them again tomorrow.",
+   "anecdote": {
+    "title": "The psychiatrist who studied it",
+    "fromBook": false,
+    "text": "Long before ikigai appeared on posters, a Japanese psychiatrist named Mieko Kamiya tried to work out what it was. Born in 1914, she was drawn early to people with leprosy, who in Japan were often shut away in isolated sanatoriums, cut off from families and ordinary work.\n\nIn 1957 she began psychiatric research at Nagashima Aiseien, one of those sanatoriums, on a small island in the Inland Sea. She found that many patients with fairly mild symptoms felt their lives were meaningless. Others, some far more severely affected, still had something to live for, such as writing poems. That contrast raised a hard question. What gives a life its sense of being worth living?\n\nHer answer became the book \"Ikigai ni tsuite,\" published in 1966. She noted that the word covers two things: the source itself, such as a child or a task, and the feeling that source gives you. She thought the feeling is especially strong when what a person wants to do matches what they feel they ought to do. And she saw that steadily pursuing a purpose mattered, even if the goal was never fully reached.\n\nHer work is far more sober than a career chart. It came from watching people whose jobs, freedom and plans had been taken away, and asking what could still remain."
+   },
+   "image": "media/book-ikigai-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Finding Your Ikigai",
+    "ID": "book-ikigai-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Ikigai by H\u00e9ctor Garc\u00eda and Francesc Miralles (2016), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-ikigai-1.m4a",
+   "secs": 167
+  },
+  {
+   "id": "book-ikigai-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Habits from a Long-Lived Village",
+   "hook": "Eat a bit less, keep moving and keep your friends close.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "ikigai",
+    "okinawa",
+    "longevity",
+    "health",
+    "community",
+    "japan"
+   ],
+   "sources": [
+    {
+     "title": "Ikigai summary (SuperSummary)",
+     "url": "https://www.supersummary.com/ikigai/summary/"
+    },
+    {
+     "title": "Secrets of longevity in Ogimi (National Geographic)",
+     "url": "https://www.nationalgeographic.com/travel/article/uncover-the-secrets-of-longevity-in-this-japanese-village"
+    },
+    {
+     "title": "Caloric restriction and the Okinawans (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16810568/"
+    },
+    {
+     "title": "Saul Newman wins Ig Nobel (UCL)",
+     "url": "https://www.ucl.ac.uk/ioe/news/2024/sep/ucl-demographers-work-debunking-blue-zone-regions-exceptional-lifespans-wins-ig-nobel-prize"
+    },
+    {
+     "title": "Unpacking the Blue Zone myth in Okinawa (The World)",
+     "url": "https://theworld.org/stories/2024/12/10/fake-news-unpacking-the-blue-zone-myth-in-okinawa"
+    },
+    {
+     "title": "The battle for the Blue Zones (ABC News Australia, 2026)",
+     "url": "https://www.abc.net.au/news/2026-07-11/battle-for-the-blue-zones-longevity-science-newman-buettner/106846524"
+    }
+   ],
+   "lesson": "Modest meals, daily movement and steady friendships are worth having whether or not they add years.",
+   "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "H\u00e9ctor Garc\u00eda and Francesc Miralles",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Habits from a Long-Lived Village",
+   "story": "Garc\u00eda and Miralles traveled to Ogimi, a village in northern Okinawa known for its old people, and asked them how they live. The habits they came home with are simple.\n\nOne is hara hachi bu, a saying that means stop eating when you are about 80 percent full. Another is the moai, a small circle of friends who meet regularly and support one another, sometimes with money. The authors also describe vegetable gardens, gentle daily movement, unhurried days and a habit of staying busy. Many villagers never really \"retire\" from things they like to do.\n\nWhy might this help? Eating modestly can prevent weight gain. Walking and gardening keep the body working. Friends notice when something is wrong. A review of research on older Okinawans suggested they had eaten somewhat fewer calories than they needed for much of adulthood, but it said it is not known whether that extends human life.\n\nThere are bigger doubts. Okinawa is often listed as one of the \"Blue Zones,\" places with unusual numbers of very old people. The demographer Saul Newman argues that many such claims rest on weak birth records, clerical errors and pension fraud. His paper had not been peer-reviewed when it won an Ig Nobel Prize in 2024, and as of mid-2026 no journal had published it. Other researchers defend the age checks, and the argument continues. Today's Okinawans also have the highest average body mass index in Japan, so the old pattern is hardly universal.\n\nNone of this means the villagers' stories are false. It means that a list of habits from one place cannot tell you how much each habit matters, or whether it would work the same way somewhere else.\n\nThe habits are sensible anyway. Just don't expect them to guarantee a hundred birthdays.",
+   "try": "Serve yourself a little less tonight, then message one friend to set a regular time to meet.",
+   "anecdote": {
+    "title": "At 80, merely a youth",
+    "fromBook": true,
+    "text": "Ogimi sits on the green northern end of Okinawa Island, between forested hills and the sea. A small stone marker there carries a cheerful inscription. Roughly translated, it says that at 80 you are still merely a youth.\n\nThe authors spent time in the village talking with its elders. What struck them was not a secret food or a special exercise. It was the texture of ordinary days: people tending vegetable plots, dropping in on neighbors, joining village events and keeping their hands busy.\n\nOther visitors have seen similar things. A National Geographic writer met Haru Miyagi, then 100, in her garden. A local district head described belonging to two moai, one with old school friends and one with former coworkers. He called them a place to swap news and let off stress. The researcher Craig Willcox has said that one Ogimi man belonged to seven.\n\nIt is a lovely picture, and it needs care. Visitors tend to meet the healthy and sociable, not those who are housebound or who died younger. A short visit cannot show which habit, if any, does the work. Genes, climate, history and record keeping could all play a part.\n\nStill, one feature is easy to copy anywhere. These friendships are scheduled. They do not wait for a free weekend or a crisis. A group that meets again and again becomes something people can lean on when life turns hard."
+   },
+   "image": "media/book-ikigai-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Habits from a Long-Lived Village",
+    "ID": "book-ikigai-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Ikigai by H\u00e9ctor Garc\u00eda and Francesc Miralles (2016), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-ikigai-2.m4a",
+   "secs": 184
+  },
+  {
+   "id": "book-ikigai-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Lose Yourself in Flow",
+   "hook": "Deep absorption tends to come when the task is hard, but not too hard.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "ikigai",
+    "flow",
+    "psychology",
+    "focus",
+    "craft",
+    "japan"
+   ],
+   "sources": [
+    {
+     "title": "Ikigai (Penguin Random House)",
+     "url": "https://penguinrandomhouse.com/books/549469/ikigai-by-hector-garcia-and-francesc-miralles"
+    },
+    {
+     "title": "Ikigai summary (SuperSummary)",
+     "url": "https://www.supersummary.com/ikigai/summary/"
+    },
+    {
+     "title": "Mihaly Csikszentmihalyi, 1934-2021 (University of Chicago)",
+     "url": "https://news.uchicago.edu/story/mihaly-csikszentmihalyi-pioneering-psychologist-and-father-flow-1934-2021"
+    },
+    {
+     "title": "Review of flow research (PubMed Central)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5973526"
+    },
+    {
+     "title": "Jiro Ono turns 100 (PBS NewsHour)",
+     "url": "https://www.pbs.org/newshour/arts/japans-sushi-legend-jiro-ono-turns-100-and-is-not-ready-for-retirement"
+    }
+   ],
+   "lesson": "Absorption grows from a clear goal, quick feedback and a challenge that stretches you. Choose activities you are glad to have spent time on.",
+   "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "H\u00e9ctor Garc\u00eda and Francesc Miralles",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Lose Yourself in Flow",
+   "story": "Have you ever looked up from a task and found that two hours had gone? Psychologist Mihaly Csikszentmihalyi called that state flow. Garc\u00eda and Miralles borrow his idea and argue that the activities that put you into it are strong clues to your ikigai.\n\nFlow is more likely when a few conditions meet. The challenge roughly matches your skill. If it is far too easy, you get bored, and if it is far too hard, you get anxious. You also know what you are trying to do next, and you can quickly tell how you are doing. A climber reaching for a hold has all of this. So does a cook, a pianist or someone fixing a bicycle.\n\nThe authors add some practical advice. Do one thing at a time. Put the phone away. Pick a task just a little beyond what you can already manage. They also praise the takumi, Japanese masters who refine a single craft for decades.\n\nThe limits matter. Much of the research on flow relies on people reporting their own experience after the fact, and most of it shows links rather than causes. Flow also isn't automatically good. A video game can absorb you as completely as a painting can. And plenty of worthwhile duties, such as paperwork or caring for a sick relative, may never feel that way.\n\nWork can be arranged to help, though. Break a dull job into small targets, set yourself a fair time limit or try to do one part better than last week. That adds a goal, some feedback and a little challenge.\n\nSo use flow as a clue. Ask which absorbing activities leave you glad afterward.",
+   "try": "Pick one slightly difficult task, silence your phone and give it 25 uninterrupted minutes.",
+   "anecdote": {
+    "title": "The old sushi master",
+    "fromBook": false,
+    "text": "Jiro Ono was born in 1925 in Hamamatsu, Japan. At age 7 he began working as an apprentice in the restaurant of an inn. By 25 he was making sushi in Tokyo, and in 1965 he opened his own place, Sukiyabashi Jiro, a counter with about ten seats in a basement in the Ginza district.\n\nFor decades he worked at the same narrow set of tasks: choosing fish, preparing rice, shaping each piece and watching how the guest received it. Every piece gave him a new chance to get it slightly better. In 2007 the restaurant received three Michelin stars, and it kept them until 2019. The guide then dropped it because the public could no longer book a table, not because the food had declined. The documentary \"Jiro Dreams of Sushi\" made him famous far beyond Japan.\n\nWhen he turned 100 in October 2025, he said his hands no longer worked so well and that he served only special guests, while his son Yoshikazu led the kitchen. He still said that the best medicine is to work.\n\nHis life shows what long devotion to one craft can look like. It is not a recipe. A demanding apprenticeship from early childhood would rightly be unacceptable today, and most people cannot build their lives around one pursuit. The portable part is smaller: find something you can keep improving at, and pay attention while you do it."
+   },
+   "image": "media/book-ikigai-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Lose Yourself in Flow",
+    "ID": "book-ikigai-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Ikigai by H\u00e9ctor Garc\u00eda and Francesc Miralles (2016), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-ikigai-3.m4a",
+   "secs": 204
+  },
+  {
+   "id": "book-ikigai-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Bend, Don't Break",
+   "hook": "Resilience means expecting change and keeping something steady through it.",
+   "year": "2016",
+   "added": "2026-12-27",
+   "tags": [
+    "ikigai",
+    "resilience",
+    "stoicism",
+    "japan",
+    "change",
+    "wellbeing"
+   ],
+   "sources": [
+    {
+     "title": "Ikigai (Penguin Random House)",
+     "url": "https://penguinrandomhouse.com/books/549469/ikigai-by-hector-garcia-and-francesc-miralles"
+    },
+    {
+     "title": "Ikigai, chapter summaries (SuperSummary)",
+     "url": "https://www.supersummary.com/ikigai/chapter-8-epilogue-summary"
+    },
+    {
+     "title": "Ise's 20-year rebuilding (National Geographic)",
+     "url": "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years"
+    },
+    {
+     "title": "Shikinen sengu (Kokugakuin Encyclopedia of Shinto)",
+     "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9063"
+    },
+    {
+     "title": "Emmy Werner and the Kauai study (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Emmy_Werner"
+    }
+   ],
+   "lesson": "Expect change, avoid resting everything on one thing and keep people close. Resilience is partly something others give you.",
+   "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "H\u00e9ctor Garc\u00eda and Francesc Miralles",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Bend, Don't Break",
+   "story": "A life with purpose still runs into illness, loss and plain bad luck. The last part of the book asks how people keep going, and it draws on several traditions.\n\nFrom Japan comes wabi-sabi, an eye for beauty in things that are imperfect and passing, like a cracked teacup. From Buddhism and the Stoics comes the advice to expect change and to separate what you can control from what you cannot. The Stoic writer Seneca suggested practicing now and then for hardship. The authors also borrow Nassim Taleb's word antifragile, for things that grow stronger under some stress. Their practical tip is not to stake everything on one job, one income or one friendship.\n\nThese are philosophies, and the book offers them as wisdom more than as tested treatment. Stress does not reliably make people stronger. Severe or lasting hardship can do real damage, and telling someone to be resilient can sound like telling them to cope alone.\n\nResearch points to something the slogans can miss. Psychologist Emmy Werner followed children born on the Hawaiian island of Kauai in 1955 for about 40 years. Among those who faced serious early risks, roughly one third grew into capable, caring adults. They often had a close bond with at least one supportive adult and ties to a community group.\n\nThat study did not test the book's philosophies. It does suggest that bouncing back is not only a matter of private grit. Other people, and places that welcome you, are part of it.\n\nSo build resilience before you need it. Keep more than one source of meaning, stay close to people and let help in.",
+   "try": "List what your week depends on. Pick the most fragile item and line up one backup.",
+   "anecdote": {
+    "title": "The shrine that starts over",
+    "fromBook": false,
+    "text": "At Ise, in Mie Prefecture, stands one of the most revered sites in Shinto. It has an unusual way of lasting. About every 20 years its main buildings are built anew on an adjoining plot, following the old design, and the sacred mirror is moved across.\n\nThe custom is about 1,300 years old. The work takes years. Cypress is grown and cut for it, and more than 2,000 artisans remake buildings and ritual objects by traditional methods. A carpenter can learn the work in one cycle and teach it in a later one, so the skill stays alive in people's hands. Wood from the old buildings is not simply thrown away. Much of it is reused at other shrines.\n\nThe record is not spotless. Warfare interrupted the rebuilding for 124 years, between 1462 and 1585 for the Inner Shrine. The tradition was then revived. The rebuilding in 2013 was the 62nd, and work toward the 63rd, due in 2033, began in 2025.\n\nThere is a lesson here for resilience: what endures need not be a particular object. It can be a practice that people keep choosing to renew. That is a hopeful way to think about your own life after a setback. A job or a home may be gone while the habits, skills and values behind it remain. The comparison has limits, of course. Ise is rebuilt on a schedule, with planning and many helpers. Real losses often arrive without either."
+   },
+   "image": "media/book-ikigai-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Bend, Don't Break",
+    "ID": "book-ikigai-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Ikigai by H\u00e9ctor Garc\u00eda and Francesc Miralles (2016), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-ikigai-4.m4a",
+   "secs": 189
+  },
+  {
    "id": "book-mindset-1",
    "type": "idea",
    "category": "Books",
@@ -20029,6 +20982,286 @@
    },
    "audio": "media/book-psychology-of-money-4.m4a",
    "secs": 96
+  },
+  {
+   "id": "book-raise-successful-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Start with Trust",
+   "hook": "Children learn to be trustworthy partly by being trusted with something real.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "parenting",
+    "trust",
+    "children",
+    "education",
+    "family",
+    "psychology"
+   ],
+   "sources": [
+    {
+     "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+     "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+     "title": "Her parenting approach (Quartz)",
+     "url": "https://qz.com/1613252/esther-wojcicki-raised-two-tech-ceos-and-a-college-professor-whats-her-secret"
+    },
+    {
+     "title": "Secrets for raising leaders (Fortune)",
+     "url": "https://fortune.com/longform/esther-wojcicki-raising-leaders/"
+    },
+    {
+     "title": "Parental monitoring study, Stattin & Kerr (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10830980"
+    },
+    {
+     "title": "Esther Wojcicki (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Esther_Wojcicki"
+    }
+   ],
+   "lesson": "Hand over real responsibility in steps and stay someone your child wants to talk to. No single method guarantees how a child turns out.",
+   "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Start with Trust",
+   "story": "Esther Wojcicki taught high school journalism for decades and raised three daughters who became widely known: Susan ran YouTube, Anne co-founded 23andMe and Janet became a professor of pediatrics. Her advice fits into an acronym, TRICK: trust, respect, independence, collaboration and kindness.\n\nTrust comes first. She argues that many parents are so afraid that they hover, check and rescue. Children then get the message that they can't cope. Give them a real job, matched to their age, and let them do it. Trust yourself too, she says, instead of chasing every new parenting rule.\n\nResearch offers some support, within limits. A study of 1,186 Swedish 14-year-olds found that parents who knew what their teenagers were up to mostly knew because the teenagers chose to tell them, more than because the parents tracked them. Feeling controlled went along with worse adjustment. The study was a snapshot, so it cannot prove what caused what, but it suggests that an open relationship is worth more than surveillance.\n\nIn practice, trust is built in small steps. A child packs their own school bag, forgets something, and works out what to do next time. The adult stays available without taking over.\n\nKeep the success story in proportion. Her daughters grew up near Stanford, where their father was a physics professor, at the start of Silicon Valley. Genes, money, schools, friends and luck all count. Her book draws mainly on her own family and classroom, which is experience and not a controlled test. Trust also needs judgment: a five-year-old, a teenager and a child who has just been in danger need different limits.",
+   "try": "Give a child one age-appropriate job this week, explain it once and resist taking it back.",
+   "anecdote": {
+    "title": "An hour at Target",
+    "fromBook": true,
+    "text": "One of Wojcicki's best-known stories is about her granddaughters. She dropped two of them off at a Target store, left them to shop on their own and picked them up about an hour later.\n\nTo her, this was ordinary. Children need practice at moving through the world: finding what they came for, keeping to a budget, asking a stranger at the counter for help and noticing the time. They cannot practice those things with an adult making each choice. Her daughter Susan, however, was not amused.\n\nThat disagreement is the most useful part of the story. Loving adults in the same family can judge the same risk differently. A grandparent's sense of what is safe may not match a parent's, and the parent is the one responsible. Trusting children does not mean skipping that conversation.\n\nRules and customs differ by place as well. What passes without comment in one town may bring a call to the police in another. A sensible version starts smaller. Let a child order their own food, then fetch something from another aisle, then run a short errand you have rehearsed together. Agree on what to do if something goes wrong.\n\nWojcicki's point survives the argument: confidence tends to follow doing. But the story shows one family and one afternoon. It cannot tell you what your own child is ready for. You have to watch, talk and adjust."
+   },
+   "image": "media/book-raise-successful-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Start with Trust",
+    "ID": "book-raise-successful-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Raise Successful People by Esther Wojcicki (2019), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-raise-successful-1.m4a",
+   "secs": 173
+  },
+  {
+   "id": "book-raise-successful-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Respect the Child You Have",
+   "hook": "Your child is a separate person, not a second chance at your own plans.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "parenting",
+    "respect",
+    "autonomy",
+    "children",
+    "education",
+    "family"
+   ],
+   "sources": [
+    {
+     "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+     "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+     "title": "How she raised three daughters (NZ Herald)",
+     "url": "https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4"
+    },
+    {
+     "title": "The Woj Way (The Campanile)",
+     "url": "https://thecampanile.org/22334/lifestyle/the-woj-way-campanile-co-advisor-esther-wojcicki-announces-retirement/"
+    },
+    {
+     "title": "Parent autonomy support meta-analysis (Vasquez et al.)",
+     "url": "https://link.springer.com/doi/10.1007/s10648-015-9329-z"
+    },
+    {
+     "title": "Secrets for raising leaders (Fortune)",
+     "url": "https://fortune.com/longform/esther-wojcicki-raising-leaders/"
+    }
+   ],
+   "lesson": "Listen, explain and offer real choices inside firm limits. Aim to know your child, not to design them.",
+   "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Respect the Child You Have",
+   "story": "The second letter in Wojcicki's TRICK is respect. She means that a child is a person with their own tastes, pace and goals, not a project for making parents look good. Listen to what interests them. Explain your reasons. Let a passion you don't share have room, whether it is skateboards or insects. A parent's task, in her view, is to help children become who they are.\n\nShe also asks adults to look at what they inherited. Many of us repeat what was done to us, or swing hard the other way, without deciding which we want.\n\nPsychologists have a related term, autonomy support. It means taking the child's view seriously, offering choices and giving reasons instead of only orders. A review that pooled 36 studies found it went along with better motivation, mental health, engagement and school results. The link with grades was small, and every study was correlational. That means warm, respectful parenting may help children thrive, but it is also easier to offer choices to a child who is already doing well.\n\nRespect is not the same as giving in. A child can have a say about which chores to do without having a say about wearing a seat belt. Clear limits, calmly explained, are a way of taking someone seriously.\n\nRespect runs both ways. An adult who apologizes after losing their temper, keeps a promise or knocks before entering shows a child what it looks like.\n\nIt also means accepting results you did not plan. The child in front of you may not want the life you imagined. That is allowed.",
+   "try": "Ask a child about something they love and you don't, and listen for five minutes without advising.",
+   "anecdote": {
+    "title": "Why she questions authority",
+    "fromBook": true,
+    "text": "Wojcicki traces part of her outlook to a family tragedy that happened when she was a child. Her baby brother David, just 16 months old, swallowed a large number of aspirin pills.\n\nHer parents sought help. As she tells it, three hospitals turned the family away, apparently because of worry that they could not pay. A fourth admitted him, but it was too late, and David died. Her parents had accepted what people in authority told them. She later said that after this she would never again simply obey authority unless what it said made sense.\n\nIt is her account of a painful memory from long ago, and it should be read as that. But it helps explain the shape of her advice. She wants children to ask why. She wants adults to give answers that hold up, and to admit it when they don't have one.\n\nIn class, that attitude sometimes put her at odds with school administrators, who were uneasy with students running things. At home, it meant treating her daughters' opinions as worth hearing.\n\nQuestioning is not the same as rejecting. Doctors, teachers and safety rules are often right, and a child should learn that too. The healthy habit is to ask for reasons, weigh them and speak up when something seems badly wrong. A child who has been listened to at home has had some practice at doing that elsewhere."
+   },
+   "image": "media/book-raise-successful-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Respect the Child You Have",
+    "ID": "book-raise-successful-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Raise Successful People by Esther Wojcicki (2019), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-raise-successful-2.m4a",
+   "secs": 174
+  },
+  {
+   "id": "book-raise-successful-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Build Independence",
+   "hook": "Don't do for children what they can learn to do themselves.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "parenting",
+    "independence",
+    "children",
+    "life skills",
+    "money",
+    "family"
+   ],
+   "sources": [
+    {
+     "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+     "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+     "title": "How she raised three daughters (NZ Herald)",
+     "url": "https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4"
+    },
+    {
+     "title": "Secrets for raising leaders (Fortune)",
+     "url": "https://fortune.com/longform/esther-wojcicki-raising-leaders/"
+    },
+    {
+     "title": "Her parenting approach (Quartz)",
+     "url": "https://qz.com/1613252/esther-wojcicki-raised-two-tech-ceos-and-a-college-professor-whats-her-secret"
+    },
+    {
+     "title": "Parent autonomy support meta-analysis (Vasquez et al.)",
+     "url": "https://link.springer.com/doi/10.1007/s10648-015-9329-z"
+    }
+   ],
+   "lesson": "Teach a skill, then step back far enough for the child to use it. Raise responsibility gradually and keep safety in adult hands.",
+   "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Build Independence",
+   "story": "Independence is the third part of TRICK, and Wojcicki starts it early. She believes children can usually do more than adults expect. They can help cook, pack a bag, handle small sums of money and solve some of their own problems. Each success gives them evidence that they are capable.\n\nThe hard part is for the adult. It is faster to tie the shoe, fix the homework or phone the coach yourself. She criticizes \"snowplow\" parents who push every obstacle out of the way. A child who never meets a small difficulty has no practice for a large one. So teach the skill, step back and allow a clumsy first try. Let them be bored sometimes and find their own project.\n\nThe general idea fits research linking support for children's autonomy with motivation and well-being, though those studies show associations and not proof.\n\nHer own examples need care. She says her daughters could swim at 18 months and went to a corner shop alone at about four and five. Please don't treat those ages as targets. Small children can drown even after lessons, and they need close supervision. Traffic, neighborhoods and local law have their own say. Some children, including many with disabilities, need more support and a different timetable.\n\nMoney is one place to practice. A small allowance, spent freely within agreed rules, lets a child run out and learn from it while the stakes are low.\n\nChoose the next small step your child is ready for, make it safe to fail, and then watch what happens. Independence grows by stages, and help is still allowed.",
+   "try": "Pick one thing you usually do for a child. Teach it this week, then let them do it imperfectly.",
+   "anecdote": {
+    "title": "The lemon girls",
+    "fromBook": true,
+    "text": "The three Wojcicki sisters grew up in Palo Alto, California, with a mother who expected them to manage real things. Money was one of them. She had them budget and shop for items on the family's needs, and while they were still in grade school she showed them a chart of compound interest, the way savings can grow on top of earlier growth.\n\nA neighbor had a lemon tree. The girls picked up the business opportunity and sold lemons door to door, so many that they became known as the lemon girls. It was a tiny venture, with real customers, real refusals and real coins to count.\n\nStories like this are easy to read backward. Susan went on to become one of Google's first employees and later led YouTube. Anne co-founded the genetics company 23andMe. Janet built an academic career studying children's health. It is tempting to draw a straight line from the lemons to all of that.\n\nThe line is not so straight. Plenty of children sell lemons and do not become executives. These sisters also had educated parents, a university community and a place in Silicon Valley just as it took off. Page and Brin, Google's founders, famously rented space from Susan in the company's early days.\n\nWhat the lemons can fairly show is something modest. Children given a real task, with room to run it, get to practice planning, speaking to strangers and handling a no. Those are worth having whatever job comes later."
+   },
+   "image": "media/book-raise-successful-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Build Independence",
+    "ID": "book-raise-successful-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Raise Successful People by Esther Wojcicki (2019), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-raise-successful-3.m4a",
+   "secs": 188
+  },
+  {
+   "id": "book-raise-successful-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Collaborate, Don't Dictate",
+   "hook": "Make rules and projects with young people, not only for them.",
+   "year": "2019",
+   "added": "2026-12-27",
+   "tags": [
+    "parenting",
+    "collaboration",
+    "journalism",
+    "teaching",
+    "education",
+    "teenagers"
+   ],
+   "sources": [
+    {
+     "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+     "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+     "title": "The Woj Way (The Campanile)",
+     "url": "https://thecampanile.org/22334/lifestyle/the-woj-way-campanile-co-advisor-esther-wojcicki-announces-retirement/"
+    },
+    {
+     "title": "A home for young journalists (Palo Alto Online)",
+     "url": "https://www.paloaltoonline.com/palo-alto-schools/2025/02/27/a-home-for-young-journalists-local-high-school-celebrates-10th-anniversary-in-media-arts-center/"
+    },
+    {
+     "title": "How she raised three daughters (NZ Herald)",
+     "url": "https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4"
+    },
+    {
+     "title": "Parental monitoring study, Stattin & Kerr (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10830980"
+    }
+   ],
+   "lesson": "Keep responsibility for safety, but share the planning. A voice in the rules and real work to do can build ownership.",
+   "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Collaborate, Don't Dictate",
+   "story": "Wojcicki's fourth value is collaboration: working with children instead of issuing orders from above. At home that can mean agreeing on screen rules together, letting a child help plan a trip or holding a short family meeting when something isn't working. People tend to support a plan they helped write.\n\nPicture two extremes. The strict parent decides everything and gets obedience, or quiet rebellion. The parent who permits everything offers no guidance at all. Collaboration sits between them. The adult still has experience and the final say on safety, but the child gets a voice and a real part of the work.\n\nIt takes patience. A teenager's first proposal may be silly. Talk about what could go wrong, try an agreed version for a week or two and then review it. Admit your own mistakes, which shows that changing course is normal.\n\nCollaboration also changes how mistakes are handled. When something goes wrong, you can ask what happened and how to repair it, instead of only asking whom to punish. The child practices thinking through consequences.\n\nThe last letter, kindness, keeps this from turning into mere negotiation. She wants children to think about what their work does for other people: helping at home, being decent to classmates and taking on something useful in their community.\n\nThere is no guarantee here. Some conflicts won't yield to a meeting, and a family in crisis may need outside help. Her evidence is mostly what she saw in her own home and classroom. Still, asking \"What do you think we should do?\" costs little, and the answer may surprise you.",
+   "try": "Choose one family rule that causes arguments. Rewrite it together and agree to review it in two weeks.",
+   "anecdote": {
+    "title": "A newsroom run by students",
+    "fromBook": true,
+    "text": "In 1984 Wojcicki took on journalism at Palo Alto High School. She had one typewriter and 19 students, and she ran it like a standard class. She decided what happened, and students did what she asked. In her own later judgment, it was boring, which explained why so few signed up.\n\nSo she began handing over control. Students took on the reporting, checking, editing and publishing of the school paper, The Campanile, with her as adviser. Administrators complained. A classroom where teenagers talk, argue and move about did not look like order to everyone.\n\nShe also went after equipment, winning a California grant that brought in Macintosh computers. Enrollment grew. By 1999 it was large enough that she took some students to start a magazine, Verde, though administrators objected that high schools did not publish magazines.\n\nThe program kept expanding. It reached hundreds of students and more than a dozen publications, housed in a media arts center of its own. One of her students in the 1990s, Lisa Brennan-Jobs, daughter of Steve Jobs, became editor-in-chief of The Campanile.\n\nThe growth was not one person's doing. Other teachers joined, voters backed a school bond that helped pay for new buildings, and this was a well-off, tech-minded community. But the change in method is clear and copyable. When students owned a real product that real people would read, the work mattered to them. An adult stayed nearby to coach."
+   },
+   "image": "media/book-raise-successful-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Collaborate, Don't Dictate",
+    "ID": "book-raise-successful-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "How to Raise Successful People by Esther Wojcicki (2019), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-raise-successful-4.m4a",
+   "secs": 209
   },
   {
    "id": "book-revenge-tipping-point-1",
@@ -21663,673 +22896,689 @@
    "secs": 184
   },
   {
-   "id": "history-terracotta-army",
+   "id": "history-magna-carta",
    "type": "text",
    "category": "History",
-   "title": "The Well That Hit an Army",
-   "hook": "Farmers wanted water. They found soldiers made of clay, thousands of them.",
-   "year": "210 BC\u20131974",
+   "title": "The Peace Deal That Failed, Then Lasted",
+   "hook": "King John sealed Magna Carta in June 1215. Within weeks he had it thrown out.",
+   "year": "1215\u20131225",
    "added": "2026-12-27",
    "tags": [
-    "terracotta army",
-    "china",
-    "qin shi huang",
-    "archaeology",
-    "xian"
+    "magna carta",
+    "king john",
+    "runnymede",
+    "law",
+    "england"
    ],
    "sources": [
     {
-     "title": "UNESCO: Mausoleum of the First Qin Emperor",
-     "url": "https://whc.unesco.org/en/list/441"
+     "title": "The Magna Carta Project: historical introduction",
+     "url": "https://magnacarta.cmp.uea.ac.uk/about/historical_intro"
     },
     {
-     "title": "Smithsonian Magazine: Terra-Cotta Soldiers on the March",
-     "url": "https://www.smithsonianmag.com/history/terra-cotta-soldiers-on-the-march-30942673/"
+     "title": "Wikipedia: Magna Carta",
+     "url": "https://en.wikipedia.org/wiki/Magna_Carta"
     },
     {
-     "title": "HISTORY: Xi'an Tombs",
-     "url": "https://www.history.com/topics/ancient-china/xian-tombs"
+     "title": "History.com: Magna Carta is sealed",
+     "url": "https://www.history.com/this-day-in-history/June-15/magna-carta-sealed"
     },
     {
-     "title": "Scientific Reports via PMC: mercury over the Qin mausoleum",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949"
+     "title": "Library of Congress: the Lincoln Magna Carta",
+     "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/lincoln-magna-carta.html"
+    },
+    {
+     "title": "Library of Congress: Confirmation by Kings and Parliament",
+     "url": "https://www.loc.gov/exhibits/magna-carta-muse-and-mentor/confirmation-by-kings-and-parliament.html"
     }
    ],
-   "lesson": "Big discoveries can sit under ordinary ground. And when you cannot yet study something without damaging it, waiting is a real choice, not a failure.",
+   "lesson": "A first version can fail and still matter. Ideas that are written down can be picked up again by people who need them.",
    "meta": {
-    "Story": "The Well That Hit an Army",
-    "ID": "history-terracotta-army",
+    "Story": "The Peace Deal That Failed, Then Lasted",
+    "ID": "history-magna-carta",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Warriors_%26_Horses.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Restoration_Area.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army_Horses,_Pit_3.jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
-   },
-   "gallery": [
-    {
-     "src": "media/history-terracotta-army-0.jpg",
-     "caption": "Clay soldiers and a horse standing between earth walls in Pit 1.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg"
-     }
-    },
-    {
-     "src": "media/history-terracotta-army-1.jpg",
-     "caption": "Restored soldiers and horses lined up in a trench in Pit 1.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Warriors_%26_Horses.jpg"
-     }
-    },
-    {
-     "src": "media/history-terracotta-army-2.jpg",
-     "caption": "Figures in the Pit 1 restoration area, under the museum's huge roof.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1_Restoration_Area.jpg"
-     }
-    },
-    {
-     "src": "media/history-terracotta-army-3.jpg",
-     "caption": "Clay horses in Pit 3, a smaller pit at the site.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army_Horses,_Pit_3.jpg"
-     }
-    }
-   ],
-   "body": [
-    "In March 1974, a few farmers near the Chinese city of Xi'an were digging a well. They were looking for water. What came up with the dirt was broken clay: pieces of a figure shaped like a man.",
-    "Archaeologists came to look. What they uncovered was an army. Rank after rank of life-size soldiers stood in long trenches, along with clay horses. Bronze chariots and real weapons turned up at the site too. The estimate most often given is about 8,000 soldiers, though that is a projection. Only a portion has been dug out, and many figures came out of the ground in pieces that had to be fitted back together. Putting a single soldier right is slow, careful work, a little like solving a puzzle with no picture on the box.",
-    "The army belongs to Qin Shi Huang, the ruler who in 221 BC joined China's warring states into its first unified empire. He took the title of first emperor. He also prepared for death on a giant scale. Work on his burial complex began in 246 BC, when he was still a young king, and by one estimate some 700,000 laborers worked on it over the decades. Many were forced to be there. He died in 210 BC. Afterward his dynasty quickly fell, and over the centuries the army was forgotten under the soil.",
-    "The soldiers are only the edge of it. The complex spreads over about 22 square miles, with hundreds of pits and structures. At its heart is a tall earthen mound, less than a mile from the museum that now covers the main pits. The mound still rises more than 160 feet above the ground, with the Lishan mountains behind it. Under that mound is the emperor's tomb.",
-    "Nobody has opened it. Chinese authorities have left it alone, out of respect and because digging could destroy what is inside. Once air, light and water reach ancient paint and wood, the damage can be fast and permanent.",
-    "So what is down there? An account written about a century after the emperor's death describes an underground palace, with a ceiling showing the heavens and rivers of flowing mercury below. It sounds like pure legend.",
-    "Science has found a hint that it may not be. Soil surveys on the mound measured unusually high levels of mercury. In 2016, researchers scanned the air above it with a laser instrument and found patches with more mercury vapor than normal. The amounts were small, and the authors warned that their estimates were rough. Still, the readings fit the old story better than anyone might expect.",
-    "That is not proof of rivers. No one has seen the chamber, and soil readings cannot show what shape the mercury takes, or how much remains.",
-    "For now, the army stands guard in the open, where visitors can look down on it. The man it was built to protect still lies out of sight, just as he planned, under a hill that a well digger could have walked past for years."
-   ],
-   "minutes": 2,
-   "audio": "media/history-terracotta-army.m4a",
-   "secs": 194
-  },
-  {
-   "id": "space-hubble-deep-field",
-   "type": "text",
-   "category": "Space",
-   "title": "Ten Days Staring at Nothing",
-   "hook": "Hubble aimed at a blank speck of sky. It came back crowded with galaxies.",
-   "year": "1995",
-   "added": "2026-12-27",
-   "tags": [
-    "hubble",
-    "deep field",
-    "galaxies",
-    "astronomy",
-    "universe"
-   ],
-   "sources": [
-    {
-     "title": "NASA Science: Hubble Deep Fields",
-     "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/"
-    },
-    {
-     "title": "Wikipedia: Hubble Deep Field",
-     "url": "https://en.wikipedia.org/wiki/Hubble_Deep_Field"
-    },
-    {
-     "title": "NASA image PIA12110: Hubble Deep Field",
-     "url": "https://images.nasa.gov/details/PIA12110"
-    },
-    {
-     "title": "NASA: Hubble Ultra Deep Field 2014 image",
-     "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
-    }
-   ],
-   "lesson": "Looking carefully at something that seems empty can be worth the risk, especially when you share what you find so others can check it and build on it.",
-   "meta": {
-    "Story": "Ten Days Staring at Nothing",
-    "ID": "space-hubble-deep-field",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Space",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/PIA12110); NASA (https://images.nasa.gov/details/9015550); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001061); NASA (https://images.nasa.gov/details/sts109-729-072)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
-   },
-   "gallery": [
-    {
-     "src": "media/space-hubble-deep-field-0.jpg",
-     "caption": "Part of the Hubble Deep Field: a 'blank' patch of sky full of galaxies.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA12110"
-     }
-    },
-    {
-     "src": "media/space-hubble-deep-field-1.jpg",
-     "caption": "Hubble being deployed from the space shuttle Discovery, April 25, 1990.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/9015550"
-     }
-    },
-    {
-     "src": "media/space-hubble-deep-field-2.jpg",
-     "caption": "The Hubble Ultra Deep Field, a later and deeper view, in its 2014 version.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001061"
-     }
-    },
-    {
-     "src": "media/space-hubble-deep-field-3.jpg",
-     "caption": "Hubble, a small bright shape above Earth's edge, after servicing in March 2002.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/sts109-729-072"
-     }
-    }
-   ],
-   "body": [
-    "In December 1995, one of the most sought-after telescopes ever built spent ten days staring at what looked like nothing.",
-    "The idea came from Robert Williams, who ran the Space Telescope Science Institute in Baltimore, the place that manages Hubble's science. Time on the telescope was precious, and astronomers competed hard for it. But the director had a share of his own, about 10 percent, to spend as he saw fit. In 1994 he saw pictures from Hubble's newer camera crowded with odd, faint objects, and wondered what a much longer exposure would show. Williams decided to put a large piece of it into one long look at an ordinary, empty-seeming patch of sky.",
-    "It was a gamble. A few years earlier, a respected group of astronomers, including John Bahcall, had argued that Hubble would not reveal galaxies that could not already be seen from the ground. The exposure might simply come back dark, and ten days of a very expensive machine would have been spent on nothing much.",
-    "His team chose the spot with care. It sat in Ursa Major, near the handle of the Big Dipper, well away from the crowded band of the Milky Way. It had no bright nearby objects to get in the way, and Hubble could watch it for long stretches without the Earth, sun or moon interfering. The team spent nearly a year getting ready, including test shots to make sure no big cluster of galaxies was hiding there. The patch was tiny, about the size of a pinhead held at arm's length.",
-    "Then Hubble stared. From December 18th to 28th, it took 342 separate exposures, collecting faint light orbit after orbit, about 150 trips around Earth in all. The camera recorded ultraviolet, blue, red and near-infrared light. Astronomers then combined the frames into a single image.",
-    "The empty patch was packed. There were spirals, ovals, ragged blobs and tiny red dots. In all, the field holds roughly 3,000 galaxies, and only a handful of the points of light are stars in our own galaxy. Many of those galaxies were about four billion times too faint for the human eye to see. Because their light had traveled for billions of years, the picture also showed what galaxies looked like long ago. A telescope that sees very faint things is also, in a way, looking back in time.",
-    "Williams also made another unusual choice. The data was released right away, so astronomers anywhere could start working on it. The results were presented to the public in January 1996.",
-    "Hubble went on to repeat the experiment in the southern sky in 1998. Then, with a better camera installed in 2002, it went deeper still. The Ultra Deep Field, unveiled in 2004, gathered about a million seconds of light from a patch in the southern constellation Fornax and found around 10,000 galaxies.",
-    "All of that was hiding in a speck of darkness you could cover with a pin. The only way to know it was there was to look, and to keep looking."
-   ],
-   "minutes": 2,
-   "audio": "media/space-hubble-deep-field.m4a",
-   "secs": 212
-  },
-  {
-   "id": "chicago-loop-l-1897",
-   "type": "text",
-   "category": "Chicago",
-   "title": "The Loop That Still Goes Around",
-   "hook": "In 1897 Chicago put a ring of train tracks in the sky. It is still running.",
-   "year": "1897",
-   "added": "2026-12-27",
-   "tags": [
-    "chicago",
-    "the loop",
-    "elevated train",
-    "yerkes",
-    "transit"
-   ],
-   "sources": [
-    {
-     "title": "Library of Congress HAER: Union Elevated Railroad, Union Loop",
-     "url": "https://www.loc.gov/item/il0389/"
-    },
-    {
-     "title": "Encyclopedia of Chicago: Elevated Lines",
-     "url": "https://encyclopedia.chicagohistory.org/pages/1042.html"
-    },
-    {
-     "title": "WTTW: the Union Loop and Yerkes",
-     "url": "https://www.wttw.com/node/8124"
-    },
-    {
-     "title": "WTTW: how the Loop got its name",
-     "url": "https://www.wttw.com/node/68"
-    },
-    {
-     "title": "Wikipedia: The Loop (CTA)",
-     "url": "https://en.wikipedia.org/wiki/The_Loop_(CTA)"
-    }
-   ],
-   "lesson": "Connecting things that already exist can matter as much as building something new. Public works can also be useful and still have a messy history worth remembering.",
-   "meta": {
-    "Story": "The Loop That Still Goes Around",
-    "ID": "chicago-loop-l-1897",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Chicago",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2008679500/); Library of Congress (https://www.loc.gov/item/il0389/); Library of Congress (https://www.loc.gov/item/il0385/); Library of Congress (https://www.loc.gov/item/2016813808/)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2004574702/); Library of Congress (https://www.loc.gov/item/2006684007/); Library of Congress (https://www.loc.gov/item/2017659714/); Library of Congress (https://www.loc.gov/item/2014636141/)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
    },
    "gallery": [
     {
-     "src": "media/chicago-loop-l-1897-0.jpg",
-     "caption": "Elevated trains run above Wabash Avenue, looking north from Adams Street, about 1900.",
+     "src": "media/history-magna-carta-0.jpg",
+     "caption": "A manuscript of about 1300 opens its list of Magna Carta's chapters.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2008679500/"
+      "url": "https://www.loc.gov/item/2004574702/"
      }
     },
     {
-     "src": "media/chicago-loop-l-1897-1.jpg",
-     "caption": "A junction of the elevated tracks seen from above, with trains turning.",
+     "src": "media/history-magna-carta-1.jpg",
+     "caption": "A 1770 political print shows King John with Magna Carta and the 'thread of English Liberty.'",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/il0389/"
+      "url": "https://www.loc.gov/item/2006684007/"
      }
     },
     {
-     "src": "media/chicago-loop-l-1897-2.jpg",
-     "caption": "Quincy station on Wells Street, part of the Loop since 1897.",
+     "src": "media/history-magna-carta-2.jpg",
+     "caption": "Lincoln Cathedral, keeper of one of the four 1215 copies, in a color print from the 1890s.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/il0385/"
+      "url": "https://www.loc.gov/item/2017659714/"
      }
     },
     {
-     "src": "media/chicago-loop-l-1897-3.jpg",
-     "caption": "Elevated tracks and a signal tower over Wabash Avenue, around 1900.",
+     "src": "media/history-magna-carta-3.jpg",
+     "caption": "An 1895 theater poster imagines Robin Hood defying King John at Runnymede.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2016813808/"
+      "url": "https://www.loc.gov/item/2014636141/"
      }
     }
    ],
    "body": [
-    "Every day, trains screech around a rectangle of steel above downtown Chicago. They have been doing it, in one form or another, since 1897.",
-    "Before then, getting downtown by elevated train was awkward. The first line, on the South Side, began running in 1892, in time to carry crowds headed to the World's Columbian Exposition. Other lines followed. But each one stopped short, at its own station on the edge of the business district. Riders climbed down and finished the trip on foot or by streetcar.",
-    "The obvious fix was to link them. The hard part was getting permission. Owners of buildings along downtown streets did not all want an iron structure, with rumbling trains, outside their windows. There were fights and lawsuits.",
-    "The man who pushed it through was Charles T. Yerkes, a financier who already controlled a large share of the city's streetcars and some of the elevated lines. He won over enough property owners, and the city, to build. His methods have a poor reputation. Accounts describe deception and bribery, and his dealings later helped drive him out of Chicago.",
-    "Still, the structure went up. Engineers ran tracks above Lake Street, Wabash Avenue, Van Buren Street and Wells Street, forming a box about 1.8 miles around. A bridge engineer named John Alexander Low Waddell is credited with the design: a long web of riveted steel standing on columns in the middle of busy streets, with stations perched above the traffic. In 1897, the Union Elevated Railroad opened. Trains from different parts of the city could now come in, circle the heart of downtown, and head back out. Four lines could finally deliver riders close to stores and offices. There was a catch. Yerkes charged the other companies to use his loop, and that cost found its way into fares.",
-    "Many people assume this is why downtown is called the Loop. The story is a little different. The name is usually traced to the loops made by cable cars that turned around downtown before the elevated existed. The big steel ring overhead then made the nickname stick, because you could see its edges just by looking up.",
-    "The new ring also shaped the city around it. The area inside it took its name, and the tracks still mark what many Chicagoans think of as downtown.",
-    "The separate companies did not stay separate forever. In 1911 they were brought together, and by 1913 riders could ride through downtown and transfer between routes. Over the years some stations were rebuilt or removed. There were once twelve on the Loop; now there are eight. Quincy is one of the originals. Today, five train lines use the tracks: Brown, Green, Orange, Pink and Purple.",
-    "More than a century later, the noise is the same complaint it always was. But look up at a train swinging around the corner, and you are watching an 1897 idea still doing its job."
+    "In the summer of 1215, the King of England stood in a meadow beside the Thames and agreed to obey rules. He did not want to. Within weeks, he had found a way out. Yet the document he tried to destroy is still remembered more than 800 years later.",
+    "King John had made many enemies. In 1204 he lost Normandy, and he spent years trying to pay for winning it back. He squeezed money from his barons with heavy taxes, large fees and fines. Then in 1214 his campaign in France collapsed. In May 1215, rebel barons renounced their loyalty to him and took London. John had little choice but to talk. A king who has lost his capital is in a weak position to say no.",
+    "They met at Runnymede, west of the city. On June 15, John's agreement was sealed, not signed, with wax. The result, later called Magna Carta, was mostly about practical complaints: inheritance, debts, fees and the king's officials. It was not a modern constitution or a list of rights for everyone. It was a deal to stop a fight.",
+    "A few lines reached much further. The one now known as clause 39 said that no free man could be seized or imprisoned except by the lawful judgment of his peers or by the law of the land. In 1215, many people were not free men, so the promise was narrower than it sounds. But the idea that a king must follow the law was on parchment. Rulers could be told, in writing, that there were things they were not allowed to do to people on a whim.",
+    "The charter also let a council of barons hold the king to it. John hated that. He asked Pope Innocent III for help, and the pope declared the charter null and void. As a peace treaty, it had failed almost at once. England slid into civil war. Anyone watching in the autumn of 1215 could fairly have said that the charter was finished.",
+    "Then John died in October 1216. His son, Henry III, was only nine. The men governing for the boy needed support, so they reissued the charter with the sharpest parts removed, including the council of barons. A weapon used against the father became a promise offered in the name of the son. They issued it again in 1217, and Henry confirmed a new version in 1225. That is the form that passed into English law.",
+    "Today four copies from 1215 survive. Two are in the British Library, one belongs to Lincoln Cathedral and one to Salisbury Cathedral. In late 2014, the Lincoln copy crossed the Atlantic for an exhibit at the Library of Congress in Washington.",
+    "American colonists had long pointed to Magna Carta when they argued that rulers have limits, especially when they objected to being taxed without representation. John's escape lasted only a little while. The words he tried to cancel kept finding new readers."
    ],
    "minutes": 2,
-   "audio": "media/chicago-loop-l-1897.m4a",
-   "secs": 191
+   "audio": "media/history-magna-carta.m4a",
+   "secs": 182
   },
   {
-   "id": "med-lind-scurvy",
+   "id": "space-cassini-finale",
    "type": "text",
-   "category": "Medicine",
-   "title": "Two Sailors and a Bag of Oranges",
-   "hook": "A ship's surgeon tested six scurvy remedies. One worked. The Navy took 42 years.",
-   "year": "1747\u20131795",
+   "category": "Space",
+   "title": "Why Cassini Dove Into Saturn",
+   "hook": "After 13 years at Saturn, NASA sent its own spacecraft to burn up. On purpose.",
+   "year": "1997\u20132017",
    "added": "2026-12-27",
    "tags": [
-    "scurvy",
-    "james lind",
-    "clinical trial",
-    "vitamin c",
-    "royal navy"
+    "cassini",
+    "saturn",
+    "enceladus",
+    "titan",
+    "nasa"
    ],
    "sources": [
     {
-     "title": "PubMed Central: James Lind and his trial on HMS Salisbury",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC539665"
+     "title": "NASA History: Cassini-Huygens begins its journey",
+     "url": "https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets"
     },
     {
-     "title": "U.S. Naval Institute, Naval History: Finding a Cure for Scurvy",
-     "url": "https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy"
+     "title": "JPL: Cassini ends its historic exploration of Saturn",
+     "url": "https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/"
     },
     {
-     "title": "Science History Institute: Albert Szent-Gy\u00f6rgyi",
-     "url": "https://www.sciencehistory.org/education/scientific-biographies/albert-szent-gyorgyi/"
-    },
-    {
-     "title": "Wikipedia: James Lind",
-     "url": "https://en.wikipedia.org/wiki/James_Lind"
-    },
-    {
-     "title": "Royal College of Surgeons of England: The many forms of sea sickness",
-     "url": "https://rcseng.ac.uk/library-and-publications/library/blog/the-many-forms-of-sea-sickness/"
-    },
-    {
-     "title": "Literary Hub: scurvy, limes and the gimlet",
-     "url": "https://lithub.com/how-trying-to-find-a-cure-for-scurvy-led-to-the-gimlet"
+     "title": "NASA Science: The Moon With the Plume",
+     "url": "https://science.nasa.gov/missions/cassini/the-moon-with-the-plume/"
     }
    ],
-   "lesson": "A good test is only half the job. The result also has to be understood, explained clearly and acted on.",
+   "lesson": "Plan the ending while you still control it. The team used the last of its fuel to protect what it had found.",
    "meta": {
-    "Story": "Two Sailors and a Bag of Oranges",
-    "ID": "med-lind-scurvy",
+    "Story": "Why Cassini Dove Into Saturn",
+    "ID": "space-cassini-finale",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
+    "Type": "Article + gallery \u00b7 Space",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2009633680/); Library of Congress (https://www.loc.gov/item/2015650323/); Library of Congress (https://www.loc.gov/item/2005691174/); Library of Congress (https://www.loc.gov/item/2004670175/)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA14934); NASA (https://images.nasa.gov/details/9710527); NASA (https://images.nasa.gov/details/PIA07232); NASA (https://images.nasa.gov/details/PIA08921)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
    },
    "gallery": [
     {
-     "src": "media/med-lind-scurvy-0.jpg",
-     "caption": "British warships and boats in the attack on Havana, 1762, fifteen years after Lind's trial.",
+     "src": "media/space-cassini-finale-0.jpg",
+     "caption": "Saturn backlit by the Sun, seen by Cassini from inside the planet's shadow.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2009633680/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA14934"
      }
     },
     {
-     "src": "media/med-lind-scurvy-1.jpg",
-     "caption": "An 1854 cutaway of an American man-of-war: a crowded wooden world like the sailing navies.",
+     "src": "media/space-cassini-finale-1.jpg",
+     "caption": "A Titan IVB/Centaur lifts Cassini and Huygens off from Florida in October 1997.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2015650323/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9710527"
      }
     },
     {
-     "src": "media/med-lind-scurvy-2.jpg",
-     "caption": "Workers grading lemons by hand in Lamanda Park, California, 1923.",
+     "src": "media/space-cassini-finale-2.jpg",
+     "caption": "The surface of Titan, returned by the Huygens probe on January 14, 2005.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2005691174/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA07232"
      }
     },
     {
-     "src": "media/med-lind-scurvy-3.jpg",
-     "caption": "Rodney's British fleet defeats a Spanish fleet off Cape St. Vincent, a print of 1780.",
+     "src": "media/space-cassini-finale-3.jpg",
+     "caption": "The plume of Enceladus glows in sunlight as the moon casts a shadow on a Saturn ring.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2004670175/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA08921"
      }
     }
    ],
    "body": [
-    "In the spring of 1747, sailors on a British warship were falling apart. Their gums swelled and bled. They were weak and exhausted. Scurvy was one of the great killers of long voyages, and nobody knew what caused it.",
-    "The ship was HMS Salisbury, patrolling the Bay of Biscay. Its surgeon, James Lind, decided to stop guessing and compare. About eight weeks after leaving port, he picked 12 men with similar cases of scurvy, out of the 30 or 40 who had it. He put them in the same part of the ship and fed them the same basic diet. That detail matters. If everything else matched, then a difference between the men was more likely to come from the one thing he changed.",
-    "Then he divided them into six pairs, and gave each pair something different. One got cider. Another got a weak dose of sulfuric acid, a popular medicine then. Others got vinegar, sea water, or a paste of spices and other ingredients. The last pair got two oranges and a lemon every day.",
-    "The difference was hard to miss, even though the fruit ran out after about six days. The two men eating fruit recovered quickly. One was soon fit for duty, and the other was well enough to help nurse the rest.",
-    "It looks like the end of the story. It wasn't. Lind published his Treatise on the scurvy in 1753, but the experiment took up only a few paragraphs of a very long book. He tried to fit the result into the medical theories of the day, and listed poor diet as just one cause among several. He also boiled citrus juice into a syrup that would keep. Heating destroyed much of the very thing that made it work, so the syrup disappointed.",
-    "The Royal Navy was slow, too. It was a cautious, top-down organization, and other remedies were cheaper. Not until 1795, 42 years after the book, did it order a daily ration of lemon juice for its sailors: three-quarters of an ounce. A physician named Gilbert Blane, who pushed for it, had it mixed into the men's grog so they would actually drink it.",
-    "Scurvy faded from the fleet. The demand was enormous. In 1804 alone, the Navy went looking for 50,000 gallons. By the mid-1800s it had switched from Mediterranean lemons to limes from its Caribbean colonies, which turned out to have much less vitamin C. For the men at sea, a little sour juice in the daily drink had become an ordinary part of life.",
-    "Why fruit worked stayed a mystery for a very long time. In 1928 the scientist Albert Szent-Gy\u00f6rgyi isolated a mysterious acid, and by 1932 it was shown to be vitamin C. He received a Nobel Prize in 1937.",
-    "Lind's trial was tiny, with only two men eating the fruit. Yet it asked the right question in the right way: give similar people different things, and watch what happens. Medicine still works like that today."
+    "On September 15, 2017, a spacecraft that had worked faithfully for nearly 20 years flew straight into Saturn and burned up. Nothing had gone wrong with its aim. The people who built and flew it had chosen this ending.",
+    "Cassini left Cape Canaveral on October 15, 1997, on top of a Titan rocket. It weighed more than 12,000 pounds, too heavy to fly directly to Saturn. So it took the long way, stealing speed from the gravity of Venus twice, then Earth, then Jupiter. The trip lasted about seven years. In the summer of 2004, it fired its way into orbit and became the first spacecraft to circle Saturn. Flying past the planet had been done before. Staying had not.",
+    "It carried a passenger. Huygens, a probe built by the European Space Agency, separated on December 24, 2004. Three weeks later, on January 14, 2005, it dropped through the hazy orange sky of Titan, Saturn's largest moon, and made a soft landing. It sent back hundreds of images from a world no one had ever touched. One of them shows a flat, dim plain scattered with rounded rocks and chunks under a soft orange light.",
+    "Cassini itself kept circling, loop after loop. The mission was supposed to be shorter, but NASA extended it twice, first by two years and then by seven more. Those extra years meant dozens of close passes by the icy moons.",
+    "One of the biggest surprises came early, from a small moon. In early 2005, Cassini's instruments noticed something odd above the south pole of Enceladus. Closer passes confirmed it. Jets of water vapor and ice were spraying into space from long cracks nicknamed tiger stripes. The spray also held organic materials. Later measurements pointed to a global ocean hidden under the ice.",
+    "A tiny frozen moon had become one of the most interesting places to look for life. That created a problem. Cassini was running low on the fuel it used to steer. A dead spacecraft drifting around Saturn might someday strike Enceladus or Titan, and it could still carry hardy microbes from Earth.",
+    "So the team wrote a finale. Starting in April 2017, Cassini made 22 weekly dives through the gap between Saturn and its rings, a place no spacecraft had gone. It got closer views than ever before. The dives were a way to spend a doomed spacecraft well, taking risks that would have been foolish earlier in the mission.",
+    "On the last morning, it turned toward the planet and kept sending data as it fell into the atmosphere. Its thrusters fired to hold the antenna toward Earth for as long as they could. At 4:55 a.m. Pacific time, the signal stopped. An antenna in Canberra, Australia, caught the last of it. It was on its 294th orbit.",
+    "Cassini was gone, but the moons were left clean. Whatever is in the ocean of Enceladus, the next explorers can study it knowing Cassini did not put it there."
    ],
    "minutes": 2,
-   "audio": "media/med-lind-scurvy.m4a",
-   "secs": 161
+   "audio": "media/space-cassini-finale.m4a",
+   "secs": 167
   },
   {
-   "id": "inv-first-phone-call-1876",
+   "id": "inv-kevlar-kwolek",
    "type": "text",
    "category": "Inventions",
-   "title": "Mr. Watson, Come Here",
-   "hook": "Three days after getting a patent, Bell finally heard his machine work.",
-   "year": "1876",
+   "title": "The Cloudy Liquid That Became Kevlar",
+   "hook": "A DuPont chemist's solution looked like a failure. She asked to spin it anyway.",
+   "year": "1964\u20131971",
    "added": "2026-12-27",
    "tags": [
-    "telephone",
-    "alexander graham bell",
-    "elisha gray",
-    "patents",
-    "1876"
+    "kevlar",
+    "kwolek",
+    "dupont",
+    "chemistry",
+    "materials"
    ],
    "sources": [
     {
-     "title": "Library of Congress: Bell's notebook, 1875-1876",
-     "url": "https://www.loc.gov/item/magbell.25300201/"
+     "title": "Science History Institute: Stephanie L. Kwolek",
+     "url": "https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/"
     },
     {
-     "title": "Oxford University Press blog: Bell's first telephone call",
-     "url": "https://blog.oup.com/2012/03/alexander-graham-bell-first-telephone-call/"
+     "title": "PBS NewsHour: Stephanie Kwolek, inventor of Kevlar",
+     "url": "https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar"
     },
     {
-     "title": "Wikipedia: Gray and Bell telephone controversy",
-     "url": "https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy"
+     "title": "Lemelson-MIT: Stephanie Kwolek",
+     "url": "https://lemelson.mit.edu/resources/stephanie-kwolek"
     },
     {
-     "title": "Smithsonian Magazine: Bell at the Centennial Exhibition",
-     "url": "https://www.smithsonianmag.com/smithsonian-institution/everyone-wanted-alexander-graham-bell-to-debut-the-telephone-at-the-philadelphia-centennial-exhibition-he-almost-avoided-it-entirely-180989016/"
+     "title": "Wikipedia: Stephanie Kwolek",
+     "url": "https://en.wikipedia.org/wiki/Stephanie_Kwolek"
     },
     {
-     "title": "Library of Congress Magazine: Inventing Telephones at the Centennial",
-     "url": "https://lcm.loc.gov/issue/may-june-2026/inventing-telephones-at-the-centennial/"
+     "title": "NASA Spinoff: Kevlar in Orion's parachutes",
+     "url": "https://spinoff.nasa.gov/node/10940"
     }
    ],
-   "lesson": "An idea often arrives in more than one mind. Finishing, documenting and showing it can matter as much as thinking of it, and history is rarely as tidy as the legend.",
+   "lesson": "A result that looks wrong is still a result. Test the odd one before you pour it out.",
    "meta": {
-    "Story": "Mr. Watson, Come Here",
-    "ID": "inv-first-phone-call-1876",
+    "Story": "The Cloudy Liquid That Became Kevlar",
+    "ID": "inv-kevlar-kwolek",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Inventions",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/magbell.25300201/); Library of Congress (https://www.loc.gov/item/magbell.27300105/); Library of Congress (https://www.loc.gov/item/2001702133/); Library of Congress (https://www.loc.gov/item/2014645960/)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001); NASA (https://images.nasa.gov/details/1301115); Library of Congress (https://www.loc.gov/item/2026160487/); NASA (https://images.nasa.gov/details/jsc2022e043518)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-kevlar-kwolek-0.jpg",
+     "caption": "Orion's parachutes, rigged with Kevlar lines, lower the Artemis II capsule, April 10, 2026.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001"
+     }
+    },
+    {
+     "src": "media/inv-kevlar-kwolek-1.jpg",
+     "caption": "Kevlar balloon material set up as a target in a NASA impact-test gas gun.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/1301115"
+     }
+    },
+    {
+     "src": "media/inv-kevlar-kwolek-2.jpg",
+     "caption": "A police mannequin wears a lightweight bulletproof vest in 1975.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2026160487/"
+     }
+    },
+    {
+     "src": "media/inv-kevlar-kwolek-3.jpg",
+     "caption": "A 2012 NASA drop test of Orion's parachute system over the Arizona desert.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/jsc2022e043518"
+     }
+    }
+   ],
+   "body": [
+    "In 1965, a chemist at DuPont looked into a flask and saw something that seemed to be a mistake. The liquid was thin and cloudy. A good polymer solution was supposed to be thick and clear, a bit like syrup. Most people would have thrown this one away. She decided to find out what it could do.",
+    "The chemist was Stephanie Kwolek. She had joined DuPont in 1946, planning to work just long enough to pay for medical school. The research turned out to be so interesting that she gave up that plan and made chemistry her life. In 1950 she moved with her group to a DuPont research lab in Wilmington, Delaware. She stayed with the company until 1986.",
+    "Her group had a practical job. In 1964, worried about a future gasoline shortage, DuPont wanted a light, strong fiber that could replace some of the steel in car tires. Lighter tires would mean better mileage. Kwolek worked with long, stiff molecules that were hard to dissolve and fussy to handle. Heat and moisture could spoil her ingredients, so she had to hunt for the right solvent and work at low temperatures.",
+    "To make a fiber, a solution is forced through a device with tiny holes, called a spinneret. When Kwolek brought over her cloudy liquid, the technician who ran the machine, Charles Smullen, did not want it there. It looked as if it had particles in it that would clog the holes. Kwolek knew it could pass through a fine filter. She kept asking, and he finally agreed.",
+    "It spun beautifully. The cloudiness was not dirt. The rod-shaped molecules were lining up side by side inside the liquid, forming what chemists call a liquid crystal. When the solution was spun, that order carried into the fiber. It did not give way easily, the way nylon did. Tests showed something remarkably stiff and strong, far beyond what she had expected. By weight, it is often described as about five times stronger than steel.",
+    "One surprising fiber was not yet something a factory could sell. A team effort followed to turn the discovery into a product. One DuPont colleague who was hunting for better vest material asked for a small sample. DuPont put Kevlar on the market in 1971.",
+    "Since then it has gone into protective vests, tires, ropes, cables, helmets, boats and aircraft. It is prized because it is strong without being heavy, which matters on a person's chest and matters even more on a spacecraft. Kevlar lines also help suspend NASA's Orion capsule under its parachutes as it drops toward the ocean.",
+    "Kwolek received the National Medal of Technology and a place in the National Inventors Hall of Fame. She once said that nothing matched the satisfaction of saving someone's life. She had wanted to be a doctor. In a way she had not planned, her work has helped protect people all the same. The start of it was a cloudy flask that she refused to pour out."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-kevlar-kwolek.m4a",
+   "secs": 182
+  },
+  {
+   "id": "geo-tambora-1815",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Volcano That Stole a Summer",
+   "hook": "A mountain exploded in Indonesia. A year later, it snowed in New England in June.",
+   "year": "1815\u20131816",
+   "added": "2026-12-27",
+   "tags": [
+    "tambora",
+    "volcano",
+    "climate",
+    "1816",
+    "frankenstein"
+   ],
+   "sources": [
+    {
+     "title": "NASA Earth Observatory: Mount Tambora Volcano",
+     "url": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/"
+    },
+    {
+     "title": "NOAA NESDIS: Mount Tambora explosively erupts",
+     "url": "https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815"
+    },
+    {
+     "title": "Smithsonian: Tambora's effects linger",
+     "url": "https://www.smithsonianmag.com/science-nature/200-years-after-tambora-volcano-eruption-unusual-effects-linger-180954918/"
+    },
+    {
+     "title": "UCAR SciEd: Tambora and the Year Without a Summer",
+     "url": "https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer"
+    },
+    {
+     "title": "Mary Shelley's 1831 introduction to Frankenstein",
+     "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/authors-introduction/"
+    }
+   ],
+   "lesson": "Causes can sit half a world away from their effects. When something strange happens at home, the answer may not be local.",
+   "meta": {
+    "Story": "The Volcano That Stole a Summer",
+    "ID": "geo-tambora-1815",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/iss020e006563); NASA (https://images.nasa.gov/details/s26-38-056); Library of Congress (https://www.loc.gov/item/20023173/); Library of Congress (https://www.loc.gov/item/2001702424/)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
    },
    "gallery": [
     {
-     "src": "media/inv-first-phone-call-1876-0.jpg",
-     "caption": "Bell's notebook for March 10, 1876, with a sketch and the famous sentence.",
+     "src": "media/geo-tambora-1815-0.jpg",
+     "caption": "Tambora's huge summit crater, photographed from the International Space Station in 2009.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/magbell.25300201/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss020e006563"
      }
     },
     {
-     "src": "media/inv-first-phone-call-1876-1.jpg",
-     "caption": "Bell's later sketch of what he recalled as his first telephones.",
+     "src": "media/geo-tambora-1815-1.jpg",
+     "caption": "Sumbawa's Sanggar Peninsula and Tambora, seen from the space shuttle in 1988.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/magbell.27300105/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/s26-38-056"
      }
     },
     {
-     "src": "media/inv-first-phone-call-1876-2.jpg",
-     "caption": "The Main Building of the 1876 Centennial Exhibition in Philadelphia.",
+     "src": "media/geo-tambora-1815-2.jpg",
+     "caption": "The frontispiece of Frankenstein, first made for the 1831 edition, in an 1849 printing.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2001702133/"
+      "url": "https://www.loc.gov/item/20023173/"
      }
     },
     {
-     "src": "media/inv-first-phone-call-1876-3.jpg",
-     "caption": "A crowd in Salem, Massachusetts, watches a telephone demonstration linked to Boston, 1877.",
+     "src": "media/geo-tambora-1815-3.jpg",
+     "caption": "Chillon Castle on Lake Geneva, in a color print from around 1900. Mary Shelley spent the summer of 1816 near this lake.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2014645960/"
+      "url": "https://www.loc.gov/item/2001702424/"
      }
     }
    ],
    "body": [
-    "On the evening of March 10, 1876, Alexander Graham Bell shouted a sentence into a mouthpiece. In another room, behind closed doors, his assistant Thomas Watson pressed the receiver to his ear. Nobody knew yet whether words could travel that way.",
-    "\"Mr. Watson, come here, I want to see you,\" Bell had called. Watson came. He said he had heard and understood the words. Bell wrote it all down in his notebook that day, with a sketch of the equipment. The transmitter was a simple-looking thing: a mouthpiece over a cup of liquid, wired to a receiver. As Bell spoke, the sound shook the parts and changed the current in the wire.",
-    "A popular version adds that Bell had just spilled acid and was calling for help. His notebook entry says nothing about a spill. It reads like a lab test: the two men swapped places, Watson read from a book, and Bell reported that the sound was loud but muffled. He caught only a word here and there, until one sentence came through clearly.",
-    "Three days earlier, on March 7, the government had granted Bell a patent. The timing of his application is still argued over. On February 14, Bell's lawyer delivered it to the Patent Office. The same day, an inventor named Elisha Gray filed a caveat, a formal notice that he was working on a similar idea and meant to file for a patent. Gray was an experienced electrical inventor, not a newcomer, and the overlap was no small matter.",
-    "Who got there first? Bell's fee was logged earlier that day, though Gray's side said his papers had arrived early and sat waiting. Years later, the patent examiner swore he had taken money from Bell and shown him Gray's papers. Bell denied it under oath, and the examiner had also sworn the opposite. In the long court fights, the courts sided with Bell. Historians still debate how much Bell may have learned from Gray's work.",
-    "Winning on paper was not the same as convincing the world. That summer, Philadelphia held the Centennial Exhibition, a huge fair for the nation's hundredth birthday. Bell was busy with exams in Boston and nearly stayed home.",
-    "On June 25, tired judges were working through the telegraph exhibits. Brazil's emperor, Dom Pedro the Second, who knew Bell, led them over to try the telephone. Bell spoke lines from Hamlet into the wire. Listening at the other end, the emperor exclaimed that it spoke. The judges crowded in to hear for themselves. The physicist later known as Lord Kelvin reported catching words, too. A machine that had worked between two rooms in a private lab now had witnesses whose opinions carried weight.",
-    "Gray was at the fair too, showing how wires could carry musical tones. He even came to listen to Bell's device.",
-    "The next year Bell was demonstrating the telephone to packed halls. It had all started with a short, practical request to a man one room away, carefully written down the same day."
+    "In April 1815, a mountain on the Indonesian island of Sumbawa tore itself apart. It is the largest volcanic eruption in recorded history. More than a year later, people on the other side of the world were still paying for it, and almost none of them knew why.",
+    "Mount Tambora began rumbling on April 5. Then the great blast came on April 10. It was not a single puff of smoke. About 36 cubic miles of shattered rock and ash burst out. The summit, roughly 13,000 feet high or more, collapsed into its own emptied insides. It left a crater nearly four miles across and more than half a mile deep. Ash from the eruption has been identified hundreds of miles away. Astronauts can still pick out that enormous hole from orbit today, a round scar on a green and brown mountain.",
+    "The toll nearby was terrible. About 11,000 people died in the rush of hot ash and gas. Ash buried roofs until houses fell in, and so much floated on the sea that ships had to push through it. Ruined fields brought hunger, and by some estimates more than 100,000 others died in the years that followed.",
+    "The part that traveled farthest was almost invisible. The blast threw fine particles high into the stratosphere, above the rain that might have washed them out. They spread around the globe and stayed for about two years, turning back some of the sunlight. The planet cooled. A few degrees may not sound like much, but farming depends on warmth arriving on time.",
+    "Then came 1816. In New England, snow fell in June, and freezes struck during the growing season. In Europe, cold and gloomy rain went on and on. Crops failed and food prices climbed. Even oats grew costly, and oats were what horses ran on, so getting around cost more too. People called it the Year Without a Summer. News traveled slowly, and no one then tied the cold to a volcano in Indonesia.",
+    "In Switzerland that summer, a young woman named Mary Godwin, soon to be Mary Shelley, was staying near Lake Geneva with Percy Shelley. Lord Byron was their neighbor. She later remembered a wet, miserable summer that kept them indoors for days. The rain that was ruining harvests across Europe was also shutting a house full of writers inside with one another.",
+    "One evening Byron proposed that they each write a ghost story. At first she could not think of one. Then, lying awake, she saw in her mind a pale student kneeling beside the creature he had put together. That waking vision gave her a beginning. With encouragement, she expanded it, and it grew into Frankenstein.",
+    "Did a volcano write the novel? Not by itself. The talent and the idea were hers. But Tambora's weather may well have kept that group inside, talking, long enough for the challenge to be made. A mountain she never mentioned helped set the scene."
    ],
    "minutes": 2,
-   "audio": "media/inv-first-phone-call-1876.m4a",
-   "secs": 174
-  },
-  {
-   "id": "ocean-franklin-gulf-stream",
-   "type": "text",
-   "category": "Oceans",
-   "title": "The River in the Ocean",
-   "hook": "Mail to America was weeks slow. A Nantucket sea captain knew why.",
-   "year": "1768\u20131978",
-   "added": "2026-12-27",
-   "tags": [
-    "gulf stream",
-    "benjamin franklin",
-    "ocean currents",
-    "maps",
-    "navigation"
-   ],
-   "sources": [
-    {
-     "title": "Library of Congress blog: Charting the Gulf Stream",
-     "url": "https://blogs.loc.gov/maps/2016/01/charting-the-gulf-stream/"
-    },
-    {
-     "title": "Richardson (1980), Woods Hole: The Franklin and Folger charts",
-     "url": "https://www2.whoi.edu/staff/prichardson/wp-content/uploads/sites/75/2018/11/Richardson-1980-The-Benjamin-Franklin-and-Timothy-Folger-charts-of-the-Gulf-Stream.pdf"
-    },
-    {
-     "title": "Founders Online: Franklin to Anthony Todd, October 29, 1768",
-     "url": "https://founders.archives.gov/documents/Franklin/01-15-02-0138"
-    },
-    {
-     "title": "Library of Congress: A chart of the Gulf Stream",
-     "url": "https://www.loc.gov/item/2004627238/"
-    }
-   ],
-   "lesson": "The person with the answer may not be the one with the title. Ask the people who do the work every day, and then make sure the right people actually listen.",
-   "meta": {
-    "Story": "The River in the Ocean",
-    "ID": "ocean-franklin-gulf-stream",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Oceans",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2004627238/); NASA (https://images.nasa.gov/details/sts046-86-064); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001761); Library of Congress (https://www.loc.gov/item/88696412/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
-   },
-   "gallery": [
-    {
-     "src": "media/ocean-franklin-gulf-stream-0.jpg",
-     "caption": "A later printing of Franklin's Gulf Stream chart, with his remarks to navigators, 1786.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2004627238/"
-     }
-    },
-    {
-     "src": "media/ocean-franklin-gulf-stream-1.jpg",
-     "caption": "Florida, the Bahamas and the deep blue Gulf Stream, seen from the space shuttle in 1992.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/sts046-86-064"
-     }
-    },
-    {
-     "src": "media/ocean-franklin-gulf-stream-2.jpg",
-     "caption": "A NASA visualization of surface currents, showing the Gulf Stream's swirls, 2005 to 2007.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001761"
-     }
-    },
-    {
-     "src": "media/ocean-franklin-gulf-stream-3.jpg",
-     "caption": "The first Franklin-Folger chart, dated 1768 by the Library of Congress.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/88696412/"
-     }
-    }
-   ],
-   "body": [
-    "In the 1760s, a letter from England to America often seemed to drag its feet. Mail ships heading west took weeks longer than you would expect, and some merchant ships were beating them. The ocean, it turned out, was not the same in both directions. Somewhere out there, something was holding ships back.",
-    "The man puzzling over this in London was Benjamin Franklin, who was then a deputy postmaster general for the American colonies. He had wondered about slow voyages before. Back in 1746 he had guessed that the spin of the Earth made eastward trips quicker. In 1768, he put the question to a relative who knew the sea: his cousin Timothy Folger, a ship captain from Nantucket.",
-    "Folger had an answer. Nantucket men hunted whales, and whales gathered along the edges of a powerful warm current flowing north and east from the coast of America. Franklin knew it as the Gulf Stream. Whalers crossed it and skirted it so often that they knew its path by heart.",
-    "The British mail captains, Folger explained, were sailing straight into it. In places it pushed against them at around 3 miles an hour, and it could carry a drifting ship 60 to 70 miles in a single day. When the wind died, a ship could actually slide backward. Some crossings stretched to eight, nine or ten weeks. The whalers said they had even met these ships and advised the captains to get out of the current.",
-    "The fix was simple. Know where the river runs, and do not sail against it. Folger sketched the Stream on a chart and added directions for avoiding it. Franklin sent both to the secretary of the British Post Office and suggested copies be given to the mail captains. A chart was printed in London around 1769.",
-    "Then came the frustrating part. The captains largely ignored it. Advice from colonial fishermen did not carry much weight with men who considered themselves professionals.",
-    "Franklin did not drop the subject. Versions of the chart appeared again, including one he published in 1786, showing the current as a broad dark ribbon bending up the American coast and out into the Atlantic. Meanwhile, copies of that first London printing seemed to vanish. For many years it was considered lost.",
-    "In 1978, an oceanographer named Philip Richardson found two copies in the French national library in Paris. A third turned up the next year in London.",
-    "Today satellites can see the Gulf Stream's swirls and loops, which turn out to be far more restless than a neat ribbon. It meanders, throws off great rotating eddies, and shifts from week to week. Instruments on spacecraft can even measure the slight hills and dips in the sea surface that reveal where the water is moving. But the broad river on that old map is recognizably real. It was drawn from what working sailors had noticed, simply because they were out there watching the water."
-   ],
-   "minutes": 2,
-   "audio": "media/ocean-franklin-gulf-stream.m4a",
+   "audio": "media/geo-tambora-1815.m4a",
    "secs": 170
   },
   {
-   "id": "animal-cher-ami",
+   "id": "med-lister-antisepsis",
    "type": "text",
-   "category": "Animals",
-   "title": "The Pigeon Behind the Legend",
-   "hook": "Cher Ami is famous for saving a lost battalion. The records are less certain.",
-   "year": "1918\u20132021",
+   "category": "Medicine",
+   "title": "The Surgeon Who Fought Invisible Germs",
+   "hook": "In 1865 a boy's broken leg was likely to turn deadly. Lister tried something new.",
+   "year": "1865\u20131879",
    "added": "2026-12-27",
    "tags": [
-    "cher ami",
-    "carrier pigeon",
-    "world war i",
-    "lost battalion",
-    "myths"
+    "lister",
+    "antiseptic",
+    "surgery",
+    "germ theory",
+    "carbolic acid"
    ],
    "sources": [
     {
-     "title": "Smithsonian Magazine / National Museum of American History: Cher Ami",
-     "url": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/"
+     "title": "History Today: Lister pioneers antiseptic surgery in Glasgow",
+     "url": "https://www.historytoday.com/archive/lister-pioneers-antiseptic-surgery-glasgow"
     },
     {
-     "title": "Wikipedia: Cher Ami",
-     "url": "https://en.wikipedia.org/wiki/Cher_Ami"
+     "title": "PMC: Lister's 1867 antiseptic system and its reception",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3744349"
     },
     {
-     "title": "National Archives Prologue: The Carrier Pigeons",
-     "url": "https://prologue.blogs.archives.gov/2023/04/05/unsung-heroes-of-world-war-i-the-carrier-pigeons-2/"
+     "title": "Lister: On the Antiseptic Principle (1867)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849"
+    },
+    {
+     "title": "JSTOR Daily: Joseph Lister's antiseptic revolution",
+     "url": "https://daily.jstor.org/joseph-lister-antiseptic-revolution/"
+    },
+    {
+     "title": "Royal College of Physicians and Surgeons of Glasgow: Lister at the Royal Infirmary",
+     "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-gri"
+    },
+    {
+     "title": "Wikipedia: Listerine",
+     "url": "https://en.wikipedia.org/wiki/Listerine"
+    },
+    {
+     "title": "James Lind Library: statistics and the controversy over Lister's antisepsis",
+     "url": "https://www.jameslindlibrary.org/articles/statistics-and-the-british-controversy-about-the-effects-of-joseph-listers-system-of-antisepsis-for-surgery-1867-1890/"
     }
    ],
-   "lesson": "A good story can be partly true. Keep what the evidence shows, say what it does not, and the real animal is still remarkable.",
+   "lesson": "Being right is only the start. A new method spreads when people can see it work and follow it carefully.",
    "meta": {
-    "Story": "The Pigeon Behind the Legend",
-    "ID": "animal-cher-ami",
+    "Story": "The Surgeon Who Fought Invisible Germs",
+    "ID": "med-lister-antisepsis",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/07000386/); Library of Congress (https://www.loc.gov/item/2001706003/); Library of Congress (https://www.loc.gov/item/06045931/); Library of Congress (https://www.loc.gov/item/07000386/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/med-lister-antisepsis-0.jpg",
+     "caption": "An 1881 engraving of a steam spray that misted antiseptic over operations.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/07000386/"
+     }
+    },
+    {
+     "src": "media/med-lister-antisepsis-1.jpg",
+     "caption": "Glasgow Cathedral, with the old Royal Infirmary to its left, in a print from the 1890s.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001706003/"
+     }
+    },
+    {
+     "src": "media/med-lister-antisepsis-2.jpg",
+     "caption": "An 1886 surgical guide shows bowls and bottles set out for antiseptic work.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/06045931/"
+     }
+    },
+    {
+     "src": "media/med-lister-antisepsis-3.jpg",
+     "caption": "Spray devices in an 1881 textbook, including a cheaper version of Lister's apparatus.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/07000386/"
+     }
+    }
+   ],
+   "body": [
+    "In August 1865, an 11-year-old boy named James Greenlees was carried into the Glasgow Royal Infirmary. A cart had run over his leg. The bone had broken and pushed through the skin. In those days, a wound like that could easily rot, and surgeons often cut off the limb to save the life. Even then, the patient might not survive.",
+    "His surgeon, Joseph Lister, had another idea. Hospital wards then were dangerous places. Wounds turned foul, and fevers spread. A patient could come through an operation and then die days later from what had crept into the cut. Many doctors blamed bad air. Lister had been reading the work of the French scientist Louis Pasteur, who showed that tiny living things could make matter ferment and spoil. What if the same kind of thing was getting into wounds? Nobody could see it happen, but it would explain a great deal.",
+    "If so, the answer was to kill it before it took hold. Lister chose carbolic acid. On August 12 he put the boy to sleep with chloroform, cleaned the wound, and covered it with a dressing soaked in the chemical. Then he kept renewing the dressing and watched. Carbolic acid is harsh stuff, but the goal was clear: a barrier between the open bone and anything living that might reach it.",
+    "The leg did not turn bad. After six weeks, James went home recovered, with his leg saved. One patient does not prove a method. It does give a reason to try again.",
+    "Lister tried the method on more patients and, in 1867, published his cases in The Lancet, a leading medical journal. Later that year he reported that for nine months his wards had not had a single case of three dreaded hospital infections. By his own 1870 count, deaths after amputation fell from about 45 percent to 15 percent, though the numbers were small and critics disputed them.",
+    "You might expect surgeons to rush to copy him. Many did not. The method was fussy, his explanations could be hard to follow, and the idea of invisible germs was new. Some tried bits of it and gave up. Historians say nearly every part of his system was argued over. Lister kept refining it, adding careful hand washing, clean instruments and, for a time, a fine carbolic spray that filled the air around the operation.",
+    "Gradually the principle won. Lister's own skill helped. He operated in front of other doctors, so that they could watch the method work. Modern surgery goes further and tries to keep germs out altogether, but it grew from the same insight.",
+    "Lister was later made a baron. His name also turned up somewhere he might not have expected. In 1879 in St. Louis, Joseph Lawrence made an antiseptic and called it Listerine in his honor. It was first meant to help surgeons. Today it is still on bathroom shelves, a small everyday reminder of a man who taught doctors to fear what they could not see."
+   ],
+   "minutes": 2,
+   "audio": "media/med-lister-antisepsis.m4a",
+   "secs": 159
+  },
+  {
+   "id": "animal-turtle-egg-rescue-2010",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Turtle Eggs That Rode to Florida",
+   "hook": "Oil was waiting in the Gulf. So rescuers moved thousands of turtle eggs to NASA.",
+   "year": "2010",
+   "added": "2026-12-27",
+   "tags": [
+    "sea turtles",
+    "loggerhead",
+    "oil spill",
+    "rescue",
+    "nasa"
+   ],
+   "sources": [
+    {
+     "title": "U.S. Department of the Interior: hatchlings relocated from the Gulf",
+     "url": "https://www.doi.gov/news/pressreleases/Sea-turtle-hatchlings-relocated-from-the-Gulf"
+    },
+    {
+     "title": "NBC News: Turtle egg rescue at space center",
+     "url": "https://www.nbcnews.com/id/wbna39065927"
+    },
+    {
+     "title": "Audubon: Was the sea turtle rescue a success?",
+     "url": "https://audubon.org/news/was-sea-turtle-rescue-operation-gulf-success"
+    },
+    {
+     "title": "NASA: eggs arrive at Kennedy Space Center",
+     "url": "https://images.nasa.gov/details/2010-4135"
+    },
+    {
+     "title": "Scientific American: Turtle rescue plan after the Gulf spill",
+     "url": "https://www.scientificamerican.com/article/good-news-after-the-gulf-spill/"
+    }
+   ],
+   "lesson": "Sometimes a risky plan is better than a sure loss. Say what you don't know, and act with care anyway.",
+   "meta": {
+    "Story": "The Turtle Eggs That Rode to Florida",
+    "ID": "animal-turtle-egg-rescue-2010",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Animals",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2016651603/); Library of Congress (https://www.loc.gov/item/2014697657/); Library of Congress (https://www.loc.gov/item/2023637928/); Library of Congress (https://www.loc.gov/item/2014715433/)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/2010-4191); NASA (https://images.nasa.gov/details/2010-4135); NASA (https://images.nasa.gov/details/2010-4013); NASA (https://images.nasa.gov/details/2010-4249)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/animal-cher-ami-0.jpg",
-     "caption": "Soldiers show a U.S. Army pigeon's wing with its identification stamp, 1918. Not Cher Ami.",
+     "src": "media/animal-turtle-egg-rescue-2010-0.jpg",
+     "caption": "Loggerhead hatchlings break out of their eggs at Kennedy Space Center, July 2010.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2016651603/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4191"
      }
     },
     {
-     "src": "media/animal-cher-ami-1.jpg",
-     "caption": "French soldiers load baskets of carrier pigeons onto a train at Dunkirk.",
+     "src": "media/animal-turtle-egg-rescue-2010-1.jpg",
+     "caption": "Foam boxes of turtle eggs from Gulf beaches arrive by truck in Florida, July 2010.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2014697657/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4135"
      }
     },
     {
-     "src": "media/animal-cher-ami-2.jpg",
-     "caption": "A soldier tends a mobile pigeon loft built on a wagon.",
+     "src": "media/animal-turtle-egg-rescue-2010-2.jpg",
+     "caption": "Nest boxes incubate in a climate-controlled room at Kennedy, July 2010.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2023637928/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4013"
      }
     },
     {
-     "src": "media/animal-cher-ami-3.jpg",
-     "caption": "Japanese army pigeon troops release birds beside their baskets, about 1922.",
+     "src": "media/animal-turtle-egg-rescue-2010-3.jpg",
+     "caption": "Workers release hatchlings at night on Playalinda Beach, August 2010.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2014715433/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/2010-4249"
      }
     }
    ],
    "body": [
-    "In October 1918, a small gray bird with a shattered leg became one of the most famous heroes of the First World War. The story you may have heard is stirring. The true one is a little stranger.",
-    "Armies in that war relied on homing pigeons. Telephone wires could be cut, and runners could be shot. A pigeon released from the front would simply fly home to its loft, carrying a note in a tiny capsule. Crews in airplanes released them to report what they had seen. Tank crews used them to say how far they had advanced. Near the front, they traveled with the troops in mobile lofts, some made from converted wagons or even double-decker buses.",
-    "Early that October, in the Argonne forest of France, a group of American soldiers under Major Charles Whittlesey was cut off and surrounded. It became known as the Lost Battalion. By one count there were about 554 men. Then, on October 4th, American artillery began falling on them by mistake.",
-    "Whittlesey sent word back by pigeon. The note gave their position and ended with a plea: \"For heaven's sake stop it.\" The shelling eventually stopped. Help reached the survivors on the night of October 7th, and only about 194 men walked out.",
-    "The legend says Cher Ami, French for \"dear friend,\" carried that note through a storm of fire, arriving shot through the breast with the capsule dangling from a ruined leg. The bird's wounds were real. Cher Ami lived through them for months and died in June 1919. The Signal Corps gave the body to the Smithsonian, where it was mounted and put on display in 1921. Generations of visitors have stopped to look at the little one-legged bird and heard how it saved nearly two hundred men.",
-    "But when historians looked for proof that this pigeon carried that message, they could not find it. Even in 1920, a Signal Corps officer admitted he had no record showing it. Some researchers think Cher Ami was wounded on a different flight later that month. Newspaper accounts after the war added dramatic details, and the deeds of other injured birds may have been folded into one. That does not mean anyone's courage was invented. The soldiers in the ravine were real, the friendly fire was real, and so was the message. The weak link is the name on the bird that carried it.",
-    "There was one more surprise. Army records had listed Cher Ami as a hen, yet the museum called the bird a male for a century. In 2021, scientists tested its DNA and settled it: Cher Ami was male.",
-    "So what is left? A commander's plea that really did fly out of that forest, and a pigeon that really did come home badly hurt. We cannot be sure they are the same flight. Both still happened. And far from the headlines, many other birds quietly did the same dangerous work, with no museum case and no name anyone remembers."
+    "In the summer of 2010, baby sea turtles on the Gulf Coast were about to crawl out of the sand and head straight into an oil spill. The turtles had no way to know. The people watching the beaches did, and they had only a short time to decide what to do about it.",
+    "That April, the Deepwater Horizon drilling rig had exploded. Oil poured into the Gulf of Mexico for months. Meanwhile, it was nesting season, and female sea turtles had done what they always do. They had hauled themselves up the beaches of Florida and Alabama, buried their eggs in warm sand and gone back to sea. The eggs incubate on their own. No parent comes back to help.",
+    "A hatchling's first job is to reach the water and swim. Here, that meant swimming into crude oil. So wildlife agencies agreed on something drastic. They would dig up the nests before the eggs hatched and move them to the other side of Florida. It was something no one would choose to do in a normal year, because nests are usually best left exactly where the mother put them.",
+    "Moving turtle eggs is delicate work, and a rough ride could do harm. Each nest was lifted by hand and packed with moist sand into a foam box. The sand kept the eggs cushioned and damp on the road. FedEx donated trucks that could ride gently and hold a steady temperature. The destination was an unusual one for a nursery: NASA's Kennedy Space Center, beside a wildlife refuge on the Atlantic coast. There, in a guarded, climate-controlled building, the boxes waited. Biologists and hatchery workers checked on them while nature did the rest.",
+    "Then the sand began to stir. Little flippers pushed up past broken shells. At night, workers carried hatchlings to dark Atlantic beaches and let them scramble for the surf, far from the oil. From there the turtles were on their own, as hatchlings always are.",
+    "By the end of the summer, more than 270 nests holding upwards of 25,000 eggs had made the trip. Nearly 15,000 hatchlings reached the sea. Most were loggerheads, along with some green turtles and rare Kemp's ridleys. Planners had braced for many more nests, but once the Gulf was judged safe, the shipments stopped.",
+    "Was it a success? The honest answer has two parts. Many animals that would likely have met the oil did not. But some scientists worried that sea turtles learn the magnetic signature of their home beach while still in the egg. Moving them might confuse their sense of direction. The hatchlings were not marked, so nobody can follow them. What became of them in the open ocean is unknown.",
+    "The rescuers knew the plan was imperfect. They also knew what was in the water. Faced with a likely disaster and an uncertain remedy, they chose the remedy. Thousands of small turtles got at least a chance at a clean start."
    ],
    "minutes": 2,
-   "audio": "media/animal-cher-ami.m4a",
-   "secs": 187
+   "audio": "media/animal-turtle-egg-rescue-2010.m4a",
+   "secs": 195
+  },
+  {
+   "id": "lego-juno-figures",
+   "type": "text",
+   "category": "LEGO",
+   "title": "The Three Toy Figures at Jupiter",
+   "hook": "In 2011, three tiny LEGO figures left Earth. In 2016, they reached Jupiter.",
+   "year": "2011\u20132016",
+   "added": "2026-12-27",
+   "tags": [
+    "lego",
+    "juno",
+    "jupiter",
+    "nasa",
+    "galileo"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Galileo discovers Jupiter's moons",
+     "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons"
+    },
+    {
+     "title": "JPL: Juno spacecraft to carry three figurines",
+     "url": "https://www.jpl.nasa.gov/news/juno-spacecraft-to-carry-three-figurines-to-jupiter-orbit/"
+    },
+    {
+     "title": "Space.com: LEGO minifigures fly on Juno",
+     "url": "https://www.space.com/33337-lego-minifigures-fly-on-juno.html"
+    },
+    {
+     "title": "NASA: Juno launch photo and caption",
+     "url": "https://images.nasa.gov/details/KSC-2011-6306"
+    },
+    {
+     "title": "NASA/JPL: LEGO figurines aboard Juno",
+     "url": "https://images.nasa.gov/details/PIA14413"
+    },
+    {
+     "title": "NASA Science: Juno mission",
+     "url": "https://science.nasa.gov/mission/juno/"
+    }
+   ],
+   "lesson": "A small, friendly detail can open the door to a hard subject. Give people something they can picture, then show them the rest.",
+   "meta": {
+    "Story": "The Three Toy Figures at Jupiter",
+    "ID": "lego-juno-figures",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 LEGO",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA14413); NASA (https://images.nasa.gov/details/KSC-2011-6306); NASA (https://images.nasa.gov/details/PIA13934); Kevin M. Gill / NASA \u00b7 CC BY (https://images.nasa.gov/details/PIA22946)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/lego-juno-figures-0.jpg",
+     "caption": "The Jupiter, Juno and Galileo figurines mounted aboard the Juno spacecraft.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA14413"
+     }
+    },
+    {
+     "src": "media/lego-juno-figures-1.jpg",
+     "caption": "Juno lifts off on an Atlas V rocket from Florida, August 5, 2011.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-2011-6306"
+     }
+    },
+    {
+     "src": "media/lego-juno-figures-2.jpg",
+     "caption": "Technicians below the Juno spacecraft as it is readied for launch vibration tests, 2011.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA13934"
+     }
+    },
+    {
+     "src": "media/lego-juno-figures-3.jpg",
+     "caption": "Jupiter's Great Red Spot and southern half, imaged by Juno in February 2019.",
+     "credit": {
+      "label": "Kevin M. Gill / NASA \u00b7 CC BY",
+      "url": "https://images.nasa.gov/details/PIA22946"
+     }
+    }
+   ],
+   "body": [
+    "Hundreds of millions of miles from the nearest toy box, three little figures set out for Jupiter with their round heads and hooked hands. They are about an inch and a half tall, small enough to hide in a closed hand. They left Earth in 2011 on a one-way trip.",
+    "They rode aboard Juno, a NASA spacecraft built to study the largest planet in our solar system. The figures were part of a partnership between NASA and the LEGO Group. The goal was simple: get children curious about science, technology, engineering and math. A spacecraft full of instruments can be hard to explain. A little person holding a tool is not.",
+    "Ordinary plastic toys were not what flew. Space is a harsh place, and everything riding on a spacecraft has to meet strict rules. The LEGO Group made these three from spacecraft-grade aluminum, under a special agreement with NASA. They are toys in shape, but flight hardware in material.",
+    "Each one is a character. The first is the Roman god Jupiter, holding a lightning bolt. The second is Juno, his wife, holding a magnifying glass. The third is Galileo Galilei, the Italian scientist, with his telescope. In 1610, Galileo turned a telescope on Jupiter and found moons circling it. It was a world-changing sight, because it showed that not everything in the sky circles Earth. Sending him to see the planet up close has a nice justice to it.",
+    "The choice of Juno for the spacecraft has a story behind it. In the old myth, Jupiter drew a veil of clouds around himself to hide his mischief. Juno could see through the clouds. The real Juno was built for a similar job: to look beneath Jupiter's thick clouds and learn what the planet is like inside. Scientists wanted to know how the giant formed, and whether something solid sits at its center.",
+    "On August 5, 2011, an Atlas V rocket carried Juno and its tiny passengers off from Cape Canaveral. The trip took almost five years. The spacecraft runs on sunlight, collected by three very long solar panels, even though the Sun is far weaker out there. Those panels give Juno its familiar shape, like a windmill with three blades.",
+    "On July 4, 2016, Juno fired its main engine to slow down, and Jupiter's gravity caught it. Since then its instruments have studied the planet's atmosphere and magnetic field, and its camera has sent back swirling storms, including cyclones near the poles that people had never seen so clearly. As of late 2026, NASA still listed the mission as active.",
+    "Think of what that means for a child who builds with bricks. The same kind of figure that stands on the bedroom floor has crossed the solar system.",
+    "Back on Earth, children were invited to build their own space missions out of bricks. The figures had done their real job by then. A distant, difficult planet, too big and too strange to imagine easily, had become a place where you could picture someone standing."
+   ],
+   "minutes": 2,
+   "audio": "media/lego-juno-figures.m4a",
+   "secs": 194
   }
  ]
 }

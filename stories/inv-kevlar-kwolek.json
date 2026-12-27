@@ -1,0 +1,104 @@
+{
+  "id": "inv-kevlar-kwolek",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Cloudy Liquid That Became Kevlar",
+  "hook": "A DuPont chemist's solution looked like a failure. She asked to spin it anyway.",
+  "year": "1964–1971",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "kevlar",
+    "kwolek",
+    "dupont",
+    "chemistry",
+    "materials"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Science History Institute: Stephanie L. Kwolek",
+      "url": "https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/"
+    },
+    {
+      "title": "PBS NewsHour: Stephanie Kwolek, inventor of Kevlar",
+      "url": "https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar"
+    },
+    {
+      "title": "Lemelson-MIT: Stephanie Kwolek",
+      "url": "https://lemelson.mit.edu/resources/stephanie-kwolek"
+    },
+    {
+      "title": "Wikipedia: Stephanie Kwolek",
+      "url": "https://en.wikipedia.org/wiki/Stephanie_Kwolek"
+    },
+    {
+      "title": "NASA Spinoff: Kevlar in Orion's parachutes",
+      "url": "https://spinoff.nasa.gov/node/10940"
+    }
+  ],
+  "lesson": "A result that looks wrong is still a result. Test the odd one before you pour it out.",
+  "claims": [
+    "Kwolek joined DuPont in Buffalo in 1946 meaning to save for medical school; moved to the Pioneering Research Laboratory in Wilmington in 1950 (https://en.wikipedia.org/wiki/Stephanie_Kwolek; https://lemelson.mit.edu/resources/stephanie-kwolek)",
+    "In 1964 her group sought a light, strong fiber to replace steel in tires, anticipating a gasoline shortage (https://en.wikipedia.org/wiki/Stephanie_Kwolek; https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar)",
+    "In 1965 her solution was thin and cloudy, the kind usually discarded (https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/; https://lemelson.mit.edu/resources/stephanie-kwolek; https://en.wikipedia.org/wiki/Stephanie_Kwolek)",
+    "A technician, Charles Smullen, was reluctant to spin it for fear it would clog the spinneret; she persuaded him (https://en.wikipedia.org/wiki/Stephanie_Kwolek; https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar)",
+    "Fiber about five times stronger than steel by weight (https://lemelson.mit.edu/resources/stephanie-kwolek; https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/)",
+    "Joe Rivers, working on fibers for vests, asked for a sample (https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar); Kevlar first marketed 1971 (https://lemelson.mit.edu/resources/stephanie-kwolek)",
+    "Uses include protective vests, tires, ropes and cables (https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/; https://lemelson.mit.edu/resources/stephanie-kwolek)",
+    "Orion parachute suspension lines, risers and vent hoop use Kevlar (https://spinoff.nasa.gov/node/10940)",
+    "National Inventors Hall of Fame 1995, National Medal of Technology 1996; 28 patents named (https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/; https://www.pbs.org/newshour/show/the-life-and-achievements-of-chemist-stephanie-kwolek-inventor-of-kevlar); died 2014 (https://lemelson.mit.edu/resources/stephanie-kwolek)"
+  ],
+  "body": [
+    "In 1965, a chemist at DuPont looked into a flask and saw something that seemed to be a mistake. The liquid was thin and cloudy. A good polymer solution was supposed to be thick and clear, a bit like syrup. Most people would have thrown this one away. She decided to find out what it could do.",
+    "The chemist was Stephanie Kwolek. She had joined DuPont in 1946, planning to work just long enough to pay for medical school. The research turned out to be so interesting that she gave up that plan and made chemistry her life. In 1950 she moved with her group to a DuPont research lab in Wilmington, Delaware. She stayed with the company until 1986.",
+    "Her group had a practical job. In 1964, worried about a future gasoline shortage, DuPont wanted a light, strong fiber that could replace some of the steel in car tires. Lighter tires would mean better mileage. Kwolek worked with long, stiff molecules that were hard to dissolve and fussy to handle. Heat and moisture could spoil her ingredients, so she had to hunt for the right solvent and work at low temperatures.",
+    "To make a fiber, a solution is forced through a device with tiny holes, called a spinneret. When Kwolek brought over her cloudy liquid, the technician who ran the machine, Charles Smullen, did not want it there. It looked as if it had particles in it that would clog the holes. Kwolek knew it could pass through a fine filter. She kept asking, and he finally agreed.",
+    "It spun beautifully. The cloudiness was not dirt. The rod-shaped molecules were lining up side by side inside the liquid, forming what chemists call a liquid crystal. When the solution was spun, that order carried into the fiber. It did not give way easily, the way nylon did. Tests showed something remarkably stiff and strong, far beyond what she had expected. By weight, it is often described as about five times stronger than steel.",
+    "One surprising fiber was not yet something a factory could sell. A team effort followed to turn the discovery into a product. One DuPont colleague who was hunting for better vest material asked for a small sample. DuPont put Kevlar on the market in 1971.",
+    "Since then it has gone into protective vests, tires, ropes, cables, helmets, boats and aircraft. It is prized because it is strong without being heavy, which matters on a person's chest and matters even more on a spacecraft. Kevlar lines also help suspend NASA's Orion capsule under its parachutes as it drops toward the ocean.",
+    "Kwolek received the National Medal of Technology and a place in the National Inventors Hall of Fame. She once said that nothing matched the satisfaction of saving someone's life. She had wanted to be a doctor. In a way she had not planned, her work has helped protect people all the same. The start of it was a cloudy flask that she refused to pour out."
+  ],
+  "gallery": [
+    {
+      "caption": "Orion's parachutes, rigged with Kevlar lines, lower the Artemis II capsule, April 10, 2026.",
+      "photo": "/home/user/work/photos/inv-kevlar-kwolek-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001"
+      },
+      "license": "Public domain",
+      "author": "NASA/Josh Valcarcel"
+    },
+    {
+      "caption": "Kevlar balloon material set up as a target in a NASA impact-test gas gun.",
+      "photo": "/home/user/work/photos/inv-kevlar-kwolek-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/1301115"
+      },
+      "license": "Public domain",
+      "author": "NASA/Emmett Given"
+    },
+    {
+      "caption": "A police mannequin wears a lightweight bulletproof vest in 1975.",
+      "photo": "/home/user/work/photos/inv-kevlar-kwolek-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2026160487/"
+      },
+      "license": "Public domain",
+      "author": "Thomas J. O'Halloran, U.S. News & World Report Collection"
+    },
+    {
+      "caption": "A 2012 NASA drop test of Orion's parachute system over the Arizona desert.",
+      "photo": "/home/user/work/photos/inv-kevlar-kwolek-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/jsc2022e043518"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}

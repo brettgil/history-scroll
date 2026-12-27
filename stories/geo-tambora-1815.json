@@ -1,0 +1,104 @@
+{
+  "id": "geo-tambora-1815",
+  "type": "text",
+  "category": "Geography",
+  "title": "The Volcano That Stole a Summer",
+  "hook": "A mountain exploded in Indonesia. A year later, it snowed in New England in June.",
+  "year": "1815–1816",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "tambora",
+    "volcano",
+    "climate",
+    "1816",
+    "frankenstein"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA Earth Observatory: Mount Tambora Volcano",
+      "url": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/"
+    },
+    {
+      "title": "NOAA NESDIS: Mount Tambora explosively erupts",
+      "url": "https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815"
+    },
+    {
+      "title": "Smithsonian: Tambora's effects linger",
+      "url": "https://www.smithsonianmag.com/science-nature/200-years-after-tambora-volcano-eruption-unusual-effects-linger-180954918/"
+    },
+    {
+      "title": "UCAR SciEd: Tambora and the Year Without a Summer",
+      "url": "https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer"
+    },
+    {
+      "title": "Mary Shelley's 1831 introduction to Frankenstein",
+      "url": "https://pressbooks.library.torontomu.ca/frankenstein/chapter/authors-introduction/"
+    }
+  ],
+  "lesson": "Causes can sit half a world away from their effects. When something strange happens at home, the answer may not be local.",
+  "claims": [
+    "Rumbling April 5, climax April 10, 1815; largest eruption in recorded history (https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/; https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815; https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer)",
+    "About 36 cubic miles of rock and ash; summit about 13,000 feet collapsed; caldera about 3.7 miles across and 3,600 feet deep (https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/)",
+    "Height figures differ: NOAA says about 14,100 feet to just under 10,000 (https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815); NASA says about 13,100 feet peak (https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/)",
+    "Ash collapsed houses and floated in the sea so ships had to plow through (https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer); ash found at least 808 miles away (https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/); oats and travel costs rose (https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer)",
+    "About 11,000 killed by pyroclastic flows; more than 100,000 more from hunger, by estimates (https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815; https://www.smithsonianmag.com/science-nature/200-years-after-tambora-volcano-eruption-unusual-effects-linger-180954918/)",
+    "Aerosols reached the stratosphere and stayed about two years, blocking sunlight (https://www.smithsonianmag.com/science-nature/200-years-after-tambora-volcano-eruption-unusual-effects-linger-180954918/; https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer)",
+    "1816: snow in New England in June (https://www.smithsonianmag.com/science-nature/200-years-after-tambora-volcano-eruption-unusual-effects-linger-180954918/); NOAA worksheet says July (https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815); cold rains in Europe, crop failures, food shortages (https://scied.ucar.edu/shortcontent/mount-tambora-and-year-without-summer; https://www.nesdis.noaa.gov/news/day-history-mount-tambora-explosively-erupts-1815)",
+    "Mary Shelley: 'a wet, ungenial summer' near Lord Byron; Byron's ghost story challenge; waking dream (https://pressbooks.library.torontomu.ca/frankenstein/chapter/authors-introduction/)",
+    "The link between the eruption and Frankenstein is indirect: Shelley did not mention a volcano (inference from her introduction, https://pressbooks.library.torontomu.ca/frankenstein/chapter/authors-introduction/)"
+  ],
+  "body": [
+    "In April 1815, a mountain on the Indonesian island of Sumbawa tore itself apart. It is the largest volcanic eruption in recorded history. More than a year later, people on the other side of the world were still paying for it, and almost none of them knew why.",
+    "Mount Tambora began rumbling on April 5. Then the great blast came on April 10. It was not a single puff of smoke. About 36 cubic miles of shattered rock and ash burst out. The summit, roughly 13,000 feet high or more, collapsed into its own emptied insides. It left a crater nearly four miles across and more than half a mile deep. Ash from the eruption has been identified hundreds of miles away. Astronauts can still pick out that enormous hole from orbit today, a round scar on a green and brown mountain.",
+    "The toll nearby was terrible. About 11,000 people died in the rush of hot ash and gas. Ash buried roofs until houses fell in, and so much floated on the sea that ships had to push through it. Ruined fields brought hunger, and by some estimates more than 100,000 others died in the years that followed.",
+    "The part that traveled farthest was almost invisible. The blast threw fine particles high into the stratosphere, above the rain that might have washed them out. They spread around the globe and stayed for about two years, turning back some of the sunlight. The planet cooled. A few degrees may not sound like much, but farming depends on warmth arriving on time.",
+    "Then came 1816. In New England, snow fell in June, and freezes struck during the growing season. In Europe, cold and gloomy rain went on and on. Crops failed and food prices climbed. Even oats grew costly, and oats were what horses ran on, so getting around cost more too. People called it the Year Without a Summer. News traveled slowly, and no one then tied the cold to a volcano in Indonesia.",
+    "In Switzerland that summer, a young woman named Mary Godwin, soon to be Mary Shelley, was staying near Lake Geneva with Percy Shelley. Lord Byron was their neighbor. She later remembered a wet, miserable summer that kept them indoors for days. The rain that was ruining harvests across Europe was also shutting a house full of writers inside with one another.",
+    "One evening Byron proposed that they each write a ghost story. At first she could not think of one. Then, lying awake, she saw in her mind a pale student kneeling beside the creature he had put together. That waking vision gave her a beginning. With encouragement, she expanded it, and it grew into Frankenstein.",
+    "Did a volcano write the novel? Not by itself. The talent and the idea were hers. But Tambora's weather may well have kept that group inside, talking, long enough for the challenge to be made. A mountain she never mentioned helped set the scene."
+  ],
+  "gallery": [
+    {
+      "caption": "Tambora's huge summit crater, photographed from the International Space Station in 2009.",
+      "photo": "/home/user/work/photos/geo-tambora-1815-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/iss020e006563"
+      },
+      "license": "Public domain",
+      "author": "NASA/Johnson Space Center"
+    },
+    {
+      "caption": "Sumbawa's Sanggar Peninsula and Tambora, seen from the space shuttle in 1988.",
+      "photo": "/home/user/work/photos/geo-tambora-1815-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/s26-38-056"
+      },
+      "license": "Public domain",
+      "author": "NASA/Johnson Space Center"
+    },
+    {
+      "caption": "The frontispiece of Frankenstein, first made for the 1831 edition, in an 1849 printing.",
+      "photo": "/home/user/work/photos/geo-tambora-1815-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/20023173/"
+      },
+      "license": "Public domain",
+      "author": "Theodor von Holst (artist)"
+    },
+    {
+      "caption": "Chillon Castle on Lake Geneva, in a color print from around 1900. Mary Shelley spent the summer of 1816 near this lake.",
+      "photo": "/home/user/work/photos/geo-tambora-1815-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2001702424/"
+      },
+      "license": "Public domain",
+      "author": "Detroit Publishing Co."
+    }
+  ]
+}

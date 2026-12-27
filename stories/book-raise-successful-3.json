@@ -1,0 +1,64 @@
+{
+  "id": "book-raise-successful-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Build Independence",
+  "hook": "Don't do for children what they can learn to do themselves.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "parenting",
+    "independence",
+    "children",
+    "life skills",
+    "money",
+    "family"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+      "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+      "title": "How she raised three daughters (NZ Herald)",
+      "url": "https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4"
+    },
+    {
+      "title": "Secrets for raising leaders (Fortune)",
+      "url": "https://fortune.com/longform/esther-wojcicki-raising-leaders/"
+    },
+    {
+      "title": "Her parenting approach (Quartz)",
+      "url": "https://qz.com/1613252/esther-wojcicki-raised-two-tech-ceos-and-a-college-professor-whats-her-secret"
+    },
+    {
+      "title": "Parent autonomy support meta-analysis (Vasquez et al.)",
+      "url": "https://link.springer.com/doi/10.1007/s10648-015-9329-z"
+    }
+  ],
+  "claims": [
+    "Her daughters sold lemons from a neighbor's tree door to door, shopped on a budget; she showed them compound interest in grade school; they were called the lemon girls (https://fortune.com/longform/esther-wojcicki-raising-leaders/)",
+    "Susan and Janet walked to the corner shop alone at ages five and four (https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4)",
+    "She says they swam at 18 months (https://qz.com/1613252/esther-wojcicki-raised-two-tech-ceos-and-a-college-professor-whats-her-secret)",
+    "Autonomy support is associated with better psychosocial outcomes, in correlational research (https://link.springer.com/doi/10.1007/s10648-015-9329-z)"
+  ],
+  "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Build Independence",
+  "story": "Independence is the third part of TRICK, and Wojcicki starts it early. She believes children can usually do more than adults expect. They can help cook, pack a bag, handle small sums of money and solve some of their own problems. Each success gives them evidence that they are capable.\n\nThe hard part is for the adult. It is faster to tie the shoe, fix the homework or phone the coach yourself. She criticizes \"snowplow\" parents who push every obstacle out of the way. A child who never meets a small difficulty has no practice for a large one. So teach the skill, step back and allow a clumsy first try. Let them be bored sometimes and find their own project.\n\nThe general idea fits research linking support for children's autonomy with motivation and well-being, though those studies show associations and not proof.\n\nHer own examples need care. She says her daughters could swim at 18 months and went to a corner shop alone at about four and five. Please don't treat those ages as targets. Small children can drown even after lessons, and they need close supervision. Traffic, neighborhoods and local law have their own say. Some children, including many with disabilities, need more support and a different timetable.\n\nMoney is one place to practice. A small allowance, spent freely within agreed rules, lets a child run out and learn from it while the stakes are low.\n\nChoose the next small step your child is ready for, make it safe to fail, and then watch what happens. Independence grows by stages, and help is still allowed.",
+  "lesson": "Teach a skill, then step back far enough for the child to use it. Raise responsibility gradually and keep safety in adult hands.",
+  "try": "Pick one thing you usually do for a child. Teach it this week, then let them do it imperfectly.",
+  "art": "raise-successful/steps",
+  "anecdote": {
+    "title": "The lemon girls",
+    "fromBook": true,
+    "text": "The three Wojcicki sisters grew up in Palo Alto, California, with a mother who expected them to manage real things. Money was one of them. She had them budget and shop for items on the family's needs, and while they were still in grade school she showed them a chart of compound interest, the way savings can grow on top of earlier growth.\n\nA neighbor had a lemon tree. The girls picked up the business opportunity and sold lemons door to door, so many that they became known as the lemon girls. It was a tiny venture, with real customers, real refusals and real coins to count.\n\nStories like this are easy to read backward. Susan went on to become one of Google's first employees and later led YouTube. Anne co-founded the genetics company 23andMe. Janet built an academic career studying children's health. It is tempting to draw a straight line from the lemons to all of that.\n\nThe line is not so straight. Plenty of children sell lemons and do not become executives. These sisters also had educated parents, a university community and a place in Silicon Valley just as it took off. Page and Brin, Google's founders, famously rented space from Susan in the company's early days.\n\nWhat the lemons can fairly show is something modest. Children given a real task, with room to run it, get to practice planning, speaking to strangers and handling a no. Those are worth having whatever job comes later."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}
