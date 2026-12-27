@@ -1,0 +1,98 @@
+{
+  "id": "geo-yellowstone-1872",
+  "type": "text",
+  "category": "Geography",
+  "title": "The Pictures That Saved Yellowstone",
+  "hook": "Congress had heard tall tales. Then a photographer and a painter brought back proof.",
+  "year": "1871–1872",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "yellowstone",
+    "national-parks",
+    "william-henry-jackson",
+    "thomas-moran",
+    "geology"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "National Park Service: Birth of a National Park",
+      "url": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm"
+    },
+    {
+      "title": "USGS: Is Yellowstone overdue for an eruption?",
+      "url": "https://usgs.gov/faqs/yellowstone-overdue-eruption-when-will-yellowstone-erupt"
+    },
+    {
+      "title": "Library of Congress: Mammoth Hot Springs, W.H. Jackson, 1871",
+      "url": "https://www.loc.gov/item/2020630262/"
+    },
+    {
+      "title": "Library of Congress: The Grand Canon, Yellowstone (Moran chromolithograph)",
+      "url": "https://www.loc.gov/item/94515831/"
+    }
+  ],
+  "lesson": "When people find something hard to believe, show them. Good evidence, made vivid, can move a decision that words alone cannot.",
+  "claims": [
+    "Hayden led a 1871 U.S. Geological Survey expedition to Yellowstone with photographer William Henry Jackson (https://www.loc.gov/item/2020630262/)",
+    "Jackson's photographs, Thomas Moran's paintings and Elliot's sketches captured Congress's imagination; Langford and others promoted the bill (https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm)",
+    "Grant signed the act on March 1, 1872, six months after the expedition, setting land aside as a public park for the benefit and enjoyment of the people (https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm)",
+    "Myth that Native Americans avoided the area because they feared geysers conflicted with evidence (https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm)",
+    "Early superintendent unpaid, no wildlife laws or funds; poaching and vandalism until the Army took charge in 1886 (https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm)",
+    "Three very large eruptions about 2.08 million, 1.3 million and 631,000 years ago; last lava flow about 70,000 years ago; not overdue (https://usgs.gov/faqs/yellowstone-overdue-eruption-when-will-yellowstone-erupt)",
+    "Magma reservoir only about 5 to 15 percent molten (https://usgs.gov/faqs/yellowstone-overdue-eruption-when-will-yellowstone-erupt)"
+  ],
+  "body": [
+    "Imagine hearing that somewhere out West there was a place where water shot from the ground, hot springs built stone staircases, and a canyon glowed yellow and pink. Many people in the East would have filed it under tall tales. In 1871, an expedition went to take a careful look. A story like that needs more than a witness. It needs something people can look at.",
+    "It was led by the geologist Ferdinand Hayden for the U.S. Geological Survey of the Territories. Along went a photographer, William Henry Jackson, and a painter, Thomas Moran. Their jobs looked different, but they solved the same problem. A scientist could describe the place. These two could let other people see it. A government survey was meant to measure and map. This one also collected pictures.",
+    "Jackson hauled his camera to the terraces of Mammoth Hot Springs and to the great falls of the Yellowstone River. His pictures showed that the strange shapes were real. Moran painted the colors that a black and white photograph could not hold. Hauling photographic gear through mountain country in 1871 was slow, awkward work, far from the quick snapshot we know today.",
+    "Back East, supporters of a park made their case in Washington. They included Nathaniel Langford, who had explored the region. According to the National Park Service, the photographs, paintings and sketches from the expedition captured Congress's imagination. Most members of Congress had never seen the place and probably never would.",
+    "Things moved fast. On March 1, 1872, about six months after the expedition, President Ulysses S. Grant signed the law. It set the land aside as a public park “for the benefit and enjoyment of the people.” Yellowstone became the first national park. That idea was new at this scale: a great stretch of country kept for the public instead of being sold off piece by piece.",
+    "The land was not new to everyone. Native people had known it long before the survey arrived, and a later claim that they avoided it out of fear of geysers does not match the evidence. Nor did a signature protect the park overnight. It had little money and no wildlife laws. Poaching and vandalism grew until the U.S. Army took charge in 1886. An early superintendent was not even paid. Creating a park turned out to be easier than looking after one.",
+    "Under all that beauty sits a volcano. It has had three very large eruptions, about 2.1 million, 1.3 million and 631,000 years ago. People often call it a supervolcano and say it is overdue. The U.S. Geological Survey says it is not. Volcanoes do not keep a calendar, and the rock below is mostly solid, only about 5 to 15 percent molten. The last time any lava reached the surface was about 70,000 years ago. A future eruption, if one comes, need not be a huge one.",
+    "So the geysers keep steaming, watched closely by scientists. Visitors still stand where Jackson and Moran stood, looking at things that once sounded made up, and still taking pictures to show someone back home. The park exists partly because a few people understood that a wonder is easier to protect once others have seen it."
+  ],
+  "gallery": [
+    {
+      "caption": "Thomas Moran's view of the Grand Canyon of the Yellowstone, printed as a color lithograph in 1875.",
+      "photo": "/home/user/work/photos/geo-yellowstone-1872-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/94515831/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Thomas Moran / L. Prang & Co."
+    },
+    {
+      "caption": "The terraces of Mammoth Hot Springs, photographed by William Henry Jackson, 1871.",
+      "photo": "/home/user/work/photos/geo-yellowstone-1872-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2020630262/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "William Henry Jackson"
+    },
+    {
+      "caption": "The Great Falls of the Yellowstone, photographed by Jackson in 1871.",
+      "photo": "/home/user/work/photos/geo-yellowstone-1872-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2020630255/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "William Henry Jackson"
+    },
+    {
+      "caption": "Moran's Great Blue Spring of the Lower Geyser Basin, a color lithograph of 1875.",
+      "photo": "/home/user/work/photos/geo-yellowstone-1872-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/94515827/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Thomas Moran / L. Prang & Co."
+    }
+  ]
+}

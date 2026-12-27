@@ -1,0 +1,97 @@
+{
+  "id": "space-mars-climate-orbiter",
+  "type": "text",
+  "category": "Space",
+  "title": "The Units That Lost a Mars Probe",
+  "hook": "One program spoke in pounds, another expected newtons. Mars settled the argument.",
+  "year": "1998–1999",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "mars",
+    "nasa",
+    "engineering",
+    "metric",
+    "mistakes"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA Lessons Learned: Mars Climate Orbiter mishap (Phase I report)",
+      "url": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+    },
+    {
+      "title": "IEEE Spectrum: Why the Mars Probe Went Off Course",
+      "url": "https://spectrum.ieee.org/why-the-mars-probe-went-off-course"
+    },
+    {
+      "title": "NASA image record: Delta II with Mars Climate Orbiter",
+      "url": "https://images.nasa.gov/details/KSC-98pc1837"
+    }
+  ],
+  "lesson": "Write the units down at every handoff, and treat a nagging mismatch in the data as a problem to solve, not noise to live with.",
+  "claims": [
+    "Launched December 11, 1998, on a Delta II from Cape Canaveral, after a one-day delay (https://images.nasa.gov/details/KSC-98pc1837)",
+    "Lost September 23, 1999, during Mars orbit insertion (https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf)",
+    "Small Forces ground software used English units instead of metric; thrust effects underestimated by a factor of 4.45 (https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf)",
+    "Lockheed Martin built the spacecraft; JPL handled navigation (https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf)",
+    "Planned periapsis 226 km; estimates fell to 150-170 km then 110 km; post-loss estimate 57 km; minimum survivable 80 km (https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf)",
+    "Doppler discrepancies noted informally; a fifth correction maneuver discussed but not performed (https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf; https://spectrum.ieee.org/why-the-mars-probe-went-off-course)",
+    "Navigation team understaffed and covering three missions; critics asked to prove something was wrong (https://spectrum.ieee.org/why-the-mars-probe-went-off-course)",
+    "Loss described as $125 million (https://spectrum.ieee.org/why-the-mars-probe-went-off-course)",
+    "IEEE Spectrum argues the deeper cause was handling of navigation uncertainty, not the unit slip alone (https://spectrum.ieee.org/why-the-mars-probe-went-off-course)",
+    "Mars Polar Lander planned for launch January 3, 1999 (https://images.nasa.gov/details/KSC-98pc1837)"
+  ],
+  "body": [
+    "In September 1999, a spacecraft slipped behind Mars. Controllers waited for it to come back around and call home. It never did. The cause was not an exploding tank or a broken engine. It was a mix-up between two ways of measuring a push. No one saw it fail. The radio simply stayed silent.",
+    "NASA's Mars Climate Orbiter had lifted off from Cape Canaveral on December 11, 1998. It was meant to watch the Martian weather, track dust and water vapor, and relay signals for a companion lander. Lockheed Martin built the spacecraft. NASA's Jet Propulsion Laboratory flew it. A second spacecraft, Mars Polar Lander, was due to follow it a few weeks after launch.",
+    "During the long cruise, the orbiter's small thrusters fired often to keep it steady. Each firing nudged its path a little. Ground software was supposed to report those nudges in newton-seconds, a metric unit. Instead, one program supplied them in pound-force seconds. The navigation software read the numbers as metric, so it counted each push as far weaker than it really was. The error was a factor of about 4.45. Both units describe the same physical thing, an impulse. The numbers looked perfectly reasonable on a screen, which is part of why nobody caught them.",
+    "One nudge was tiny. Months of them added up. The navigators thought they knew where the spacecraft was, and they were wrong. Navigating to another planet depends on knowing exactly where you are, because a small error far from home becomes a large one on arrival.",
+    "There were clues. Tracking data kept disagreeing with the predicted path. Some navigators raised concerns, but mostly informally. As arrival approached, estimates of the closest pass kept dropping. The plan had been about 140 miles above the surface. A last correction burn was discussed and never carried out. Each clue on its own could be explained away.",
+    "On September 23, the orbiter fired its engine to enter orbit. A later estimate put its closest approach at about 35 miles. The lowest altitude it could survive was about 50 miles. The probe was gone. IEEE Spectrum called it a $125 million debacle. At that height, the thin Martian air would have been punishing for a spacecraft never built to plunge so deep.",
+    "Investigators did not stop at the units. They listed other problems, including poor communication between teams, thin navigation staffing, weak training and ground software that was never fully checked. IEEE Spectrum reported that the navigation team was also covering other missions, and that people with doubts were expected to prove something was wrong. The magazine argued that this mattered even more than the unit slip.",
+    "That is the useful part of the story. Smart people will sometimes type the wrong thing. A good system expects it. It labels its numbers, tests the whole chain from end to end, and listens when the data looks strange. The orbiter was lost to a small error that had many chances to be caught. It is a lesson that reaches well past space: check the handoffs, because that is where meaning gets lost."
+  ],
+  "gallery": [
+    {
+      "caption": "Technicians work on Mars Climate Orbiter at Kennedy Space Center, 1998.",
+      "photo": "/home/user/work/photos/space-mars-climate-orbiter-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-98pc1085"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The Delta II rocket carrying the orbiter, ready for liftoff, December 1998.",
+      "photo": "/home/user/work/photos/space-mars-climate-orbiter-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-98pc1837"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The orbiter atop its rocket stage at Launch Complex 17A.",
+      "photo": "/home/user/work/photos/space-mars-climate-orbiter-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-98pc1816"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Mars Climate Orbiter, foreground, and Mars Polar Lander in a clean room, 1998.",
+      "photo": "/home/user/work/photos/space-mars-climate-orbiter-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-98pc1352"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}

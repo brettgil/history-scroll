@@ -13930,6 +13930,698 @@
    "secs": 194
   },
   {
+   "id": "history-transcontinental-railroad",
+   "type": "text",
+   "category": "History",
+   "title": "The Day the Rails Met",
+   "hook": "A golden spike got the glory. Thousands of Chinese workers had done the hardest miles.",
+   "year": "1869",
+   "added": "2026-12-27",
+   "tags": [
+    "railroad",
+    "golden-spike",
+    "utah",
+    "chinese-workers",
+    "photography"
+   ],
+   "sources": [
+    {
+     "title": "National Park Service: Chinese Labor and the Iron Road",
+     "url": "https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm"
+    },
+    {
+     "title": "Stanford: Chinese Railroad Workers in North America Project, FAQs",
+     "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs"
+    },
+    {
+     "title": "Utah History to Go: Golden Spike",
+     "url": "https://historytogo.utah.gov/golden-spike/"
+    },
+    {
+     "title": "National Archives: Pacific Railroad Acts",
+     "url": "https://www.archives.gov/exhibits/treasures_of_congress/text/page15_text.html"
+    },
+    {
+     "title": "National Park Service: A Moment in Time",
+     "url": "https://home.nps.gov/gosp/learn/historyculture/a-moment-in-time.htm"
+    },
+    {
+     "title": "PBS American Experience: Chinese workers' strike",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/"
+    }
+   ],
+   "lesson": "Big finishes get one famous picture. Ask who did the work that the picture leaves out, and what it cost them.",
+   "meta": {
+    "Story": "The Day the Rails Met",
+    "ID": "history-transcontinental-railroad",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg); Library of Congress (https://www.loc.gov/item/2005682913/); Library of Congress (https://www.loc.gov/item/2005683008/); Library of Congress (https://www.loc.gov/item/2011631570/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/history-transcontinental-railroad-0.jpg",
+     "caption": "Andrew J. Russell's photo of the two engines meeting at Promontory Summit, May 10, 1869.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg"
+     }
+    },
+    {
+     "src": "media/history-transcontinental-railroad-1.jpg",
+     "caption": "Chinese laborers at work in the rocks near the Summit Tunnel, in a stereograph by Alfred A. Hart.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2005682913/"
+     }
+    },
+    {
+     "src": "media/history-transcontinental-railroad-2.jpg",
+     "caption": "A Chinese workers' camp beside the Central Pacific tracks in Nevada.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2005683008/"
+     }
+    },
+    {
+     "src": "media/history-transcontinental-railroad-3.jpg",
+     "caption": "Replica locomotives Jupiter and No. 119 at today's Golden Spike site in Utah.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011631570/"
+     }
+    }
+   ],
+   "body": [
+    "On May 10, 1869, two locomotives rolled toward each other in the empty hills of Utah. They stopped almost nose to nose. Between them lay the last gap in a railroad that would join the eastern United States to California.",
+    "Congress had set the race in motion in 1862. The Union Pacific built west from Omaha. The Central Pacific built east from Sacramento. Both started work in 1863. Each company earned land and government loans for the track it laid, so both wanted to lay it fast. Ahead of the western crews stood the Sierra Nevada, a wall of granite and deep snow. The eastern crews, many of them Irish immigrants and Civil War veterans, faced the long open plains and then the Rocky Mountains.",
+    "The Central Pacific struggled to keep enough workers, so it turned to Chinese immigrants. By early 1867, about 11,000 of them were digging tunnels and laying track. That was roughly 90 percent of the company's workforce. They drilled and blasted through solid rock, sometimes with nitroglycerin. Explosions, avalanches, and rockslides killed many. Winter storms buried whole camps. Nobody kept a proper count. Estimates run from about 50 to more than 1,000.",
+    "Their pay was lower, and their costs were higher. Many started at $24 to $31 a month. White workers received food and shelter. Chinese workers had to buy their own, along with their tools. They organized their own meals, with rice, dried vegetables, and dried seafood shipped up the line. In June 1867, about 5,000 of them stopped work. They asked for $40 a month and shorter days. The company cut off their food. After about eight days, hunger ended the strike.",
+    "They kept building. On April 28, 1869, crews laid more than 10 miles of track in a single day. Eight Irish workers handled the heavy rails, backed by at least 400 Chinese workers who laid ties, drove spikes, and bolted joints.",
+    "At Promontory Summit on May 10, eight Chinese workers moved the final rail into place. Then came the ceremony, with officials from both companies and a crowd of workers gathered in the desert. A ceremonial golden spike was presented, engraved for the occasion. It was not left in the ground. The spike that stayed was plain iron. A telegraph carried one word across the country: done.",
+    "Photographer Andrew J. Russell, who had been working for the Union Pacific, captured the scene on a glass plate about 10 by 13 inches. Two chief engineers clasp hands while workers crowd both engines. The picture became one of the most famous in American history. Look closely and you can feel the noise, the dust, and the relief of a job finished.",
+    "For generations, the Chinese role was easy to overlook in the retelling. In recent years, historians and descendants of the workers have worked hard to put it back. The golden spike went to Stanford University. The harder legacy is the track itself, and the thousands of people who built it for less than others were paid."
+   ],
+   "minutes": 2,
+   "audio": "media/history-transcontinental-railroad.m4a",
+   "secs": 185
+  },
+  {
+   "id": "space-mars-pathfinder",
+   "type": "text",
+   "category": "Space",
+   "title": "Bouncing Onto Mars",
+   "hook": "It landed like a beach ball; a tiny rover drove off. Then its computer kept resetting.",
+   "year": "1997",
+   "added": "2026-12-27",
+   "tags": [
+    "mars",
+    "nasa",
+    "rover",
+    "pathfinder",
+    "software"
+   ],
+   "sources": [
+    {
+     "title": "NASA History: Mars Pathfinder launches with Sojourner",
+     "url": "https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2"
+    },
+    {
+     "title": "NASA Science: Mars Pathfinder",
+     "url": "https://science.nasa.gov/mission/mars-pathfinder"
+    },
+    {
+     "title": "JPL: 25 years since Pathfinder touched down",
+     "url": "https://www.jpl.nasa.gov/news/nasa-marks-25-years-since-pathfinder-touched-down-on-mars/"
+    },
+    {
+     "title": "Glenn Reeves (JPL) on the Pathfinder reset problem",
+     "url": "https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html"
+    }
+   ],
+   "lesson": "When something fails in the field, keep a way to see what happened and a way to change it. A logging tool left switched on helped save this mission's days.",
+   "meta": {
+    "Story": "Bouncing Onto Mars",
+    "ID": "space-mars-pathfinder",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA01120); NASA (https://images.nasa.gov/details/PIA00611); NASA (https://images.nasa.gov/details/PIA00766); NASA (https://images.nasa.gov/details/PIA04754)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/space-mars-pathfinder-0.jpg",
+     "caption": "Sojourner roams among the rocks at Ares Vallis, seen from the Pathfinder lander.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA01120"
+     }
+    },
+    {
+     "src": "media/space-mars-pathfinder-1.jpg",
+     "caption": "The rover still on the lander, with deflated airbags around it, soon after touchdown.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA00611"
+     }
+    },
+    {
+     "src": "media/space-mars-pathfinder-2.jpg",
+     "caption": "Sojourner places its X-ray instrument against the rock nicknamed Yogi.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA00766"
+     }
+    },
+    {
+     "src": "media/space-mars-pathfinder-3.jpg",
+     "caption": "A Delta II rocket lifts off carrying Mars Pathfinder, December 1996.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA04754"
+     }
+    }
+   ],
+   "body": [
+    "On July 4, 1997, a spacecraft hit Mars at about 31 miles per hour and bounced. Then it bounced again. It did this at least 15 times, wrapped in a giant cluster of airbags, before it finally rolled to a stop.",
+    "This was Mars Pathfinder, launched from Florida the previous December. It was the first mission to land on Mars this way. It slammed into the thin atmosphere at about 14,000 miles per hour. The whole landing, from the top of the atmosphere to the ground, took about four minutes, and no one on Earth could steer it. A heat shield took the first blow, then a parachute opened. Small rockets fired near the ground. The lander was cut loose 71 feet up and dropped. The airbags did the rest. Some bounces reached about 50 feet high.",
+    "When the bags deflated, the lander opened its petals like a flower. Strapped to one of them sat a six-wheeled rover called Sojourner. It weighed 23 pounds and was no bigger than a microwave oven. On July 6, it stood up, backed down a ramp, and became the first wheeled vehicle ever driven on another planet.",
+    "Back on Earth, people followed along as pictures arrived from a rocky, rust-colored plain. The landing site, called Ares Vallis, was strewn with boulders, which gave the little explorer plenty to study. It was not fast. Its top speed was less than half an inch per second. It crept from rock to rock, giving them nicknames like Yogi, and pressed an instrument against them to learn what they were made of. In all, it covered about 330 feet and never strayed more than 39 feet from home.",
+    "Then trouble started. The lander's computer began resetting itself. Each reset cut short the day's work. The cause was a classic software trap called priority inversion. A low-priority job that handled weather data held a kind of lock. An urgent job needed that lock and had to wait. Meanwhile, medium-priority jobs kept running, so the low job could not finish and let go. The urgent work stalled, and the computer restarted. The team had actually glimpsed the problem before landing, but could not make it happen again.",
+    "Engineers at NASA's Jet Propulsion Laboratory had left a logging tool switched on. They reran the same activities on a copy of the system on Earth and triggered the failure in under 18 hours. The fix was a setting that lets the low job temporarily borrow the urgent job's priority, so it can finish and release the lock. They tested it, then sent the patch across space to Mars.",
+    "The resets stopped being a threat. Planned to work for one week, Sojourner explored for 83 days. The lander, built for a month, sent home more than 16,500 pictures.",
+    "Contact was lost on September 27, 1997. By then a machine you could carry in your arms had shown that a rover could roam Mars. Later rovers, much larger and far more capable, followed in its tracks."
+   ],
+   "minutes": 2,
+   "audio": "media/space-mars-pathfinder.m4a",
+   "secs": 201
+  },
+  {
+   "id": "chicago-burnham-plan-1909",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Plan That Claimed the Lake",
+   "hook": "A 1909 book of paintings imagined a new Chicago. The city built a surprising amount of it.",
+   "year": "1909",
+   "added": "2026-12-27",
+   "tags": [
+    "burnham",
+    "city-planning",
+    "lakefront",
+    "michigan-avenue",
+    "architecture"
+   ],
+   "sources": [
+    {
+     "title": "Library of Congress: Plan of Chicago (1909)",
+     "url": "https://www.loc.gov/item/09017454/"
+    },
+    {
+     "title": "Encyclopedia of Chicago: The Plan of Chicago, implementation",
+     "url": "https://encyclopedia.chicagohistory.org/pages/300008.html"
+    },
+    {
+     "title": "Encyclopedia of Chicago: The Plan's legacy",
+     "url": "https://encyclopedia.chicagohistory.org/pages/300009.html"
+    },
+    {
+     "title": "NEH Humanities: Taming the Savage City",
+     "url": "https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city"
+    },
+    {
+     "title": "Transportation History: 1920, Chicago gets a new bridge",
+     "url": "https://transportationhistory.org/2021/05/14/1920-chicago-gets-a-new-bridge"
+    }
+   ],
+   "lesson": "A big plan spreads when people can picture it. Paint the result, then keep asking for it, one piece at a time.",
+   "meta": {
+    "Story": "The Plan That Claimed the Lake",
+    "ID": "chicago-burnham-plan-1909",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/09017454/); Library of Congress (https://www.loc.gov/item/09017454/); Library of Congress (https://www.loc.gov/item/2011631067/); Library of Congress (https://www.loc.gov/item/2011631069/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-burnham-plan-1909-0.jpg",
+     "caption": "Jules Gu\u00e9rin's view over the lagoons of the proposed South Shore park, from the 1909 Plan.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/09017454/"
+     }
+    },
+    {
+     "src": "media/chicago-burnham-plan-1909-1.jpg",
+     "caption": "Gu\u00e9rin's painting of a proposed grand boulevard linking the North and South Sides.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/09017454/"
+     }
+    },
+    {
+     "src": "media/chicago-burnham-plan-1909-2.jpg",
+     "caption": "Chicago's skyline and lakefront parks and harbors today, seen from over Lake Michigan.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011631067/"
+     }
+    },
+    {
+     "src": "media/chicago-burnham-plan-1909-3.jpg",
+     "caption": "Along Wacker Drive, the riverfront street that replaced an old market district.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011631069/"
+     }
+    }
+   ],
+   "body": [
+    "In 1909, Chicago was loud, smoky, crowded, and growing at a furious pace. Railroads crisscrossed it. Traffic choked its downtown streets. Much of the lakefront was not a place you would choose to spend a Sunday. Then a group of business leaders published a book that asked readers to imagine it as something else: a city of broad avenues, green shores, and grand public buildings.",
+    "It was called the Plan of Chicago. The Commercial Club sponsored it, and architects Daniel Burnham and Edward Bennett led the work. Burnham had already helped create the dazzling White City for the 1893 World's Fair. The White City was a temporary dream of plaster and light. Now he wanted to reshape the real city, in stone, steel, and grass.",
+    "The book did not just argue. It showed. Artist Jules Gu\u00e9rin painted sweeping views in soft gold and blue: boulevards full of people, a long lagoon beside a new park, a towering civic center. The Plan declared that the lakeshore belonged to the people by right, and it pictured that shore as parkland. You could look at a page and imagine yourself strolling there.",
+    "A book alone does not move a brick. Then came the selling. The Chicago Plan Commission handed out 165,000 inexpensive copies. It turned the ideas into a civics textbook for eighth graders and even made a film. A generation of children grew up learning what their city was supposed to become. Many would grow up to be voters. Persuasion was part of the engineering.",
+    "The work took years of votes, lawsuits, and construction. Much of it happened. Michigan Avenue became a wide, two-level boulevard, and a double-deck bridge carried it across the river in 1920, after years of delay and property-owner fights. A crowded produce market along the river gave way to Wacker Drive, which opened in 1926. Workers filled in the lake edge to make miles of new parkland. Soldier Field, the Shedd Aquarium, and the Adler Planetarium later went up on filled land. Union Station rose, streets were widened, and forest preserves ringed the city.",
+    "Plenty did not. Money, politics, and changing times trimmed the dream. The giant civic center with its huge dome was never built. Most of the planned diagonal streets stayed on paper. The long lagoon never appeared, and even Michigan Avenue did not look quite like the paintings.",
+    "You may have heard Burnham's motto: \"Make no little plans.\" It suits him perfectly. But historians say the line has never been definitively traced to him. The Plan itself does urge citizens not to shrink from the largest undertakings.",
+    "More than a century later, visitors still stroll beside the water, sail from the harbors, and cross the bridge over the river. Walk the lakefront today and you are walking through an argument that was won. The city did not get every picture in the book. It got enough to change how Chicago meets its water, and how millions of people spend a summer afternoon."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-burnham-plan-1909.m4a",
+   "secs": 198
+  },
+  {
+   "id": "inv-gps-origins",
+   "type": "text",
+   "category": "Inventions",
+   "title": "GPS Began With a Beep",
+   "hook": "Two scientists listened to Sputnik for fun. Their puzzle led to the map in your pocket.",
+   "year": "1957\u20132000",
+   "added": "2026-12-27",
+   "tags": [
+    "gps",
+    "sputnik",
+    "navigation",
+    "satellites",
+    "cold-war"
+   ],
+   "sources": [
+    {
+     "title": "Johns Hopkins APL Technical Digest: Guier and Weiffenbach",
+     "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf"
+    },
+    {
+     "title": "Smithsonian Time and Navigation: Transit satellites",
+     "url": "https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system/transit-satellites"
+    },
+    {
+     "title": "HISTORY: Navstar 1 launches",
+     "url": "https://www.history.com/this-day-in-history/February-22/navstar-1-first-operational-gps-satellite-launches"
+    },
+    {
+     "title": "Reagan Library: statement of September 16, 1983",
+     "url": "https://www.reaganlibrary.gov/research/speeches/91683c"
+    },
+    {
+     "title": "GPS.gov: Selective Availability",
+     "url": "https://gps.gov/selective-availability"
+    },
+    {
+     "title": "Space Systems Command: GPS, a generation of service",
+     "url": "https://www.losangeles.spaceforce.mil/News/Article-Display/Article/734691/global-positioning-system-a-generation-of-service-to-the-world/"
+    }
+   ],
+   "lesson": "Ask what a problem looks like backwards. Two researchers used a known position to find a satellite; flipping it let a satellite find you.",
+   "meta": {
+    "Story": "GPS Began With a Beep",
+    "ID": "inv-gps-origins",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/9248168); Library of Congress (https://www.loc.gov/item/2012646639/); NASA (https://images.nasa.gov/details/9303730); NASA (https://images.nasa.gov/details/PIA24573)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-gps-origins-0.jpg",
+     "caption": "A model of Sputnik 1, the satellite whose radio beep started it all.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9248168"
+     }
+    },
+    {
+     "src": "media/inv-gps-origins-1.jpg",
+     "caption": "Visitors pass a model of a later Soviet satellite, Sputnik 3, at a Moscow exhibit in 1959.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2012646639/"
+     }
+    },
+    {
+     "src": "media/inv-gps-origins-2.jpg",
+     "caption": "A Delta II lifts a Navstar GPS satellite into orbit in 1993.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9303730"
+     }
+    },
+    {
+     "src": "media/inv-gps-origins-3.jpg",
+     "caption": "A compact atomic clock built by NASA. GPS also depends on very precise clocks in space.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA24573"
+     }
+    }
+   ],
+   "body": [
+    "In October 1957, the Soviet Union put a small metal ball into orbit. It was called Sputnik, and it sent out a steady radio beep. At a Johns Hopkins laboratory in Maryland, two researchers, William Guier and George Weiffenbach, decided to listen. Weiffenbach had a radio receiver that could pick it up. All they needed was a short piece of wire for an antenna. That afternoon, they heard it.",
+    "Soon they were recording the beeps as Sputnik passed overhead. They noticed the pitch of the signal changing as the satellite passed. It was the Doppler effect, the same thing that makes a siren drop in tone as it races by. By measuring that shift carefully, they could work out the satellite's path around Earth. Over the following months, they got very good at it, using math and early computing to squeeze an orbit out of a single pass.",
+    "In March 1958, their research director, Frank McClure, asked them to turn the problem around. If you already knew where the satellite was, could its signal tell you where you were? The answer was yes, and it was actually an easier problem than the first one. With the orbit known, there were fewer unknowns to solve for.",
+    "The Navy wanted exactly that for its new missile submarines, which needed to know their position before they could aim. The result was a system called Transit. Its first successful satellite flew in 1960, and it was in Navy service by 1964. It worked, but slowly. A navigator listened while a satellite crossed the sky, and might wait an hour or more for the next one.",
+    "The military wanted something better: an answer anywhere, at any moment. The first satellite of the Global Positioning System launched in 1978. Each one carried very precise clocks. A receiver compares the timing of signals from at least four satellites and works out where it is, and what time it is. Unlike Transit, it can do this for a moving airplane or car, almost continuously.",
+    "Then came a tragedy. On September 1, 1983, a Korean airliner that had strayed into Soviet airspace was shot down, killing 269 people. Two weeks later, the White House announced that GPS would be available to civilian aircraft once it was working. The hope was that better navigation would help airliners avoid such deadly mistakes.",
+    "The full set of 24 satellites was in place by 1995. But the government deliberately blurred the civilian signal for security. In May 2000, President Clinton ordered that switched off. The change took effect just after midnight. Ordinary receivers became far more accurate, good to about 10 to 20 meters, roughly 30 to 65 feet, or better.",
+    "Today that signal, free to anyone with a receiver, guides phones, tractors, and ambulances, and times bank networks. Most people never think about the satellites overhead. It all started with two curious people, a wire antenna, and a beep from a rival's satellite."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-gps-origins.m4a",
+   "secs": 195
+  },
+  {
+   "id": "med-aspirin-history",
+   "type": "text",
+   "category": "Medicine",
+   "title": "Aspirin's Long, Bumpy Road",
+   "hook": "An old remedy, a disputed inventor, a lost trademark, and a 70-year mystery.",
+   "year": "1897\u20131982",
+   "added": "2026-12-27",
+   "tags": [
+    "aspirin",
+    "bayer",
+    "chemistry",
+    "willow-bark",
+    "trademark"
+   ],
+   "sources": [
+    {
+     "title": "Science History Institute: Aspirin, turn-of-the-century miracle drug",
+     "url": "https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug"
+    },
+    {
+     "title": "BMJ: Sneader, The discovery of aspirin, a reappraisal",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/"
+    },
+    {
+     "title": "Bayer Co. v. United Drug Co. (1921), summary",
+     "url": "https://cyber.harvard.edu/metaschool/fisher/domain/tmcases/bayer.htm"
+    },
+    {
+     "title": "Nobel Prize: John R. Vane facts",
+     "url": "https://www.nobelprize.org/prizes/medicine/1982/vane/facts/"
+    },
+    {
+     "title": "HISTORY: Bayer patents aspirin",
+     "url": "https://www.history.com/this-day-in-history/March-6/bayer-patents-aspirin"
+    },
+    {
+     "title": "Library of Congress: Aspirin trademark registration",
+     "url": "https://www.loc.gov/item/2024663596/"
+    }
+   ],
+   "lesson": "A thing can work long before anyone knows why, and credit can be messier than the official story. Check who was in the room.",
+   "meta": {
+    "Story": "Aspirin's Long, Bumpy Road",
+    "ID": "med-aspirin-history",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2016823715/); Library of Congress (https://www.loc.gov/item/2019642094/); Library of Congress (https://www.loc.gov/item/2024663596/); Library of Congress (https://www.loc.gov/item/2016799154/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/med-aspirin-history-0.jpg",
+     "caption": "A Washington, D.C. drugstore about 1920, when aspirin was a household item.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016823715/"
+     }
+    },
+    {
+     "src": "media/med-aspirin-history-1.jpg",
+     "caption": "Chemists at the U.S. Bureau of Chemistry, in a laboratory of the early 1900s.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2019642094/"
+     }
+    },
+    {
+     "src": "media/med-aspirin-history-2.jpg",
+     "caption": "The 1899 U.S. trademark registration for the name Aspirin, later stamped cancelled.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2024663596/"
+     }
+    },
+    {
+     "src": "media/med-aspirin-history-3.jpg",
+     "caption": "A New York drugstore at Pennsylvania Station, early 1900s.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016799154/"
+     }
+    }
+   ],
+   "body": [
+    "Long before there were pill bottles, people chewed on willow. Ancient Sumerian tablets mention willow for pain, and the Greek physician Hippocrates recommended the bark for fever and aches. In 1763, an English clergyman named Edward Stone reported testing powdered willow bark on patients with fevers.",
+    "Chemists later traced much of the effect to a family of compounds related to salicylic acid. It helped with pain and fever, but it was rough. It could upset the stomach and make people vomit. People needed relief, but many paid for it with their stomachs. Some patients with painful joints could hardly keep it down.",
+    "In Germany, the Bayer company, which had grown up making dyes and was moving into medicines, went looking for something gentler. The goal was to keep the relief and lose some of the misery. On August 10, 1897, a chemist there named Felix Hoffmann made a pure form of acetylsalicylic acid. The familiar story says he did it to help his father, who suffered from rheumatism and could no longer keep down the older medicine.",
+    "That story is disputed. Arthur Eichengr\u00fcn, a chemist who had worked at Bayer, said in 1949 that he had directed the work and that Hoffmann did not know its purpose. A British researcher who studied the records later concluded that Eichengr\u00fcn's account was the most reasonable one. Not every historian agrees, and Bayer has continued to credit Hoffmann, who is named on the American patent. Credit for a discovery can depend on who got to write it down, and when.",
+    "Either way, Bayer began selling the drug in 1899 under a new name: Aspirin. That spring it registered the name as a trademark in the United States. It became one of the most popular medicines in the world. A powder, and later small white tablets, offered cheap relief for headaches, fevers, and sore joints.",
+    "Then came World War I. After the United States joined the war in 1917, the government seized Bayer's American property. In 1919 it was auctioned, and another company bought the rights. In 1921, a federal judge ruled that ordinary shoppers now used \"aspirin\" to mean the drug itself, not one maker's brand. In the United States, a brand had slipped into everyday language. In many other countries, the name is still protected.",
+    "Meanwhile, millions of people swallowed it, and nobody could fully explain how it worked. Doctors knew what it did, but not why. That is an odd thing about medicine: a pill can be in nearly every cabinet while its inner workings remain a puzzle. The answer arrived in 1971. British pharmacologist John Vane showed that aspirin blocks the body from making prostaglandins, chemical messengers involved in pain, fever, and inflammation. In 1982, he shared a Nobel Prize for that work and related discoveries.",
+    "So a remedy rooted in ancient practice took thousands of years to explain itself. Familiar does not mean harmless, though. Aspirin can cause stomach bleeding, so ask a doctor before taking it every day."
+   ],
+   "minutes": 2,
+   "audio": "media/med-aspirin-history.m4a",
+   "secs": 166
+  },
+  {
+   "id": "ocean-deepwater-horizon",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The Well That Would Not Stop",
+   "hook": "In 2010 a blowout in the Gulf killed 11 workers. Oil flowed for about 87 days.",
+   "year": "2010",
+   "added": "2026-12-27",
+   "tags": [
+    "oil-spill",
+    "gulf",
+    "offshore-drilling",
+    "safety",
+    "environment"
+   ],
+   "sources": [
+    {
+     "title": "NOAA: Deepwater Horizon",
+     "url": "https://response.restoration.noaa.gov/deepwater-horizon"
+    },
+    {
+     "title": "EPA: Deepwater Horizon enforcement",
+     "url": "https://epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill"
+    },
+    {
+     "title": "National Commission on the BP Deepwater Horizon Oil Spill: report",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-OILCOMMISSION/pdf/GPO-OILCOMMISSION-1.pdf"
+    },
+    {
+     "title": "BSEE: Organizational history",
+     "url": "https://www.bsee.gov/about-bsee/our-organization/organizational-history"
+    },
+    {
+     "title": "BSEE: Five years after Deepwater Horizon",
+     "url": "https://www.bsee.gov/sites/bsee.gov/files/5-yr-dwh-fact-sheet.pdf"
+    }
+   ],
+   "lesson": "Warning signs matter most when stopping would cost time and money. Build the pause in before you need it.",
+   "meta": {
+    "Story": "The Well That Would Not Stop",
+    "ID": "ocean-deepwater-horizon",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001877); NASA (https://images.nasa.gov/details/PIA13174); NASA (https://images.nasa.gov/details/iss023e032397); NASA (https://images.nasa.gov/details/PIA13143)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-deepwater-horizon-0.jpg",
+     "caption": "The oil slick near the Mississippi Delta, seen by the Landsat satellite on May 1, 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001877"
+     }
+    },
+    {
+     "src": "media/ocean-deepwater-horizon-1.jpg",
+     "caption": "Oil reaching toward Louisiana's wildlife habitats, seen from NASA's Terra satellite May 24, 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA13174"
+     }
+    },
+    {
+     "src": "media/ocean-deepwater-horizon-2.jpg",
+     "caption": "The slick photographed from the International Space Station, May 4, 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss023e032397"
+     }
+    },
+    {
+     "src": "media/ocean-deepwater-horizon-3.jpg",
+     "caption": "The slick glinting in an enhanced color satellite view, May 10, 2010.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA13143"
+     }
+    }
+   ],
+   "body": [
+    "On the evening of April 20, 2010, an explosion tore through the Deepwater Horizon, a drilling rig working in the Gulf of Mexico. Eleven workers were killed. Two days later, the burning rig sank.",
+    "Far below, the BP well it had been drilling, called Macondo, was still open. The safety equipment meant to shut it off had failed. Oil began pouring into the sea from the floor of the Gulf, about a mile down, in dark, cold water where people could not go. Engineers had to work with remote-controlled machines.",
+    "Engineers tried one fix after another. Weeks went by. On the surface, crews laid floating booms, skimmed oil, and sprayed chemicals meant to break it into droplets. Fishing was closed across a huge area, at one point more than 88,000 square miles. From space, satellites and astronauts watched the slick spread and curl across the water, reaching toward the delicate marshes at the mouth of the Mississippi River.",
+    "Finally, on July 15, after nearly three months, a heavy device called a capping stack stopped the flow. It had been about 87 days. NOAA's figure is about 134 million gallons of oil; some other official estimates run higher. In September, the well was declared permanently sealed.",
+    "A national commission spent months asking how it happened. It studied the rig, the companies, and the regulators. Its answer was stark: the disaster could have been prevented. It found a chain of mistakes by BP and its contractors Halliburton and Transocean. Warning signs were missed. Puzzling results from a key pressure test were not properly followed up. Choices that saved time also added risk. No single villain or single broken part explained it. Many small failures lined up.",
+    "The commission also faulted the government. The agency overseeing offshore drilling was supposed to protect safety, but it also collected money from the industry's leases, and it was short on expertise.",
+    "Changes followed. That agency, the Minerals Management Service, was broken apart, and in 2011 a new Bureau of Safety and Environmental Enforcement took over safety oversight. New rules tightened well design and cementing standards and required companies to manage safety systematically. Inspectors must also watch blowout preventers being tested before drilling starts. Before drilling in deep water, operators now have to show they can reach equipment able to contain a blowout. BP later paid heavily. It pleaded guilty to criminal charges in 2012, agreeing to pay $4 billion, and in 2015 reached a civil settlement of $14.9 billion. Transocean also paid penalties.",
+    "The damage reached well beyond the rig. Scientists have linked the spill to deaths of seabirds, harm to dolphins, and injuries to marsh and deep-sea life. Researchers have kept studying the Gulf for years.",
+    "The oil eventually stopped. The loss of the eleven workers did not. Eleven families lost someone that night. Their story is a reason to take a strange test result seriously, even late at night, even when everyone wants to move on."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-deepwater-horizon.m4a",
+   "secs": 222
+  },
+  {
+   "id": "prehistoric-dinosaur-quarry",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "The Wall Full of Dinosaurs",
+   "hook": "Eight tail bones in a Utah ledge led to a cliff where the dinosaurs still wait.",
+   "year": "1909",
+   "added": "2026-12-27",
+   "tags": [
+    "dinosaurs",
+    "fossils",
+    "utah",
+    "carnegie-museum",
+    "paleontology"
+   ],
+   "sources": [
+    {
+     "title": "National Park Service: Quarry Exhibit Hall",
+     "url": "https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm"
+    },
+    {
+     "title": "National Park Service: Earl Douglass",
+     "url": "https://www.nps.gov/dino/learn/historyculture/douglass.htm"
+    },
+    {
+     "title": "National Park Service: Carnegie Quarry",
+     "url": "https://www.nps.gov/dino/learn/historyculture/carnegie_quarry.htm"
+    },
+    {
+     "title": "Wikipedia: Carnegie Quarry",
+     "url": "https://en.wikipedia.org/wiki/Carnegie_Quarry"
+    },
+    {
+     "title": "Utah History to Go: Dinosaur National Monument",
+     "url": "https://historytogo.utah.gov/dinosaur-national-monument/"
+    },
+    {
+     "title": "Library of Congress: HABS Quarry Visitor Center",
+     "url": "https://www.loc.gov/item/ut0701/"
+    }
+   ],
+   "lesson": "The first small clue is rarely the whole find. Look closely, keep digging, and think about what is worth leaving where it is.",
+   "meta": {
+    "Story": "The Wall Full of Dinosaurs",
+    "ID": "prehistoric-dinosaur-quarry",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/prehistoric-dinosaur-quarry-0.jpg",
+     "caption": "The dinosaur quarry wall inside the Quarry Visitor Center, photographed for a federal building survey.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
+     }
+    },
+    {
+     "src": "media/prehistoric-dinosaur-quarry-1.jpg",
+     "caption": "The long rock face under the visitor center's roof, with a gantry crane above it.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
+     }
+    },
+    {
+     "src": "media/prehistoric-dinosaur-quarry-2.jpg",
+     "caption": "A large fossil bone resting in a work room at the visitor center.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
+     }
+    },
+    {
+     "src": "media/prehistoric-dinosaur-quarry-3.jpg",
+     "caption": "The road to the visitor center, tucked among the tilted ridges of Dinosaur National Monument.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ut0701/"
+     }
+    }
+   ],
+   "body": [
+    "In August 1909, a paleontologist named Earl Douglass was searching the dry hills near Vernal, Utah. He worked for the Carnegie Museum in Pittsburgh, and he was looking for big bones to fill its halls. This was rough country, full of tilted rock layers that stick up like the backs of giant animals. On August 17, he spotted a line of them in a ledge of sandstone.",
+    "There were eight tail bones, still connected, from a giant plant eater called Apatosaurus. That was a thrilling sign. Bones lined up in order suggest that more of the animal may be waiting in the rock behind them. Loose, scattered pieces can come from anywhere. A tidy row suggests the body was buried before it could be pulled apart.",
+    "It was. The first find turned out to be part of one of the most complete Apatosaurus skeletons ever discovered. Around it were the remains of many other dinosaurs, jumbled together from the Late Jurassic, about 150 million years ago. The rock that holds them belongs to what geologists call the Morrison Formation, famous across the American West for its dinosaurs.",
+    "Then the digging began. Crews chipped and hauled for years, in summer heat and winter cold. Douglass ran the quarry until 1924. More than 350 tons of material left by train for Pittsburgh, and by 1915 the great skeleton stood in the museum's Dinosaur Hall. The quarry also gave up skulls, which are rare finds, along with several largely complete skeletons.",
+    "That same year, on October 4, President Woodrow Wilson proclaimed Dinosaur National Monument to protect the site. At first it covered only about 80 acres around the quarry. In 1938 it grew to more than 200,000 acres, taking in the canyons of the Green and Yampa rivers.",
+    "Then came a different idea. Instead of removing every bone, why not let people see them where they lay? The hope was to carve away just enough rock to show the bones, and leave them in place as an exhibit. In 1958, a building opened right over the steep rock face. One wall of the hall is the cliff itself. Visitors could stand inside and watch the fossils emerge from the stone, as workers slowly revealed them. It was a museum wrapped around the dig itself.",
+    "The building was bold, a tilted roof and tall glass set against raw rock. It needed major repairs, closed in 2006, and reopened in 2011. Today, the National Park Service says, about 1,500 bones still sit in the wall, exactly where they were found. The wall still needs care, so staff look after it as they would any museum treasure, except that this one is part of a mountain.",
+    "You can walk up and look at a jumble of legs, ribs, and backbones that has not moved in about 150 million years. A visit is a reminder that some discoveries are best shared as they are. Eight tail bones started it all."
+   ],
+   "minutes": 2,
+   "audio": "media/prehistoric-dinosaur-quarry.m4a",
+   "secs": 194
+  },
+  {
    "id": "book-12-rules-1",
    "type": "idea",
    "category": "Books",
@@ -18454,6 +19146,274 @@
    "secs": 215
   },
   {
+   "id": "book-chatter-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Talk to Yourself by Name",
+   "hook": "Swapping \"I\" for your own name can turn a spiral into something closer to coaching.",
+   "year": "2021",
+   "added": "2026-12-27",
+   "tags": [
+    "self-talk",
+    "stress",
+    "psychology",
+    "anxiety",
+    "Malala"
+   ],
+   "sources": [
+    {
+     "title": "Chatter (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/575664/chatter-by-ethan-kross/9780525575252/"
+    },
+    {
+     "title": "Self-talk as a regulatory mechanism: how you do it matters (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24467424/"
+    },
+    {
+     "title": "Ethan Kross on self-talk (Philadelphia Inquirer)",
+     "url": "https://www.inquirer.com/life/ethan--20210131.html"
+    },
+    {
+     "title": "On U.S. TV, Malala wows with compassion (RFE/RL)",
+     "url": "https://www.rferl.org/a/malala-stewart-daily-show-clip/25133026.html"
+    }
+   ],
+   "lesson": "You already know how to steady a friend. Addressing yourself by name can help you borrow that voice when your own is too loud.",
+   "book": {
+    "id": "chatter",
+    "title": "Chatter",
+    "author": "Ethan Kross",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Distanced self-talk",
+   "story": "Kross, a psychologist at the University of Michigan, calls it chatter: the loop in which your inner voice replays a mistake, rehearses a disaster and criticizes you for both. Telling yourself to stop rarely works. One of his simplest suggestions is to change the grammar.\n\nInstead of \"Why am I so nervous?\", ask \"Why are you nervous?\" or use your own name: \"Sam, what is the next thing to do?\" These are words we normally aim at other people. Kross argues that aiming them at ourselves nudges the mind into the position of an adviser, who can usually see a friend's problem more calmly than their own.\n\nHis team tested this. A 2014 paper reported seven studies with 585 people in total. Those told to reflect using their name or other pronouns, not \"I,\" gained more distance. Before stressful tasks such as making a first impression or giving a speech, they felt less distress, were rated as performing better and dwelled on it less afterward. They also tended to see the task as a challenge more than a threat.\n\nKeep the size of the claim in view. These were mostly short lab exercises, and a shift of pronoun is a nudge, not a cure. It will not remove a real problem, and it is no substitute for treatment if anxiety or low mood is taking over your life.\n\nIt costs almost nothing, though. You can do it silently on a train or outside a meeting room. The aim is not to cheer yourself on with slogans. It is to speak as fairly and practically as you would to someone you wanted to help.",
+   "try": "Before your next stressful moment, silently ask, using your own name, what one thing you should do next.",
+   "anecdote": {
+    "title": "Malala asks Malala",
+    "fromBook": true,
+    "text": "Malala Yousafzai grew up in Pakistan's Swat Valley and spoke out for girls' right to go to school while the Taliban were trying to stop it. She knew that this put her in danger. Kross uses the way she described facing that fear as a vivid example of distanced self-talk.\n\nIn October 2013, a year after a Taliban gunman shot her in the head on her way home from school, she appeared on The Daily Show with Jon Stewart. She said she used to imagine a member of the Taliban coming to kill her, and she asked herself what she would do, calling herself by name.\n\nHer first answer was to take off a shoe and hit him. Then she argued herself out of it. If she did that, she said, there would be no difference between her and the attacker. She decided she would tell him that education mattered, even for his own children.\n\nNotice what the name did in her telling. It turned a moment of dread into a question put to someone, and a question can be answered.\n\nOne caution. This is a remembered inner conversation from an extraordinary person, not an experiment. We cannot know how much the wording caused her calm, and her courage clearly rested on much more than a pronoun."
+   },
+   "image": "media/book-chatter-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Talk to Yourself by Name",
+    "ID": "book-chatter-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Chatter by Ethan Kross (2021), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-chatter-1.m4a",
+   "secs": 179
+  },
+  {
+   "id": "book-chatter-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Be the Fly on the Wall",
+   "hook": "Replaying a painful scene from outside yourself can change what you learn from it.",
+   "year": "2021",
+   "added": "2026-12-27",
+   "tags": [
+    "rumination",
+    "perspective",
+    "psychology",
+    "Lincoln",
+    "emotions"
+   ],
+   "sources": [
+    {
+     "title": "Chatter (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/575664/chatter-by-ethan-kross/9780525575252/"
+    },
+    {
+     "title": "Ethan Kross: five key insights from Chatter (Next Big Idea Club)",
+     "url": "https://nextbigideaclub.com/magazine/chatter-voice-head-matters-harness-bookbite/26713/"
+    },
+    {
+     "title": "Enhancing the pace of recovery (Ayduk and Kross, 2008)",
+     "url": "https://rascl.studentorg.berkeley.edu/assets/files/ayduk_kross_2008_ps.pdf"
+    },
+    {
+     "title": "Self-distanced versus self-immersed reflection: meta-analysis (Macquarie University)",
+     "url": "https://researchers.mq.edu.au/en/publications/the-effectiveness-of-self-distanced-versus-self-immersed-reflecti/"
+    },
+    {
+     "title": "Lincoln to Joshua Speed, February 3, 1842 (Papers of Abraham Lincoln)",
+     "url": "https://papersofabrahamlincoln.org/documents/D200290"
+    }
+   ],
+   "lesson": "Looking again is useful only if you can see something new. Step far enough back to include yourself in the picture.",
+   "book": {
+    "id": "chatter",
+    "title": "Chatter",
+    "author": "Ethan Kross",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "The observer's view",
+   "story": "When something hurts, we often go back over it from inside our own eyes. We see the other person's face, hear the remark and feel the sting again. Kross argues that asking \"why\" from that position easily turns into rumination.\n\nHis alternative is to step back. Picture the scene as a fly on the wall would see it, or as a stranger across the room: there is a person who looks a lot like you, having an argument. Then ask why that person felt as they did.\n\nIn experiments with colleagues including \u00d6zlem Ayduk, people who took this view tended to report less emotional pain and to describe the event with less blow-by-blow replay and more fresh understanding. In one 2008 study of undergraduates recalling an anger experience, the distanced group also showed a smaller rise in blood pressure.\n\nThe wider evidence is encouraging but modest. A review of 25 experiments with about 2,400 participants found a small to moderate advantage for distanced over immersed reflection. Its authors added that the quality of the studies left real uncertainty.\n\nDistance is also not the same as avoidance. The point is to look at the event, including your own part in it, from far enough away that you can think. If a memory is traumatic and replaying it floods you, work with a trained professional instead of practicing alone.\n\nA practical test is to imagine a friend had brought you this exact story. You would probably ask what else was going on for everyone involved, and what matters now. Kross's advice is to put those questions to yourself.",
+   "try": "Replay one recent irritation as if filmed from across the room. Write two sentences about what \"that person\" needed.",
+   "anecdote": {
+    "title": "Lincoln's advice to a worried groom",
+    "fromBook": true,
+    "text": "Kross writes about \"Solomon's paradox,\" named for the biblical king famous for judging other people's cases: we often reason more wisely about someone else's troubles than about our own. Abraham Lincoln offers a human example.\n\nAround the start of 1841, Lincoln broke off his courtship of Mary Todd and sank into a deep depression. About a year later his close friend Joshua Speed was marrying Fanny Henning and was tormented by doubts about whether he really loved her.\n\nLincoln's letters to Speed survive, and they are strikingly clear-headed. When Speed panicked over Fanny's health, Lincoln pointed out on February 3, 1842, that such fear was itself evidence of love: a man who did not care would not suffer so. On February 25, after the wedding, he called the pair's habit of worry the worst kind of nonsense and urged patience until Speed's nerves settled.\n\nHis own case was another matter. In March he told Speed that the thought of having helped make a woman unhappy still tormented him. The man who could untangle his friend's fears could not yet untangle his own.\n\nLincoln did marry Mary Todd, on November 4, 1842. The letters do not show that any distancing exercise got him there. They show the gap Kross describes, and a reason to ask what you would write to a friend in your position."
+   },
+   "image": "media/book-chatter-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Be the Fly on the Wall",
+    "ID": "book-chatter-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Chatter by Ethan Kross (2021), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "audio": "media/book-chatter-2.m4a",
+   "secs": 200
+  },
+  {
+   "id": "book-chatter-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Ask Your Future Self",
+   "hook": "How will this look in a year? The question can shrink today's alarm, though not every time.",
+   "year": "2021",
+   "added": "2026-12-27",
+   "tags": [
+    "time",
+    "stress",
+    "perspective",
+    "stoicism",
+    "psychology"
+   ],
+   "sources": [
+    {
+     "title": "Chatter (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/575664/chatter-by-ethan-kross/9780525575252/"
+    },
+    {
+     "title": "This too shall pass: temporal distance and emotional distress (Bruehlman-Senecal and Ayduk, 2015)",
+     "url": "https://rascl.studentorg.berkeley.edu/assets/files/this_too_shall_pass.pdf"
+    },
+    {
+     "title": "Marcus Aurelius (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+    }
+   ],
+   "lesson": "Feelings that seem permanent usually are not. Borrow tomorrow's calm to choose today's response, while still dealing with what needs dealing with.",
+   "book": {
+    "id": "chatter",
+    "title": "Chatter",
+    "author": "Ethan Kross",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Temporal distancing",
+   "story": "Chatter tends to treat the present moment as permanent. A bad review, a missed flight or an awkward sentence at dinner feels as if it will matter forever. One of the distancing tools Kross describes is to move in time instead of space: ask how you will feel about this next month, or in ten years.\n\nThe question works on a simple fact we forget under stress. Most strong reactions fade. Looking ahead reminds you of that, and the reminder itself can bring some relief.\n\nResearchers Emma Bruehlman-Senecal and \u00d6zlem Ayduk tested the idea in a 2015 series of studies, mostly with college students. Those asked to think about a recent stressor from the distant future generally felt less upset than those who considered the near future. The most consistent reason was that they focused on impermanence: this feeling will pass.\n\nTheir results also held a wrinkle worth knowing. In one study of exam grades, the distant view helped students who had scored poorly, but high scorers who took it reported more negative feelings, apparently because it reminded them that their good feeling would fade too. Neither condition changed final exam results.\n\nSo use the tool for what it does. It can cool a reaction enough for you to act sensibly. It does not solve the problem, and some problems, such as a serious illness or a lasting loss, will still matter years from now. Telling yourself otherwise would ring false.\n\nFor those, a gentler version may help: ask what you hope you will be glad you did during this period. That keeps the long view without pretending the difficulty is small.",
+   "try": "Name one thing bothering you, ask how much it will matter in a year, then do the one step it still deserves.",
+   "anecdote": {
+    "title": "The emperor's notes to himself",
+    "fromBook": false,
+    "text": "Marcus Aurelius ruled the Roman Empire from 161 to 180. His reign brought wars on the frontiers and a devastating epidemic. During some of the campaigns of his last years, he wrote the notes we now call the Meditations.\n\nThey were not written as a book for readers. Scholars generally agree that he wrote to and for himself, to keep in mind the Stoic principles he wanted to live by, and he often addresses himself as \"you.\" The familiar title came later. One early name for the work amounts to \"to himself.\"\n\nAgain and again he widens the frame of time. He reminds himself that death is near, that fame is soon forgotten, that great courts and crowded cities of earlier generations are gone, and that change carries everything along. The irritations of a particular day look different against that scale.\n\nTwo of Kross's tools appear side by side here: speaking to yourself as another person, and viewing the present from far off.\n\nIt would be wrong to treat this as proof that the method works. We have no record of how calm the emperor felt after writing, and his philosophy involved far more than a mood technique. The repetition may even suggest the opposite of effortless serenity: these were reminders he seemed to need more than once. That is a fair model for the rest of us. Perspective is something you practice, not something you acquire once."
+   },
+   "image": "media/book-chatter-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Ask Your Future Self",
+    "ID": "book-chatter-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Chatter by Ethan Kross (2021), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-chatter-3.m4a",
+   "secs": 199
+  },
+  {
+   "id": "book-chatter-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Arrange the World Outside",
+   "hook": "A walk among trees, a cleared desk or a small ritual can quiet the noise from the outside in.",
+   "year": "2021",
+   "added": "2026-12-27",
+   "tags": [
+    "nature",
+    "rituals",
+    "focus",
+    "sports",
+    "psychology"
+   ],
+   "sources": [
+    {
+     "title": "Chatter (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/575664/chatter-by-ethan-kross/9780525575252/"
+    },
+    {
+     "title": "Ethan Kross: five key insights from Chatter (Next Big Idea Club)",
+     "url": "https://nextbigideaclub.com/magazine/chatter-voice-head-matters-harness-bookbite/26713/"
+    },
+    {
+     "title": "Interacting with nature improves cognition and affect for individuals with depression (Berman et al., 2012)",
+     "url": "https://web.stanford.edu/group/mood/cgi-bin/wordpress/wp-content/uploads/2012/08/Berman-JAD-2012.pdf"
+    },
+    {
+     "title": "Rituals and error processing (Hobson et al., 2017)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5452956"
+    },
+    {
+     "title": "Rafael Nadal and the psychology of sports rituals (Inverse)",
+     "url": "https://www.inverse.com/article/33718-rafael-nadal-and-the-psychology-of-sports-rituals"
+    },
+    {
+     "title": "The power of rituals to calm nerves and boost performance (BPS Research Digest)",
+     "url": "https://www.bps.org.uk/research-digest/power-rituals-they-calm-nerves-and-boost-performance"
+    }
+   ],
+   "lesson": "When thinking harder is not helping, change what is around you: go somewhere green, put one thing in order or use a short ritual.",
+   "book": {
+    "id": "chatter",
+    "title": "Chatter",
+    "author": "Ethan Kross",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Environment and rituals",
+   "story": "Not every tool for chatter happens inside your head. Kross argues that your surroundings and habits can also steady your inner voice.\n\nOne is nature. Attention seems to tire, and green settings may let it recover while gently holding your interest. In a 2012 study that Kross co-wrote, 19 adults with major depression took walks of about 50 minutes. After walking in an arboretum they did better on a memory test and reported more positive mood than after walking downtown. It was a small study, and a walk is not a treatment for depression.\n\nAnother is order. When the mind feels out of control, tidying a room or organizing a list can restore a sense that something is manageable. Kross calls this compensatory control, and he warns that it can be taken too far.\n\nRituals are a third: fixed sequences with some meaning to the person doing them, such as a breath, a phrase and a tap before going on stage. Some experiments find that they lower anxiety and help performance. The picture is mixed. In one 2017 study, a practiced ritual dampened the brain's response to mistakes but did not change performance or how anxious people said they felt.\n\nHe also points to awe, the feeling that comes from something vast, like a night sky or great music, which can make personal worries look smaller.\n\nNone of these requires winning an argument with yourself, which is their appeal. They work best as support, chosen on purpose. If a ritual starts to feel compulsory, or you cannot function unless everything is in place, that is a reason to seek help rather than add more rules.",
+   "try": "Take a ten-minute walk where you can see trees, leave your phone pocketed, and notice three things that are not about you.",
+   "anecdote": {
+    "title": "Nadal and the two bottles",
+    "fromBook": true,
+    "text": "Rafael Nadal won 22 Grand Slam singles titles, and television viewers came to know his habits almost as well as his forehand. At changeovers he sipped from two bottles and set them down just so, in the same careful arrangement, by his chair.\n\nKross describes him in Chatter, pointing to Nadal's remark that one of the hardest things for him in a match is quieting the voices in his head. The bottles are part of how he did it.\n\nIn his memoir, Rafa, written with the journalist John Carlin, Nadal rejected the obvious explanation. It was not superstition, he wrote; if it were, why would he keep doing it whether he won or lost? Placing the bottles was a way of placing himself in the match, putting his surroundings in order to match the order he wanted in his mind.\n\nThat is close to what Kross means by compensatory control. A player cannot command the opponent, the wind or the umpire. He can command where two bottles stand.\n\nBe careful about drawing too much from it. A champion's habit is not evidence that the habit caused his victories. Nadal also had extraordinary talent, years of training and a coaching team. Many winners have no such ritual, and many people with rituals lose. What the story shows is how one person used a small, repeatable act to give a racing mind somewhere definite to go."
+   },
+   "image": "media/book-chatter-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Arrange the World Outside",
+    "ID": "book-chatter-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Chatter by Ethan Kross (2021), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-chatter-4.m4a",
+   "secs": 202
+  },
+  {
    "id": "book-dare-to-lead-1",
    "type": "idea",
    "category": "Books",
@@ -22789,6 +23749,270 @@
    "secs": 221
   },
   {
+   "id": "book-start-where-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Make Friends With Yourself",
+   "hook": "Ch\u00f6dr\u00f6n's starting point: you do not have to fix yourself before you can be kind.",
+   "year": "1994",
+   "added": "2026-12-27",
+   "tags": [
+    "compassion",
+    "meditation",
+    "buddhism",
+    "self-compassion",
+    "emotions"
+   ],
+   "sources": [
+    {
+     "title": "Start Where You Are (Shambhala)",
+     "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+     "title": "Review of Start Where You Are (Tricycle, 1994)",
+     "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+     "title": "The self-hatred within us (Sharon Salzberg)",
+     "url": "https://www.sharonsalzberg.com/on-being-column/the-self-hatred-within-us"
+    },
+    {
+     "title": "Self-compassion interventions: a meta-analysis of RCTs (Ferrari et al., 2019)",
+     "url": "https://self-compassion.org/wp-content/uploads/2019/08/Ferrari2019.pdf"
+    }
+   ],
+   "lesson": "Harshness toward yourself tends to make you hide what needs attention. Look honestly, drop the insult and begin with whatever is actually here today.",
+   "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Ch\u00f6dr\u00f6n",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Compassion begins at home",
+   "story": "Pema Ch\u00f6dr\u00f6n is an American Buddhist nun in the Tibetan tradition. Start Where You Are, first published in 1994, is built on lojong, or mind training, and its title states the method. Do not wait until you are calmer, kinder or more disciplined. The anger, envy or self-pity you have today is the material to work with.\n\nMany of us treat self-improvement as a quiet war. We notice a flaw, scold ourselves, resolve to be different and then hide the evidence. Ch\u00f6dr\u00f6n suggests something else: look at what is there with curiosity and without aggression. Her teaching is that knowing your own pain this directly is how you come to understand other people's.\n\nThis is not approval of everything you do. You can see clearly that you snapped at a child, and apologize, without adding the verdict that you are a hopeless person. Honesty and gentleness are meant to work together. Sitting meditation is the training ground. You follow the breath, notice you have drifted into thought and return, without punishing yourself for drifting.\n\nThis is religious teaching from long practice, not a tested treatment. Related research is encouraging: a 2019 review of 27 randomized trials found that self-compassion programs improved measures such as anxiety, stress and depression, mostly by moderate amounts. Several effects, including the one on anxiety, shrank when the comparison was another active program, follow-up data were thin, and those programs were not Ch\u00f6dr\u00f6n's method.\n\nIf being alone with your mind brings up more than you can manage, seek help. Starting where you are can include asking someone to sit with you.",
+   "try": "Next time you catch a flaw, describe it in one plain sentence without any insult, then take one kind, useful step.",
+   "anecdote": {
+    "title": "The question that puzzled the Dalai Lama",
+    "fromBook": false,
+    "text": "In 1990 a group of Western teachers and scientists met with the Dalai Lama in Dharamsala, India, for one of a series of conferences organized with the Mind and Life Institute. The subject included emotions and health.\n\nThe meditation teacher Sharon Salzberg asked him what he thought about self-hatred. By her account, he did not understand. What was that? She explained the familiar cycle of harsh self-judgment and guilt. He was surprised, and asked how a person could think of themselves that way, when in his view everyone has Buddha nature, a basic capacity to awaken.\n\nThe exchange is often retold to contrast Western self-criticism with Tibetan culture. That goes further than the evidence. It was one conversation, through the lens of one participant's memory, and it does not show that Tibetans never dislike themselves. Self-criticism is not confined to any one part of the world.\n\nWhat the story does show is that a habit many people treat as simply how minds work struck an experienced teacher as strange. It may be learned, and what is learned can sometimes be loosened.\n\nIt also explains why Western teachers such as Ch\u00f6dr\u00f6n and Salzberg spend so much time on gentleness toward oneself. Instructions to care for others can turn into one more standard to fail at, unless the person practicing is included in the circle of care."
+   },
+   "image": "media/book-start-where-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Make Friends With Yourself",
+    "ID": "book-start-where-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Start Where You Are by Pema Ch\u00f6dr\u00f6n (1994), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-start-where-1.m4a",
+   "secs": 183
+  },
+  {
+   "id": "book-start-where-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Breathe In What Hurts",
+   "hook": "Tonglen reverses the usual reflex: take in the difficulty, send out relief.",
+   "year": "1994",
+   "added": "2026-12-27",
+   "tags": [
+    "buddhism",
+    "tonglen",
+    "compassion",
+    "meditation",
+    "tibet"
+   ],
+   "sources": [
+    {
+     "title": "Start Where You Are (Shambhala)",
+     "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+     "title": "Review of Start Where You Are (Tricycle, 1994)",
+     "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+     "title": "Reversing ego's logic, by Pema Ch\u00f6dr\u00f6n (Lion's Roar)",
+     "url": "https://www.lionsroar.com/reversing-egos-logic/"
+    },
+    {
+     "title": "Geshe Chekawa (Study Buddhism)",
+     "url": "https://studybuddhism.com/en/tibetan-buddhism/spiritual-teachers/geshe-chekawa"
+    },
+    {
+     "title": "Compassion training alters altruism (Weng et al., 2013, PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23696200/"
+    }
+   ],
+   "lesson": "Turning toward pain, a few breaths at a time, can make it less isolating. It trains your heart, but practical help still has to follow.",
+   "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Ch\u00f6dr\u00f6n",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Tonglen",
+   "story": "Our ordinary habit is to pull pleasant things close and push painful ones away. Tonglen, a Tibetan practice whose name means \"giving and taking,\" deliberately turns that around. Ch\u00f6dr\u00f6n places it at the heart of Start Where You Are.\n\nIn its simplest form you sit quietly and follow the breath. On the in-breath you let in something heavy: your own anxiety, or the pain of a person you know. On the out-breath you send out something lighter, such as relief, space or warmth. Then you widen the circle to the many others who feel the same thing right now.\n\nThe point is not that you absorb anyone's illness or cure it from your cushion. The practice trains you to stop flinching from discomfort and to notice that yours is shared. If you are lonely, breathing in the loneliness of everyone like you can turn a private burden into a form of fellow feeling. Because you begin with whatever you actually feel, even resentment can be used.\n\nEvidence should be stated modestly. A small 2013 experiment found that two weeks of compassion training increased generosity in a laboratory game, compared with training in reappraising one's thoughts. It tested a different, secular exercise, not tonglen as taught here, and it cannot show lasting change.\n\nThe practice can stir strong feelings. If you are grieving, traumatized or very low, taking in more pain may be the wrong exercise for now. Stop, return to ordinary breathing or breathe kindness toward yourself, and get support from a teacher or therapist.",
+   "try": "For three breaths, breathe in your current worry, breathe out ease for everyone who shares it, then stop.",
+   "anecdote": {
+    "title": "The line Chekawa went looking for",
+    "fromBook": false,
+    "text": "Geshe Chekawa Yeshe Dorje, born in Tibet in 1101, is the man who arranged the slogans that Ch\u00f6dr\u00f6n teaches. According to the traditional account, it began with a short poem.\n\nIn his twenties a teacher introduced him to the Eight Verses of Mind Training by Langri Tangpa. Its advice runs against every instinct, asking the practitioner to accept loss and offer the gain to others. Chekawa was so struck that he set out for Lhasa to find the author. He arrived too late. Langri Tangpa had died.\n\nChekawa found another teacher, Sharawa, who had studied in the same circle. Sharawa did not hand over the instructions at once. Chekawa stayed, put up with hardship and in time received them.\n\nThe story goes on that he taught tonglen to people with leprosy, then incurable, and that many recovered. That part should be read as religious tradition. Breathing practices do not cure leprosy, which is a bacterial disease now treated with antibiotics.\n\nChekawa later decided to stop keeping the teaching private and wrote it out as the Seven Points of Mind Training. He died in 1175.\n\nThe dates and details come from Buddhist sources written to inspire, so some polish is likely. The core is still striking: a practice once passed quietly from teacher to student is now something anyone can read about and try."
+   },
+   "image": "media/book-start-where-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Breathe In What Hurts",
+    "ID": "book-start-where-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Start Where You Are by Pema Ch\u00f6dr\u00f6n (1994), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-start-where-2.m4a",
+   "secs": 161
+  },
+  {
+   "id": "book-start-where-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Slogans for a Bad Day",
+   "hook": "Short old phrases, such as \"Be grateful to everyone,\" meant to interrupt you mid-reaction.",
+   "year": "1994",
+   "added": "2026-12-27",
+   "tags": [
+    "buddhism",
+    "lojong",
+    "conflict",
+    "compassion",
+    "mindfulness"
+   ],
+   "sources": [
+    {
+     "title": "Start Where You Are (Shambhala)",
+     "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+     "title": "Review of Start Where You Are (Tricycle, 1994)",
+     "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+     "title": "Be grateful to everyone, by Pema Ch\u00f6dr\u00f6n (Beliefnet)",
+     "url": "https://www.beliefnet.com/faiths/buddhism/2000/11/be-grateful-to-everyone.aspx"
+    },
+    {
+     "title": "Start Where You Are (Publishers Weekly)",
+     "url": "https://www.publishersweekly.com/9781590301425"
+    }
+   ],
+   "lesson": "A phrase you can remember under pressure can buy a pause. Use it to examine your own reaction, never to excuse someone's harmful behavior.",
+   "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Ch\u00f6dr\u00f6n",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Lojong slogans",
+   "story": "Much of the book walks through 59 short sayings from a Tibetan mind-training text, the Seven Points of Training the Mind, compiled by the teacher Chekawa in the 12th century and linked to the earlier master Atisha. The idea is practical. In the middle of an argument you will not recall a philosophy, but you might recall five words.\n\n\"Be grateful to everyone\" is one of the hardest. Ch\u00f6dr\u00f6n does not ask you to enjoy mistreatment or keep quiet about it. Her point is that the people who irritate you show you where you are stuck, which pleasant company rarely does. She gives these provocateurs nicknames, such as Juan and Juanita.\n\nAnother saying, \"Drive all blames into one,\" sounds alarming. Taken as self-blame it would be harmful. In this tradition it aims at our habit of defending a fixed self: before building the case against someone else, look at what you are protecting. A third, \"Don't expect applause,\" is nearly self-explanatory.\n\nTo use them, pick one and carry it for a day or a week. Let it surface when you are annoyed, and notice what you were about to do.\n\nThese are teachings, not findings. No research shows that reciting slogans changes character, and a short phrase can be misused. \"Be grateful\" must never be turned on someone who is being harmed, as a reason to stay. If someone is hurting you, safety comes first, and you can set firm limits or leave. A slogan is a mirror for your own reactions, not a rule for judging how others should take theirs.",
+   "try": "Choose \"Don't expect applause,\" do one helpful thing today without mentioning it, and notice how that feels.",
+   "anecdote": {
+    "title": "Whose dishes are these?",
+    "fromBook": true,
+    "text": "Ch\u00f6dr\u00f6n illustrates her teaching with small, unflattering moments, and one of the best takes place on a retreat.\n\nDirty dishes had been left out, and she was annoyed. Anyone who has shared a kitchen knows the feeling: who does this, and why should the rest of us put up with it? Full of righteousness, she walked over to look. The name on the dishes was Pema. The offender she had been preparing to judge was herself.\n\nNothing dramatic follows, which is why the story works. In a few seconds you can watch the whole pattern that the slogans are meant to catch. First comes the irritation, then a story about the sort of person responsible, then a warm sense of being in the right. All of it was built before she had the facts.\n\nIt sits neatly beside the advice to look at yourself before assigning blame. It also shows why humor matters in this practice. Discovering your own name on the dirty plate could lead to a round of self-attack, but it can just as well lead to a laugh.\n\nNot every complaint ends this way, of course. Sometimes the dishes really are someone else's, and it is fair to ask them to wash up. The useful habit is narrower: check the name before delivering the speech. A 1994 review picked out this story, though it found some of the book's running nicknames corny."
+   },
+   "image": "media/book-start-where-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Slogans for a Bad Day",
+    "ID": "book-start-where-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Start Where You Are by Pema Ch\u00f6dr\u00f6n (1994), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-start-where-3.m4a",
+   "secs": 168
+  },
+  {
+   "id": "book-start-where-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Stay With What Scares You",
+   "hook": "Ch\u00f6dr\u00f6n's counsel for hard emotions: stop fighting long enough to find out what they are.",
+   "year": "1994",
+   "added": "2026-12-27",
+   "tags": [
+    "emotions",
+    "fear",
+    "buddhism",
+    "meditation",
+    "legend"
+   ],
+   "sources": [
+    {
+     "title": "Start Where You Are (Shambhala)",
+     "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+     "title": "Review of Start Where You Are (Tricycle, 1994)",
+     "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+     "title": "Reversing ego's logic, by Pema Ch\u00f6dr\u00f6n (Lion's Roar)",
+     "url": "https://www.lionsroar.com/reversing-egos-logic/"
+    },
+    {
+     "title": "Meditation programs for psychological stress: a meta-analysis (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24395196/"
+    }
+   ],
+   "lesson": "A feeling can be present without being in charge. Drop the storyline briefly, feel what is in the body, then decide what to do.",
+   "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Ch\u00f6dr\u00f6n",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Working with difficult emotions",
+   "story": "When fear, anger or shame arrives, most of us do one of two things. We act it out, sending the sharp message or slamming the door, or we push it down and distract ourselves. Ch\u00f6dr\u00f6n points to a third option: feel it without feeding it.\n\nIn practice that means noticing the story and letting it go for a moment. The story is \"He always does this\" or \"I will never manage.\" Underneath is something more physical: heat in the face, a tight chest, a sinking stomach. Stay with that for a few breaths. You are not trying to make it go away, only to stop adding to it.\n\nShe teaches that difficulty, met this way, can open what the tradition calls the soft spot, the tender part of us that hard feelings usually cover. A moment of humiliation can become a glimpse of how humiliation feels to anyone.\n\nShe also separates real compassion from what she and her teachers call idiot compassion, which smooths things over to avoid a confrontation. Being open to your anger does not mean giving in to others. You may speak more clearly once you are less swept away.\n\nThis is teaching drawn from contemplative practice. A large 2014 review of meditation trials found moderate evidence that mindfulness programs eased anxiety, depression and pain, with no sign that they beat other active treatments. That is not a test of this particular approach.\n\nGo gently, in small doses. With trauma, panic or thoughts of self-harm, do not sit alone with overwhelming feelings. Contact a qualified professional or a crisis line.",
+   "try": "When irritation rises, pause for three breaths, find where you feel it in your body, and reply only after that.",
+   "anecdote": {
+    "title": "Milarepa and the demons in the cave",
+    "fromBook": false,
+    "text": "Milarepa, a beloved Tibetan yogi and poet, lived around the 11th century. Many stories about him reached us through accounts written centuries later, so read this one as legend, a teaching tale rather than history. Ch\u00f6dr\u00f6n is among the modern teachers who tell it.\n\nMilarepa returned to his cave after gathering firewood and found it taken over by demons. They were cooking his food, reading his books and sleeping in his bed. He tried being a good Buddhist and taught them the dharma. They ignored him. Then he lost his temper and charged at them. They laughed.\n\nFinally he gave up trying to get rid of them. He sat down and said, in effect, that since they were staying, they might as well all live there together. At that, all but one left.\n\nThe last was especially fierce. Milarepa went further and put his head in its mouth, inviting it to eat him if it wished. It vanished too. Ch\u00f6dr\u00f6n's moral is that when resistance goes, the demons go.\n\nAs a picture of the inner life, it is memorable. Lecturing an emotion often fails, and so does attacking it. Making room sometimes takes away its force.\n\nThe key word is sometimes. A feeling you allow may stay for a long while, and allowing it only as a trick to make it leave is another form of resistance. The story also concerns demons in one's own cave. It is not advice to tolerate a dangerous person."
+   },
+   "image": "media/book-start-where-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Stay With What Scares You",
+    "ID": "book-start-where-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Start Where You Are by Pema Ch\u00f6dr\u00f6n (1994), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-start-where-4.m4a",
+   "secs": 208
+  },
+  {
    "id": "book-stillness-1",
    "type": "idea",
    "category": "Books",
@@ -24137,696 +25361,655 @@
    "secs": 184
   },
   {
-   "id": "history-transcontinental-railroad",
+   "id": "history-statue-of-liberty",
    "type": "text",
    "category": "History",
-   "title": "The Day the Rails Met",
-   "hook": "A golden spike got the glory. Thousands of Chinese workers had done the hardest miles.",
-   "year": "1869",
+   "title": "Lady Liberty Arrived Arm First",
+   "hook": "Before there was a statue, there was a giant hand holding a torch in a Philadelphia park.",
+   "year": "1876\u20131886",
    "added": "2026-12-27",
    "tags": [
-    "railroad",
-    "golden-spike",
-    "utah",
-    "chinese-workers",
-    "photography"
+    "statue-of-liberty",
+    "new-york",
+    "bartholdi",
+    "eiffel",
+    "pulitzer"
    ],
    "sources": [
     {
-     "title": "National Park Service: Chinese Labor and the Iron Road",
-     "url": "https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm"
+     "title": "National Park Service: Liberty Island Chronology",
+     "url": "https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm"
     },
     {
-     "title": "Stanford: Chinese Railroad Workers in North America Project, FAQs",
-     "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs"
+     "title": "National Park Service: Creating the Statue of Liberty",
+     "url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm"
     },
     {
-     "title": "Utah History to Go: Golden Spike",
-     "url": "https://historytogo.utah.gov/golden-spike/"
+     "title": "National Park Service: Joseph Pulitzer",
+     "url": "https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm"
     },
     {
-     "title": "National Archives: Pacific Railroad Acts",
-     "url": "https://www.archives.gov/exhibits/treasures_of_congress/text/page15_text.html"
+     "title": "Library of Congress: Colossal hand and torch, 1876",
+     "url": "https://www.loc.gov/item/97502738/"
     },
     {
-     "title": "National Park Service: A Moment in Time",
-     "url": "https://home.nps.gov/gosp/learn/historyculture/a-moment-in-time.htm"
-    },
-    {
-     "title": "PBS American Experience: Chinese workers' strike",
-     "url": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/"
+     "title": "Library of Congress: Eiffel framework drawing",
+     "url": "https://www.loc.gov/item/2010649598/"
     }
    ],
-   "lesson": "Big finishes get one famous picture. Ask who did the work that the picture leaves out, and what it cost them.",
+   "lesson": "Big projects often need a visible first piece and many small backers. Showing part of the thing can help people believe in the whole.",
    "meta": {
-    "Story": "The Day the Rails Met",
-    "ID": "history-transcontinental-railroad",
+    "Story": "Lady Liberty Arrived Arm First",
+    "ID": "history-statue-of-liberty",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg); Library of Congress (https://www.loc.gov/item/2005682913/); Library of Congress (https://www.loc.gov/item/2005683008/); Library of Congress (https://www.loc.gov/item/2011631570/)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/97502738/); Library of Congress (https://www.loc.gov/item/97502750/); Library of Congress (https://www.loc.gov/item/2010649598/); Library of Congress (https://www.loc.gov/item/97502746/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/history-statue-of-liberty-0.jpg",
+     "caption": "Liberty's hand and torch on display at the Centennial Exhibition in Philadelphia, 1876.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/97502738/"
+     }
+    },
+    {
+     "src": "media/history-statue-of-liberty-1.jpg",
+     "caption": "Workers in Paris hammer copper for the statue, with the left hand and head nearby, about 1883.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/97502750/"
+     }
+    },
+    {
+     "src": "media/history-statue-of-liberty-2.jpg",
+     "caption": "A drawing of the iron frame, sent by Eiffel's office to the pedestal architect, 1881.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2010649598/"
+     }
+    },
+    {
+     "src": "media/history-statue-of-liberty-3.jpg",
+     "caption": "Steamboats and salute smoke at the dedication, October 28, 1886.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/97502746/"
+     }
+    }
+   ],
+   "body": [
+    "In 1876, visitors to a fair in Philadelphia found a giant hand rising out of the park. It gripped a torch, and people could stand on the little balcony just below the flame. There was no body and no face. The rest of the statue had not yet been assembled. It was a strange sight: a piece of a giant, waiting for everything else.",
+    "The idea had started in France. In 1865, the scholar Edouard de Laboulaye proposed a monument to liberty as a gift to the United States. The sculptor Fr\u00e9d\u00e9ric Auguste Bartholdi took up the project. On a trip in 1871, he picked a small island in New York Harbor, then called Bedloe's Island, as the place. Laboulaye admired the United States, and the gift was meant to mark its hundredth birthday.",
+    "Money was the problem. The French would pay for the statue, and Americans were expected to pay for the pedestal it stood on. So Bartholdi showed off pieces. After Philadelphia, the arm and torch moved to Madison Square in New York. The head and shoulders appeared at a world's fair in Paris in 1878. A visible hand could do what a drawing could not. It let people stand beneath the thing they were being asked to help build.",
+    "A figure that large also had to survive harbor winds. After his first engineering adviser died in 1879, Bartholdi turned to Gustave Eiffel, who later became famous for his Paris tower. Eiffel designed an iron frame about 98 feet tall to stand inside the statue. The copper is only the skin. The iron does the heavy work of holding it up. That design matters in a windy harbor, where a huge sheet of metal would otherwise take a beating.",
+    "In Paris, workers hammered and assembled the copper pieces until the whole figure towered over the neighborhood. France formally presented it on July 4, 1884. Then it was taken apart, packed in crates and loaded onto a French navy ship, the Is\u00e8re. It reached New York on June 17, 1885.",
+    "There was nowhere to put it. The American committee had run out of pedestal money in 1884, and work had stopped. Then the newspaper publisher Joseph Pulitzer stepped in. On March 16, 1885, his New York World began asking ordinary readers to give. The paper promised to print the name of every donor, however small the gift. When the statue arrived that June, it had to wait in its crates.",
+    "About 125,000 people answered. Most gave a dollar or less. By August 11, the World had collected more than $100,000, enough to finish the job. An 1883 poem written to help the fundraising, Emma Lazarus's \u201cThe New Colossus,\u201d would later become closely tied to the statue's meaning. Small gifts added up to what the committee had not managed to raise.",
+    "In 1886, the iron skeleton went up on the finished pedestal, and the copper followed. On October 28, the statue was dedicated, and harbor boats crowded around it in clouds of salute smoke. The hand that once stood alone in a park had finally found the rest of itself. Today most visitors see one seamless figure. It began as parts, shown off one at a time, to people who had to imagine the rest."
+   ],
+   "minutes": 2,
+   "audio": "media/history-statue-of-liberty.m4a",
+   "secs": 192
+  },
+  {
+   "id": "space-arecibo-message",
+   "type": "text",
+   "category": "Space",
+   "title": "The Message We Beamed to the Stars",
+   "hook": "In 1974, a giant dish in Puerto Rico sent 1,679 bits toward a cluster of stars.",
+   "year": "1974\u20132020",
+   "added": "2026-12-27",
+   "tags": [
+    "arecibo",
+    "seti",
+    "frank-drake",
+    "carl-sagan",
+    "radio-astronomy"
+   ],
+   "sources": [
+    {
+     "title": "Cornell Chronicle: Arecibo message",
+     "url": "https://news.cornell.edu/index.php/node/282623"
+    },
+    {
+     "title": "National Academies: Failure and collapse of the Arecibo telescope",
+     "url": "https://www.nationalacademies.org/news/failure-and-collapse-of-the-arecibo-observatory-telescope-assessed-by-new-report"
+    },
+    {
+     "title": "NPR: Arecibo Observatory telescope collapses (December 1, 2020)",
+     "url": "https://www.npr.org/2020/12/01/940767001/arecibo-observatory-telescope-collapses-ending-an-era-of-world-class-research"
+    },
+    {
+     "title": "NASA image: Arecibo radar images of asteroid Phaethon",
+     "url": "https://images.nasa.gov/details/PIA22185"
+    },
+    {
+     "title": "NASA image: Arecibo and Magellan views of Venus",
+     "url": "https://images.nasa.gov/details/PIA00207"
+    }
+   ],
+   "lesson": "Some efforts are worth making even when no answer can come in your lifetime. And the things that carry them need steady care.",
+   "meta": {
+    "Story": "The Message We Beamed to the Stars",
+    "ID": "space-arecibo-message",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "3 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA14113); NASA (https://images.nasa.gov/details/PIA22185); NASA (https://images.nasa.gov/details/PIA00207)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
    },
    "gallery": [
     {
-     "src": "media/history-transcontinental-railroad-0.jpg",
-     "caption": "Andrew J. Russell's photo of the two engines meeting at Promontory Summit, May 10, 1869.",
+     "src": "media/space-arecibo-message-0.jpg",
+     "caption": "NASA graphic of the Golden Record, a later message to space carried by both Voyager probes (1977).",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA14113"
      }
     },
     {
-     "src": "media/history-transcontinental-railroad-1.jpg",
-     "caption": "Chinese laborers at work in the rocks near the Summit Tunnel, in a stereograph by Alfred A. Hart.",
+     "src": "media/space-arecibo-message-1.jpg",
+     "caption": "Radar images of the asteroid Phaethon made with the Arecibo telescope, 2017.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2005682913/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA22185"
      }
     },
     {
-     "src": "media/history-transcontinental-railroad-2.jpg",
-     "caption": "A Chinese workers' camp beside the Central Pacific tracks in Nevada.",
+     "src": "media/space-arecibo-message-2.jpg",
+     "caption": "Venus seen by Arecibo's radar, left, compared with a strip from NASA's Magellan.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2005683008/"
-     }
-    },
-    {
-     "src": "media/history-transcontinental-railroad-3.jpg",
-     "caption": "Replica locomotives Jupiter and No. 119 at today's Golden Spike site in Utah.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011631570/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA00207"
      }
     }
    ],
    "body": [
-    "On May 10, 1869, two locomotives rolled toward each other in the empty hills of Utah. They stopped almost nose to nose. Between them lay the last gap in a railroad that would join the eastern United States to California.",
-    "Congress had set the race in motion in 1862. The Union Pacific built west from Omaha. The Central Pacific built east from Sacramento. Both started work in 1863. Each company earned land and government loans for the track it laid, so both wanted to lay it fast. Ahead of the western crews stood the Sierra Nevada, a wall of granite and deep snow. The eastern crews, many of them Irish immigrants and Civil War veterans, faced the long open plains and then the Rocky Mountains.",
-    "The Central Pacific struggled to keep enough workers, so it turned to Chinese immigrants. By early 1867, about 11,000 of them were digging tunnels and laying track. That was roughly 90 percent of the company's workforce. They drilled and blasted through solid rock, sometimes with nitroglycerin. Explosions, avalanches, and rockslides killed many. Winter storms buried whole camps. Nobody kept a proper count. Estimates run from about 50 to more than 1,000.",
-    "Their pay was lower, and their costs were higher. Many started at $24 to $31 a month. White workers received food and shelter. Chinese workers had to buy their own, along with their tools. They organized their own meals, with rice, dried vegetables, and dried seafood shipped up the line. In June 1867, about 5,000 of them stopped work. They asked for $40 a month and shorter days. The company cut off their food. After about eight days, hunger ended the strike.",
-    "They kept building. On April 28, 1869, crews laid more than 10 miles of track in a single day. Eight Irish workers handled the heavy rails, backed by at least 400 Chinese workers who laid ties, drove spikes, and bolted joints.",
-    "At Promontory Summit on May 10, eight Chinese workers moved the final rail into place. Then came the ceremony, with officials from both companies and a crowd of workers gathered in the desert. A ceremonial golden spike was presented, engraved for the occasion. It was not left in the ground. The spike that stayed was plain iron. A telegraph carried one word across the country: done.",
-    "Photographer Andrew J. Russell, who had been working for the Union Pacific, captured the scene on a glass plate about 10 by 13 inches. Two chief engineers clasp hands while workers crowd both engines. The picture became one of the most famous in American history. Look closely and you can feel the noise, the dust, and the relief of a job finished.",
-    "For generations, the Chinese role was easy to overlook in the retelling. In recent years, historians and descendants of the workers have worked hard to put it back. The golden spike went to Stanford University. The harder legacy is the track itself, and the thousands of people who built it for less than others were paid."
+    "On November 16, 1974, a giant radio dish set into the hills of Puerto Rico did something new. It was the day the Arecibo telescope celebrated a major upgrade. To mark it, the telescope did not only listen to the sky. It spoke. For about three minutes, it sent a message toward the stars.",
+    "The message was tiny by today's standards: 1,679 bits, each a simple one or zero, sent by shifting the radio signal between two close pitches. That odd number was chosen for a reason. It can be arranged as a grid 23 squares wide and 73 squares tall. Fill in the ones, leave the zeros blank, and a picture appears. A clever receiver might notice that 1,679 can only be split into 23 times 73, and try that shape.",
+    "The picture was a kind of postcard. It showed chemicals of life, the shape of DNA, a rough map of our solar system, a human figure and the telescope itself. Frank Drake, a pioneer in the search for alien signals, led the work with colleagues. Carl Sagan was among others who contributed. Each part had to be drawn with small squares, so the result looks a bit like an old video game.",
+    "The target was M13, a ball of roughly 300,000 stars in the constellation Hercules, about 25,000 light-years away. A light-year is the distance light travels in a year. So the message will need about 25,000 years to get there, and any reply would take about as long to come back. That is longer than all of recorded human history.",
+    "There is another catch. The cluster is moving. By the time the signal arrives, the stars will have shifted out of the beam's path. The message was never a serious attempt at a phone call. It was a demonstration of what the upgraded telescope could do, and of what people might one day send. Still, the gesture caught the public imagination and has been talked about ever since.",
+    "Arecibo spent decades doing serious science after that. It bounced radar off planets and asteroids and helped map the hidden surface of Venus. Scientists could learn an asteroid's shape without ever leaving Earth. Few instruments on Earth could send or catch radio so powerfully.",
+    "Then the dish began to fail. After Hurricane Maria in 2017, engineers later concluded, cables were slowly slipping out of their sockets, where zinc was losing its grip. Cables broke loose, and on December 1, 2020, the heavy platform hanging above the dish crashed down into it. The 305-meter telescope, about 1,000 feet across, was gone. A later review said warning signs after the hurricane should have led to action. Scientists around the world mourned the loss.",
+    "The message is still on its way. It left a telescope that no longer exists, headed for a place where the stars will have moved on. It is still a remarkable thing to have done: a few minutes of radio that say, to whoever might someday listen, that someone was here and was curious."
    ],
    "minutes": 2,
-   "audio": "media/history-transcontinental-railroad.m4a",
-   "secs": 185
+   "audio": "media/space-arecibo-message.m4a",
+   "secs": 183
   },
   {
-   "id": "space-mars-pathfinder",
+   "id": "recent-dart-asteroid-2022",
    "type": "text",
-   "category": "Space",
-   "title": "Bouncing Onto Mars",
-   "hook": "It landed like a beach ball; a tiny rover drove off. Then its computer kept resetting.",
-   "year": "1997",
+   "category": "Recent",
+   "title": "The Day We Moved an Asteroid",
+   "hook": "NASA flew a spacecraft into a space rock on purpose. Then it checked the clock.",
+   "year": "2022\u20132026",
    "added": "2026-12-27",
    "tags": [
-    "mars",
+    "dart",
+    "asteroids",
+    "planetary-defense",
     "nasa",
-    "rover",
-    "pathfinder",
-    "software"
+    "hera"
    ],
    "sources": [
     {
-     "title": "NASA History: Mars Pathfinder launches with Sojourner",
-     "url": "https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2"
+     "title": "NASA: DART mission impact changed asteroid's motion",
+     "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space"
     },
     {
-     "title": "NASA Science: Mars Pathfinder",
-     "url": "https://science.nasa.gov/mission/mars-pathfinder"
+     "title": "Universe Today: DART created a huge crater on Dimorphos (December 2026)",
+     "url": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos"
     },
     {
-     "title": "JPL: 25 years since Pathfinder touched down",
-     "url": "https://www.jpl.nasa.gov/news/nasa-marks-25-years-since-pathfinder-touched-down-on-mars/"
+     "title": "NASA image: DART at the Didymos system",
+     "url": "https://images.nasa.gov/details/PIA25329"
     },
     {
-     "title": "Glenn Reeves (JPL) on the Pathfinder reset problem",
-     "url": "https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html"
+     "title": "NASA image: DART launch",
+     "url": "https://images.nasa.gov/details/NHQ202111230025"
     }
    ],
-   "lesson": "When something fails in the field, keep a way to see what happened and a way to change it. A logging tool left switched on helped save this mission's days.",
+   "lesson": "Test the plan before you need it. A small, safe trial can show whether an idea works while there is still time to improve it.",
    "meta": {
-    "Story": "Bouncing Onto Mars",
-    "ID": "space-mars-pathfinder",
+    "Story": "The Day We Moved an Asteroid",
+    "ID": "recent-dart-asteroid-2022",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Space",
+    "Type": "Article + gallery \u00b7 Recent",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/PIA01120); NASA (https://images.nasa.gov/details/PIA00611); NASA (https://images.nasa.gov/details/PIA00766); NASA (https://images.nasa.gov/details/PIA04754)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
-   },
-   "gallery": [
-    {
-     "src": "media/space-mars-pathfinder-0.jpg",
-     "caption": "Sojourner roams among the rocks at Ares Vallis, seen from the Pathfinder lander.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA01120"
-     }
-    },
-    {
-     "src": "media/space-mars-pathfinder-1.jpg",
-     "caption": "The rover still on the lander, with deflated airbags around it, soon after touchdown.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA00611"
-     }
-    },
-    {
-     "src": "media/space-mars-pathfinder-2.jpg",
-     "caption": "Sojourner places its X-ray instrument against the rock nicknamed Yogi.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA00766"
-     }
-    },
-    {
-     "src": "media/space-mars-pathfinder-3.jpg",
-     "caption": "A Delta II rocket lifts off carrying Mars Pathfinder, December 1996.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA04754"
-     }
-    }
-   ],
-   "body": [
-    "On July 4, 1997, a spacecraft hit Mars at about 31 miles per hour and bounced. Then it bounced again. It did this at least 15 times, wrapped in a giant cluster of airbags, before it finally rolled to a stop.",
-    "This was Mars Pathfinder, launched from Florida the previous December. It was the first mission to land on Mars this way. It slammed into the thin atmosphere at about 14,000 miles per hour. The whole landing, from the top of the atmosphere to the ground, took about four minutes, and no one on Earth could steer it. A heat shield took the first blow, then a parachute opened. Small rockets fired near the ground. The lander was cut loose 71 feet up and dropped. The airbags did the rest. Some bounces reached about 50 feet high.",
-    "When the bags deflated, the lander opened its petals like a flower. Strapped to one of them sat a six-wheeled rover called Sojourner. It weighed 23 pounds and was no bigger than a microwave oven. On July 6, it stood up, backed down a ramp, and became the first wheeled vehicle ever driven on another planet.",
-    "Back on Earth, people followed along as pictures arrived from a rocky, rust-colored plain. The landing site, called Ares Vallis, was strewn with boulders, which gave the little explorer plenty to study. It was not fast. Its top speed was less than half an inch per second. It crept from rock to rock, giving them nicknames like Yogi, and pressed an instrument against them to learn what they were made of. In all, it covered about 330 feet and never strayed more than 39 feet from home.",
-    "Then trouble started. The lander's computer began resetting itself. Each reset cut short the day's work. The cause was a classic software trap called priority inversion. A low-priority job that handled weather data held a kind of lock. An urgent job needed that lock and had to wait. Meanwhile, medium-priority jobs kept running, so the low job could not finish and let go. The urgent work stalled, and the computer restarted. The team had actually glimpsed the problem before landing, but could not make it happen again.",
-    "Engineers at NASA's Jet Propulsion Laboratory had left a logging tool switched on. They reran the same activities on a copy of the system on Earth and triggered the failure in under 18 hours. The fix was a setting that lets the low job temporarily borrow the urgent job's priority, so it can finish and release the lock. They tested it, then sent the patch across space to Mars.",
-    "The resets stopped being a threat. Planned to work for one week, Sojourner explored for 83 days. The lander, built for a month, sent home more than 16,500 pictures.",
-    "Contact was lost on September 27, 1997. By then a machine you could carry in your arms had shown that a rover could roam Mars. Later rovers, much larger and far more capable, followed in its tracks."
-   ],
-   "minutes": 2,
-   "audio": "media/space-mars-pathfinder.m4a",
-   "secs": 201
-  },
-  {
-   "id": "chicago-burnham-plan-1909",
-   "type": "text",
-   "category": "Chicago",
-   "title": "The Plan That Claimed the Lake",
-   "hook": "A 1909 book of paintings imagined a new Chicago. The city built a surprising amount of it.",
-   "year": "1909",
-   "added": "2026-12-27",
-   "tags": [
-    "burnham",
-    "city-planning",
-    "lakefront",
-    "michigan-avenue",
-    "architecture"
-   ],
-   "sources": [
-    {
-     "title": "Library of Congress: Plan of Chicago (1909)",
-     "url": "https://www.loc.gov/item/09017454/"
-    },
-    {
-     "title": "Encyclopedia of Chicago: The Plan of Chicago, implementation",
-     "url": "https://encyclopedia.chicagohistory.org/pages/300008.html"
-    },
-    {
-     "title": "Encyclopedia of Chicago: The Plan's legacy",
-     "url": "https://encyclopedia.chicagohistory.org/pages/300009.html"
-    },
-    {
-     "title": "NEH Humanities: Taming the Savage City",
-     "url": "https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city"
-    },
-    {
-     "title": "Transportation History: 1920, Chicago gets a new bridge",
-     "url": "https://transportationhistory.org/2021/05/14/1920-chicago-gets-a-new-bridge"
-    }
-   ],
-   "lesson": "A big plan spreads when people can picture it. Paint the result, then keep asking for it, one piece at a time.",
-   "meta": {
-    "Story": "The Plan That Claimed the Lake",
-    "ID": "chicago-burnham-plan-1909",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Chicago",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/09017454/); Library of Congress (https://www.loc.gov/item/09017454/); Library of Congress (https://www.loc.gov/item/2011631067/); Library of Congress (https://www.loc.gov/item/2011631069/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
-   },
-   "gallery": [
-    {
-     "src": "media/chicago-burnham-plan-1909-0.jpg",
-     "caption": "Jules Gu\u00e9rin's view over the lagoons of the proposed South Shore park, from the 1909 Plan.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/09017454/"
-     }
-    },
-    {
-     "src": "media/chicago-burnham-plan-1909-1.jpg",
-     "caption": "Gu\u00e9rin's painting of a proposed grand boulevard linking the North and South Sides.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/09017454/"
-     }
-    },
-    {
-     "src": "media/chicago-burnham-plan-1909-2.jpg",
-     "caption": "Chicago's skyline and lakefront parks and harbors today, seen from over Lake Michigan.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011631067/"
-     }
-    },
-    {
-     "src": "media/chicago-burnham-plan-1909-3.jpg",
-     "caption": "Along Wacker Drive, the riverfront street that replaced an old market district.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011631069/"
-     }
-    }
-   ],
-   "body": [
-    "In 1909, Chicago was loud, smoky, crowded, and growing at a furious pace. Railroads crisscrossed it. Traffic choked its downtown streets. Much of the lakefront was not a place you would choose to spend a Sunday. Then a group of business leaders published a book that asked readers to imagine it as something else: a city of broad avenues, green shores, and grand public buildings.",
-    "It was called the Plan of Chicago. The Commercial Club sponsored it, and architects Daniel Burnham and Edward Bennett led the work. Burnham had already helped create the dazzling White City for the 1893 World's Fair. The White City was a temporary dream of plaster and light. Now he wanted to reshape the real city, in stone, steel, and grass.",
-    "The book did not just argue. It showed. Artist Jules Gu\u00e9rin painted sweeping views in soft gold and blue: boulevards full of people, a long lagoon beside a new park, a towering civic center. The Plan declared that the lakeshore belonged to the people by right, and it pictured that shore as parkland. You could look at a page and imagine yourself strolling there.",
-    "A book alone does not move a brick. Then came the selling. The Chicago Plan Commission handed out 165,000 inexpensive copies. It turned the ideas into a civics textbook for eighth graders and even made a film. A generation of children grew up learning what their city was supposed to become. Many would grow up to be voters. Persuasion was part of the engineering.",
-    "The work took years of votes, lawsuits, and construction. Much of it happened. Michigan Avenue became a wide, two-level boulevard, and a double-deck bridge carried it across the river in 1920, after years of delay and property-owner fights. A crowded produce market along the river gave way to Wacker Drive, which opened in 1926. Workers filled in the lake edge to make miles of new parkland. Soldier Field, the Shedd Aquarium, and the Adler Planetarium later went up on filled land. Union Station rose, streets were widened, and forest preserves ringed the city.",
-    "Plenty did not. Money, politics, and changing times trimmed the dream. The giant civic center with its huge dome was never built. Most of the planned diagonal streets stayed on paper. The long lagoon never appeared, and even Michigan Avenue did not look quite like the paintings.",
-    "You may have heard Burnham's motto: \"Make no little plans.\" It suits him perfectly. But historians say the line has never been definitively traced to him. The Plan itself does urge citizens not to shrink from the largest undertakings.",
-    "More than a century later, visitors still stroll beside the water, sail from the harbors, and cross the bridge over the river. Walk the lakefront today and you are walking through an argument that was won. The city did not get every picture in the book. It got enough to change how Chicago meets its water, and how millions of people spend a summer afternoon."
-   ],
-   "minutes": 2,
-   "audio": "media/chicago-burnham-plan-1909.m4a",
-   "secs": 198
-  },
-  {
-   "id": "inv-gps-origins",
-   "type": "text",
-   "category": "Inventions",
-   "title": "GPS Began With a Beep",
-   "hook": "Two scientists listened to Sputnik for fun. Their puzzle led to the map in your pocket.",
-   "year": "1957\u20132000",
-   "added": "2026-12-27",
-   "tags": [
-    "gps",
-    "sputnik",
-    "navigation",
-    "satellites",
-    "cold-war"
-   ],
-   "sources": [
-    {
-     "title": "Johns Hopkins APL Technical Digest: Guier and Weiffenbach",
-     "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V18-N02/18-02-Guier.pdf"
-    },
-    {
-     "title": "Smithsonian Time and Navigation: Transit satellites",
-     "url": "https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system/transit-satellites"
-    },
-    {
-     "title": "HISTORY: Navstar 1 launches",
-     "url": "https://www.history.com/this-day-in-history/February-22/navstar-1-first-operational-gps-satellite-launches"
-    },
-    {
-     "title": "Reagan Library: statement of September 16, 1983",
-     "url": "https://www.reaganlibrary.gov/research/speeches/91683c"
-    },
-    {
-     "title": "GPS.gov: Selective Availability",
-     "url": "https://gps.gov/selective-availability"
-    },
-    {
-     "title": "Space Systems Command: GPS, a generation of service",
-     "url": "https://www.losangeles.spaceforce.mil/News/Article-Display/Article/734691/global-positioning-system-a-generation-of-service-to-the-world/"
-    }
-   ],
-   "lesson": "Ask what a problem looks like backwards. Two researchers used a known position to find a satellite; flipping it let a satellite find you.",
-   "meta": {
-    "Story": "GPS Began With a Beep",
-    "ID": "inv-gps-origins",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Inventions",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/9248168); Library of Congress (https://www.loc.gov/item/2012646639/); NASA (https://images.nasa.gov/details/9303730); NASA (https://images.nasa.gov/details/PIA24573)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA25329); NASA (https://images.nasa.gov/details/LRC-2022-0926-H1_P_DART-000426); NASA (https://images.nasa.gov/details/KSC-20211004-PH-ANT01_0057); NASA (https://images.nasa.gov/details/NHQ202111230025)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
    },
    "gallery": [
     {
-     "src": "media/inv-gps-origins-0.jpg",
-     "caption": "A model of Sputnik 1, the satellite whose radio beep started it all.",
+     "src": "media/recent-dart-asteroid-2022-0.jpg",
+     "caption": "Artist's illustration of DART approaching the Didymos asteroid system.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/9248168"
+      "url": "https://images.nasa.gov/details/PIA25329"
      }
     },
     {
-     "src": "media/inv-gps-origins-1.jpg",
-     "caption": "Visitors pass a model of a later Soviet satellite, Sputnik 3, at a Moscow exhibit in 1959.",
+     "src": "media/recent-dart-asteroid-2022-1.jpg",
+     "caption": "Team members watch DART's final images of Dimorphos on impact night, September 2022.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2012646639/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/LRC-2022-0926-H1_P_DART-000426"
      }
     },
     {
-     "src": "media/inv-gps-origins-2.jpg",
-     "caption": "A Delta II lifts a Navstar GPS satellite into orbit in 1993.",
+     "src": "media/recent-dart-asteroid-2022-2.jpg",
+     "caption": "Technicians work on the DART spacecraft in a clean room, October 2021.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/9303730"
+      "url": "https://images.nasa.gov/details/KSC-20211004-PH-ANT01_0057"
      }
     },
     {
-     "src": "media/inv-gps-origins-3.jpg",
-     "caption": "A compact atomic clock built by NASA. GPS also depends on very precise clocks in space.",
+     "src": "media/recent-dart-asteroid-2022-3.jpg",
+     "caption": "A Falcon 9 rocket lifts off with DART, November 2021.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA24573"
+      "url": "https://images.nasa.gov/details/NHQ202111230025"
      }
     }
    ],
    "body": [
-    "In October 1957, the Soviet Union put a small metal ball into orbit. It was called Sputnik, and it sent out a steady radio beep. At a Johns Hopkins laboratory in Maryland, two researchers, William Guier and George Weiffenbach, decided to listen. Weiffenbach had a radio receiver that could pick it up. All they needed was a short piece of wire for an antenna. That afternoon, they heard it.",
-    "Soon they were recording the beeps as Sputnik passed overhead. They noticed the pitch of the signal changing as the satellite passed. It was the Doppler effect, the same thing that makes a siren drop in tone as it races by. By measuring that shift carefully, they could work out the satellite's path around Earth. Over the following months, they got very good at it, using math and early computing to squeeze an orbit out of a single pass.",
-    "In March 1958, their research director, Frank McClure, asked them to turn the problem around. If you already knew where the satellite was, could its signal tell you where you were? The answer was yes, and it was actually an easier problem than the first one. With the orbit known, there were fewer unknowns to solve for.",
-    "The Navy wanted exactly that for its new missile submarines, which needed to know their position before they could aim. The result was a system called Transit. Its first successful satellite flew in 1960, and it was in Navy service by 1964. It worked, but slowly. A navigator listened while a satellite crossed the sky, and might wait an hour or more for the next one.",
-    "The military wanted something better: an answer anywhere, at any moment. The first satellite of the Global Positioning System launched in 1978. Each one carried very precise clocks. A receiver compares the timing of signals from at least four satellites and works out where it is, and what time it is. Unlike Transit, it can do this for a moving airplane or car, almost continuously.",
-    "Then came a tragedy. On September 1, 1983, a Korean airliner that had strayed into Soviet airspace was shot down, killing 269 people. Two weeks later, the White House announced that GPS would be available to civilian aircraft once it was working. The hope was that better navigation would help airliners avoid such deadly mistakes.",
-    "The full set of 24 satellites was in place by 1995. But the government deliberately blurred the civilian signal for security. In May 2000, President Clinton ordered that switched off. The change took effect just after midnight. Ordinary receivers became far more accurate, good to about 10 to 20 meters, roughly 30 to 65 feet, or better.",
-    "Today that signal, free to anyone with a receiver, guides phones, tractors, and ambulances, and times bank networks. Most people never think about the satellites overhead. It all started with two curious people, a wire antenna, and a beep from a rival's satellite."
+    "On September 26, 2022, people in a control room in Maryland watched a rocky surface grow larger and larger on their screens. Boulders filled the view. Then the picture stopped. That was exactly what they wanted. Their spacecraft had just crashed into an asteroid. It was a crash that the team had spent years hoping for.",
+    "The mission was called DART, short for Double Asteroid Redirection Test. It had lifted off on a SpaceX Falcon 9 rocket in November 2021. Its job was to answer a practical question. If an asteroid were ever headed our way, could we nudge it off course? Films usually picture a giant bomb. This was much simpler: hit it, using nothing but the speed and weight of the spacecraft.",
+    "The target was not a threat to Earth. It was a small moonlet called Dimorphos, which circles a larger asteroid named Didymos. That pairing was the clever part. Astronomers could time how long the little one took to go around the big one, then time it again after the hit. A change in the clock would show a change in the motion. Because the pair travel together around the Sun, nudging the small one changed its path around its partner, and that was far easier to measure from Earth.",
+    "DART struck at about 14,000 miles per hour. A tiny Italian companion craft called LICIACube, carried along for the ride, took pictures of the event, which helped scientists study the asteroid's mass and shape.",
+    "Before the impact, one orbit took 11 hours and 55 minutes. Afterward it took 11 hours and 23 minutes. That is 32 minutes shorter, give or take 2. NASA had said that even a change of 73 seconds would count as success. The result beat that bar more than 25 times over. For the first time, people had deliberately changed the motion of a natural object in space. A half hour may not sound like much, but in space small changes keep adding up with every orbit.",
+    "A test like this does not mean the planet is now safe from every rock. Asteroids differ in size and makeup, and a nudge works best with plenty of warning. To use the trick well, scientists need to know exactly what happened to Dimorphos. That is why planners talk about finding risky objects early.",
+    "So the European Space Agency sent a follow-up mission, Hera, which launched in 2024. It arrived in 2026. By early December, it had reached the pair and sent back first close views. They showed a crater about the size of a sports stadium, a flattened face where DART hit, loose boulders, and a moonlet now tumbling. Those details matter, because they will help scientists judge how a future push might work on a different rock.",
+    "Hera still has work to do. It is due to move closer and to release two small companion craft in early 2027. The spacecraft that did the hitting is gone. The careful look at the damage is only beginning. It is an unusual experiment, with the second visit arriving years after the first to see what changed."
    ],
    "minutes": 2,
-   "audio": "media/inv-gps-origins.m4a",
-   "secs": 195
+   "audio": "media/recent-dart-asteroid-2022.m4a",
+   "secs": 196
   },
   {
-   "id": "med-aspirin-history",
+   "id": "inv-carrier-air-conditioning",
    "type": "text",
-   "category": "Medicine",
-   "title": "Aspirin's Long, Bumpy Road",
-   "hook": "An old remedy, a disputed inventor, a lost trademark, and a 70-year mystery.",
-   "year": "1897\u20131982",
+   "category": "Inventions",
+   "title": "Air Conditioning Began With Wet Paper",
+   "hook": "Willis Carrier was not trying to cool people. He was trying to stop paper from swelling.",
+   "year": "1902\u20131925",
    "added": "2026-12-27",
    "tags": [
-    "aspirin",
-    "bayer",
-    "chemistry",
-    "willow-bark",
-    "trademark"
+    "carrier",
+    "air-conditioning",
+    "brooklyn",
+    "engineering",
+    "movie-theaters"
    ],
    "sources": [
     {
-     "title": "Science History Institute: Aspirin, turn-of-the-century miracle drug",
-     "url": "https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug"
+     "title": "Carrier: The Invention of Modern Air Conditioning",
+     "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/"
     },
     {
-     "title": "BMJ: Sneader, The discovery of aspirin, a reappraisal",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/"
+     "title": "Carrier: Impact of Air Conditioning",
+     "url": "https://www.carrier.com/us/en/history/impact-of-air-conditioning/"
     },
     {
-     "title": "Bayer Co. v. United Drug Co. (1921), summary",
-     "url": "https://cyber.harvard.edu/metaschool/fisher/domain/tmcases/bayer.htm"
+     "title": "ACHR News: Air Conditioning and the Cinema",
+     "url": "https://achrnews.com/articles/82653-time-machine-air-conditioning-and-the-cinema"
     },
     {
-     "title": "Nobel Prize: John R. Vane facts",
-     "url": "https://www.nobelprize.org/prizes/medicine/1982/vane/facts/"
+     "title": "NBER: The Remarkable Decline in the U.S. Temperature-Mortality Relationship",
+     "url": "https://www.nber.org/papers/w18692"
     },
     {
-     "title": "HISTORY: Bayer patents aspirin",
-     "url": "https://www.history.com/this-day-in-history/March-6/bayer-patents-aspirin"
-    },
-    {
-     "title": "Library of Congress: Aspirin trademark registration",
-     "url": "https://www.loc.gov/item/2024663596/"
+     "title": "Library of Congress: Granada Theatre, Chicago (HABS)",
+     "url": "https://www.loc.gov/item/il0581/"
     }
    ],
-   "lesson": "A thing can work long before anyone knows why, and credit can be messier than the official story. Check who was in the room.",
+   "lesson": "Look closely at the real problem. Solving a narrow, unglamorous one well can open a much bigger door.",
    "meta": {
-    "Story": "Aspirin's Long, Bumpy Road",
-    "ID": "med-aspirin-history",
+    "Story": "Air Conditioning Began With Wet Paper",
+    "ID": "inv-carrier-air-conditioning",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
+    "Type": "Article + gallery \u00b7 Inventions",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2016823715/); Library of Congress (https://www.loc.gov/item/2019642094/); Library of Congress (https://www.loc.gov/item/2024663596/); Library of Congress (https://www.loc.gov/item/2016799154/)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2016877951/); Library of Congress (https://www.loc.gov/item/il0581/); Library of Congress (https://www.loc.gov/item/2016872521/); Library of Congress (https://www.loc.gov/item/2016873876/)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
    },
    "gallery": [
     {
-     "src": "media/med-aspirin-history-0.jpg",
-     "caption": "A Washington, D.C. drugstore about 1920, when aspirin was a household item.",
+     "src": "media/inv-carrier-air-conditioning-0.jpg",
+     "caption": "Cooling machinery for the U.S. Capitol and nearby buildings, 1938.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2016823715/"
+      "url": "https://www.loc.gov/item/2016877951/"
      }
     },
     {
-     "src": "media/med-aspirin-history-1.jpg",
-     "caption": "Chemists at the U.S. Bureau of Chemistry, in a laboratory of the early 1900s.",
+     "src": "media/inv-carrier-air-conditioning-1.jpg",
+     "caption": "The Granada Theatre in Chicago, a 1926 movie palace built with an elaborate air system.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2019642094/"
+      "url": "https://www.loc.gov/item/il0581/"
      }
     },
     {
-     "src": "media/med-aspirin-history-2.jpg",
-     "caption": "The 1899 U.S. trademark registration for the name Aspirin, later stamped cancelled.",
+     "src": "media/inv-carrier-air-conditioning-2.jpg",
+     "caption": "Workers ready the Capitol's air conditioning for lawmakers' return, 1937.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2024663596/"
+      "url": "https://www.loc.gov/item/2016872521/"
      }
     },
     {
-     "src": "media/med-aspirin-history-3.jpg",
-     "caption": "A New York drugstore at Pennsylvania Station, early 1900s.",
+     "src": "media/inv-carrier-air-conditioning-3.jpg",
+     "caption": "Cooling even reached the henhouse: an air-conditioned poultry test, 1938.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2016799154/"
+      "url": "https://www.loc.gov/item/2016873876/"
      }
     }
    ],
    "body": [
-    "Long before there were pill bottles, people chewed on willow. Ancient Sumerian tablets mention willow for pain, and the Greek physician Hippocrates recommended the bark for fever and aches. In 1763, an English clergyman named Edward Stone reported testing powdered willow bark on patients with fevers.",
-    "Chemists later traced much of the effect to a family of compounds related to salicylic acid. It helped with pain and fever, but it was rough. It could upset the stomach and make people vomit. People needed relief, but many paid for it with their stomachs. Some patients with painful joints could hardly keep it down.",
-    "In Germany, the Bayer company, which had grown up making dyes and was moving into medicines, went looking for something gentler. The goal was to keep the relief and lose some of the misery. On August 10, 1897, a chemist there named Felix Hoffmann made a pure form of acetylsalicylic acid. The familiar story says he did it to help his father, who suffered from rheumatism and could no longer keep down the older medicine.",
-    "That story is disputed. Arthur Eichengr\u00fcn, a chemist who had worked at Bayer, said in 1949 that he had directed the work and that Hoffmann did not know its purpose. A British researcher who studied the records later concluded that Eichengr\u00fcn's account was the most reasonable one. Not every historian agrees, and Bayer has continued to credit Hoffmann, who is named on the American patent. Credit for a discovery can depend on who got to write it down, and when.",
-    "Either way, Bayer began selling the drug in 1899 under a new name: Aspirin. That spring it registered the name as a trademark in the United States. It became one of the most popular medicines in the world. A powder, and later small white tablets, offered cheap relief for headaches, fevers, and sore joints.",
-    "Then came World War I. After the United States joined the war in 1917, the government seized Bayer's American property. In 1919 it was auctioned, and another company bought the rights. In 1921, a federal judge ruled that ordinary shoppers now used \"aspirin\" to mean the drug itself, not one maker's brand. In the United States, a brand had slipped into everyday language. In many other countries, the name is still protected.",
-    "Meanwhile, millions of people swallowed it, and nobody could fully explain how it worked. Doctors knew what it did, but not why. That is an odd thing about medicine: a pill can be in nearly every cabinet while its inner workings remain a puzzle. The answer arrived in 1971. British pharmacologist John Vane showed that aspirin blocks the body from making prostaglandins, chemical messengers involved in pain, fever, and inflammation. In 1982, he shared a Nobel Prize for that work and related discoveries.",
-    "So a remedy rooted in ancient practice took thousands of years to explain itself. Familiar does not mean harmless, though. Aspirin can cause stomach bleeding, so ask a doctor before taking it every day."
+    "In the summer of 1902, a printing company in Brooklyn had a problem that sounds small. The air was damp one day and dry the next. Sheets of paper swelled and shrank. Colors that had to line up exactly landed slightly off. Wavy paper jammed the machines, and the ink would not dry. For a printer, that meant wasted paper and late jobs.",
+    "The company was Sackett & Wilhelms, a lithographer and printer. The engineer brought in to help was Willis Carrier, 25 years old and a year out of Cornell. He did not set out to make anyone comfortable. His job was to control the moisture in the air around the paper. His client was not asking for a cool room. They were asking for prints that came out right.",
+    "Carrier designed his system on July 17, 1902. Fans pushed air across chilled coils, and heaters and perforated steam pipes adjusted it. Cold coils pull water out of air, just as a glass of iced tea sweats on a summer day. The press room could now be held near 55 percent humidity. At first the cold water came from a well. A compressor was added the following spring.",
+    "It was air conditioning in the modern sense. It did not only cool. It managed temperature and moisture on purpose, all year. That idea, treating the air itself as something to be adjusted like any other part of a process, was the real breakthrough.",
+    "Factories with fussy materials took notice. Then came a bigger machine. In 1922 Carrier unveiled a centrifugal chiller, a design that opened the way to cooling very large rooms full of people. The same company history lists a 1906 system for a cotton mill in North Carolina.",
+    "Movie theaters had a summer problem. Hot, crowded halls kept customers away. On Memorial Day 1925, the Rivoli Theater on Broadway switched on a Carrier refrigerating plant. By 1930, more than 300 theaters advertised \u201cCooled by Refrigeration\u201d on their marquees. For many people, a movie ticket also bought a break from the July heat. The new machines had moved from paper and thread to people.",
+    "Homes took longer. Carrier's company history says room unit sales jumped from 74,000 in 1948 to more than 1 million in 1953. It also repeats a magazine's verdict that Carrier made the Sun Belt bearable in summer. That is a company telling its own story, and jobs, highways, lower costs and other forces likely drew people south too. A window unit could cool one room for one family without rebuilding the house.",
+    "One effect is easier to measure. A team of economists found that the deadly toll of a very hot day in the United States fell by about 80 percent after 1960 compared with earlier decades. They concluded that home air conditioning explained essentially all of that drop. A fix for curling paper ended up helping people survive the heat. It is a reminder that a tool built for one narrow job can end up changing daily life far from where it began."
    ],
    "minutes": 2,
-   "audio": "media/med-aspirin-history.m4a",
-   "secs": 166
+   "audio": "media/inv-carrier-air-conditioning.m4a",
+   "secs": 163
   },
   {
-   "id": "ocean-deepwater-horizon",
+   "id": "geo-yellowstone-1872",
    "type": "text",
-   "category": "Oceans",
-   "title": "The Well That Would Not Stop",
-   "hook": "In 2010 a blowout in the Gulf killed 11 workers. Oil flowed for about 87 days.",
-   "year": "2010",
+   "category": "Geography",
+   "title": "The Pictures That Saved Yellowstone",
+   "hook": "Congress had heard tall tales. Then a photographer and a painter brought back proof.",
+   "year": "1871\u20131872",
    "added": "2026-12-27",
    "tags": [
-    "oil-spill",
-    "gulf",
-    "offshore-drilling",
-    "safety",
-    "environment"
+    "yellowstone",
+    "national-parks",
+    "william-henry-jackson",
+    "thomas-moran",
+    "geology"
    ],
    "sources": [
     {
-     "title": "NOAA: Deepwater Horizon",
-     "url": "https://response.restoration.noaa.gov/deepwater-horizon"
+     "title": "National Park Service: Birth of a National Park",
+     "url": "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm"
     },
     {
-     "title": "EPA: Deepwater Horizon enforcement",
-     "url": "https://epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill"
+     "title": "USGS: Is Yellowstone overdue for an eruption?",
+     "url": "https://usgs.gov/faqs/yellowstone-overdue-eruption-when-will-yellowstone-erupt"
     },
     {
-     "title": "National Commission on the BP Deepwater Horizon Oil Spill: report",
-     "url": "https://www.govinfo.gov/content/pkg/GPO-OILCOMMISSION/pdf/GPO-OILCOMMISSION-1.pdf"
+     "title": "Library of Congress: Mammoth Hot Springs, W.H. Jackson, 1871",
+     "url": "https://www.loc.gov/item/2020630262/"
     },
     {
-     "title": "BSEE: Organizational history",
-     "url": "https://www.bsee.gov/about-bsee/our-organization/organizational-history"
-    },
-    {
-     "title": "BSEE: Five years after Deepwater Horizon",
-     "url": "https://www.bsee.gov/sites/bsee.gov/files/5-yr-dwh-fact-sheet.pdf"
+     "title": "Library of Congress: The Grand Canon, Yellowstone (Moran chromolithograph)",
+     "url": "https://www.loc.gov/item/94515831/"
     }
    ],
-   "lesson": "Warning signs matter most when stopping would cost time and money. Build the pause in before you need it.",
+   "lesson": "When people find something hard to believe, show them. Good evidence, made vivid, can move a decision that words alone cannot.",
    "meta": {
-    "Story": "The Well That Would Not Stop",
-    "ID": "ocean-deepwater-horizon",
+    "Story": "The Pictures That Saved Yellowstone",
+    "ID": "geo-yellowstone-1872",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Oceans",
+    "Type": "Article + gallery \u00b7 Geography",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001877); NASA (https://images.nasa.gov/details/PIA13174); NASA (https://images.nasa.gov/details/iss023e032397); NASA (https://images.nasa.gov/details/PIA13143)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/94515831/); Library of Congress (https://www.loc.gov/item/2020630262/); Library of Congress (https://www.loc.gov/item/2020630255/); Library of Congress (https://www.loc.gov/item/94515827/)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/ocean-deepwater-horizon-0.jpg",
-     "caption": "The oil slick near the Mississippi Delta, seen by the Landsat satellite on May 1, 2010.",
+     "src": "media/geo-yellowstone-1872-0.jpg",
+     "caption": "Thomas Moran's view of the Grand Canyon of the Yellowstone, printed as a color lithograph in 1875.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001877"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/94515831/"
      }
     },
     {
-     "src": "media/ocean-deepwater-horizon-1.jpg",
-     "caption": "Oil reaching toward Louisiana's wildlife habitats, seen from NASA's Terra satellite May 24, 2010.",
+     "src": "media/geo-yellowstone-1872-1.jpg",
+     "caption": "The terraces of Mammoth Hot Springs, photographed by William Henry Jackson, 1871.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA13174"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2020630262/"
      }
     },
     {
-     "src": "media/ocean-deepwater-horizon-2.jpg",
-     "caption": "The slick photographed from the International Space Station, May 4, 2010.",
+     "src": "media/geo-yellowstone-1872-2.jpg",
+     "caption": "The Great Falls of the Yellowstone, photographed by Jackson in 1871.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/iss023e032397"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2020630255/"
      }
     },
     {
-     "src": "media/ocean-deepwater-horizon-3.jpg",
-     "caption": "The slick glinting in an enhanced color satellite view, May 10, 2010.",
+     "src": "media/geo-yellowstone-1872-3.jpg",
+     "caption": "Moran's Great Blue Spring of the Lower Geyser Basin, a color lithograph of 1875.",
      "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA13143"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/94515827/"
      }
     }
    ],
    "body": [
-    "On the evening of April 20, 2010, an explosion tore through the Deepwater Horizon, a drilling rig working in the Gulf of Mexico. Eleven workers were killed. Two days later, the burning rig sank.",
-    "Far below, the BP well it had been drilling, called Macondo, was still open. The safety equipment meant to shut it off had failed. Oil began pouring into the sea from the floor of the Gulf, about a mile down, in dark, cold water where people could not go. Engineers had to work with remote-controlled machines.",
-    "Engineers tried one fix after another. Weeks went by. On the surface, crews laid floating booms, skimmed oil, and sprayed chemicals meant to break it into droplets. Fishing was closed across a huge area, at one point more than 88,000 square miles. From space, satellites and astronauts watched the slick spread and curl across the water, reaching toward the delicate marshes at the mouth of the Mississippi River.",
-    "Finally, on July 15, after nearly three months, a heavy device called a capping stack stopped the flow. It had been about 87 days. NOAA's figure is about 134 million gallons of oil; some other official estimates run higher. In September, the well was declared permanently sealed.",
-    "A national commission spent months asking how it happened. It studied the rig, the companies, and the regulators. Its answer was stark: the disaster could have been prevented. It found a chain of mistakes by BP and its contractors Halliburton and Transocean. Warning signs were missed. Puzzling results from a key pressure test were not properly followed up. Choices that saved time also added risk. No single villain or single broken part explained it. Many small failures lined up.",
-    "The commission also faulted the government. The agency overseeing offshore drilling was supposed to protect safety, but it also collected money from the industry's leases, and it was short on expertise.",
-    "Changes followed. That agency, the Minerals Management Service, was broken apart, and in 2011 a new Bureau of Safety and Environmental Enforcement took over safety oversight. New rules tightened well design and cementing standards and required companies to manage safety systematically. Inspectors must also watch blowout preventers being tested before drilling starts. Before drilling in deep water, operators now have to show they can reach equipment able to contain a blowout. BP later paid heavily. It pleaded guilty to criminal charges in 2012, agreeing to pay $4 billion, and in 2015 reached a civil settlement of $14.9 billion. Transocean also paid penalties.",
-    "The damage reached well beyond the rig. Scientists have linked the spill to deaths of seabirds, harm to dolphins, and injuries to marsh and deep-sea life. Researchers have kept studying the Gulf for years.",
-    "The oil eventually stopped. The loss of the eleven workers did not. Eleven families lost someone that night. Their story is a reason to take a strange test result seriously, even late at night, even when everyone wants to move on."
+    "Imagine hearing that somewhere out West there was a place where water shot from the ground, hot springs built stone staircases, and a canyon glowed yellow and pink. Many people in the East would have filed it under tall tales. In 1871, an expedition went to take a careful look. A story like that needs more than a witness. It needs something people can look at.",
+    "It was led by the geologist Ferdinand Hayden for the U.S. Geological Survey of the Territories. Along went a photographer, William Henry Jackson, and a painter, Thomas Moran. Their jobs looked different, but they solved the same problem. A scientist could describe the place. These two could let other people see it. A government survey was meant to measure and map. This one also collected pictures.",
+    "Jackson hauled his camera to the terraces of Mammoth Hot Springs and to the great falls of the Yellowstone River. His pictures showed that the strange shapes were real. Moran painted the colors that a black and white photograph could not hold. Hauling photographic gear through mountain country in 1871 was slow, awkward work, far from the quick snapshot we know today.",
+    "Back East, supporters of a park made their case in Washington. They included Nathaniel Langford, who had explored the region. According to the National Park Service, the photographs, paintings and sketches from the expedition captured Congress's imagination. Most members of Congress had never seen the place and probably never would.",
+    "Things moved fast. On March 1, 1872, about six months after the expedition, President Ulysses S. Grant signed the law. It set the land aside as a public park \u201cfor the benefit and enjoyment of the people.\u201d Yellowstone became the first national park. That idea was new at this scale: a great stretch of country kept for the public instead of being sold off piece by piece.",
+    "The land was not new to everyone. Native people had known it long before the survey arrived, and a later claim that they avoided it out of fear of geysers does not match the evidence. Nor did a signature protect the park overnight. It had little money and no wildlife laws. Poaching and vandalism grew until the U.S. Army took charge in 1886. An early superintendent was not even paid. Creating a park turned out to be easier than looking after one.",
+    "Under all that beauty sits a volcano. It has had three very large eruptions, about 2.1 million, 1.3 million and 631,000 years ago. People often call it a supervolcano and say it is overdue. The U.S. Geological Survey says it is not. Volcanoes do not keep a calendar, and the rock below is mostly solid, only about 5 to 15 percent molten. The last time any lava reached the surface was about 70,000 years ago. A future eruption, if one comes, need not be a huge one.",
+    "So the geysers keep steaming, watched closely by scientists. Visitors still stand where Jackson and Moran stood, looking at things that once sounded made up, and still taking pictures to show someone back home. The park exists partly because a few people understood that a wonder is easier to protect once others have seen it."
    ],
    "minutes": 2,
-   "audio": "media/ocean-deepwater-horizon.m4a",
-   "secs": 222
+   "audio": "media/geo-yellowstone-1872.m4a",
+   "secs": 223
   },
   {
-   "id": "prehistoric-dinosaur-quarry",
+   "id": "animal-panda-downlisting",
    "type": "text",
-   "category": "Prehistoric",
-   "title": "The Wall Full of Dinosaurs",
-   "hook": "Eight tail bones in a Utah ledge led to a cliff where the dinosaurs still wait.",
-   "year": "1909",
+   "category": "Animals",
+   "title": "The Panda Stepped Back From the Edge",
+   "hook": "Good news came in 2016, with a warning label attached.",
+   "year": "2016\u20132021",
    "added": "2026-12-27",
    "tags": [
-    "dinosaurs",
-    "fossils",
-    "utah",
-    "carnegie-museum",
-    "paleontology"
+    "pandas",
+    "conservation",
+    "china",
+    "wildlife",
+    "bamboo"
    ],
    "sources": [
     {
-     "title": "National Park Service: Quarry Exhibit Hall",
-     "url": "https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm"
+     "title": "PBS NewsHour: Giant panda is off the endangered species list",
+     "url": "https://www.pbs.org/newshour/world/giant-panda-off-endangered-species-list"
     },
     {
-     "title": "National Park Service: Earl Douglass",
-     "url": "https://www.nps.gov/dino/learn/historyculture/douglass.htm"
+     "title": "World Economic Forum: Giant pandas no longer endangered (2021)",
+     "url": "https://weforum.org/agenda/2021/07/giant-pandas-endangered-species-conservation-efforts-china-animals"
     },
     {
-     "title": "National Park Service: Carnegie Quarry",
-     "url": "https://www.nps.gov/dino/learn/historyculture/carnegie_quarry.htm"
+     "title": "Duke Nicholas School: Extinction risks remain high for isolated giant pandas",
+     "url": "https://nicholas.duke.edu/news/extinction-risks-remain-high-giant-pandas-isolated-populations"
     },
     {
-     "title": "Wikipedia: Carnegie Quarry",
-     "url": "https://en.wikipedia.org/wiki/Carnegie_Quarry"
-    },
-    {
-     "title": "Utah History to Go: Dinosaur National Monument",
-     "url": "https://historytogo.utah.gov/dinosaur-national-monument/"
-    },
-    {
-     "title": "Library of Congress: HABS Quarry Visitor Center",
-     "url": "https://www.loc.gov/item/ut0701/"
+     "title": "Library of Congress: National Zoo pandas, Carol M. Highsmith",
+     "url": "https://www.loc.gov/item/2011633934/"
     }
    ],
-   "lesson": "The first small clue is rarely the whole find. Look closely, keep digging, and think about what is worth leaving where it is.",
+   "lesson": "A comeback is a reason to keep going, not to stop. Better numbers can hide weak spots that still need work.",
    "meta": {
-    "Story": "The Wall Full of Dinosaurs",
-    "ID": "prehistoric-dinosaur-quarry",
+    "Story": "The Panda Stepped Back From the Edge",
+    "ID": "animal-panda-downlisting",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Type": "Article + gallery \u00b7 Animals",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/); Library of Congress (https://www.loc.gov/item/ut0701/)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2011633934/); Library of Congress (https://www.loc.gov/item/2011633937/); Library of Congress (https://www.loc.gov/item/2011634169/); Library of Congress (https://www.loc.gov/item/2011632715/)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
    },
    "gallery": [
     {
-     "src": "media/prehistoric-dinosaur-quarry-0.jpg",
-     "caption": "The dinosaur quarry wall inside the Quarry Visitor Center, photographed for a federal building survey.",
+     "src": "media/animal-panda-downlisting-0.jpg",
+     "caption": "Two giant pandas eat bamboo at the Smithsonian's National Zoo in Washington.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/ut0701/"
+      "url": "https://www.loc.gov/item/2011633934/"
      }
     },
     {
-     "src": "media/prehistoric-dinosaur-quarry-1.jpg",
-     "caption": "The long rock face under the visitor center's roof, with a gantry crane above it.",
+     "src": "media/animal-panda-downlisting-1.jpg",
+     "caption": "A giant panda among fallen logs at the National Zoo.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/ut0701/"
+      "url": "https://www.loc.gov/item/2011633937/"
      }
     },
     {
-     "src": "media/prehistoric-dinosaur-quarry-2.jpg",
-     "caption": "A large fossil bone resting in a work room at the visitor center.",
+     "src": "media/animal-panda-downlisting-2.jpg",
+     "caption": "Two pandas clamber over a log at the National Zoo.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/ut0701/"
+      "url": "https://www.loc.gov/item/2011634169/"
      }
     },
     {
-     "src": "media/prehistoric-dinosaur-quarry-3.jpg",
-     "caption": "The road to the visitor center, tucked among the tilted ridges of Dinosaur National Monument.",
+     "src": "media/animal-panda-downlisting-3.jpg",
+     "caption": "A panda at play under a willow at the National Zoo.",
      "credit": {
       "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/ut0701/"
+      "url": "https://www.loc.gov/item/2011632715/"
      }
     }
    ],
    "body": [
-    "In August 1909, a paleontologist named Earl Douglass was searching the dry hills near Vernal, Utah. He worked for the Carnegie Museum in Pittsburgh, and he was looking for big bones to fill its halls. This was rough country, full of tilted rock layers that stick up like the backs of giant animals. On August 17, he spotted a line of them in a ledge of sandstone.",
-    "There were eight tail bones, still connected, from a giant plant eater called Apatosaurus. That was a thrilling sign. Bones lined up in order suggest that more of the animal may be waiting in the rock behind them. Loose, scattered pieces can come from anywhere. A tidy row suggests the body was buried before it could be pulled apart.",
-    "It was. The first find turned out to be part of one of the most complete Apatosaurus skeletons ever discovered. Around it were the remains of many other dinosaurs, jumbled together from the Late Jurassic, about 150 million years ago. The rock that holds them belongs to what geologists call the Morrison Formation, famous across the American West for its dinosaurs.",
-    "Then the digging began. Crews chipped and hauled for years, in summer heat and winter cold. Douglass ran the quarry until 1924. More than 350 tons of material left by train for Pittsburgh, and by 1915 the great skeleton stood in the museum's Dinosaur Hall. The quarry also gave up skulls, which are rare finds, along with several largely complete skeletons.",
-    "That same year, on October 4, President Woodrow Wilson proclaimed Dinosaur National Monument to protect the site. At first it covered only about 80 acres around the quarry. In 1938 it grew to more than 200,000 acres, taking in the canyons of the Green and Yampa rivers.",
-    "Then came a different idea. Instead of removing every bone, why not let people see them where they lay? The hope was to carve away just enough rock to show the bones, and leave them in place as an exhibit. In 1958, a building opened right over the steep rock face. One wall of the hall is the cliff itself. Visitors could stand inside and watch the fossils emerge from the stone, as workers slowly revealed them. It was a museum wrapped around the dig itself.",
-    "The building was bold, a tilted roof and tall glass set against raw rock. It needed major repairs, closed in 2006, and reopened in 2011. Today, the National Park Service says, about 1,500 bones still sit in the wall, exactly where they were found. The wall still needs care, so staff look after it as they would any museum treasure, except that this one is part of a mountain.",
-    "You can walk up and look at a jumble of legs, ribs, and backbones that has not moved in about 150 million years. A visit is a reminder that some discoveries are best shared as they are. Eight tail bones started it all."
+    "For years the giant panda was the face of animals in trouble. Its black eye patches showed up on posters, logos and toy shelves. Then, in September 2016, came a surprise. The world's main authority on threatened species said the panda was no longer classed as endangered. It was not a claim that the job was done. It was a sign that the job could be done.",
+    "The group was the International Union for Conservation of Nature, known as IUCN. It moved the panda down one step, to vulnerable. The species had been listed as endangered since 1990. Vulnerable still means at risk. But it is a move in the right direction, and those are rare. The IUCN keeps the Red List, a running record of which plants and animals are in danger and how badly.",
+    "The change rested on counting. China's national survey, finished around 2014, found about 1,864 adult pandas in the wild, roughly 17 percent more than a decade before. With cubs included, the IUCN estimated about 2,060. Counting shy animals in steep bamboo forest is hard, so treat those figures as careful estimates, not an exact head count. Still, the direction of the trend was encouraging after many years of worry.",
+    "What helped? The IUCN pointed to protected forests and new tree planting. A panda lives on bamboo and needs a great deal of it, so saving the forest saves the dinner table too. China also built large mountain reserves where the animals can roam. Keeping a forest standing helps far more than one species, since many other animals share those slopes.",
+    "Not everyone cheered at first. Chinese officials worried that a better label might lead people to ease off. That is a fair concern. A new label can change how people feel, even though it changes nothing about the animals on the ground that day. Five years later, in July 2021, China made the same move in its own classification. Officials said the wild population had reached about 1,800 and credited its reserves and habitat work.",
+    "The warnings are serious. The IUCN said climate change could wipe out more than 35 percent of panda bamboo habitat within 80 years. And pandas do not all live in one big, connected home. Roads and rough ground split them into small groups. Bamboo matters because a panda cannot simply switch to a new menu when the forest changes around it.",
+    "One research team counted 14 isolated populations outside the planned national park, holding only about 59 pandas, plus four more cut off inside it. In their models, a group of fewer than 30 had, even in the best case, about a one in five chance of dying out within a century. Their advice was to build corridors, strips of protected land that let pandas reach one another and find mates. Small groups are fragile. A bad season, a disease or a run of bad luck can hit hard when there are few animals and no newcomers to help.",
+    "So the panda's story is not finished. It is something better than a happy ending: proof that steady work can turn a trend around, along with a clear list of what still needs doing. The next chapter depends on whether people keep protecting the forest, and keep connecting the pieces of it."
+   ],
+   "minutes": 3,
+   "audio": "media/animal-panda-downlisting.m4a",
+   "secs": 211
+  },
+  {
+   "id": "space-mars-climate-orbiter",
+   "type": "text",
+   "category": "Space",
+   "title": "The Units That Lost a Mars Probe",
+   "hook": "One program spoke in pounds, another expected newtons. Mars settled the argument.",
+   "year": "1998\u20131999",
+   "added": "2026-12-27",
+   "tags": [
+    "mars",
+    "nasa",
+    "engineering",
+    "metric",
+    "mistakes"
+   ],
+   "sources": [
+    {
+     "title": "NASA Lessons Learned: Mars Climate Orbiter mishap (Phase I report)",
+     "url": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+    },
+    {
+     "title": "IEEE Spectrum: Why the Mars Probe Went Off Course",
+     "url": "https://spectrum.ieee.org/why-the-mars-probe-went-off-course"
+    },
+    {
+     "title": "NASA image record: Delta II with Mars Climate Orbiter",
+     "url": "https://images.nasa.gov/details/KSC-98pc1837"
+    }
+   ],
+   "lesson": "Write the units down at every handoff, and treat a nagging mismatch in the data as a problem to solve, not noise to live with.",
+   "meta": {
+    "Story": "The Units That Lost a Mars Probe",
+    "ID": "space-mars-climate-orbiter",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/KSC-98pc1085); NASA (https://images.nasa.gov/details/KSC-98pc1837); NASA (https://images.nasa.gov/details/KSC-98pc1816); NASA (https://images.nasa.gov/details/KSC-98pc1352)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/space-mars-climate-orbiter-0.jpg",
+     "caption": "Technicians work on Mars Climate Orbiter at Kennedy Space Center, 1998.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-98pc1085"
+     }
+    },
+    {
+     "src": "media/space-mars-climate-orbiter-1.jpg",
+     "caption": "The Delta II rocket carrying the orbiter, ready for liftoff, December 1998.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-98pc1837"
+     }
+    },
+    {
+     "src": "media/space-mars-climate-orbiter-2.jpg",
+     "caption": "The orbiter atop its rocket stage at Launch Complex 17A.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-98pc1816"
+     }
+    },
+    {
+     "src": "media/space-mars-climate-orbiter-3.jpg",
+     "caption": "Mars Climate Orbiter, foreground, and Mars Polar Lander in a clean room, 1998.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-98pc1352"
+     }
+    }
+   ],
+   "body": [
+    "In September 1999, a spacecraft slipped behind Mars. Controllers waited for it to come back around and call home. It never did. The cause was not an exploding tank or a broken engine. It was a mix-up between two ways of measuring a push. No one saw it fail. The radio simply stayed silent.",
+    "NASA's Mars Climate Orbiter had lifted off from Cape Canaveral on December 11, 1998. It was meant to watch the Martian weather, track dust and water vapor, and relay signals for a companion lander. Lockheed Martin built the spacecraft. NASA's Jet Propulsion Laboratory flew it. A second spacecraft, Mars Polar Lander, was due to follow it a few weeks after launch.",
+    "During the long cruise, the orbiter's small thrusters fired often to keep it steady. Each firing nudged its path a little. Ground software was supposed to report those nudges in newton-seconds, a metric unit. Instead, one program supplied them in pound-force seconds. The navigation software read the numbers as metric, so it counted each push as far weaker than it really was. The error was a factor of about 4.45. Both units describe the same physical thing, an impulse. The numbers looked perfectly reasonable on a screen, which is part of why nobody caught them.",
+    "One nudge was tiny. Months of them added up. The navigators thought they knew where the spacecraft was, and they were wrong. Navigating to another planet depends on knowing exactly where you are, because a small error far from home becomes a large one on arrival.",
+    "There were clues. Tracking data kept disagreeing with the predicted path. Some navigators raised concerns, but mostly informally. As arrival approached, estimates of the closest pass kept dropping. The plan had been about 140 miles above the surface. A last correction burn was discussed and never carried out. Each clue on its own could be explained away.",
+    "On September 23, the orbiter fired its engine to enter orbit. A later estimate put its closest approach at about 35 miles. The lowest altitude it could survive was about 50 miles. The probe was gone. IEEE Spectrum called it a $125 million debacle. At that height, the thin Martian air would have been punishing for a spacecraft never built to plunge so deep.",
+    "Investigators did not stop at the units. They listed other problems, including poor communication between teams, thin navigation staffing, weak training and ground software that was never fully checked. IEEE Spectrum reported that the navigation team was also covering other missions, and that people with doubts were expected to prove something was wrong. The magazine argued that this mattered even more than the unit slip.",
+    "That is the useful part of the story. Smart people will sometimes type the wrong thing. A good system expects it. It labels its numbers, tests the whole chain from end to end, and listens when the data looks strange. The orbiter was lost to a small error that had many chances to be caught. It is a lesson that reaches well past space: check the handoffs, because that is where meaning gets lost."
    ],
    "minutes": 2,
-   "audio": "media/prehistoric-dinosaur-quarry.m4a",
-   "secs": 194
+   "audio": "media/space-mars-climate-orbiter.m4a",
+   "secs": 210
   }
  ]
 }

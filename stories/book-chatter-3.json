@@ -1,0 +1,53 @@
+{
+  "id": "book-chatter-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Ask Your Future Self",
+  "hook": "How will this look in a year? The question can shrink today's alarm, though not every time.",
+  "year": "2021",
+  "added": "2026-12-27",
+  "tags": [
+    "time",
+    "stress",
+    "perspective",
+    "stoicism",
+    "psychology"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Chatter (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/575664/chatter-by-ethan-kross/9780525575252/"
+    },
+    {
+      "title": "This too shall pass: temporal distance and emotional distress (Bruehlman-Senecal and Ayduk, 2015)",
+      "url": "https://rascl.studentorg.berkeley.edu/assets/files/this_too_shall_pass.pdf"
+    },
+    {
+      "title": "Marcus Aurelius (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+    }
+  ],
+  "claims": [
+    "2015 studies: distant-future perspective reduced negative affect; impermanence focus was the most consistent mediator; high exam scorers felt worse in one study; no effect on final exams (https://rascl.studentorg.berkeley.edu/assets/files/this_too_shall_pass.pdf)",
+    "Meditations written to and for himself, partly during late campaigns amid war and plague; impermanence a recurring theme (https://plato.stanford.edu/entries/marcus-aurelius/)"
+  ],
+  "book": {
+    "id": "chatter",
+    "title": "Chatter",
+    "author": "Ethan Kross",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Temporal distancing",
+  "story": "Chatter tends to treat the present moment as permanent. A bad review, a missed flight or an awkward sentence at dinner feels as if it will matter forever. One of the distancing tools Kross describes is to move in time instead of space: ask how you will feel about this next month, or in ten years.\n\nThe question works on a simple fact we forget under stress. Most strong reactions fade. Looking ahead reminds you of that, and the reminder itself can bring some relief.\n\nResearchers Emma Bruehlman-Senecal and Özlem Ayduk tested the idea in a 2015 series of studies, mostly with college students. Those asked to think about a recent stressor from the distant future generally felt less upset than those who considered the near future. The most consistent reason was that they focused on impermanence: this feeling will pass.\n\nTheir results also held a wrinkle worth knowing. In one study of exam grades, the distant view helped students who had scored poorly, but high scorers who took it reported more negative feelings, apparently because it reminded them that their good feeling would fade too. Neither condition changed final exam results.\n\nSo use the tool for what it does. It can cool a reaction enough for you to act sensibly. It does not solve the problem, and some problems, such as a serious illness or a lasting loss, will still matter years from now. Telling yourself otherwise would ring false.\n\nFor those, a gentler version may help: ask what you hope you will be glad you did during this period. That keeps the long view without pretending the difficulty is small.",
+  "lesson": "Feelings that seem permanent usually are not. Borrow tomorrow's calm to choose today's response, while still dealing with what needs dealing with.",
+  "try": "Name one thing bothering you, ask how much it will matter in a year, then do the one step it still deserves.",
+  "art": "chatter/long-view",
+  "anecdote": {
+    "title": "The emperor's notes to himself",
+    "fromBook": false,
+    "text": "Marcus Aurelius ruled the Roman Empire from 161 to 180. His reign brought wars on the frontiers and a devastating epidemic. During some of the campaigns of his last years, he wrote the notes we now call the Meditations.\n\nThey were not written as a book for readers. Scholars generally agree that he wrote to and for himself, to keep in mind the Stoic principles he wanted to live by, and he often addresses himself as \"you.\" The familiar title came later. One early name for the work amounts to \"to himself.\"\n\nAgain and again he widens the frame of time. He reminds himself that death is near, that fame is soon forgotten, that great courts and crowded cities of earlier generations are gone, and that change carries everything along. The irritations of a particular day look different against that scale.\n\nTwo of Kross's tools appear side by side here: speaking to yourself as another person, and viewing the present from far off.\n\nIt would be wrong to treat this as proof that the method works. We have no record of how calm the emperor felt after writing, and his philosophy involved far more than a mood technique. The repetition may even suggest the opposite of effortless serenity: these were reminders he seemed to need more than once. That is a fair model for the rest of us. Perspective is something you practice, not something you acquire once."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

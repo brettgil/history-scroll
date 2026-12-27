@@ -1,0 +1,63 @@
+{
+  "id": "book-start-where-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Breathe In What Hurts",
+  "hook": "Tonglen reverses the usual reflex: take in the difficulty, send out relief.",
+  "year": "1994",
+  "added": "2026-12-27",
+  "tags": [
+    "buddhism",
+    "tonglen",
+    "compassion",
+    "meditation",
+    "tibet"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Start Where You Are (Shambhala)",
+      "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+      "title": "Review of Start Where You Are (Tricycle, 1994)",
+      "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+      "title": "Reversing ego's logic, by Pema Chödrön (Lion's Roar)",
+      "url": "https://www.lionsroar.com/reversing-egos-logic/"
+    },
+    {
+      "title": "Geshe Chekawa (Study Buddhism)",
+      "url": "https://studybuddhism.com/en/tibetan-buddhism/spiritual-teachers/geshe-chekawa"
+    },
+    {
+      "title": "Compassion training alters altruism (Weng et al., 2013, PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23696200/"
+    }
+  ],
+  "claims": [
+    "Tonglen: breathe in what is painful, breathe out what is good, recognizing others feel it too (https://www.lionsroar.com/reversing-egos-logic/)",
+    "Book presents sitting meditation, tonglen and lojong (https://tricycle.org/magazine/start-where-you-are/)",
+    "2013: compassion training increased altruistic behavior in a game versus reappraisal training (https://pubmed.ncbi.nlm.nih.gov/23696200/)",
+    "Chekawa born 1101, learned of Langri Tangpa's verses, went to Lhasa, studied with Sharawa, taught lepers (traditional account), wrote Seven Point Mind Training, died 1175 (https://studybuddhism.com/en/tibetan-buddhism/spiritual-teachers/geshe-chekawa)"
+  ],
+  "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Chödrön",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Tonglen",
+  "story": "Our ordinary habit is to pull pleasant things close and push painful ones away. Tonglen, a Tibetan practice whose name means \"giving and taking,\" deliberately turns that around. Chödrön places it at the heart of Start Where You Are.\n\nIn its simplest form you sit quietly and follow the breath. On the in-breath you let in something heavy: your own anxiety, or the pain of a person you know. On the out-breath you send out something lighter, such as relief, space or warmth. Then you widen the circle to the many others who feel the same thing right now.\n\nThe point is not that you absorb anyone's illness or cure it from your cushion. The practice trains you to stop flinching from discomfort and to notice that yours is shared. If you are lonely, breathing in the loneliness of everyone like you can turn a private burden into a form of fellow feeling. Because you begin with whatever you actually feel, even resentment can be used.\n\nEvidence should be stated modestly. A small 2013 experiment found that two weeks of compassion training increased generosity in a laboratory game, compared with training in reappraising one's thoughts. It tested a different, secular exercise, not tonglen as taught here, and it cannot show lasting change.\n\nThe practice can stir strong feelings. If you are grieving, traumatized or very low, taking in more pain may be the wrong exercise for now. Stop, return to ordinary breathing or breathe kindness toward yourself, and get support from a teacher or therapist.",
+  "lesson": "Turning toward pain, a few breaths at a time, can make it less isolating. It trains your heart, but practical help still has to follow.",
+  "try": "For three breaths, breathe in your current worry, breathe out ease for everyone who shares it, then stop.",
+  "art": "start-where/tonglen",
+  "anecdote": {
+    "title": "The line Chekawa went looking for",
+    "fromBook": false,
+    "text": "Geshe Chekawa Yeshe Dorje, born in Tibet in 1101, is the man who arranged the slogans that Chödrön teaches. According to the traditional account, it began with a short poem.\n\nIn his twenties a teacher introduced him to the Eight Verses of Mind Training by Langri Tangpa. Its advice runs against every instinct, asking the practitioner to accept loss and offer the gain to others. Chekawa was so struck that he set out for Lhasa to find the author. He arrived too late. Langri Tangpa had died.\n\nChekawa found another teacher, Sharawa, who had studied in the same circle. Sharawa did not hand over the instructions at once. Chekawa stayed, put up with hardship and in time received them.\n\nThe story goes on that he taught tonglen to people with leprosy, then incurable, and that many recovered. That part should be read as religious tradition. Breathing practices do not cure leprosy, which is a bacterial disease now treated with antibiotics.\n\nChekawa later decided to stop keeping the teaching private and wrote it out as the Seven Points of Mind Training. He died in 1175.\n\nThe dates and details come from Buddhist sources written to inspire, so some polish is likely. The core is still striking: a practice once passed quietly from teacher to student is now something anyone can read about and try."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

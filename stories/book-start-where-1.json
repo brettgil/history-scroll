@@ -1,0 +1,60 @@
+{
+  "id": "book-start-where-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Make Friends With Yourself",
+  "hook": "Chödrön's starting point: you do not have to fix yourself before you can be kind.",
+  "year": "1994",
+  "added": "2026-12-27",
+  "tags": [
+    "compassion",
+    "meditation",
+    "buddhism",
+    "self-compassion",
+    "emotions"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Start Where You Are (Shambhala)",
+      "url": "https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living"
+    },
+    {
+      "title": "Review of Start Where You Are (Tricycle, 1994)",
+      "url": "https://tricycle.org/magazine/start-where-you-are/"
+    },
+    {
+      "title": "The self-hatred within us (Sharon Salzberg)",
+      "url": "https://www.sharonsalzberg.com/on-being-column/the-self-hatred-within-us"
+    },
+    {
+      "title": "Self-compassion interventions: a meta-analysis of RCTs (Ferrari et al., 2019)",
+      "url": "https://self-compassion.org/wp-content/uploads/2019/08/Ferrari2019.pdf"
+    }
+  ],
+  "claims": [
+    "Book is built on 59 traditional maxims and begins with making friends with yourself (https://www.shambhala.com/products/start-where-you-are-a-guide-to-compassionate-living)",
+    "First published 1994 (https://www.publishersweekly.com/9781590301425)",
+    "Compassion for others grows from knowing one's own pain; non-aggression toward oneself (https://tricycle.org/magazine/start-where-you-are/)",
+    "2019 meta-analysis: 27 RCTs, moderate effects on anxiety, stress, depression; anxiety, self-compassion and self-criticism effects smaller vs active controls, depression not (https://self-compassion.org/wp-content/uploads/2019/08/Ferrari2019.pdf)",
+    "1990 exchange between Salzberg and the Dalai Lama about self-hatred (https://www.sharonsalzberg.com/on-being-column/the-self-hatred-within-us)"
+  ],
+  "book": {
+    "id": "start-where",
+    "title": "Start Where You Are",
+    "author": "Pema Chödrön",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Compassion begins at home",
+  "story": "Pema Chödrön is an American Buddhist nun in the Tibetan tradition. Start Where You Are, first published in 1994, is built on lojong, or mind training, and its title states the method. Do not wait until you are calmer, kinder or more disciplined. The anger, envy or self-pity you have today is the material to work with.\n\nMany of us treat self-improvement as a quiet war. We notice a flaw, scold ourselves, resolve to be different and then hide the evidence. Chödrön suggests something else: look at what is there with curiosity and without aggression. Her teaching is that knowing your own pain this directly is how you come to understand other people's.\n\nThis is not approval of everything you do. You can see clearly that you snapped at a child, and apologize, without adding the verdict that you are a hopeless person. Honesty and gentleness are meant to work together. Sitting meditation is the training ground. You follow the breath, notice you have drifted into thought and return, without punishing yourself for drifting.\n\nThis is religious teaching from long practice, not a tested treatment. Related research is encouraging: a 2019 review of 27 randomized trials found that self-compassion programs improved measures such as anxiety, stress and depression, mostly by moderate amounts. Several effects, including the one on anxiety, shrank when the comparison was another active program, follow-up data were thin, and those programs were not Chödrön's method.\n\nIf being alone with your mind brings up more than you can manage, seek help. Starting where you are can include asking someone to sit with you.",
+  "lesson": "Harshness toward yourself tends to make you hide what needs attention. Look honestly, drop the insult and begin with whatever is actually here today.",
+  "try": "Next time you catch a flaw, describe it in one plain sentence without any insult, then take one kind, useful step.",
+  "art": "start-where/soft-spot",
+  "anecdote": {
+    "title": "The question that puzzled the Dalai Lama",
+    "fromBook": false,
+    "text": "In 1990 a group of Western teachers and scientists met with the Dalai Lama in Dharamsala, India, for one of a series of conferences organized with the Mind and Life Institute. The subject included emotions and health.\n\nThe meditation teacher Sharon Salzberg asked him what he thought about self-hatred. By her account, he did not understand. What was that? She explained the familiar cycle of harsh self-judgment and guilt. He was surprised, and asked how a person could think of themselves that way, when in his view everyone has Buddha nature, a basic capacity to awaken.\n\nThe exchange is often retold to contrast Western self-criticism with Tibetan culture. That goes further than the evidence. It was one conversation, through the lens of one participant's memory, and it does not show that Tibetans never dislike themselves. Self-criticism is not confined to any one part of the world.\n\nWhat the story does show is that a habit many people treat as simply how minds work struck an experienced teacher as strange. It may be learned, and what is learned can sometimes be loosened.\n\nIt also explains why Western teachers such as Chödrön and Salzberg spend so much time on gentleness toward oneself. Instructions to care for others can turn into one more standard to fail at, unless the person practicing is included in the circle of care."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

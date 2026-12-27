@@ -1,0 +1,105 @@
+{
+  "id": "inv-carrier-air-conditioning",
+  "type": "text",
+  "category": "Inventions",
+  "title": "Air Conditioning Began With Wet Paper",
+  "hook": "Willis Carrier was not trying to cool people. He was trying to stop paper from swelling.",
+  "year": "1902–1925",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "carrier",
+    "air-conditioning",
+    "brooklyn",
+    "engineering",
+    "movie-theaters"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Carrier: The Invention of Modern Air Conditioning",
+      "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/"
+    },
+    {
+      "title": "Carrier: Impact of Air Conditioning",
+      "url": "https://www.carrier.com/us/en/history/impact-of-air-conditioning/"
+    },
+    {
+      "title": "ACHR News: Air Conditioning and the Cinema",
+      "url": "https://achrnews.com/articles/82653-time-machine-air-conditioning-and-the-cinema"
+    },
+    {
+      "title": "NBER: The Remarkable Decline in the U.S. Temperature-Mortality Relationship",
+      "url": "https://www.nber.org/papers/w18692"
+    },
+    {
+      "title": "Library of Congress: Granada Theatre, Chicago (HABS)",
+      "url": "https://www.loc.gov/item/il0581/"
+    }
+  ],
+  "lesson": "Look closely at the real problem. Solving a narrow, unglamorous one well can open a much bigger door.",
+  "claims": [
+    "Carrier, 25 and a year out of Cornell, designed the system on July 17, 1902 for Sackett & Wilhelms in Brooklyn, brought in by J. Irvine Lyle (https://www.carrier.com/us/en/history/invention-of-air-conditioning/)",
+    "Humidity caused misaligned colors, wavy paper that jammed feeders and slow-drying ink (https://www.carrier.com/us/en/history/invention-of-air-conditioning/)",
+    "System used chilled coils, fans, ducts, heaters and steam pipes; about 55% humidity; artesian well water in 1902 and an ammonia compressor added 1903 (https://www.carrier.com/us/en/history/invention-of-air-conditioning/)",
+    "Centrifugal chiller unveiled in 1922 (https://www.carrier.com/us/en/history/invention-of-air-conditioning/)",
+    "Rivoli Theater system debuted Memorial Day 1925; more than 300 theaters advertised 'Cooled by Refrigeration' by 1930 (https://achrnews.com/articles/82653-time-machine-air-conditioning-and-the-cinema)",
+    "Room air conditioner sales rose from 74,000 in 1948 to more than 1 million in 1953 (https://www.carrier.com/us/en/history/impact-of-air-conditioning/)",
+    "Carrier's own history quotes U.S. News & World Report crediting Carrier with the Sun Belt, a company source (https://www.carrier.com/us/en/history/impact-of-air-conditioning/)",
+    "Economists found the death toll of a very hot day fell about 80% from 1900-1959 to 1960-2004, explained essentially by home air conditioning (https://www.nber.org/papers/w18692)",
+    "Granada Theatre, Chicago, completed 1926 with an elaborate heating and air conditioning system (https://www.loc.gov/item/il0581/)",
+    "1906 Chronicle Cotton Mills system in North Carolina (https://www.carrier.com/us/en/history/invention-of-air-conditioning/)"
+  ],
+  "body": [
+    "In the summer of 1902, a printing company in Brooklyn had a problem that sounds small. The air was damp one day and dry the next. Sheets of paper swelled and shrank. Colors that had to line up exactly landed slightly off. Wavy paper jammed the machines, and the ink would not dry. For a printer, that meant wasted paper and late jobs.",
+    "The company was Sackett & Wilhelms, a lithographer and printer. The engineer brought in to help was Willis Carrier, 25 years old and a year out of Cornell. He did not set out to make anyone comfortable. His job was to control the moisture in the air around the paper. His client was not asking for a cool room. They were asking for prints that came out right.",
+    "Carrier designed his system on July 17, 1902. Fans pushed air across chilled coils, and heaters and perforated steam pipes adjusted it. Cold coils pull water out of air, just as a glass of iced tea sweats on a summer day. The press room could now be held near 55 percent humidity. At first the cold water came from a well. A compressor was added the following spring.",
+    "It was air conditioning in the modern sense. It did not only cool. It managed temperature and moisture on purpose, all year. That idea, treating the air itself as something to be adjusted like any other part of a process, was the real breakthrough.",
+    "Factories with fussy materials took notice. Then came a bigger machine. In 1922 Carrier unveiled a centrifugal chiller, a design that opened the way to cooling very large rooms full of people. The same company history lists a 1906 system for a cotton mill in North Carolina.",
+    "Movie theaters had a summer problem. Hot, crowded halls kept customers away. On Memorial Day 1925, the Rivoli Theater on Broadway switched on a Carrier refrigerating plant. By 1930, more than 300 theaters advertised “Cooled by Refrigeration” on their marquees. For many people, a movie ticket also bought a break from the July heat. The new machines had moved from paper and thread to people.",
+    "Homes took longer. Carrier's company history says room unit sales jumped from 74,000 in 1948 to more than 1 million in 1953. It also repeats a magazine's verdict that Carrier made the Sun Belt bearable in summer. That is a company telling its own story, and jobs, highways, lower costs and other forces likely drew people south too. A window unit could cool one room for one family without rebuilding the house.",
+    "One effect is easier to measure. A team of economists found that the deadly toll of a very hot day in the United States fell by about 80 percent after 1960 compared with earlier decades. They concluded that home air conditioning explained essentially all of that drop. A fix for curling paper ended up helping people survive the heat. It is a reminder that a tool built for one narrow job can end up changing daily life far from where it began."
+  ],
+  "gallery": [
+    {
+      "caption": "Cooling machinery for the U.S. Capitol and nearby buildings, 1938.",
+      "photo": "/home/user/work/photos/inv-carrier-air-conditioning-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016877951/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Harris & Ewing"
+    },
+    {
+      "caption": "The Granada Theatre in Chicago, a 1926 movie palace built with an elaborate air system.",
+      "photo": "/home/user/work/photos/inv-carrier-air-conditioning-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/il0581/"
+      },
+      "license": "Public domain (U.S. government work)",
+      "author": "Historic American Buildings Survey"
+    },
+    {
+      "caption": "Workers ready the Capitol's air conditioning for lawmakers' return, 1937.",
+      "photo": "/home/user/work/photos/inv-carrier-air-conditioning-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016872521/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Harris & Ewing"
+    },
+    {
+      "caption": "Cooling even reached the henhouse: an air-conditioned poultry test, 1938.",
+      "photo": "/home/user/work/photos/inv-carrier-air-conditioning-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016873876/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Harris & Ewing"
+    }
+  ]
+}
