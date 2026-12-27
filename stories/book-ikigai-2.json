@@ -1,0 +1,70 @@
+{
+  "id": "book-ikigai-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Habits from a Long-Lived Village",
+  "hook": "Eat a bit less, keep moving and keep your friends close.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "ikigai",
+    "okinawa",
+    "longevity",
+    "health",
+    "community",
+    "japan"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Ikigai summary (SuperSummary)",
+      "url": "https://www.supersummary.com/ikigai/summary/"
+    },
+    {
+      "title": "Secrets of longevity in Ogimi (National Geographic)",
+      "url": "https://www.nationalgeographic.com/travel/article/uncover-the-secrets-of-longevity-in-this-japanese-village"
+    },
+    {
+      "title": "Caloric restriction and the Okinawans (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16810568/"
+    },
+    {
+      "title": "Saul Newman wins Ig Nobel (UCL)",
+      "url": "https://www.ucl.ac.uk/ioe/news/2024/sep/ucl-demographers-work-debunking-blue-zone-regions-exceptional-lifespans-wins-ig-nobel-prize"
+    },
+    {
+      "title": "Unpacking the Blue Zone myth in Okinawa (The World)",
+      "url": "https://theworld.org/stories/2024/12/10/fake-news-unpacking-the-blue-zone-myth-in-okinawa"
+    },
+    {
+      "title": "The battle for the Blue Zones (ABC News Australia, 2026)",
+      "url": "https://www.abc.net.au/news/2026-07-11/battle-for-the-blue-zones-longevity-science-newman-buettner/106846524"
+    }
+  ],
+  "claims": [
+    "The book covers Ogimi, moai friendship groups and hara hachi bu, eating until about 80 percent full (https://www.supersummary.com/ikigai/summary/)",
+    "Ogimi stone inscription: at 80 you are 'merely a youth'; residents keep gardens and belong to moai (https://www.nationalgeographic.com/travel/article/uncover-the-secrets-of-longevity-in-this-japanese-village)",
+    "Review: older Okinawans had a mild form of long-term calorie restriction; not known whether it lengthens human life (https://pubmed.ncbi.nlm.nih.gov/16810568/)",
+    "Newman: poor records and pension errors can inflate extreme-age claims; the paper was a preprint (https://www.ucl.ac.uk/ioe/news/2024/sep/ucl-demographers-work-debunking-blue-zone-regions-exceptional-lifespans-wins-ig-nobel-prize)",
+    "2010 Japanese check found more than 230,000 people listed as over 100 who were unaccounted for or long dead; Okinawa has the highest BMI among prefectures (https://theworld.org/stories/2024/12/10/fake-news-unpacking-the-blue-zone-myth-in-okinawa)",
+    "As of July 2026 Newman's paper was still not published in a journal; other researchers have published a defense of Blue Zone age validation (https://www.abc.net.au/news/2026-07-11/battle-for-the-blue-zones-longevity-science-newman-buettner/106846524)"
+  ],
+  "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "Héctor García and Francesc Miralles",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Habits from a Long-Lived Village",
+  "story": "García and Miralles traveled to Ogimi, a village in northern Okinawa known for its old people, and asked them how they live. The habits they came home with are simple.\n\nOne is hara hachi bu, a saying that means stop eating when you are about 80 percent full. Another is the moai, a small circle of friends who meet regularly and support one another, sometimes with money. The authors also describe vegetable gardens, gentle daily movement, unhurried days and a habit of staying busy. Many villagers never really \"retire\" from things they like to do.\n\nWhy might this help? Eating modestly can prevent weight gain. Walking and gardening keep the body working. Friends notice when something is wrong. A review of research on older Okinawans suggested they had eaten somewhat fewer calories than they needed for much of adulthood, but it said it is not known whether that extends human life.\n\nThere are bigger doubts. Okinawa is often listed as one of the \"Blue Zones,\" places with unusual numbers of very old people. The demographer Saul Newman argues that many such claims rest on weak birth records, clerical errors and pension fraud. His paper had not been peer-reviewed when it won an Ig Nobel Prize in 2024, and as of mid-2026 no journal had published it. Other researchers defend the age checks, and the argument continues. Today's Okinawans also have the highest average body mass index in Japan, so the old pattern is hardly universal.\n\nNone of this means the villagers' stories are false. It means that a list of habits from one place cannot tell you how much each habit matters, or whether it would work the same way somewhere else.\n\nThe habits are sensible anyway. Just don't expect them to guarantee a hundred birthdays.",
+  "lesson": "Modest meals, daily movement and steady friendships are worth having whether or not they add years.",
+  "try": "Serve yourself a little less tonight, then message one friend to set a regular time to meet.",
+  "art": "ikigai/garden",
+  "anecdote": {
+    "title": "At 80, merely a youth",
+    "fromBook": true,
+    "text": "Ogimi sits on the green northern end of Okinawa Island, between forested hills and the sea. A small stone marker there carries a cheerful inscription. Roughly translated, it says that at 80 you are still merely a youth.\n\nThe authors spent time in the village talking with its elders. What struck them was not a secret food or a special exercise. It was the texture of ordinary days: people tending vegetable plots, dropping in on neighbors, joining village events and keeping their hands busy.\n\nOther visitors have seen similar things. A National Geographic writer met Haru Miyagi, then 100, in her garden. A local district head described belonging to two moai, one with old school friends and one with former coworkers. He called them a place to swap news and let off stress. The researcher Craig Willcox has said that one Ogimi man belonged to seven.\n\nIt is a lovely picture, and it needs care. Visitors tend to meet the healthy and sociable, not those who are housebound or who died younger. A short visit cannot show which habit, if any, does the work. Genes, climate, history and record keeping could all play a part.\n\nStill, one feature is easy to copy anywhere. These friendships are scheduled. They do not wait for a free weekend or a crisis. A group that meets again and again becomes something people can lean on when life turns hard."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

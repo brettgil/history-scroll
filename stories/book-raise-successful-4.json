@@ -1,0 +1,65 @@
+{
+  "id": "book-raise-successful-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Collaborate, Don't Dictate",
+  "hook": "Make rules and projects with young people, not only for them.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "parenting",
+    "collaboration",
+    "journalism",
+    "teaching",
+    "education",
+    "teenagers"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+      "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+      "title": "The Woj Way (The Campanile)",
+      "url": "https://thecampanile.org/22334/lifestyle/the-woj-way-campanile-co-advisor-esther-wojcicki-announces-retirement/"
+    },
+    {
+      "title": "A home for young journalists (Palo Alto Online)",
+      "url": "https://www.paloaltoonline.com/palo-alto-schools/2025/02/27/a-home-for-young-journalists-local-high-school-celebrates-10th-anniversary-in-media-arts-center/"
+    },
+    {
+      "title": "How she raised three daughters (NZ Herald)",
+      "url": "https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4"
+    },
+    {
+      "title": "Parental monitoring study, Stattin & Kerr (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10830980"
+    }
+  ],
+  "claims": [
+    "Collaboration and kindness are part of TRICK (https://fortune.com/longform/esther-wojcicki-raising-leaders/)",
+    "She began in 1984 with 19 students and one typewriter; the Media Arts Center serves about 600 students daily with more than a dozen publications (https://www.paloaltoonline.com/palo-alto-schools/2025/02/27/a-home-for-young-journalists-local-high-school-celebrates-10th-anniversary-in-media-arts-center/)",
+    "She said the class was boring when she ran it all; she shifted authority to students, drawing complaints from administrators; started Verde magazine in 1999 (https://thecampanile.org/22334/lifestyle/the-woj-way-campanile-co-advisor-esther-wojcicki-announces-retirement/)",
+    "The program grew to about 700 students, who report, fact-check, edit and publish (https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4)",
+    "Study of 1,186 Swedish 14-year-olds: feeling controlled by parents was linked to poorer adjustment (https://pubmed.ncbi.nlm.nih.gov/10830980)"
+  ],
+  "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Collaborate, Don't Dictate",
+  "story": "Wojcicki's fourth value is collaboration: working with children instead of issuing orders from above. At home that can mean agreeing on screen rules together, letting a child help plan a trip or holding a short family meeting when something isn't working. People tend to support a plan they helped write.\n\nPicture two extremes. The strict parent decides everything and gets obedience, or quiet rebellion. The parent who permits everything offers no guidance at all. Collaboration sits between them. The adult still has experience and the final say on safety, but the child gets a voice and a real part of the work.\n\nIt takes patience. A teenager's first proposal may be silly. Talk about what could go wrong, try an agreed version for a week or two and then review it. Admit your own mistakes, which shows that changing course is normal.\n\nCollaboration also changes how mistakes are handled. When something goes wrong, you can ask what happened and how to repair it, instead of only asking whom to punish. The child practices thinking through consequences.\n\nThe last letter, kindness, keeps this from turning into mere negotiation. She wants children to think about what their work does for other people: helping at home, being decent to classmates and taking on something useful in their community.\n\nThere is no guarantee here. Some conflicts won't yield to a meeting, and a family in crisis may need outside help. Her evidence is mostly what she saw in her own home and classroom. Still, asking \"What do you think we should do?\" costs little, and the answer may surprise you.",
+  "lesson": "Keep responsibility for safety, but share the planning. A voice in the rules and real work to do can build ownership.",
+  "try": "Choose one family rule that causes arguments. Rewrite it together and agree to review it in two weeks.",
+  "art": "raise-successful/table",
+  "anecdote": {
+    "title": "A newsroom run by students",
+    "fromBook": true,
+    "text": "In 1984 Wojcicki took on journalism at Palo Alto High School. She had one typewriter and 19 students, and she ran it like a standard class. She decided what happened, and students did what she asked. In her own later judgment, it was boring, which explained why so few signed up.\n\nSo she began handing over control. Students took on the reporting, checking, editing and publishing of the school paper, The Campanile, with her as adviser. Administrators complained. A classroom where teenagers talk, argue and move about did not look like order to everyone.\n\nShe also went after equipment, winning a California grant that brought in Macintosh computers. Enrollment grew. By 1999 it was large enough that she took some students to start a magazine, Verde, though administrators objected that high schools did not publish magazines.\n\nThe program kept expanding. It reached hundreds of students and more than a dozen publications, housed in a media arts center of its own. One of her students in the 1990s, Lisa Brennan-Jobs, daughter of Steve Jobs, became editor-in-chief of The Campanile.\n\nThe growth was not one person's doing. Other teachers joined, voters backed a school bond that helped pay for new buildings, and this was a well-off, tech-minded community. But the change in method is clear and copyable. When students owned a real product that real people would read, the work mattered to them. An adult stayed nearby to coach."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

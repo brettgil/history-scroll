@@ -1,0 +1,64 @@
+{
+  "id": "book-raise-successful-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Respect the Child You Have",
+  "hook": "Your child is a separate person, not a second chance at your own plans.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "parenting",
+    "respect",
+    "autonomy",
+    "children",
+    "education",
+    "family"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+      "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+      "title": "How she raised three daughters (NZ Herald)",
+      "url": "https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4"
+    },
+    {
+      "title": "The Woj Way (The Campanile)",
+      "url": "https://thecampanile.org/22334/lifestyle/the-woj-way-campanile-co-advisor-esther-wojcicki-announces-retirement/"
+    },
+    {
+      "title": "Parent autonomy support meta-analysis (Vasquez et al.)",
+      "url": "https://link.springer.com/doi/10.1007/s10648-015-9329-z"
+    },
+    {
+      "title": "Secrets for raising leaders (Fortune)",
+      "url": "https://fortune.com/longform/esther-wojcicki-raising-leaders/"
+    }
+  ],
+  "claims": [
+    "Respect is one of the five TRICK values (https://fortune.com/longform/esther-wojcicki-raising-leaders/)",
+    "Her 16-month-old brother David swallowed many aspirin pills; three hospitals turned the family away, apparently over ability to pay; a fourth admitted him too late (https://nzherald.co.nz/lifestyle/the-secret-of-our-success-esther-wojcicki-on-how-she-raised-three-world-beating-children/2UXO3YK6B425JZY3GSSYI3KLN4)",
+    "She said the death led her to stop accepting authority unless it made sense (https://thecampanile.org/22334/lifestyle/the-woj-way-campanile-co-advisor-esther-wojcicki-announces-retirement/)",
+    "36 studies: parent autonomy support was associated with better achievement and psychosocial outcomes; the achievement link was small; all were correlational (https://link.springer.com/doi/10.1007/s10648-015-9329-z)"
+  ],
+  "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Respect the Child You Have",
+  "story": "The second letter in Wojcicki's TRICK is respect. She means that a child is a person with their own tastes, pace and goals, not a project for making parents look good. Listen to what interests them. Explain your reasons. Let a passion you don't share have room, whether it is skateboards or insects. A parent's task, in her view, is to help children become who they are.\n\nShe also asks adults to look at what they inherited. Many of us repeat what was done to us, or swing hard the other way, without deciding which we want.\n\nPsychologists have a related term, autonomy support. It means taking the child's view seriously, offering choices and giving reasons instead of only orders. A review that pooled 36 studies found it went along with better motivation, mental health, engagement and school results. The link with grades was small, and every study was correlational. That means warm, respectful parenting may help children thrive, but it is also easier to offer choices to a child who is already doing well.\n\nRespect is not the same as giving in. A child can have a say about which chores to do without having a say about wearing a seat belt. Clear limits, calmly explained, are a way of taking someone seriously.\n\nRespect runs both ways. An adult who apologizes after losing their temper, keeps a promise or knocks before entering shows a child what it looks like.\n\nIt also means accepting results you did not plan. The child in front of you may not want the life you imagined. That is allowed.",
+  "lesson": "Listen, explain and offer real choices inside firm limits. Aim to know your child, not to design them.",
+  "try": "Ask a child about something they love and you don't, and listen for five minutes without advising.",
+  "art": "raise-successful/shapes",
+  "anecdote": {
+    "title": "Why she questions authority",
+    "fromBook": true,
+    "text": "Wojcicki traces part of her outlook to a family tragedy that happened when she was a child. Her baby brother David, just 16 months old, swallowed a large number of aspirin pills.\n\nHer parents sought help. As she tells it, three hospitals turned the family away, apparently because of worry that they could not pay. A fourth admitted him, but it was too late, and David died. Her parents had accepted what people in authority told them. She later said that after this she would never again simply obey authority unless what it said made sense.\n\nIt is her account of a painful memory from long ago, and it should be read as that. But it helps explain the shape of her advice. She wants children to ask why. She wants adults to give answers that hold up, and to admit it when they don't have one.\n\nIn class, that attitude sometimes put her at odds with school administrators, who were uneasy with students running things. At home, it meant treating her daughters' opinions as worth hearing.\n\nQuestioning is not the same as rejecting. Doctors, teachers and safety rules are often right, and a child should learn that too. The healthy habit is to ask for reasons, weigh them and speak up when something seems badly wrong. A child who has been listened to at home has had some practice at doing that elsewhere."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

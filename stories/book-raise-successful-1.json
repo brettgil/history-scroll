@@ -1,0 +1,64 @@
+{
+  "id": "book-raise-successful-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Start with Trust",
+  "hook": "Children learn to be trustworthy partly by being trusted with something real.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "parenting",
+    "trust",
+    "children",
+    "education",
+    "family",
+    "psychology"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "How to Raise Successful People (Blackwell's, publisher synopsis)",
+      "url": "https://blackwells.co.uk/bookshop/product/How-to-Raise-Successful-People-by-Esther-Wojcicki/9781328974860"
+    },
+    {
+      "title": "Her parenting approach (Quartz)",
+      "url": "https://qz.com/1613252/esther-wojcicki-raised-two-tech-ceos-and-a-college-professor-whats-her-secret"
+    },
+    {
+      "title": "Secrets for raising leaders (Fortune)",
+      "url": "https://fortune.com/longform/esther-wojcicki-raising-leaders/"
+    },
+    {
+      "title": "Parental monitoring study, Stattin & Kerr (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10830980"
+    },
+    {
+      "title": "Esther Wojcicki (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Esther_Wojcicki"
+    }
+  ],
+  "claims": [
+    "TRICK stands for trust, respect, independence, collaboration and kindness (https://fortune.com/longform/esther-wojcicki-raising-leaders/)",
+    "She left two granddaughters at Target and returned about an hour later; her daughter Susan was not amused (https://qz.com/1613252/esther-wojcicki-raised-two-tech-ceos-and-a-college-professor-whats-her-secret)",
+    "Susan Wojcicki led YouTube and died in 2024; Anne co-founded 23andMe; Janet is in pediatrics (https://en.wikipedia.org/wiki/Esther_Wojcicki)",
+    "Study of 1,186 Swedish 14-year-olds: what parents knew came more from children's free disclosure than from tracking; feeling controlled went with poorer adjustment (https://pubmed.ncbi.nlm.nih.gov/10830980)"
+  ],
+  "book": {
+    "id": "raise-successful",
+    "title": "How to Raise Successful People",
+    "author": "Esther Wojcicki",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Start with Trust",
+  "story": "Esther Wojcicki taught high school journalism for decades and raised three daughters who became widely known: Susan ran YouTube, Anne co-founded 23andMe and Janet became a professor of pediatrics. Her advice fits into an acronym, TRICK: trust, respect, independence, collaboration and kindness.\n\nTrust comes first. She argues that many parents are so afraid that they hover, check and rescue. Children then get the message that they can't cope. Give them a real job, matched to their age, and let them do it. Trust yourself too, she says, instead of chasing every new parenting rule.\n\nResearch offers some support, within limits. A study of 1,186 Swedish 14-year-olds found that parents who knew what their teenagers were up to mostly knew because the teenagers chose to tell them, more than because the parents tracked them. Feeling controlled went along with worse adjustment. The study was a snapshot, so it cannot prove what caused what, but it suggests that an open relationship is worth more than surveillance.\n\nIn practice, trust is built in small steps. A child packs their own school bag, forgets something, and works out what to do next time. The adult stays available without taking over.\n\nKeep the success story in proportion. Her daughters grew up near Stanford, where their father was a physics professor, at the start of Silicon Valley. Genes, money, schools, friends and luck all count. Her book draws mainly on her own family and classroom, which is experience and not a controlled test. Trust also needs judgment: a five-year-old, a teenager and a child who has just been in danger need different limits.",
+  "lesson": "Hand over real responsibility in steps and stay someone your child wants to talk to. No single method guarantees how a child turns out.",
+  "try": "Give a child one age-appropriate job this week, explain it once and resist taking it back.",
+  "art": "raise-successful/handoff",
+  "anecdote": {
+    "title": "An hour at Target",
+    "fromBook": true,
+    "text": "One of Wojcicki's best-known stories is about her granddaughters. She dropped two of them off at a Target store, left them to shop on their own and picked them up about an hour later.\n\nTo her, this was ordinary. Children need practice at moving through the world: finding what they came for, keeping to a budget, asking a stranger at the counter for help and noticing the time. They cannot practice those things with an adult making each choice. Her daughter Susan, however, was not amused.\n\nThat disagreement is the most useful part of the story. Loving adults in the same family can judge the same risk differently. A grandparent's sense of what is safe may not match a parent's, and the parent is the one responsible. Trusting children does not mean skipping that conversation.\n\nRules and customs differ by place as well. What passes without comment in one town may bring a call to the police in another. A sensible version starts smaller. Let a child order their own food, then fetch something from another aisle, then run a short errand you have rehearsed together. Agree on what to do if something goes wrong.\n\nWojcicki's point survives the argument: confidence tends to follow doing. But the story shows one family and one afternoon. It cannot tell you what your own child is ready for. You have to watch, talk and adjust."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

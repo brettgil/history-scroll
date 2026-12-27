@@ -1,0 +1,64 @@
+{
+  "id": "book-ikigai-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Lose Yourself in Flow",
+  "hook": "Deep absorption tends to come when the task is hard, but not too hard.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "ikigai",
+    "flow",
+    "psychology",
+    "focus",
+    "craft",
+    "japan"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Ikigai (Penguin Random House)",
+      "url": "https://penguinrandomhouse.com/books/549469/ikigai-by-hector-garcia-and-francesc-miralles"
+    },
+    {
+      "title": "Ikigai summary (SuperSummary)",
+      "url": "https://www.supersummary.com/ikigai/summary/"
+    },
+    {
+      "title": "Mihaly Csikszentmihalyi, 1934-2021 (University of Chicago)",
+      "url": "https://news.uchicago.edu/story/mihaly-csikszentmihalyi-pioneering-psychologist-and-father-flow-1934-2021"
+    },
+    {
+      "title": "Review of flow research (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5973526"
+    },
+    {
+      "title": "Jiro Ono turns 100 (PBS NewsHour)",
+      "url": "https://www.pbs.org/newshour/arts/japans-sushi-legend-jiro-ono-turns-100-and-is-not-ready-for-retirement"
+    }
+  ],
+  "claims": [
+    "The book discusses flow, avoiding multitasking and takumi artisans (https://www.supersummary.com/ikigai/summary/)",
+    "Csikszentmihalyi (born 1934) interviewed artists, athletes and others about absorption; his book Flow appeared in 1990 (https://news.uchicago.edu/story/mihaly-csikszentmihalyi-pioneering-psychologist-and-father-flow-1934-2021)",
+    "Flow preconditions: challenge-skill balance, clear goals, immediate feedback; research is mostly correlational (https://pmc.ncbi.nlm.nih.gov/articles/PMC5973526)",
+    "Jiro Ono: born 1925, apprenticed at 7, opened Sukiyabashi Jiro in 1965, three Michelin stars 2007 to 2019, dropped when bookings closed to the general public, turned 100 in 2025 (https://www.pbs.org/newshour/arts/japans-sushi-legend-jiro-ono-turns-100-and-is-not-ready-for-retirement)"
+  ],
+  "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "Héctor García and Francesc Miralles",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Lose Yourself in Flow",
+  "story": "Have you ever looked up from a task and found that two hours had gone? Psychologist Mihaly Csikszentmihalyi called that state flow. García and Miralles borrow his idea and argue that the activities that put you into it are strong clues to your ikigai.\n\nFlow is more likely when a few conditions meet. The challenge roughly matches your skill. If it is far too easy, you get bored, and if it is far too hard, you get anxious. You also know what you are trying to do next, and you can quickly tell how you are doing. A climber reaching for a hold has all of this. So does a cook, a pianist or someone fixing a bicycle.\n\nThe authors add some practical advice. Do one thing at a time. Put the phone away. Pick a task just a little beyond what you can already manage. They also praise the takumi, Japanese masters who refine a single craft for decades.\n\nThe limits matter. Much of the research on flow relies on people reporting their own experience after the fact, and most of it shows links rather than causes. Flow also isn't automatically good. A video game can absorb you as completely as a painting can. And plenty of worthwhile duties, such as paperwork or caring for a sick relative, may never feel that way.\n\nWork can be arranged to help, though. Break a dull job into small targets, set yourself a fair time limit or try to do one part better than last week. That adds a goal, some feedback and a little challenge.\n\nSo use flow as a clue. Ask which absorbing activities leave you glad afterward.",
+  "lesson": "Absorption grows from a clear goal, quick feedback and a challenge that stretches you. Choose activities you are glad to have spent time on.",
+  "try": "Pick one slightly difficult task, silence your phone and give it 25 uninterrupted minutes.",
+  "art": "ikigai/flow",
+  "anecdote": {
+    "title": "The old sushi master",
+    "fromBook": false,
+    "text": "Jiro Ono was born in 1925 in Hamamatsu, Japan. At age 7 he began working as an apprentice in the restaurant of an inn. By 25 he was making sushi in Tokyo, and in 1965 he opened his own place, Sukiyabashi Jiro, a counter with about ten seats in a basement in the Ginza district.\n\nFor decades he worked at the same narrow set of tasks: choosing fish, preparing rice, shaping each piece and watching how the guest received it. Every piece gave him a new chance to get it slightly better. In 2007 the restaurant received three Michelin stars, and it kept them until 2019. The guide then dropped it because the public could no longer book a table, not because the food had declined. The documentary \"Jiro Dreams of Sushi\" made him famous far beyond Japan.\n\nWhen he turned 100 in October 2025, he said his hands no longer worked so well and that he served only special guests, while his son Yoshikazu led the kitchen. He still said that the best medicine is to work.\n\nHis life shows what long devotion to one craft can look like. It is not a recipe. A demanding apprenticeship from early childhood would rightly be unacceptable today, and most people cannot build their lives around one pursuit. The portable part is smaller: find something you can keep improving at, and pay attention while you do it."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

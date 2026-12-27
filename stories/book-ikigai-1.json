@@ -1,0 +1,65 @@
+{
+  "id": "book-ikigai-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Finding Your Ikigai",
+  "hook": "A reason to get up in the morning can be far smaller than a grand calling.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "ikigai",
+    "purpose",
+    "japan",
+    "psychology",
+    "wellbeing",
+    "meaning"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Ikigai summary (SuperSummary)",
+      "url": "https://www.supersummary.com/ikigai/summary/"
+    },
+    {
+      "title": "Ikigai misunderstood (Ikigai Tribe)",
+      "url": "https://ikigaitribe.com/ikigai/ikigai-misunderstood/"
+    },
+    {
+      "title": "Mieko Kamiya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mieko_Kamiya"
+    },
+    {
+      "title": "Mieko Kamiya (Ikigai Tribe)",
+      "url": "https://ikigaitribe.com/ikigai/mieko-kamiya/"
+    },
+    {
+      "title": "Ikigai and mortality: Ohsaki Study",
+      "url": "https://pure.fujita-hu.ac.jp/en/publications/sense-of-life-worth-living-ikigai-and-mortality-in-japan-ohsaki-s/"
+    }
+  ],
+  "claims": [
+    "The book presents ikigai as a reason for being and links it to long life in Okinawa (https://www.supersummary.com/ikigai/summary/)",
+    "Andrés Zuzunaga drew a four-circle purpose diagram (2011); Marc Winn relabeled it 'ikigai' in 2014; Japanese usage does not follow those four questions (https://ikigaitribe.com/ikigai/ikigai-misunderstood/)",
+    "Ohsaki Study: 43,391 adults, about 7 years; those without ikigai had a hazard ratio of 1.5 for death from all causes (https://pure.fujita-hu.ac.jp/en/publications/sense-of-life-worth-living-ikigai-and-mortality-in-japan-ohsaki-s/)",
+    "Mieko Kamiya (born 1914), psychiatrist at Nagashima Aiseien leprosy sanatorium, published Ikigai ni tsuite in 1966 (https://en.wikipedia.org/wiki/Mieko_Kamiya)",
+    "Kamiya found some patients with mild symptoms felt life was meaningless while some with severe symptoms kept a sense of purpose, some writing haiku (https://ikigaitribe.com/ikigai/mieko-kamiya/)"
+  ],
+  "book": {
+    "id": "ikigai",
+    "title": "Ikigai",
+    "author": "Héctor García and Francesc Miralles",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Finding Your Ikigai",
+  "story": "Ikigai is a Japanese word for what makes life feel worth living. García and Miralles describe it as your reason for getting up in the morning, and they suggest that everyone has one, though finding it may take patient self-examination. Their advice is to notice what absorbs you, what you do well and what you would miss, and then keep doing it for as long as you can.\n\nYou may have seen a diagram of four overlapping circles: what you love, what you are good at, what the world needs and what pays. Ikigai sits in the middle. That picture is a Western add-on. It began as a diagram about \"purpose\" by the Spanish author Andrés Zuzunaga, and in 2014 the blogger Marc Winn swapped in the Japanese word. Everyday Japanese use does not require all four. A morning walk, a garden, a grandchild or a craft can count, paid or not.\n\nIs it good for you? A large study in Ohsaki, Japan, followed 43,391 adults for about seven years. People who said they had no sense of ikigai had about a 50 percent higher risk of dying in that period. That is a striking link, but not proof that purpose lengthens life. Illness can drain a person's sense of purpose, and researchers can only partly adjust for such things.\n\nSo treat the idea as a helpful question and not a test you can fail. You do not need one perfect calling, and your answer may change as your life does.",
+  "lesson": "Look for meaning in ordinary things you already care about. A reason to get up can be small, unpaid and different next year.",
+  "try": "Write down three things you looked forward to this week. Make time for one of them again tomorrow.",
+  "art": "ikigai/circles",
+  "anecdote": {
+    "title": "The psychiatrist who studied it",
+    "fromBook": false,
+    "text": "Long before ikigai appeared on posters, a Japanese psychiatrist named Mieko Kamiya tried to work out what it was. Born in 1914, she was drawn early to people with leprosy, who in Japan were often shut away in isolated sanatoriums, cut off from families and ordinary work.\n\nIn 1957 she began psychiatric research at Nagashima Aiseien, one of those sanatoriums, on a small island in the Inland Sea. She found that many patients with fairly mild symptoms felt their lives were meaningless. Others, some far more severely affected, still had something to live for, such as writing poems. That contrast raised a hard question. What gives a life its sense of being worth living?\n\nHer answer became the book \"Ikigai ni tsuite,\" published in 1966. She noted that the word covers two things: the source itself, such as a child or a task, and the feeling that source gives you. She thought the feeling is especially strong when what a person wants to do matches what they feel they ought to do. And she saw that steadily pursuing a purpose mattered, even if the goal was never fully reached.\n\nHer work is far more sober than a career chart. It came from watching people whose jobs, freedom and plans had been taken away, and asking what could still remain."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

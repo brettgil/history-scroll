@@ -1,0 +1,103 @@
+{
+  "id": "animal-turtle-egg-rescue-2010",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Turtle Eggs That Rode to Florida",
+  "hook": "Oil was waiting in the Gulf. So rescuers moved thousands of turtle eggs to NASA.",
+  "year": "2010",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "sea turtles",
+    "loggerhead",
+    "oil spill",
+    "rescue",
+    "nasa"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "U.S. Department of the Interior: hatchlings relocated from the Gulf",
+      "url": "https://www.doi.gov/news/pressreleases/Sea-turtle-hatchlings-relocated-from-the-Gulf"
+    },
+    {
+      "title": "NBC News: Turtle egg rescue at space center",
+      "url": "https://www.nbcnews.com/id/wbna39065927"
+    },
+    {
+      "title": "Audubon: Was the sea turtle rescue a success?",
+      "url": "https://audubon.org/news/was-sea-turtle-rescue-operation-gulf-success"
+    },
+    {
+      "title": "NASA: eggs arrive at Kennedy Space Center",
+      "url": "https://images.nasa.gov/details/2010-4135"
+    },
+    {
+      "title": "Scientific American: Turtle rescue plan after the Gulf spill",
+      "url": "https://www.scientificamerican.com/article/good-news-after-the-gulf-spill/"
+    }
+  ],
+  "lesson": "Sometimes a risky plan is better than a sure loss. Say what you don't know, and act with care anyway.",
+  "claims": [
+    "April 2010 BP Deepwater Horizon explosion and spill, about 206 million gallons (https://www.nbcnews.com/id/wbna39065927)",
+    "Nests moved from Alabama and northwestern Florida beaches to a climate-controlled, off-limits building at Kennedy Space Center, packed in foam boxes with moist sand, carried by FedEx trucks, more than 25,000 miles (https://www.nbcnews.com/id/wbna39065927; https://www.doi.gov/news/pressreleases/Sea-turtle-hatchlings-relocated-from-the-Gulf)",
+    "About 278 nests moved from late June to mid-August; counts of eggs differ, more than 25,000 (https://www.scientificamerican.com/article/good-news-after-the-gulf-spill/) to more than 28,000 (https://www.nbcnews.com/id/wbna39065927); about 700 nests had been planned for; shipments stopped once the Gulf was deemed safe (https://www.nbcnews.com/id/wbna39065927)",
+    "Mostly loggerheads, with a few Kemp's ridleys and greens (https://www.nbcnews.com/id/wbna39065927)",
+    "Hatchlings released on the Atlantic coast, including Playalinda Beach at night (https://images.nasa.gov/details/2010-4249)",
+    "14,676 hatchlings released per Audubon (https://audubon.org/news/was-sea-turtle-rescue-operation-gulf-success); at least 15,000 per NBC (https://www.nbcnews.com/id/wbna39065927); success rate a little over half (https://www.nbcnews.com/id/wbna39065927)",
+    "Partners: U.S. Fish and Wildlife Service, Florida Fish and Wildlife Conservation Commission, National Park Service, NOAA, FedEx, conservation groups (https://www.doi.gov/news/pressreleases/Sea-turtle-hatchlings-relocated-from-the-Gulf; https://images.nasa.gov/details/2010-4249)",
+    "Scientist Kenneth Lohmann raised concern that moving eggs could disrupt magnetic imprinting; hatchlings were not marked and their fate is unknown (https://audubon.org/news/was-sea-turtle-rescue-operation-gulf-success)"
+  ],
+  "body": [
+    "In the summer of 2010, baby sea turtles on the Gulf Coast were about to crawl out of the sand and head straight into an oil spill. The turtles had no way to know. The people watching the beaches did, and they had only a short time to decide what to do about it.",
+    "That April, the Deepwater Horizon drilling rig had exploded. Oil poured into the Gulf of Mexico for months. Meanwhile, it was nesting season, and female sea turtles had done what they always do. They had hauled themselves up the beaches of Florida and Alabama, buried their eggs in warm sand and gone back to sea. The eggs incubate on their own. No parent comes back to help.",
+    "A hatchling's first job is to reach the water and swim. Here, that meant swimming into crude oil. So wildlife agencies agreed on something drastic. They would dig up the nests before the eggs hatched and move them to the other side of Florida. It was something no one would choose to do in a normal year, because nests are usually best left exactly where the mother put them.",
+    "Moving turtle eggs is delicate work, and a rough ride could do harm. Each nest was lifted by hand and packed with moist sand into a foam box. The sand kept the eggs cushioned and damp on the road. FedEx donated trucks that could ride gently and hold a steady temperature. The destination was an unusual one for a nursery: NASA's Kennedy Space Center, beside a wildlife refuge on the Atlantic coast. There, in a guarded, climate-controlled building, the boxes waited. Biologists and hatchery workers checked on them while nature did the rest.",
+    "Then the sand began to stir. Little flippers pushed up past broken shells. At night, workers carried hatchlings to dark Atlantic beaches and let them scramble for the surf, far from the oil. From there the turtles were on their own, as hatchlings always are.",
+    "By the end of the summer, more than 270 nests holding upwards of 25,000 eggs had made the trip. Nearly 15,000 hatchlings reached the sea. Most were loggerheads, along with some green turtles and rare Kemp's ridleys. Planners had braced for many more nests, but once the Gulf was judged safe, the shipments stopped.",
+    "Was it a success? The honest answer has two parts. Many animals that would likely have met the oil did not. But some scientists worried that sea turtles learn the magnetic signature of their home beach while still in the egg. Moving them might confuse their sense of direction. The hatchlings were not marked, so nobody can follow them. What became of them in the open ocean is unknown.",
+    "The rescuers knew the plan was imperfect. They also knew what was in the water. Faced with a likely disaster and an uncertain remedy, they chose the remedy. Thousands of small turtles got at least a chance at a clean start."
+  ],
+  "gallery": [
+    {
+      "caption": "Loggerhead hatchlings break out of their eggs at Kennedy Space Center, July 2010.",
+      "photo": "/home/user/work/photos/animal-turtle-egg-rescue-2010-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/2010-4191"
+      },
+      "license": "Public domain",
+      "author": "NASA/Troy Cryder"
+    },
+    {
+      "caption": "Foam boxes of turtle eggs from Gulf beaches arrive by truck in Florida, July 2010.",
+      "photo": "/home/user/work/photos/animal-turtle-egg-rescue-2010-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/2010-4135"
+      },
+      "license": "Public domain",
+      "author": "NASA/Ben Smegelsky"
+    },
+    {
+      "caption": "Nest boxes incubate in a climate-controlled room at Kennedy, July 2010.",
+      "photo": "/home/user/work/photos/animal-turtle-egg-rescue-2010-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/2010-4013"
+      },
+      "license": "Public domain",
+      "author": "NASA/Troy Cryder"
+    },
+    {
+      "caption": "Workers release hatchlings at night on Playalinda Beach, August 2010.",
+      "photo": "/home/user/work/photos/animal-turtle-egg-rescue-2010-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/2010-4249"
+      },
+      "license": "Public domain",
+      "author": "NASA/Dimitri Gerondidakis"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "space-cassini-finale",
+  "type": "text",
+  "category": "Space",
+  "title": "Why Cassini Dove Into Saturn",
+  "hook": "After 13 years at Saturn, NASA sent its own spacecraft to burn up. On purpose.",
+  "year": "1997–2017",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "cassini",
+    "saturn",
+    "enceladus",
+    "titan",
+    "nasa"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA History: Cassini-Huygens begins its journey",
+      "url": "https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets"
+    },
+    {
+      "title": "JPL: Cassini ends its historic exploration of Saturn",
+      "url": "https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/"
+    },
+    {
+      "title": "NASA Science: The Moon With the Plume",
+      "url": "https://science.nasa.gov/missions/cassini/the-moon-with-the-plume/"
+    }
+  ],
+  "lesson": "Plan the ending while you still control it. The team used the last of its fuel to protect what it had found.",
+  "claims": [
+    "Launched October 15, 1997, on a Titan IVB/Centaur from Cape Canaveral; 12,593 pounds; two Venus, one Earth and one Jupiter gravity assists (https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets)",
+    "Entered Saturn orbit July 1, 2004 (Universal Time; evening of June 30 US time), first spacecraft to orbit Saturn (https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets)",
+    "Huygens separated December 24, 2004, landed on Titan January 14, 2005, returned 376 images (https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets)",
+    "Magnetometer hint February 2005; flybys confirmed jets from 'tiger stripe' fractures; water vapor, ice grains, organics (https://science.nasa.gov/missions/cassini/the-moon-with-the-plume/)",
+    "Evidence for a global ocean under the ice of Enceladus, from 2014 and 2015 results (https://science.nasa.gov/missions/cassini/the-moon-with-the-plume/)",
+    "Grand Finale: 22 weekly dives between Saturn and its rings; final plunge September 15, 2017; signal lost 4:55 a.m. PDT (https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/)",
+    "Plunge chosen as fuel ran low, to avoid contaminating moons with Earth microbes, especially Enceladus (https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/; https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets)",
+    "294th orbit at the end (https://www.nasa.gov/history/25-years-ago-cassini-huygens-begins-its-journey-to-reveal-saturns-secrets)",
+    "NASA extended the mission twice (two years, then seven) with dozens of icy moon flybys; final signal received in Canberra (https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/)"
+  ],
+  "body": [
+    "On September 15, 2017, a spacecraft that had worked faithfully for nearly 20 years flew straight into Saturn and burned up. Nothing had gone wrong with its aim. The people who built and flew it had chosen this ending.",
+    "Cassini left Cape Canaveral on October 15, 1997, on top of a Titan rocket. It weighed more than 12,000 pounds, too heavy to fly directly to Saturn. So it took the long way, stealing speed from the gravity of Venus twice, then Earth, then Jupiter. The trip lasted about seven years. In the summer of 2004, it fired its way into orbit and became the first spacecraft to circle Saturn. Flying past the planet had been done before. Staying had not.",
+    "It carried a passenger. Huygens, a probe built by the European Space Agency, separated on December 24, 2004. Three weeks later, on January 14, 2005, it dropped through the hazy orange sky of Titan, Saturn's largest moon, and made a soft landing. It sent back hundreds of images from a world no one had ever touched. One of them shows a flat, dim plain scattered with rounded rocks and chunks under a soft orange light.",
+    "Cassini itself kept circling, loop after loop. The mission was supposed to be shorter, but NASA extended it twice, first by two years and then by seven more. Those extra years meant dozens of close passes by the icy moons.",
+    "One of the biggest surprises came early, from a small moon. In early 2005, Cassini's instruments noticed something odd above the south pole of Enceladus. Closer passes confirmed it. Jets of water vapor and ice were spraying into space from long cracks nicknamed tiger stripes. The spray also held organic materials. Later measurements pointed to a global ocean hidden under the ice.",
+    "A tiny frozen moon had become one of the most interesting places to look for life. That created a problem. Cassini was running low on the fuel it used to steer. A dead spacecraft drifting around Saturn might someday strike Enceladus or Titan, and it could still carry hardy microbes from Earth.",
+    "So the team wrote a finale. Starting in April 2017, Cassini made 22 weekly dives through the gap between Saturn and its rings, a place no spacecraft had gone. It got closer views than ever before. The dives were a way to spend a doomed spacecraft well, taking risks that would have been foolish earlier in the mission.",
+    "On the last morning, it turned toward the planet and kept sending data as it fell into the atmosphere. Its thrusters fired to hold the antenna toward Earth for as long as they could. At 4:55 a.m. Pacific time, the signal stopped. An antenna in Canberra, Australia, caught the last of it. It was on its 294th orbit.",
+    "Cassini was gone, but the moons were left clean. Whatever is in the ocean of Enceladus, the next explorers can study it knowing Cassini did not put it there."
+  ],
+  "gallery": [
+    {
+      "caption": "Saturn backlit by the Sun, seen by Cassini from inside the planet's shadow.",
+      "photo": "/home/user/work/photos/space-cassini-finale-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA14934"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/Space Science Institute"
+    },
+    {
+      "caption": "A Titan IVB/Centaur lifts Cassini and Huygens off from Florida in October 1997.",
+      "photo": "/home/user/work/photos/space-cassini-finale-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/9710527"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The surface of Titan, returned by the Huygens probe on January 14, 2005.",
+      "photo": "/home/user/work/photos/space-cassini-finale-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA07232"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL/ESA/University of Arizona"
+    },
+    {
+      "caption": "The plume of Enceladus glows in sunlight as the moon casts a shadow on a Saturn ring.",
+      "photo": "/home/user/work/photos/space-cassini-finale-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA08921"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL/Space Science Institute"
+    }
+  ]
+}

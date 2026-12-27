@@ -1,0 +1,111 @@
+{
+  "id": "lego-juno-figures",
+  "type": "text",
+  "category": "LEGO",
+  "title": "The Three Toy Figures at Jupiter",
+  "hook": "In 2011, three tiny LEGO figures left Earth. In 2016, they reached Jupiter.",
+  "year": "2011–2016",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "lego",
+    "juno",
+    "jupiter",
+    "nasa",
+    "galileo"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: Galileo discovers Jupiter's moons",
+      "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons"
+    },
+    {
+      "title": "JPL: Juno spacecraft to carry three figurines",
+      "url": "https://www.jpl.nasa.gov/news/juno-spacecraft-to-carry-three-figurines-to-jupiter-orbit/"
+    },
+    {
+      "title": "Space.com: LEGO minifigures fly on Juno",
+      "url": "https://www.space.com/33337-lego-minifigures-fly-on-juno.html"
+    },
+    {
+      "title": "NASA: Juno launch photo and caption",
+      "url": "https://images.nasa.gov/details/KSC-2011-6306"
+    },
+    {
+      "title": "NASA/JPL: LEGO figurines aboard Juno",
+      "url": "https://images.nasa.gov/details/PIA14413"
+    },
+    {
+      "title": "NASA Science: Juno mission",
+      "url": "https://science.nasa.gov/mission/juno/"
+    }
+  ],
+  "lesson": "A small, friendly detail can open the door to a hard subject. Give people something they can picture, then show them the rest.",
+  "claims": [
+    "Three 1.5-inch LEGO figurines: Jupiter, Juno and Galileo; Juno holds a magnifying glass, Jupiter a lightning bolt, Galileo a telescope (https://www.jpl.nasa.gov/news/juno-spacecraft-to-carry-three-figurines-to-jupiter-orbit/)",
+    "Part of a joint NASA and LEGO Group outreach and education program to interest children in science and math (https://www.jpl.nasa.gov/news/juno-spacecraft-to-carry-three-figurines-to-jupiter-orbit/)",
+    "Myth: Jupiter hid his mischief behind clouds and Juno saw through them (https://www.jpl.nasa.gov/news/juno-spacecraft-to-carry-three-figurines-to-jupiter-orbit/)",
+    "Figures made of spacecraft-grade aluminum, by LEGO under a special agreement with NASA (https://www.space.com/33337-lego-minifigures-fly-on-juno.html)",
+    "Launched August 5, 2011, 12:25 p.m. EDT on an Atlas V from Cape Canaveral; five-year journey (https://images.nasa.gov/details/KSC-2011-6306)",
+    "Juno arrived at Jupiter July 4, 2016, with an engine burn to enter orbit (https://www.space.com/33337-lego-minifigures-fly-on-juno.html)",
+    "Solar-powered; studies Jupiter's origins, structure, atmosphere, magnetosphere and core from a polar orbit (https://images.nasa.gov/details/KSC-2011-6306)",
+    "Galileo observed moons of Jupiter in 1610 (https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons)",
+    "Juno images show cyclones near the poles (https://images.nasa.gov/details/PIA23556)",
+    "NASA and LEGO ran a 'Mission to Space' building challenge for children (https://www.space.com/33337-lego-minifigures-fly-on-juno.html)",
+    "NASA listed Juno as an active mission in late 2026 (https://science.nasa.gov/mission/juno/); it was operational and in contact with Earth in August 2026 on an extended mission (https://en.wikipedia.org/wiki/Juno_(spacecraft))"
+  ],
+  "body": [
+    "Hundreds of millions of miles from the nearest toy box, three little figures set out for Jupiter with their round heads and hooked hands. They are about an inch and a half tall, small enough to hide in a closed hand. They left Earth in 2011 on a one-way trip.",
+    "They rode aboard Juno, a NASA spacecraft built to study the largest planet in our solar system. The figures were part of a partnership between NASA and the LEGO Group. The goal was simple: get children curious about science, technology, engineering and math. A spacecraft full of instruments can be hard to explain. A little person holding a tool is not.",
+    "Ordinary plastic toys were not what flew. Space is a harsh place, and everything riding on a spacecraft has to meet strict rules. The LEGO Group made these three from spacecraft-grade aluminum, under a special agreement with NASA. They are toys in shape, but flight hardware in material.",
+    "Each one is a character. The first is the Roman god Jupiter, holding a lightning bolt. The second is Juno, his wife, holding a magnifying glass. The third is Galileo Galilei, the Italian scientist, with his telescope. In 1610, Galileo turned a telescope on Jupiter and found moons circling it. It was a world-changing sight, because it showed that not everything in the sky circles Earth. Sending him to see the planet up close has a nice justice to it.",
+    "The choice of Juno for the spacecraft has a story behind it. In the old myth, Jupiter drew a veil of clouds around himself to hide his mischief. Juno could see through the clouds. The real Juno was built for a similar job: to look beneath Jupiter's thick clouds and learn what the planet is like inside. Scientists wanted to know how the giant formed, and whether something solid sits at its center.",
+    "On August 5, 2011, an Atlas V rocket carried Juno and its tiny passengers off from Cape Canaveral. The trip took almost five years. The spacecraft runs on sunlight, collected by three very long solar panels, even though the Sun is far weaker out there. Those panels give Juno its familiar shape, like a windmill with three blades.",
+    "On July 4, 2016, Juno fired its main engine to slow down, and Jupiter's gravity caught it. Since then its instruments have studied the planet's atmosphere and magnetic field, and its camera has sent back swirling storms, including cyclones near the poles that people had never seen so clearly. As of late 2026, NASA still listed the mission as active.",
+    "Think of what that means for a child who builds with bricks. The same kind of figure that stands on the bedroom floor has crossed the solar system.",
+    "Back on Earth, children were invited to build their own space missions out of bricks. The figures had done their real job by then. A distant, difficult planet, too big and too strange to imagine easily, had become a place where you could picture someone standing."
+  ],
+  "gallery": [
+    {
+      "caption": "The Jupiter, Juno and Galileo figurines mounted aboard the Juno spacecraft.",
+      "photo": "/home/user/work/photos/lego-juno-figures-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA14413"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/KSC"
+    },
+    {
+      "caption": "Juno lifts off on an Atlas V rocket from Florida, August 5, 2011.",
+      "photo": "/home/user/work/photos/lego-juno-figures-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-2011-6306"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Technicians below the Juno spacecraft as it is readied for launch vibration tests, 2011.",
+      "photo": "/home/user/work/photos/lego-juno-figures-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA13934"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/Lockheed Martin"
+    },
+    {
+      "caption": "Jupiter's Great Red Spot and southern half, imaged by Juno in February 2019.",
+      "photo": "/home/user/work/photos/lego-juno-figures-4.jpg",
+      "credit": {
+        "label": "Kevin M. Gill / NASA · CC BY",
+        "url": "https://images.nasa.gov/details/PIA22946"
+      },
+      "license": "CC BY",
+      "author": "Kevin M. Gill; NASA/JPL-Caltech/SwRI/MSSS"
+    }
+  ]
+}
