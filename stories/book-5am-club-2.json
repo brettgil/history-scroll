@@ -1,0 +1,63 @@
+{
+  "id": "book-5am-club-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Victory Hour",
+  "hook": "Win the first hour, the book says. Willpower science is shakier.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "mornings",
+    "willpower",
+    "focus",
+    "writing",
+    "replication",
+    "habits"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 5am Club (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+      "title": "The 5 AM Club summary (Readingraphics)",
+      "url": "https://readingraphics.com/book-summary-the-5-am-club/"
+    },
+    {
+      "title": "Multilab replication of ego depletion (Utrecht University)",
+      "url": "https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/"
+    },
+    {
+      "title": "Chronotypes (Sleep Foundation)",
+      "url": "https://www.sleepfoundation.org/how-sleep-works/chronotypes"
+    },
+    {
+      "title": "Maya Angelou, The Art of Fiction No. 119 (Paris Review)",
+      "url": "https://www.theparisreview.org/interviews/2279/the-art-of-fiction-no-119-maya-angelou"
+    }
+  ],
+  "claims": [
+    "The 'victory hour' is 5 to 6 a.m., and the book says willpower is strongest early (https://readingraphics.com/book-summary-the-5-am-club/)",
+    "A preregistered multilab replication found an ego-depletion effect close to zero (https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/)",
+    "Angelou rented a hotel room, worked from about 6:30 to early afternoon with bare walls, and edited at home in the evening (https://www.theparisreview.org/interviews/2279/the-art-of-fiction-no-119-maya-angelou)"
+  ],
+  "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Claim the first hour before the day claims you",
+  "story": "Sharma calls the hour from five to six the \"victory hour.\" The thought behind the name is that before messages, meetings and family needs arrive, you have a stretch that belongs to you. Use it well and you start the day having already kept a promise to yourself. That small win, the book argues, spills into what follows.\n\nHe adds a second reason: willpower is freshest early and drains as the day goes on. So the hardest, most valuable things should come first.\n\nThe first reason is easy to believe from ordinary experience. A quiet hour is quiet. The second is much shakier. The idea that self-control is a fuel tank that empties with use was popular in psychology for years. Then a large, preregistered test across many laboratories found an effect close to zero. Researchers still debate what fatigue does, but you should not treat \"morning willpower\" as settled science.\n\nTiming also varies between people. Some are sharp soon after waking. Others are foggy for hours and do their best work in the afternoon or evening. The Sleep Foundation notes that night owls often struggle with early schedules.\n\nSo keep the principle and move the clock as needed. A victory hour is any regular, protected stretch in which you do something that matters to you before reactive tasks take over. It could follow the school drop-off or come after dinner. Judge it by what you get done over a few weeks, and by whether you are still sleeping enough, not by how early your alarm rang.",
+  "lesson": "Guard one stretch for what matters before other demands fill it. The best hour is the one you can keep while staying rested.",
+  "try": "Pick your sharpest half hour tomorrow and give it to one important task before opening messages.",
+  "art": "5am-club/victory",
+  "anecdote": {
+    "title": "A bare room at half past six",
+    "fromBook": false,
+    "text": "Maya Angelou, the author of I Know Why the Caged Bird Sings, did much of her writing away from home. In a Paris Review interview published in 1990, she described renting a hotel room in whatever town she was living in, and keeping it for months.\n\nShe left the house around six and tried to be at work by half past. She had the pictures and other things removed from the walls, because she wanted nothing in the room. She brought a dictionary, a thesaurus, a Bible, yellow writing pads and a bottle of sherry. She often wrote lying across the bed. The staff were asked not to change the sheets, since she never slept there, only to empty the wastebaskets.\n\nShe stayed until early afternoon. Later, at home, after a break and dinner, she read what she had produced and cut hard. Of nine pages she might keep two and a half or three.\n\nThis is not an example from Sharma's book, and Angelou was not following a five o'clock program. Nor was the sherry part of anyone's wellness plan.\n\nWhat her habit shows is that a protected block is partly about place. She did not rely on resisting distractions one by one. She went where there were few to resist. Most of us cannot rent a room, but a library desk, a parked car at lunch or a kitchen table with the phone elsewhere can serve. Notice, too, that the morning produced raw material. The judging came later."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

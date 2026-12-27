@@ -1,0 +1,59 @@
+{
+  "id": "book-12-rules-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Compare Yourself to Yesterday",
+  "hook": "There will always be someone better. Your past self is a fairer rival.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "comparison",
+    "progress",
+    "olympics",
+    "psychology",
+    "habits",
+    "research"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "12 Rules for Life, extract (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+      "title": "Rule 4 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/jordan-peterson-rule-4-compare-yourself-to-who-you-were-yesterday-not-to-who-someone-else-is-today/"
+    },
+    {
+      "title": "Why bronze medalists are happier than silver winners (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/why-bronze-medalists-are-happier-than-silver-winners/"
+    },
+    {
+      "title": "Are bronze medallists really happier? (BPS Research Digest)",
+      "url": "https://bps.org.uk/research-digest/are-bronze-medallists-really-happier-silver-medallists"
+    }
+  ],
+  "claims": [
+    "Rule 4: the inner critic compares your weak points with others' strengths; aim at small daily improvements (https://www.shortform.com/blog/jordan-peterson-rule-4-compare-yourself-to-who-you-were-yesterday-not-to-who-someone-else-is-today/)",
+    "1992 Barcelona ratings on a 10-point scale: silver 4.8 vs bronze 7.1 after results; 4.3 vs 5.7 on the podium (https://www.scientificamerican.com/article/why-bronze-medalists-are-happier-than-silver-winners/)",
+    "2000 Games found silver happier; 2016 analysis found only a marginal difference (https://bps.org.uk/research-digest/are-bronze-medallists-really-happier-silver-medallists)"
+  ],
+  "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Compare yourself to who you were yesterday, not to who someone else is today",
+  "story": "Peterson's fourth rule takes aim at the inner critic. That voice picks a field, finds the person who is best at it, and holds you up beside them. However well you do, someone does better. Keep that up and you may stop trying, or start resenting the people ahead of you.\n\nHe says the contest is rigged. You compare your weakest area with another person's strongest, and you rarely see what their life costs them. A life also contains many games at once: work, health, friendship, family, craft. Losing one is not losing them all.\n\nSo change the opponent. Compare today with your own yesterday. Ask what is bothering you that you could fix, and that you actually would fix. Then pick something small enough to do. He suggests bargaining with yourself as you might with a reluctant colleague, offering a modest reward for keeping the deal. Small gains can stack up, and the target can rise as you do.\n\nThe advice has limits. Other people are useful information. They show what is possible, teach technique and reveal when your own standard has slipped. A surgeon or pilot cannot settle for being a bit better than last week if that is still unsafe. Progress is also uneven. Illness, age or grief can make today worse than yesterday through no fault of yours.\n\nThe sensible version uses both kinds of comparison. Learn from people ahead of you. Judge your effort and direction against your own starting point. The rule rests on argument and clinical experience more than on controlled trials, so keep it if it helps you move.",
+  "lesson": "Use other people to learn what is possible, and your own past to judge whether you are moving.",
+  "try": "Name one thing that went badly yesterday and one tiny fix you will really do today.",
+  "art": "12-rules/yesterday",
+  "anecdote": {
+    "title": "The silver medal blues",
+    "fromBook": false,
+    "text": "Second place beats third. A famous study suggested it may not feel that way.\n\nPsychologists Victoria Medvec, Scott Madey and Thomas Gilovich collected footage from the 1992 Olympics in Barcelona. They showed students clips of athletes right after results came in, and later on the medal stand. The students rated how happy each one looked on a ten-point scale, from agony to ecstasy.\n\nBronze medalists came out ahead. Just after competing, they averaged 7.1, against 4.8 for silver medalists. On the podium the gap narrowed, to 5.7 against 4.3, but it remained.\n\nThe researchers' explanation was about which \"what if\" each athlete was running. A silver medalist may look up and think, I nearly won gold. A bronze medalist may look down and think, I nearly got nothing.\n\nThe picture is messier than the popular version. A study of the 2000 Games found silver medalists happier than bronze. Work on the 2004 Games again found silver winners smiling less, while an analysis of 2016 podium photos found only a trivial difference. So \"bronze beats silver\" is not a law.\n\nThe broader point is sturdier: how a result feels depends partly on what you set beside it. This example comes from outside Peterson's book. His rule suggests choosing that yardstick on purpose. An athlete can ask how this race compares with last season's, a question the person on the next step cannot answer for them."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

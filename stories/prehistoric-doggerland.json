@@ -1,0 +1,93 @@
+{
+  "id": "prehistoric-doggerland",
+  "type": "text",
+  "category": "Prehistoric",
+  "title": "The Land Under the North Sea",
+  "hook": "A fishing net hauled up a lump of peat. Inside was a hunter's barbed point.",
+  "year": "c. 12,000–5000 BC",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "doggerland",
+    "north-sea",
+    "mesolithic",
+    "sea-level",
+    "archaeology"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Archaeology Magazine: Mapping a Vanished Landscape",
+      "url": "https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/"
+    },
+    {
+      "title": "Lowestoft Journal: Pointer to a land link with the continent",
+      "url": "https://www.lowestoftjournal.co.uk/news/22918177.pointer-land-link-continent/"
+    },
+    {
+      "title": "Smithsonian Magazine: Tiny islands may have survived tsunami",
+      "url": "https://www.smithsonianmag.com/smart-news/tiny-islands-survived-tsunami-almost-separated-britain-europe-study-finds-180976430/"
+    }
+  ],
+  "lesson": "One odd object can point to a whole missing world. When something does not fit what you believe, keep it and test it before explaining it away.",
+  "claims": [
+    "September 1931: the Lowestoft trawler Colinda, skipper Pilgrim Lockwood, dredged a barbed point in peat about 25 miles off Norfolk from 120 feet; point 8.5 inches long, bone or antler (https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/; https://www.lowestoftjournal.co.uk/news/22918177.pointer-land-link-continent/)",
+    "Found near the Leman and Ower sandbanks; analysis of the peat showed freshwater, once dry land; point went to Norwich Castle Museum (https://www.lowestoftjournal.co.uk/news/22918177.pointer-land-link-continent/; https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/)",
+    "Point about 14,000 years old (https://www.lowestoftjournal.co.uk/news/22918177.pointer-land-link-continent/); radiocarbon sample OxA-1950, 11,740 ± 150 radiocarbon years, about 13,600 calendar years (https://canadianarchaeology.ca/sites/28310)",
+    "Bryony Coles named Doggerland in the late 1990s; mapped area over 17,000 square miles; seismic data from oil and gas surveys revealed rivers and landforms (https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/)",
+    "Dutch beaches have yielded almost 2,000 barbed points; sand pumped from the seabed brings artifacts ashore (https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/)",
+    "About 9,000 years ago rising seas had reduced Doggerland to islands; Storegga landslide tsunami about 8,200 years ago; fully submerged by about 7,000 years ago; 2020 Antiquity study argues sea level rise, not tsunami, was the main cause (https://www.smithsonianmag.com/smart-news/tiny-islands-survived-tsunami-almost-separated-britain-europe-study-finds-180976430/)"
+  ],
+  "body": [
+    "In September 1931, a fishing boat from Lowestoft called the Colinda was trawling the North Sea, about 25 miles off the coast of Norfolk. Up came a lump of peat from around 120 feet down. It held a surprise: a slim, barbed point about 8 and a half inches long, made of antler or bone. Skipper Pilgrim Lockwood found it when his shovel struck something hard in the peat, and it later made its way to a museum in Norwich.",
+    "A harpoon or spear point at the bottom of the sea could easily be explained away. Perhaps some ancient fisher had dropped it from a boat far from shore, and that was the first guess. The peat told a different story. The following year, scientists studied it. The pollen and other traces showed it had formed in fresh water, not on the sea floor. This patch of seabed had once been land, with marshes where someone could walk, hunt and lose a weapon.",
+    "Radiocarbon dating has since placed the point deep in the Stone Age, roughly 14,000 years ago. Fishermen kept hauling up more odd things in their nets, including bones and stone tools. The sea floor was not empty. It was keeping a record, scattered and jumbled, of people nobody had written about.",
+    "In the late 1990s the archaeologist Bryony Coles gave the lost country a name: Doggerland, after the Dogger Bank, a shallow stretch of the North Sea. It once joined Britain to mainland Europe. You could have walked from one to the other, and people surely did. This was not just a narrow bridge to cross. It was a wide country with its own coasts and wetlands.",
+    "Then came a new way to see it. Oil and gas companies had bounced sound waves through the seabed while searching for fuel. Archaeologists borrowed that data and found the outlines of hills, valleys and rivers buried under the mud. The mapped landscape covers more than 17,000 square miles.",
+    "It drowned because the world was warming after the last Ice Age. Melting ice raised the oceans, century after century. The change was slow by the measure of one life, yet families would have heard stories of places their grandparents knew that were now under water. By about 9,000 years ago, Doggerland had shrunk to a scatter of islands.",
+    "Around 8,200 years ago came a shock. A huge underwater landslide off Norway, called the Storegga slide, sent a tsunami across the North Sea. It may have killed many people. It was long suspected of finishing Doggerland. A 2020 study argued that some islands survived the wave, and that the steadily rising sea was what finally took them. By about 7,000 years ago, the land was gone.",
+    "Traces still surface. In the Netherlands, sand pumped from the seabed to protect beaches has brought ancient tools and barbed points ashore. Walkers pick them up, a reminder of how much is still down there. The next chapter of this lost world might be lying at someone's feet."
+  ],
+  "gallery": [
+    {
+      "caption": "Sunglint on the sea between England and the Low Countries, where dry land once stretched.",
+      "photo": "/home/user/work/photos/prehistoric-doggerland-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/iss065e083895"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Great Britain and Ireland from space, March 2012.",
+      "photo": "/home/user/work/photos/prehistoric-doggerland-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001772"
+      },
+      "license": "Public domain",
+      "author": "NASA Goddard / MODIS"
+    },
+    {
+      "caption": "Lowestoft harbor around the 1890s. The Colinda was a Lowestoft trawler.",
+      "photo": "/home/user/work/photos/prehistoric-doggerland-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2002696973/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Detroit Publishing Co."
+    },
+    {
+      "caption": "The low, watery Dutch coast from the space station, April 2020.",
+      "photo": "/home/user/work/photos/prehistoric-doggerland-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/iss063e002730"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}

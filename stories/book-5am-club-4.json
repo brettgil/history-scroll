@@ -1,0 +1,63 @@
+{
+  "id": "book-5am-club-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Work Hard, Then Refuel",
+  "hook": "Great work needs a second cycle that looks like doing very little.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "rest",
+    "recovery",
+    "sleep",
+    "work",
+    "history",
+    "darwin"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 5am Club (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+      "title": "The High Excellence Cycle + The Deep Refuelling Cycle (Robin Sharma)",
+      "url": "https://robinsharma.com/the-high-excellence-cycle-the-deep-refuelling-cycle/"
+    },
+    {
+      "title": "The Twin Cycles of Elite Performance (Robin Sharma)",
+      "url": "https://robinsharma.com/the-twin-cycles-of-elite-performance/"
+    },
+    {
+      "title": "Chronotypes (Sleep Foundation)",
+      "url": "https://www.sleepfoundation.org/how-sleep-works/chronotypes"
+    },
+    {
+      "title": "Darwin and working from home (Darwin Correspondence Project)",
+      "url": "https://darwinproject.ac.uk/commentary/curious/darwin-and-working-home"
+    }
+  ],
+  "claims": [
+    "Sharma describes alternating high-excellence cycles with deep refuelling cycles of rest, reflection, family and nature (https://robinsharma.com/the-high-excellence-cycle-the-deep-refuelling-cycle/)",
+    "Most adults need at least seven hours of sleep (https://www.sleepfoundation.org/how-sleep-works/chronotypes)",
+    "Darwin's day, from Francis Darwin's account: main work 8 to 9.30 and 10.30 to about noon, walks, rest at 3, second session 4.30 to 5.30; walks and rest shaped by ill health (https://darwinproject.ac.uk/commentary/curious/darwin-and-working-home)"
+  ],
+  "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "The twin cycles of elite performance",
+  "story": "A book about getting up early might seem to be about doing more. One of its central ideas points the other way. Sharma calls it the twin cycles of elite performance. One is a high excellence cycle: intense, focused, tightly scheduled work. The other is a deep refueling cycle: stepping back to sleep, spend time with people, walk outdoors, read and let ideas settle.\n\nHis argument borrows from sport. An athlete does not get stronger by training hard without pause. Effort and recovery work as a pair. Sharma says creative and professional work are the same, and that people should not feel guilty for the quiet half. Ideas often need room before they are ready.\n\nThis is the most grounded part of the book, though the sporting comparison is still a comparison. Muscles and minds are not identical, and there is no fixed ratio of work to rest that suits everyone. The book's explanations in terms of brain chemistry are looser than they sound.\n\nIt also sits awkwardly with the alarm clock. Sleep is the largest part of recovery, and most adults need at least seven hours. A five o'clock start that trims an hour from the night cuts into the very cycle the book says you need.\n\nRest is also unevenly shared. Someone juggling shifts or caring for a relative may not get to schedule it. Still, small forms count: a short walk, an evening without work messages, one free half day. Treat recovery as part of the job, and plan it with the same care as the work.",
+  "lesson": "Plan recovery as deliberately as effort, and never pay for an early start with sleep you need.",
+  "try": "Write one real rest period into this week's calendar and keep it like an appointment.",
+  "art": "5am-club/cycles",
+  "anecdote": {
+    "title": "Darwin's short working day",
+    "fromBook": false,
+    "text": "Charles Darwin produced a huge body of work from his home, Down House, in the English countryside. His days, as his son Francis described them, were not long stretches at the desk.\n\nHe rose about seven and took a short walk before breakfast. From eight to half past nine he worked in his study, which he considered his best time. Then came letters and family reading. A second spell from half past ten to about noon finished the main work of the day.\n\nAfter that he walked, often laps of a gravel path called the Sandwalk. He had lunch, read the newspaper and answered letters. In the middle of the afternoon he lay down while his wife, Emma, read him a novel. Another walk followed, then one more hour of work. Evenings held backgammon, music and books.\n\nIt is a neat picture of work and recovery taking turns, but it needs a caution. Darwin was often ill, and his walks and rests were shaped by that illness as much as by any theory. He also slept badly. And he had family money, servants and no employer.\n\nHis example comes from outside Sharma's fable, and he was no member of a five o'clock club. What it shows is that a few protected hours, repeated for decades, can carry enormous work, and that time away from the desk need not be time lost."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

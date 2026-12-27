@@ -1,0 +1,68 @@
+{
+  "id": "book-12-rules-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Stand Up Straight",
+  "hook": "Peterson starts with posture, and a lobster. The biology is disputed.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "habits",
+    "confidence",
+    "posture",
+    "psychology",
+    "replication",
+    "science"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "12 Rules for Life, extract (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+      "title": "Lobsters and hierarchies (The Conversation)",
+      "url": "https://theconversation.com/psychologist-jordan-peterson-says-lobsters-help-to-explain-why-human-hierarchies-exist-do-they-90489"
+    },
+    {
+      "title": "Saccorhytus, early ancestor of humans (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/bag-like-sea-creature-was-humans-oldest-known-ancestor"
+    },
+    {
+      "title": "Power posing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Power_posing"
+    },
+    {
+      "title": "Carney's statement on power poses (UC Berkeley)",
+      "url": "https://faculty.haas.berkeley.edu/dana_carney/pdf_my%20position%20on%20power%20poses.pdf"
+    },
+    {
+      "title": "Ranehill et al. 2015 replication (Psychological Science)",
+      "url": "https://www.zne.uzh.ch/dam/jcr:e5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%20Science-2015-Ranehill-0956797614553946.pdf"
+    }
+  ],
+  "claims": [
+    "Biologist's critique: serotonin acts differently in lobsters and humans; lobsters lack an amygdala and have ganglia instead of a brain like ours; the article gives 350 million years for the last common ancestor, which is too recent (https://theconversation.com/psychologist-jordan-peterson-says-lobsters-help-to-explain-why-human-hierarchies-exist-do-they-90489)",
+    "The earliest known deuterostome, on the human side of the split from lobsters, lived about 540 million years ago, so the shared ancestor is older than that (https://www.cam.ac.uk/research/news/bag-like-sea-creature-was-humans-oldest-known-ancestor)",
+    "Carney, Cuddy and Yap (2010) studied 42 people; Carney later said she does not believe the effects are real (https://faculty.haas.berkeley.edu/dana_carney/pdf_my%20position%20on%20power%20poses.pdf)",
+    "Ranehill replication found higher self-reported power but no hormone or behavior effects (https://www.zne.uzh.ch/dam/jcr:e5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%20Science-2015-Ranehill-0956797614553946.pdf)"
+  ],
+  "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Stand up straight with your shoulders back",
+  "story": "Peterson's first rule is \"stand up straight with your shoulders back,\" and he gets there by way of lobsters. Lobsters fight over territory. Winners stretch out and look bigger, losers curl up, and the brain chemical serotonin is tied to the difference. Because the chemistry is so old, he argues, people also carry a deep system that tracks where they stand.\n\nThe practical point is a loop. Someone who feels defeated may slump. Others then treat them as defeated, and that makes them feel worse. Standing tall is meant to nudge the loop the other way. Peterson also means something broader than posture: face life's burdens openly, say what you think, and do not shrink from them.\n\nScientists dispute the biological part. A biologist writing in The Conversation noted that serotonin does different jobs in different animals, that lobsters lack brain structures central to human emotion, and that our last shared ancestor lived hundreds of millions of years ago. Low serotonin in people does not simply mean low rank. A lobster shows that hierarchies are old in nature. It does not show how human ones work, or how they should.\n\nThe advice survives in a modest form. Posture is one small signal to others, and possibly to yourself. It will not repair depression, bullying, poverty or a bad job, and slumping is not a character flaw. Some people cannot stand straight at all. Read the rule as an invitation to meet a hard moment openly, not as a law of nature.",
+  "lesson": "Carry yourself as someone willing to face the day, but treat posture as a small nudge, not a cure or a proven piece of brain science.",
+  "try": "Before your next hard conversation, unclench, look up, take one slow breath, then say the first honest sentence.",
+  "art": "12-rules/posture",
+  "anecdote": {
+    "title": "The power pose that shrank",
+    "fromBook": false,
+    "text": "In 2010, researchers Dana Carney, Amy Cuddy and Andy Yap published a striking result. People who held wide, expansive \"power poses\" briefly reported feeling more powerful. Their testosterone rose, their stress hormone cortisol fell, and they took more risks. Cuddy's 2012 TED talk carried the idea to millions, and people began striking poses in restroom stalls before job interviews.\n\nThe study was small, with 42 participants. In 2015 a team led by Eva Ranehill repeated it with 200 people. The poses still made people say they felt more powerful. The hormone changes and the bolder behavior did not appear.\n\nThen came something unusual. In 2016 Carney, the first author, posted a public statement saying she no longer believed the effects were real. She described choices in the original analysis that had made the results look stronger than they were.\n\nCuddy has continued to defend part of the finding, pointing to later research suggesting that expansive postures can affect how people say they feel. That narrower claim has better support than the hormone story.\n\nThis example comes from outside Peterson's book, but it is a useful test for his first rule. Standing tall may well help you feel a bit readier. Claims that it rewires your body chemistry deserve much more caution. A feeling is worth something, as long as you do not sell it as more."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

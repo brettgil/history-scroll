@@ -1,0 +1,100 @@
+{
+  "id": "space-sputnik-1957",
+  "type": "text",
+  "category": "Space",
+  "title": "The Beep That Shook America",
+  "hook": "In 1957 a polished metal ball circled Earth, and you could hear it on the radio.",
+  "year": "1957–1958",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "sputnik",
+    "space-race",
+    "explorer-1",
+    "nasa",
+    "cold-war"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA: 65 Years Ago, Sputnik Ushers in the Space Age",
+      "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age"
+    },
+    {
+      "title": "Scientific American: The Beep Heard Round the World",
+      "url": "https://www.scientificamerican.com/article/the-beep-heard-round-the/"
+    },
+    {
+      "title": "NASA Science: 10 Things to Know About Explorer 1",
+      "url": "https://science.nasa.gov/missions/explorer/10-things-to-know-about-explorer-1-americas-first-satellite"
+    },
+    {
+      "title": "US Senate: Sputnik Spurs Passage of the National Defense Education Act",
+      "url": "https://www.senate.gov/artandhistory/history/minute/Sputnik_Spurs_Passage_of_National_Defense_Education_Act.htm"
+    }
+  ],
+  "lesson": "A shock can be useful. What matters is turning the alarm into steady work, such as building, teaching and trying again after a public failure.",
+  "claims": [
+    "Sputnik launched October 4, 1957, from the site now called Baikonur; 184 pounds; no scientific instruments; amateur radio operators could hear its beep (https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age)",
+    "Orbited about every 96 minutes; NASA pages round this differently, giving about 90 and about 98 (https://www.scientificamerican.com/article/the-beep-heard-round-the/; https://www.nasa.gov/wp-content/uploads/static/history/sputnik/index.html)",
+    "Sputnik's batteries ran out October 26, 1957; it reentered January 4, 1958 (https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age)",
+    "Sputnik 2 launched November 3, 1957, carrying the dog Laika (https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age)",
+    "Vanguard TV3 rose about 4 feet on December 6, 1957, lost thrust, fell back and exploded; its satellite was 6 inches and 3 pounds (https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age)",
+    "Explorer 1 launched January 31, 1958; 30 pounds; built by Caltech's JPL for an Army project; data with Explorer 3 led to discovery of the inner radiation belt (https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age; https://science.nasa.gov/missions/explorer/10-things-to-know-about-explorer-1-americas-first-satellite)",
+    "Eisenhower signed the National Aeronautics and Space Act July 29, 1958; NASA opened October 1, 1958 (https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age)",
+    "NDEA 1958 provided low-cost student loans and focused on science, math and foreign languages; prior Senate education bills had died in the House (https://www.senate.gov/artandhistory/history/minute/Sputnik_Spurs_Passage_of_National_Defense_Education_Act.htm)"
+  ],
+  "body": [
+    "On the night of October 4, 1957, the world got a new moon, and people had built it. The Soviet Union had launched a polished metal ball from a remote site in Kazakhstan, the place now known as Baikonur. It weighed 184 pounds and circled Earth about once every 96 minutes. Its name was Sputnik.",
+    "It did not do much. It carried no scientific instruments. What it had was a radio, and the radio went beep, beep, beep. Amateur radio operators could tune in and hear it. It was a simple, steady chirp from overhead, and anyone with the right receiver could check for themselves that it was real. That small sound carried a large message. A rocket powerful enough to put a satellite into orbit was a serious machine, and it belonged to America's Cold War rival.",
+    "Many Americans had assumed their country led the world in technology. Now they had reason to wonder. A month later, on November 3, the Soviets launched Sputnik 2. It was far heavier, and it carried a dog named Laika.",
+    "The United States hurried to answer. On December 6, a Navy Vanguard rocket stood ready in Florida with a satellite only 6 inches across. It rose about 4 feet. Then it lost thrust, settled back onto the pad and exploded. The failure was painfully public. A country that had expected to lead had not managed to leave the ground.",
+    "Another team was already at work. An Army rocket group that included Wernher von Braun had a launcher, and the Jet Propulsion Laboratory at Caltech built the satellite. On the night of January 31, 1958, less than four months after Sputnik, Explorer 1 lifted off from Cape Canaveral. It weighed just 30 pounds, far less than Sputnik.",
+    "But Explorer 1 carried science. It had a cosmic ray detector, temperature sensors and instruments to register tiny bits of space dust. Its readings, together with those from a later satellite, Explorer 3, led to the discovery of a belt of radiation trapped around Earth. Today it is one of the Van Allen belts, named for the physicist James Van Allen.",
+    "Washington kept moving. On July 29, 1958, President Dwight Eisenhower signed the law creating NASA, a civilian space agency. It opened for business on October 1. Less than a year had passed since the first beep, and spaceflight now had a permanent home in the government.",
+    "Classrooms changed too. For years, bills to give federal money to education had stalled in Congress. Sputnik gave supporters a new argument: schooling was a matter of national defense. The National Defense Education Act of 1958 paid for low-cost college loans and pushed science, math and foreign languages.",
+    "Sputnik itself did not last long. Its batteries died after about three weeks, and in January 1958 it fell back and burned up. The beeping stopped. What it started did not. Within about a dozen years, Americans were walking on the Moon, carried there by the agency that a small, noisy ball had helped bring into being."
+  ],
+  "gallery": [
+    {
+      "caption": "Sputnik, the first artificial satellite, in an image from NASA's archive.",
+      "photo": "/home/user/work/photos/space-sputnik-1957-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/9248168"
+      },
+      "license": "Public domain",
+      "author": "NASA/MSFC"
+    },
+    {
+      "caption": "A Jupiter-C rocket carries Explorer 1 aloft, January 31, 1958.",
+      "photo": "/home/user/work/photos/space-sputnik-1957-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/0100074"
+      },
+      "license": "Public domain",
+      "author": "NASA/MSFC"
+    },
+    {
+      "caption": "Explorer 1 being fitted to its launch vehicle, January 1958.",
+      "photo": "/home/user/work/photos/space-sputnik-1957-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/6414024"
+      },
+      "license": "Public domain",
+      "author": "NASA/MSFC"
+    },
+    {
+      "caption": "Inside the blockhouse during the Explorer 1 launch.",
+      "photo": "/home/user/work/photos/space-sputnik-1957-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/5800245"
+      },
+      "license": "Public domain",
+      "author": "NASA/MSFC"
+    }
+  ]
+}
