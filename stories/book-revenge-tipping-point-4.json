@@ -1,0 +1,69 @@
+{
+  "id": "book-revenge-tipping-point-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "A Very Few Doctors",
+  "hook": "Gladwell traces the opioid epidemic partly to where a drug maker pushed hardest, and on whom.",
+  "year": "2024",
+  "added": "2026-12-26",
+  "tags": [
+    "opioids",
+    "public health",
+    "purdue pharma",
+    "medicine",
+    "policy",
+    "business"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Revenge of the Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+      "title": "Origins of the Opioid Crisis (QJE, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272388"
+    },
+    {
+      "title": "Justice Department resolution with Purdue, 2020",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-announces-global-resolution-criminal-and-civil-investigations-opioid"
+    },
+    {
+      "title": "Purdue Pharma's criminal sentence, 2026 (OPB)",
+      "url": "https://www.opb.org/article/2026/04/28/oxycontin-maker-purdue-pharma-set-to-dissolve-after-judge-approves-its-criminal-sentence/"
+    },
+    {
+      "title": "Judge approves the Purdue settlement, 2025 (PBS)",
+      "url": "https://www.pbs.org/newshour/nation/judge-formally-approves-opioid-settlement-for-purdue-pharma-and-sackler-family-members-who-own-the-company"
+    },
+    {
+      "title": "Chapter on McKinsey and Purdue (LitCharts)",
+      "url": "https://www.litcharts.com/lit/revenge-of-the-tipping-point/chapter-9"
+    }
+  ],
+  "claims": [
+    "Triplicate states: five; distribution over 50% lower; death trend reversal; nontriplicate states would have had 45% fewer opioid overdose deaths 1996-2017 with triplicate-level initial exposure; marketing as main driver (https://pmc.ncbi.nlm.nih.gov/articles/PMC9272388)",
+    "2020 plea: conspiracy to defraud and violate the FDCA, two anti-kickback conspiracy counts; over 100 suspect prescribers marketed to (https://www.justice.gov/archives/opa/pr/justice-department-announces-global-resolution-criminal-and-civil-investigations-opioid)",
+    "Plan approved November 2025 (https://www.pbs.org/newshour/nation/judge-formally-approves-opioid-settlement-for-purdue-pharma-and-sackler-family-members-who-own-the-company)",
+    "McKinsey advised targeting core and super core prescribers (https://www.litcharts.com/lit/revenge-of-the-tipping-point/chapter-9)",
+    "Sentenced April 2026; Sacklers to pay up to $7 billion over 15 years; only the company charged (https://www.opb.org/article/2026/04/28/oxycontin-maker-purdue-pharma-set-to-dissolve-after-judge-approves-its-criminal-sentence/)"
+  ],
+  "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "A Very Few Doctors",
+  "story": "This lesson pulls Gladwell's ideas together around a very painful case. Purdue Pharma launched the painkiller OxyContin in 1996 and marketed it hard. Gladwell argues that the harm did not fall evenly, and that the unevenness reveals how the epidemic was built.\n\nOne feature is superspreading of a kind. With advice from the consulting firm McKinsey, the company focused its sales effort on its heaviest prescribers, groups it labeled core and super core. Some of those doctors, Gladwell argues, became superspreaders themselves. Another feature is the overstory. Local rules and habits shaped how cautious doctors were before any sales representative arrived.\n\nThe corporate record is serious. In 2020 Purdue pleaded guilty to federal felonies, including conspiracy to defraud the United States and violate drug law, and conspiracy to pay illegal kickbacks. A judge sentenced the company in April 2026. A bankruptcy settlement approved in late 2025 has members of the Sackler family, who owned Purdue, paying up to $7 billion over 15 years. Only the company was charged in that criminal case.\n\nThe limits matter. Purdue was not the only cause. Other manufacturers, distributors and pharmacies played parts, and later waves of deaths were driven by heroin and then illicit fentanyl. Economic hardship and gaps in addiction treatment also mattered. And reining in careless prescribing should not mean abandoning people with severe pain.\n\nThe broader lesson is that an epidemic can be shaped by deliberate choices. When harm clusters around a few sources, those sources deserve close and early attention.",
+  "lesson": "Harm can cluster around a few sources. Look for who is pushing hardest, and support oversight that catches it early.",
+  "try": "If you have leftover prescription opioids, take them to a pharmacy or official drug take-back site.",
+  "art": "revenge-tipping-point/opioids",
+  "anecdote": {
+    "title": "Five states with extra paperwork",
+    "fromBook": true,
+    "text": "Before OxyContin appeared, a handful of states required a special form for prescribing the most tightly controlled drugs. The doctor filled it out in three copies, and one went to the state. These were called triplicate programs, and in 1996 five states had them, including California, New York and Texas.\n\nThe rule added hassle and a sense of being watched. Internal Purdue material suggested that the company expected these states to be poor markets and planned to put less effort into them. After launch, OxyContin distribution there was less than half of the level elsewhere.\n\nFour economists, Abby Alpert, William Evans, Ethan Lieber and David Powell, used this as a natural experiment. Before 1996, the triplicate states actually had higher overdose death rates. Soon after, the pattern flipped. Their overdose deaths grew more slowly, and the gap persisted for about two decades. The authors estimate that the other states would have had about 45% fewer opioid overdose deaths from 1996 to 2017 if they had started out like the triplicate states. They also estimate that OxyContin's introduction explains much of the later rise, though they call that an extrapolation.\n\nGladwell uses the states to show how a local barrier can change an epidemic's path. This beats a simple comparison, but it cannot fully separate every difference between states. The authors concluded that the paperwork alone did not seem to explain the gap. They point to the company's lighter marketing as the main driver."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

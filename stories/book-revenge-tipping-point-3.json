@@ -1,0 +1,74 @@
+{
+  "id": "book-revenge-tipping-point-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Magic Third",
+  "hook": "Gladwell argues that a group changes character when a minority grows to about a third of it.",
+  "year": "2024",
+  "added": "2026-12-26",
+  "tags": [
+    "groups",
+    "diversity",
+    "social change",
+    "tokenism",
+    "research",
+    "leadership"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Revenge of the Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+      "title": "Chapter on the Magic Third (LitCharts)",
+      "url": "https://www.litcharts.com/lit/revenge-of-the-tipping-point/chapter-4"
+    },
+    {
+      "title": "The magic third rule (Big Think)",
+      "url": "https://bigthink.com/neuropsych/the-magic-third-rule-how-just-one-voice-can-transform-a-group/"
+    },
+    {
+      "title": "Tipping points for social change (University of Pennsylvania)",
+      "url": "https://www.asc.upenn.edu/news-events/news/research-finds-tipping-point-large-scale-social-change"
+    },
+    {
+      "title": "In 1950, Palo Alto's Lawrence Tract (Palo Alto Online)",
+      "url": "https://www.paloaltoonline.com/neighborhoods/2026/02/23/in-1950-palo-altos-lawrence-tract-redefined-who-could-live-where/"
+    },
+    {
+      "title": "How the Lawrence Tract attempted integration (Axios)",
+      "url": "https://www.axios.com/local/san-francisco/2025/02/20/racial-integration-lawrence-tract-black-history-month"
+    },
+    {
+      "title": "Review: same theory, but a bit dreary",
+      "url": "https://uk.style.yahoo.com/revenge-tipping-point-malcolm-gladwell-163002884.html"
+    }
+  ],
+  "claims": [
+    "Chapter covers Kanter's token research and the Magic Third (https://www.litcharts.com/lit/revenge-of-the-tipping-point/chapter-4)",
+    "Board example: about three of nine; described as rough pattern (https://bigthink.com/neuropsych/the-magic-third-rule-how-just-one-voice-can-transform-a-group/)",
+    "Centola 2018 experiment: tipping point about 25% (https://www.asc.upenn.edu/news-events/news/research-finds-tipping-point-large-scale-social-change)",
+    "Lawrence Tract founders, 1950 opening, household counts, same-group sales (https://www.paloaltoonline.com/neighborhoods/2026/02/23/in-1950-palo-altos-lawrence-tract-redefined-who-could-live-where/)",
+    "Planned roughly in thirds; predominantly white by 1980 (https://www.axios.com/local/san-francisco/2025/02/20/racial-integration-lawrence-tract-black-history-month)",
+    "Reviewer faults the Magic Third as presented as a universal law (https://uk.style.yahoo.com/revenge-tipping-point-malcolm-gladwell-163002884.html)"
+  ],
+  "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "The Magic Third",
+  "story": "One woman on a board of nine can find that she is treated as the voice of all women. Her ideas may be heard late, or credited to someone else. Gladwell argues that something changes when there are about three. They are no longer a curiosity, they can back one another up and they are heard as individuals with different views. He calls this threshold the magic third.\n\nThe roots are older than the book. The sociologist Rosabeth Moss Kanter studied women who were rare in a company in the 1970s and described the burdens of being a token: constant visibility, pressure to represent a whole group and being squeezed into stereotypes. Gladwell connects findings like this to boardrooms, classrooms and neighborhoods.\n\nThere is support for the broad idea that numbers matter and that lone members carry an extra load. A 2018 experiment led by Damon Centola also found that a committed minority could overturn a group habit, though in that study the threshold was about 25%, and the task was a naming game in small online groups.\n\nThat mismatch is the key caution. Reviewers have objected that Gladwell presents a rough pattern as something close to a universal law. The right number likely depends on the group, the issue, the power held by each side and how people treat one another. A third with no influence may change little.\n\nStill, it is a helpful warning against tokenism. Adding one person and expecting a different culture puts the whole job on that person.",
+  "lesson": "Being the only one carries extra weight. Aim for real numbers and real influence, but do not treat any ratio as a guarantee.",
+  "try": "In your next meeting, notice who is the only one of their kind, and make room for their point to be heard.",
+  "art": "revenge-tipping-point/magic-third",
+  "anecdote": {
+    "title": "A neighborhood planned in thirds",
+    "fromBook": true,
+    "text": "In the years after World War II, many American neighborhoods shut out people who were not white, through covenants, lending practices and plain hostility. In Palo Alto, California, a civil rights group called the Fair Play Council tried something different.\n\nWith help from activists including Gerda Isenberg and Josephine Duveneck, and from Paul Lawrence, a Black former Stanford student, members acquired land and planned a small development to be shared roughly in thirds among white, Black and Asian American owners. It opened in 1950. The first households included nine Black, seven white, six Japanese American and one Chinese American family.\n\nThe idea was to prevent the familiar slide in which white residents leave as others arrive. Sellers were encouraged to offer their homes to buyers of the same group, so the balance would hold. Families lived side by side at a time when that was unusual, and the neighborhood and a nearby park were later named for Lawrence.\n\nOver time the balance did not last. Home prices climbed, and by 1980 the tract was mostly white again.\n\nGladwell is interested in the uncomfortable side of this. Holding a ratio means treating buyers differently by race. That can protect integration, and it can also mean telling a family no because of their background. Today's fair housing laws restrict that kind of sorting. The Lawrence Tract shows both a sincere effort and the limits of managing a community by numbers, especially when money changes who can afford to arrive."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

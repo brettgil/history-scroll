@@ -1,0 +1,59 @@
+{
+  "id": "book-revenge-tipping-point-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Overstories",
+  "hook": "Gladwell says places and eras carry stories overhead that quietly shape what people do below.",
+  "year": "2024",
+  "added": "2026-12-26",
+  "tags": [
+    "culture",
+    "stories",
+    "social change",
+    "holocaust",
+    "television",
+    "germany"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Revenge of the Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+      "title": "A Television Event (University of Wisconsin)",
+      "url": "https://ous.wisc.edu/2017/04/14/a-television-event/"
+    },
+    {
+      "title": "Holocaust, the series that helped Germany break the silence (Irish Times)",
+      "url": "https://www.irishtimes.com/world/europe/2025/01/27/holocaust-the-1978-tv-series-that-helped-germany-break-the-silence-about-its-past"
+    },
+    {
+      "title": "Review: same method but different result (Irish Times)",
+      "url": "https://www.irishtimes.com/culture/books/review/2024/10/19/revenge-of-the-tipping-point-by-malcolm-gladwell-same-method-but-different-result"
+    }
+  ],
+  "claims": [
+    "About 120 million Americans watched; aired April 1978 in US and January 1979 in West Germany; Carter commission led to the museum (https://ous.wisc.edu/2017/04/14/a-television-event/)",
+    "About 20 million adults in West Germany; term entered German; schoolbooks changed; statute of limitations on murder abolished seven months later (https://www.irishtimes.com/world/europe/2025/01/27/holocaust-the-1978-tv-series-that-helped-germany-break-the-silence-about-its-past)",
+    "Reviewer faulted the Holocaust chapter for not placing the series in wider change (https://www.irishtimes.com/culture/books/review/2024/10/19/revenge-of-the-tipping-point-by-malcolm-gladwell-same-method-but-different-result)"
+  ],
+  "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Overstories",
+  "story": "In a forest, the overstory is the top layer of branches, which decides how much light and rain reach everything underneath. Gladwell borrows the word for the large, shared stories of a community or a time. We rarely notice them, yet they shape what seems normal, shameful, possible or unspeakable.\n\nThis goes a step past his first book. There he asked how ideas and behaviors spread. Here he asks why the same spark catches in one place and not another. Part of the answer, he says, is the local overstory. Two cities with similar people and laws can behave very differently because they have absorbed different ideas about how things are done there.\n\nOverstories can also change, sometimes faster than we expect. A television drama, a court case or a news event may give people words for something they had not discussed, and after that the old silence is hard to restore.\n\nThe idea is useful as a question: what does everyone here take for granted? It is weaker as an explanation. An overstory is hard to measure, and it can be named after the outcome to account for almost anything. Money, law, institutions and individual choices also shape behavior. Some reviewers found the book's links between causes and effects more speculative than shown.\n\nSo treat it as a lens, not a law. If you want to know why a workplace tolerates something, listen to the stories people tell about it, then look for harder evidence about rules, rewards and who holds power.",
+  "lesson": "Shared stories shape what people treat as normal. Notice them, but test them against rules, incentives and facts.",
+  "try": "Write down one thing everyone in your group takes for granted, then ask someone new whether it seems normal.",
+  "art": "revenge-tipping-point/overstories",
+  "anecdote": {
+    "title": "A television series and a long silence",
+    "fromBook": true,
+    "text": "In April 1978 the NBC network broadcast Holocaust, a four-part drama that followed fictional German families, one Jewish and one drawn into the Nazi machine. An estimated 120 million Americans watched. The Nazi murder of six million Jews was well documented, but it had not yet taken the central place in popular memory that it holds now.\n\nThe effect in West Germany, where it aired in January 1979, was striking. About 20 million adults tuned in. Phone lines filled with viewers who had questions, grief or anger. The word \"Holocaust\" entered everyday German, schoolbooks changed, and demand rose for books and documentaries. Months later the parliament abolished the time limit on prosecuting murder, which kept Nazi killers open to trial. In the United States, President Carter set up a commission that led to the national Holocaust museum.\n\nGladwell uses the series to show an overstory shifting: a popular story changed what a society could talk about.\n\nThe show deserves credit with limits. Some survivors and critics objected that it turned atrocity into soap opera. Historians, survivors and earlier trials had been building knowledge for years, so the drama did not start from nothing. The vote on murder prosecutions also had a long political history behind it. A reviewer in the Irish Times faulted Gladwell for giving more attention to the making of the program than to those wider changes. A story can open a door that others have long been pushing."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

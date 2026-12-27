@@ -1,0 +1,59 @@
+{
+  "id": "book-revenge-tipping-point-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Superspreaders",
+  "hook": "In some epidemics a small share of people or events account for a very large share of the spread.",
+  "year": "2024",
+  "added": "2026-12-26",
+  "tags": [
+    "epidemics",
+    "covid-19",
+    "public health",
+    "boston",
+    "social change",
+    "science"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Revenge of the Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+      "title": "Biogen conference and COVID-19 spread (WBUR)",
+      "url": "https://www.wbur.org/news/2020/12/11/biogen-conference-coronavirus-superspreading-study-mgh"
+    },
+    {
+      "title": "Phylogenetic analysis of SARS-CoV-2 in Boston (Science, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7857412"
+    },
+    {
+      "title": "The real revenge of The Tipping Point (Adam Kucharski)",
+      "url": "https://kucharski.substack.com/p/the-real-revenge-of-the-tipping-point"
+    }
+  ],
+  "claims": [
+    "Two-day late February 2020 meeting, about 100 infected attendees, spread to other states and countries, up to 300,000 cases, Science December 2020 (https://www.wbur.org/news/2020/12/11/biogen-conference-coronavirus-superspreading-study-mgh)",
+    "Single introduction around mid-February 2020; C2416T marked conference genomes; sampling not random (https://pmc.ncbi.nlm.nih.gov/articles/PMC7857412)",
+    "Kucharski criticizes the superemitter claim (https://kucharski.substack.com/p/the-real-revenge-of-the-tipping-point)"
+  ],
+  "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Superspreaders",
+  "story": "The first Tipping Point said that a few unusual people can have outsized effects. In the new book Gladwell returns to that idea with harder edges. In an epidemic, he argues, spread is often very uneven. Most infected people pass a disease to few others or none, while a few are behind many cases.\n\nFor airborne infections, part of the difference may lie in bodies. Some people release far more tiny droplets than others when they breathe and speak. Place and timing matter too: a crowded indoor room, a long meeting and a person at the peak of infection make a very different situation from a brief chat outside. Gladwell extends the pattern to social problems, asking whether a very small group is driving far more of the trouble than we assume.\n\nThe core point about uneven transmission is well supported by epidemiology. The trouble starts when it becomes a story about special people. It is usually impossible to know in advance who will emit the most. The mathematician Adam Kucharski, who studies outbreaks, argues that the aerosol data Gladwell relies on do not show a clear enough pattern to pick individuals out, and that infection status matters greatly.\n\nThere is an ethical hazard as well. Labeling someone a superspreader can turn bad luck into blame, and labeling a group can feed prejudice.\n\nThe practical lesson is to target conditions. Better air, staying home when sick and caution with large indoor gatherings protect people without needing to guess which person is the risk.",
+  "lesson": "Spread is often uneven, so fix risky conditions first. Guessing which individuals are dangerous is unreliable and can be unfair.",
+  "try": "When you feel ill, stay home from the crowded meeting. It is the easiest way to avoid being the source.",
+  "art": "revenge-tipping-point/superspreaders",
+  "anecdote": {
+    "title": "One meeting in Boston",
+    "fromBook": true,
+    "text": "In late February 2020, the biotechnology company Biogen held a two-day meeting for managers at a hotel on the Boston waterfront. The new coronavirus was in the news, but most Americans were still shaking hands and gathering indoors.\n\nAbout 100 people connected with the meeting were found to be infected. They went home to many places, and the virus went with them.\n\nScientists could later follow it because viruses pick up small genetic changes as they spread. A team led by researchers including Jacob Lemieux of Massachusetts General Hospital compared viral genomes from the Boston area. A particular genetic signature marked the cases linked to the conference. It appeared to have arrived in the city around mid-February, spread at the meeting and then traveled widely, to other states and other countries.\n\nThe team's work, published in Science in December 2020, was widely reported as tracing up to about 300,000 cases to the event. That figure is a model-based estimate, not a count of people traced one by one, and the authors noted that the genome samples were not a random picture of the country. It should be read as showing scale, with wide uncertainty.\n\nGladwell treats the meeting as a case where one highly infectious person made an outsized difference. The genetics support a single introduction of that viral lineage. They do not by themselves establish what one person's body did, and nobody deserves blame for attending a work meeting before the danger was widely understood."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

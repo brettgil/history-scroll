@@ -1,0 +1,60 @@
+{
+  "id": "book-48-laws-47",
+  "type": "idea",
+  "category": "Books",
+  "title": "Know When to Stop",
+  "hook": "Winning can be the most dangerous moment, Greene argues, because it feels like proof you cannot lose.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "restraint",
+    "persia",
+    "herodotus",
+    "strategy",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 47 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-47-in-victory-learn-when-to-stop/"
+    },
+    {
+      "title": "Cyrus the Great (Livius)",
+      "url": "https://www.livius.org/articles/person/cyrus-the-great"
+    },
+    {
+      "title": "Herodotus on Tomyris (Ancient History Sourcebook)",
+      "url": "https://sourcebooks.web.fordham.edu/ancient/tomyris.asp"
+    }
+  ],
+  "claims": [
+    "Law 47 advises stopping and consolidating; Pompadour example (https://www.shortform.com/blog/48-laws-of-power-law-47-in-victory-learn-when-to-stop/)",
+    "Greene's examples include Cyrus and Tomyris",
+    "Herodotus's account: warning, wine trap, Spargapises, battle, head in a skin of blood; Herodotus says many stories were told (https://sourcebooks.web.fordham.edu/ancient/tomyris.asp)",
+    "Ctesias and Xenophon differ; news of death reached Babylon December 530 BC; Cambyses succeeded (https://www.livius.org/articles/person/cyrus-the-great)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 47,
+    "of": 48
+  },
+  "idea": "Know When to Stop",
+  "story": "Greene's forty-seventh law says not to go past the mark you aimed for. A victory produces a rush of confidence, and that rush is a poor adviser. It tempts you to take one more town, press one more concession or launch one more product, mostly because the last one worked. Meanwhile your success may have owed a good deal to timing and luck that will not repeat.\n\nHis advice is to set the goal before you start, stop when you reach it and then consolidate. Secure what you have won, rest your people, and look again at a situation your own success has changed. One of his positive examples is Madame de Pompadour, who did not keep scheming once she had won the favor of Louis XV, but built alliances and adapted.\n\nThis is some of the most practical advice in the book. A negotiator who keeps squeezing after the other side has agreed can lose the deal, or win it and earn a partner who is waiting to get even. An athlete who adds miles because training is going well can end up injured.\n\nThe limits are real. Stopping is only wise if the goal was sensible to begin with. A target that harmed people does not become good because you halted exactly there. It is also hard to tell, in the moment, the difference between overreach and a genuine opening. Hindsight makes the line look obvious. Some people who pressed on are remembered as visionaries, mainly because it happened to work.\n\nThe most useful tool is a decision made while calm. Write down what enough looks like, before winning starts to move it.",
+  "lesson": "Decide what enough looks like before you start winning. Success changes the ground, so look again before taking another step.",
+  "try": "Pick one goal you are pursuing and write one sentence saying exactly when you will stop and review.",
+  "art": "48-laws/law-47",
+  "anecdote": {
+    "title": "Cyrus and the queen",
+    "fromBook": true,
+    "text": "Cyrus the Great built the Persian Empire, conquering Media, Lydia and Babylon. According to the Greek historian Herodotus, he then set out against the Massagetae, a nomadic people east of the Caspian Sea, ruled by a queen named Tomyris.\n\nIn this account she warned him to be content with ruling his own lands. He went ahead. He set a trap, leaving a feast with plenty of wine to be found by part of her army, then fell on the drinkers. Her son Spargapises was captured and afterward took his own life. Tomyris gathered her forces and destroyed the Persian army in a fierce battle. Cyrus died, and she is said to have plunged his head into a skin filled with blood.\n\nIt is a perfect parable about not knowing when to stop, which is exactly why caution is needed. Herodotus wrote about a century later, and he says himself that several stories of the death were told and that he chose the one he found most believable. Other ancient writers disagree. Ctesias has Cyrus fatally wounded in a different campaign, and Xenophon, in a largely fictional portrait, lets him die peacefully at home.\n\nWhat is firmer is that Cyrus died around 530 BC, that his son Cambyses succeeded him and that the empire did not collapse. It went on to take Egypt and lasted two more centuries. Treat the queen's revenge as a memorable story with a historical core of uncertain size."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

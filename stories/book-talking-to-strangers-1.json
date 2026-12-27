@@ -1,0 +1,59 @@
+{
+  "id": "book-talking-to-strangers-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Default to Truth",
+  "hook": "We tend to believe people first and doubt them only when the doubts pile too high.",
+  "year": "2019",
+  "added": "2026-12-26",
+  "tags": [
+    "strangers",
+    "trust",
+    "lying",
+    "espionage",
+    "psychology",
+    "fbi"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Studies in Intelligence review (CIA)",
+      "url": "https://www.cia.gov/resources/csi/static/TalkingtoStrangers.pdf"
+    },
+    {
+      "title": "Ana Montes: Cuban Spy (FBI)",
+      "url": "https://www.fbi.gov/history/famous-cases/ana-montes-cuba-spy"
+    },
+    {
+      "title": "Gladwell's four mistakes we make with strangers (TED Ideas)",
+      "url": "https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/"
+    },
+    {
+      "title": "Review of Talking to Strangers (Nature)",
+      "url": "https://www.nature.com/articles/d41586-019-02666-6"
+    }
+  ],
+  "claims": [
+    "Truth-default theory from Tim Levine; default becomes a problem with unlikely deceptions (https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/)",
+    "Montes joined DIA 1985, memorized material, shortwave instructions, passed polygraph, 1996 report, arrest Sept. 21, 2001, plea 2002, 25 years (https://www.fbi.gov/history/famous-cases/ana-montes-cuba-spy)",
+    "Gladwell uses Montes to show how long people are trusted before they are suspected (https://www.cia.gov/resources/csi/static/TalkingtoStrangers.pdf)"
+  ],
+  "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Default to Truth",
+  "story": "Gladwell borrows his first big idea from the communication researcher Timothy Levine. It is called truth-default theory. When someone tells us something, we usually do not weigh the odds that it is a lie. We start by believing, and we leave that position only when the doubts grow too strong to explain away.\n\nA small worry is not enough. A colleague's story has a gap, and we fill it: they were tired, I misheard, there must be a reason. Each explanation is reasonable on its own. Together they can carry us a long way past warning signs.\n\nGladwell argues that this is not mere foolishness. Daily life would grind to a halt if we checked every claim from the cashier, the dentist and the neighbor. Liars are rare enough, and trust is useful enough, that believing is normally a good bargain. The price is that a skilled or lucky deceiver can last a long time, as Bernie Madoff did with investors.\n\nThe idea has support in Levine's laboratory work, where people judge truthful statements well and catch lies poorly. But it does not explain everything. Organizations miss warnings for other reasons too, including heavy workloads, loyalty, fear of being wrong and no clear person in charge of following up. Calling all of that a default to truth can let a weak system off the hook.\n\nThe answer is not to suspect everyone. It is to build checks that do not depend on anyone's gut: a second signature, an independent audit, a rule that a concern gets written down and reviewed.",
+  "lesson": "Believing people is normal and mostly useful. Protect against the rare liar with routine checks, not with suspicion of everyone.",
+  "try": "For one important claim this week, check it with a second source, politely and without accusing anyone.",
+  "art": "talking-to-strangers/default-to-truth",
+  "anecdote": {
+    "title": "The analyst nobody wanted to doubt",
+    "fromBook": true,
+    "text": "Ana Montes joined the Defense Intelligence Agency in 1985 and became a respected analyst on Cuba. She was already working for Cuba. According to the FBI, officials there had noticed her open opposition to US policy in Central America, and she agreed to help.\n\nHer method was plain. She did not carry documents out. She memorized what she read, typed it up at home and put it on encrypted disks, and she received instructions by shortwave radio. She passed a polygraph.\n\nThere were doubts. Security officials knew her political views. In 1996 a colleague reported suspicions, and a security officer interviewed her. She admitted nothing, and he filed the report. For Gladwell, this is truth default at work: the worry was real, but not large enough to overturn the assumption that a capable colleague was who she seemed.\n\nAbout four years later the same officer learned that the FBI was hunting an unidentified Cuban agent in Washington, and he contacted the Bureau. She was arrested on September 21, 2001, pleaded guilty in 2002 and was sentenced to 25 years.\n\nSome care is needed. A single interview with no hard evidence gave the officer little to act on, and suspicion without proof can ruin innocent careers. The same officer's memory of that interview is also what eventually helped. A doubt that is recorded can matter later, even when it cannot be settled at the time."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

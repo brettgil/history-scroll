@@ -10538,6 +10538,484 @@
    "secs": 202
   },
   {
+   "id": "lesson-st-francis-dam",
+   "type": "text",
+   "category": "Lessons",
+   "title": "The Dam That Was Checked That Morning",
+   "hook": "Twelve hours after experts called it safe, the St. Francis Dam broke.",
+   "year": "1928",
+   "added": "2026-12-26",
+   "tags": [
+    "st-francis-dam",
+    "mulholland",
+    "engineering",
+    "dam-safety",
+    "los-angeles"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: The St. Francis Dam disaster",
+     "url": "https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/"
+    },
+    {
+     "title": "J. David Rogers: The 1928 St. Francis Dam Failure",
+     "url": "https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf"
+    },
+    {
+     "title": "Association of State Dam Safety Officials case study",
+     "url": "https://damfailures.org/case-study/st-francis-dam-california-1928"
+    },
+    {
+     "title": "California DWR: History of the Division of Safety of Dams",
+     "url": "https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History"
+    },
+    {
+     "title": "Wikipedia: William Mulholland",
+     "url": "https://en.wikipedia.org/wiki/William_Mulholland"
+    }
+   ],
+   "lesson": "Experience is not a substitute for a second opinion. The bigger the consequences, the less any one person's judgment should stand unchecked.",
+   "meta": {
+    "Story": "The Dam That Was Checked That Morning",
+    "ID": "lesson-st-francis-dam",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Lessons",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_St._Francis_Dam.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Man_pointing_at_crack_in_Saint_Francis_Dam_after_its_collapse.jpg); Wikimedia \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:St._Francis_Dam_site_dike_and_landslide.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/lesson-st-francis-dam-0.jpg",
+     "caption": "One section of the St. Francis Dam still standing after the 1928 flood.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-st-francis-dam-1.jpg",
+     "caption": "The dam and its full reservoir before the collapse.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_St._Francis_Dam.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-st-francis-dam-2.jpg",
+     "caption": "A man points to a crack in the dam's concrete after the collapse.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Man_pointing_at_crack_in_Saint_Francis_Dam_after_its_collapse.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-st-francis-dam-3.jpg",
+     "caption": "The dam site in 2009, with the old landslide scar on the hillside.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_site_dike_and_landslide.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On the morning of March 12, 1928, the most famous water engineer in Los Angeles stood on a dam in San Francisquito Canyon, looked at a leak, and decided it was safe. About twelve hours later, the dam was gone.",
+    "The engineer's name was William Mulholland. He had built the great aqueduct that brought water to a fast-growing city, and people trusted him completely. The St. Francis Dam was one of his projects. It stood about 200 feet high, north of Los Angeles, and held back more than 12 billion gallons of water. Along the way, the dam had been raised twice, by 10 feet each time, to store even more. Its base was not widened to match.",
+    "That morning the dam keeper, Tony Harnischfeger, reported muddy water coming from a leak. Muddy water can mean a dam's foundation is washing away. Mulholland and his assistant drove out, studied it, and found that the water ran clear where it came out. They blamed the mud on nearby construction. Then they went back to the city.",
+    "Just before midnight, the dam broke. A wall of water tore down the canyon and into the Santa Clara River valley, taking homes, farms, and sleeping families with it. People downstream had little or no warning. A widely cited count is 432 dead, though sources differ and the true number was surely higher, because many migrant workers were never counted. Of the listed victims, 179 were never found. Harnischfeger was among them.",
+    "At the coroner's inquest, Mulholland did not hide. \"On occasion like this, I envy the dead,\" he said. He also told the room not to blame anyone else, but to fasten it on him. The jury found serious errors of judgment, but no crime. Mulholland retired that November, his reputation broken.",
+    "What went wrong was mostly underground. One side of the dam rested on a weak, flaky rock called mica schist, the other on crumbly sandstone. Later study showed that the schist side was part of an ancient landslide, which the reservoir woke up. Water could also push upward under the dam, and only the central section had wells to relieve that pressure. Much of the geology was poorly understood in the 1920s. That is exactly why it helps to have more than one expert looking.",
+    "The inquest jury offered one sentence that outlived the case: a great dam should never be left to the sole judgment of one man. California acted quickly. In August 1929, the state created a dam safety program. Engineers working for the state now had to review dam plans, examine dams already built, and watch over construction and upkeep.",
+    "That is the quiet legacy of a terrible night. Today, a second set of eyes on a dam is not an insult to the first. It is the rule. Mulholland was skilled, experienced, and sincere, and he was still wrong about the ground beneath his feet."
+   ],
+   "minutes": 2,
+   "audio": "media/lesson-st-francis-dam.m4a",
+   "secs": 191
+  },
+  {
+   "id": "history-pantheon",
+   "type": "text",
+   "category": "History",
+   "title": "The Concrete Dome That Never Fell",
+   "hook": "No steel holds up Rome's Pantheon. It has stood for about 1,900 years.",
+   "year": "c. 125 AD",
+   "added": "2026-12-26",
+   "tags": [
+    "pantheon",
+    "rome",
+    "roman-concrete",
+    "architecture",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Pantheon, Rome",
+     "url": "https://en.wikipedia.org/wiki/The_Pantheon"
+    },
+    {
+     "title": "PBS Building Big: Pantheon",
+     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html"
+    },
+    {
+     "title": "MIT News: Why was Roman concrete so durable?",
+     "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+    }
+   ],
+   "lesson": "Durable work often comes from small, patient choices, like putting strength where the load is and removing weight where it isn't needed.",
+   "meta": {
+    "Story": "The Concrete Dome That Never Fell",
+    "ID": "history-pantheon",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Piranesi04.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/history-pantheon-0.jpg",
+     "caption": "Looking up at the coffered dome and the open oculus.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg"
+     }
+    },
+    {
+     "src": "media/history-pantheon-1.jpg",
+     "caption": "The front still carries Agrippa's name. The dome rises behind it.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg"
+     }
+    },
+    {
+     "src": "media/history-pantheon-2.jpg",
+     "caption": "An 18th century etching of the Pantheon by Piranesi.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Piranesi04.jpg"
+     }
+    },
+    {
+     "src": "media/history-pantheon-3.jpg",
+     "caption": "The open oculus at the top, about 30 feet across.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In the middle of Rome there is a building with a hole in its roof, and when it rains, it rains inside. The hole is not damage. It was designed that way about 1,900 years ago, and the roof around it is still standing.",
+    "This is the Pantheon. A first temple with that name was put up by Marcus Agrippa, a close ally of the emperor Augustus. It later burned. The building you see today went up under the emperor Hadrian and was finished around 125 AD. Yet the words across the front still name Agrippa. Hadrian's builders kept Agrippa's name, so the front honors a man who had been dead for well over a century.",
+    "The wonder is overhead. The dome is 142 feet across. The distance from the floor to the top is also 142 feet, so a giant ball would fit neatly inside. It is made of concrete with no steel bars to hold it together. Today it is still the largest unreinforced concrete dome in the world.",
+    "Concrete like that should be in danger of crushing itself. The builders fought the weight step by step. Near the bottom, they made the dome very thick, about 20 feet, and mixed in heavy stone. Higher up they switched to broken tile and then to lighter volcanic rock, including pumice, which is so full of bubbles that some pieces can float. At the top, the shell is only a few feet thick.",
+    "They also carved away what they did not need. Five rings of square hollows, called coffers, cover the inside. They look like decoration, and they are, but they also remove weight. Then there is the oculus, the round opening at the top, about 30 feet wide. It takes away the heaviest possible spot to build, the very crown, and lets in a moving circle of sunlight. The floor below is gently sloped, with small drains for the rain.",
+    "Then there is the concrete itself. In 2023, a team led by researchers at MIT studied Roman concrete from an old town wall at Privernum, in Italy. Small white lumps of lime, long written off as sloppy mixing, turned out to be useful. When cracks formed and water got in, the lime could dissolve and reseal them. In lab tests, cracked samples made this way closed up within about two weeks. The team did not test the Pantheon's dome, so how much this helped it is still an open question.",
+    "Use helped too. In 609 the temple was consecrated as a Christian church, and a building in use tends to get repaired. It lost bronze and other treasures over the centuries. The bronze roof tiles were carried off in the 600s, and popes later added lead to protect the roof. The dome itself stayed put.",
+    "Other Roman buildings were quarried for stone or left to fall. This one kept a job. So stand under it on a rainy day and watch the water fall through the light. Nothing up there is holding the dome together except its shape, its materials, and some very careful thinking."
+   ],
+   "minutes": 2,
+   "audio": "media/history-pantheon.m4a",
+   "secs": 164
+  },
+  {
+   "id": "geo-erie-canal",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Ditch That Made New York",
+   "hook": "Critics laughed at Clinton's Ditch. Then it rewired a whole country.",
+   "year": "1817\u20131825",
+   "added": "2026-12-26",
+   "tags": [
+    "erie-canal",
+    "new-york",
+    "canals",
+    "transportation",
+    "trade"
+   ],
+   "sources": [
+    {
+     "title": "Erie Canalway National Heritage Corridor: History",
+     "url": "https://www.eriecanalway.org/learn/history-culture"
+    },
+    {
+     "title": "HISTORY: Erie Canal",
+     "url": "https://www.history.com/topics/landmarks/erie-canal"
+    },
+    {
+     "title": "HISTORY: How the Erie Canal was built",
+     "url": "https://www.history.com/articles/erie-canal-construction-engineering-labor"
+    },
+    {
+     "title": "EBSCO Research Starters: Erie Canal opens",
+     "url": "https://ebsco.com/research-starters/history/erie-canal-opens"
+    },
+    {
+     "title": "HISTORY: Erie Canal opens",
+     "url": "https://www.history.com/this-day-in-history/october-26/erie-canal-opens"
+    },
+    {
+     "title": "Erie Canal Society pages: Lockport",
+     "url": "https://mail.eriecanal.org/Lockport-1.html"
+    }
+   ],
+   "lesson": "A link that makes moving things far cheaper can change where people live and which places grow. Projects mocked as folly deserve a look at the numbers.",
+   "meta": {
+    "Story": "The Ditch That Made New York",
+    "ID": "geo-erie-canal",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Erie_canal_lockport_c1855.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:ErieCanalMap.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:(View_on_the_Erie_Canal.)_(3990756054).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Flight_of_five_at_Lockport.JPG)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-erie-canal-0.jpg",
+     "caption": "The canal locks at Lockport, in an engraving from about 1855.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Erie_canal_lockport_c1855.jpg"
+     }
+    },
+    {
+     "src": "media/geo-erie-canal-1.jpg",
+     "caption": "The present route of the Erie Canal across New York.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ErieCanalMap.jpg"
+     }
+    },
+    {
+     "src": "media/geo-erie-canal-2.jpg",
+     "caption": "\"View on the Erie Canal,\" a watercolor by John William Hill, about 1830.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:(View_on_the_Erie_Canal.)_(3990756054).jpg"
+     }
+    },
+    {
+     "src": "media/geo-erie-canal-3.jpg",
+     "caption": "Water spills down the old flight of five locks at Lockport today.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Flight_of_five_at_Lockport.JPG"
+     }
+    }
+   ],
+   "body": [
+    "In 1817, New York State started digging a ditch 363 miles long. There were no power shovels, no dynamite, and almost no trained engineers in the whole country. Critics had a name for it: Clinton's Ditch.",
+    "The Clinton was DeWitt Clinton, the governor who pushed the idea. The problem he wanted to solve was the Appalachian Mountains. Farmers west of them could grow plenty of food, but hauling it east by wagon was slow and painfully expensive. New York had something rare: a mostly low path from the Hudson River to the Great Lakes. A canal along it could tie Albany to Buffalo on Lake Erie.",
+    "The men in charge learned as they went. Two of the chief engineers were lawyers who had picked up surveying. Workers cut through forests and swamps with axes, shovels, animals, and black powder. They invented tools along the way, including a crank that could pull down trees and a machine that ripped out stumps. Many later crews were Irish immigrants. In the swamps, malaria sickened and killed many of them. At the time it was called Genesee fever. Even so, the job was finished in eight years.",
+    "The canal was small by modern standards, just 4 feet deep and 40 feet wide. But it had to climb. It used 83 locks, water-filled chambers that raise and lower boats. Locks also needed mortar that would harden under water. Engineers found local limestone that did the job cheaply. The hardest spot was a high rock ridge near the western end, part of the same escarpment that Niagara Falls pours over. There, crews blasted through solid stone and built a stairway of five locks that lifted boats about 60 feet. The town that grew up around them is still called Lockport.",
+    "On October 26, 1825, a boat named the Seneca Chief left Buffalo with Governor Clinton aboard. Cannons placed along the route fired one after another to pass the news east. When the boat reached the Atlantic, Clinton poured in a keg of Lake Erie water. People called it the Wedding of the Waters.",
+    "Passengers noticed the change too. A packet boat could carry them from Albany to Buffalo in about five days, compared with roughly two weeks by stagecoach.",
+    "Then the money arrived. The canal had cost more than $7 million, an enormous sum then. Within a few years, tolls brought in over $1 million a year. The cost of shipping goods fell to about one-tenth of what it had been, by common estimates, and the trip took far less time.",
+    "Grain and timber flowed east. Tools, cloth, and settlers flowed west, helping to fill towns across the Great Lakes region. At the bottom of the route sat New York City, where river met ocean. Its population quadrupled between 1820 and 1850, and it became the country's great center of trade.",
+    "Railroads later took much of the freight, and today the canal mostly carries pleasure boats. But the map it shaped is still there. Look at the string of cities from New York to Buffalo, and you are looking at the line of Clinton's Ditch."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-erie-canal.m4a",
+   "secs": 198
+  },
+  {
+   "id": "inv-beach-pneumatic-subway",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Secret Subway Under Broadway",
+   "hook": "In 1870, New Yorkers found a subway car pushed by a giant fan.",
+   "year": "1868\u20131912",
+   "added": "2026-12-26",
+   "tags": [
+    "subway",
+    "new-york",
+    "alfred-beach",
+    "pneumatic",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "PBS American Experience: New York Underground, the secret subway",
+     "url": "https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html"
+    },
+    {
+     "title": "Wikipedia: Beach Pneumatic Transit",
+     "url": "https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit"
+    },
+    {
+     "title": "HISTORY: New York City subway opens",
+     "url": "https://www.history.com/this-day-in-history/october-27/new-york-city-subway-opens"
+    }
+   ],
+   "lesson": "A working demonstration can win the public, but a big idea still needs permission, money and timing.",
+   "meta": {
+    "Story": "The Secret Subway Under Broadway",
+    "ID": "inv-beach-pneumatic-subway",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_3.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-beach-pneumatic-subway-0.jpg",
+     "caption": "The station, tunnel entrance and round passenger car.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg"
+     }
+    },
+    {
+     "src": "media/inv-beach-pneumatic-subway-1.jpg",
+     "caption": "\"Passenger-car coming in,\" from Frank Leslie's newspaper, February 1870.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.jpg"
+     }
+    },
+    {
+     "src": "media/inv-beach-pneumatic-subway-2.jpg",
+     "caption": "Inside the passenger car, from an 1872 company booklet.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_3.jpg"
+     }
+    },
+    {
+     "src": "media/inv-beach-pneumatic-subway-3.jpg",
+     "caption": "Scientific American's 1870 plan of the station, blower and tunnel.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In February 1870, New Yorkers walked into a basement across from City Hall and found a room that should not have existed. It had chandeliers, a grand piano, and a fountain with goldfish. Beyond it sat a round subway car, waiting in a round tunnel.",
+    "The man behind it was Alfred Ely Beach, an inventor and publisher of the magazine Scientific American. New York's streets were jammed with wagons and horsecars, and Beach had been talking about going underground since 1849. His idea was to skip both horses and smoky steam engines. A huge fan would push a snug car through a tube, much like a cork in a pipe. In 1867 he showed a version at a fair in New York. It was a tube about 6 feet wide and 100 feet long, hung above ground, and it carried a car with ten people from one end to the other.",
+    "Getting permission was the hard part. William \"Boss\" Tweed, who ran the city's political machine, would not back it. So Beach described his project as tubes for moving mail. Then, from the basement of a rented store, his crew quietly dug something big enough for people. They used a tunneling shield, a protective frame pushed forward as the men dug, so the busy street above could stay open. The digging took only 58 days.",
+    "Then came the surprise opening, about a year after work began. The line was tiny. It ran about 300 feet, roughly one block, from Warren Street to Murray Street. A giant blower, nicknamed the Western Tornado, puffed the car down the track. Then it was reversed, and the suction pulled the car back.",
+    "The car could hold 22 people, and it ran smoothly with no smoke, no sparks, and no horses. People loved it. A ride cost 25 cents, and Beach gave the money to a charity for soldiers' and sailors' orphans. More than 400,000 rides were taken. For many New Yorkers, it was proof that a train under Broadway would not bring the street crashing down.",
+    "Beach wanted to stretch the line about five miles, up to Central Park. Tweed blocked him. After Tweed fell from power, the state finally approved the plan in 1873. It was too late. That year a financial panic struck, investors pulled back, and the little subway closed. Nobody knows whether air power could have worked on a full city line. Moving long, heavy, crowded trains that way would have been far harder than moving one car.",
+    "Beach died in 1896. The tunnel stayed sealed and largely forgotten. Then, in 1912, workers building a new subway line broke into it. They found what was left of Beach's railway, including the tunneling shield and the car, though accounts differ on how well the car had survived. The fountain had long since run dry.",
+    "New York's first true subway had opened in 1904, running on electricity. Beach did not get to build it. But decades earlier, he had let ordinary people sit down underground, ride in comfort, and believe it could be done."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-beach-pneumatic-subway.m4a",
+   "secs": 174
+  },
+  {
+   "id": "animal-bison-comeback",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Bison That Rode a Train Home",
+   "hook": "In 1907, New York City sent bison back to the Plains.",
+   "year": "1872\u2013today",
+   "added": "2026-12-26",
+   "tags": [
+    "bison",
+    "conservation",
+    "yellowstone",
+    "oklahoma",
+    "wildlife"
+   ],
+   "sources": [
+    {
+     "title": "National Park Service: Yellowstone bison management",
+     "url": "https://www.nps.gov/yell/learn/historyculture/bison-management.htm"
+    },
+    {
+     "title": "National Park Service: National mammal",
+     "url": "https://www.nps.gov/articles/bison-bellows-5-12-16.htm"
+    },
+    {
+     "title": "National Park Service: Wichita Mountains bison",
+     "url": "https://www.nps.gov/articles/bison-bellows-4-28-16.htm"
+    },
+    {
+     "title": "Oklahoma Historical Society: Wichita Mountains",
+     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=WI003"
+    },
+    {
+     "title": "Smithsonian NMAI: Return of a national icon",
+     "url": "https://www.smithsonianmag.com/blogs/national-museum-american-indian/2022/09/13/return-national-icon/"
+    },
+    {
+     "title": "Wildlife Conservation Society: Bison",
+     "url": "https://www.wcs.org/our-work/species/bison"
+    }
+   ],
+   "lesson": "A species can be pulled back from the edge when a few people protect the remnant early, but recovery is slow and never fully finished.",
+   "meta": {
+    "Story": "The Bison That Rode a Train Home",
+    "ID": "animal-bison-comeback",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Bison,_Wichita_Mountains_Wildlife_Refuge,_SW_Oklahoma,_U.S.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bison_herd_(7545258246).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-bison-comeback-0.jpg",
+     "caption": "A bison grazes in Yellowstone National Park.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg"
+     }
+    },
+    {
+     "src": "media/animal-bison-comeback-1.jpg",
+     "caption": "Bison skulls waiting to be ground into fertilizer, 1892.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg"
+     }
+    },
+    {
+     "src": "media/animal-bison-comeback-2.jpg",
+     "caption": "A bison at Oklahoma's Wichita Mountains refuge, where 15 arrived in 1907.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bison,_Wichita_Mountains_Wildlife_Refuge,_SW_Oklahoma,_U.S.jpg"
+     }
+    },
+    {
+     "src": "media/animal-bison-comeback-3.jpg",
+     "caption": "A herd in Yellowstone's Little America Flat, 2005.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bison_herd_(7545258246).jpg"
+     }
+    }
+   ],
+   "body": [
+    "In 1907, a shipment of wild animals left New York City by train, bound for Oklahoma. The passengers were 15 bison from the Bronx Zoo. They were going home to a land where their kind had nearly vanished.",
+    "Not long before, bison had numbered in the tens of millions. They ranged from Canada to Mexico, and Native nations of the Plains relied on them for food, shelter, tools, and ceremony. Then, in only about 60 years, from roughly 1820 to 1880, they were nearly wiped out. Hunters shot them for hides. The Army's campaign against Native tribes encouraged the killing. Drought, cattle disease, and competition from livestock made things worse. By the late 1800s, fewer than 2,000 remained, and by some estimates fewer than 1,000.",
+    "One tiny wild group hid in Yellowstone National Park, about two dozen animals in a remote valley. Poachers still hunted them. Hunting rules meant little without a way to punish the hunter. In 1894, Congress passed the Lacey Act, which banned hunting in the park and put penalties behind the ban. In 1902, managers bought 21 more bison from private owners to strengthen the herd.",
+    "Meanwhile, some people back East were worried. In 1905 they formed the American Bison Society, with supporters including zoo director William Hornaday and President Theodore Roosevelt. The New York Zoological Park offered the government 15 of its bison to start a new herd, if the government would fence a range for them. The place chosen was the Wichita Mountains of Oklahoma, a range of rocky hills and grassland where bison had once roamed. It was an odd turn. A species of the open West was being restocked from a zoo in one of the most crowded cities in the country.",
+    "When the animals arrived in 1907, after a long and delayed rail journey, a group of Native Americans was there to greet them, led by the Comanche leader Quanah Parker. The Wildlife Conservation Society calls it the first animal reintroduction in North America. The herd took hold. In 2016, the National Park Service counted roughly 650 bison roaming the refuge.",
+    "The wider recovery followed, slowly. Other public herds were set up, some with help from the same society. In Yellowstone, the numbers climbed to about 1,300 by 1954. In recent decades that herd has ranged from about 2,400 to 6,000. In 2016, the bison was named the national mammal of the United States. Public lands run by the Interior Department now support about 10,000 of them in 17 herds across 12 states. Private ranches own around 360,000 more, raised as livestock.",
+    "Tribes are a large part of the story now. The InterTribal Buffalo Council, formed in 1991, includes dozens of tribes working to bring herds back to their lands. Yellowstone began sending bison to the Fort Peck tribes in Montana in 2019, so animals from that tiny surviving group are now seeding new herds.",
+    "It is not a complete victory. Most bison today live behind fences, and they roam only a sliver of their old range. But an animal that came close to disappearing is grazing the Plains again, partly because a few of its kind once boarded a train."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-bison-comeback.m4a",
+   "secs": 239
+  },
+  {
    "id": "book-48-laws-1",
    "type": "idea",
    "category": "Books",
@@ -13104,6 +13582,282 @@
    },
    "audio": "media/book-48-laws-44.m4a",
    "secs": 163
+  },
+  {
+   "id": "book-48-laws-45",
+   "type": "idea",
+   "category": "Books",
+   "title": "Change at a Pace People Can Bear",
+   "hook": "Greene says people cheer for change in general and fight it when it rearranges their own lives.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "change",
+    "leadership",
+    "tudor england",
+    "reform",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 45 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-45-preach-the-need-for-change-but-never-reform-too-much-at-once/"
+    },
+    {
+     "title": "Thomas Cromwell (World History Encyclopedia)",
+     "url": "https://www.worldhistory.org/Thomas_Cromwell/"
+    },
+    {
+     "title": "Dissolution of the Monasteries (World History Encyclopedia)",
+     "url": "https://www.worldhistory.org/Dissolution_of_the_Monasteries"
+    }
+   ],
+   "lesson": "Change people can follow tends to last longer. Keep what still works, explain what will change, and never use familiar names to hide it.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 45,
+    "of": 48
+   },
+   "idea": "Change at a Pace People Can Bear",
+   "story": "Greene's forty-fifth law says to talk up the need for change but never to reform too much at once. People may agree that things are broken. Yet their days run on habits, and a sudden overhaul feels like a loss even when the new arrangement is better. Loss breeds fear, and fear looks for someone to blame.\n\nHis remedy is to move in steps and to dress the new in familiar clothes. Keep old titles, ceremonies and forms where you can, and speak respectfully of the past while you alter what happens underneath. One of his examples is early Rome, which replaced its king with two elected consuls but kept some royal trappings and rituals.\n\nMuch of this is sound and humane. A new manager who listens first, keeps what works and explains each change will usually get further than one who tears up the schedule on Monday. A pilot program lets people test an idea and fix it before it touches everyone.\n\nThe advice turns darker when the familiar clothes are a disguise. Keeping an old name on a changed thing, so that people do not notice what they have lost, is a way of avoiding consent. When they find out, the sense of betrayal can be worse than open disagreement would have been.\n\nGoing slowly also has costs. Some harms should not be phased out gently, and people suffering under them should not be asked to wait for everyone to feel comfortable. And gradual change can stall halfway. The honest version is to say plainly where you are headed, then travel at a speed people can follow.",
+   "try": "Before proposing a change, list two things you will keep, and say them out loud alongside what will be different.",
+   "anecdote": {
+    "title": "Cromwell and the monasteries",
+    "fromBook": true,
+    "text": "In the 1530s Thomas Cromwell was Henry VIII's chief minister and one of the busiest reformers England had seen. He helped carry through the break with Rome. Then he turned to the religious houses. His agents surveyed them and collected lists of alleged abuses. In 1536 Parliament closed the smaller ones, 399 houses in all, and much of their wealth passed to the Crown.\n\nFor many people a monastery was not an abstraction. It was part of local worship, charity and daily life. That autumn a rising that began in Lincolnshire spread across the north. About 40,000 people joined what became known as the Pilgrimage of Grace. The government talked them into going home with promises of pardons and reforms. After fresh revolts early in 1537, it executed leaders.\n\nThe closures went on anyway, and the last abbey surrendered in 1540. That summer Cromwell was arrested for treason and heresy, and on July 28 he was beheaded without a trial.\n\nGreene reads this as the price of changing too much, too fast. It is a tidy reading, and only part of the story. Cromwell survived the great rising by more than three years. His fall owed a lot to court enemies, led by the Duke of Norfolk, and to the king's anger over the failed marriage to Anne of Cleves, which Cromwell had arranged. Speed made him hated. It was not the only thing that killed him."
+   },
+   "image": "media/book-48-laws-45.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Change at a Pace People Can Bear",
+    "ID": "book-48-laws-45",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 45 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-48-laws-45.m4a",
+   "secs": 182
+  },
+  {
+   "id": "book-48-laws-46",
+   "type": "idea",
+   "category": "Books",
+   "title": "Don't Look Flawless",
+   "hook": "Greene warns that a spotless record can make enemies who never say a word to your face.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "envy",
+    "humility",
+    "florence",
+    "renaissance",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 46 summary (Shortform)",
+     "url": "https://shortform.com/blog/48-laws-of-power-law-46-never-appear-too-perfect"
+    },
+    {
+     "title": "Cosimo de' Medici (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cosimo_de%27_Medici"
+    },
+    {
+     "title": "Palazzo Medici Riccardi (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Palazzo_Medici_Riccardi"
+    },
+    {
+     "title": "The death of Cosimo de' Medici (History Today)",
+     "url": "https://www.historytoday.com/archive/months-past/death-cosimo-de-medici"
+    }
+   ],
+   "lesson": "Share credit and be honest about your struggles because both are true, not as a trick. Envy is easier to prevent than repair.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 46,
+    "of": 48
+   },
+   "idea": "Don't Look Flawless",
+   "story": "Greene's forty-sixth law is about envy. Looking better than the people around you is risky, he argues, but looking as if you have no weak spot is the riskiest of all. Admiration can sour quietly. Hardly anyone announces that they are jealous, so the damage arrives as a cold shoulder, a doubt planted with a boss or praise with a hook in it.\n\nHis advice is to take the edge off your shine. Admit a harmless flaw, give credit to luck and to other people, and do not rub a success in anyone's face. Watch for envy early, because once it hardens it is very hard to talk away.\n\nParts of this match ordinary decency. Thanking the people who helped, being frank about what you found difficult and not boasting make you easier to work with. They are also usually true, since few successes are solo.\n\nThe law goes wrong when humility becomes theater. Inventing weaknesses to disarm someone is manipulation, and people often sense it. A false modesty can irritate more than plain pride. Hiding real ability has its own price too: you may be passed over by people who never learned what you can do. And some envy cannot be soothed at all. It is not your job to shrink so that another person can feel comfortable.\n\nThere is a limit to what this law can explain. When a rival attacks you, envy is one possible motive, not the automatic one. Sometimes criticism is simply correct. Before filing a complaint under jealousy, it is worth asking whether there is something in it.",
+   "try": "Next time you are praised, name one person who helped and one part you found hard. Keep both true.",
+   "anecdote": {
+    "title": "Cosimo keeps a low roof",
+    "fromBook": true,
+    "text": "Cosimo de' Medici ran one of the richest banks in fifteenth-century Europe, in a city proud of being a republic. That was a dangerous combination. In 1433 a rival faction had him jailed and then banished. Florence soon felt the loss of his money, and in 1434 he was called back. His opponents were the ones sent away.\n\nAfter that he was careful about appearances. He rarely held high office. He kept a plain, direct manner and spent heavily on churches and religious orders, gifts the whole city could see. Behind this, his influence over who held office was enormous. A contemporary, the future Pope Pius II, described him as king in all but name.\n\nThe best-known example is his house. The story goes that the great architect Filippo Brunelleschi offered a design, and Cosimo judged it too lavish. He gave the job to Michelozzo, whose building has a sober, heavy stone front. A grand palace, the reasoning ran, would invite envy.\n\nTwo cautions are in order. The tale of the rejected design comes from later telling, and Cosimo's mind cannot be checked. Also, the modest palace is still enormous, and critics at the time accused him of building it with money that was not his.\n\nHis restraint seems to have helped him hold power for three decades. It did not make that power democratic. A quiet manner can calm envy, and it can also hide how much one family controls."
+   },
+   "image": "media/book-48-laws-46.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Don't Look Flawless",
+    "ID": "book-48-laws-46",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 46 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-48-laws-46.m4a",
+   "secs": 204
+  },
+  {
+   "id": "book-48-laws-47",
+   "type": "idea",
+   "category": "Books",
+   "title": "Know When to Stop",
+   "hook": "Winning can be the most dangerous moment, Greene argues, because it feels like proof you cannot lose.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "restraint",
+    "persia",
+    "herodotus",
+    "strategy",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 47 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-47-in-victory-learn-when-to-stop/"
+    },
+    {
+     "title": "Cyrus the Great (Livius)",
+     "url": "https://www.livius.org/articles/person/cyrus-the-great"
+    },
+    {
+     "title": "Herodotus on Tomyris (Ancient History Sourcebook)",
+     "url": "https://sourcebooks.web.fordham.edu/ancient/tomyris.asp"
+    }
+   ],
+   "lesson": "Decide what enough looks like before you start winning. Success changes the ground, so look again before taking another step.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 47,
+    "of": 48
+   },
+   "idea": "Know When to Stop",
+   "story": "Greene's forty-seventh law says not to go past the mark you aimed for. A victory produces a rush of confidence, and that rush is a poor adviser. It tempts you to take one more town, press one more concession or launch one more product, mostly because the last one worked. Meanwhile your success may have owed a good deal to timing and luck that will not repeat.\n\nHis advice is to set the goal before you start, stop when you reach it and then consolidate. Secure what you have won, rest your people, and look again at a situation your own success has changed. One of his positive examples is Madame de Pompadour, who did not keep scheming once she had won the favor of Louis XV, but built alliances and adapted.\n\nThis is some of the most practical advice in the book. A negotiator who keeps squeezing after the other side has agreed can lose the deal, or win it and earn a partner who is waiting to get even. An athlete who adds miles because training is going well can end up injured.\n\nThe limits are real. Stopping is only wise if the goal was sensible to begin with. A target that harmed people does not become good because you halted exactly there. It is also hard to tell, in the moment, the difference between overreach and a genuine opening. Hindsight makes the line look obvious. Some people who pressed on are remembered as visionaries, mainly because it happened to work.\n\nThe most useful tool is a decision made while calm. Write down what enough looks like, before winning starts to move it.",
+   "try": "Pick one goal you are pursuing and write one sentence saying exactly when you will stop and review.",
+   "anecdote": {
+    "title": "Cyrus and the queen",
+    "fromBook": true,
+    "text": "Cyrus the Great built the Persian Empire, conquering Media, Lydia and Babylon. According to the Greek historian Herodotus, he then set out against the Massagetae, a nomadic people east of the Caspian Sea, ruled by a queen named Tomyris.\n\nIn this account she warned him to be content with ruling his own lands. He went ahead. He set a trap, leaving a feast with plenty of wine to be found by part of her army, then fell on the drinkers. Her son Spargapises was captured and afterward took his own life. Tomyris gathered her forces and destroyed the Persian army in a fierce battle. Cyrus died, and she is said to have plunged his head into a skin filled with blood.\n\nIt is a perfect parable about not knowing when to stop, which is exactly why caution is needed. Herodotus wrote about a century later, and he says himself that several stories of the death were told and that he chose the one he found most believable. Other ancient writers disagree. Ctesias has Cyrus fatally wounded in a different campaign, and Xenophon, in a largely fictional portrait, lets him die peacefully at home.\n\nWhat is firmer is that Cyrus died around 530 BC, that his son Cambyses succeeded him and that the empire did not collapse. It went on to take Egypt and lasted two more centuries. Treat the queen's revenge as a memorable story with a historical core of uncertain size."
+   },
+   "image": "media/book-48-laws-47.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Know When to Stop",
+    "ID": "book-48-laws-47",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 47 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-48-laws-47.m4a",
+   "secs": 200
+  },
+  {
+   "id": "book-48-laws-48",
+   "type": "idea",
+   "category": "Books",
+   "title": "Stay Flexible",
+   "hook": "The last law says a fixed shape gives opponents something to aim at, so keep adapting.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "adaptability",
+    "sparta",
+    "ancient greece",
+    "strategy",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 48 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-48-assume-formlessness/"
+    },
+    {
+     "title": "Aristotle on the Spartan constitution (Ancient History Sourcebook)",
+     "url": "https://sourcebooks.web.fordham.edu/ancient/aristotle-sparta.asp"
+    },
+    {
+     "title": "Leuctra (War History)",
+     "url": "https://warhistory.org/2018/09/05/leuktra-leuctra/"
+    },
+    {
+     "title": "Spartan hegemony (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Spartan_hegemony"
+    },
+    {
+     "title": "The decline of Sparta (Classical Quarterly)",
+     "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/decline-of-sparta/DC2A3546CB466B744878B5780ED8B441"
+    }
+   ],
+   "lesson": "Change your methods as facts change, but keep your principles visible. Flexibility without anything fixed looks like unreliability.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 48,
+    "of": 48
+   },
+   "idea": "Stay Flexible",
+   "story": "Greene ends the book with a law that sounds like it could undo the other forty-seven: assume formlessness. A person, army or company with a fixed and visible pattern can be studied, predicted and attacked where it is stiffest. So do not marry one plan. Read the situation as it is now, change your approach when it changes, and do not let rivals see exactly where a jab will hurt.\n\nHis pictures are water, which takes the shape of whatever holds it, and the board game go, where a player surrounds and shifts instead of charging one point. Among his examples are Mao's mobile warfare and T. E. Lawrence's desert raiders, who offered a larger army little to hit.\n\nThere is good sense here. Plans meet surprises. A shop that notices its customers have changed, or a worker who learns a new tool instead of defending the old one, is better placed than someone who treats yesterday's method as part of their identity. Not taking every criticism personally also leaves room to learn from it.\n\nFollowed to the letter, though, formlessness becomes a problem. People need to know what you stand for. A leader who keeps changing shape to avoid being pinned down is hard to trust, and a team cannot plan around fog. Some things should stay rigid, such as promises, honesty and limits you will not cross. Adaptability is a fine quality in methods and a poor one in principles.\n\nIt is also easy to use this law after the fact. Winners can be described as fluid and losers as stiff, whatever they actually did. The test is whether you can name what would make you change course.",
+   "try": "Take one routine you defend by habit. Write what evidence would persuade you to change it, then go check.",
+   "anecdote": {
+    "title": "The city that counted too few",
+    "fromBook": true,
+    "text": "Sparta is Greene's warning case. It organized its whole society around war. Citizen boys went through years of harsh training, grown men ate in shared messes, and a large enslaved population, the helots, did the farming. The result was a feared army, and in 404 BC Sparta defeated Athens.\n\nWinning brought problems the system handled badly. Running an overseas sphere meant governors, garrisons, money and allies who soon resented the new master. In 371 BC at Leuctra, a Theban army used an unusual slanted attack with a heavily weighted wing. Of 700 full Spartan citizens present, about 400 died. Sparta never recovered its old dominance.\n\nOne deeper weakness was numbers. Citizenship was narrow and could be lost by those who could not pay their mess dues. Aristotle, writing later that century, said the land could have supported tens of thousands of soldiers, yet the citizen body had fallen below 1,000.\n\nThe lesson needs some care. Sparta was not simply frozen. It built a navy and took Persian support to beat Athens, which is hardly rigid behavior. Historians also disagree about what mattered most. The scholar G. L. Cawkwell argued that Leuctra was mainly a military defeat by a brilliant opponent, not the result of foolish policy.\n\nStill, a society that would not widen its citizen ranks had little margin when one bad day came. What it refused to change mattered at least as much as how it fought."
+   },
+   "image": "media/book-48-laws-48.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Stay Flexible",
+    "ID": "book-48-laws-48",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 48 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-48-laws-48.m4a",
+   "secs": 209
   },
   {
    "id": "book-48-laws-5",
@@ -16625,6 +17379,566 @@
    "secs": 96
   },
   {
+   "id": "book-revenge-tipping-point-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Overstories",
+   "hook": "Gladwell says places and eras carry stories overhead that quietly shape what people do below.",
+   "year": "2024",
+   "added": "2026-12-26",
+   "tags": [
+    "culture",
+    "stories",
+    "social change",
+    "holocaust",
+    "television",
+    "germany"
+   ],
+   "sources": [
+    {
+     "title": "Revenge of the Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+     "title": "A Television Event (University of Wisconsin)",
+     "url": "https://ous.wisc.edu/2017/04/14/a-television-event/"
+    },
+    {
+     "title": "Holocaust, the series that helped Germany break the silence (Irish Times)",
+     "url": "https://www.irishtimes.com/world/europe/2025/01/27/holocaust-the-1978-tv-series-that-helped-germany-break-the-silence-about-its-past"
+    },
+    {
+     "title": "Review: same method but different result (Irish Times)",
+     "url": "https://www.irishtimes.com/culture/books/review/2024/10/19/revenge-of-the-tipping-point-by-malcolm-gladwell-same-method-but-different-result"
+    }
+   ],
+   "lesson": "Shared stories shape what people treat as normal. Notice them, but test them against rules, incentives and facts.",
+   "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Overstories",
+   "story": "In a forest, the overstory is the top layer of branches, which decides how much light and rain reach everything underneath. Gladwell borrows the word for the large, shared stories of a community or a time. We rarely notice them, yet they shape what seems normal, shameful, possible or unspeakable.\n\nThis goes a step past his first book. There he asked how ideas and behaviors spread. Here he asks why the same spark catches in one place and not another. Part of the answer, he says, is the local overstory. Two cities with similar people and laws can behave very differently because they have absorbed different ideas about how things are done there.\n\nOverstories can also change, sometimes faster than we expect. A television drama, a court case or a news event may give people words for something they had not discussed, and after that the old silence is hard to restore.\n\nThe idea is useful as a question: what does everyone here take for granted? It is weaker as an explanation. An overstory is hard to measure, and it can be named after the outcome to account for almost anything. Money, law, institutions and individual choices also shape behavior. Some reviewers found the book's links between causes and effects more speculative than shown.\n\nSo treat it as a lens, not a law. If you want to know why a workplace tolerates something, listen to the stories people tell about it, then look for harder evidence about rules, rewards and who holds power.",
+   "try": "Write down one thing everyone in your group takes for granted, then ask someone new whether it seems normal.",
+   "anecdote": {
+    "title": "A television series and a long silence",
+    "fromBook": true,
+    "text": "In April 1978 the NBC network broadcast Holocaust, a four-part drama that followed fictional German families, one Jewish and one drawn into the Nazi machine. An estimated 120 million Americans watched. The Nazi murder of six million Jews was well documented, but it had not yet taken the central place in popular memory that it holds now.\n\nThe effect in West Germany, where it aired in January 1979, was striking. About 20 million adults tuned in. Phone lines filled with viewers who had questions, grief or anger. The word \"Holocaust\" entered everyday German, schoolbooks changed, and demand rose for books and documentaries. Months later the parliament abolished the time limit on prosecuting murder, which kept Nazi killers open to trial. In the United States, President Carter set up a commission that led to the national Holocaust museum.\n\nGladwell uses the series to show an overstory shifting: a popular story changed what a society could talk about.\n\nThe show deserves credit with limits. Some survivors and critics objected that it turned atrocity into soap opera. Historians, survivors and earlier trials had been building knowledge for years, so the drama did not start from nothing. The vote on murder prosecutions also had a long political history behind it. A reviewer in the Irish Times faulted Gladwell for giving more attention to the making of the program than to those wider changes. A story can open a door that others have long been pushing."
+   },
+   "image": "media/book-revenge-tipping-point-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Overstories",
+    "ID": "book-revenge-tipping-point-1",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Revenge of the Tipping Point by Malcolm Gladwell (2024), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-revenge-tipping-point-1.m4a",
+   "secs": 214
+  },
+  {
+   "id": "book-revenge-tipping-point-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Superspreaders",
+   "hook": "In some epidemics a small share of people or events account for a very large share of the spread.",
+   "year": "2024",
+   "added": "2026-12-26",
+   "tags": [
+    "epidemics",
+    "covid-19",
+    "public health",
+    "boston",
+    "social change",
+    "science"
+   ],
+   "sources": [
+    {
+     "title": "Revenge of the Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+     "title": "Biogen conference and COVID-19 spread (WBUR)",
+     "url": "https://www.wbur.org/news/2020/12/11/biogen-conference-coronavirus-superspreading-study-mgh"
+    },
+    {
+     "title": "Phylogenetic analysis of SARS-CoV-2 in Boston (Science, via PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7857412"
+    },
+    {
+     "title": "The real revenge of The Tipping Point (Adam Kucharski)",
+     "url": "https://kucharski.substack.com/p/the-real-revenge-of-the-tipping-point"
+    }
+   ],
+   "lesson": "Spread is often uneven, so fix risky conditions first. Guessing which individuals are dangerous is unreliable and can be unfair.",
+   "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Superspreaders",
+   "story": "The first Tipping Point said that a few unusual people can have outsized effects. In the new book Gladwell returns to that idea with harder edges. In an epidemic, he argues, spread is often very uneven. Most infected people pass a disease to few others or none, while a few are behind many cases.\n\nFor airborne infections, part of the difference may lie in bodies. Some people release far more tiny droplets than others when they breathe and speak. Place and timing matter too: a crowded indoor room, a long meeting and a person at the peak of infection make a very different situation from a brief chat outside. Gladwell extends the pattern to social problems, asking whether a very small group is driving far more of the trouble than we assume.\n\nThe core point about uneven transmission is well supported by epidemiology. The trouble starts when it becomes a story about special people. It is usually impossible to know in advance who will emit the most. The mathematician Adam Kucharski, who studies outbreaks, argues that the aerosol data Gladwell relies on do not show a clear enough pattern to pick individuals out, and that infection status matters greatly.\n\nThere is an ethical hazard as well. Labeling someone a superspreader can turn bad luck into blame, and labeling a group can feed prejudice.\n\nThe practical lesson is to target conditions. Better air, staying home when sick and caution with large indoor gatherings protect people without needing to guess which person is the risk.",
+   "try": "When you feel ill, stay home from the crowded meeting. It is the easiest way to avoid being the source.",
+   "anecdote": {
+    "title": "One meeting in Boston",
+    "fromBook": true,
+    "text": "In late February 2020, the biotechnology company Biogen held a two-day meeting for managers at a hotel on the Boston waterfront. The new coronavirus was in the news, but most Americans were still shaking hands and gathering indoors.\n\nAbout 100 people connected with the meeting were found to be infected. They went home to many places, and the virus went with them.\n\nScientists could later follow it because viruses pick up small genetic changes as they spread. A team led by researchers including Jacob Lemieux of Massachusetts General Hospital compared viral genomes from the Boston area. A particular genetic signature marked the cases linked to the conference. It appeared to have arrived in the city around mid-February, spread at the meeting and then traveled widely, to other states and other countries.\n\nThe team's work, published in Science in December 2020, was widely reported as tracing up to about 300,000 cases to the event. That figure is a model-based estimate, not a count of people traced one by one, and the authors noted that the genome samples were not a random picture of the country. It should be read as showing scale, with wide uncertainty.\n\nGladwell treats the meeting as a case where one highly infectious person made an outsized difference. The genetics support a single introduction of that viral lineage. They do not by themselves establish what one person's body did, and nobody deserves blame for attending a work meeting before the danger was widely understood."
+   },
+   "image": "media/book-revenge-tipping-point-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Superspreaders",
+    "ID": "book-revenge-tipping-point-2",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Revenge of the Tipping Point by Malcolm Gladwell (2024), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-revenge-tipping-point-2.m4a",
+   "secs": 215
+  },
+  {
+   "id": "book-revenge-tipping-point-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Magic Third",
+   "hook": "Gladwell argues that a group changes character when a minority grows to about a third of it.",
+   "year": "2024",
+   "added": "2026-12-26",
+   "tags": [
+    "groups",
+    "diversity",
+    "social change",
+    "tokenism",
+    "research",
+    "leadership"
+   ],
+   "sources": [
+    {
+     "title": "Revenge of the Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+     "title": "Chapter on the Magic Third (LitCharts)",
+     "url": "https://www.litcharts.com/lit/revenge-of-the-tipping-point/chapter-4"
+    },
+    {
+     "title": "The magic third rule (Big Think)",
+     "url": "https://bigthink.com/neuropsych/the-magic-third-rule-how-just-one-voice-can-transform-a-group/"
+    },
+    {
+     "title": "Tipping points for social change (University of Pennsylvania)",
+     "url": "https://www.asc.upenn.edu/news-events/news/research-finds-tipping-point-large-scale-social-change"
+    },
+    {
+     "title": "In 1950, Palo Alto's Lawrence Tract (Palo Alto Online)",
+     "url": "https://www.paloaltoonline.com/neighborhoods/2026/02/23/in-1950-palo-altos-lawrence-tract-redefined-who-could-live-where/"
+    },
+    {
+     "title": "How the Lawrence Tract attempted integration (Axios)",
+     "url": "https://www.axios.com/local/san-francisco/2025/02/20/racial-integration-lawrence-tract-black-history-month"
+    },
+    {
+     "title": "Review: same theory, but a bit dreary",
+     "url": "https://uk.style.yahoo.com/revenge-tipping-point-malcolm-gladwell-163002884.html"
+    }
+   ],
+   "lesson": "Being the only one carries extra weight. Aim for real numbers and real influence, but do not treat any ratio as a guarantee.",
+   "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "The Magic Third",
+   "story": "One woman on a board of nine can find that she is treated as the voice of all women. Her ideas may be heard late, or credited to someone else. Gladwell argues that something changes when there are about three. They are no longer a curiosity, they can back one another up and they are heard as individuals with different views. He calls this threshold the magic third.\n\nThe roots are older than the book. The sociologist Rosabeth Moss Kanter studied women who were rare in a company in the 1970s and described the burdens of being a token: constant visibility, pressure to represent a whole group and being squeezed into stereotypes. Gladwell connects findings like this to boardrooms, classrooms and neighborhoods.\n\nThere is support for the broad idea that numbers matter and that lone members carry an extra load. A 2018 experiment led by Damon Centola also found that a committed minority could overturn a group habit, though in that study the threshold was about 25%, and the task was a naming game in small online groups.\n\nThat mismatch is the key caution. Reviewers have objected that Gladwell presents a rough pattern as something close to a universal law. The right number likely depends on the group, the issue, the power held by each side and how people treat one another. A third with no influence may change little.\n\nStill, it is a helpful warning against tokenism. Adding one person and expecting a different culture puts the whole job on that person.",
+   "try": "In your next meeting, notice who is the only one of their kind, and make room for their point to be heard.",
+   "anecdote": {
+    "title": "A neighborhood planned in thirds",
+    "fromBook": true,
+    "text": "In the years after World War II, many American neighborhoods shut out people who were not white, through covenants, lending practices and plain hostility. In Palo Alto, California, a civil rights group called the Fair Play Council tried something different.\n\nWith help from activists including Gerda Isenberg and Josephine Duveneck, and from Paul Lawrence, a Black former Stanford student, members acquired land and planned a small development to be shared roughly in thirds among white, Black and Asian American owners. It opened in 1950. The first households included nine Black, seven white, six Japanese American and one Chinese American family.\n\nThe idea was to prevent the familiar slide in which white residents leave as others arrive. Sellers were encouraged to offer their homes to buyers of the same group, so the balance would hold. Families lived side by side at a time when that was unusual, and the neighborhood and a nearby park were later named for Lawrence.\n\nOver time the balance did not last. Home prices climbed, and by 1980 the tract was mostly white again.\n\nGladwell is interested in the uncomfortable side of this. Holding a ratio means treating buyers differently by race. That can protect integration, and it can also mean telling a family no because of their background. Today's fair housing laws restrict that kind of sorting. The Lawrence Tract shows both a sincere effort and the limits of managing a community by numbers, especially when money changes who can afford to arrive."
+   },
+   "image": "media/book-revenge-tipping-point-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Magic Third",
+    "ID": "book-revenge-tipping-point-3",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Revenge of the Tipping Point by Malcolm Gladwell (2024), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-revenge-tipping-point-3.m4a",
+   "secs": 191
+  },
+  {
+   "id": "book-revenge-tipping-point-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "A Very Few Doctors",
+   "hook": "Gladwell traces the opioid epidemic partly to where a drug maker pushed hardest, and on whom.",
+   "year": "2024",
+   "added": "2026-12-26",
+   "tags": [
+    "opioids",
+    "public health",
+    "purdue pharma",
+    "medicine",
+    "policy",
+    "business"
+   ],
+   "sources": [
+    {
+     "title": "Revenge of the Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/revenge-of-the-tipping-point/9780316581479/?lens=little-brown"
+    },
+    {
+     "title": "Origins of the Opioid Crisis (QJE, via PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272388"
+    },
+    {
+     "title": "Justice Department resolution with Purdue, 2020",
+     "url": "https://www.justice.gov/archives/opa/pr/justice-department-announces-global-resolution-criminal-and-civil-investigations-opioid"
+    },
+    {
+     "title": "Purdue Pharma's criminal sentence, 2026 (OPB)",
+     "url": "https://www.opb.org/article/2026/04/28/oxycontin-maker-purdue-pharma-set-to-dissolve-after-judge-approves-its-criminal-sentence/"
+    },
+    {
+     "title": "Judge approves the Purdue settlement, 2025 (PBS)",
+     "url": "https://www.pbs.org/newshour/nation/judge-formally-approves-opioid-settlement-for-purdue-pharma-and-sackler-family-members-who-own-the-company"
+    },
+    {
+     "title": "Chapter on McKinsey and Purdue (LitCharts)",
+     "url": "https://www.litcharts.com/lit/revenge-of-the-tipping-point/chapter-9"
+    }
+   ],
+   "lesson": "Harm can cluster around a few sources. Look for who is pushing hardest, and support oversight that catches it early.",
+   "book": {
+    "id": "revenge-tipping-point",
+    "title": "Revenge of the Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "A Very Few Doctors",
+   "story": "This lesson pulls Gladwell's ideas together around a very painful case. Purdue Pharma launched the painkiller OxyContin in 1996 and marketed it hard. Gladwell argues that the harm did not fall evenly, and that the unevenness reveals how the epidemic was built.\n\nOne feature is superspreading of a kind. With advice from the consulting firm McKinsey, the company focused its sales effort on its heaviest prescribers, groups it labeled core and super core. Some of those doctors, Gladwell argues, became superspreaders themselves. Another feature is the overstory. Local rules and habits shaped how cautious doctors were before any sales representative arrived.\n\nThe corporate record is serious. In 2020 Purdue pleaded guilty to federal felonies, including conspiracy to defraud the United States and violate drug law, and conspiracy to pay illegal kickbacks. A judge sentenced the company in April 2026. A bankruptcy settlement approved in late 2025 has members of the Sackler family, who owned Purdue, paying up to $7 billion over 15 years. Only the company was charged in that criminal case.\n\nThe limits matter. Purdue was not the only cause. Other manufacturers, distributors and pharmacies played parts, and later waves of deaths were driven by heroin and then illicit fentanyl. Economic hardship and gaps in addiction treatment also mattered. And reining in careless prescribing should not mean abandoning people with severe pain.\n\nThe broader lesson is that an epidemic can be shaped by deliberate choices. When harm clusters around a few sources, those sources deserve close and early attention.",
+   "try": "If you have leftover prescription opioids, take them to a pharmacy or official drug take-back site.",
+   "anecdote": {
+    "title": "Five states with extra paperwork",
+    "fromBook": true,
+    "text": "Before OxyContin appeared, a handful of states required a special form for prescribing the most tightly controlled drugs. The doctor filled it out in three copies, and one went to the state. These were called triplicate programs, and in 1996 five states had them, including California, New York and Texas.\n\nThe rule added hassle and a sense of being watched. Internal Purdue material suggested that the company expected these states to be poor markets and planned to put less effort into them. After launch, OxyContin distribution there was less than half of the level elsewhere.\n\nFour economists, Abby Alpert, William Evans, Ethan Lieber and David Powell, used this as a natural experiment. Before 1996, the triplicate states actually had higher overdose death rates. Soon after, the pattern flipped. Their overdose deaths grew more slowly, and the gap persisted for about two decades. The authors estimate that the other states would have had about 45% fewer opioid overdose deaths from 1996 to 2017 if they had started out like the triplicate states. They also estimate that OxyContin's introduction explains much of the later rise, though they call that an extrapolation.\n\nGladwell uses the states to show how a local barrier can change an epidemic's path. This beats a simple comparison, but it cannot fully separate every difference between states. The authors concluded that the paperwork alone did not seem to explain the gap. They point to the company's lighter marketing as the main driver."
+   },
+   "image": "media/book-revenge-tipping-point-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "A Very Few Doctors",
+    "ID": "book-revenge-tipping-point-4",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Revenge of the Tipping Point by Malcolm Gladwell (2024), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-revenge-tipping-point-4.m4a",
+   "secs": 221
+  },
+  {
+   "id": "book-talking-to-strangers-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Default to Truth",
+   "hook": "We tend to believe people first and doubt them only when the doubts pile too high.",
+   "year": "2019",
+   "added": "2026-12-26",
+   "tags": [
+    "strangers",
+    "trust",
+    "lying",
+    "espionage",
+    "psychology",
+    "fbi"
+   ],
+   "sources": [
+    {
+     "title": "Studies in Intelligence review (CIA)",
+     "url": "https://www.cia.gov/resources/csi/static/TalkingtoStrangers.pdf"
+    },
+    {
+     "title": "Ana Montes: Cuban Spy (FBI)",
+     "url": "https://www.fbi.gov/history/famous-cases/ana-montes-cuba-spy"
+    },
+    {
+     "title": "Gladwell's four mistakes we make with strangers (TED Ideas)",
+     "url": "https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/"
+    },
+    {
+     "title": "Review of Talking to Strangers (Nature)",
+     "url": "https://www.nature.com/articles/d41586-019-02666-6"
+    }
+   ],
+   "lesson": "Believing people is normal and mostly useful. Protect against the rare liar with routine checks, not with suspicion of everyone.",
+   "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Default to Truth",
+   "story": "Gladwell borrows his first big idea from the communication researcher Timothy Levine. It is called truth-default theory. When someone tells us something, we usually do not weigh the odds that it is a lie. We start by believing, and we leave that position only when the doubts grow too strong to explain away.\n\nA small worry is not enough. A colleague's story has a gap, and we fill it: they were tired, I misheard, there must be a reason. Each explanation is reasonable on its own. Together they can carry us a long way past warning signs.\n\nGladwell argues that this is not mere foolishness. Daily life would grind to a halt if we checked every claim from the cashier, the dentist and the neighbor. Liars are rare enough, and trust is useful enough, that believing is normally a good bargain. The price is that a skilled or lucky deceiver can last a long time, as Bernie Madoff did with investors.\n\nThe idea has support in Levine's laboratory work, where people judge truthful statements well and catch lies poorly. But it does not explain everything. Organizations miss warnings for other reasons too, including heavy workloads, loyalty, fear of being wrong and no clear person in charge of following up. Calling all of that a default to truth can let a weak system off the hook.\n\nThe answer is not to suspect everyone. It is to build checks that do not depend on anyone's gut: a second signature, an independent audit, a rule that a concern gets written down and reviewed.",
+   "try": "For one important claim this week, check it with a second source, politely and without accusing anyone.",
+   "anecdote": {
+    "title": "The analyst nobody wanted to doubt",
+    "fromBook": true,
+    "text": "Ana Montes joined the Defense Intelligence Agency in 1985 and became a respected analyst on Cuba. She was already working for Cuba. According to the FBI, officials there had noticed her open opposition to US policy in Central America, and she agreed to help.\n\nHer method was plain. She did not carry documents out. She memorized what she read, typed it up at home and put it on encrypted disks, and she received instructions by shortwave radio. She passed a polygraph.\n\nThere were doubts. Security officials knew her political views. In 1996 a colleague reported suspicions, and a security officer interviewed her. She admitted nothing, and he filed the report. For Gladwell, this is truth default at work: the worry was real, but not large enough to overturn the assumption that a capable colleague was who she seemed.\n\nAbout four years later the same officer learned that the FBI was hunting an unidentified Cuban agent in Washington, and he contacted the Bureau. She was arrested on September 21, 2001, pleaded guilty in 2002 and was sentenced to 25 years.\n\nSome care is needed. A single interview with no hard evidence gave the officer little to act on, and suspicion without proof can ruin innocent careers. The same officer's memory of that interview is also what eventually helped. A doubt that is recorded can matter later, even when it cannot be settled at the time."
+   },
+   "image": "media/book-talking-to-strangers-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Default to Truth",
+    "ID": "book-talking-to-strangers-1",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Talking to Strangers by Malcolm Gladwell (2019), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-talking-to-strangers-1.m4a",
+   "secs": 208
+  },
+  {
+   "id": "book-talking-to-strangers-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Faces Don't Tell",
+   "hook": "We expect feelings to show on the outside, and punish people whose faces do not play along.",
+   "year": "2019",
+   "added": "2026-12-26",
+   "tags": [
+    "strangers",
+    "body language",
+    "judges",
+    "algorithms",
+    "amanda knox",
+    "justice"
+   ],
+   "sources": [
+    {
+     "title": "Gladwell's four mistakes we make with strangers (TED Ideas)",
+     "url": "https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/"
+    },
+    {
+     "title": "Human Decisions and Machine Predictions (NBER)",
+     "url": "https://www.nber.org/papers/w23180"
+    },
+    {
+     "title": "Italy's top court clears Knox (NBC News)",
+     "url": "https://www.nbcnews.com/news/world/top-italian-court-throws-out-amanda-knox-murder-conviction-n423006"
+    },
+    {
+     "title": "Italy's top court upholds slander conviction (RNZ)",
+     "url": "https://www.rnz.co.nz/news/national/539846/amanda-knox-slander-conviction-upheld-by-italy-s-high-court"
+    },
+    {
+     "title": "Review of Talking to Strangers (Nature)",
+     "url": "https://www.nature.com/articles/d41586-019-02666-6"
+    }
+   ],
+   "lesson": "How someone looks while speaking is weak evidence. Judge claims by records, actions and facts that can be checked.",
+   "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Faces Don't Tell",
+   "story": "Gladwell's second idea is that we believe in transparency: the notion that a person's manner is a reliable window on what they feel. We expect the guilty to look shifty, the grieving to weep and the honest to meet our eyes. Actors on television oblige. Real people often do not.\n\nThe result is a particular kind of mistake. Someone who is truthful but awkward looks suspicious. Someone who is lying but warm and steady looks fine. Gladwell draws on Timothy Levine's experiments, in which observers did well with liars who acted the part and badly with those whose behavior did not match the truth about them.\n\nHis most surprising example concerns bail. New York judges see defendants in person before deciding whether to hold them. A team of economists and computer scientists trained a computer model that used case information such as age and record, with no face to look at. In their simulation, following the model could have cut crime by up to about 25% with no more people jailed, or cut the jail population by about 42% with no rise in crime.\n\nThose are striking figures, with limits. They come from a simulation, not a real courtroom switch, and nobody can see what jailed defendants would have done if released. Algorithms can also carry bias from their data, although the authors reported that their rule could reduce the share of Black and Hispanic people jailed.\n\nThe practical point does not require a computer. When a decision matters, give more weight to what a person has done than to how they seem.",
+   "try": "Notice one snap judgment you make from someone's manner, then ask what they have actually done.",
+   "anecdote": {
+    "title": "Amanda Knox",
+    "fromBook": true,
+    "text": "In November 2007 Meredith Kercher, a British student, was murdered in the apartment she shared in Perugia, Italy. Her American roommate, Amanda Knox, was 20. Knox's behavior in the days that followed struck police and reporters as wrong. She was seen kissing her boyfriend, Raffaele Sollecito, near the scene, and she did not grieve in the expected way.\n\nKnox and Sollecito were convicted in 2009, acquitted on appeal in 2011 and convicted again in a retrial. In March 2015 Italy's highest court annulled those convictions and cleared them of the murder. Another man, Rudy Guede, whose DNA was found at the scene, had been convicted of it.\n\nGladwell argues that Knox was mismatched: innocent, but acting in a way people read as guilt. Seeing oddness as evidence helped build a story that the physical evidence did not support.\n\nHer manner was not the only problem. During a long police interrogation she signed statements that wrongly implicated a bar owner, Patrick Lumumba. She said she was pressured. She was convicted of slandering him, and Italy's top court upheld that verdict in January 2025. The forensic work was also sharply criticized, and intense press coverage did its own damage.\n\nSo the case shows more than one failure. Still, it is a clear warning. A strange reaction to a terrible event tells us very little. People in shock laugh, go blank, cling to someone or make jokes, and none of that shows what they did."
+   },
+   "image": "media/book-talking-to-strangers-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Faces Don't Tell",
+    "ID": "book-talking-to-strangers-2",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Talking to Strangers by Malcolm Gladwell (2019), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-talking-to-strangers-2.m4a",
+   "secs": 175
+  },
+  {
+   "id": "book-talking-to-strangers-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Coupling",
+   "hook": "Some behavior that seems to come purely from within is tied closely to a place and a means.",
+   "year": "2019",
+   "added": "2026-12-26",
+   "tags": [
+    "strangers",
+    "mental health",
+    "prevention",
+    "britain",
+    "psychology",
+    "public health"
+   ],
+   "sources": [
+    {
+     "title": "Talking to Strangers, chapter on Sylvia Plath (LitCharts)",
+     "url": "https://www.litcharts.com/lit/talking-to-strangers/chapter-ten-sylvia-plath"
+    },
+    {
+     "title": "Kreitman, The coal gas story, 1976",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/478945/"
+    },
+    {
+     "title": "The Golden Gate Bridge net is saving lives (Psychology Today)",
+     "url": "https://www.psychologytoday.com/us/blog/through-the-fire/202601/the-golden-gate-bridge-net-is-saving-lives"
+    },
+    {
+     "title": "Golden Gate deaths down after net (ABC7)",
+     "url": "https://abc7news.com/post/golden-gate-bridge-deaths-suicide-down-87-installation-prevention-nets-latest-report-says/18445105/"
+    },
+    {
+     "title": "988 Suicide & Crisis Lifeline",
+     "url": "https://988lifeline.org/"
+    }
+   ],
+   "lesson": "A crisis can pass. Putting distance between a person and danger saves lives, and asking someone directly is worth doing.",
+   "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Coupling",
+   "story": "This lesson discusses suicide. If you are struggling, in the US you can call or text 988.\n\nGladwell's third idea is coupling: some behaviors are linked to particular circumstances far more tightly than we expect. We imagine that a person set on self-harm will simply find another way. Often that is not so. A crisis can be bound up with one method or one place, and it can pass.\n\nHis example is Britain. In the early 1960s many homes burned town gas, which contained poisonous carbon monoxide, and in 1962 it accounted for roughly 44% of suicides in England and Wales. The poet Sylvia Plath was among those who died this way, in 1963. Gladwell asks readers not to treat her death as fixed by her art or her character alone.\n\nOver the following years the country changed its gas supply. The psychiatrist Norman Kreitman found that gas suicides fell steeply as the carbon monoxide content fell. Some groups turned to other means, but for many there was no full replacement, and lives were saved.\n\nThe finding is well supported, and it matters: making a dangerous means harder to reach is a recognized form of prevention. Gladwell stretches coupling further, to crime that clusters on a few city blocks. The general point holds, but each case needs its own evidence, and policing tactics cannot be justified by the idea alone.\n\nFor anyone who knows someone in trouble, the lesson is hopeful. Asking directly, staying close and putting distance between a person and danger can make a real difference. So can getting professional help early.",
+   "try": "Save the 988 Lifeline (US) or your local crisis number in your phone, so it is there for you or a friend.",
+   "anecdote": {
+    "title": "A barrier at the Golden Gate",
+    "fromBook": true,
+    "text": "For decades suicide was a grave, recurring problem at the Golden Gate Bridge. Calls for a barrier were turned down again and again. Critics objected to the cost and the look, and many argued that it would be pointless, because people would just go elsewhere.\n\nThe psychologist Richard Seiden had tested that belief. He traced 515 people who had been stopped from jumping between 1937 and 1971. By 1978 only about 6% had died by suicide or in ways that suggested it. The great majority had not. For most, the crisis had not been a permanent state.\n\nOfficials eventually approved steel nets below the walkways, at a total cost of about $224 million. The work was finished in early 2024. The bridge had averaged about 30 deaths a year. There were 8 in 2024, the first full year with the net, and 4 in 2025, with none from June through December.\n\nThose numbers cover a short period, and a few deaths more or less can move the percentages a lot. Follow-up over many years will matter. The direction, though, matches what Britain saw with household gas.\n\nWe are quick to read a single act as the whole truth of a person. A barrier is built on a kinder guess: that someone at their worst moment may well want to be alive later. If that is you, call or text 988 in the US."
+   },
+   "image": "media/book-talking-to-strangers-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Coupling",
+    "ID": "book-talking-to-strangers-3",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Talking to Strangers by Malcolm Gladwell (2019), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-talking-to-strangers-3.m4a",
+   "secs": 217
+  },
+  {
+   "id": "book-talking-to-strangers-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Traffic Stop",
+   "hook": "Gladwell's book begins and ends with a routine stop in Texas that ended in a woman's death.",
+   "year": "2019",
+   "added": "2026-12-26",
+   "tags": [
+    "strangers",
+    "policing",
+    "sandra bland",
+    "race",
+    "texas",
+    "justice"
+   ],
+   "sources": [
+    {
+     "title": "Death of Sandra Bland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Death_of_Sandra_Bland"
+    },
+    {
+     "title": "Perjury charge dropped against trooper (Texas Tribune)",
+     "url": "https://api.texastribune.org/2017/06/28/perjury-charge-dropped-against-trooper-who-arrested-sandra-bland/"
+    },
+    {
+     "title": "Review of Talking to Strangers (Nature)",
+     "url": "https://www.nature.com/articles/d41586-019-02666-6"
+    },
+    {
+     "title": "Review by a criminologist (Cambridge Journal of Evidence-Based Policing)",
+     "url": "https://cina.gmu.edu/wp-content/uploads/2021/02/Talking-to-Strangers_-What-We-Should-Know-About-the-People-We-Dont-Know.pdf"
+    },
+    {
+     "title": "Gladwell's four mistakes we make with strangers (TED Ideas)",
+     "url": "https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/"
+    }
+   ],
+   "lesson": "Training and assumptions shape how strangers meet, but whoever holds more power carries more responsibility for keeping an encounter calm.",
+   "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "The Traffic Stop",
+   "story": "Talking to Strangers is framed by the case of Sandra Bland, a 28-year-old Black woman stopped by a state trooper in Texas in 2015. Gladwell wants to show how every error in the book can meet in one encounter.\n\nThe trooper, in his reading, did not extend ordinary trust. He had been taught to treat small traffic violations as a chance to search for serious crime, and to watch for signs of danger. Bland was upset and irritated. He read that as a threat, a failure of the belief that manner reveals intent. Gladwell traces this style of policing to patrol research in Kansas City that found results in high-crime hot spots, a method later applied far more widely than the evidence supported.\n\nHis conclusion is that strangers deserve caution and humility from us, and that police training which assumes the worst will produce disasters.\n\nCritics say this is incomplete. A reviewer in Nature found it hard to believe the stop would have gone the same way if Bland had been white, and felt the framing as misunderstanding played down race. A criminologist who appears in the book questioned how directly one training approach explains this officer's conduct. An officer also has a power a civilian does not. Calling the event a mutual failure to understand can blur who controlled it and who was responsible for keeping it calm.\n\nBoth things can be weighed. Poor assumptions and poor training can make encounters worse. That does not remove personal responsibility, or the longer history that shapes how Black drivers and police meet.",
+   "try": "When a talk with a stranger turns tense, pause, lower your voice and ask one honest question before reacting.",
+   "anecdote": {
+    "title": "July 10, 2015",
+    "fromBook": true,
+    "text": "Sandra Bland had driven from the Chicago area to Texas, where she was about to start a job at Prairie View A&M University, her alma mater. On July 10, 2015, Trooper Brian Encinia pulled her over for changing lanes without signaling.\n\nThe stop was fairly routine until he asked her to put out her cigarette. She questioned why she should. He ordered her out of the car, she objected, and the exchange quickly grew heated. He drew a stun gun and shouted that he would \"light you up.\" She got out. He arrested her on a charge of assaulting an officer. Video captured much of it.\n\nThree days later, on July 13, she was found dead in her cell at the Waller County jail. Her death was ruled a suicide. Her family pressed hard over how she had been treated and monitored. A grand jury declined to indict jail staff.\n\nIn January 2016 Encinia was indicted for perjury over his written account of why he removed her from the car, and he was fired. The charge was dropped in 2017 when he agreed never to work in law enforcement again. Her mother settled a civil lawsuit for $1.9 million. Texas passed the Sandra Bland Act, which addresses jail safety, mental health and de-escalation training.\n\nThe record shows a minor violation that did not have to become an arrest. Whatever one makes of Gladwell's theory, the person with the badge had many chances to slow things down."
+   },
+   "image": "media/book-talking-to-strangers-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Traffic Stop",
+    "ID": "book-talking-to-strangers-4",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Talking to Strangers by Malcolm Gladwell (2019), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-talking-to-strangers-4.m4a",
+   "secs": 175
+  },
+  {
    "id": "book-thinking-fast-and-slow-1",
    "type": "idea",
    "category": "Books",
@@ -17149,482 +18463,263 @@
    "secs": 184
   },
   {
-   "id": "lesson-st-francis-dam",
+   "id": "history-eastern-state-pen",
    "type": "text",
-   "category": "Lessons",
-   "title": "The Dam That Was Checked That Morning",
-   "hook": "Twelve hours after experts called it safe, the St. Francis Dam broke.",
-   "year": "1928",
-   "added": "2026-12-26",
+   "category": "History",
+   "title": "The Prison Built for Silence",
+   "hook": "Philadelphia tried to reform people by shutting each one away alone.",
+   "year": "1829\u20131971",
+   "added": "2026-12-27",
    "tags": [
-    "st-francis-dam",
-    "mulholland",
-    "engineering",
-    "dam-safety",
-    "los-angeles"
+    "prison",
+    "philadelphia",
+    "solitary-confinement",
+    "architecture",
+    "reform"
    ],
    "sources": [
     {
-     "title": "Smithsonian Magazine: The St. Francis Dam disaster",
-     "url": "https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/"
+     "title": "Eastern State Penitentiary: History overview",
+     "url": "https://www.easternstate.org/sites/easternstate/files/inline-files/ESP-history-overview.pdf"
     },
     {
-     "title": "J. David Rogers: The 1928 St. Francis Dam Failure",
-     "url": "https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf"
+     "title": "Smithsonian Magazine: Eastern State Penitentiary, A Prison With a Past",
+     "url": "https://www.smithsonianmag.com/history/eastern-state-penitentiary-a-prison-with-a-past-14274660/"
     },
     {
-     "title": "Association of State Dam Safety Officials case study",
-     "url": "https://damfailures.org/case-study/st-francis-dam-california-1928"
+     "title": "The Public Domain Review: The Silent Treatment",
+     "url": "https://publicdomainreview.org/essay/silent-treatment"
     },
     {
-     "title": "California DWR: History of the Division of Safety of Dams",
-     "url": "https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History"
+     "title": "Victorian Web: Dickens on the Eastern Penitentiary",
+     "url": "https://victorianweb.org/victorian/authors/dickens/pva/pva344.html"
     },
     {
-     "title": "Wikipedia: William Mulholland",
-     "url": "https://en.wikipedia.org/wiki/William_Mulholland"
+     "title": "Eastern State: Al Capone's cell",
+     "url": "https://www.easternstate.org/node/358"
+    },
+    {
+     "title": "Smithsonian Magazine: Capone's cell and roommate",
+     "url": "https://www.smithsonianmag.com/smart-news/al-capones-philadelphia-prison-cell-complete-roommates-cot-opens-public-180972105/"
     }
    ],
-   "lesson": "Experience is not a substitute for a second opinion. The bigger the consequences, the less any one person's judgment should stand unchecked.",
+   "lesson": "Good intentions do not make a treatment kind. Judge a reform by what it does to the people inside it, not only by what its designers hoped.",
    "meta": {
-    "Story": "The Dam That Was Checked That Morning",
-    "ID": "lesson-st-francis-dam",
-    "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Lessons",
+    "Story": "The Prison Built for Silence",
+    "ID": "history-eastern-state-pen",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_St._Francis_Dam.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Man_pointing_at_crack_in_Saint_Francis_Dam_after_its_collapse.jpg); Wikimedia \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:St._Francis_Dam_site_dike_and_landslide.jpg)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2019688808/); Library of Congress (https://www.loc.gov/item/2019689518/); Library of Congress (https://www.loc.gov/item/2019688804/); Library of Congress (https://www.loc.gov/item/2014648406/)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
    },
    "gallery": [
     {
-     "src": "media/lesson-st-francis-dam-0.jpg",
-     "caption": "One section of the St. Francis Dam still standing after the 1928 flood.",
+     "src": "media/history-eastern-state-pen-0.jpg",
+     "caption": "Cellblock 7, with two tiers of cells under a vaulted, skylit ceiling.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2019688808/"
      }
     },
     {
-     "src": "media/lesson-st-francis-dam-1.jpg",
-     "caption": "The dam and its full reservoir before the collapse.",
+     "src": "media/history-eastern-state-pen-1.jpg",
+     "caption": "From the air, the cellblocks spread from a central hub inside the walls.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:The_St._Francis_Dam.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2019689518/"
      }
     },
     {
-     "src": "media/lesson-st-francis-dam-2.jpg",
-     "caption": "A man points to a crack in the dam's concrete after the collapse.",
+     "src": "media/history-eastern-state-pen-2.jpg",
+     "caption": "A crumbling cell, lit by one narrow skylight.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Man_pointing_at_crack_in_Saint_Francis_Dam_after_its_collapse.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2019688804/"
      }
     },
     {
-     "src": "media/lesson-st-francis-dam-3.jpg",
-     "caption": "The dam site in 2009, with the old landslide scar on the hillside.",
+     "src": "media/history-eastern-state-pen-3.jpg",
+     "caption": "The castle-like front of the new penitentiary, in an early 1830s lithograph.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_site_dike_and_landslide.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014648406/"
      }
     }
    ],
    "body": [
-    "On the morning of March 12, 1928, the most famous water engineer in Los Angeles stood on a dam in San Francisquito Canyon, looked at a leak, and decided it was safe. About twelve hours later, the dam was gone.",
-    "The engineer's name was William Mulholland. He had built the great aqueduct that brought water to a fast-growing city, and people trusted him completely. The St. Francis Dam was one of his projects. It stood about 200 feet high, north of Los Angeles, and held back more than 12 billion gallons of water. Along the way, the dam had been raised twice, by 10 feet each time, to store even more. Its base was not widened to match.",
-    "That morning the dam keeper, Tony Harnischfeger, reported muddy water coming from a leak. Muddy water can mean a dam's foundation is washing away. Mulholland and his assistant drove out, studied it, and found that the water ran clear where it came out. They blamed the mud on nearby construction. Then they went back to the city.",
-    "Just before midnight, the dam broke. A wall of water tore down the canyon and into the Santa Clara River valley, taking homes, farms, and sleeping families with it. People downstream had little or no warning. A widely cited count is 432 dead, though sources differ and the true number was surely higher, because many migrant workers were never counted. Of the listed victims, 179 were never found. Harnischfeger was among them.",
-    "At the coroner's inquest, Mulholland did not hide. \"On occasion like this, I envy the dead,\" he said. He also told the room not to blame anyone else, but to fasten it on him. The jury found serious errors of judgment, but no crime. Mulholland retired that November, his reputation broken.",
-    "What went wrong was mostly underground. One side of the dam rested on a weak, flaky rock called mica schist, the other on crumbly sandstone. Later study showed that the schist side was part of an ancient landslide, which the reservoir woke up. Water could also push upward under the dam, and only the central section had wells to relieve that pressure. Much of the geology was poorly understood in the 1920s. That is exactly why it helps to have more than one expert looking.",
-    "The inquest jury offered one sentence that outlived the case: a great dam should never be left to the sole judgment of one man. California acted quickly. In August 1929, the state created a dam safety program. Engineers working for the state now had to review dam plans, examine dams already built, and watch over construction and upkeep.",
-    "That is the quiet legacy of a terrible night. Today, a second set of eyes on a dam is not an insult to the first. It is the rule. Mulholland was skilled, experienced, and sincere, and he was still wrong about the ground beneath his feet."
+    "In October 1829, a farmer named Charles Williams walked into a new prison in Philadelphia with a hood over his head. He had been sentenced to two years for theft. He could not see the halls or the other doors. He was Prisoner Number One at Eastern State Penitentiary, and the hood was part of the plan.",
+    "Most of what happened next was silence. Williams had his own cell, and he was meant to stay in it, apart from everyone else. He worked there, making shoes. This was called the Pennsylvania System, and it was shaped by Quaker ideas. The reformers hoped that a person left alone with work, a Bible and a quiet mind would think over the past and become sorry. The very word penitentiary comes from penitence.",
+    "In some ways the cells were remarkably advanced. They had central heating, running water and a flush toilet. A skylight in the ceiling, sometimes called the Eye of God, let in daylight. Early cells even had a private exercise yard, so a man could get fresh air without meeting his neighbor. But privacy went only so far. Guards wore socks over their boots to muffle their steps, and a peephole in each door meant a man never knew when someone was watching him.",
+    "The building was just as deliberate. A British-born architect, John Haviland, set seven long cellblocks around a central hub, like spokes on a wagon wheel. From the middle, a guard could look down the corridors. Outside, high walls and castle-like towers warned the city what lay within. The idea traveled. Over the next century, more than 300 prisons around the world were based on this plan.",
+    "Visitors came to see the experiment. One of them, in 1842, was the English novelist Charles Dickens. He did not admire it. The system, he wrote, was one of rigid and hopeless solitary confinement, and \"I believe it, in its effects, to be cruel and wrong.\" He accepted that the people running it might mean well. His point was that they did not understand what long isolation could do to a mind.",
+    "The pure version did not last. In time, prisoners shared cells and worked together. Group workshops crept in as well, and in 1913 the prison officially gave up the system of solitude.",
+    "The most famous inmate arrived later. Al Capone was arrested in Philadelphia in May 1929 for carrying an unlicensed revolver. He got a year, and served about eight months here. A newspaper described a luxurious cell with fine furniture and a radio playing. Another account said it was far from the fanciest in the building. The museum has recreated the cell, complete with a roommate's cot, but curators are not certain which cell was really his.",
+    "The prison closed in 1971. It sat empty for years while plaster fell and trees took root inside. Today it is a museum, open for tours since 1994. You can stand in a cell, look up at the narrow skylight, and ask the question its builders thought they had answered."
    ],
    "minutes": 2,
-   "audio": "media/lesson-st-francis-dam.m4a",
-   "secs": 191
+   "audio": "media/history-eastern-state-pen.m4a",
+   "secs": 174
   },
   {
-   "id": "history-pantheon",
+   "id": "inv-mallard-record",
    "type": "text",
-   "category": "History",
-   "title": "The Concrete Dome That Never Fell",
-   "hook": "No steel holds up Rome's Pantheon. It has stood for about 1,900 years.",
-   "year": "c. 125 AD",
-   "added": "2026-12-26",
+   "category": "Inventions",
+   "title": "Mallard's Two Miles a Minute",
+   "hook": "A brake test, a long downhill, and a steam record that still stands.",
+   "year": "1938",
+   "added": "2026-12-27",
    "tags": [
-    "pantheon",
-    "rome",
-    "roman-concrete",
-    "architecture",
+    "railways",
+    "steam",
+    "speed-record",
+    "gresley",
     "engineering"
    ],
    "sources": [
     {
-     "title": "Wikipedia: Pantheon, Rome",
-     "url": "https://en.wikipedia.org/wiki/The_Pantheon"
+     "title": "Science Museum Group: Locomotive Mallard",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co205732"
     },
     {
-     "title": "PBS Building Big: Pantheon",
-     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html"
+     "title": "Science Museum blog: Mallard 75",
+     "url": "https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record"
     },
     {
-     "title": "MIT News: Why was Roman concrete so durable?",
-     "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+     "title": "Wikipedia: LNER 4468 Mallard",
+     "url": "https://en.wikipedia.org/wiki/LNER_4468_Mallard"
     }
    ],
-   "lesson": "Durable work often comes from small, patient choices, like putting strength where the load is and removing weight where it isn't needed.",
+   "lesson": "A record is often the sum of small improvements plus one well-chosen day. It also pays to be honest about what your instruments really showed.",
    "meta": {
-    "Story": "The Concrete Dome That Never Fell",
-    "ID": "history-pantheon",
-    "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 History",
+    "Story": "Mallard's Two Miles a Minute",
+    "ID": "inv-mallard-record",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
     "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Piranesi04.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg)",
+    "Images": "1 real photo / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
    },
    "gallery": [
     {
-     "src": "media/history-pantheon-0.jpg",
-     "caption": "Looking up at the coffered dome and the open oculus.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg"
-     }
-    },
-    {
-     "src": "media/history-pantheon-1.jpg",
-     "caption": "The front still carries Agrippa's name. The dome rises behind it.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg"
-     }
-    },
-    {
-     "src": "media/history-pantheon-2.jpg",
-     "caption": "An 18th century etching of the Pantheon by Piranesi.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Piranesi04.jpg"
-     }
-    },
-    {
-     "src": "media/history-pantheon-3.jpg",
-     "caption": "The open oculus at the top, about 30 feet across.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg"
-     }
-    }
-   ],
-   "body": [
-    "In the middle of Rome there is a building with a hole in its roof, and when it rains, it rains inside. The hole is not damage. It was designed that way about 1,900 years ago, and the roof around it is still standing.",
-    "This is the Pantheon. A first temple with that name was put up by Marcus Agrippa, a close ally of the emperor Augustus. It later burned. The building you see today went up under the emperor Hadrian and was finished around 125 AD. Yet the words across the front still name Agrippa. Hadrian's builders kept Agrippa's name, so the front honors a man who had been dead for well over a century.",
-    "The wonder is overhead. The dome is 142 feet across. The distance from the floor to the top is also 142 feet, so a giant ball would fit neatly inside. It is made of concrete with no steel bars to hold it together. Today it is still the largest unreinforced concrete dome in the world.",
-    "Concrete like that should be in danger of crushing itself. The builders fought the weight step by step. Near the bottom, they made the dome very thick, about 20 feet, and mixed in heavy stone. Higher up they switched to broken tile and then to lighter volcanic rock, including pumice, which is so full of bubbles that some pieces can float. At the top, the shell is only a few feet thick.",
-    "They also carved away what they did not need. Five rings of square hollows, called coffers, cover the inside. They look like decoration, and they are, but they also remove weight. Then there is the oculus, the round opening at the top, about 30 feet wide. It takes away the heaviest possible spot to build, the very crown, and lets in a moving circle of sunlight. The floor below is gently sloped, with small drains for the rain.",
-    "Then there is the concrete itself. In 2023, a team led by researchers at MIT studied Roman concrete from an old town wall at Privernum, in Italy. Small white lumps of lime, long written off as sloppy mixing, turned out to be useful. When cracks formed and water got in, the lime could dissolve and reseal them. In lab tests, cracked samples made this way closed up within about two weeks. The team did not test the Pantheon's dome, so how much this helped it is still an open question.",
-    "Use helped too. In 609 the temple was consecrated as a Christian church, and a building in use tends to get repaired. It lost bronze and other treasures over the centuries. The bronze roof tiles were carried off in the 600s, and popes later added lead to protect the roof. The dome itself stayed put.",
-    "Other Roman buildings were quarried for stone or left to fall. This one kept a job. So stand under it on a rainy day and watch the water fall through the light. Nothing up there is holding the dome together except its shape, its materials, and some very careful thinking."
-   ],
-   "minutes": 2,
-   "audio": "media/history-pantheon.m4a",
-   "secs": 164
-  },
-  {
-   "id": "geo-erie-canal",
-   "type": "text",
-   "category": "Geography",
-   "title": "The Ditch That Made New York",
-   "hook": "Critics laughed at Clinton's Ditch. Then it rewired a whole country.",
-   "year": "1817\u20131825",
-   "added": "2026-12-26",
-   "tags": [
-    "erie-canal",
-    "new-york",
-    "canals",
-    "transportation",
-    "trade"
-   ],
-   "sources": [
-    {
-     "title": "Erie Canalway National Heritage Corridor: History",
-     "url": "https://www.eriecanalway.org/learn/history-culture"
-    },
-    {
-     "title": "HISTORY: Erie Canal",
-     "url": "https://www.history.com/topics/landmarks/erie-canal"
-    },
-    {
-     "title": "HISTORY: How the Erie Canal was built",
-     "url": "https://www.history.com/articles/erie-canal-construction-engineering-labor"
-    },
-    {
-     "title": "EBSCO Research Starters: Erie Canal opens",
-     "url": "https://ebsco.com/research-starters/history/erie-canal-opens"
-    },
-    {
-     "title": "HISTORY: Erie Canal opens",
-     "url": "https://www.history.com/this-day-in-history/october-26/erie-canal-opens"
-    },
-    {
-     "title": "Erie Canal Society pages: Lockport",
-     "url": "https://mail.eriecanal.org/Lockport-1.html"
-    }
-   ],
-   "lesson": "A link that makes moving things far cheaper can change where people live and which places grow. Projects mocked as folly deserve a look at the numbers.",
-   "meta": {
-    "Story": "The Ditch That Made New York",
-    "ID": "geo-erie-canal",
-    "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Geography",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Erie_canal_lockport_c1855.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:ErieCanalMap.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:(View_on_the_Erie_Canal.)_(3990756054).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Flight_of_five_at_Lockport.JPG)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
-   },
-   "gallery": [
-    {
-     "src": "media/geo-erie-canal-0.jpg",
-     "caption": "The canal locks at Lockport, in an engraving from about 1855.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Erie_canal_lockport_c1855.jpg"
-     }
-    },
-    {
-     "src": "media/geo-erie-canal-1.jpg",
-     "caption": "The present route of the Erie Canal across New York.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:ErieCanalMap.jpg"
-     }
-    },
-    {
-     "src": "media/geo-erie-canal-2.jpg",
-     "caption": "\"View on the Erie Canal,\" a watercolor by John William Hill, about 1830.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:(View_on_the_Erie_Canal.)_(3990756054).jpg"
-     }
-    },
-    {
-     "src": "media/geo-erie-canal-3.jpg",
-     "caption": "Water spills down the old flight of five locks at Lockport today.",
+     "src": "media/inv-mallard-record-0.jpg",
+     "caption": "Mallard, in its streamlined blue casing, outside the National Railway Museum in York.",
      "credit": {
       "label": "Wikimedia \u00b7 CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Flight_of_five_at_Lockport.JPG"
+      "url": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
      }
     }
    ],
    "body": [
-    "In 1817, New York State started digging a ditch 363 miles long. There were no power shovels, no dynamite, and almost no trained engineers in the whole country. Critics had a name for it: Clinton's Ditch.",
-    "The Clinton was DeWitt Clinton, the governor who pushed the idea. The problem he wanted to solve was the Appalachian Mountains. Farmers west of them could grow plenty of food, but hauling it east by wagon was slow and painfully expensive. New York had something rare: a mostly low path from the Hudson River to the Great Lakes. A canal along it could tie Albany to Buffalo on Lake Erie.",
-    "The men in charge learned as they went. Two of the chief engineers were lawyers who had picked up surveying. Workers cut through forests and swamps with axes, shovels, animals, and black powder. They invented tools along the way, including a crank that could pull down trees and a machine that ripped out stumps. Many later crews were Irish immigrants. In the swamps, malaria sickened and killed many of them. At the time it was called Genesee fever. Even so, the job was finished in eight years.",
-    "The canal was small by modern standards, just 4 feet deep and 40 feet wide. But it had to climb. It used 83 locks, water-filled chambers that raise and lower boats. Locks also needed mortar that would harden under water. Engineers found local limestone that did the job cheaply. The hardest spot was a high rock ridge near the western end, part of the same escarpment that Niagara Falls pours over. There, crews blasted through solid stone and built a stairway of five locks that lifted boats about 60 feet. The town that grew up around them is still called Lockport.",
-    "On October 26, 1825, a boat named the Seneca Chief left Buffalo with Governor Clinton aboard. Cannons placed along the route fired one after another to pass the news east. When the boat reached the Atlantic, Clinton poured in a keg of Lake Erie water. People called it the Wedding of the Waters.",
-    "Passengers noticed the change too. A packet boat could carry them from Albany to Buffalo in about five days, compared with roughly two weeks by stagecoach.",
-    "Then the money arrived. The canal had cost more than $7 million, an enormous sum then. Within a few years, tolls brought in over $1 million a year. The cost of shipping goods fell to about one-tenth of what it had been, by common estimates, and the trip took far less time.",
-    "Grain and timber flowed east. Tools, cloth, and settlers flowed west, helping to fill towns across the Great Lakes region. At the bottom of the route sat New York City, where river met ocean. Its population quadrupled between 1820 and 1850, and it became the country's great center of trade.",
-    "Railroads later took much of the freight, and today the canal mostly carries pleasure boats. But the map it shaped is still there. Look at the string of cities from New York to Buffalo, and you are looking at the line of Clinton's Ditch."
+    "On a summer Sunday in 1938, a blue locomotive came racing down a long English hill. Its crew were driving their coal-burning machine faster than anyone had ever recorded a steam engine going. By the time they eased off, something inside the engine had grown dangerously hot.",
+    "The locomotive was Mallard, built for the London and North Eastern Railway. Its designer, Sir Nigel Gresley, had created a class of engines called the A4, meant for fast express trains. They looked like nothing else. A smooth, curved casing covered the front, shaped to slip through the air. The design was tested in a wind tunnel, and a scale model helped engineers stop smoke from drifting into the driver's view. Mallard also had a newer double chimney, which helped the engine get rid of exhaust more freely. An engine that breathes easily can burn its fire harder, and a harder fire makes more steam.",
+    "On July 3, 1938, the railway was running brake tests on the line south of Grantham. Behind Mallard were seven coaches, one of them a dynamometer car, a rolling laboratory that traced speed on rolls of paper. At the controls was driver Joseph Duddington, with fireman Thomas Bray shoveling coal. This was hard, hot work. A steam engine at full effort is only as strong as the fire in front of the fireman, and only as fast as the crew can keep it fed.",
+    "The place was Stoke Bank, a long downhill stretch where a fast engine could gather itself. Gravity gave the train some help, which is worth remembering when comparing records. Speed climbed past 100 miles per hour and kept going. The target was a German locomotive that had reached 124.5 miles per hour two years earlier.",
+    "For a brief moment, the paper showed 126 miles per hour, more than two miles a minute. The railway at first claimed only 125, and Gresley did not trust the highest peak. Later readings, and the plaques fitted to the engine in 1948, settled on 126. Some modern analysts still argue that 124 is the safest figure for a sustained speed.",
+    "The cost showed quickly. A bearing on the middle connecting rod, called the big end, overheated. It carried a small capsule of aniseed oil that released its strong smell as a warning. The crew slowed down and nursed Mallard to Peterborough. The engine went on to Doncaster for repair.",
+    "Duddington believed it could have reached 130. Gresley reportedly planned another attempt for September 1939, but war broke out, and it never happened. So the Sunday run of 1938 became the last word.",
+    "No steam locomotive has officially beaten that mark. Mallard was one of 35 A4s, and only six survive. It now rests at the National Railway Museum in York, and a plaque on its side states the claim plainly. It marks the day when coal, water and careful design carried a train faster than steam had been recorded going."
    ],
    "minutes": 2,
-   "audio": "media/geo-erie-canal.m4a",
-   "secs": 198
+   "audio": "media/inv-mallard-record.m4a",
+   "secs": 173
   },
   {
-   "id": "inv-beach-pneumatic-subway",
+   "id": "inv-rainhill-trials",
    "type": "text",
    "category": "Inventions",
-   "title": "The Secret Subway Under Broadway",
-   "hook": "In 1870, New Yorkers found a subway car pushed by a giant fan.",
-   "year": "1868\u20131912",
-   "added": "2026-12-26",
+   "title": "The Race That Chose the Locomotive",
+   "hook": "In 1829, a railway held a contest to decide what should pull its trains.",
+   "year": "1829\u20131830",
+   "added": "2026-12-27",
    "tags": [
-    "subway",
-    "new-york",
-    "alfred-beach",
-    "pneumatic",
-    "invention"
+    "railways",
+    "steam",
+    "stephenson",
+    "engineering",
+    "competition"
    ],
    "sources": [
     {
-     "title": "PBS American Experience: New York Underground, the secret subway",
-     "url": "https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html"
+     "title": "Science Museum Group: Stephenson's Rocket",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive"
     },
     {
-     "title": "Wikipedia: Beach Pneumatic Transit",
-     "url": "https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit"
+     "title": "Wikipedia: Rainhill trials",
+     "url": "https://en.wikipedia.org/wiki/Rainhill_trials"
     },
     {
-     "title": "HISTORY: New York City subway opens",
-     "url": "https://www.history.com/this-day-in-history/october-27/new-york-city-subway-opens"
+     "title": "Wikipedia: Stephenson's Rocket",
+     "url": "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket"
+    },
+    {
+     "title": "Wikipedia: Opening of the Liverpool and Manchester Railway",
+     "url": "https://en.wikipedia.org/wiki/Opening_of_the_Liverpool_and_Manchester_Railway"
     }
    ],
-   "lesson": "A working demonstration can win the public, but a big idea still needs permission, money and timing.",
+   "lesson": "A fair test with clear rules can settle what argument cannot. The winner was not just fast; it was the one that kept going.",
    "meta": {
-    "Story": "The Secret Subway Under Broadway",
-    "ID": "inv-beach-pneumatic-subway",
-    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Story": "The Race That Chose the Locomotive",
+    "ID": "inv-rainhill-trials",
+    "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Inventions",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_3.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2021651324/); Library of Congress (https://www.loc.gov/item/2022647607/); Library of Congress (https://www.loc.gov/item/2006678627/); Library of Congress (https://www.loc.gov/item/2006678628/)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
    },
    "gallery": [
     {
-     "src": "media/inv-beach-pneumatic-subway-0.jpg",
-     "caption": "The station, tunnel entrance and round passenger car.",
+     "src": "media/inv-rainhill-trials-0.jpg",
+     "caption": "An old illustration of Rocket beside the road, drawing onlookers.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2021651324/"
      }
     },
     {
-     "src": "media/inv-beach-pneumatic-subway-1.jpg",
-     "caption": "\"Passenger-car coming in,\" from Frank Leslie's newspaper, February 1870.",
+     "src": "media/inv-rainhill-trials-1.jpg",
+     "caption": "A later parade float carries a version of Rocket past a packed grandstand.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2022647607/"
      }
     },
     {
-     "src": "media/inv-beach-pneumatic-subway-2.jpg",
-     "caption": "Inside the passenger car, from an 1872 company booklet.",
+     "src": "media/inv-rainhill-trials-2.jpg",
+     "caption": "Passenger trains on the Liverpool and Manchester, in a German print of about 1831.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_3.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006678627/"
      }
     },
     {
-     "src": "media/inv-beach-pneumatic-subway-3.jpg",
-     "caption": "Scientific American's 1870 plan of the station, blower and tunnel.",
+     "src": "media/inv-rainhill-trials-3.jpg",
+     "caption": "Freight and livestock trains on the same line, in a companion print.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006678628/"
      }
     }
    ],
    "body": [
-    "In February 1870, New Yorkers walked into a basement across from City Hall and found a room that should not have existed. It had chandeliers, a grand piano, and a fountain with goldfish. Beyond it sat a round subway car, waiting in a round tunnel.",
-    "The man behind it was Alfred Ely Beach, an inventor and publisher of the magazine Scientific American. New York's streets were jammed with wagons and horsecars, and Beach had been talking about going underground since 1849. His idea was to skip both horses and smoky steam engines. A huge fan would push a snug car through a tube, much like a cork in a pipe. In 1867 he showed a version at a fair in New York. It was a tube about 6 feet wide and 100 feet long, hung above ground, and it carried a car with ten people from one end to the other.",
-    "Getting permission was the hard part. William \"Boss\" Tweed, who ran the city's political machine, would not back it. So Beach described his project as tubes for moving mail. Then, from the basement of a rented store, his crew quietly dug something big enough for people. They used a tunneling shield, a protective frame pushed forward as the men dug, so the busy street above could stay open. The digging took only 58 days.",
-    "Then came the surprise opening, about a year after work began. The line was tiny. It ran about 300 feet, roughly one block, from Warren Street to Murray Street. A giant blower, nicknamed the Western Tornado, puffed the car down the track. Then it was reversed, and the suction pulled the car back.",
-    "The car could hold 22 people, and it ran smoothly with no smoke, no sparks, and no horses. People loved it. A ride cost 25 cents, and Beach gave the money to a charity for soldiers' and sailors' orphans. More than 400,000 rides were taken. For many New Yorkers, it was proof that a train under Broadway would not bring the street crashing down.",
-    "Beach wanted to stretch the line about five miles, up to Central Park. Tweed blocked him. After Tweed fell from power, the state finally approved the plan in 1873. It was too late. That year a financial panic struck, investors pulled back, and the little subway closed. Nobody knows whether air power could have worked on a full city line. Moving long, heavy, crowded trains that way would have been far harder than moving one car.",
-    "Beach died in 1896. The tunnel stayed sealed and largely forgotten. Then, in 1912, workers building a new subway line broke into it. They found what was left of Beach's railway, including the tunneling shield and the car, though accounts differ on how well the car had survived. The fountain had long since run dry.",
-    "New York's first true subway had opened in 1904, running on electricity. Beach did not get to build it. But decades earlier, he had let ordinary people sit down underground, ride in comfort, and believe it could be done."
+    "In October 1829, thousands of people gathered beside a mile of new track near the English village of Rainhill. Bands played. They had come to watch machines compete for a job that did not yet really exist: hauling trains between two great cities.",
+    "The Liverpool and Manchester Railway was nearly built, but its directors had not settled what would move the cars. One plan was to use stationary engines that pulled them along with cables. George Stephenson argued for moving steam engines, called locomotives. So the company offered a prize of 500 pounds and set rules. An engine had to haul three times its own weight, cover 35 miles in repeated trips, and average at least 10 miles per hour.",
+    "Ten machines were entered, but only five were ready. One, the Cycloped, was powered by a horse walking inside it, and it soon dropped out. Perseverance had been damaged on the way and was too slow. The real contest came down to three.",
+    "Novelty, light and quick, was the crowd's favorite. It reached 28 miles per hour on the first day. Then a boiler pipe failed. Sans Pareil, built by Timothy Hackworth, was strong but over the weight limit, and it stopped when a cylinder cracked. The railway thought enough of it to buy it anyway.",
+    "That left Rocket, built by Robert Stephenson's works in Newcastle. It finished the test, the only entry that did, averaging about 12 miles per hour and reaching 30. Its secret was heat. Instead of one big flue, the boiler had 25 copper tubes carrying hot gas through the water, so much more heat got in. Around the fire itself sat a double-walled box filled with water, soaking up still more warmth. The exhaust steam was blown up the chimney, which pulled air hard through the fire. The faster the engine worked, the fiercer the fire burned. The railway's treasurer, Henry Booth, is believed to have suggested the tubes, and he shared the prize with the Stephensons.",
+    "The Stephensons won the contract to build engines for the line. Within a year, it opened.",
+    "The day, September 15, 1830, turned to tragedy. At a stop called Parkside, a member of Parliament named William Huskisson got down from the Duke of Wellington's train to greet the Duke. Rocket approached on the other track. Huskisson could not get clear, and his leg was crushed. He died that evening. It was a hard first lesson: people did not yet know how to judge the speed of a train. The trains went on to Manchester, and regular passenger service began the next afternoon.",
+    "Rocket was soon outclassed. It was heavily rebuilt within 18 months and set aside within ten years. In 1862, incomplete and worn, it went to a museum in London. The old winner survives, and you can see it today at the National Railway Museum. What remains is a reminder that the contest at Rainhill did more than pick one engine. It showed a watching crowd, and the companies that came after, that a machine carrying its own fire could do the work."
    ],
    "minutes": 2,
-   "audio": "media/inv-beach-pneumatic-subway.m4a",
-   "secs": 174
-  },
-  {
-   "id": "animal-bison-comeback",
-   "type": "text",
-   "category": "Animals",
-   "title": "The Bison That Rode a Train Home",
-   "hook": "In 1907, New York City sent bison back to the Plains.",
-   "year": "1872\u2013today",
-   "added": "2026-12-26",
-   "tags": [
-    "bison",
-    "conservation",
-    "yellowstone",
-    "oklahoma",
-    "wildlife"
-   ],
-   "sources": [
-    {
-     "title": "National Park Service: Yellowstone bison management",
-     "url": "https://www.nps.gov/yell/learn/historyculture/bison-management.htm"
-    },
-    {
-     "title": "National Park Service: National mammal",
-     "url": "https://www.nps.gov/articles/bison-bellows-5-12-16.htm"
-    },
-    {
-     "title": "National Park Service: Wichita Mountains bison",
-     "url": "https://www.nps.gov/articles/bison-bellows-4-28-16.htm"
-    },
-    {
-     "title": "Oklahoma Historical Society: Wichita Mountains",
-     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=WI003"
-    },
-    {
-     "title": "Smithsonian NMAI: Return of a national icon",
-     "url": "https://www.smithsonianmag.com/blogs/national-museum-american-indian/2022/09/13/return-national-icon/"
-    },
-    {
-     "title": "Wildlife Conservation Society: Bison",
-     "url": "https://www.wcs.org/our-work/species/bison"
-    }
-   ],
-   "lesson": "A species can be pulled back from the edge when a few people protect the remnant early, but recovery is slow and never fully finished.",
-   "meta": {
-    "Story": "The Bison That Rode a Train Home",
-    "ID": "animal-bison-comeback",
-    "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Animals",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Bison,_Wichita_Mountains_Wildlife_Refuge,_SW_Oklahoma,_U.S.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bison_herd_(7545258246).jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
-   },
-   "gallery": [
-    {
-     "src": "media/animal-bison-comeback-0.jpg",
-     "caption": "A bison grazes in Yellowstone National Park.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg"
-     }
-    },
-    {
-     "src": "media/animal-bison-comeback-1.jpg",
-     "caption": "Bison skulls waiting to be ground into fertilizer, 1892.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg"
-     }
-    },
-    {
-     "src": "media/animal-bison-comeback-2.jpg",
-     "caption": "A bison at Oklahoma's Wichita Mountains refuge, where 15 arrived in 1907.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Bison,_Wichita_Mountains_Wildlife_Refuge,_SW_Oklahoma,_U.S.jpg"
-     }
-    },
-    {
-     "src": "media/animal-bison-comeback-3.jpg",
-     "caption": "A herd in Yellowstone's Little America Flat, 2005.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Bison_herd_(7545258246).jpg"
-     }
-    }
-   ],
-   "body": [
-    "In 1907, a shipment of wild animals left New York City by train, bound for Oklahoma. The passengers were 15 bison from the Bronx Zoo. They were going home to a land where their kind had nearly vanished.",
-    "Not long before, bison had numbered in the tens of millions. They ranged from Canada to Mexico, and Native nations of the Plains relied on them for food, shelter, tools, and ceremony. Then, in only about 60 years, from roughly 1820 to 1880, they were nearly wiped out. Hunters shot them for hides. The Army's campaign against Native tribes encouraged the killing. Drought, cattle disease, and competition from livestock made things worse. By the late 1800s, fewer than 2,000 remained, and by some estimates fewer than 1,000.",
-    "One tiny wild group hid in Yellowstone National Park, about two dozen animals in a remote valley. Poachers still hunted them. Hunting rules meant little without a way to punish the hunter. In 1894, Congress passed the Lacey Act, which banned hunting in the park and put penalties behind the ban. In 1902, managers bought 21 more bison from private owners to strengthen the herd.",
-    "Meanwhile, some people back East were worried. In 1905 they formed the American Bison Society, with supporters including zoo director William Hornaday and President Theodore Roosevelt. The New York Zoological Park offered the government 15 of its bison to start a new herd, if the government would fence a range for them. The place chosen was the Wichita Mountains of Oklahoma, a range of rocky hills and grassland where bison had once roamed. It was an odd turn. A species of the open West was being restocked from a zoo in one of the most crowded cities in the country.",
-    "When the animals arrived in 1907, after a long and delayed rail journey, a group of Native Americans was there to greet them, led by the Comanche leader Quanah Parker. The Wildlife Conservation Society calls it the first animal reintroduction in North America. The herd took hold. In 2016, the National Park Service counted roughly 650 bison roaming the refuge.",
-    "The wider recovery followed, slowly. Other public herds were set up, some with help from the same society. In Yellowstone, the numbers climbed to about 1,300 by 1954. In recent decades that herd has ranged from about 2,400 to 6,000. In 2016, the bison was named the national mammal of the United States. Public lands run by the Interior Department now support about 10,000 of them in 17 herds across 12 states. Private ranches own around 360,000 more, raised as livestock.",
-    "Tribes are a large part of the story now. The InterTribal Buffalo Council, formed in 1991, includes dozens of tribes working to bring herds back to their lands. Yellowstone began sending bison to the Fort Peck tribes in Montana in 2019, so animals from that tiny surviving group are now seeding new herds.",
-    "It is not a complete victory. Most bison today live behind fences, and they roam only a sliver of their old range. But an animal that came close to disappearing is grazing the Plains again, partly because a few of its kind once boarded a train."
-   ],
-   "minutes": 2,
-   "audio": "media/animal-bison-comeback.m4a",
-   "secs": 239
+   "audio": "media/inv-rainhill-trials.m4a",
+   "secs": 176
   }
  ]
 }

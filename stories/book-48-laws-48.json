@@ -1,0 +1,70 @@
+{
+  "id": "book-48-laws-48",
+  "type": "idea",
+  "category": "Books",
+  "title": "Stay Flexible",
+  "hook": "The last law says a fixed shape gives opponents something to aim at, so keep adapting.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "adaptability",
+    "sparta",
+    "ancient greece",
+    "strategy",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 48 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-48-assume-formlessness/"
+    },
+    {
+      "title": "Aristotle on the Spartan constitution (Ancient History Sourcebook)",
+      "url": "https://sourcebooks.web.fordham.edu/ancient/aristotle-sparta.asp"
+    },
+    {
+      "title": "Leuctra (War History)",
+      "url": "https://warhistory.org/2018/09/05/leuktra-leuctra/"
+    },
+    {
+      "title": "Spartan hegemony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spartan_hegemony"
+    },
+    {
+      "title": "The decline of Sparta (Classical Quarterly)",
+      "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/decline-of-sparta/DC2A3546CB466B744878B5780ED8B441"
+    }
+  ],
+  "claims": [
+    "Law 48 advises adaptability; Lawrence and Sparta examples (https://www.shortform.com/blog/48-laws-of-power-law-48-assume-formlessness/)",
+    "Greene's examples include Sparta, Mao's mobile warfare and the game of go",
+    "At Leuctra, of 700 Spartiates about 400 died (https://warhistory.org/2018/09/05/leuktra-leuctra/)",
+    "Sparta's hegemony ended at Leuctra in 371 BC; Lysander's naval power and garrisons (https://en.wikipedia.org/wiki/Spartan_hegemony)",
+    "Aristotle: citizens fell below 1,000; those unable to pay mess contributions lost citizenship (https://sourcebooks.web.fordham.edu/ancient/aristotle-sparta.asp)",
+    "Cawkwell argued the defeat was military (https://www.cambridge.org/core/journals/classical-quarterly/article/decline-of-sparta/DC2A3546CB466B744878B5780ED8B441)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 48,
+    "of": 48
+  },
+  "idea": "Stay Flexible",
+  "story": "Greene ends the book with a law that sounds like it could undo the other forty-seven: assume formlessness. A person, army or company with a fixed and visible pattern can be studied, predicted and attacked where it is stiffest. So do not marry one plan. Read the situation as it is now, change your approach when it changes, and do not let rivals see exactly where a jab will hurt.\n\nHis pictures are water, which takes the shape of whatever holds it, and the board game go, where a player surrounds and shifts instead of charging one point. Among his examples are Mao's mobile warfare and T. E. Lawrence's desert raiders, who offered a larger army little to hit.\n\nThere is good sense here. Plans meet surprises. A shop that notices its customers have changed, or a worker who learns a new tool instead of defending the old one, is better placed than someone who treats yesterday's method as part of their identity. Not taking every criticism personally also leaves room to learn from it.\n\nFollowed to the letter, though, formlessness becomes a problem. People need to know what you stand for. A leader who keeps changing shape to avoid being pinned down is hard to trust, and a team cannot plan around fog. Some things should stay rigid, such as promises, honesty and limits you will not cross. Adaptability is a fine quality in methods and a poor one in principles.\n\nIt is also easy to use this law after the fact. Winners can be described as fluid and losers as stiff, whatever they actually did. The test is whether you can name what would make you change course.",
+  "lesson": "Change your methods as facts change, but keep your principles visible. Flexibility without anything fixed looks like unreliability.",
+  "try": "Take one routine you defend by habit. Write what evidence would persuade you to change it, then go check.",
+  "art": "48-laws/law-48",
+  "anecdote": {
+    "title": "The city that counted too few",
+    "fromBook": true,
+    "text": "Sparta is Greene's warning case. It organized its whole society around war. Citizen boys went through years of harsh training, grown men ate in shared messes, and a large enslaved population, the helots, did the farming. The result was a feared army, and in 404 BC Sparta defeated Athens.\n\nWinning brought problems the system handled badly. Running an overseas sphere meant governors, garrisons, money and allies who soon resented the new master. In 371 BC at Leuctra, a Theban army used an unusual slanted attack with a heavily weighted wing. Of 700 full Spartan citizens present, about 400 died. Sparta never recovered its old dominance.\n\nOne deeper weakness was numbers. Citizenship was narrow and could be lost by those who could not pay their mess dues. Aristotle, writing later that century, said the land could have supported tens of thousands of soldiers, yet the citizen body had fallen below 1,000.\n\nThe lesson needs some care. Sparta was not simply frozen. It built a navy and took Persian support to beat Athens, which is hardly rigid behavior. Historians also disagree about what mattered most. The scholar G. L. Cawkwell argued that Leuctra was mainly a military defeat by a brilliant opponent, not the result of foolish policy.\n\nStill, a society that would not widen its citizen ranks had little margin when one bad day came. What it refused to change mattered at least as much as how it fought."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

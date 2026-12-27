@@ -1,0 +1,64 @@
+{
+  "id": "book-talking-to-strangers-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Faces Don't Tell",
+  "hook": "We expect feelings to show on the outside, and punish people whose faces do not play along.",
+  "year": "2019",
+  "added": "2026-12-26",
+  "tags": [
+    "strangers",
+    "body language",
+    "judges",
+    "algorithms",
+    "amanda knox",
+    "justice"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Gladwell's four mistakes we make with strangers (TED Ideas)",
+      "url": "https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/"
+    },
+    {
+      "title": "Human Decisions and Machine Predictions (NBER)",
+      "url": "https://www.nber.org/papers/w23180"
+    },
+    {
+      "title": "Italy's top court clears Knox (NBC News)",
+      "url": "https://www.nbcnews.com/news/world/top-italian-court-throws-out-amanda-knox-murder-conviction-n423006"
+    },
+    {
+      "title": "Italy's top court upholds slander conviction (RNZ)",
+      "url": "https://www.rnz.co.nz/news/national/539846/amanda-knox-slander-conviction-upheld-by-italy-s-high-court"
+    },
+    {
+      "title": "Review of Talking to Strangers (Nature)",
+      "url": "https://www.nature.com/articles/d41586-019-02666-6"
+    }
+  ],
+  "claims": [
+    "Gladwell on transparency, Levine experiments, Knox and NY judges (https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/)",
+    "Simulation: crime reduction up to 24.8% with no change in jailing, or jail reduction up to 42% with no rise in crime (https://www.nber.org/papers/w23180)",
+    "Italy's top court cleared Knox and Sollecito in 2015 (https://www.nbcnews.com/news/world/top-italian-court-throws-out-amanda-knox-murder-conviction-n423006)",
+    "Slander conviction over Lumumba upheld January 2025 (https://www.rnz.co.nz/news/national/539846/amanda-knox-slander-conviction-upheld-by-italy-s-high-court)"
+  ],
+  "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Faces Don't Tell",
+  "story": "Gladwell's second idea is that we believe in transparency: the notion that a person's manner is a reliable window on what they feel. We expect the guilty to look shifty, the grieving to weep and the honest to meet our eyes. Actors on television oblige. Real people often do not.\n\nThe result is a particular kind of mistake. Someone who is truthful but awkward looks suspicious. Someone who is lying but warm and steady looks fine. Gladwell draws on Timothy Levine's experiments, in which observers did well with liars who acted the part and badly with those whose behavior did not match the truth about them.\n\nHis most surprising example concerns bail. New York judges see defendants in person before deciding whether to hold them. A team of economists and computer scientists trained a computer model that used case information such as age and record, with no face to look at. In their simulation, following the model could have cut crime by up to about 25% with no more people jailed, or cut the jail population by about 42% with no rise in crime.\n\nThose are striking figures, with limits. They come from a simulation, not a real courtroom switch, and nobody can see what jailed defendants would have done if released. Algorithms can also carry bias from their data, although the authors reported that their rule could reduce the share of Black and Hispanic people jailed.\n\nThe practical point does not require a computer. When a decision matters, give more weight to what a person has done than to how they seem.",
+  "lesson": "How someone looks while speaking is weak evidence. Judge claims by records, actions and facts that can be checked.",
+  "try": "Notice one snap judgment you make from someone's manner, then ask what they have actually done.",
+  "art": "talking-to-strangers/transparency",
+  "anecdote": {
+    "title": "Amanda Knox",
+    "fromBook": true,
+    "text": "In November 2007 Meredith Kercher, a British student, was murdered in the apartment she shared in Perugia, Italy. Her American roommate, Amanda Knox, was 20. Knox's behavior in the days that followed struck police and reporters as wrong. She was seen kissing her boyfriend, Raffaele Sollecito, near the scene, and she did not grieve in the expected way.\n\nKnox and Sollecito were convicted in 2009, acquitted on appeal in 2011 and convicted again in a retrial. In March 2015 Italy's highest court annulled those convictions and cleared them of the murder. Another man, Rudy Guede, whose DNA was found at the scene, had been convicted of it.\n\nGladwell argues that Knox was mismatched: innocent, but acting in a way people read as guilt. Seeing oddness as evidence helped build a story that the physical evidence did not support.\n\nHer manner was not the only problem. During a long police interrogation she signed statements that wrongly implicated a bar owner, Patrick Lumumba. She said she was pressured. She was convicted of slandering him, and Italy's top court upheld that verdict in January 2025. The forensic work was also sharply criticized, and intense press coverage did its own damage.\n\nSo the case shows more than one failure. Still, it is a clear warning. A strange reaction to a terrible event tells us very little. People in shock laugh, go blank, cling to someone or make jokes, and none of that shows what they did."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

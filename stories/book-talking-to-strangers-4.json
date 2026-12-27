@@ -1,0 +1,64 @@
+{
+  "id": "book-talking-to-strangers-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Traffic Stop",
+  "hook": "Gladwell's book begins and ends with a routine stop in Texas that ended in a woman's death.",
+  "year": "2019",
+  "added": "2026-12-26",
+  "tags": [
+    "strangers",
+    "policing",
+    "sandra bland",
+    "race",
+    "texas",
+    "justice"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Death of Sandra Bland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Sandra_Bland"
+    },
+    {
+      "title": "Perjury charge dropped against trooper (Texas Tribune)",
+      "url": "https://api.texastribune.org/2017/06/28/perjury-charge-dropped-against-trooper-who-arrested-sandra-bland/"
+    },
+    {
+      "title": "Review of Talking to Strangers (Nature)",
+      "url": "https://www.nature.com/articles/d41586-019-02666-6"
+    },
+    {
+      "title": "Review by a criminologist (Cambridge Journal of Evidence-Based Policing)",
+      "url": "https://cina.gmu.edu/wp-content/uploads/2021/02/Talking-to-Strangers_-What-We-Should-Know-About-the-People-We-Dont-Know.pdf"
+    },
+    {
+      "title": "Gladwell's four mistakes we make with strangers (TED Ideas)",
+      "url": "https://www.ted.com/ideas/how-adolf-hitler-bernie-madoff-and-amanda-knox-show-us-the-4-very-human-mistakes-that-we-all-make-when-we-meet-people/"
+    }
+  ],
+  "claims": [
+    "Stop, exchange, arrest, death ruled suicide, grand jury, perjury indictment, $1.9 million settlement, Sandra Bland Act (https://en.wikipedia.org/wiki/Death_of_Sandra_Bland)",
+    "Perjury charge dropped in exchange for leaving law enforcement (https://api.texastribune.org/2017/06/28/perjury-charge-dropped-against-trooper-who-arrested-sandra-bland/)",
+    "Reviewer finds the misunderstanding framing unconvincing given race (https://www.nature.com/articles/d41586-019-02666-6)",
+    "Criminologist questions the link to patrol training and notes oversimplification (https://cina.gmu.edu/wp-content/uploads/2021/02/Talking-to-Strangers_-What-We-Should-Know-About-the-People-We-Dont-Know.pdf)"
+  ],
+  "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "The Traffic Stop",
+  "story": "Talking to Strangers is framed by the case of Sandra Bland, a 28-year-old Black woman stopped by a state trooper in Texas in 2015. Gladwell wants to show how every error in the book can meet in one encounter.\n\nThe trooper, in his reading, did not extend ordinary trust. He had been taught to treat small traffic violations as a chance to search for serious crime, and to watch for signs of danger. Bland was upset and irritated. He read that as a threat, a failure of the belief that manner reveals intent. Gladwell traces this style of policing to patrol research in Kansas City that found results in high-crime hot spots, a method later applied far more widely than the evidence supported.\n\nHis conclusion is that strangers deserve caution and humility from us, and that police training which assumes the worst will produce disasters.\n\nCritics say this is incomplete. A reviewer in Nature found it hard to believe the stop would have gone the same way if Bland had been white, and felt the framing as misunderstanding played down race. A criminologist who appears in the book questioned how directly one training approach explains this officer's conduct. An officer also has a power a civilian does not. Calling the event a mutual failure to understand can blur who controlled it and who was responsible for keeping it calm.\n\nBoth things can be weighed. Poor assumptions and poor training can make encounters worse. That does not remove personal responsibility, or the longer history that shapes how Black drivers and police meet.",
+  "lesson": "Training and assumptions shape how strangers meet, but whoever holds more power carries more responsibility for keeping an encounter calm.",
+  "try": "When a talk with a stranger turns tense, pause, lower your voice and ask one honest question before reacting.",
+  "art": "talking-to-strangers/sandra-bland",
+  "anecdote": {
+    "title": "July 10, 2015",
+    "fromBook": true,
+    "text": "Sandra Bland had driven from the Chicago area to Texas, where she was about to start a job at Prairie View A&M University, her alma mater. On July 10, 2015, Trooper Brian Encinia pulled her over for changing lanes without signaling.\n\nThe stop was fairly routine until he asked her to put out her cigarette. She questioned why she should. He ordered her out of the car, she objected, and the exchange quickly grew heated. He drew a stun gun and shouted that he would \"light you up.\" She got out. He arrested her on a charge of assaulting an officer. Video captured much of it.\n\nThree days later, on July 13, she was found dead in her cell at the Waller County jail. Her death was ruled a suicide. Her family pressed hard over how she had been treated and monitored. A grand jury declined to indict jail staff.\n\nIn January 2016 Encinia was indicted for perjury over his written account of why he removed her from the car, and he was fired. The charge was dropped in 2017 when he agreed never to work in law enforcement again. Her mother settled a civil lawsuit for $1.9 million. Texas passed the Sandra Bland Act, which addresses jail safety, mental health and de-escalation training.\n\nThe record shows a minor violation that did not have to become an arrest. Whatever one makes of Gladwell's theory, the person with the badge had many chances to slow things down."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

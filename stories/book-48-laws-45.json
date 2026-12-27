@@ -1,0 +1,60 @@
+{
+  "id": "book-48-laws-45",
+  "type": "idea",
+  "category": "Books",
+  "title": "Change at a Pace People Can Bear",
+  "hook": "Greene says people cheer for change in general and fight it when it rearranges their own lives.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "change",
+    "leadership",
+    "tudor england",
+    "reform",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 45 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-45-preach-the-need-for-change-but-never-reform-too-much-at-once/"
+    },
+    {
+      "title": "Thomas Cromwell (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Thomas_Cromwell/"
+    },
+    {
+      "title": "Dissolution of the Monasteries (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Dissolution_of_the_Monasteries"
+    }
+  ],
+  "claims": [
+    "Law 45 advises gradual change that keeps familiar forms; Rome kept some royal trappings (https://www.shortform.com/blog/48-laws-of-power-law-45-preach-the-need-for-change-but-never-reform-too-much-at-once/)",
+    "Greene's examples include Henry VIII and Cromwell",
+    "Pilgrimage of Grace Oct-Dec 1536, about 40,000 marched; executions after 1537 revolt; Cromwell arrested June 10 and executed July 28, 1540 without trial; Norfolk faction and Anne of Cleves match (https://www.worldhistory.org/Thomas_Cromwell/)",
+    "The 1536 Act closed 399 smaller houses (https://www.worldhistory.org/Dissolution_of_the_Monasteries)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 45,
+    "of": 48
+  },
+  "idea": "Change at a Pace People Can Bear",
+  "story": "Greene's forty-fifth law says to talk up the need for change but never to reform too much at once. People may agree that things are broken. Yet their days run on habits, and a sudden overhaul feels like a loss even when the new arrangement is better. Loss breeds fear, and fear looks for someone to blame.\n\nHis remedy is to move in steps and to dress the new in familiar clothes. Keep old titles, ceremonies and forms where you can, and speak respectfully of the past while you alter what happens underneath. One of his examples is early Rome, which replaced its king with two elected consuls but kept some royal trappings and rituals.\n\nMuch of this is sound and humane. A new manager who listens first, keeps what works and explains each change will usually get further than one who tears up the schedule on Monday. A pilot program lets people test an idea and fix it before it touches everyone.\n\nThe advice turns darker when the familiar clothes are a disguise. Keeping an old name on a changed thing, so that people do not notice what they have lost, is a way of avoiding consent. When they find out, the sense of betrayal can be worse than open disagreement would have been.\n\nGoing slowly also has costs. Some harms should not be phased out gently, and people suffering under them should not be asked to wait for everyone to feel comfortable. And gradual change can stall halfway. The honest version is to say plainly where you are headed, then travel at a speed people can follow.",
+  "lesson": "Change people can follow tends to last longer. Keep what still works, explain what will change, and never use familiar names to hide it.",
+  "try": "Before proposing a change, list two things you will keep, and say them out loud alongside what will be different.",
+  "art": "48-laws/law-45",
+  "anecdote": {
+    "title": "Cromwell and the monasteries",
+    "fromBook": true,
+    "text": "In the 1530s Thomas Cromwell was Henry VIII's chief minister and one of the busiest reformers England had seen. He helped carry through the break with Rome. Then he turned to the religious houses. His agents surveyed them and collected lists of alleged abuses. In 1536 Parliament closed the smaller ones, 399 houses in all, and much of their wealth passed to the Crown.\n\nFor many people a monastery was not an abstraction. It was part of local worship, charity and daily life. That autumn a rising that began in Lincolnshire spread across the north. About 40,000 people joined what became known as the Pilgrimage of Grace. The government talked them into going home with promises of pardons and reforms. After fresh revolts early in 1537, it executed leaders.\n\nThe closures went on anyway, and the last abbey surrendered in 1540. That summer Cromwell was arrested for treason and heresy, and on July 28 he was beheaded without a trial.\n\nGreene reads this as the price of changing too much, too fast. It is a tidy reading, and only part of the story. Cromwell survived the great rising by more than three years. His fall owed a lot to court enemies, led by the Duke of Norfolk, and to the king's anger over the failed marriage to Anne of Cleves, which Cromwell had arranged. Speed made him hated. It was not the only thing that killed him."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}
