@@ -1,0 +1,105 @@
+{
+  "id": "lesson-st-francis-dam",
+  "type": "text",
+  "category": "Lessons",
+  "title": "The Dam That Was Checked That Morning",
+  "hook": "Twelve hours after experts called it safe, the St. Francis Dam broke.",
+  "year": "1928",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "st-francis-dam",
+    "mulholland",
+    "engineering",
+    "dam-safety",
+    "los-angeles"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Smithsonian Magazine: The St. Francis Dam disaster",
+      "url": "https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/"
+    },
+    {
+      "title": "J. David Rogers: The 1928 St. Francis Dam Failure",
+      "url": "https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf"
+    },
+    {
+      "title": "Association of State Dam Safety Officials case study",
+      "url": "https://damfailures.org/case-study/st-francis-dam-california-1928"
+    },
+    {
+      "title": "California DWR: History of the Division of Safety of Dams",
+      "url": "https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History"
+    },
+    {
+      "title": "Wikipedia: William Mulholland",
+      "url": "https://en.wikipedia.org/wiki/William_Mulholland"
+    }
+  ],
+  "lesson": "Experience is not a substitute for a second opinion. The bigger the consequences, the less any one person's judgment should stand unchecked.",
+  "claims": [
+    "St. Francis Dam failed just before midnight on March 12, 1928 (https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/; https://damfailures.org/case-study/st-francis-dam-california-1928)",
+    "Dam about 200 feet high; reservoir over 12 billion gallons (https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/)",
+    "Raised twice by 10 feet (1924, 1925) (https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf); base not widened (https://damfailures.org/case-study/st-francis-dam-california-1928)",
+    "Damkeeper Tony Harnischfeger reported muddy leak; Mulholland and Harvey Van Norman inspected that morning and judged it safe (https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/; https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf)",
+    "Official count 432 per Rogers (other sources differ), excluding an unknown number of Mexican migrant workers; 179 never recovered (https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf); 'roughly 425' and '432+' (https://damfailures.org/case-study/st-francis-dam-california-1928)",
+    "Inquest quote 'On occasion like this, I envy the dead' and 'fasten it on me' (https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/)",
+    "Jury found errors of judgment and policy, no criminal responsibility; Mulholland retired November 1928 (https://en.wikipedia.org/wiki/William_Mulholland)",
+    "Jury said a great dam should never be left to the sole judgment of one man (https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/)",
+    "Abutments on mica schist and sandstone; ancient landslide reactivated; uplift wells only under center (https://damfailures.org/case-study/st-francis-dam-california-1928; https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf)",
+    "California created its dam safety program August 14, 1929: state review of plans, existing dams, supervision of construction and maintenance (https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History)"
+  ],
+  "body": [
+    "On the morning of March 12, 1928, the most famous water engineer in Los Angeles stood on a dam in San Francisquito Canyon, looked at a leak, and decided it was safe. About twelve hours later, the dam was gone.",
+    "The engineer's name was William Mulholland. He had built the great aqueduct that brought water to a fast-growing city, and people trusted him completely. The St. Francis Dam was one of his projects. It stood about 200 feet high, north of Los Angeles, and held back more than 12 billion gallons of water. Along the way, the dam had been raised twice, by 10 feet each time, to store even more. Its base was not widened to match.",
+    "That morning the dam keeper, Tony Harnischfeger, reported muddy water coming from a leak. Muddy water can mean a dam's foundation is washing away. Mulholland and his assistant drove out, studied it, and found that the water ran clear where it came out. They blamed the mud on nearby construction. Then they went back to the city.",
+    "Just before midnight, the dam broke. A wall of water tore down the canyon and into the Santa Clara River valley, taking homes, farms, and sleeping families with it. People downstream had little or no warning. A widely cited count is 432 dead, though sources differ and the true number was surely higher, because many migrant workers were never counted. Of the listed victims, 179 were never found. Harnischfeger was among them.",
+    "At the coroner's inquest, Mulholland did not hide. \"On occasion like this, I envy the dead,\" he said. He also told the room not to blame anyone else, but to fasten it on him. The jury found serious errors of judgment, but no crime. Mulholland retired that November, his reputation broken.",
+    "What went wrong was mostly underground. One side of the dam rested on a weak, flaky rock called mica schist, the other on crumbly sandstone. Later study showed that the schist side was part of an ancient landslide, which the reservoir woke up. Water could also push upward under the dam, and only the central section had wells to relieve that pressure. Much of the geology was poorly understood in the 1920s. That is exactly why it helps to have more than one expert looking.",
+    "The inquest jury offered one sentence that outlived the case: a great dam should never be left to the sole judgment of one man. California acted quickly. In August 1929, the state created a dam safety program. Engineers working for the state now had to review dam plans, examine dams already built, and watch over construction and upkeep.",
+    "That is the quiet legacy of a terrible night. Today, a second set of eyes on a dam is not an insult to the first. It is the rule. Mulholland was skilled, experienced, and sincere, and he was still wrong about the ground beneath his feet."
+  ],
+  "gallery": [
+    {
+      "caption": "One section of the St. Francis Dam still standing after the 1928 flood.",
+      "photo": "/home/user/work/photos/lesson-st-francis-dam-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg"
+      },
+      "license": "Public domain",
+      "author": "H.T. Stearns, USGS"
+    },
+    {
+      "caption": "The dam and its full reservoir before the collapse.",
+      "photo": "/home/user/work/photos/lesson-st-francis-dam-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:The_St._Francis_Dam.jpg"
+      },
+      "license": "Public domain",
+      "author": "H.T. Stearns, USGS"
+    },
+    {
+      "caption": "A man points to a crack in the dam's concrete after the collapse.",
+      "photo": "/home/user/work/photos/lesson-st-francis-dam-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Man_pointing_at_crack_in_Saint_Francis_Dam_after_its_collapse.jpg"
+      },
+      "license": "CC BY 4.0",
+      "author": "Los Angeles Daily News"
+    },
+    {
+      "caption": "The dam site in 2009, with the old landslide scar on the hillside.",
+      "photo": "/home/user/work/photos/lesson-st-francis-dam-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_site_dike_and_landslide.jpg"
+      },
+      "license": "CC BY-SA 2.0",
+      "author": "Konrad Summers"
+    }
+  ]
+}

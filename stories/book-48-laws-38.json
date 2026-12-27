@@ -1,58 +1,54 @@
 {
- "id": "book-48-laws-38",
- "type": "idea",
- "category": "Books",
- "title": "Think as You Like, Behave Like Others",
- "hook": "Greene counsels discretion: flaunting your difference can read as contempt.",
- "year": "1998",
- "added": "2026-12-26",
- "tags": [
-  "power",
-  "discretion",
-  "dissent",
-  "philosophy",
-  "italy",
-  "history"
- ],
- "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
- "sources": [
-  {
-   "title": "The 48 Laws of Power (Penguin Random House)",
-   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  "id": "book-48-laws-38",
+  "type": "idea",
+  "category": "Books",
+  "title": "Think as You Like, Behave Like Others",
+  "hook": "Greene counsels discretion: flaunting your difference can read as contempt.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "discretion",
+    "dissent",
+    "philosophy",
+    "italy",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 38 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-38-think-as-you-like-but-behave-like-others/"
+    },
+    {
+      "title": "Tommaso Campanella (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/campanella/"
+    }
+  ],
+  "claims": [
+    "Law 38 examples include Pausanias and Campanella",
+    "Campanella arrested August 1599, feigned madness, tortured, about 27 years imprisoned, wrote City of the Sun, released from Naples 1626, held in Rome until 1629, France 1634, died Paris 1639 (https://plato.stanford.edu/entries/campanella/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 38,
+    "of": 48
   },
-  {
-   "title": "Law 38 summary (Shortform)",
-   "url": "https://www.shortform.com/blog/48-laws-of-power-law-38-think-as-you-like-but-behave-like-others/"
+  "idea": "Think as You Like, Behave Like Others",
+  "story": "Greene's thirty-eighth law says you may hold any opinion you like, but parading unconventional ones can cost you dearly. People who feel their customs mocked tend to hear contempt: you think you are better than they are. They may not argue with you. They may simply find a reason to get rid of you.\n\nSo he advises blending in. Follow the ordinary manners of the group, keep your sharpest views for trusted friends, and choose your moments. One of his warnings is the Spartan commander Pausanias, who took to Persian dress and habits after his victories and fell under suspicion at home, where he was later accused of dealing with the enemy.\n\nThere is wisdom here that has nothing to do with scheming. You need not announce every disagreement at a family dinner or a new job. Learning local customs shows respect, and people listen more readily to someone who seems to be one of them. Timing a dissenting view well can be what gets it heard.\n\nThe danger is that discretion slides into cowardice. If everyone behaves like everyone else, bad practices go unchallenged. Staying quiet while a colleague is mistreated, or nodding along with something you know is unsafe, is not cleverness. Many advances began with people who said the unpopular thing openly and paid for it.\n\nContext matters enormously. Under a regime or in a setting where honesty can get someone jailed or hurt, concealment may be the only sensible choice, and no one should judge it lightly. Where the cost is merely awkwardness, ask whether your silence protects anything more important than your comfort.",
+  "lesson": "Tact and local manners help ideas get a hearing. Silence has limits: speak up when others are being harmed or safety is at stake.",
+  "try": "Before voicing a disagreement, first state what you respect about the group's way, then make your point once.",
+  "art": "48-laws/law-38",
+  "anecdote": {
+    "title": "Campanella plays the madman",
+    "fromBook": true,
+    "text": "Tommaso Campanella was a Dominican friar from southern Italy with bold ideas and a talent for attracting trouble. In 1599 he was arrested after two fellow plotters exposed a planned revolt in Calabria against Spanish rule. He faced charges of rebellion and heresy, and execution was a real possibility.\n\nCampanella began acting insane. Under the law of the time, a man out of his mind could not repent, so he was not to be put to death in that state. His judges suspected a performance and tested it with a torture that kept him painfully awake for many hours. He did not break character. He escaped execution and was held instead, for about 27 years, in prisons in Naples.\n\nHe kept thinking there. Among many works, he wrote The City of the Sun, a picture of an ideal society very unlike the one that had locked him up. He also wrote pieces designed to show his loyalty and religious correctness. Readers still debate how sincere some of them were. He left the Naples prisons in 1626, was held in Rome until 1629, later fled to France, was welcomed at the royal court and died in Paris in 1639.\n\nGreene treats him as someone who learned to say safe things on the surface while keeping his own mind. That is a fair reading, with a warning attached. This was survival under torture, not office politics. It also shows the price of early boldness. Discretion helped him live, but it could not give back the lost decades."
   },
-  {
-   "title": "Law 38 notes (bjpcjp)",
-   "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/38-think-vs-behave.pdf"
-  },
-  {
-   "title": "Tommaso Campanella (Stanford Encyclopedia of Philosophy)",
-   "url": "https://plato.stanford.edu/entries/campanella/"
-  }
- ],
- "claims": [
-  "Law 38 examples include Pausanias and Campanella (https://bjpcjp.github.io/pdfs/behavior/48-laws-power/38-think-vs-behave.pdf)",
-  "Campanella arrested August 1599, feigned madness, tortured, about 27 years imprisoned, wrote City of the Sun, released from Naples 1626, held in Rome until 1629, France 1634, died Paris 1639 (https://plato.stanford.edu/entries/campanella/)"
- ],
- "book": {
-  "id": "48-laws",
-  "title": "The 48 Laws of Power",
-  "author": "Robert Greene",
-  "n": 38,
-  "of": 48
- },
- "idea": "Think as You Like, Behave Like Others",
- "story": "Greene's thirty-eighth law says you may hold any opinion you like, but parading unconventional ones can cost you dearly. People who feel their customs mocked tend to hear contempt: you think you are better than they are. They may not argue with you. They may simply find a reason to get rid of you.\n\nSo he advises blending in. Follow the ordinary manners of the group, keep your sharpest views for trusted friends, and choose your moments. One of his warnings is the Spartan commander Pausanias, who took to Persian dress and habits after his victories and fell under suspicion at home, where he was later accused of dealing with the enemy.\n\nThere is wisdom here that has nothing to do with scheming. You need not announce every disagreement at a family dinner or a new job. Learning local customs shows respect, and people listen more readily to someone who seems to be one of them. Timing a dissenting view well can be what gets it heard.\n\nThe danger is that discretion slides into cowardice. If everyone behaves like everyone else, bad practices go unchallenged. Staying quiet while a colleague is mistreated, or nodding along with something you know is unsafe, is not cleverness. Many advances began with people who said the unpopular thing openly and paid for it.\n\nContext matters enormously. Under a regime or in a setting where honesty can get someone jailed or hurt, concealment may be the only sensible choice, and no one should judge it lightly. Where the cost is merely awkwardness, ask whether your silence protects anything more important than your comfort.",
- "lesson": "Tact and local manners help ideas get a hearing. Silence has limits: speak up when others are being harmed or safety is at stake.",
- "try": "Before voicing a disagreement, first state what you respect about the group's way, then make your point once.",
- "art": "48-laws/law-38",
- "anecdote": {
-  "title": "Campanella plays the madman",
-  "fromBook": true,
-  "text": "Tommaso Campanella was a Dominican friar from southern Italy with bold ideas and a talent for attracting trouble. In 1599 he was arrested after two fellow plotters exposed a planned revolt in Calabria against Spanish rule. He faced charges of rebellion and heresy, and execution was a real possibility.\n\nCampanella began acting insane. Under the law of the time, a man out of his mind could not repent, so he was not to be put to death in that state. His judges suspected a performance and tested it with a torture that kept him painfully awake for many hours. He did not break character. He escaped execution and was held instead, for about 27 years, in prisons in Naples.\n\nHe kept thinking there. Among many works, he wrote The City of the Sun, a picture of an ideal society very unlike the one that had locked him up. He also wrote pieces designed to show his loyalty and religious correctness. Readers still debate how sincere some of them were. He left the Naples prisons in 1626, was held in Rome until 1629, later fled to France, was welcomed at the royal court and died in Paris in 1639.\n\nGreene treats him as someone who learned to say safe things on the surface while keeping his own mind. That is a fair reading, with a warning attached. This was survival under torture, not office politics. It also shows the price of early boldness. Discretion helped him live, but it could not give back the lost decades."
- },
- "_version": "v1 · Dec 26, 2026"
+  "_version": "v1 · Dec 26, 2026"
 }

@@ -10058,6 +10058,486 @@
    "secs": 168
   },
   {
+   "id": "history-roebling-brooklyn-bridge",
+   "type": "text",
+   "category": "History",
+   "title": "The Woman Who Finished Brooklyn's Bridge",
+   "hook": "Her husband was too sick to reach the site. So Emily Roebling learned the job.",
+   "year": "1869\u20131883",
+   "added": "2026-12-26",
+   "tags": [
+    "brooklyn-bridge",
+    "emily-roebling",
+    "engineering",
+    "new-york",
+    "perseverance"
+   ],
+   "sources": [
+    {
+     "title": "HISTORY: Emily Roebling and the Brooklyn Bridge",
+     "url": "https://www.history.com/articles/brooklyn-bridge-emily-roebling"
+    },
+    {
+     "title": "HISTORY: Brooklyn Bridge",
+     "url": "https://www.history.com/articles/brooklyn-bridge"
+    },
+    {
+     "title": "IEEE-USA: Famous Women Engineers in History, Emily Roebling",
+     "url": "https://ieeeusa.org/wp-content/uploads/2026/01/Famous_Women_Engineers_in_History_Book_12_-Emily_Roebling.pdf"
+    },
+    {
+     "title": "Wikipedia: Emily Warren Roebling",
+     "url": "https://en.wikipedia.org/wiki/Emily_Warren_Roebling"
+    },
+    {
+     "title": "Linda Hall Library: Emily Warren Roebling",
+     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/emily-warren-roebling/"
+    }
+   ],
+   "lesson": "You can learn a hard job from where you stand. Emily Roebling had no engineering degree, but she studied, asked questions, and kept showing up for years.",
+   "meta": {
+    "Story": "The Woman Who Finished Brooklyn's Bridge",
+    "ID": "history-roebling-brooklyn-bridge",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2001704259/); Library of Congress (https://www.loc.gov/item/90715542/); Library of Congress (https://www.loc.gov/item/ny1234/); Library of Congress (https://www.loc.gov/item/93500215/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/history-roebling-brooklyn-bridge-0.jpg",
+     "caption": "An 1877 lithograph shows the Great East River Bridge as planned, years before it was finished.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001704259/"
+     }
+    },
+    {
+     "src": "media/history-roebling-brooklyn-bridge-1.jpg",
+     "caption": "Construction in 1877: clearing buildings for the New York approach, with a tower behind.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/90715542/"
+     }
+    },
+    {
+     "src": "media/history-roebling-brooklyn-bridge-2.jpg",
+     "caption": "A worker walks a main cable near the top of the Brooklyn tower, 1982.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ny1234/"
+     }
+    },
+    {
+     "src": "media/history-roebling-brooklyn-bridge-3.jpg",
+     "caption": "A bird's-eye view of the finished bridge and New York Harbor, about 1892.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/93500215/"
+     }
+    }
+   ],
+   "body": [
+    "In the spring of 1872, the man building the longest suspension bridge in the world could barely move. Washington Roebling, chief engineer of the Brooklyn Bridge, had been struck by caisson disease, the illness divers call the bends. It damaged his sight and hearing and left him partly paralyzed. The bridge was nowhere near finished, and the East River still separated the cities of New York and Brooklyn. Someone had to keep the work moving.",
+    "The bridge had already taken one Roebling. Washington's father, John, designed it. In 1869, before construction began, a boat crushed John's foot while he was surveying. He died of tetanus about three weeks later, and his son took over.",
+    "The danger lay under the river. To set the towers, workers sank giant airtight boxes, called caissons, to the riverbed. Compressed air held the water out while men dug inside. On the Manhattan side, they reached 78 feet. Coming back up too fast could cripple or kill, and nobody yet understood it well. Washington spent long hours down there, sharing the risk with his crews. His body paid for it.",
+    "His wife, Emily Warren Roebling, stepped in. She had married him in 1865, and she had no formal engineering training. At first she wrote his letters and kept his notebooks. She asked her husband and his assistants one question after another. She studied mathematics and bridge engineering, reviewed plans, visited the site and met with contractors. Instructions went from Washington, through Emily, to the assistant engineers. Questions and reports came back the same way. It only worked because she understood what she was carrying.",
+    "Year after year, her role grew. She dealt with officials and engineers. Many people who study the story believe that in the final years, she was in practice running much of the work. She also had a gift for diplomacy, which mattered on a project watched over by officials and boards.",
+    "Critics wondered whether a man who never appeared at the site should still be in charge. There were moves to replace him. Emily lobbied engineers and politicians, and Washington kept his title. The man who knew the design best stayed in charge, and the woman who could explain it stayed at the center.",
+    "In May 1883, shortly before the official opening, Emily became the first person to ride across the finished bridge. She traveled by horse-drawn carriage, holding a live rooster as a sign of victory. Accounts differ on whether that was the day before the opening or about a week earlier.",
+    "The bridge opened on May 24. It had taken 14 years, cost about $15 million and claimed at least 20 lives. Its main span stretched about 1,600 feet. In a speech that day, Congressman Abram Hewitt honored the devotion of the woman who had helped carry it through.",
+    "Emily did not stop learning. In 1899, at 55, she completed a law course for women at New York University. She died in 1903. The bridge her family built still carries New Yorkers across the East River, and a plaque on it now names Emily alongside her husband and his father."
+   ],
+   "minutes": 2,
+   "audio": "media/history-roebling-brooklyn-bridge.m4a",
+   "secs": 207
+  },
+  {
+   "id": "inv-spruce-goose",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Spruce Goose Flew Just Once",
+   "hook": "A giant wooden flying boat, a skeptical Congress, and one very short flight.",
+   "year": "1942\u20132001",
+   "added": "2026-12-26",
+   "tags": [
+    "spruce-goose",
+    "howard-hughes",
+    "aviation",
+    "flying-boat",
+    "wood"
+   ],
+   "sources": [
+    {
+     "title": "ASME Landmark: Howard Hughes Flying Boat",
+     "url": "https://www.asme.org/about-asme/engineering-history/landmarks/219-howard-hughes-flying-boat-hk-1"
+    },
+    {
+     "title": "HISTORY: Spruce Goose flies",
+     "url": "https://www.history.com/this-day-in-history/november-2/spruce-goose-flies"
+    },
+    {
+     "title": "Evergreen Aviation & Space Museum: The Spruce Goose",
+     "url": "https://evergreenmuseum.org/exhibit/the-spruce-goose/"
+    },
+    {
+     "title": "Wikipedia: Hughes H-4 Hercules",
+     "url": "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+    }
+   ],
+   "lesson": "A project can arrive too late for its original job and still teach something. Be honest about which problem it solved and which it did not.",
+   "meta": {
+    "Story": "The Spruce Goose Flew Just Once",
+    "ID": "inv-spruce-goose",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Spruce_Goose.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(%22Spruce_Goose%22).jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(6586539971).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-spruce-goose-0.jpg",
+     "caption": "The Hughes H-4 Hercules on the water.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg"
+     }
+    },
+    {
+     "src": "media/inv-spruce-goose-1.jpg",
+     "caption": "The giant flying boat being assembled at the water's edge.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Spruce_Goose.jpg"
+     }
+    },
+    {
+     "src": "media/inv-spruce-goose-2.jpg",
+     "caption": "Four of its eight engines, at the Evergreen museum in Oregon.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(%22Spruce_Goose%22).jpg"
+     }
+    },
+    {
+     "src": "media/inv-spruce-goose-3.jpg",
+     "caption": "Visitors and smaller aircraft sit beneath its wing and tail.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(6586539971).jpg"
+     }
+    }
+   ],
+   "body": [
+    "On November 2, 1947, a flying boat with wings wider than a football field is long lifted off the water at Long Beach, California. Howard Hughes was at the controls. It stayed up for less than a minute. It never flew again.",
+    "The idea came from wartime. German submarines were sinking Allied ships in the Atlantic. Henry Kaiser, famous for building Liberty ships, proposed flying cargo over the danger instead. A flying ship could cross the ocean where no torpedo could reach it. He teamed up with Hughes, and in November 1942 they signed a design contract. Kaiser later left the project.",
+    "The plane was enormous. It was designed to carry about 750 troops or two Sherman tanks. Its wingspan reached almost 320 feet, and eight engines of 3,000 horsepower each drove it. Because metal was precious in wartime, it was built of thin layers of wood glued together. The process shaped plywood with resin into strong, curved parts. It saved aluminum, but building something this large from wood meant solving problems few engineers had faced.",
+    "Critics called it the Spruce Goose. The name stuck, though it was mostly birch, not spruce. The nickname was catchy enough to outlive the correction, and many people still know the plane only by it.",
+    "Time worked against it. The war ended before the plane was ready. Development cost about $23 million, and a Senate committee wanted to know what the public had paid for. The question was fair. Public money had gone into an aircraft that had missed its war. In August 1947, Hughes told senators his reputation was wrapped up in the machine.",
+    "That November, he ran taxi tests in the harbor. Then, without announcing it, he took off. By most accounts, the giant rose about 70 feet, flew about a mile and settled back onto the water. The museum that holds it today gives smaller figures, so treat the exact numbers with care. Either way, it did fly. There were 36 people aboard, according to later accounts. The flight lasted under a minute, and for Hughes it answered the critics who said it would never leave the water.",
+    "Hughes did not let it go. A crew kept it ready to fly in a climate-controlled hangar until he died in 1976, at a cost of about $1 million a year. It never carried a soldier or a tank. No second and third aircraft followed. Aviation moved on, with metal airframes and more runways around the world.",
+    "Later it was shown in a dome beside the ocean liner Queen Mary. In the early 1990s it traveled north by barge and truck to McMinnville, Oregon. The Evergreen museum opened its new building around it in 2001. You can walk under its wings there today. The plane failed at the job it was designed for. It survives as proof that a huge wooden aircraft could get into the air, and as a reminder that timing matters as much as engineering."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-spruce-goose.m4a",
+   "secs": 192
+  },
+  {
+   "id": "lesson-piper-alpha",
+   "type": "text",
+   "category": "Lessons",
+   "title": "Piper Alpha: The Note That Got Lost",
+   "hook": "A missing piece of paperwork helped turn a night shift into Britain's worst rig disaster.",
+   "year": "1988\u20131992",
+   "added": "2026-12-26",
+   "tags": [
+    "piper-alpha",
+    "safety",
+    "north-sea",
+    "handover",
+    "checklists"
+   ],
+   "sources": [
+    {
+     "title": "The Chemical Engineer: Piper Alpha, the disaster in detail",
+     "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
+    },
+    {
+     "title": "Wikipedia: Piper Alpha",
+     "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
+    },
+    {
+     "title": "Journal of Petroleum Technology: 30 years after Piper Alpha",
+     "url": "https://jpt.spe.org/process-safety-thirty-years-after-piper-alpha-disaster"
+    },
+    {
+     "title": "UK Parliament (Hansard): Piper Alpha, November 12, 1990",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1990/nov/12/piper-alpha"
+    }
+   ],
+   "lesson": "When work passes from one person to the next, say the dangerous part out loud and make it impossible to miss. Do not assume the paperwork will carry it.",
+   "meta": {
+    "Story": "Piper Alpha: The Note That Got Lost",
+    "ID": "lesson-piper-alpha",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Lessons",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "3 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Beryl_alpha_from_air.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_SeaPros.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/lesson-piper-alpha-0.jpg",
+     "caption": "A North Sea oil and gas installation, Beryl Alpha, seen from the air. This is not Piper Alpha.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Beryl_alpha_from_air.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-piper-alpha-1.jpg",
+     "caption": "A drilling rig working in the North Sea, photographed years later.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_SeaPros.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-piper-alpha-2.jpg",
+     "caption": "Offshore platforms are workplaces and homes far from shore.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg"
+     }
+    }
+   ],
+   "body": [
+    "On the evening of July 6, 1988, the night shift on Piper Alpha did something ordinary. A pump had stopped, so they tried to start the spare one. They did not know that a safety valve was missing from it. Within minutes, the platform was on fire.",
+    "Piper Alpha stood in the North Sea off Scotland, run by Occidental. At the time it produced about a tenth of the North Sea's oil and gas. It had been built for oil and later changed to handle gas as well. On board that night were 226 people. It was a workplace and a home at once, far from shore. Pipes linked it to other platforms, so oil and gas from neighbors flowed through the same system.",
+    "Earlier that day, the spare pump, called Pump A, had been shut down for maintenance. In a separate job, its pressure safety valve was taken off. The open pipe was closed with a flat metal cover, which was not leak tested. The work was not finished when the shift ended. It was left to be finished later.",
+    "The platform used written permits to control risky jobs. But permits were filed by the type of work, not by the piece of equipment. At the evening handover, the person in charge of permits was not told about the valve. The paper describing its removal went missing among others. The next crew saw one permit for Pump A and not the other. From where they stood, starting the spare looked like a reasonable thing to do.",
+    "At about 9:45 p.m., the working pump tripped. The crew turned to Pump A. The public inquiry concluded that the most likely cause of what followed was gas condensate leaking from the loosely secured cover. At about 10 p.m., it exploded. The blast knocked out the control room, the place that was supposed to direct the response.",
+    "Other defenses failed too. The walls between sections were not built to stop a blast. The fire pumps were usually set to manual while divers were in the water, and no water from the platform reached the flames. Nearby platforms kept sending fuel for a time, and large gas lines later burst.",
+    "Smoke filled the living quarters and cut off the lifeboats. Many men had gathered there to wait for instructions. No lifeboat or life raft was successfully launched. Men who survived did so by jumping into the sea or climbing down ropes. Only 61 lived. In all, 167 people died, including two rescue boat crew.",
+    "A judge, Lord Cullen, led a public inquiry. His 1990 report made 106 recommendations, and the government accepted them. The biggest change was the safety case. Operators now had to show, in advance and in writing, that they understood their major hazards and had reduced the risks. Oversight moved to the Health and Safety Executive. A rule on the safety case followed in 1992.",
+    "The deeper lesson fits far from any oil rig. A warning only protects people if it reaches the one who is about to act. Before you hand over a task, name what is unfinished, what is unsafe and who needs to know. Then check that they heard you."
+   ],
+   "minutes": 2,
+   "audio": "media/lesson-piper-alpha.m4a",
+   "secs": 169
+  },
+  {
+   "id": "chicago-union-stock-yards",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The City Built on a Stockyard",
+   "hook": "It opened on Christmas Day, 1865, and changed how America ate and how it worked.",
+   "year": "1865\u20131971",
+   "added": "2026-12-26",
+   "tags": [
+    "chicago",
+    "stock-yards",
+    "meatpacking",
+    "assembly-line",
+    "the-jungle"
+   ],
+   "sources": [
+    {
+     "title": "Encyclopedia of Chicago: Union Stock Yard",
+     "url": "https://encyclopedia.chicagohistory.org/pages/2218.html"
+    },
+    {
+     "title": "Wikipedia: Union Stock Yards",
+     "url": "https://en.wikipedia.org/wiki/Union_Stock_Yards"
+    },
+    {
+     "title": "History of Information: Ford and the assembly line",
+     "url": "https://historyofinformation.com/detail.php?entryid=3568"
+    },
+    {
+     "title": "HISTORY: 7 Things You May Not Know About The Jungle",
+     "url": "https://www.history.com/articles/7-things-you-may-not-know-about-the-jungle"
+    },
+    {
+     "title": "HISTORY: Upton Sinclair and US food safety reforms",
+     "url": "https://www.history.com/articles/upton-sinclair-the-jungle-us-food-safety-reforms"
+    },
+    {
+     "title": "National Park Service: Carl Sandburg and Chicago",
+     "url": "https://www.nps.gov/articles/000/carl-sandburg-and-chicago.htm"
+    }
+   ],
+   "lesson": "A system that is brilliant at speed can still fail the people inside it and the people it serves. Measure more than output.",
+   "meta": {
+    "Story": "The City Built on a Stockyard",
+    "ID": "chicago-union-stock-yards",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/89711602/); Library of Congress (https://www.loc.gov/item/2007660844/); Library of Congress (https://www.loc.gov/item/2025665533/); Library of Congress (https://www.loc.gov/item/2011630451/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-union-stock-yards-0.jpg",
+     "caption": "Cattle fill the pens of the Union Stock Yards, with the packing houses behind.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/89711602/"
+     }
+    },
+    {
+     "src": "media/chicago-union-stock-yards-1.jpg",
+     "caption": "A panorama of the pens and walkways, about 1907.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2007660844/"
+     }
+    },
+    {
+     "src": "media/chicago-union-stock-yards-2.jpg",
+     "caption": "Beef cattle in a pen at the yards, on a postcard dated 1908.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2025665533/"
+     }
+    },
+    {
+     "src": "media/chicago-union-stock-yards-3.jpg",
+     "caption": "The stone entrance gate that survives today.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011630451/"
+     }
+    }
+   ],
+   "body": [
+    "On Christmas Day in 1865, Chicago opened a new kind of town. Its streets were lined with wooden pens, and most of its visitors arrived on four legs. This was the Union Stock Yard, built to gather the city's scattered small cattle yards into one giant market beside the railroads.",
+    "Animals rode in from the farms and ranges of the West. Buyers walked the raised walkways and looked down on a sea of backs. Cattle, hogs and sheep were sorted, fed, watered, sold and moved on, day after day. The yards grew to about 475 acres. At their height the pens could hold 75,000 hogs, 21,000 cattle and 22,000 sheep at once.",
+    "In the mid-1870s, big meatpackers began settling next door. By 1890, about nine million animals a year passed through. In the early 1900s, about 25,000 people worked there. Many were immigrants, and many lived in the crowded neighborhoods nearby. In 1914 the poet Carl Sandburg gave Chicago a nickname that stuck: \"Hog Butcher for the World.\"",
+    "Inside the packing houses, speed came from a simple idea. Instead of one butcher handling a whole animal, the carcass moved along on overhead rails. Each worker made the same cut, again and again. The job that once took a skilled hand from start to finish was broken into small steps that a newcomer could learn quickly. It was an assembly line running in reverse.",
+    "Carmakers noticed. Henry Ford later said the idea for his moving assembly line came, in a general way, from the overhead trolley that Chicago packers used to dress beef. In 1913 his Detroit line began building cars piece by piece as they rolled past the workers. The car and the side of beef had something surprising in common: in both places, the work came to the worker.",
+    "The speed had a cost. A young writer named Upton Sinclair spent seven weeks around the yards, then wrote a novel called The Jungle. He meant to expose how immigrant workers suffered. Readers fixed instead on the filth in their food. The book appeared first as a serial in 1905, then as a book in 1906, and it caused an uproar.",
+    "President Theodore Roosevelt sent investigators, and they confirmed unsanitary conditions. On June 30, 1906, he signed the Meat Inspection Act and the Pure Food and Drug Act. Sinclair later said he had aimed at the public's heart and by accident hit it in the stomach.",
+    "The yards did not last forever. The big packers left by the late 1950s, and the pens closed in the summer of 1971, after handling more than a billion animals. The land became an industrial park. The wooden pens and raised walkways that once covered it are gone.",
+    "One piece still stands. A limestone gate, with a steer's head carved above its arch, rises over the old entrance. Drive past it today and you are passing the front door of a place that helped teach the modern world how to work on a line."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-union-stock-yards.m4a",
+   "secs": 199
+  },
+  {
+   "id": "recent-jwst-first-images",
+   "type": "text",
+   "category": "Recent",
+   "title": "The Christmas Telescope's First Look",
+   "hook": "Five years ago it left Earth folded up. Then it showed us thousands of galaxies.",
+   "year": "2021\u20132026",
+   "added": "2026-12-26",
+   "tags": [
+    "james-webb",
+    "space-telescope",
+    "nasa",
+    "galaxies",
+    "exoplanets"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Webb's first images",
+     "url": "https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe"
+    },
+    {
+     "title": "NASA: Webb fact sheet",
+     "url": "https://science.nasa.gov/mission/webb/fact-sheet"
+    },
+    {
+     "title": "NASA: Webb's First Deep Field",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet"
+    },
+    {
+     "title": "NASA: Cosmic Cliffs",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+    },
+    {
+     "title": "NASA: carbon dioxide in an exoplanet atmosphere",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere"
+    },
+    {
+     "title": "STScI: MoM-z14 release, January 2026",
+     "url": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107"
+    }
+   ],
+   "lesson": "Patient, careful work before launch is what makes the spectacular moment possible. Build for the view you cannot yet see.",
+   "meta": {
+    "Story": "The Christmas Telescope's First Look",
+    "ID": "recent-jwst-first-images",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Recent",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/carina_nebula); NASA (https://images.nasa.gov/details/webb_first_deep_field); NASA (https://images.nasa.gov/details/NHQ202112250008); NASA (https://images.nasa.gov/details/southern_ring_nebula)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/recent-jwst-first-images-0.jpg",
+     "caption": "The \"Cosmic Cliffs\" in the Carina Nebula, one of Webb's first images.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/carina_nebula"
+     }
+    },
+    {
+     "src": "media/recent-jwst-first-images-1.jpg",
+     "caption": "Webb's First Deep Field: galaxy cluster SMACS 0723.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/webb_first_deep_field"
+     }
+    },
+    {
+     "src": "media/recent-jwst-first-images-2.jpg",
+     "caption": "Webb lifts off on an Ariane 5 from French Guiana, December 25, 2021.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/NHQ202112250008"
+     }
+    },
+    {
+     "src": "media/recent-jwst-first-images-3.jpg",
+     "caption": "The Southern Ring Nebula in near-infrared and mid-infrared light.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/southern_ring_nebula"
+     }
+    }
+   ],
+   "body": [
+    "On Christmas morning in 2021, a rocket rose from a jungle coast in French Guiana carrying a telescope folded up like a paper puzzle. The James Webb Space Telescope was headed about a million miles from Earth, far beyond the reach of any astronaut repair crew. If it failed to open, there would be no easy second chance. Scientists and engineers had spent decades building it, and now they could only watch and send commands.",
+    "Once in space, it had to unfold. Its gold-coated mirror, about 21 feet across, is made of 18 segments. Its sunshield, five thin layers about the size of a tennis court, keeps the instruments cold. That cold matters, because Webb looks mainly in infrared light, the kind we feel as heat. Infrared can slip through clouds of dust that block ordinary light. It can also catch light from very distant galaxies, stretched by the expanding universe.",
+    "On July 12, 2022, NASA unveiled Webb's first set of full-color images. One showed a cluster of galaxies called SMACS 0723, seen as it was 4.6 billion years ago. The patch of sky is about the size of a grain of sand held at arm's length. It is crowded with thousands of galaxies. Some appear as smears and arcs, bent out of shape.",
+    "The cluster's gravity acts like a lens, magnifying objects far behind it. Light from one of those galaxies had traveled for 13.1 billion years. Webb gathered the whole picture in 12.5 hours. Hubble's deepest views had taken weeks.",
+    "Another image looked like mountains at night. These \"Cosmic Cliffs\" are the edge of a cavity of gas and dust in the Carina Nebula, about 7,600 light-years away. The tallest peaks are about 7 light-years high. Fierce light from young stars is carving them, and Webb's infrared eyes reveal stars still hidden inside. What looks like solid rock is thin gas and dust on a scale almost impossible to picture.",
+    "There was more: a ring of gas thrown off by a dying star, about 2,000 light-years away, and signs of water in the atmosphere of a planet orbiting another star. A month later, scientists reported the first clear evidence of carbon dioxide in an exoplanet's atmosphere, on a world called WASP-39 b. It is a puffy giant about 700 light-years away. Webb read the gas from the starlight that filtered through the planet's air.",
+    "Webb also keeps looking deeper. In January 2026, astronomers reported a galaxy called MoM-z14, seen as it was about 280 million years after the big bang. It belongs to a surprising group of early galaxies that look brighter than scientists expected. Astronomers are still working out why. It is the kind of puzzle a new instrument is built to find.",
+    "So the telescope that left on Christmas has done what good tools do. It answered some questions and raised better ones. Much of the sky it can reach has not been studied yet. And every picture began with engineers making sure, long before launch, that a folded machine would open in the dark."
+   ],
+   "minutes": 2,
+   "audio": "media/recent-jwst-first-images.m4a",
+   "secs": 202
+  },
+  {
    "id": "book-48-laws-1",
    "type": "idea",
    "category": "Books",
@@ -11141,10 +11621,6 @@
      "url": "https://www.shortform.com/blog/48-laws-of-power-law-24-play-the-perfect-courtier/"
     },
     {
-     "title": "Law 24 chapter notes",
-     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/24-courtier.pdf"
-    },
-    {
      "title": "Jules Hardouin-Mansart (Wikipedia)",
      "url": "https://en.wikipedia.org/wiki/Jules_Hardouin-Mansart"
     },
@@ -11275,10 +11751,6 @@
     {
      "title": "Law 26 summary (Shortform)",
      "url": "https://www.shortform.com/blog/48-laws-of-power-law-26-keep-your-hands-clean/"
-    },
-    {
-     "title": "Law 26 chapter notes",
-     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/26-clean-hands.pdf"
     },
     {
      "title": "Ramiro de Lorca (Wikipedia)",
@@ -12065,10 +12537,6 @@
      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
     },
     {
-     "title": "Law 37 notes (bjpcjp)",
-     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/37-spectacles.pdf"
-    },
-    {
      "title": "Diane de Poitiers (Wikipedia)",
      "url": "https://en.wikipedia.org/wiki/Diane_de_Poitiers"
     },
@@ -12135,10 +12603,6 @@
      "url": "https://www.shortform.com/blog/48-laws-of-power-law-38-think-as-you-like-but-behave-like-others/"
     },
     {
-     "title": "Law 38 notes (bjpcjp)",
-     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/38-think-vs-behave.pdf"
-    },
-    {
      "title": "Tommaso Campanella (Stanford Encyclopedia of Philosophy)",
      "url": "https://plato.stanford.edu/entries/campanella/"
     }
@@ -12174,6 +12638,72 @@
    },
    "audio": "media/book-48-laws-38.m4a",
    "secs": 191
+  },
+  {
+   "id": "book-48-laws-39",
+   "type": "idea",
+   "category": "Books",
+   "title": "Stir Up Waters to Catch Fish",
+   "hook": "Greene says whoever loses their temper first has handed you the advantage.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "self-control",
+    "napoleon",
+    "anger",
+    "diplomacy",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 39 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-39-stir-up-waters-to-catch-fish/"
+    },
+    {
+     "title": "Talleyrand (Larousse, in French)",
+     "url": "https://www.larousse.fr/encyclopedie/personnage/Charles_Maurice_de_Talleyrand-P%C3%A9rigord/145853"
+    },
+    {
+     "title": "Charles Maurice de Talleyrand-P\u00e9rigord (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Charles_Maurice_de_Talleyrand-P%C3%A9rigord"
+    }
+   ],
+   "lesson": "Keeping your temper protects your judgment. Provoking other people to lose theirs is a gamble that damages trust and can easily rebound.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 39,
+    "of": 48
+   },
+   "idea": "Stir Up Waters to Catch Fish",
+   "story": "Greene's thirty-ninth law is about temper. An angry person, in his view, has lost control. They speak before thinking, show what frightens or wounds them, and look weak to everyone watching. The calm person keeps the ability to choose.\n\nSo the law has two halves. First, stay cool. When someone rages at you, remember that the outburst often comes from helplessness or old grievances more than from anything you did. Do not catch the mood. Second, and this is the darker half, Greene advises stirring up your rivals. Find the point of pride that stings, press it, and let them act foolishly.\n\nThe first half is sound and very old. Waiting before you answer costs little and saves a great deal. A manager who stays level during a shouting match often ends up with the room's trust, whether or not they planned it.\n\nThe second half is where the trouble starts. Deliberately baiting people is manipulation, and it can turn a disagreement into a feud. You cannot control what a provoked person does next. They may not blunder. They may simply hit back, harder than you expected, and remember it for years. Greene himself warns against stirring a fight you cannot manage.\n\nCalm also has limits. Some anger is a fair signal that something is wrong, and treating it as only a weakness means missing the message. The useful question is not how to use the other person's fury. It is what you want to be true when the shouting stops, and which reply gets you there.",
+   "try": "Next time a message angers you, wait an hour, then answer only the factual point in it.",
+   "anecdote": {
+    "title": "Napoleon loses his temper",
+    "fromBook": true,
+    "text": "In January 1809, Napoleon had rushed back to Paris from his war in Spain. He had heard that Talleyrand, once his foreign minister, was quietly talking with Joseph Fouch\u00e9, the police chief. The two old rivals had been discussing who might rule if something happened to the emperor, who had no legitimate heir.\n\nAt the Tuileries palace, in front of other officials, Napoleon tore into Talleyrand. He insulted him at length and said he could break him like glass, though it was not worth the trouble. Talleyrand took it without answering back. Afterward he is said to have remarked that it was a pity so great a man had such bad manners.\n\nGreene treats the scene as a turning point: the calm man wins, and the emperor's rage shows that his grip is slipping.\n\nThe record is more tangled. Napoleon was not wrong to be suspicious. Talleyrand had already undermined him in private talks with the Russian tsar in 1808. Talleyrand also did not stay as untouched as the legend suggests. One French account says the scene left him ill. He lost his court title of grand chamberlain, and he went on to sell French military secrets to Austria.\n\nNapoleon's fall came years later and had many causes, above all war. The outburst did not bring it about. It did show a ruler humiliating a dangerous man while leaving him free to act."
+   },
+   "image": "media/book-48-laws-39.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Stir Up Waters to Catch Fish",
+    "ID": "book-48-laws-39",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 39 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-48-laws-39.m4a",
+   "secs": 162
   },
   {
    "id": "book-48-laws-4",
@@ -12236,6 +12766,344 @@
    },
    "audio": "media/book-48-laws-4.m4a",
    "secs": 201
+  },
+  {
+   "id": "book-48-laws-40",
+   "type": "idea",
+   "category": "Books",
+   "title": "Despise the Free Lunch",
+   "hook": "Greene's warning: what arrives free often comes with a string you cannot see.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "money",
+    "generosity",
+    "debt",
+    "blenheim",
+    "reputation",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 40 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-40-despise-the-free-lunch/"
+    },
+    {
+     "title": "Blenheim Palace (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Blenheim_Palace"
+    },
+    {
+     "title": "Blenheim Palace (Victoria County History, British History Online)",
+     "url": "https://www.british-history.ac.uk/node/3775"
+    }
+   ],
+   "lesson": "Notice what a gift asks of you, pay people what you owe them, and give without hidden hooks.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 40,
+    "of": 48
+   },
+   "idea": "Despise the Free Lunch",
+   "story": "Greene's fortieth law is about money and the obligations that ride along with it. A free meal, a favor or a lavish gift can leave you feeling that you owe something, and the giver may collect at a moment of their choosing. His advice is to pay your own way and keep your independence.\n\nThe law has a second side. Greene says to be open-handed yourself, because generosity spreads goodwill and builds a reputation, while penny-pinching makes enemies. Money, in this view, should move. Hoarding it or fighting over every coin costs more standing than it saves.\n\nThere is good sense here. Many workplaces limit gifts from suppliers for exactly this reason: even a small present can tilt judgment. And people who pay fairly and on time are usually easier to work with and more likely to get help later.\n\nBut Greene's version of generosity is often a tool. He suggests gifts that put others in your debt or distract them from what you are after. Used that way, hospitality shades into bribery, which is unethical and in many settings illegal. People who notice the hook tend to resent it.\n\nThe warning can also be pushed too far. Treating every kindness as a trap leaves you lonely and suspicious. Friends trade favors without keeping a ledger. Look instead at the pattern, the size of the gift and the timing. A fair test is whether you would be comfortable if the gift, and whatever the giver hopes for, were written down where others could read it.",
+   "try": "Pay one outstanding bill or return one overdue favor this week, without being asked.",
+   "anecdote": {
+    "title": "The unpaid builders of Blenheim",
+    "fromBook": true,
+    "text": "Blenheim Palace was meant as a nation's thank-you to the Duke of Marlborough for his victory at the Battle of Blenheim. Work began in 1705 under the architect John Vanbrugh. Sarah, the Duchess, disliked the grand scale and watched the bills closely.\n\nGreene tells it as a lesson in stinginess: Sarah haggled with Vanbrugh and the craftsmen for years, holding back pay, and damaged her own name in the process.\n\nPart of that is fair, but it leaves out the biggest problem. No one had fixed a budget, and the Queen's promise to pay was never formally recorded. After Queen Anne's final quarrel with Sarah, royal Treasury funding dried up and stopped in 1712. By then about \u00a3220,000 had been spent and workmen were owed \u00a345,000. The palace was a half-built shell, and the Marlboroughs spent time abroad.\n\nIn 1716 the Duke restarted work at his own expense. Then the thrifty side of the story took over. After the Duke suffered a stroke, Sarah took control, blamed Vanbrugh for the soaring costs, and drove him off the job. Several skilled craftsmen refused her lower rates, so she hired cheaper ones. After her husband died in 1722, she finished the house, trimming wages and using lesser materials where they would not show.\n\nThe \"free\" palace turned out to be very expensive: it brought debts, disputes and broken relationships to the family that received it."
+   },
+   "image": "media/book-48-laws-40.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Despise the Free Lunch",
+    "ID": "book-48-laws-40",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 40 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-48-laws-40.m4a",
+   "secs": 198
+  },
+  {
+   "id": "book-48-laws-41",
+   "type": "idea",
+   "category": "Books",
+   "title": "Avoid Stepping into a Great Man's Shoes",
+   "hook": "Greene says an heir who copies a famous predecessor will always look smaller.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "leadership",
+    "alexander",
+    "family",
+    "legacy",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 41 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-41-avoid-stepping-into-a-great-mans-shoes/"
+    },
+    {
+     "title": "Plutarch, Life of Alexander (LacusCurtius)",
+     "url": "https://penelope.uchicago.edu/thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/3.html"
+    },
+    {
+     "title": "Philip II of Macedon (World History Encyclopedia)",
+     "url": "https://www.worldhistory.org/Philip_II_of_Macedon/"
+    },
+    {
+     "title": "Alexander and Philip (National Geographic)",
+     "url": "https://www.nationalgeographic.com/history/article/alexander-the-great-philip-macedonia"
+    }
+   ],
+   "lesson": "Keep what your predecessor did well, give them credit, and put your own effort where something is still unsolved.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 41,
+    "of": 48
+   },
+   "idea": "Avoid Stepping into a Great Man's Shoes",
+   "story": "Greene's forty-first law concerns anyone who follows a giant: a new head of a family firm, a coach replacing a legend, the child of a famous parent. The first person built something from little. The heir inherits it and is measured against them every day. Do the same things and you look like a copy. Do them slightly less well and you look like a failure.\n\nHis remedy is to make a clean break. Find a problem your predecessor never solved. Adopt your own style and symbols. Act boldly enough that people stop making the comparison. Greene also warns that success can make you comfortable, so you have to keep renewing yourself.\n\nThe advice speaks to a real pressure. People in a new role who only repeat the old playbook may miss that the world has changed around them.\n\nYet the break-with-the-past version has costs. Some new bosses tear up working systems simply to leave their mark, and colleagues pay the price. Publicly belittling the person before you can look petty and can turn their loyal staff against you. Greene allows for this: keep what works.\n\nThe advice can also flatter an heir's ego. Much of what looks like a fresh start rests on foundations someone else laid. A better approach is to be honest about what you received, then decide where you can add something of your own. You do not have to defeat your predecessor to be more than their shadow. Gratitude and independence can sit in the same person.",
+   "try": "List one inherited habit worth keeping and one problem nobody before you has tackled.",
+   "anecdote": {
+    "title": "Alexander and his father",
+    "fromBook": true,
+    "text": "Plutarch tells a story about Alexander as a boy. Whenever news arrived that his father, King Philip of Macedon, had taken another city or won another battle, Alexander was not pleased. He complained to his friends that his father would do everything first and leave him nothing great to achieve.\n\nGreene presents Alexander as the model heir. He refused to imitate Philip's caution and habits, pushed far beyond his father's reach, conquered the Persian Empire and marched to India. He made his own name by being unlike the man before him.\n\nThe contrast is real, but it leaves out how much Alexander was handed. Philip had taken a weak kingdom, rebuilt its army and made Macedon the leading power in Greece. He was already preparing to invade Persia when he was assassinated in 336 B.C. Alexander had learned command in that army, leading a wing at the battle of Chaeronea two years earlier.\n\nSo the son did not so much reject his father's work as carry it much further. His most famous campaign began as Philip's plan, carried out with forces Philip had built.\n\nPlutarch was also writing about four centuries later and liked stories that showed character early, so the boyhood complaint is best read as tradition rather than a transcript. Alexander's example suggests that an heir can stand apart and still be deeply in debt."
+   },
+   "image": "media/book-48-laws-41.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Avoid Stepping into a Great Man's Shoes",
+    "ID": "book-48-laws-41",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 41 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-48-laws-41.m4a",
+   "secs": 188
+  },
+  {
+   "id": "book-48-laws-42",
+   "type": "idea",
+   "category": "Books",
+   "title": "Strike the Shepherd and the Sheep Scatter",
+   "hook": "Greene says group trouble often traces back to one person. Athens tried removing one.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "leadership",
+    "athens",
+    "democracy",
+    "conflict",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 42 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-42-strike-the-shepherd-and-the-sheep-will-scatter/"
+    },
+    {
+     "title": "Hyperbolus (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Hyperbolus"
+    },
+    {
+     "title": "Plutarch, Life of Alcibiades (LacusCurtius)",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alcibiades*.html"
+    }
+   ],
+   "lesson": "Deal openly with harmful behavior, but first check whether the so-called troublemaker is pointing at something true.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 42,
+    "of": 48
+   },
+   "idea": "Strike the Shepherd and the Sheep Scatter",
+   "story": "Greene's forty-second law says that unrest in a group usually has a source. One or two people stir the discontent, others repeat what they say, and the mood spreads. Arguing with every follower gets nowhere. Remove or isolate the person at the center, he argues, and the rest drift apart.\n\nHis advice is blunt. Spot the figure others quote. Separate them early, by moving them, cutting their links or waiting for a chance to send them away. He doubts that such people can be reformed.\n\nThere is a grain of truth. Anyone who has worked on a team knows one person can sour it, and a manager who never acts lets everyone else pay. Fair action looks like a private talk, clear expectations, a written record, a chance to reply and, if nothing changes, removal.\n\nGreene's version skips most of that and leans on deception. It also carries a serious risk of getting the diagnosis wrong. The loudest complainer may be the only one willing to name a real problem. Get rid of them and the problem stays, while everyone else learns to keep quiet. Targeting people for speaking up can also be illegal retaliation.\n\nRemoval can create a martyr or an enemy who returns, which Greene himself lists as a danger. And if the grievance is widely shared, a new voice will soon pick it up. So slow down before acting on a reputation or a rumor. Before asking who is stirring the pot, ask what is cooking in it.",
+   "try": "Before judging a complaint, write down which parts would still be true if someone else had said it.",
+   "anecdote": {
+    "title": "The vote that backfired",
+    "fromBook": true,
+    "text": "Athens had an unusual safety valve called ostracism. Citizens could vote to send one man away for ten years by scratching his name on a shard of pottery. It was not a criminal trial, and no one had to prove anything.\n\nAround 416 B.C. the city was split between two powerful rivals, the cautious Nicias and the flashy young Alcibiades. A politician named Hyperbolus pushed for an ostracism. According to Plutarch, he expected one of the two to be sent off, leaving more room for himself.\n\nThe rivals saw the danger. They set their quarrel aside, joined their supporters and voted together against Hyperbolus. He was the one who had to leave.\n\nGreene uses ostracism to show a city ridding itself of a troublesome figure. But this case reads at least as much as a warning to the person doing the striking. Two shepherds united against a third, and the man who set the trap walked into it.\n\nIt did not calm Athens, either. The rivalry between Nicias and Alcibiades went on, and the city soon launched its disastrous expedition to Sicily. Hyperbolus was later murdered on the island of Samos.\n\nThe details deserve caution. The best-known account comes from Plutarch, writing about five centuries afterward, and historians still argue over the exact year. What is clear is that Hyperbolus was the last man Athens ever ostracized."
+   },
+   "image": "media/book-48-laws-42.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Strike the Shepherd and the Sheep Scatter",
+    "ID": "book-48-laws-42",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 42 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-48-laws-42.m4a",
+   "secs": 197
+  },
+  {
+   "id": "book-48-laws-43",
+   "type": "idea",
+   "category": "Books",
+   "title": "Work on Hearts and Minds",
+   "hook": "Force gets obedience for a while. Greene argues that winning people over lasts longer.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "persuasion",
+    "leadership",
+    "china",
+    "three kingdoms",
+    "empathy",
+    "legend"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 43 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-43-work-on-the-hearts-and-minds-of-others/"
+    },
+    {
+     "title": "Law 43 notes and examples",
+     "url": "https://thelawsofpower48.blogspot.com/2024/05/law-43-work-on-hearts-and-minds-of.html"
+    },
+    {
+     "title": "Zhuge Liang's Southern Campaign (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Zhuge_Liang%27s_Southern_Campaign"
+    },
+    {
+     "title": "Meng Huo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Meng_Huo"
+    }
+   ],
+   "lesson": "Cooperation lasts when people gain something real and feel respected. Staged kindness collapses once your actions give you away.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 43,
+    "of": 48
+   },
+   "idea": "Work on Hearts and Minds",
+   "story": "Greene's forty-third law turns away from tricks and force, at least on the surface. People pushed into line look for a way out, he argues. People who come to want what you want will carry the work themselves. So learn what each person loves, fears and takes pride in, and speak to that.\n\nHe suggests several moves. Show that you share people's hardships. Surprise an opponent with mercy when they expect punishment. Make clear how your goal serves their interests. Build support widely, not only at the top, because you never know whom you will need.\n\nMuch of this is simply good leadership. Listening before asking, explaining why a change matters and treating a defeated rival with dignity all make cooperation more likely. Greene's counterexample is Marie Antoinette, who took public affection for granted and learned too late how far it had gone.\n\nThe catch is in the motive. Greene frames the heart as something to work on, a lever to pull. Fake sympathy and staged sacrifices are manipulation, and they tend to fail badly once people compare the words with the conduct. Appeals to hatred or envy can move crowds, but they are a poor thing to build on.\n\nReal persuasion also runs both ways. If you learn what people need and then change nothing, you have only studied them. The version worth keeping is plain: find out what matters to others, and be prepared to give some of it to them. People usually notice the difference between being heard and being handled.",
+   "try": "Ask a reluctant colleague what would make this work for them, then change one thing.",
+   "anecdote": {
+    "title": "Seven captures, seven releases",
+    "fromBook": true,
+    "text": "In A.D. 225, Zhuge Liang, chief minister of the state of Shu Han, led an army south to put down a rebellion. The famous version of the story pits him against a local leader named Meng Huo.\n\nZhuge Liang captured Meng Huo. Instead of executing him, he showed him around and let him go to fight again. He caught him a second time, and a third. After the seventh capture, Meng Huo refused to leave. He said he was finally convinced and would not rebel again. Greene offers this as the law in action: patience and mercy won what killing could not.\n\nIt is a wonderful story, and much of it should be treated as legend. Older histories do mention seven captures and releases, but give no details. The vivid battles come from Romance of the Three Kingdoms, a novel written more than a thousand years later. Some scholars doubt the seven captures, and a few doubt that Meng Huo existed at all.\n\nThe firmer part of the record is about policy. After the campaign, Zhuge Liang left local leaders in charge instead of planting outside governors with large garrisons, which he expected would cause resentment. The region gave Shu far less trouble during his lifetime.\n\nKeep the whole picture in view. Mercy followed a military campaign. Winning hearts is easier to admire when one side does not also hold all the swords."
+   },
+   "image": "media/book-48-laws-43.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Work on Hearts and Minds",
+    "ID": "book-48-laws-43",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 43 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-48-laws-43.m4a",
+   "secs": 192
+  },
+  {
+   "id": "book-48-laws-44",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Mirror Effect",
+   "hook": "Greene says reflecting people back to themselves can charm them or drive them wild.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "persuasion",
+    "empathy",
+    "louis xiv",
+    "romance",
+    "psychology",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 44 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-44-disarm-and-infuriate-with-the-mirror-effect/"
+    },
+    {
+     "title": "Marie Mancini (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Marie_Mancini"
+    },
+    {
+     "title": "The chameleon effect (Chartrand and Bargh, PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10402679/"
+    }
+   ],
+   "lesson": "Reflecting someone can build rapport, but pretending to share their values is deception that is hard to sustain.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 44,
+    "of": 48
+   },
+   "idea": "The Mirror Effect",
+   "story": "Greene's forty-fourth law is about reflection. Copy what an opponent does and they cannot read your plan. They see their own tactics coming back, which can confuse or enrage them. Copy someone's interests and values instead, and the effect flips: they feel deeply understood and drop their guard.\n\nSo he advises close study. Watch how a person dresses, whom they spend time with and what stirs them, then show them a version of themselves. He adds two cautions. Overdo it and people feel used. And if you happen to remind someone of a figure from their past, you may be stuck with expectations you cannot meet.\n\nPart of this has research behind it. In a well-known 1999 study, Tanya Chartrand and John Bargh found that people liked a partner somewhat more, and found the chat smoother, when that partner subtly copied their posture and mannerisms. People also do this naturally with those they like.\n\nA study about small gestures does not show that mirroring lets anyone control another person. Forced copying is often obvious and irritating. Faking shared values is worse, because a relationship built on it asks you to keep pretending, perhaps for years, and the other person has been denied an honest choice.\n\nThere is a decent form of the skill. Repeat a person's point in your own words before answering it. Match their pace when they are upset. That kind of mirroring helps you understand them, not fool them. It also leaves room to say, afterward, that you see things differently.",
+   "try": "In one conversation, restate the other person's view until they agree you have it right.",
+   "anecdote": {
+    "title": "Marie Mancini and the young king",
+    "fromBook": true,
+    "text": "Marie Mancini was born in Rome in 1639, a niece of Cardinal Mazarin, the chief minister of France. Brought to the French court with her sisters, she was not thought of as the beauty of the family.\n\nAs Greene tells it, she made up for that by studying the young Louis XIV. She saw that he was tired of petty intrigue and dreamed of glory and noble deeds. She read what he read, talked with him about heroes rather than gossip, and treated him as the great king he hoped to be. He saw his ideal self reflected, and fell in love.\n\nThe love is well attested. Louis wanted to marry her, and she was willing. But her uncle and the king's mother, Anne of Austria, had a royal marriage with Spain in view. They separated the pair, and Louis married the Spanish princess Maria Theresa. Marie is said to have told him as she left that he wept and loved her, yet let her go.\n\nThe calculating part is much less certain. It is Greene's reading of her motives, and two young people sharing books and ideals need no scheme to explain it.\n\nHer later life was stormy. She married an Italian prince, Lorenzo Colonna, in 1661, fled him in 1672 and spent years moving around Europe. Whatever drew Louis to her, it could not outweigh the interests of the crown."
+   },
+   "image": "media/book-48-laws-44.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Mirror Effect",
+    "ID": "book-48-laws-44",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 44 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-48-laws-44.m4a",
+   "secs": 163
   },
   {
    "id": "book-48-laws-5",
@@ -13096,6 +13964,282 @@
    },
    "audio": "media/book-blink-4.m4a",
    "secs": 215
+  },
+  {
+   "id": "book-david-and-goliath-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Underdog's Advantage",
+   "hook": "Gladwell argues David was never the long shot. He just refused to fight Goliath's way.",
+   "year": "2013",
+   "added": "2026-12-26",
+   "tags": [
+    "strategy",
+    "underdog",
+    "basketball",
+    "bible",
+    "sports",
+    "war"
+   ],
+   "sources": [
+    {
+     "title": "David and Goliath (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/David_and_Goliath_(book)"
+    },
+    {
+     "title": "Gladwell on David and Goliath (NPR transcript)",
+     "url": "https://www.npr.org/transcripts/243294593"
+    },
+    {
+     "title": "The basketball press story (NPR transcript)",
+     "url": "https://www.npr.org/transcripts/103901546"
+    },
+    {
+     "title": "Chapter 1 summary (SparkNotes)",
+     "url": "https://www.sparknotes.com/lit/david-and-goliath/section1/"
+    },
+    {
+     "title": "How the Weak Win Wars, excerpt (Cambridge University Press)",
+     "url": "https://assets.cambridge.org/97805215/48694/excerpt/9780521548694_excerpt.pdf"
+    }
+   ],
+   "lesson": "If you cannot win the usual contest, look for a fair and legal way to change what is being contested.",
+   "book": {
+    "id": "david-and-goliath",
+    "title": "David and Goliath",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "The Underdog's Advantage",
+   "story": "Gladwell opens with the most famous upset there is, and argues that we read it backwards. Goliath was a giant in heavy armor, ready for a duel at arm's length. David never agreed to that duel. A sling in practiced hands was a deadly long-range weapon, and a shepherd who used one against predators was no helpless child. Once David chose to fight from a distance, the advantage moved to him.\n\nGladwell goes further and suggests Goliath may have had acromegaly, a pituitary disorder that causes great size and can damage sight. That is an intriguing guess, not a finding. There is no body to examine, only an ancient text.\n\nThe larger point is about rules. Strength is strength only in a particular kind of contest. Someone who cannot win the expected way has a reason to change the contest. Gladwell draws on the political scientist Ivan Arregu\u00edn-Toft, who studied very lopsided wars. The weaker side still won more than a quarter of them, and did far better when it refused to fight conventionally.\n\nThe limits matter. Better than expected is not the same as likely. Across that research, the stronger side won most of the time overall. Unusual tactics often demand more effort, and they may break social expectations that others resent. Stories also favor the underdogs who succeeded, while failed gambles are forgotten.\n\nStill, the question is useful: whose rules are you playing by, and do you have to? A small firm need not copy a giant's advertising. It may do better by answering every customer the same day.",
+   "try": "Name one rule you follow only by habit, where a different approach would use your real strength.",
+   "anecdote": {
+    "title": "The girls who pressed all game",
+    "fromBook": true,
+    "text": "Vivek Ranadiv\u00e9, a software executive, agreed to coach his daughter's basketball team of 12-year-olds in Redwood City, California. He had grown up in India and had never coached the game. His players were not especially tall or skilled.\n\nHe noticed something odd. After scoring, most teams ran back to their own end and waited. That let the opponents bring the ball up the court in comfort, so the better team got to use its skills. Why give away most of the floor?\n\nHis answer was the full-court press. His girls guarded the throw-in, swarmed the player with the ball and tried to force mistakes before the other side could set up. It required little fine shooting and a great deal of running. Easy baskets followed.\n\nThe team that had looked outmatched went all the way to the national championships. Opposing coaches became furious, because a full-time press on beginners struck them as bad form.\n\nThe ending is not a fairy tale. At nationals the girls won two games and lost the third. In the account Gladwell tells, a referee began calling fouls on their contact, they backed off the press, and without it they could not keep up.\n\nOne youth team is a vivid example, not proof. Many coaches also argue that at that age the aim is learning the whole game, and that winning by pressure can get in the way."
+   },
+   "image": "media/book-david-and-goliath-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Underdog's Advantage",
+    "ID": "book-david-and-goliath-1",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "David and Goliath by Malcolm Gladwell (2013), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-david-and-goliath-1.m4a",
+   "secs": 193
+  },
+  {
+   "id": "book-david-and-goliath-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Inverted U",
+   "hook": "More of a good thing helps, until it stops helping. Gladwell even says it of small classes.",
+   "year": "2013",
+   "added": "2026-12-26",
+   "tags": [
+    "education",
+    "class size",
+    "research",
+    "schools",
+    "connecticut",
+    "trade-offs"
+   ],
+   "sources": [
+    {
+     "title": "David and Goliath (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/David_and_Goliath_(book)"
+    },
+    {
+     "title": "Chapter 2 summary (LitCharts)",
+     "url": "https://www.litcharts.com/lit/david-and-goliath/chapter-2-teresa-debrito"
+    },
+    {
+     "title": "Class size policy brief, on Tennessee STAR (NEPC)",
+     "url": "https://nepc.colorado.edu/files/pb_-_class_size.pdf"
+    },
+    {
+     "title": "Reviewing the evidence on class size (Brookings)",
+     "url": "https://www.brookings.edu/articles/reviewing-the-evidence-on-class-size/"
+    }
+   ],
+   "lesson": "Check whether your next helping of a good thing still helps, and let evidence, not habit, mark the point to stop.",
+   "book": {
+    "id": "david-and-goliath",
+    "title": "David and Goliath",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "The Inverted U",
+   "story": "Gladwell's second big idea is a shape. We tend to assume that if something is good, more of it is better. Often the truth looks like an upside-down U. At first, adding more helps a lot. Then the gains level off. Past a certain point, more starts to hurt.\n\nMoney in parenting is one of his examples. Too little makes raising children very hard. Enough helps enormously. Great wealth can bring new problems, such as teaching children why effort and limits still matter.\n\nHis most provocative case is class size. Shrinking a very crowded class should help. But in Gladwell's view, a very small one can also suffer: discussion goes flat, there are too few peers to learn from, and a difficult child can dominate the room.\n\nThe research is less tidy than the curve. Tennessee's large STAR experiment randomly assigned young children to classes of about 15 or about 23 students. The smaller classes did better, especially for Black children and those from low-income families, and some benefits lasted for years. A careful study in Connecticut, by contrast, found no gain from smaller classes. The evidence is mixed, and it says much less about whether tiny classes actually do harm.\n\nSo treat the inverted U as a good question rather than a law. Many things do have a sweet spot, including exercise, meetings and advice. You cannot find it by assuming where it lies. You have to watch what happens as you add more, and be willing to stop, or to spend the money on something that helps more.",
+   "try": "Pick one thing you keep adding to, such as meetings, and try slightly less for a week.",
+   "anecdote": {
+    "title": "The school that shrank",
+    "fromBook": true,
+    "text": "Shepaug Valley Middle School in Connecticut was built for the children of the baby boom. Over time the local population fell, and the classrooms that once overflowed grew sparse.\n\nMany parents would call that a gift. Smaller classes are among the most popular ideas in education, and private schools advertise them proudly. The principal, Teresa DeBrito, was not so sure. A former teacher, she remembered a class of 29 as hard work but lively. With more students, she found it easier to spark enthusiasm and get varied discussion going. She did not want every room that full, only not nearly empty either.\n\nGladwell uses her worry to draw his curve. Somewhere between packed and tiny lies a range where a class works best. He also points to research by the economist Caroline Hoxby, who used natural swings in the number of children from year to year in Connecticut and found no benefit from smaller classes.\n\nThat is one side of a real argument. Tennessee's STAR experiment, which assigned children to classes by chance, did find benefits from cutting classes from the low 20s to the mid-teens, particularly in the early grades.\n\nA principal's experience is worth hearing, but it is not a trial. The fair reading is that class size can matter, that its effect depends on age, students and teaching, and that extra teachers carry a cost that could be spent elsewhere."
+   },
+   "image": "media/book-david-and-goliath-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Inverted U",
+    "ID": "book-david-and-goliath-2",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "David and Goliath by Malcolm Gladwell (2013), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-david-and-goliath-2.m4a",
+   "secs": 209
+  },
+  {
+   "id": "book-david-and-goliath-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Big Fish, Little Pond",
+   "hook": "Gladwell says how capable you feel depends on who is sitting next to you.",
+   "year": "2013",
+   "added": "2026-12-26",
+   "tags": [
+    "psychology",
+    "college",
+    "science",
+    "confidence",
+    "relative deprivation",
+    "choices"
+   ],
+   "sources": [
+    {
+     "title": "The big-fish-little-pond effect (Marsh et al., 2023)",
+     "url": "https://repository.essex.ac.uk/33748/1/s10648-023-09726-4.pdf"
+    },
+    {
+     "title": "Chapter 3 summary (SparkNotes)",
+     "url": "https://www.sparknotes.com/lit/david-and-goliath/section3/"
+    },
+    {
+     "title": "Gladwell on Harvard and STEM degrees (Fortune)",
+     "url": "https://fortune.com/2025/12/27/malcolm-gladwell-dont-go-to-harvard-david-and-goliath-stem/"
+    },
+    {
+     "title": "University differences in STEM graduation (NBER)",
+     "url": "https://www.nber.org/papers/18799"
+    },
+    {
+     "title": "A counterargument on selective campuses and science (Brookings)",
+     "url": "https://www.brookings.edu/articles/redirecting-students-to-less-demanding-colleges-not-a-strategy-for-success-in-the-sciences/"
+    }
+   ],
+   "lesson": "Weigh how a setting will make you feel about your own ability, not only how impressive its name sounds.",
+   "book": {
+    "id": "david-and-goliath",
+    "title": "David and Goliath",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Big Fish, Little Pond",
+   "story": "The third idea is that we judge ourselves mostly against the people around us, not against everyone. Social scientists call the feeling of falling short of your neighbors relative deprivation. A good student surrounded by brilliant ones can come to feel slow, even while being far ahead of most people their age.\n\nGladwell applies this to college science. He argues that students who rank near the bottom of their class in math tend to give up science degrees far more often than those near the top, and that this pattern shows up both at Harvard and at much less selective colleges. If so, what matters is partly where you stand in your own room. A strong applicant might be better off as a big fish in a smaller pond.\n\nEducation researchers have long documented a related big-fish-little-pond effect on students' academic self-confidence.\n\nThe advice to choose the easier school is more contested. One study of University of California students found that less prepared students were more likely to leave science, and that many would have had a better chance of a science degree elsewhere. Another analysis disputed that conclusion and pointed out that students at more selective campuses graduated at higher rates overall. A famous school can also bring networks, money and teaching that matter.\n\nSo the useful lesson is not to avoid strong company. It is to notice what comparison does to you. Before picking a school, job or team, ask where you are likely to stand there, how you have handled that before, and what support exists when you struggle.",
+   "try": "Write down one way you have improved in the past year, measured against yourself, not your peers.",
+   "anecdote": {
+    "title": "Caroline's choice",
+    "fromBook": true,
+    "text": "Gladwell tells of a young woman he calls Caroline Sacks, a changed name. She had loved science since childhood, earned excellent grades in high school and was accepted to Brown University, one of the Ivy League schools. Her backup was the University of Maryland. She chose Brown without much doubt.\n\nThen came chemistry. Surrounded by classmates who seemed to grasp everything, she struggled. Her marks disappointed her, and she began to conclude that she simply was not good enough for science. Organic chemistry deepened the feeling. Eventually she left her science path for another major.\n\nWhat strikes Gladwell is that she was still a very able student by any wide measure. Her yardstick had become the unusually strong people in the same lecture hall. Looking back, she thought that at Maryland she might still have been in science.\n\nThat last part is something nobody can know. One person's hindsight cannot show what would have happened on the road not taken. Maryland's courses might have been hard too, or her interests might have changed.\n\nHer story still captures something many people recognize: moving up to a stronger group can turn yesterday's star into someone who feels average overnight. The feeling is real even when the conclusion, that you lack ability, is wrong. Knowing in advance that it may arrive could make it easier to stay, ask for help and judge progress by what you have learned."
+   },
+   "image": "media/book-david-and-goliath-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Big Fish, Little Pond",
+    "ID": "book-david-and-goliath-3",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "David and Goliath by Malcolm Gladwell (2013), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-david-and-goliath-3.m4a",
+   "secs": 167
+  },
+  {
+   "id": "book-david-and-goliath-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Desirable Difficulty",
+   "hook": "Gladwell asks whether some struggles build strengths. The evidence is far shakier than the stories.",
+   "year": "2013",
+   "added": "2026-12-26",
+   "tags": [
+    "dyslexia",
+    "resilience",
+    "learning",
+    "entrepreneurs",
+    "law",
+    "research"
+   ],
+   "sources": [
+    {
+     "title": "David and Goliath (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/David_and_Goliath_(book)"
+    },
+    {
+     "title": "David Boies (Yale Center for Dyslexia and Creativity)",
+     "url": "https://dyslexia.yale.edu/david-boies-attorney/"
+    },
+    {
+     "title": "Mark Seidenberg's critique (Language Log)",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=8123"
+    },
+    {
+     "title": "Experts criticize the dyslexia argument (Medical Daily)",
+     "url": "https://www.medicaldaily.com/malcolm-gladwells-david-and-goliath-experts-criticize-scientific-basis-his-dyslexia-argument-261257"
+    },
+    {
+     "title": "Disfluent fonts don't help (Meyer et al., 2015)",
+     "url": "https://digitalcommons.georgiasouthern.edu/psych-facpubs/85"
+    }
+   ],
+   "lesson": "A hurdle can sometimes teach a skill, but struggle alone is not a gift. Support matters.",
+   "book": {
+    "id": "david-and-goliath",
+    "title": "David and Goliath",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Desirable Difficulty",
+   "story": "Some obstacles, Gladwell suggests, push people to build skills they would otherwise never have developed. He borrows the phrase desirable difficulty from learning research, where certain kinds of effort, such as testing yourself instead of rereading, improve memory.\n\nHis boldest example is dyslexia. A child who finds reading painful may learn to listen closely, remember, ask for help, cope with failure and take risks. Gladwell notes a surprising number of successful entrepreneurs who report dyslexia and asks whether some succeeded partly because of it.\n\nThis is where caution is needed most. The entrepreneur figures come from a small survey that few recipients answered, using a short self-report checklist that cannot diagnose dyslexia. A study Gladwell uses, suggesting that hard-to-read type improves reasoning, was small, and the effect failed to appear when researchers tried many times to repeat it. Reading scientists, including Mark Seidenberg, sharply criticized the argument.\n\nSuccess stories also leave out most of the picture. We hear from the lawyer or founder who made it, not the many people for whom a reading disorder meant lost schooling, shame and fewer choices. Gladwell raises the uncomfortable question of whether anyone would wish it on their child. For most families the sensible answer is no, and early teaching and support are what help.\n\nWhat survives is more modest. People can sometimes develop real strengths while working around a weakness, especially when they have other advantages and someone in their corner. That is a reason for hope and for help, not a reason to think hardship is good for anyone.",
+   "try": "Ask someone facing an obstacle what strategy they use, and what help would actually make a difference.",
+   "anecdote": {
+    "title": "The lawyer who reads slowly",
+    "fromBook": true,
+    "text": "David Boies became one of America's best-known trial lawyers. He led the federal government's antitrust case against Microsoft and argued for Al Gore in the fight over the 2000 presidential election. Yet he did not learn to read until third grade, and he has remained a slow reader.\n\nGladwell presents him as desirable difficulty in action. Because reading was hard, Boies leaned on listening and memory. In a courtroom, where a lawyer must catch every word a witness says and remember it, those habits became powerful. Boies has described skimming for the main points, then slowing down to examine those closely, and he built unusual powers of concentration. He did well in law school even though timed tests went badly for him.\n\nThe story is real, but what it proves is limited. No one can rerun his life without dyslexia to see whether he would have done worse or even better. His drive, his intelligence and other opportunities mattered too, and critics note that the traits Gladwell describes are not unique to dyslexic people. One remarkable career cannot show that a difficulty usually helps.\n\nIt also pays to separate courtroom skill from judgment about every case. Boies's later work, including for the blood-testing company Theranos and for Harvey Weinstein, drew serious criticism.\n\nThe most grounded takeaway is that there is more than one route to mastering a field. Reading speed is a poor measure of how well someone can think."
+   },
+   "image": "media/book-david-and-goliath-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Desirable Difficulty",
+    "ID": "book-david-and-goliath-4",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "David and Goliath by Malcolm Gladwell (2013), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-david-and-goliath-4.m4a",
+   "secs": 214
   },
   {
    "id": "book-deep-work-1",
@@ -16005,484 +17149,482 @@
    "secs": 184
   },
   {
-   "id": "history-roebling-brooklyn-bridge",
+   "id": "lesson-st-francis-dam",
    "type": "text",
-   "category": "History",
-   "title": "The Woman Who Finished Brooklyn's Bridge",
-   "hook": "Her husband was too sick to reach the site. So Emily Roebling learned the job.",
-   "year": "1869\u20131883",
+   "category": "Lessons",
+   "title": "The Dam That Was Checked That Morning",
+   "hook": "Twelve hours after experts called it safe, the St. Francis Dam broke.",
+   "year": "1928",
    "added": "2026-12-26",
    "tags": [
-    "brooklyn-bridge",
-    "emily-roebling",
+    "st-francis-dam",
+    "mulholland",
     "engineering",
-    "new-york",
-    "perseverance"
+    "dam-safety",
+    "los-angeles"
    ],
    "sources": [
     {
-     "title": "HISTORY: Emily Roebling and the Brooklyn Bridge",
-     "url": "https://www.history.com/articles/brooklyn-bridge-emily-roebling"
+     "title": "Smithsonian Magazine: The St. Francis Dam disaster",
+     "url": "https://www.smithsonianmag.com/history/occasions-i-envy-dead-st-francis-dam-disaster-180954543/"
     },
     {
-     "title": "HISTORY: Brooklyn Bridge",
-     "url": "https://www.history.com/articles/brooklyn-bridge"
+     "title": "J. David Rogers: The 1928 St. Francis Dam Failure",
+     "url": "https://web.mst.edu/~rogersda/st_francis_dam/St-Francis-Dam-for-ASCE-Press.pdf"
     },
     {
-     "title": "IEEE-USA: Famous Women Engineers in History, Emily Roebling",
-     "url": "https://ieeeusa.org/wp-content/uploads/2026/01/Famous_Women_Engineers_in_History_Book_12_-Emily_Roebling.pdf"
+     "title": "Association of State Dam Safety Officials case study",
+     "url": "https://damfailures.org/case-study/st-francis-dam-california-1928"
     },
     {
-     "title": "Wikipedia: Emily Warren Roebling",
-     "url": "https://en.wikipedia.org/wiki/Emily_Warren_Roebling"
+     "title": "California DWR: History of the Division of Safety of Dams",
+     "url": "https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History"
     },
     {
-     "title": "Linda Hall Library: Emily Warren Roebling",
-     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/emily-warren-roebling/"
+     "title": "Wikipedia: William Mulholland",
+     "url": "https://en.wikipedia.org/wiki/William_Mulholland"
     }
    ],
-   "lesson": "You can learn a hard job from where you stand. Emily Roebling had no engineering degree, but she studied, asked questions, and kept showing up for years.",
+   "lesson": "Experience is not a substitute for a second opinion. The bigger the consequences, the less any one person's judgment should stand unchecked.",
    "meta": {
-    "Story": "The Woman Who Finished Brooklyn's Bridge",
-    "ID": "history-roebling-brooklyn-bridge",
+    "Story": "The Dam That Was Checked That Morning",
+    "ID": "lesson-st-francis-dam",
     "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 History",
+    "Type": "Article + gallery \u00b7 Lessons",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2001704259/); Library of Congress (https://www.loc.gov/item/90715542/); Library of Congress (https://www.loc.gov/item/ny1234/); Library of Congress (https://www.loc.gov/item/93500215/)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:The_St._Francis_Dam.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Man_pointing_at_crack_in_Saint_Francis_Dam_after_its_collapse.jpg); Wikimedia \u00b7 CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:St._Francis_Dam_site_dike_and_landslide.jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
    },
    "gallery": [
     {
-     "src": "media/history-roebling-brooklyn-bridge-0.jpg",
-     "caption": "An 1877 lithograph shows the Great East River Bridge as planned, years before it was finished.",
+     "src": "media/lesson-st-francis-dam-0.jpg",
+     "caption": "One section of the St. Francis Dam still standing after the 1928 flood.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2001704259/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_after_the_1928_failure.jpg"
      }
     },
     {
-     "src": "media/history-roebling-brooklyn-bridge-1.jpg",
-     "caption": "Construction in 1877: clearing buildings for the New York approach, with a tower behind.",
+     "src": "media/lesson-st-francis-dam-1.jpg",
+     "caption": "The dam and its full reservoir before the collapse.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/90715542/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_St._Francis_Dam.jpg"
      }
     },
     {
-     "src": "media/history-roebling-brooklyn-bridge-2.jpg",
-     "caption": "A worker walks a main cable near the top of the Brooklyn tower, 1982.",
+     "src": "media/lesson-st-francis-dam-2.jpg",
+     "caption": "A man points to a crack in the dam's concrete after the collapse.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/ny1234/"
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Man_pointing_at_crack_in_Saint_Francis_Dam_after_its_collapse.jpg"
      }
     },
     {
-     "src": "media/history-roebling-brooklyn-bridge-3.jpg",
-     "caption": "A bird's-eye view of the finished bridge and New York Harbor, about 1892.",
+     "src": "media/lesson-st-francis-dam-3.jpg",
+     "caption": "The dam site in 2009, with the old landslide scar on the hillside.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/93500215/"
+      "label": "Wikimedia \u00b7 CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:St._Francis_Dam_site_dike_and_landslide.jpg"
      }
     }
    ],
    "body": [
-    "In the spring of 1872, the man building the longest suspension bridge in the world could barely move. Washington Roebling, chief engineer of the Brooklyn Bridge, had been struck by caisson disease, the illness divers call the bends. It damaged his sight and hearing and left him partly paralyzed. The bridge was nowhere near finished, and the East River still separated the cities of New York and Brooklyn. Someone had to keep the work moving.",
-    "The bridge had already taken one Roebling. Washington's father, John, designed it. In 1869, before construction began, a boat crushed John's foot while he was surveying. He died of tetanus about three weeks later, and his son took over.",
-    "The danger lay under the river. To set the towers, workers sank giant airtight boxes, called caissons, to the riverbed. Compressed air held the water out while men dug inside. On the Manhattan side, they reached 78 feet. Coming back up too fast could cripple or kill, and nobody yet understood it well. Washington spent long hours down there, sharing the risk with his crews. His body paid for it.",
-    "His wife, Emily Warren Roebling, stepped in. She had married him in 1865, and she had no formal engineering training. At first she wrote his letters and kept his notebooks. She asked her husband and his assistants one question after another. She studied mathematics and bridge engineering, reviewed plans, visited the site and met with contractors. Instructions went from Washington, through Emily, to the assistant engineers. Questions and reports came back the same way. It only worked because she understood what she was carrying.",
-    "Year after year, her role grew. She dealt with officials and engineers. Many people who study the story believe that in the final years, she was in practice running much of the work. She also had a gift for diplomacy, which mattered on a project watched over by officials and boards.",
-    "Critics wondered whether a man who never appeared at the site should still be in charge. There were moves to replace him. Emily lobbied engineers and politicians, and Washington kept his title. The man who knew the design best stayed in charge, and the woman who could explain it stayed at the center.",
-    "In May 1883, shortly before the official opening, Emily became the first person to ride across the finished bridge. She traveled by horse-drawn carriage, holding a live rooster as a sign of victory. Accounts differ on whether that was the day before the opening or about a week earlier.",
-    "The bridge opened on May 24. It had taken 14 years, cost about $15 million and claimed at least 20 lives. Its main span stretched about 1,600 feet. In a speech that day, Congressman Abram Hewitt honored the devotion of the woman who had helped carry it through.",
-    "Emily did not stop learning. In 1899, at 55, she completed a law course for women at New York University. She died in 1903. The bridge her family built still carries New Yorkers across the East River, and a plaque on it now names Emily alongside her husband and his father."
+    "On the morning of March 12, 1928, the most famous water engineer in Los Angeles stood on a dam in San Francisquito Canyon, looked at a leak, and decided it was safe. About twelve hours later, the dam was gone.",
+    "The engineer's name was William Mulholland. He had built the great aqueduct that brought water to a fast-growing city, and people trusted him completely. The St. Francis Dam was one of his projects. It stood about 200 feet high, north of Los Angeles, and held back more than 12 billion gallons of water. Along the way, the dam had been raised twice, by 10 feet each time, to store even more. Its base was not widened to match.",
+    "That morning the dam keeper, Tony Harnischfeger, reported muddy water coming from a leak. Muddy water can mean a dam's foundation is washing away. Mulholland and his assistant drove out, studied it, and found that the water ran clear where it came out. They blamed the mud on nearby construction. Then they went back to the city.",
+    "Just before midnight, the dam broke. A wall of water tore down the canyon and into the Santa Clara River valley, taking homes, farms, and sleeping families with it. People downstream had little or no warning. A widely cited count is 432 dead, though sources differ and the true number was surely higher, because many migrant workers were never counted. Of the listed victims, 179 were never found. Harnischfeger was among them.",
+    "At the coroner's inquest, Mulholland did not hide. \"On occasion like this, I envy the dead,\" he said. He also told the room not to blame anyone else, but to fasten it on him. The jury found serious errors of judgment, but no crime. Mulholland retired that November, his reputation broken.",
+    "What went wrong was mostly underground. One side of the dam rested on a weak, flaky rock called mica schist, the other on crumbly sandstone. Later study showed that the schist side was part of an ancient landslide, which the reservoir woke up. Water could also push upward under the dam, and only the central section had wells to relieve that pressure. Much of the geology was poorly understood in the 1920s. That is exactly why it helps to have more than one expert looking.",
+    "The inquest jury offered one sentence that outlived the case: a great dam should never be left to the sole judgment of one man. California acted quickly. In August 1929, the state created a dam safety program. Engineers working for the state now had to review dam plans, examine dams already built, and watch over construction and upkeep.",
+    "That is the quiet legacy of a terrible night. Today, a second set of eyes on a dam is not an insult to the first. It is the rule. Mulholland was skilled, experienced, and sincere, and he was still wrong about the ground beneath his feet."
    ],
    "minutes": 2,
-   "audio": "media/history-roebling-brooklyn-bridge.m4a",
-   "secs": 207
+   "audio": "media/lesson-st-francis-dam.m4a",
+   "secs": 191
   },
   {
-   "id": "inv-spruce-goose",
+   "id": "history-pantheon",
    "type": "text",
-   "category": "Inventions",
-   "title": "The Spruce Goose Flew Just Once",
-   "hook": "A giant wooden flying boat, a skeptical Congress, and one very short flight.",
-   "year": "1942\u20132001",
+   "category": "History",
+   "title": "The Concrete Dome That Never Fell",
+   "hook": "No steel holds up Rome's Pantheon. It has stood for about 1,900 years.",
+   "year": "c. 125 AD",
    "added": "2026-12-26",
    "tags": [
-    "spruce-goose",
-    "howard-hughes",
-    "aviation",
-    "flying-boat",
-    "wood"
+    "pantheon",
+    "rome",
+    "roman-concrete",
+    "architecture",
+    "engineering"
    ],
    "sources": [
     {
-     "title": "ASME Landmark: Howard Hughes Flying Boat",
-     "url": "https://www.asme.org/about-asme/engineering-history/landmarks/219-howard-hughes-flying-boat-hk-1"
+     "title": "Wikipedia: Pantheon, Rome",
+     "url": "https://en.wikipedia.org/wiki/The_Pantheon"
     },
     {
-     "title": "HISTORY: Spruce Goose flies",
-     "url": "https://www.history.com/this-day-in-history/november-2/spruce-goose-flies"
+     "title": "PBS Building Big: Pantheon",
+     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html"
     },
     {
-     "title": "Evergreen Aviation & Space Museum: The Spruce Goose",
-     "url": "https://evergreenmuseum.org/exhibit/the-spruce-goose/"
-    },
-    {
-     "title": "Wikipedia: Hughes H-4 Hercules",
-     "url": "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+     "title": "MIT News: Why was Roman concrete so durable?",
+     "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
     }
    ],
-   "lesson": "A project can arrive too late for its original job and still teach something. Be honest about which problem it solved and which it did not.",
+   "lesson": "Durable work often comes from small, patient choices, like putting strength where the load is and removing weight where it isn't needed.",
    "meta": {
-    "Story": "The Spruce Goose Flew Just Once",
-    "ID": "inv-spruce-goose",
+    "Story": "The Concrete Dome That Never Fell",
+    "ID": "history-pantheon",
     "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Inventions",
+    "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Spruce_Goose.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(%22Spruce_Goose%22).jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(6586539971).jpg)",
+    "Photo sources": "Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Piranesi04.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/history-pantheon-0.jpg",
+     "caption": "Looking up at the coffered dome and the open oculus.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg"
+     }
+    },
+    {
+     "src": "media/history-pantheon-1.jpg",
+     "caption": "The front still carries Agrippa's name. The dome rises behind it.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg"
+     }
+    },
+    {
+     "src": "media/history-pantheon-2.jpg",
+     "caption": "An 18th century etching of the Pantheon by Piranesi.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Piranesi04.jpg"
+     }
+    },
+    {
+     "src": "media/history-pantheon-3.jpg",
+     "caption": "The open oculus at the top, about 30 feet across.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In the middle of Rome there is a building with a hole in its roof, and when it rains, it rains inside. The hole is not damage. It was designed that way about 1,900 years ago, and the roof around it is still standing.",
+    "This is the Pantheon. A first temple with that name was put up by Marcus Agrippa, a close ally of the emperor Augustus. It later burned. The building you see today went up under the emperor Hadrian and was finished around 125 AD. Yet the words across the front still name Agrippa. Hadrian's builders kept Agrippa's name, so the front honors a man who had been dead for well over a century.",
+    "The wonder is overhead. The dome is 142 feet across. The distance from the floor to the top is also 142 feet, so a giant ball would fit neatly inside. It is made of concrete with no steel bars to hold it together. Today it is still the largest unreinforced concrete dome in the world.",
+    "Concrete like that should be in danger of crushing itself. The builders fought the weight step by step. Near the bottom, they made the dome very thick, about 20 feet, and mixed in heavy stone. Higher up they switched to broken tile and then to lighter volcanic rock, including pumice, which is so full of bubbles that some pieces can float. At the top, the shell is only a few feet thick.",
+    "They also carved away what they did not need. Five rings of square hollows, called coffers, cover the inside. They look like decoration, and they are, but they also remove weight. Then there is the oculus, the round opening at the top, about 30 feet wide. It takes away the heaviest possible spot to build, the very crown, and lets in a moving circle of sunlight. The floor below is gently sloped, with small drains for the rain.",
+    "Then there is the concrete itself. In 2023, a team led by researchers at MIT studied Roman concrete from an old town wall at Privernum, in Italy. Small white lumps of lime, long written off as sloppy mixing, turned out to be useful. When cracks formed and water got in, the lime could dissolve and reseal them. In lab tests, cracked samples made this way closed up within about two weeks. The team did not test the Pantheon's dome, so how much this helped it is still an open question.",
+    "Use helped too. In 609 the temple was consecrated as a Christian church, and a building in use tends to get repaired. It lost bronze and other treasures over the centuries. The bronze roof tiles were carried off in the 600s, and popes later added lead to protect the roof. The dome itself stayed put.",
+    "Other Roman buildings were quarried for stone or left to fall. This one kept a job. So stand under it on a rainy day and watch the water fall through the light. Nothing up there is holding the dome together except its shape, its materials, and some very careful thinking."
+   ],
+   "minutes": 2,
+   "audio": "media/history-pantheon.m4a",
+   "secs": 164
+  },
+  {
+   "id": "geo-erie-canal",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Ditch That Made New York",
+   "hook": "Critics laughed at Clinton's Ditch. Then it rewired a whole country.",
+   "year": "1817\u20131825",
+   "added": "2026-12-26",
+   "tags": [
+    "erie-canal",
+    "new-york",
+    "canals",
+    "transportation",
+    "trade"
+   ],
+   "sources": [
+    {
+     "title": "Erie Canalway National Heritage Corridor: History",
+     "url": "https://www.eriecanalway.org/learn/history-culture"
+    },
+    {
+     "title": "HISTORY: Erie Canal",
+     "url": "https://www.history.com/topics/landmarks/erie-canal"
+    },
+    {
+     "title": "HISTORY: How the Erie Canal was built",
+     "url": "https://www.history.com/articles/erie-canal-construction-engineering-labor"
+    },
+    {
+     "title": "EBSCO Research Starters: Erie Canal opens",
+     "url": "https://ebsco.com/research-starters/history/erie-canal-opens"
+    },
+    {
+     "title": "HISTORY: Erie Canal opens",
+     "url": "https://www.history.com/this-day-in-history/october-26/erie-canal-opens"
+    },
+    {
+     "title": "Erie Canal Society pages: Lockport",
+     "url": "https://mail.eriecanal.org/Lockport-1.html"
+    }
+   ],
+   "lesson": "A link that makes moving things far cheaper can change where people live and which places grow. Projects mocked as folly deserve a look at the numbers.",
+   "meta": {
+    "Story": "The Ditch That Made New York",
+    "ID": "geo-erie-canal",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Erie_canal_lockport_c1855.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:ErieCanalMap.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:(View_on_the_Erie_Canal.)_(3990756054).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Flight_of_five_at_Lockport.JPG)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
    },
    "gallery": [
     {
-     "src": "media/inv-spruce-goose-0.jpg",
-     "caption": "The Hughes H-4 Hercules on the water.",
+     "src": "media/geo-erie-canal-0.jpg",
+     "caption": "The canal locks at Lockport, in an engraving from about 1855.",
      "credit": {
       "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:Erie_canal_lockport_c1855.jpg"
      }
     },
     {
-     "src": "media/inv-spruce-goose-1.jpg",
-     "caption": "The giant flying boat being assembled at the water's edge.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Spruce_Goose.jpg"
-     }
-    },
-    {
-     "src": "media/inv-spruce-goose-2.jpg",
-     "caption": "Four of its eight engines, at the Evergreen museum in Oregon.",
+     "src": "media/geo-erie-canal-1.jpg",
+     "caption": "The present route of the Erie Canal across New York.",
      "credit": {
       "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(%22Spruce_Goose%22).jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:ErieCanalMap.jpg"
      }
     },
     {
-     "src": "media/inv-spruce-goose-3.jpg",
-     "caption": "Visitors and smaller aircraft sit beneath its wing and tail.",
+     "src": "media/geo-erie-canal-2.jpg",
+     "caption": "\"View on the Erie Canal,\" a watercolor by John William Hill, about 1830.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(6586539971).jpg"
-     }
-    }
-   ],
-   "body": [
-    "On November 2, 1947, a flying boat with wings wider than a football field is long lifted off the water at Long Beach, California. Howard Hughes was at the controls. It stayed up for less than a minute. It never flew again.",
-    "The idea came from wartime. German submarines were sinking Allied ships in the Atlantic. Henry Kaiser, famous for building Liberty ships, proposed flying cargo over the danger instead. A flying ship could cross the ocean where no torpedo could reach it. He teamed up with Hughes, and in November 1942 they signed a design contract. Kaiser later left the project.",
-    "The plane was enormous. It was designed to carry about 750 troops or two Sherman tanks. Its wingspan reached almost 320 feet, and eight engines of 3,000 horsepower each drove it. Because metal was precious in wartime, it was built of thin layers of wood glued together. The process shaped plywood with resin into strong, curved parts. It saved aluminum, but building something this large from wood meant solving problems few engineers had faced.",
-    "Critics called it the Spruce Goose. The name stuck, though it was mostly birch, not spruce. The nickname was catchy enough to outlive the correction, and many people still know the plane only by it.",
-    "Time worked against it. The war ended before the plane was ready. Development cost about $23 million, and a Senate committee wanted to know what the public had paid for. The question was fair. Public money had gone into an aircraft that had missed its war. In August 1947, Hughes told senators his reputation was wrapped up in the machine.",
-    "That November, he ran taxi tests in the harbor. Then, without announcing it, he took off. By most accounts, the giant rose about 70 feet, flew about a mile and settled back onto the water. The museum that holds it today gives smaller figures, so treat the exact numbers with care. Either way, it did fly. There were 36 people aboard, according to later accounts. The flight lasted under a minute, and for Hughes it answered the critics who said it would never leave the water.",
-    "Hughes did not let it go. A crew kept it ready to fly in a climate-controlled hangar until he died in 1976, at a cost of about $1 million a year. It never carried a soldier or a tank. No second and third aircraft followed. Aviation moved on, with metal airframes and more runways around the world.",
-    "Later it was shown in a dome beside the ocean liner Queen Mary. In the early 1990s it traveled north by barge and truck to McMinnville, Oregon. The Evergreen museum opened its new building around it in 2001. You can walk under its wings there today. The plane failed at the job it was designed for. It survives as proof that a huge wooden aircraft could get into the air, and as a reminder that timing matters as much as engineering."
-   ],
-   "minutes": 2,
-   "audio": "media/inv-spruce-goose.m4a",
-   "secs": 192
-  },
-  {
-   "id": "lesson-piper-alpha",
-   "type": "text",
-   "category": "Lessons",
-   "title": "Piper Alpha: The Note That Got Lost",
-   "hook": "A missing piece of paperwork helped turn a night shift into Britain's worst rig disaster.",
-   "year": "1988\u20131992",
-   "added": "2026-12-26",
-   "tags": [
-    "piper-alpha",
-    "safety",
-    "north-sea",
-    "handover",
-    "checklists"
-   ],
-   "sources": [
-    {
-     "title": "The Chemical Engineer: Piper Alpha, the disaster in detail",
-     "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
-    },
-    {
-     "title": "Wikipedia: Piper Alpha",
-     "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
-    },
-    {
-     "title": "Journal of Petroleum Technology: 30 years after Piper Alpha",
-     "url": "https://jpt.spe.org/process-safety-thirty-years-after-piper-alpha-disaster"
-    },
-    {
-     "title": "UK Parliament (Hansard): Piper Alpha, November 12, 1990",
-     "url": "https://api.parliament.uk/historic-hansard/commons/1990/nov/12/piper-alpha"
-    }
-   ],
-   "lesson": "When work passes from one person to the next, say the dangerous part out loud and make it impossible to miss. Do not assume the paperwork will carry it.",
-   "meta": {
-    "Story": "Piper Alpha: The Note That Got Lost",
-    "ID": "lesson-piper-alpha",
-    "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Lessons",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "3 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Beryl_alpha_from_air.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_SeaPros.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
-   },
-   "gallery": [
-    {
-     "src": "media/lesson-piper-alpha-0.jpg",
-     "caption": "A North Sea oil and gas installation, Beryl Alpha, seen from the air. This is not Piper Alpha.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Beryl_alpha_from_air.jpg"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:(View_on_the_Erie_Canal.)_(3990756054).jpg"
      }
     },
     {
-     "src": "media/lesson-piper-alpha-1.jpg",
-     "caption": "A drilling rig working in the North Sea, photographed years later.",
+     "src": "media/geo-erie-canal-3.jpg",
+     "caption": "Water spills down the old flight of five locks at Lockport today.",
      "credit": {
       "label": "Wikimedia \u00b7 CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_SeaPros.jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:Flight_of_five_at_Lockport.JPG"
+     }
+    }
+   ],
+   "body": [
+    "In 1817, New York State started digging a ditch 363 miles long. There were no power shovels, no dynamite, and almost no trained engineers in the whole country. Critics had a name for it: Clinton's Ditch.",
+    "The Clinton was DeWitt Clinton, the governor who pushed the idea. The problem he wanted to solve was the Appalachian Mountains. Farmers west of them could grow plenty of food, but hauling it east by wagon was slow and painfully expensive. New York had something rare: a mostly low path from the Hudson River to the Great Lakes. A canal along it could tie Albany to Buffalo on Lake Erie.",
+    "The men in charge learned as they went. Two of the chief engineers were lawyers who had picked up surveying. Workers cut through forests and swamps with axes, shovels, animals, and black powder. They invented tools along the way, including a crank that could pull down trees and a machine that ripped out stumps. Many later crews were Irish immigrants. In the swamps, malaria sickened and killed many of them. At the time it was called Genesee fever. Even so, the job was finished in eight years.",
+    "The canal was small by modern standards, just 4 feet deep and 40 feet wide. But it had to climb. It used 83 locks, water-filled chambers that raise and lower boats. Locks also needed mortar that would harden under water. Engineers found local limestone that did the job cheaply. The hardest spot was a high rock ridge near the western end, part of the same escarpment that Niagara Falls pours over. There, crews blasted through solid stone and built a stairway of five locks that lifted boats about 60 feet. The town that grew up around them is still called Lockport.",
+    "On October 26, 1825, a boat named the Seneca Chief left Buffalo with Governor Clinton aboard. Cannons placed along the route fired one after another to pass the news east. When the boat reached the Atlantic, Clinton poured in a keg of Lake Erie water. People called it the Wedding of the Waters.",
+    "Passengers noticed the change too. A packet boat could carry them from Albany to Buffalo in about five days, compared with roughly two weeks by stagecoach.",
+    "Then the money arrived. The canal had cost more than $7 million, an enormous sum then. Within a few years, tolls brought in over $1 million a year. The cost of shipping goods fell to about one-tenth of what it had been, by common estimates, and the trip took far less time.",
+    "Grain and timber flowed east. Tools, cloth, and settlers flowed west, helping to fill towns across the Great Lakes region. At the bottom of the route sat New York City, where river met ocean. Its population quadrupled between 1820 and 1850, and it became the country's great center of trade.",
+    "Railroads later took much of the freight, and today the canal mostly carries pleasure boats. But the map it shaped is still there. Look at the string of cities from New York to Buffalo, and you are looking at the line of Clinton's Ditch."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-erie-canal.m4a",
+   "secs": 198
+  },
+  {
+   "id": "inv-beach-pneumatic-subway",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Secret Subway Under Broadway",
+   "hook": "In 1870, New Yorkers found a subway car pushed by a giant fan.",
+   "year": "1868\u20131912",
+   "added": "2026-12-26",
+   "tags": [
+    "subway",
+    "new-york",
+    "alfred-beach",
+    "pneumatic",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "PBS American Experience: New York Underground, the secret subway",
+     "url": "https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html"
+    },
+    {
+     "title": "Wikipedia: Beach Pneumatic Transit",
+     "url": "https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit"
+    },
+    {
+     "title": "HISTORY: New York City subway opens",
+     "url": "https://www.history.com/this-day-in-history/october-27/new-york-city-subway-opens"
+    }
+   ],
+   "lesson": "A working demonstration can win the public, but a big idea still needs permission, money and timing.",
+   "meta": {
+    "Story": "The Secret Subway Under Broadway",
+    "ID": "inv-beach-pneumatic-subway",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_3.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-beach-pneumatic-subway-0.jpg",
+     "caption": "The station, tunnel entrance and round passenger car.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg"
      }
     },
     {
-     "src": "media/lesson-piper-alpha-2.jpg",
-     "caption": "Offshore platforms are workplaces and homes far from shore.",
+     "src": "media/inv-beach-pneumatic-subway-1.jpg",
+     "caption": "\"Passenger-car coming in,\" from Frank Leslie's newspaper, February 1870.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.jpg"
+     }
+    },
+    {
+     "src": "media/inv-beach-pneumatic-subway-2.jpg",
+     "caption": "Inside the passenger car, from an 1872 company booklet.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_3.jpg"
+     }
+    },
+    {
+     "src": "media/inv-beach-pneumatic-subway-3.jpg",
+     "caption": "Scientific American's 1870 plan of the station, blower and tunnel.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In February 1870, New Yorkers walked into a basement across from City Hall and found a room that should not have existed. It had chandeliers, a grand piano, and a fountain with goldfish. Beyond it sat a round subway car, waiting in a round tunnel.",
+    "The man behind it was Alfred Ely Beach, an inventor and publisher of the magazine Scientific American. New York's streets were jammed with wagons and horsecars, and Beach had been talking about going underground since 1849. His idea was to skip both horses and smoky steam engines. A huge fan would push a snug car through a tube, much like a cork in a pipe. In 1867 he showed a version at a fair in New York. It was a tube about 6 feet wide and 100 feet long, hung above ground, and it carried a car with ten people from one end to the other.",
+    "Getting permission was the hard part. William \"Boss\" Tweed, who ran the city's political machine, would not back it. So Beach described his project as tubes for moving mail. Then, from the basement of a rented store, his crew quietly dug something big enough for people. They used a tunneling shield, a protective frame pushed forward as the men dug, so the busy street above could stay open. The digging took only 58 days.",
+    "Then came the surprise opening, about a year after work began. The line was tiny. It ran about 300 feet, roughly one block, from Warren Street to Murray Street. A giant blower, nicknamed the Western Tornado, puffed the car down the track. Then it was reversed, and the suction pulled the car back.",
+    "The car could hold 22 people, and it ran smoothly with no smoke, no sparks, and no horses. People loved it. A ride cost 25 cents, and Beach gave the money to a charity for soldiers' and sailors' orphans. More than 400,000 rides were taken. For many New Yorkers, it was proof that a train under Broadway would not bring the street crashing down.",
+    "Beach wanted to stretch the line about five miles, up to Central Park. Tweed blocked him. After Tweed fell from power, the state finally approved the plan in 1873. It was too late. That year a financial panic struck, investors pulled back, and the little subway closed. Nobody knows whether air power could have worked on a full city line. Moving long, heavy, crowded trains that way would have been far harder than moving one car.",
+    "Beach died in 1896. The tunnel stayed sealed and largely forgotten. Then, in 1912, workers building a new subway line broke into it. They found what was left of Beach's railway, including the tunneling shield and the car, though accounts differ on how well the car had survived. The fountain had long since run dry.",
+    "New York's first true subway had opened in 1904, running on electricity. Beach did not get to build it. But decades earlier, he had let ordinary people sit down underground, ride in comfort, and believe it could be done."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-beach-pneumatic-subway.m4a",
+   "secs": 174
+  },
+  {
+   "id": "animal-bison-comeback",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Bison That Rode a Train Home",
+   "hook": "In 1907, New York City sent bison back to the Plains.",
+   "year": "1872\u2013today",
+   "added": "2026-12-26",
+   "tags": [
+    "bison",
+    "conservation",
+    "yellowstone",
+    "oklahoma",
+    "wildlife"
+   ],
+   "sources": [
+    {
+     "title": "National Park Service: Yellowstone bison management",
+     "url": "https://www.nps.gov/yell/learn/historyculture/bison-management.htm"
+    },
+    {
+     "title": "National Park Service: National mammal",
+     "url": "https://www.nps.gov/articles/bison-bellows-5-12-16.htm"
+    },
+    {
+     "title": "National Park Service: Wichita Mountains bison",
+     "url": "https://www.nps.gov/articles/bison-bellows-4-28-16.htm"
+    },
+    {
+     "title": "Oklahoma Historical Society: Wichita Mountains",
+     "url": "https://www.okhistory.org/publications/enc/entry.php?entry=WI003"
+    },
+    {
+     "title": "Smithsonian NMAI: Return of a national icon",
+     "url": "https://www.smithsonianmag.com/blogs/national-museum-american-indian/2022/09/13/return-national-icon/"
+    },
+    {
+     "title": "Wildlife Conservation Society: Bison",
+     "url": "https://www.wcs.org/our-work/species/bison"
+    }
+   ],
+   "lesson": "A species can be pulled back from the edge when a few people protect the remnant early, but recovery is slow and never fully finished.",
+   "meta": {
+    "Story": "The Bison That Rode a Train Home",
+    "ID": "animal-bison-comeback",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Bison,_Wichita_Mountains_Wildlife_Refuge,_SW_Oklahoma,_U.S.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Bison_herd_(7545258246).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-bison-comeback-0.jpg",
+     "caption": "A bison grazes in Yellowstone National Park.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg"
+     }
+    },
+    {
+     "src": "media/animal-bison-comeback-1.jpg",
+     "caption": "Bison skulls waiting to be ground into fertilizer, 1892.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bison_skull_pile-restored.jpg"
+     }
+    },
+    {
+     "src": "media/animal-bison-comeback-2.jpg",
+     "caption": "A bison at Oklahoma's Wichita Mountains refuge, where 15 arrived in 1907.",
      "credit": {
       "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:Bison,_Wichita_Mountains_Wildlife_Refuge,_SW_Oklahoma,_U.S.jpg"
+     }
+    },
+    {
+     "src": "media/animal-bison-comeback-3.jpg",
+     "caption": "A herd in Yellowstone's Little America Flat, 2005.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bison_herd_(7545258246).jpg"
      }
     }
    ],
    "body": [
-    "On the evening of July 6, 1988, the night shift on Piper Alpha did something ordinary. A pump had stopped, so they tried to start the spare one. They did not know that a safety valve was missing from it. Within minutes, the platform was on fire.",
-    "Piper Alpha stood in the North Sea off Scotland, run by Occidental. At the time it produced about a tenth of the North Sea's oil and gas. It had been built for oil and later changed to handle gas as well. On board that night were 226 people. It was a workplace and a home at once, far from shore. Pipes linked it to other platforms, so oil and gas from neighbors flowed through the same system.",
-    "Earlier that day, the spare pump, called Pump A, had been shut down for maintenance. In a separate job, its pressure safety valve was taken off. The open pipe was closed with a flat metal cover, which was not leak tested. The work was not finished when the shift ended. It was left to be finished later.",
-    "The platform used written permits to control risky jobs. But permits were filed by the type of work, not by the piece of equipment. At the evening handover, the person in charge of permits was not told about the valve. The paper describing its removal went missing among others. The next crew saw one permit for Pump A and not the other. From where they stood, starting the spare looked like a reasonable thing to do.",
-    "At about 9:45 p.m., the working pump tripped. The crew turned to Pump A. The public inquiry concluded that the most likely cause of what followed was gas condensate leaking from the loosely secured cover. At about 10 p.m., it exploded. The blast knocked out the control room, the place that was supposed to direct the response.",
-    "Other defenses failed too. The walls between sections were not built to stop a blast. The fire pumps were usually set to manual while divers were in the water, and no water from the platform reached the flames. Nearby platforms kept sending fuel for a time, and large gas lines later burst.",
-    "Smoke filled the living quarters and cut off the lifeboats. Many men had gathered there to wait for instructions. No lifeboat or life raft was successfully launched. Men who survived did so by jumping into the sea or climbing down ropes. Only 61 lived. In all, 167 people died, including two rescue boat crew.",
-    "A judge, Lord Cullen, led a public inquiry. His 1990 report made 106 recommendations, and the government accepted them. The biggest change was the safety case. Operators now had to show, in advance and in writing, that they understood their major hazards and had reduced the risks. Oversight moved to the Health and Safety Executive. A rule on the safety case followed in 1992.",
-    "The deeper lesson fits far from any oil rig. A warning only protects people if it reaches the one who is about to act. Before you hand over a task, name what is unfinished, what is unsafe and who needs to know. Then check that they heard you."
+    "In 1907, a shipment of wild animals left New York City by train, bound for Oklahoma. The passengers were 15 bison from the Bronx Zoo. They were going home to a land where their kind had nearly vanished.",
+    "Not long before, bison had numbered in the tens of millions. They ranged from Canada to Mexico, and Native nations of the Plains relied on them for food, shelter, tools, and ceremony. Then, in only about 60 years, from roughly 1820 to 1880, they were nearly wiped out. Hunters shot them for hides. The Army's campaign against Native tribes encouraged the killing. Drought, cattle disease, and competition from livestock made things worse. By the late 1800s, fewer than 2,000 remained, and by some estimates fewer than 1,000.",
+    "One tiny wild group hid in Yellowstone National Park, about two dozen animals in a remote valley. Poachers still hunted them. Hunting rules meant little without a way to punish the hunter. In 1894, Congress passed the Lacey Act, which banned hunting in the park and put penalties behind the ban. In 1902, managers bought 21 more bison from private owners to strengthen the herd.",
+    "Meanwhile, some people back East were worried. In 1905 they formed the American Bison Society, with supporters including zoo director William Hornaday and President Theodore Roosevelt. The New York Zoological Park offered the government 15 of its bison to start a new herd, if the government would fence a range for them. The place chosen was the Wichita Mountains of Oklahoma, a range of rocky hills and grassland where bison had once roamed. It was an odd turn. A species of the open West was being restocked from a zoo in one of the most crowded cities in the country.",
+    "When the animals arrived in 1907, after a long and delayed rail journey, a group of Native Americans was there to greet them, led by the Comanche leader Quanah Parker. The Wildlife Conservation Society calls it the first animal reintroduction in North America. The herd took hold. In 2016, the National Park Service counted roughly 650 bison roaming the refuge.",
+    "The wider recovery followed, slowly. Other public herds were set up, some with help from the same society. In Yellowstone, the numbers climbed to about 1,300 by 1954. In recent decades that herd has ranged from about 2,400 to 6,000. In 2016, the bison was named the national mammal of the United States. Public lands run by the Interior Department now support about 10,000 of them in 17 herds across 12 states. Private ranches own around 360,000 more, raised as livestock.",
+    "Tribes are a large part of the story now. The InterTribal Buffalo Council, formed in 1991, includes dozens of tribes working to bring herds back to their lands. Yellowstone began sending bison to the Fort Peck tribes in Montana in 2019, so animals from that tiny surviving group are now seeding new herds.",
+    "It is not a complete victory. Most bison today live behind fences, and they roam only a sliver of their old range. But an animal that came close to disappearing is grazing the Plains again, partly because a few of its kind once boarded a train."
    ],
    "minutes": 2,
-   "audio": "media/lesson-piper-alpha.m4a",
-   "secs": 169
-  },
-  {
-   "id": "chicago-union-stock-yards",
-   "type": "text",
-   "category": "Chicago",
-   "title": "The City Built on a Stockyard",
-   "hook": "It opened on Christmas Day, 1865, and changed how America ate and how it worked.",
-   "year": "1865\u20131971",
-   "added": "2026-12-26",
-   "tags": [
-    "chicago",
-    "stock-yards",
-    "meatpacking",
-    "assembly-line",
-    "the-jungle"
-   ],
-   "sources": [
-    {
-     "title": "Encyclopedia of Chicago: Union Stock Yard",
-     "url": "https://encyclopedia.chicagohistory.org/pages/2218.html"
-    },
-    {
-     "title": "Wikipedia: Union Stock Yards",
-     "url": "https://en.wikipedia.org/wiki/Union_Stock_Yards"
-    },
-    {
-     "title": "History of Information: Ford and the assembly line",
-     "url": "https://historyofinformation.com/detail.php?entryid=3568"
-    },
-    {
-     "title": "HISTORY: 7 Things You May Not Know About The Jungle",
-     "url": "https://www.history.com/articles/7-things-you-may-not-know-about-the-jungle"
-    },
-    {
-     "title": "HISTORY: Upton Sinclair and US food safety reforms",
-     "url": "https://www.history.com/articles/upton-sinclair-the-jungle-us-food-safety-reforms"
-    },
-    {
-     "title": "National Park Service: Carl Sandburg and Chicago",
-     "url": "https://www.nps.gov/articles/000/carl-sandburg-and-chicago.htm"
-    }
-   ],
-   "lesson": "A system that is brilliant at speed can still fail the people inside it and the people it serves. Measure more than output.",
-   "meta": {
-    "Story": "The City Built on a Stockyard",
-    "ID": "chicago-union-stock-yards",
-    "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Chicago",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/89711602/); Library of Congress (https://www.loc.gov/item/2007660844/); Library of Congress (https://www.loc.gov/item/2025665533/); Library of Congress (https://www.loc.gov/item/2011630451/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
-   },
-   "gallery": [
-    {
-     "src": "media/chicago-union-stock-yards-0.jpg",
-     "caption": "Cattle fill the pens of the Union Stock Yards, with the packing houses behind.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/89711602/"
-     }
-    },
-    {
-     "src": "media/chicago-union-stock-yards-1.jpg",
-     "caption": "A panorama of the pens and walkways, about 1907.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2007660844/"
-     }
-    },
-    {
-     "src": "media/chicago-union-stock-yards-2.jpg",
-     "caption": "Beef cattle in a pen at the yards, on a postcard dated 1908.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2025665533/"
-     }
-    },
-    {
-     "src": "media/chicago-union-stock-yards-3.jpg",
-     "caption": "The stone entrance gate that survives today.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011630451/"
-     }
-    }
-   ],
-   "body": [
-    "On Christmas Day in 1865, Chicago opened a new kind of town. Its streets were lined with wooden pens, and most of its visitors arrived on four legs. This was the Union Stock Yard, built to gather the city's scattered small cattle yards into one giant market beside the railroads.",
-    "Animals rode in from the farms and ranges of the West. Buyers walked the raised walkways and looked down on a sea of backs. Cattle, hogs and sheep were sorted, fed, watered, sold and moved on, day after day. The yards grew to about 475 acres. At their height the pens could hold 75,000 hogs, 21,000 cattle and 22,000 sheep at once.",
-    "In the mid-1870s, big meatpackers began settling next door. By 1890, about nine million animals a year passed through. In the early 1900s, about 25,000 people worked there. Many were immigrants, and many lived in the crowded neighborhoods nearby. In 1914 the poet Carl Sandburg gave Chicago a nickname that stuck: \"Hog Butcher for the World.\"",
-    "Inside the packing houses, speed came from a simple idea. Instead of one butcher handling a whole animal, the carcass moved along on overhead rails. Each worker made the same cut, again and again. The job that once took a skilled hand from start to finish was broken into small steps that a newcomer could learn quickly. It was an assembly line running in reverse.",
-    "Carmakers noticed. Henry Ford later said the idea for his moving assembly line came, in a general way, from the overhead trolley that Chicago packers used to dress beef. In 1913 his Detroit line began building cars piece by piece as they rolled past the workers. The car and the side of beef had something surprising in common: in both places, the work came to the worker.",
-    "The speed had a cost. A young writer named Upton Sinclair spent seven weeks around the yards, then wrote a novel called The Jungle. He meant to expose how immigrant workers suffered. Readers fixed instead on the filth in their food. The book appeared first as a serial in 1905, then as a book in 1906, and it caused an uproar.",
-    "President Theodore Roosevelt sent investigators, and they confirmed unsanitary conditions. On June 30, 1906, he signed the Meat Inspection Act and the Pure Food and Drug Act. Sinclair later said he had aimed at the public's heart and by accident hit it in the stomach.",
-    "The yards did not last forever. The big packers left by the late 1950s, and the pens closed in the summer of 1971, after handling more than a billion animals. The land became an industrial park. The wooden pens and raised walkways that once covered it are gone.",
-    "One piece still stands. A limestone gate, with a steer's head carved above its arch, rises over the old entrance. Drive past it today and you are passing the front door of a place that helped teach the modern world how to work on a line."
-   ],
-   "minutes": 2,
-   "audio": "media/chicago-union-stock-yards.m4a",
-   "secs": 199
-  },
-  {
-   "id": "recent-jwst-first-images",
-   "type": "text",
-   "category": "Recent",
-   "title": "The Christmas Telescope's First Look",
-   "hook": "Five years ago it left Earth folded up. Then it showed us thousands of galaxies.",
-   "year": "2021\u20132026",
-   "added": "2026-12-26",
-   "tags": [
-    "james-webb",
-    "space-telescope",
-    "nasa",
-    "galaxies",
-    "exoplanets"
-   ],
-   "sources": [
-    {
-     "title": "NASA: Webb's first images",
-     "url": "https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe"
-    },
-    {
-     "title": "NASA: Webb fact sheet",
-     "url": "https://science.nasa.gov/mission/webb/fact-sheet"
-    },
-    {
-     "title": "NASA: Webb's First Deep Field",
-     "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet"
-    },
-    {
-     "title": "NASA: Cosmic Cliffs",
-     "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
-    },
-    {
-     "title": "NASA: carbon dioxide in an exoplanet atmosphere",
-     "url": "https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere"
-    },
-    {
-     "title": "STScI: MoM-z14 release, January 2026",
-     "url": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107"
-    }
-   ],
-   "lesson": "Patient, careful work before launch is what makes the spectacular moment possible. Build for the view you cannot yet see.",
-   "meta": {
-    "Story": "The Christmas Telescope's First Look",
-    "ID": "recent-jwst-first-images",
-    "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Recent",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/carina_nebula); NASA (https://images.nasa.gov/details/webb_first_deep_field); NASA (https://images.nasa.gov/details/NHQ202112250008); NASA (https://images.nasa.gov/details/southern_ring_nebula)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
-   },
-   "gallery": [
-    {
-     "src": "media/recent-jwst-first-images-0.jpg",
-     "caption": "The \"Cosmic Cliffs\" in the Carina Nebula, one of Webb's first images.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/carina_nebula"
-     }
-    },
-    {
-     "src": "media/recent-jwst-first-images-1.jpg",
-     "caption": "Webb's First Deep Field: galaxy cluster SMACS 0723.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/webb_first_deep_field"
-     }
-    },
-    {
-     "src": "media/recent-jwst-first-images-2.jpg",
-     "caption": "Webb lifts off on an Ariane 5 from French Guiana, December 25, 2021.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/NHQ202112250008"
-     }
-    },
-    {
-     "src": "media/recent-jwst-first-images-3.jpg",
-     "caption": "The Southern Ring Nebula in near-infrared and mid-infrared light.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/southern_ring_nebula"
-     }
-    }
-   ],
-   "body": [
-    "On Christmas morning in 2021, a rocket rose from a jungle coast in French Guiana carrying a telescope folded up like a paper puzzle. The James Webb Space Telescope was headed about a million miles from Earth, far beyond the reach of any astronaut repair crew. If it failed to open, there would be no easy second chance. Scientists and engineers had spent decades building it, and now they could only watch and send commands.",
-    "Once in space, it had to unfold. Its gold-coated mirror, about 21 feet across, is made of 18 segments. Its sunshield, five thin layers about the size of a tennis court, keeps the instruments cold. That cold matters, because Webb looks mainly in infrared light, the kind we feel as heat. Infrared can slip through clouds of dust that block ordinary light. It can also catch light from very distant galaxies, stretched by the expanding universe.",
-    "On July 12, 2022, NASA unveiled Webb's first set of full-color images. One showed a cluster of galaxies called SMACS 0723, seen as it was 4.6 billion years ago. The patch of sky is about the size of a grain of sand held at arm's length. It is crowded with thousands of galaxies. Some appear as smears and arcs, bent out of shape.",
-    "The cluster's gravity acts like a lens, magnifying objects far behind it. Light from one of those galaxies had traveled for 13.1 billion years. Webb gathered the whole picture in 12.5 hours. Hubble's deepest views had taken weeks.",
-    "Another image looked like mountains at night. These \"Cosmic Cliffs\" are the edge of a cavity of gas and dust in the Carina Nebula, about 7,600 light-years away. The tallest peaks are about 7 light-years high. Fierce light from young stars is carving them, and Webb's infrared eyes reveal stars still hidden inside. What looks like solid rock is thin gas and dust on a scale almost impossible to picture.",
-    "There was more: a ring of gas thrown off by a dying star, about 2,000 light-years away, and signs of water in the atmosphere of a planet orbiting another star. A month later, scientists reported the first clear evidence of carbon dioxide in an exoplanet's atmosphere, on a world called WASP-39 b. It is a puffy giant about 700 light-years away. Webb read the gas from the starlight that filtered through the planet's air.",
-    "Webb also keeps looking deeper. In January 2026, astronomers reported a galaxy called MoM-z14, seen as it was about 280 million years after the big bang. It belongs to a surprising group of early galaxies that look brighter than scientists expected. Astronomers are still working out why. It is the kind of puzzle a new instrument is built to find.",
-    "So the telescope that left on Christmas has done what good tools do. It answered some questions and raised better ones. Much of the sky it can reach has not been studied yet. And every picture began with engineers making sure, long before launch, that a folded machine would open in the dark."
-   ],
-   "minutes": 2,
-   "audio": "media/recent-jwst-first-images.m4a",
-   "secs": 202
+   "audio": "media/animal-bison-comeback.m4a",
+   "secs": 239
   }
  ]
 }

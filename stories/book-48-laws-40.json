@@ -1,0 +1,55 @@
+{
+ "id": "book-48-laws-40",
+ "type": "idea",
+ "category": "Books",
+ "title": "Despise the Free Lunch",
+ "hook": "Greene's warning: what arrives free often comes with a string you cannot see.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "money",
+  "generosity",
+  "debt",
+  "blenheim",
+  "reputation",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 40 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-40-despise-the-free-lunch/"
+  },
+  {
+   "title": "Blenheim Palace (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Blenheim_Palace"
+  },
+  {"title": "Blenheim Palace (Victoria County History, British History Online)", "url": "https://www.british-history.ac.uk/node/3775"}
+ ],
+ "claims": [
+  "Greene's Law 40 warns that gifts create obligations, praises strategic generosity, and uses the Duchess of Marlborough's payment fights at Blenheim as a warning (https://www.shortform.com/blog/48-laws-of-power-law-40-despise-the-free-lunch/)",
+  "Work began in 1705; state funds stopped in 1712 with about £220,000 spent and £45,000 owed to workmen; the Queen's decision to pay was never officially recorded (https://www.british-history.ac.uk/node/3775); the Duke resumed at his own cost in 1716; Vanbrugh left after clashing with the Duchess, who hired cheaper workers and finished after the Duke's death in 1722 (https://en.wikipedia.org/wiki/Blenheim_Palace)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 40,
+  "of": 48
+ },
+ "idea": "Despise the Free Lunch",
+ "story": "Greene's fortieth law is about money and the obligations that ride along with it. A free meal, a favor or a lavish gift can leave you feeling that you owe something, and the giver may collect at a moment of their choosing. His advice is to pay your own way and keep your independence.\n\nThe law has a second side. Greene says to be open-handed yourself, because generosity spreads goodwill and builds a reputation, while penny-pinching makes enemies. Money, in this view, should move. Hoarding it or fighting over every coin costs more standing than it saves.\n\nThere is good sense here. Many workplaces limit gifts from suppliers for exactly this reason: even a small present can tilt judgment. And people who pay fairly and on time are usually easier to work with and more likely to get help later.\n\nBut Greene's version of generosity is often a tool. He suggests gifts that put others in your debt or distract them from what you are after. Used that way, hospitality shades into bribery, which is unethical and in many settings illegal. People who notice the hook tend to resent it.\n\nThe warning can also be pushed too far. Treating every kindness as a trap leaves you lonely and suspicious. Friends trade favors without keeping a ledger. Look instead at the pattern, the size of the gift and the timing. A fair test is whether you would be comfortable if the gift, and whatever the giver hopes for, were written down where others could read it.",
+ "lesson": "Notice what a gift asks of you, pay people what you owe them, and give without hidden hooks.",
+ "try": "Pay one outstanding bill or return one overdue favor this week, without being asked.",
+ "art": "48-laws/law-40",
+ "anecdote": {
+  "title": "The unpaid builders of Blenheim",
+  "fromBook": true,
+  "text": "Blenheim Palace was meant as a nation's thank-you to the Duke of Marlborough for his victory at the Battle of Blenheim. Work began in 1705 under the architect John Vanbrugh. Sarah, the Duchess, disliked the grand scale and watched the bills closely.\n\nGreene tells it as a lesson in stinginess: Sarah haggled with Vanbrugh and the craftsmen for years, holding back pay, and damaged her own name in the process.\n\nPart of that is fair, but it leaves out the biggest problem. No one had fixed a budget, and the Queen's promise to pay was never formally recorded. After Queen Anne's final quarrel with Sarah, royal Treasury funding dried up and stopped in 1712. By then about £220,000 had been spent and workmen were owed £45,000. The palace was a half-built shell, and the Marlboroughs spent time abroad.\n\nIn 1716 the Duke restarted work at his own expense. Then the thrifty side of the story took over. After the Duke suffered a stroke, Sarah took control, blamed Vanbrugh for the soaring costs, and drove him off the job. Several skilled craftsmen refused her lower rates, so she hired cheaper ones. After her husband died in 1722, she finished the house, trimming wages and using lesser materials where they would not show.\n\nThe \"free\" palace turned out to be very expensive: it brought debts, disputes and broken relationships to the family that received it."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

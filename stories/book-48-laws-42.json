@@ -1,0 +1,58 @@
+{
+ "id": "book-48-laws-42",
+ "type": "idea",
+ "category": "Books",
+ "title": "Strike the Shepherd and the Sheep Scatter",
+ "hook": "Greene says group trouble often traces back to one person. Athens tried removing one.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "leadership",
+  "athens",
+  "democracy",
+  "conflict",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 42 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-42-strike-the-shepherd-and-the-sheep-will-scatter/"
+  },
+  {
+   "title": "Hyperbolus (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hyperbolus"
+  },
+  {
+   "title": "Plutarch, Life of Alcibiades (LacusCurtius)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alcibiades*.html"
+  }
+ ],
+ "claims": [
+  "Greene's Law 42 advises isolating or removing a troublemaking leader and uses Athenian ostracism, including Hyperbolus (https://www.shortform.com/blog/48-laws-of-power-law-42-strike-the-shepherd-and-the-sheep-will-scatter/)",
+  "Hyperbolus was the last Athenian ostracized, in 416 or 415 B.C.; Plutarch says he pushed for the vote hoping to remove Nicias or Alcibiades, who combined against him; he was killed on Samos in 412/411 (https://en.wikipedia.org/wiki/Hyperbolus)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 42,
+  "of": 48
+ },
+ "idea": "Strike the Shepherd and the Sheep Scatter",
+ "story": "Greene's forty-second law says that unrest in a group usually has a source. One or two people stir the discontent, others repeat what they say, and the mood spreads. Arguing with every follower gets nowhere. Remove or isolate the person at the center, he argues, and the rest drift apart.\n\nHis advice is blunt. Spot the figure others quote. Separate them early, by moving them, cutting their links or waiting for a chance to send them away. He doubts that such people can be reformed.\n\nThere is a grain of truth. Anyone who has worked on a team knows one person can sour it, and a manager who never acts lets everyone else pay. Fair action looks like a private talk, clear expectations, a written record, a chance to reply and, if nothing changes, removal.\n\nGreene's version skips most of that and leans on deception. It also carries a serious risk of getting the diagnosis wrong. The loudest complainer may be the only one willing to name a real problem. Get rid of them and the problem stays, while everyone else learns to keep quiet. Targeting people for speaking up can also be illegal retaliation.\n\nRemoval can create a martyr or an enemy who returns, which Greene himself lists as a danger. And if the grievance is widely shared, a new voice will soon pick it up. So slow down before acting on a reputation or a rumor. Before asking who is stirring the pot, ask what is cooking in it.",
+ "lesson": "Deal openly with harmful behavior, but first check whether the so-called troublemaker is pointing at something true.",
+ "try": "Before judging a complaint, write down which parts would still be true if someone else had said it.",
+ "art": "48-laws/law-42",
+ "anecdote": {
+  "title": "The vote that backfired",
+  "fromBook": true,
+  "text": "Athens had an unusual safety valve called ostracism. Citizens could vote to send one man away for ten years by scratching his name on a shard of pottery. It was not a criminal trial, and no one had to prove anything.\n\nAround 416 B.C. the city was split between two powerful rivals, the cautious Nicias and the flashy young Alcibiades. A politician named Hyperbolus pushed for an ostracism. According to Plutarch, he expected one of the two to be sent off, leaving more room for himself.\n\nThe rivals saw the danger. They set their quarrel aside, joined their supporters and voted together against Hyperbolus. He was the one who had to leave.\n\nGreene uses ostracism to show a city ridding itself of a troublesome figure. But this case reads at least as much as a warning to the person doing the striking. Two shepherds united against a third, and the man who set the trap walked into it.\n\nIt did not calm Athens, either. The rivalry between Nicias and Alcibiades went on, and the city soon launched its disastrous expedition to Sicily. Hyperbolus was later murdered on the island of Samos.\n\nThe details deserve caution. The best-known account comes from Plutarch, writing about five centuries afterward, and historians still argue over the exact year. What is clear is that Hyperbolus was the last man Athens ever ostracized."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

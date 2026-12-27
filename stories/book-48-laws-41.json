@@ -1,0 +1,64 @@
+{
+ "id": "book-48-laws-41",
+ "type": "idea",
+ "category": "Books",
+ "title": "Avoid Stepping into a Great Man's Shoes",
+ "hook": "Greene says an heir who copies a famous predecessor will always look smaller.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "leadership",
+  "alexander",
+  "family",
+  "legacy",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 41 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-41-avoid-stepping-into-a-great-mans-shoes/"
+  },
+  {
+   "title": "Plutarch, Life of Alexander (LacusCurtius)",
+   "url": "https://penelope.uchicago.edu/thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/3.html"
+  },
+  {
+   "title": "Philip II of Macedon (World History Encyclopedia)",
+   "url": "https://www.worldhistory.org/Philip_II_of_Macedon/"
+  },
+  {
+   "title": "Alexander and Philip (National Geographic)",
+   "url": "https://www.nationalgeographic.com/history/article/alexander-the-great-philip-macedonia"
+  }
+ ],
+ "claims": [
+  "Greene's Law 41 advises successors to set themselves apart and uses Alexander and Philip as an example (https://www.shortform.com/blog/48-laws-of-power-law-41-avoid-stepping-into-a-great-mans-shoes/)",
+  "Plutarch says the young Alexander complained that his father's victories would leave him nothing to do (https://penelope.uchicago.edu/thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/3.html)",
+  "Philip rebuilt the Macedonian army (https://www.worldhistory.org/Philip_II_of_Macedon/)",
+  "Philip planned an invasion of Persia before his assassination in 336 B.C.; Alexander had commanded the left wing at Chaeronea in 338 B.C. (https://www.nationalgeographic.com/history/article/alexander-the-great-philip-macedonia)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 41,
+  "of": 48
+ },
+ "idea": "Avoid Stepping into a Great Man's Shoes",
+ "story": "Greene's forty-first law concerns anyone who follows a giant: a new head of a family firm, a coach replacing a legend, the child of a famous parent. The first person built something from little. The heir inherits it and is measured against them every day. Do the same things and you look like a copy. Do them slightly less well and you look like a failure.\n\nHis remedy is to make a clean break. Find a problem your predecessor never solved. Adopt your own style and symbols. Act boldly enough that people stop making the comparison. Greene also warns that success can make you comfortable, so you have to keep renewing yourself.\n\nThe advice speaks to a real pressure. People in a new role who only repeat the old playbook may miss that the world has changed around them.\n\nYet the break-with-the-past version has costs. Some new bosses tear up working systems simply to leave their mark, and colleagues pay the price. Publicly belittling the person before you can look petty and can turn their loyal staff against you. Greene allows for this: keep what works.\n\nThe advice can also flatter an heir's ego. Much of what looks like a fresh start rests on foundations someone else laid. A better approach is to be honest about what you received, then decide where you can add something of your own. You do not have to defeat your predecessor to be more than their shadow. Gratitude and independence can sit in the same person.",
+ "lesson": "Keep what your predecessor did well, give them credit, and put your own effort where something is still unsolved.",
+ "try": "List one inherited habit worth keeping and one problem nobody before you has tackled.",
+ "art": "48-laws/law-41",
+ "anecdote": {
+  "title": "Alexander and his father",
+  "fromBook": true,
+  "text": "Plutarch tells a story about Alexander as a boy. Whenever news arrived that his father, King Philip of Macedon, had taken another city or won another battle, Alexander was not pleased. He complained to his friends that his father would do everything first and leave him nothing great to achieve.\n\nGreene presents Alexander as the model heir. He refused to imitate Philip's caution and habits, pushed far beyond his father's reach, conquered the Persian Empire and marched to India. He made his own name by being unlike the man before him.\n\nThe contrast is real, but it leaves out how much Alexander was handed. Philip had taken a weak kingdom, rebuilt its army and made Macedon the leading power in Greece. He was already preparing to invade Persia when he was assassinated in 336 B.C. Alexander had learned command in that army, leading a wing at the battle of Chaeronea two years earlier.\n\nSo the son did not so much reject his father's work as carry it much further. His most famous campaign began as Philip's plan, carried out with forces Philip had built.\n\nPlutarch was also writing about four centuries later and liked stories that showed character early, so the boyhood complaint is best read as tradition rather than a transcript. Alexander's example suggests that an heir can stand apart and still be deeply in debt."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "book-48-laws-44",
+ "type": "idea",
+ "category": "Books",
+ "title": "The Mirror Effect",
+ "hook": "Greene says reflecting people back to themselves can charm them or drive them wild.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "persuasion",
+  "empathy",
+  "louis xiv",
+  "romance",
+  "psychology",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 44 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-44-disarm-and-infuriate-with-the-mirror-effect/"
+  },
+  {
+   "title": "Marie Mancini (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Marie_Mancini"
+  },
+  {
+   "title": "The chameleon effect (Chartrand and Bargh, PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10402679/"
+  }
+ ],
+ "claims": [
+  "Greene's Law 44 covers mirroring opponents and admirers, warns against overdoing it, and tells of Marie Mancini and Louis XIV (https://www.shortform.com/blog/48-laws-of-power-law-44-disarm-and-infuriate-with-the-mirror-effect/)",
+  "Marie Mancini (1639-1715), Mazarin's niece; Louis XIV wished to marry her; Mazarin and Anne of Austria separated them and Louis married Maria Theresa; she married Lorenzo Colonna in 1661 and fled him in 1672 (https://en.wikipedia.org/wiki/Marie_Mancini)",
+  "Chartrand and Bargh (1999) found that being mimicked made an interaction go more smoothly and increased liking (https://pubmed.ncbi.nlm.nih.gov/10402679/)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 44,
+  "of": 48
+ },
+ "idea": "The Mirror Effect",
+ "story": "Greene's forty-fourth law is about reflection. Copy what an opponent does and they cannot read your plan. They see their own tactics coming back, which can confuse or enrage them. Copy someone's interests and values instead, and the effect flips: they feel deeply understood and drop their guard.\n\nSo he advises close study. Watch how a person dresses, whom they spend time with and what stirs them, then show them a version of themselves. He adds two cautions. Overdo it and people feel used. And if you happen to remind someone of a figure from their past, you may be stuck with expectations you cannot meet.\n\nPart of this has research behind it. In a well-known 1999 study, Tanya Chartrand and John Bargh found that people liked a partner somewhat more, and found the chat smoother, when that partner subtly copied their posture and mannerisms. People also do this naturally with those they like.\n\nA study about small gestures does not show that mirroring lets anyone control another person. Forced copying is often obvious and irritating. Faking shared values is worse, because a relationship built on it asks you to keep pretending, perhaps for years, and the other person has been denied an honest choice.\n\nThere is a decent form of the skill. Repeat a person's point in your own words before answering it. Match their pace when they are upset. That kind of mirroring helps you understand them, not fool them. It also leaves room to say, afterward, that you see things differently.",
+ "lesson": "Reflecting someone can build rapport, but pretending to share their values is deception that is hard to sustain.",
+ "try": "In one conversation, restate the other person's view until they agree you have it right.",
+ "art": "48-laws/law-44",
+ "anecdote": {
+  "title": "Marie Mancini and the young king",
+  "fromBook": true,
+  "text": "Marie Mancini was born in Rome in 1639, a niece of Cardinal Mazarin, the chief minister of France. Brought to the French court with her sisters, she was not thought of as the beauty of the family.\n\nAs Greene tells it, she made up for that by studying the young Louis XIV. She saw that he was tired of petty intrigue and dreamed of glory and noble deeds. She read what he read, talked with him about heroes rather than gossip, and treated him as the great king he hoped to be. He saw his ideal self reflected, and fell in love.\n\nThe love is well attested. Louis wanted to marry her, and she was willing. But her uncle and the king's mother, Anne of Austria, had a royal marriage with Spain in view. They separated the pair, and Louis married the Spanish princess Maria Theresa. Marie is said to have told him as she left that he wept and loved her, yet let her go.\n\nThe calculating part is much less certain. It is Greene's reading of her motives, and two young people sharing books and ideals need no scheme to explain it.\n\nHer later life was stormy. She married an Italian prince, Lorenzo Colonna, in 1661, fled him in 1672 and spent years moving around Europe. Whatever drew Louis to her, it could not outweigh the interests of the crown."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

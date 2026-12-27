@@ -1,0 +1,64 @@
+{
+ "id": "book-48-laws-43",
+ "type": "idea",
+ "category": "Books",
+ "title": "Work on Hearts and Minds",
+ "hook": "Force gets obedience for a while. Greene argues that winning people over lasts longer.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "persuasion",
+  "leadership",
+  "china",
+  "three kingdoms",
+  "empathy",
+  "legend"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 43 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-43-work-on-the-hearts-and-minds-of-others/"
+  },
+  {
+   "title": "Law 43 notes and examples",
+   "url": "https://thelawsofpower48.blogspot.com/2024/05/law-43-work-on-hearts-and-minds-of.html"
+  },
+  {
+   "title": "Zhuge Liang's Southern Campaign (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Zhuge_Liang%27s_Southern_Campaign"
+  },
+  {
+   "title": "Meng Huo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Meng_Huo"
+  }
+ ],
+ "claims": [
+  "Greene's Law 43 argues coercion breeds resistance and that appealing to emotions and interests wins people (https://www.shortform.com/blog/48-laws-of-power-law-43-work-on-the-hearts-and-minds-of-others/)",
+  "The law's observance story is Chuko Liang and Menghuo; Marie Antoinette is the warning example (https://thelawsofpower48.blogspot.com/2024/05/law-43-work-on-hearts-and-minds-of.html)",
+  "The southern campaign took place in 225; histories mention seven captures without detail; the battle accounts come from the 14th-century novel; Zhuge Liang left local leaders in charge (https://en.wikipedia.org/wiki/Zhuge_Liang%27s_Southern_Campaign)",
+  "Some scholars doubt the seven captures, and some doubt Meng Huo existed (https://en.wikipedia.org/wiki/Meng_Huo)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 43,
+  "of": 48
+ },
+ "idea": "Work on Hearts and Minds",
+ "story": "Greene's forty-third law turns away from tricks and force, at least on the surface. People pushed into line look for a way out, he argues. People who come to want what you want will carry the work themselves. So learn what each person loves, fears and takes pride in, and speak to that.\n\nHe suggests several moves. Show that you share people's hardships. Surprise an opponent with mercy when they expect punishment. Make clear how your goal serves their interests. Build support widely, not only at the top, because you never know whom you will need.\n\nMuch of this is simply good leadership. Listening before asking, explaining why a change matters and treating a defeated rival with dignity all make cooperation more likely. Greene's counterexample is Marie Antoinette, who took public affection for granted and learned too late how far it had gone.\n\nThe catch is in the motive. Greene frames the heart as something to work on, a lever to pull. Fake sympathy and staged sacrifices are manipulation, and they tend to fail badly once people compare the words with the conduct. Appeals to hatred or envy can move crowds, but they are a poor thing to build on.\n\nReal persuasion also runs both ways. If you learn what people need and then change nothing, you have only studied them. The version worth keeping is plain: find out what matters to others, and be prepared to give some of it to them. People usually notice the difference between being heard and being handled.",
+ "lesson": "Cooperation lasts when people gain something real and feel respected. Staged kindness collapses once your actions give you away.",
+ "try": "Ask a reluctant colleague what would make this work for them, then change one thing.",
+ "art": "48-laws/law-43",
+ "anecdote": {
+  "title": "Seven captures, seven releases",
+  "fromBook": true,
+  "text": "In A.D. 225, Zhuge Liang, chief minister of the state of Shu Han, led an army south to put down a rebellion. The famous version of the story pits him against a local leader named Meng Huo.\n\nZhuge Liang captured Meng Huo. Instead of executing him, he showed him around and let him go to fight again. He caught him a second time, and a third. After the seventh capture, Meng Huo refused to leave. He said he was finally convinced and would not rebel again. Greene offers this as the law in action: patience and mercy won what killing could not.\n\nIt is a wonderful story, and much of it should be treated as legend. Older histories do mention seven captures and releases, but give no details. The vivid battles come from Romance of the Three Kingdoms, a novel written more than a thousand years later. Some scholars doubt the seven captures, and a few doubt that Meng Huo existed at all.\n\nThe firmer part of the record is about policy. After the campaign, Zhuge Liang left local leaders in charge instead of planting outside governors with large garrisons, which he expected would cause resentment. The region gave Shu far less trouble during his lifetime.\n\nKeep the whole picture in view. Mercy followed a military campaign. Winning hearts is easier to admire when one side does not also hold all the swords."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

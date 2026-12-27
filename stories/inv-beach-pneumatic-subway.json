@@ -1,0 +1,96 @@
+{
+  "id": "inv-beach-pneumatic-subway",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Secret Subway Under Broadway",
+  "hook": "In 1870, New Yorkers found a subway car pushed by a giant fan.",
+  "year": "1868–1912",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "subway",
+    "new-york",
+    "alfred-beach",
+    "pneumatic",
+    "invention"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "PBS American Experience: New York Underground, the secret subway",
+      "url": "https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html"
+    },
+    {
+      "title": "Wikipedia: Beach Pneumatic Transit",
+      "url": "https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit"
+    },
+    {
+      "title": "HISTORY: New York City subway opens",
+      "url": "https://www.history.com/this-day-in-history/october-27/new-york-city-subway-opens"
+    }
+  ],
+  "lesson": "A working demonstration can win the public, but a big idea still needs permission, money and timing.",
+  "claims": [
+    "Beach, associated with Scientific American, proposed a subway in 1849; 1867 fair tube demonstration (https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html)",
+    "Tweed opposed; Beach presented it as a mail tube and built under a rented storefront across from City Hall (https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html; https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit)",
+    "Tunneling shield; tunnel dug in 58 days (https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit)",
+    "Opened February 1870; one block between Warren and Murray Streets; piano, chandeliers, goldfish fountain (https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html)",
+    "About 300 feet; large blower nicknamed the Western Tornado, reversed to pull the car back; car held 22 (https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit)",
+    "25-cent fare to an orphans' charity; over 400,000 rides (https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit; https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html)",
+    "Expansion approved 1873 after Tweed's fall; Panic of 1873 ended funding; unclear whether it could scale (https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html; https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit)",
+    "1912 subway workers found the tunnel, shield and car (PBS says nearly intact; nycsubway.org says wooden remains: https://www.nycsubway.org/articles/beach.html) (https://www.pbs.org/wgbh/amex/technology/nyunderground/secret.html; https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit)",
+    "New York's first subway line opened October 27, 1904, running on electricity (https://www.history.com/this-day-in-history/october-27/new-york-city-subway-opens)"
+  ],
+  "body": [
+    "In February 1870, New Yorkers walked into a basement across from City Hall and found a room that should not have existed. It had chandeliers, a grand piano, and a fountain with goldfish. Beyond it sat a round subway car, waiting in a round tunnel.",
+    "The man behind it was Alfred Ely Beach, an inventor and publisher of the magazine Scientific American. New York's streets were jammed with wagons and horsecars, and Beach had been talking about going underground since 1849. His idea was to skip both horses and smoky steam engines. A huge fan would push a snug car through a tube, much like a cork in a pipe. In 1867 he showed a version at a fair in New York. It was a tube about 6 feet wide and 100 feet long, hung above ground, and it carried a car with ten people from one end to the other.",
+    "Getting permission was the hard part. William \"Boss\" Tweed, who ran the city's political machine, would not back it. So Beach described his project as tubes for moving mail. Then, from the basement of a rented store, his crew quietly dug something big enough for people. They used a tunneling shield, a protective frame pushed forward as the men dug, so the busy street above could stay open. The digging took only 58 days.",
+    "Then came the surprise opening, about a year after work began. The line was tiny. It ran about 300 feet, roughly one block, from Warren Street to Murray Street. A giant blower, nicknamed the Western Tornado, puffed the car down the track. Then it was reversed, and the suction pulled the car back.",
+    "The car could hold 22 people, and it ran smoothly with no smoke, no sparks, and no horses. People loved it. A ride cost 25 cents, and Beach gave the money to a charity for soldiers' and sailors' orphans. More than 400,000 rides were taken. For many New Yorkers, it was proof that a train under Broadway would not bring the street crashing down.",
+    "Beach wanted to stretch the line about five miles, up to Central Park. Tweed blocked him. After Tweed fell from power, the state finally approved the plan in 1873. It was too late. That year a financial panic struck, investors pulled back, and the little subway closed. Nobody knows whether air power could have worked on a full city line. Moving long, heavy, crowded trains that way would have been far harder than moving one car.",
+    "Beach died in 1896. The tunnel stayed sealed and largely forgotten. Then, in 1912, workers building a new subway line broke into it. They found what was left of Beach's railway, including the tunneling shield and the car, though accounts differ on how well the car had survived. The fountain had long since run dry.",
+    "New York's first true subway had opened in 1904, running on electricity. Beach did not get to build it. But decades earlier, he had let ordinary people sit down underground, ride in comfort, and believe it could be done."
+  ],
+  "gallery": [
+    {
+      "caption": "The station, tunnel entrance and round passenger car.",
+      "photo": "/home/user/work/photos/inv-beach-pneumatic-subway-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    },
+    {
+      "caption": "\"Passenger-car coming in,\" from Frank Leslie's newspaper, February 1870.",
+      "photo": "/home/user/work/photos/inv-beach-pneumatic-subway-2.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.jpg"
+      },
+      "license": "Public domain",
+      "author": "Frank Leslie's Illustrated Newspaper"
+    },
+    {
+      "caption": "Inside the passenger car, from an 1872 company booklet.",
+      "photo": "/home/user/work/photos/inv-beach-pneumatic-subway-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_3.jpg"
+      },
+      "license": "Public domain",
+      "author": "New York Parcel Dispatch Company"
+    },
+    {
+      "caption": "Scientific American's 1870 plan of the station, blower and tunnel.",
+      "photo": "/home/user/work/photos/inv-beach-pneumatic-subway-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg"
+      },
+      "license": "Public domain",
+      "author": "Scientific American"
+    }
+  ]
+}
