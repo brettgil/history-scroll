@@ -1,0 +1,63 @@
+{
+  "id": "book-dare-to-lead-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Rumbling With Vulnerability",
+  "hook": "Brown argues that courage starts where you cannot control the outcome.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "leadership",
+    "courage",
+    "vulnerability",
+    "theodore roosevelt",
+    "paris",
+    "speeches"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Dare to Lead (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+      "title": "The Research (Brené Brown)",
+      "url": "https://brenebrown.com/the-research/"
+    },
+    {
+      "title": "African and European Addresses (Project Gutenberg)",
+      "url": "https://gutenberg.org/cache/epub/13930/pg13930-images.html"
+    },
+    {
+      "title": "Man in the Arena (TR Presidential Library)",
+      "url": "https://www.trlibrary.com/tr/post-presidency/man-in-the-arena"
+    }
+  ],
+  "claims": [
+    "Brown's four skill sets start with rumbling with vulnerability; she calls them teachable, observable and measurable (https://brenebrown.com/hubs/dare-to-lead/)",
+    "Her research uses grounded theory, built from interviews and other qualitative data (https://brenebrown.com/the-research/)",
+    "Brown interviewed 150 C-level leaders for the book (https://theforge.defence.gov.au/article/book-review-dare-lead-brene-brown)",
+    "The Sorbonne amphitheatre held about 3,000; crowds filled the streets and even ticket holders had trouble getting in (https://gutenberg.org/cache/epub/13930/pg13930-images.html)",
+    "Speech given April 23, 1910; a pocket edition sold 5,000 copies in five days (https://www.mentalfloss.com/article/63389/roosevelts-man-arena)",
+    "The arena passage was largely overlooked for decades (https://www.trlibrary.com/tr/post-presidency/man-in-the-arena)",
+    "Richard Nixon quoted it in 1968 and 1974; Brown took the title Daring Greatly from it (https://en.wikipedia.org/wiki/Citizenship_in_a_Republic)"
+  ],
+  "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Brené Brown",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Rumbling With Vulnerability",
+  "story": "Brown's starting point is that brave leadership cannot be done from behind armor. By vulnerability she means the feeling that comes with uncertainty, risk and emotional exposure: admitting you do not know, asking for help, giving hard news, backing an idea that may fail. She treats it as the foundation of four skill sets she says can be taught, watched and measured.\n\nHer word \"rumble\" means a conversation in which people agree to stay curious, stay with the messy part, listen as hard as they speak and return to it if they need a break. The point is to get the real problem onto the table before reaching for a fix.\n\nShe argues that the armor people wear instead, such as perfectionism, cynicism or always having the answer, protects the ego while costing trust and new ideas.\n\nKnow what kind of evidence this is. Brown's work is qualitative. She uses grounded theory, which builds explanations from patterns in interviews and other accounts, and for this book she interviewed 150 senior leaders. That method is good at naming experiences people recognize. It does not test, in a controlled experiment, whether training in vulnerability makes teams perform better. Treat her claims as a well-informed framework, not a proven effect.\n\nThere are limits in practice too. Vulnerability is not telling everyone everything. A manager who unloads private fears on a junior employee puts a burden on them. It also carries more risk for people with little power or job security. Openness works better with boundaries, a purpose and leaders who go first.",
+  "lesson": "Courage often means acting without a guarantee. Keep boundaries, and remember that openness is a tool for honest work, not a performance.",
+  "try": "In your next hard meeting, say one true thing you're unsure about, then ask what others see.",
+  "art": "dare-to-lead/arena",
+  "anecdote": {
+    "title": "The man in the arena",
+    "fromBook": true,
+    "text": "Brown takes her favorite image from Theodore Roosevelt. On April 23, 1910, about a year after leaving the White House and fresh from an African expedition, he spoke at the Sorbonne in Paris. The amphitheatre held about 3,000 people, crowds filled the streets outside, and even some ticket holders struggled to get in.\n\nThe address was called \"Citizenship in a Republic.\" Much of it dealt with the duties of citizens, from work and war to rights and family. Partway through, Roosevelt turned on the clever onlooker who only criticizes. Credit, he said, belongs to the person actually in the arena, marked with dust, sweat and blood, who tries, makes mistakes and at worst fails while \"daring greatly.\"\n\nThe speech was well received, and a pocket edition reportedly sold 5,000 copies in five days. Yet the arena passage, now quoted almost everywhere, was largely overlooked for decades before it became famous in the late twentieth century. Richard Nixon helped by quoting it. Brown borrowed two of its words for an earlier book, \"Daring Greatly.\"\n\nFor Brown the lesson is about feedback and risk: if you are never in the arena yourself, your jeers count for less. That is a useful filter for cruel commentary. It should not become a shield against all criticism, since people watching from the stands sometimes see the danger first."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

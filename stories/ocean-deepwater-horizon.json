@@ -1,0 +1,106 @@
+{
+  "id": "ocean-deepwater-horizon",
+  "type": "text",
+  "category": "Oceans",
+  "title": "The Well That Would Not Stop",
+  "hook": "In 2010 a blowout in the Gulf killed 11 workers. Oil flowed for about 87 days.",
+  "year": "2010",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "oil-spill",
+    "gulf",
+    "offshore-drilling",
+    "safety",
+    "environment"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NOAA: Deepwater Horizon",
+      "url": "https://response.restoration.noaa.gov/deepwater-horizon"
+    },
+    {
+      "title": "EPA: Deepwater Horizon enforcement",
+      "url": "https://epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill"
+    },
+    {
+      "title": "National Commission on the BP Deepwater Horizon Oil Spill: report",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-OILCOMMISSION/pdf/GPO-OILCOMMISSION-1.pdf"
+    },
+    {
+      "title": "BSEE: Organizational history",
+      "url": "https://www.bsee.gov/about-bsee/our-organization/organizational-history"
+    },
+    {
+      "title": "BSEE: Five years after Deepwater Horizon",
+      "url": "https://www.bsee.gov/sites/bsee.gov/files/5-yr-dwh-fact-sheet.pdf"
+    }
+  ],
+  "lesson": "Warning signs matter most when stopping would cost time and money. Build the pause in before you need it.",
+  "claims": [
+    "April 20, 2010 explosion on the Deepwater Horizon at BP's Macondo well; 11 workers killed (https://response.restoration.noaa.gov/deepwater-horizon)",
+    "Rig sank two days later; safety cutoff mechanisms failed (https://images.nasa.gov/details/iss023e032397)",
+    "Capping stack stopped the flow July 15, 2010 (https://response.restoration.noaa.gov/deepwater-horizon); 87 days (https://epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill)",
+    "Peak fishing closure over 88,000 square miles on June 2, 2010; booms, skimmers, dispersants; well declared sealed September 19; bird, dolphin and deep-sea harm (https://ocean.si.edu/conservation/gulf-oil-spill/milestones)",
+    "Well about a mile deep (water depth greater than 5,000 feet) (https://nap.nationalacademies.org/read/13273/chapter/4)",
+    "About 134 million gallons (https://response.restoration.noaa.gov/deepwater-horizon); EPA cites four million barrels, so estimates differ (https://epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill)",
+    "Commission: blowout preventable; mistakes by BP, Halliburton and Transocean; regulators fell short; MMS had conflicting goals; unexplained pressure test results not followed up (https://www.govinfo.gov/content/pkg/GPO-OILCOMMISSION/pdf/GPO-OILCOMMISSION-1.pdf)",
+    "May 2010 order split the Minerals Management Service; BSEE created October 1, 2011 (https://www.bsee.gov/about-bsee/our-organization/organizational-history)",
+    "2010 Drilling Safety Rule and SEMS rule; access to containment equipment required before deepwater approval; Well Control Rule 2016 (https://www.bsee.gov/sites/bsee.gov/files/5-yr-dwh-fact-sheet.pdf; https://www.bsee.gov/about-bsee/our-organization/organizational-history)",
+    "BP civil settlement $14.9 billion (2015) and $4 billion criminal plea (2012); Transocean civil and criminal penalties (https://epa.gov/enforcement/deepwater-horizon-bp-gulf-mexico-oil-spill)"
+  ],
+  "body": [
+    "On the evening of April 20, 2010, an explosion tore through the Deepwater Horizon, a drilling rig working in the Gulf of Mexico. Eleven workers were killed. Two days later, the burning rig sank.",
+    "Far below, the BP well it had been drilling, called Macondo, was still open. The safety equipment meant to shut it off had failed. Oil began pouring into the sea from the floor of the Gulf, about a mile down, in dark, cold water where people could not go. Engineers had to work with remote-controlled machines.",
+    "Engineers tried one fix after another. Weeks went by. On the surface, crews laid floating booms, skimmed oil, and sprayed chemicals meant to break it into droplets. Fishing was closed across a huge area, at one point more than 88,000 square miles. From space, satellites and astronauts watched the slick spread and curl across the water, reaching toward the delicate marshes at the mouth of the Mississippi River.",
+    "Finally, on July 15, after nearly three months, a heavy device called a capping stack stopped the flow. It had been about 87 days. NOAA's figure is about 134 million gallons of oil; some other official estimates run higher. In September, the well was declared permanently sealed.",
+    "A national commission spent months asking how it happened. It studied the rig, the companies, and the regulators. Its answer was stark: the disaster could have been prevented. It found a chain of mistakes by BP and its contractors Halliburton and Transocean. Warning signs were missed. Puzzling results from a key pressure test were not properly followed up. Choices that saved time also added risk. No single villain or single broken part explained it. Many small failures lined up.",
+    "The commission also faulted the government. The agency overseeing offshore drilling was supposed to protect safety, but it also collected money from the industry's leases, and it was short on expertise.",
+    "Changes followed. That agency, the Minerals Management Service, was broken apart, and in 2011 a new Bureau of Safety and Environmental Enforcement took over safety oversight. New rules tightened well design and cementing standards and required companies to manage safety systematically. Inspectors must also watch blowout preventers being tested before drilling starts. Before drilling in deep water, operators now have to show they can reach equipment able to contain a blowout. BP later paid heavily. It pleaded guilty to criminal charges in 2012, agreeing to pay $4 billion, and in 2015 reached a civil settlement of $14.9 billion. Transocean also paid penalties.",
+    "The damage reached well beyond the rig. Scientists have linked the spill to deaths of seabirds, harm to dolphins, and injuries to marsh and deep-sea life. Researchers have kept studying the Gulf for years.",
+    "The oil eventually stopped. The loss of the eleven workers did not. Eleven families lost someone that night. Their story is a reason to take a strange test result seriously, even late at night, even when everyone wants to move on."
+  ],
+  "gallery": [
+    {
+      "caption": "The oil slick near the Mississippi Delta, seen by the Landsat satellite on May 1, 2010.",
+      "photo": "/home/user/work/photos/ocean-deepwater-horizon-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001877"
+      },
+      "license": "Public domain",
+      "author": "NASA/GSFC/Landsat"
+    },
+    {
+      "caption": "Oil reaching toward Louisiana's wildlife habitats, seen from NASA's Terra satellite May 24, 2010.",
+      "photo": "/home/user/work/photos/ocean-deepwater-horizon-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA13174"
+      },
+      "license": "Public domain",
+      "author": "NASA/GSFC/LaRC/JPL, MISR Team"
+    },
+    {
+      "caption": "The slick photographed from the International Space Station, May 4, 2010.",
+      "photo": "/home/user/work/photos/ocean-deepwater-horizon-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/iss023e032397"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "The slick glinting in an enhanced color satellite view, May 10, 2010.",
+      "photo": "/home/user/work/photos/ocean-deepwater-horizon-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA13143"
+      },
+      "license": "Public domain",
+      "author": "NASA/GSFC/LaRC/JPL, MISR Team"
+    }
+  ]
+}

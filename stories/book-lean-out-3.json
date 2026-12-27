@@ -1,0 +1,64 @@
+{
+  "id": "book-lean-out-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Loud Is Not the Same as Good",
+  "hook": "Workplaces can reward the person who describes the work best, not who does it.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "work",
+    "self-promotion",
+    "gender",
+    "performance reviews",
+    "research",
+    "careers"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Lean Out summary (Blinkist)",
+      "url": "https://www.blinkist.com/en/books/lean-out-en"
+    },
+    {
+      "title": "Interview with Marissa Orr (Daily Stoic)",
+      "url": "https://dailystoic.com/marissa-orr-interview/"
+    },
+    {
+      "title": "The Gender Gap in Self-Promotion (Quarterly Journal of Economics)",
+      "url": "https://academic.oup.com/qje/article-pdf/137/3/1345/44839891/qjac003.pdf"
+    },
+    {
+      "title": "Lean Out, publisher description (Apple Books)",
+      "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+      "title": "A critical response by Lila Krishna",
+      "url": "https://lila.substack.com/p/marissa-orr-is-not-like-other-girls"
+    }
+  ],
+  "claims": [
+    "Orr's book (June 2019) argues career advice asks women to change their behavior instead of the system (https://books.apple.com/us/book/lean-out/id1441925498)",
+    "Orr describes a former Google manager who surfaced only about 2% of work to leaders and was promoted very fast (https://dailystoic.com/marissa-orr-interview/)",
+    "Exley and Kessler: women averaged 9.94 correct to men's 9.34 but rated their performance 13 points lower on a 100-point scale; gap persisted in private and was absent on a verbal test (https://academic.oup.com/qje/article-pdf/137/3/1345/44839891/qjac003.pdf)",
+    "A critic grants that workplaces can reward self-presentation over competence (https://lila.substack.com/p/marissa-orr-is-not-like-other-girls)"
+  ],
+  "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Loud Is Not the Same as Good",
+  "story": "Orr tells of a Google manager who treated work like an iceberg, showing leaders only a small polished tip, about 2% by his reckoning. He rose faster than anyone she had seen. The point of the story is not that he was bad at his job. It is that promotion depended heavily on what people above could see.\n\nHer broader complaint is that school and office reward different things. In class, doing the work well usually earns the grade. At work, results are often shared and fuzzy, so visibility, alliances and self-description start to count. People who dislike that game can fall behind, whatever their ability. Orr argues that telling women to play it harder leaves the game intact.\n\nEven a critic of her book grants that workplaces can reward self-presentation over competence. That problem hurts quiet people of every gender. It also hurts employers, who may hand authority to their best advertisers.\n\nStill, communicating your work is part of many jobs. A manager cannot support a project they have never heard about, and explaining what you did is not vanity. The fair remedy has two halves. Individuals can report results plainly and regularly. Organizations can stop relying on self-description alone, by agreeing on criteria in advance, looking at actual work, asking peers, and giving everyone the same prompts and chances to present.\n\nEvidence that the second half matters comes from the study below. Orr's own examples are personal observations, which can show that something happens but not how often.",
+  "lesson": "Make good work visible, and, if you judge others, look past how confidently it is described.",
+  "try": "Send a three-line note on something you finished: what it was, the result, and who helped.",
+  "art": "lean-out/iceberg",
+  "anecdote": {
+    "title": "The test and the self-rating",
+    "fromBook": false,
+    "text": "Economists Christine Exley and Judd Kessler set out to measure self-promotion where they could see what people had really done. In online experiments, adults took a short math and science test. Then they described how well they had performed, sometimes knowing that a potential employer would use the answer when deciding whom to hire and what to pay.\n\nThe women did slightly better on the test, averaging 9.94 correct against 9.34 for the men. Yet when asked, on a scale of 100, how strongly they agreed that they had performed well, women answered about 13 points lower than equally performing men.\n\nThe gap did not vanish when answers were private, so it was not only a strategy aimed at employers. It shrank but remained when people were told their actual scores. It also appeared among middle and high school students, as early as sixth grade. On a verbal test, though, there was no significant gap, a useful warning against saying that women always undersell themselves.\n\nIt mattered because employers leaned on these self-ratings. Women were less likely to be hired than men who had scored the same.\n\nThe findings come from short tasks and online participants, not careers. Even so, they suggest a plain design fix: if you ask people to grade themselves and then treat the grade as fact, you may be measuring modesty along with skill. Look at the work too."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

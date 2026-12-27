@@ -1,0 +1,65 @@
+{
+  "id": "book-lean-out-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Change the Conditions",
+  "hook": "Instead of retraining women, Orr says, redesign how people are judged and chosen.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "work",
+    "hiring",
+    "orchestras",
+    "music",
+    "gender",
+    "fairness"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Lean Out summary (Blinkist)",
+      "url": "https://www.blinkist.com/en/books/lean-out-en"
+    },
+    {
+      "title": "Lean Out, publisher description (Apple Books)",
+      "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+      "title": "Orchestrating Impartiality (Goldin and Rouse, American Economic Review)",
+      "url": "https://dash.harvard.edu/bitstream/handle/1/30703974/aer.90.4.715.pdf?sequence=1"
+    },
+    {
+      "title": "A critique of the orchestra study (Reason)",
+      "url": "https://reason.com/2019/10/22/orchestra-study-blind-auditions-gelman/"
+    },
+    {
+      "title": "Potential and the promotion gap (Yale Insights)",
+      "url": "https://insights.som.yale.edu/insights/women-arent-promoted-because-managers-underestimate-their-potential"
+    }
+  ],
+  "claims": [
+    "Orr's book (June 2019) argues career advice asks women to change their behavior instead of the system (https://books.apple.com/us/book/lean-out/id1441925498)",
+    "Orr argues gender equality comes from changing conditions, not behaviors (https://www.blinkist.com/en/books/lean-out-en)",
+    "Retail chain, nearly 30,000 workers: women got higher performance ratings but 5.8% lower potential ratings and were 14% less likely to be promoted (https://insights.som.yale.edu/insights/women-arent-promoted-because-managers-underestimate-their-potential)",
+    "Goldin and Rouse: eight orchestras; screens raised women's chances; Big Five no more than 12% women until about 1980; New York Philharmonic 35%; some estimates imprecise (https://dash.harvard.edu/bitstream/handle/1/30703974/aer.90.4.715.pdf?sequence=1)",
+    "Critics including Andrew Gelman say the standard errors are large; a 2017 Australian trial found anonymizing applications reduced women's shortlisting (https://reason.com/2019/10/22/orchestra-study-blind-auditions-gelman/)"
+  ],
+  "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Change the Conditions",
+  "story": "Orr's prescription is to change the conditions people work in instead of coaching them to act differently. She also calls for rethinking how companies pick leaders, since the appetite to win a contest for power is a poor stand-in for the ability to guide people.\n\nHer book is more diagnosis than instruction manual, so it helps to look at what changing conditions can mean. Criteria can be written before candidates are compared. Reviews can rest on specific work. Flexibility can be normal instead of a favor that quietly counts against you. Influence, teaching and keeping a team healthy can be rewarded, not only commanding it.\n\nOne study shows why design matters. At a large North American retailer, researchers looked at records for nearly 30,000 employees. Women received higher performance ratings than men on average, but lower ratings for \"potential,\" a fuzzier judgment about the future. They were 14% less likely to be promoted in a given year, and the potential scores explained up to half of that gap. No amount of confidence training directly fixes a lopsided forecast.\n\nRedesign is not automatically better. A fix that sounds fair can do nothing or backfire, so it should be tried, measured and revised. Rules can be gamed, and discretion does not disappear because a form exists.\n\nIt is also fair to ask who will do the changing. Employees rarely control promotion systems. Raising the issue is still worthwhile, but Orr's reader may need both a better system to argue for and a way to cope with the current one in the meantime.",
+  "lesson": "Good design can beat good intentions, but only if you measure it. Test a change before celebrating it.",
+  "try": "Before your next hiring or review decision, write the criteria down before looking at any names.",
+  "art": "lean-out/screen",
+  "anecdote": {
+    "title": "The screen on the stage",
+    "fromBook": false,
+    "text": "Top American orchestras were once overwhelmingly male. None of the five most prestigious had more than about 12% women until around 1980. Many began holding auditions with a screen between player and jury, so judges heard the music without seeing the musician. Boston used one for early rounds as far back as 1952.\n\nEconomists Claudia Goldin and Cecilia Rouse studied audition records from eight major orchestras, from the late 1950s through 1995, along with orchestra rosters. They concluded that the screen improved women's chances of advancing and being hired, and that it may explain about a quarter of the rise in women's share of players. By then the New York Philharmonic, once nearly all male, was about 35% women.\n\nIt became one of the most quoted studies on bias, often boiled down to a screen raising women's odds by half. That deserves caution. The authors themselves said some estimates were imprecise, and one result ran the other way. Later critics, including the statistician Andrew Gelman, argued that the uncertainty was too large for the bold headline numbers.\n\nHiding identity is also no cure-all. In a 2017 Australian government trial, removing names and other clues from applications made reviewers less likely to shortlist women, because they had been giving women a modest boost.\n\nThe idea survives in a humbler form. Change what judges see, then check what actually happens. A screen is a test of a process, not a guarantee of its result."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

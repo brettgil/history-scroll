@@ -1,0 +1,107 @@
+{
+  "id": "chicago-burnham-plan-1909",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The Plan That Claimed the Lake",
+  "hook": "A 1909 book of paintings imagined a new Chicago. The city built a surprising amount of it.",
+  "year": "1909",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "burnham",
+    "city-planning",
+    "lakefront",
+    "michigan-avenue",
+    "architecture"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Library of Congress: Plan of Chicago (1909)",
+      "url": "https://www.loc.gov/item/09017454/"
+    },
+    {
+      "title": "Encyclopedia of Chicago: The Plan of Chicago, implementation",
+      "url": "https://encyclopedia.chicagohistory.org/pages/300008.html"
+    },
+    {
+      "title": "Encyclopedia of Chicago: The Plan's legacy",
+      "url": "https://encyclopedia.chicagohistory.org/pages/300009.html"
+    },
+    {
+      "title": "NEH Humanities: Taming the Savage City",
+      "url": "https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city"
+    },
+    {
+      "title": "Transportation History: 1920, Chicago gets a new bridge",
+      "url": "https://transportationhistory.org/2021/05/14/1920-chicago-gets-a-new-bridge"
+    }
+  ],
+  "lesson": "A big plan spreads when people can picture it. Paint the result, then keep asking for it, one piece at a time.",
+  "claims": [
+    "Plan of Chicago, 1909, prepared under the direction of the Commercial Club by Daniel Burnham and Edward Bennett (https://www.loc.gov/item/09017454/)",
+    "Color views painted by Jules Guérin appear in the book (https://www.loc.gov/item/09017454/; https://encyclopedia.chicagohistory.org/pages/300008.html)",
+    "Plan says the lakeshore by right belongs to the people (https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city)",
+    "Chicago Plan Commission distributed 165,000 copies, an eighth-grade civics textbook version and a film, A Tale of One City (https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city)",
+    "Michigan Avenue widened into a two-level boulevard with a double-deck bridge; not exactly like Guérin's renderings; delayed by property-owner opposition and wartime shortages (https://encyclopedia.chicagohistory.org/pages/300008.html); bridge opened May 1920 (https://transportationhistory.org/2021/05/14/1920-chicago-gets-a-new-bridge)",
+    "Wacker Drive replaced South Water Market; work began 1924, opened October 20, 1926 (https://encyclopedia.chicagohistory.org/pages/300008.html)",
+    "Lakeshore fill south of 14th Street began 1917 and reached Jackson Park about 13 years later; lagoon not built (https://encyclopedia.chicagohistory.org/pages/300008.html)",
+    "Union Station, river straightening, forest preserves, widened streets, Navy Pier (https://encyclopedia.chicagohistory.org/pages/300008.html; https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city)",
+    "Civic Center and most diagonals never built (https://encyclopedia.chicagohistory.org/pages/300008.html; https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city)",
+    "'Make no little plans' is commonly attributed to Burnham but never definitively (https://www.neh.gov/humanities/2009/septemberoctober/feature/taming-the-savage-city; https://encyclopedia.chicagohistory.org/pages/300009.html)",
+    "Burnham lived 1846 to 1912 (https://wikiwand.com/simple/articles/Daniel_Burnham)",
+    "Burnham had a leading role in the 1893 World's Fair (https://encyclopedia.chicagohistory.org/pages/61.html)"
+  ],
+  "body": [
+    "In 1909, Chicago was loud, smoky, crowded, and growing at a furious pace. Railroads crisscrossed it. Traffic choked its downtown streets. Much of the lakefront was not a place you would choose to spend a Sunday. Then a group of business leaders published a book that asked readers to imagine it as something else: a city of broad avenues, green shores, and grand public buildings.",
+    "It was called the Plan of Chicago. The Commercial Club sponsored it, and architects Daniel Burnham and Edward Bennett led the work. Burnham had already helped create the dazzling White City for the 1893 World's Fair. The White City was a temporary dream of plaster and light. Now he wanted to reshape the real city, in stone, steel, and grass.",
+    "The book did not just argue. It showed. Artist Jules Guérin painted sweeping views in soft gold and blue: boulevards full of people, a long lagoon beside a new park, a towering civic center. The Plan declared that the lakeshore belonged to the people by right, and it pictured that shore as parkland. You could look at a page and imagine yourself strolling there.",
+    "A book alone does not move a brick. Then came the selling. The Chicago Plan Commission handed out 165,000 inexpensive copies. It turned the ideas into a civics textbook for eighth graders and even made a film. A generation of children grew up learning what their city was supposed to become. Many would grow up to be voters. Persuasion was part of the engineering.",
+    "The work took years of votes, lawsuits, and construction. Much of it happened. Michigan Avenue became a wide, two-level boulevard, and a double-deck bridge carried it across the river in 1920, after years of delay and property-owner fights. A crowded produce market along the river gave way to Wacker Drive, which opened in 1926. Workers filled in the lake edge to make miles of new parkland. Soldier Field, the Shedd Aquarium, and the Adler Planetarium later went up on filled land. Union Station rose, streets were widened, and forest preserves ringed the city.",
+    "Plenty did not. Money, politics, and changing times trimmed the dream. The giant civic center with its huge dome was never built. Most of the planned diagonal streets stayed on paper. The long lagoon never appeared, and even Michigan Avenue did not look quite like the paintings.",
+    "You may have heard Burnham's motto: \"Make no little plans.\" It suits him perfectly. But historians say the line has never been definitively traced to him. The Plan itself does urge citizens not to shrink from the largest undertakings.",
+    "More than a century later, visitors still stroll beside the water, sail from the harbors, and cross the bridge over the river. Walk the lakefront today and you are walking through an argument that was won. The city did not get every picture in the book. It got enough to change how Chicago meets its water, and how millions of people spend a summer afternoon."
+  ],
+  "gallery": [
+    {
+      "caption": "Jules Guérin's view over the lagoons of the proposed South Shore park, from the 1909 Plan.",
+      "photo": "/home/user/work/photos/chicago-burnham-plan-1909-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/09017454/"
+      },
+      "license": "Public domain",
+      "author": "Jules Guérin"
+    },
+    {
+      "caption": "Guérin's painting of a proposed grand boulevard linking the North and South Sides.",
+      "photo": "/home/user/work/photos/chicago-burnham-plan-1909-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/09017454/"
+      },
+      "license": "Public domain",
+      "author": "Jules Guérin"
+    },
+    {
+      "caption": "Chicago's skyline and lakefront parks and harbors today, seen from over Lake Michigan.",
+      "photo": "/home/user/work/photos/chicago-burnham-plan-1909-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011631067/"
+      },
+      "license": "No known restrictions",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "Along Wacker Drive, the riverfront street that replaced an old market district.",
+      "photo": "/home/user/work/photos/chicago-burnham-plan-1909-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011631069/"
+      },
+      "license": "No known restrictions",
+      "author": "Carol M. Highsmith"
+    }
+  ]
+}

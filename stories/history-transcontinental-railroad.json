@@ -1,0 +1,110 @@
+{
+  "id": "history-transcontinental-railroad",
+  "type": "text",
+  "category": "History",
+  "title": "The Day the Rails Met",
+  "hook": "A golden spike got the glory. Thousands of Chinese workers had done the hardest miles.",
+  "year": "1869",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "railroad",
+    "golden-spike",
+    "utah",
+    "chinese-workers",
+    "photography"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "National Park Service: Chinese Labor and the Iron Road",
+      "url": "https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm"
+    },
+    {
+      "title": "Stanford: Chinese Railroad Workers in North America Project, FAQs",
+      "url": "https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs"
+    },
+    {
+      "title": "Utah History to Go: Golden Spike",
+      "url": "https://historytogo.utah.gov/golden-spike/"
+    },
+    {
+      "title": "National Archives: Pacific Railroad Acts",
+      "url": "https://www.archives.gov/exhibits/treasures_of_congress/text/page15_text.html"
+    },
+    {
+      "title": "National Park Service: A Moment in Time",
+      "url": "https://home.nps.gov/gosp/learn/historyculture/a-moment-in-time.htm"
+    },
+    {
+      "title": "PBS American Experience: Chinese workers' strike",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/"
+    }
+  ],
+  "lesson": "Big finishes get one famous picture. Ask who did the work that the picture leaves out, and what it cost them.",
+  "claims": [
+    "The Act gave land grants and government bonds for each mile of track (https://www.archives.gov/milestone-documents/pacific-railway-act); many Union Pacific workers were Irish immigrants and Civil War veterans (https://www.pbs.org/wgbh/americanexperience/features/tcrr-workers-central-union-pacific-railroad); Russell photographed construction for the Union Pacific (https://www.uprrmuseum.org/uprrm/exhibits/curators-corner/russell-collection/index.htm; https://beinecke.library.yale.edu/node/64975)",
+    "The 1862 Pacific Railroad Act authorized the Union Pacific and Central Pacific; construction began 1863, UP west from Omaha, CP east from Sacramento; completed May 10, 1869 at Promontory (https://www.archives.gov/exhibits/treasures_of_congress/text/page15_text.html)",
+    "About 8,000 Chinese in tunnels and 3,000 laying track in February 1867, about 90% of the CP workforce (https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs)",
+    "Starting pay $24 to $31 a month, later about $35; Chinese paid for their own food and lodging, which white workers got free (https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs)",
+    "Chinese workers averaged about 30% less than white workers (https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm)",
+    "June 1867 strike by about 5,000; asked $40 and 10-hour days; company cut off food; ended after about eight days (https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs; https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/)",
+    "Death estimates range from 50 to 150 (Stanford) to over 1,000 (NPS) (https://web.stanford.edu/group/chineserailroad/cgi-bin/website/faqs; https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm)",
+    "April 28, 1869: 10 miles and 56 feet of track in one day, with eight Irish rail handlers and at least 400 Chinese in support (https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm)",
+    "May 10: eight Chinese workers moved the final rail into place (https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm)",
+    "David Hewes presented the golden spike; the actual last spike was an ordinary iron one; telegraph sent 'done'; golden spike associated with Stanford University (https://historytogo.utah.gov/golden-spike/)",
+    "Russell's photo East and West Shaking Hands shows engineers Montague and Dodge shaking hands; glass plates held at Oakland Museum (https://home.nps.gov/gosp/learn/historyculture/a-moment-in-time.htm)"
+  ],
+  "body": [
+    "On May 10, 1869, two locomotives rolled toward each other in the empty hills of Utah. They stopped almost nose to nose. Between them lay the last gap in a railroad that would join the eastern United States to California.",
+    "Congress had set the race in motion in 1862. The Union Pacific built west from Omaha. The Central Pacific built east from Sacramento. Both started work in 1863. Each company earned land and government loans for the track it laid, so both wanted to lay it fast. Ahead of the western crews stood the Sierra Nevada, a wall of granite and deep snow. The eastern crews, many of them Irish immigrants and Civil War veterans, faced the long open plains and then the Rocky Mountains.",
+    "The Central Pacific struggled to keep enough workers, so it turned to Chinese immigrants. By early 1867, about 11,000 of them were digging tunnels and laying track. That was roughly 90 percent of the company's workforce. They drilled and blasted through solid rock, sometimes with nitroglycerin. Explosions, avalanches, and rockslides killed many. Winter storms buried whole camps. Nobody kept a proper count. Estimates run from about 50 to more than 1,000.",
+    "Their pay was lower, and their costs were higher. Many started at $24 to $31 a month. White workers received food and shelter. Chinese workers had to buy their own, along with their tools. They organized their own meals, with rice, dried vegetables, and dried seafood shipped up the line. In June 1867, about 5,000 of them stopped work. They asked for $40 a month and shorter days. The company cut off their food. After about eight days, hunger ended the strike.",
+    "They kept building. On April 28, 1869, crews laid more than 10 miles of track in a single day. Eight Irish workers handled the heavy rails, backed by at least 400 Chinese workers who laid ties, drove spikes, and bolted joints.",
+    "At Promontory Summit on May 10, eight Chinese workers moved the final rail into place. Then came the ceremony, with officials from both companies and a crowd of workers gathered in the desert. A ceremonial golden spike was presented, engraved for the occasion. It was not left in the ground. The spike that stayed was plain iron. A telegraph carried one word across the country: done.",
+    "Photographer Andrew J. Russell, who had been working for the Union Pacific, captured the scene on a glass plate about 10 by 13 inches. Two chief engineers clasp hands while workers crowd both engines. The picture became one of the most famous in American history. Look closely and you can feel the noise, the dust, and the relief of a job finished.",
+    "For generations, the Chinese role was easy to overlook in the retelling. In recent years, historians and descendants of the workers have worked hard to put it back. The golden spike went to Stanford University. The harder legacy is the track itself, and the thousands of people who built it for less than others were paid."
+  ],
+  "gallery": [
+    {
+      "caption": "Andrew J. Russell's photo of the two engines meeting at Promontory Summit, May 10, 1869.",
+      "photo": "/home/user/work/photos/history-transcontinental-railroad-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg"
+      },
+      "license": "Public domain",
+      "author": "Andrew J. Russell"
+    },
+    {
+      "caption": "Chinese laborers at work in the rocks near the Summit Tunnel, in a stereograph by Alfred A. Hart.",
+      "photo": "/home/user/work/photos/history-transcontinental-railroad-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2005682913/"
+      },
+      "license": "Public domain",
+      "author": "Alfred A. Hart"
+    },
+    {
+      "caption": "A Chinese workers' camp beside the Central Pacific tracks in Nevada.",
+      "photo": "/home/user/work/photos/history-transcontinental-railroad-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2005683008/"
+      },
+      "license": "Public domain",
+      "author": "Alfred A. Hart"
+    },
+    {
+      "caption": "Replica locomotives Jupiter and No. 119 at today's Golden Spike site in Utah.",
+      "photo": "/home/user/work/photos/history-transcontinental-railroad-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011631570/"
+      },
+      "license": "No known restrictions",
+      "author": "Carol M. Highsmith"
+    }
+  ]
+}

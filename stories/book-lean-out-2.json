@@ -1,0 +1,64 @@
+{
+  "id": "book-lean-out-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "One Ladder Doesn't Fit All",
+  "hook": "Orr says success got defined as climbing, and not everyone wants that climb.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "work",
+    "competition",
+    "gender",
+    "careers",
+    "well-being",
+    "psychology"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Lean Out, publisher description (Apple Books)",
+      "url": "https://books.apple.com/us/book/lean-out/id1441925498"
+    },
+    {
+      "title": "Spotlight on Marissa Orr (Publishers Weekly)",
+      "url": "https://publishersweekly.com/pw/print/20190506/79961-lean-out-spotlight-on-marissa-orr.html"
+    },
+    {
+      "title": "Interview with Marissa Orr (Daily Stoic)",
+      "url": "https://dailystoic.com/marissa-orr-interview/"
+    },
+    {
+      "title": "Do women shy away from competition? (Harvard Gender Action Portal)",
+      "url": "https://www.gap.hks.harvard.edu/do-women-shy-away-competition-do-men-compete-too-much"
+    },
+    {
+      "title": "A critical response by Lila Krishna",
+      "url": "https://lila.substack.com/p/marissa-orr-is-not-like-other-girls"
+    }
+  ],
+  "claims": [
+    "Orr's book (June 2019) argues career advice asks women to change their behavior instead of the system (https://books.apple.com/us/book/lean-out/id1441925498)",
+    "Orr calls for redefining success; the book encourages women to define it on their own terms (https://publishersweekly.com/pw/print/20190506/79961-lean-out-spotlight-on-marissa-orr.html)",
+    "Orr describes corporate life as a zero-sum competition for power; lean out does not mean quitting (https://dailystoic.com/marissa-orr-interview/)",
+    "Niederle and Vesterlund: 40 women and 40 men; 73% of men and 35% of women chose tournament pay despite equal performance (https://www.gap.hks.harvard.edu/do-women-shy-away-competition-do-men-compete-too-much)"
+  ],
+  "book": {
+    "id": "lean-out",
+    "title": "Lean Out: The Truth About Women, Power, and the Workplace",
+    "author": "Marissa Orr",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "One Ladder Doesn't Fit All",
+  "story": "A company announces that it wants more women in senior jobs. It counts titles, sponsors programs and treats each promotion as a win. Orr asks an awkward question: a win by whose definition?\n\nShe argues that corporate life is often a zero-sum contest for a few seats of power, with rules nobody states. Success means moving up, and someone who prefers skilled work, useful influence, stable hours or time for family gets read as lacking ambition. In her view, efforts that push women up the ladder while ignoring how they feel on it can narrow a gap on paper at the cost of well-being.\n\nBy \"leaning out,\" she says, she does not mean quitting or giving up. She means refusing to accept someone else's picture of who you should be. One woman might aim for chief executive. Another might aim to be the best engineer in the building and go home on time.\n\nThis is a humane idea, and it has a catch. Preferences are shaped by conditions. If senior jobs punish anyone who does the school pickup, a woman who turns one down may be choosing freely, or choosing among bad options. Who holds power also matters, since those at the top set pay and policy for everyone else. Saying women simply want different things can become an excuse to change nothing.\n\nThis is a serious objection to the argument. Her point still has value as a check: ask people what they want before deciding what progress looks like for them. Then ask what made them want it.",
+  "lesson": "Ambition has more than one shape. Define yours, then check whether it is a free choice or a workaround.",
+  "try": "Write your own definition of a good career in two lines, without using any job title.",
+  "art": "lean-out/ladder",
+  "anecdote": {
+    "title": "Who steps into the tournament",
+    "fromBook": false,
+    "text": "Economists Muriel Niederle and Lise Vesterlund ran a neat experiment at the University of Pittsburgh. Forty women and forty men, working in groups of two and two, added up sets of numbers for five minutes at a time.\n\nFirst they were paid for each correct answer. Then they competed in a tournament, where only the top scorer in the group was paid, but at a higher rate. Men and women performed about equally well under both. Finally, participants chose which pay scheme they wanted for the next round.\n\nAbout 73% of the men picked the tournament. About 35% of the women did. Ability did not explain the split. Many weaker men entered contests they were likely to lose, while many strong women stayed out of contests they could have won. The authors pointed to two causes: men were more overconfident, and the sexes differed in their taste for competing at all.\n\nSome read such results as a reason to coach women to compete. Others draw a conclusion closer to Orr's: if a workplace picks leaders through contests, it will sort people by appetite for contests, which is not the same as talent for the job.\n\nThe experiment cannot choose between those readings. It was a small group of students doing arithmetic for modest sums, and it did not measure whether the preference comes from nature, upbringing or experience of how competitive women are treated. It does show that who enters a race can differ sharply from who could win."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

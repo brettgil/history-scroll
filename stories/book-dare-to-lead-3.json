@@ -1,0 +1,65 @@
+{
+  "id": "book-dare-to-lead-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Live Into Your Values",
+  "hook": "Pick two values, Brown says, then spell out what they look like on a bad day.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "values",
+    "leadership",
+    "ethics",
+    "business",
+    "tylenol",
+    "decisions"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Dare to Lead (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/550626/dare-to-lead-by-brene-brown/9780399592522/"
+    },
+    {
+      "title": "Living Into Our Values (Brené Brown podcast)",
+      "url": "https://brenebrown.com/podcast/living-into-our-values/"
+    },
+    {
+      "title": "8 facts about Our Credo (Johnson & Johnson)",
+      "url": "https://jnj.com/our-heritage/8-fun-facts-about-the-johnson-johnson-credo"
+    },
+    {
+      "title": "Tylenol and James Burke's legacy (Knowledge at Wharton)",
+      "url": "https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/"
+    },
+    {
+      "title": "With Tylenol recall 2010, a corporate icon stumbles (Christian Science Monitor)",
+      "url": "https://www.csmonitor.com/Money/new-economy/2010/0115/With-Tylenol-recall-2010-a-corporate-icon-stumbles"
+    }
+  ],
+  "claims": [
+    "Brown's own two values are courage and faith; she suggests circling 10 to 15, narrowing to one or two, and naming behaviors that support or undermine them (https://brenebrown.com/podcast/living-into-our-values/)",
+    "The book counsels adopting two key values (https://theforge.defence.gov.au/article/book-review-dare-lead-brene-brown)",
+    "The Credo was written in 1943 by Robert Wood Johnson (https://jnj.com/our-heritage/8-fun-facts-about-the-johnson-johnson-credo)",
+    "Seven people died in 1982; J&J recalled 31 million bottles at a cost of $100 million; the Credo ranks customers first and stockholders last; Burke credited it (https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/)",
+    "In 2010 the FDA criticized McNeil's slow response to complaints that led to a recall (https://www.csmonitor.com/Money/new-economy/2010/0115/With-Tylenol-recall-2010-a-corporate-icon-stumbles)"
+  ],
+  "book": {
+    "id": "dare-to-lead",
+    "title": "Dare to Lead",
+    "author": "Brené Brown",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Live Into Your Values",
+  "story": "Many organizations print values on a wall. Brown's second skill set asks a harder thing: turning a value into behavior you could actually observe.\n\nStart by choosing. From a long list, circle ten or fifteen words that matter to you, then cut to one or two. Brown's reason is that a list of ten priorities gives no guidance when they collide. Her test is whether a value describes you at your best and helps you make hard decisions. Her own two are courage and faith.\n\nNext, name the actions. If your value is honesty, a supporting behavior might be correcting your own mistake before anyone notices. A slippery behavior, one that pulls you away, might be laughing along with a claim you know is wrong. Writing both down gives you a warning light. It also helps to learn a colleague's two values, because an argument often makes more sense once you see what each person is protecting.\n\nThe method is practical, but its promise should be kept modest. It rests on Brown's qualitative research and coaching experience. There is no good basis for saying that picking two values, rather than three or six, produces better results. Values can also conflict: loyalty and fairness pull apart when a friend does something wrong. Writing them down will not settle that for you.\n\nAnd a stated value is only a claim. The test comes when living it costs money, comfort or approval. Ask the people who work with you which behaviors they actually see. Their answer is better evidence than your list.",
+  "lesson": "A value counts when it shows up in what you do, especially when it costs something. Words alone are not evidence.",
+  "try": "Pick two values. For each, write one behavior that shows it and one that betrays it.",
+  "art": "dare-to-lead/values",
+  "anecdote": {
+    "title": "A credo under pressure",
+    "fromBook": false,
+    "text": "In 1943 Robert Wood Johnson, son of a founder of Johnson & Johnson, wrote a statement of responsibilities called Our Credo. It put the people who use the company's products ahead of employees and communities, with stockholders last.\n\nIn 1982 it was tested. Seven people in the Chicago area died after taking Extra-Strength Tylenol capsules that had been laced with cyanide. Tylenol was one of the company's most important products. Johnson & Johnson warned the public and recalled about 31 million bottles, at a cost of roughly $100 million. Its share of the painkiller market collapsed from about 35% to 7%. The medicine returned in tamper-resistant packaging, and the share largely recovered. The poisoner was never found.\n\nThe chief executive, James Burke, later said the Credo gave him the support he needed to argue for the recall. The case is still taught as a model of a company acting on what it had written.\n\nIt is not a permanent halo. In 2010 the Food and Drug Administration sharply criticized the company's McNeil unit for reacting too slowly to complaints about a musty odor in Tylenol and other medicines, a problem that led to large recalls. The same Credo was still in place.\n\nThat is the useful part. A written value can steady people in a crisis, yet it does nothing by itself. Each generation of managers has to turn it into behavior again, including on dull days when the complaints look minor."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "prehistoric-dinosaur-quarry",
+  "type": "text",
+  "category": "Prehistoric",
+  "title": "The Wall Full of Dinosaurs",
+  "hook": "Eight tail bones in a Utah ledge led to a cliff where the dinosaurs still wait.",
+  "year": "1909",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "dinosaurs",
+    "fossils",
+    "utah",
+    "carnegie-museum",
+    "paleontology"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {"title": "National Park Service: Quarry Exhibit Hall", "url": "https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm"},
+    {
+      "title": "National Park Service: Earl Douglass",
+      "url": "https://www.nps.gov/dino/learn/historyculture/douglass.htm"
+    },
+    {
+      "title": "National Park Service: Carnegie Quarry",
+      "url": "https://www.nps.gov/dino/learn/historyculture/carnegie_quarry.htm"
+    },
+    {
+      "title": "Wikipedia: Carnegie Quarry",
+      "url": "https://en.wikipedia.org/wiki/Carnegie_Quarry"
+    },
+    {
+      "title": "Utah History to Go: Dinosaur National Monument",
+      "url": "https://historytogo.utah.gov/dinosaur-national-monument/"
+    },
+    {
+      "title": "Library of Congress: HABS Quarry Visitor Center",
+      "url": "https://www.loc.gov/item/ut0701/"
+    }
+  ],
+  "lesson": "The first small clue is rarely the whole find. Look closely, keep digging, and think about what is worth leaving where it is.",
+  "claims": [
+    "August 17, 1909: Earl Douglass, working for the Carnegie Museum, found eight Apatosaurus tail bones in a sandstone ledge near Vernal, Utah (https://www.nps.gov/dino/learn/historyculture/douglass.htm; https://en.wikipedia.org/wiki/Carnegie_Quarry)",
+    "They proved part of a very complete Apatosaurus skeleton; other dinosaurs mixed in; skeleton displayed in Carnegie's Dinosaur Hall by 1915 (https://www.nps.gov/dino/learn/historyculture/douglass.htm)",
+    "Douglass managed the quarry 1909 to 1924; more than 350 tons of material shipped by train to Pittsburgh (https://www.nps.gov/dino/learn/historyculture/douglass.htm)",
+    "NPS: over 300 tons of fossils extracted; 10 mostly complete skeletons and 14 skulls; Late Jurassic; Morrison Formation (https://www.nps.gov/dino/learn/historyculture/carnegie_quarry.htm)",
+    "About 80 acres in 1915, enlarged in 1938 to about 204,000 acres with Green and Yampa canyons; long-held plan to leave fossils exposed on the quarry face (https://historytogo.utah.gov/dinosaur-national-monument/)",
+    "Monument established 1915 by President Woodrow Wilson, October 4 (https://en.wikipedia.org/wiki/Carnegie_Quarry; https://www.nps.gov/dino/learn/historyculture/douglass.htm)",
+    "Quarry Exhibit Hall finished 1958; closed 2006 for renovations; reopened 2011 (https://www.nps.gov/dino/learn/historyculture/carnegie_quarry.htm)",
+    "About 1,500 bones remain on the wall (https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm); Wikipedia gives about 2,000",
+    "Visitor center was an early and influential Mission 66 building (https://www.loc.gov/item/ut0701/)"
+  ],
+  "body": [
+    "In August 1909, a paleontologist named Earl Douglass was searching the dry hills near Vernal, Utah. He worked for the Carnegie Museum in Pittsburgh, and he was looking for big bones to fill its halls. This was rough country, full of tilted rock layers that stick up like the backs of giant animals. On August 17, he spotted a line of them in a ledge of sandstone.",
+    "There were eight tail bones, still connected, from a giant plant eater called Apatosaurus. That was a thrilling sign. Bones lined up in order suggest that more of the animal may be waiting in the rock behind them. Loose, scattered pieces can come from anywhere. A tidy row suggests the body was buried before it could be pulled apart.",
+    "It was. The first find turned out to be part of one of the most complete Apatosaurus skeletons ever discovered. Around it were the remains of many other dinosaurs, jumbled together from the Late Jurassic, about 150 million years ago. The rock that holds them belongs to what geologists call the Morrison Formation, famous across the American West for its dinosaurs.",
+    "Then the digging began. Crews chipped and hauled for years, in summer heat and winter cold. Douglass ran the quarry until 1924. More than 350 tons of material left by train for Pittsburgh, and by 1915 the great skeleton stood in the museum's Dinosaur Hall. The quarry also gave up skulls, which are rare finds, along with several largely complete skeletons.",
+    "That same year, on October 4, President Woodrow Wilson proclaimed Dinosaur National Monument to protect the site. At first it covered only about 80 acres around the quarry. In 1938 it grew to more than 200,000 acres, taking in the canyons of the Green and Yampa rivers.",
+    "Then came a different idea. Instead of removing every bone, why not let people see them where they lay? The hope was to carve away just enough rock to show the bones, and leave them in place as an exhibit. In 1958, a building opened right over the steep rock face. One wall of the hall is the cliff itself. Visitors could stand inside and watch the fossils emerge from the stone, as workers slowly revealed them. It was a museum wrapped around the dig itself.",
+    "The building was bold, a tilted roof and tall glass set against raw rock. It needed major repairs, closed in 2006, and reopened in 2011. Today, the National Park Service says, about 1,500 bones still sit in the wall, exactly where they were found. The wall still needs care, so staff look after it as they would any museum treasure, except that this one is part of a mountain.",
+    "You can walk up and look at a jumble of legs, ribs, and backbones that has not moved in about 150 million years. A visit is a reminder that some discoveries are best shared as they are. Eight tail bones started it all."
+  ],
+  "gallery": [
+    {
+      "caption": "The dinosaur quarry wall inside the Quarry Visitor Center, photographed for a federal building survey.",
+      "photo": "/home/user/work/photos/prehistoric-dinosaur-quarry-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/ut0701/"
+      },
+      "license": "Public domain (U.S. Government work)",
+      "author": "Historic American Buildings Survey"
+    },
+    {
+      "caption": "The long rock face under the visitor center's roof, with a gantry crane above it.",
+      "photo": "/home/user/work/photos/prehistoric-dinosaur-quarry-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/ut0701/"
+      },
+      "license": "Public domain (U.S. Government work)",
+      "author": "Historic American Buildings Survey"
+    },
+    {
+      "caption": "A large fossil bone resting in a work room at the visitor center.",
+      "photo": "/home/user/work/photos/prehistoric-dinosaur-quarry-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/ut0701/"
+      },
+      "license": "Public domain (U.S. Government work)",
+      "author": "Historic American Buildings Survey"
+    },
+    {
+      "caption": "The road to the visitor center, tucked among the tilted ridges of Dinosaur National Monument.",
+      "photo": "/home/user/work/photos/prehistoric-dinosaur-quarry-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/ut0701/"
+      },
+      "license": "Public domain (U.S. Government work)",
+      "author": "Historic American Buildings Survey"
+    }
+  ]
+}

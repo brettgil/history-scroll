@@ -1,0 +1,110 @@
+{
+  "id": "med-aspirin-history",
+  "type": "text",
+  "category": "Medicine",
+  "title": "Aspirin's Long, Bumpy Road",
+  "hook": "An old remedy, a disputed inventor, a lost trademark, and a 70-year mystery.",
+  "year": "1897–1982",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "aspirin",
+    "bayer",
+    "chemistry",
+    "willow-bark",
+    "trademark"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Science History Institute: Aspirin, turn-of-the-century miracle drug",
+      "url": "https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug"
+    },
+    {
+      "title": "BMJ: Sneader, The discovery of aspirin, a reappraisal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/"
+    },
+    {
+      "title": "Bayer Co. v. United Drug Co. (1921), summary",
+      "url": "https://cyber.harvard.edu/metaschool/fisher/domain/tmcases/bayer.htm"
+    },
+    {
+      "title": "Nobel Prize: John R. Vane facts",
+      "url": "https://www.nobelprize.org/prizes/medicine/1982/vane/facts/"
+    },
+    {
+      "title": "HISTORY: Bayer patents aspirin",
+      "url": "https://www.history.com/this-day-in-history/March-6/bayer-patents-aspirin"
+    },
+    {
+      "title": "Library of Congress: Aspirin trademark registration",
+      "url": "https://www.loc.gov/item/2024663596/"
+    }
+  ],
+  "lesson": "A thing can work long before anyone knows why, and credit can be messier than the official story. Check who was in the room.",
+  "claims": [
+    "Willow remedies mentioned on Sumerian tablets about 4,000 years ago; Hippocrates recommended willow bark; Reverend Edward Stone tested willow bark powder on fever patients in 1763 (https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug)",
+    "Salicylic acid irritated the stomach and caused nausea and vomiting (https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug)",
+    "Hoffmann made pure acetylsalicylic acid August 10, 1897; traditional story is that he did it for his rheumatic father (https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/; https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug)",
+    "Bayer continued to credit Hoffmann, named on the US patent; historians disagree (https://en.wikipedia.org/wiki/History_of_aspirin)",
+    "Arthur Eichengrün said in 1949 that he directed the work; Walter Sneader in BMJ found his account the most reasonable (https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/)",
+    "Aspirin marketed 1899 (https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/); US trademark registered May 2, 1899 to Farbenfabriken of Elberfeld, shown on the document (https://www.loc.gov/item/2024663596/)",
+    "After the US entered WWI in 1917, Bayer's US assets were seized; in 1919 name and trademarks auctioned to Sterling (https://www.history.com/this-day-in-history/March-6/bayer-patents-aspirin)",
+    "1921: Judge Learned Hand ruled aspirin had become a generic name among consumers (https://cyber.harvard.edu/metaschool/fisher/domain/tmcases/bayer.htm)",
+    "1971: John Vane showed aspirin works by inhibiting prostaglandin formation; shared 1982 Nobel Prize (https://www.nobelprize.org/prizes/medicine/1982/vane/facts/; https://www.sciencehistory.org/stories/magazine/aspirin-turn-century-miracle-drug)",
+    "Aspirin can cause stomach bleeding; talk to a doctor before daily use (https://www.fda.gov/drugs/safe-daily-use-aspirin/using-aspirin-lower-your-risk-heart-attack-or-stroke-what-you-should-know)",
+    "Bayer began as a dye maker (https://www.sciencehistory.org/stories/magazine/aspirin/); name still a trademark in some countries (https://cyber.harvard.edu/metaschool/fisher/domain/tmcases/bayer.htm; https://en.wikipedia.org/wiki/History_of_aspirin)"
+  ],
+  "body": [
+    "Long before there were pill bottles, people chewed on willow. Ancient Sumerian tablets mention willow for pain, and the Greek physician Hippocrates recommended the bark for fever and aches. In 1763, an English clergyman named Edward Stone reported testing powdered willow bark on patients with fevers.",
+    "Chemists later traced much of the effect to a family of compounds related to salicylic acid. It helped with pain and fever, but it was rough. It could upset the stomach and make people vomit. People needed relief, but many paid for it with their stomachs. Some patients with painful joints could hardly keep it down.",
+    "In Germany, the Bayer company, which had grown up making dyes and was moving into medicines, went looking for something gentler. The goal was to keep the relief and lose some of the misery. On August 10, 1897, a chemist there named Felix Hoffmann made a pure form of acetylsalicylic acid. The familiar story says he did it to help his father, who suffered from rheumatism and could no longer keep down the older medicine.",
+    "That story is disputed. Arthur Eichengrün, a chemist who had worked at Bayer, said in 1949 that he had directed the work and that Hoffmann did not know its purpose. A British researcher who studied the records later concluded that Eichengrün's account was the most reasonable one. Not every historian agrees, and Bayer has continued to credit Hoffmann, who is named on the American patent. Credit for a discovery can depend on who got to write it down, and when.",
+    "Either way, Bayer began selling the drug in 1899 under a new name: Aspirin. That spring it registered the name as a trademark in the United States. It became one of the most popular medicines in the world. A powder, and later small white tablets, offered cheap relief for headaches, fevers, and sore joints.",
+    "Then came World War I. After the United States joined the war in 1917, the government seized Bayer's American property. In 1919 it was auctioned, and another company bought the rights. In 1921, a federal judge ruled that ordinary shoppers now used \"aspirin\" to mean the drug itself, not one maker's brand. In the United States, a brand had slipped into everyday language. In many other countries, the name is still protected.",
+    "Meanwhile, millions of people swallowed it, and nobody could fully explain how it worked. Doctors knew what it did, but not why. That is an odd thing about medicine: a pill can be in nearly every cabinet while its inner workings remain a puzzle. The answer arrived in 1971. British pharmacologist John Vane showed that aspirin blocks the body from making prostaglandins, chemical messengers involved in pain, fever, and inflammation. In 1982, he shared a Nobel Prize for that work and related discoveries.",
+    "So a remedy rooted in ancient practice took thousands of years to explain itself. Familiar does not mean harmless, though. Aspirin can cause stomach bleeding, so ask a doctor before taking it every day."
+  ],
+  "gallery": [
+    {
+      "caption": "A Washington, D.C. drugstore about 1920, when aspirin was a household item.",
+      "photo": "/home/user/work/photos/med-aspirin-history-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016823715/"
+      },
+      "license": "No known restrictions",
+      "author": "National Photo Company"
+    },
+    {
+      "caption": "Chemists at the U.S. Bureau of Chemistry, in a laboratory of the early 1900s.",
+      "photo": "/home/user/work/photos/med-aspirin-history-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2019642094/"
+      },
+      "license": "No known restrictions",
+      "author": "Unknown"
+    },
+    {
+      "caption": "The 1899 U.S. trademark registration for the name Aspirin, later stamped cancelled.",
+      "photo": "/home/user/work/photos/med-aspirin-history-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2024663596/"
+      },
+      "license": "No known restrictions",
+      "author": "U.S. Patent Office records"
+    },
+    {
+      "caption": "A New York drugstore at Pennsylvania Station, early 1900s.",
+      "photo": "/home/user/work/photos/med-aspirin-history-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016799154/"
+      },
+      "license": "No known restrictions",
+      "author": "Detroit Publishing Co."
+    }
+  ]
+}

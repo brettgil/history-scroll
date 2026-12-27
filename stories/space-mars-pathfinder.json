@@ -1,0 +1,101 @@
+{
+  "id": "space-mars-pathfinder",
+  "type": "text",
+  "category": "Space",
+  "title": "Bouncing Onto Mars",
+  "hook": "It landed like a beach ball; a tiny rover drove off. Then its computer kept resetting.",
+  "year": "1997",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "mars",
+    "nasa",
+    "rover",
+    "pathfinder",
+    "software"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA History: Mars Pathfinder launches with Sojourner",
+      "url": "https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2"
+    },
+    {
+      "title": "NASA Science: Mars Pathfinder",
+      "url": "https://science.nasa.gov/mission/mars-pathfinder"
+    },
+    {
+      "title": "JPL: 25 years since Pathfinder touched down",
+      "url": "https://www.jpl.nasa.gov/news/nasa-marks-25-years-since-pathfinder-touched-down-on-mars/"
+    },
+    {
+      "title": "Glenn Reeves (JPL) on the Pathfinder reset problem",
+      "url": "https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html"
+    }
+  ],
+  "lesson": "When something fails in the field, keep a way to see what happened and a way to change it. A logging tool left switched on helped save this mission's days.",
+  "claims": [
+    "Launched December 4, 1996 on a Delta II from Cape Canaveral; landed July 4, 1997 at Ares Vallis (https://science.nasa.gov/mission/mars-pathfinder)",
+    "Entry at 14,000 mph; parachute; airbags inflated; retrorockets; cut free at 71 feet; hit at 31 mph; bounced at least 15 times (https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2)",
+    "First Mars airbag landing (the Soviet Luna 9 had used landing bags on the Moon in 1966, https://en.wikipedia.org/wiki/Luna_9); bounces up to about 50 feet (https://science.nasa.gov/mission/mars-pathfinder)",
+    "Sojourner weighed 23 pounds, was the first wheeled vehicle operated on another planet; backed down a ramp July 6 (https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2)",
+    "No larger than a microwave oven (https://www.jpl.nasa.gov/news/nasa-marks-25-years-since-pathfinder-touched-down-on-mars/)",
+    "Lander designed for one month, rover one week; rover ran 83 days; contact lost September 27, 1997; 330 feet total, never more than 39 feet from lander; top speed 0.39 inch per second (https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2)",
+    "Over 16,500 lander images and 550 rover images (https://science.nasa.gov/mission/mars-pathfinder)",
+    "Resets caused by priority inversion: low-priority weather-data (ASI/MET) task held a lock needed by a higher-priority data task while medium tasks ran; reproduced in lab under 18 hours using logging left enabled; fixed by turning on priority inheritance, uplinked as a patch; team had seen the problem before landing but could not repeat it (https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html)",
+    "Landing sequence took about four minutes (https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2)",
+    "APXS analyzed rock composition; photo shows it placed on the rock Yogi (https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover-2; https://images.nasa.gov/details/PIA00766)"
+  ],
+  "body": [
+    "On July 4, 1997, a spacecraft hit Mars at about 31 miles per hour and bounced. Then it bounced again. It did this at least 15 times, wrapped in a giant cluster of airbags, before it finally rolled to a stop.",
+    "This was Mars Pathfinder, launched from Florida the previous December. It was the first mission to land on Mars this way. It slammed into the thin atmosphere at about 14,000 miles per hour. The whole landing, from the top of the atmosphere to the ground, took about four minutes, and no one on Earth could steer it. A heat shield took the first blow, then a parachute opened. Small rockets fired near the ground. The lander was cut loose 71 feet up and dropped. The airbags did the rest. Some bounces reached about 50 feet high.",
+    "When the bags deflated, the lander opened its petals like a flower. Strapped to one of them sat a six-wheeled rover called Sojourner. It weighed 23 pounds and was no bigger than a microwave oven. On July 6, it stood up, backed down a ramp, and became the first wheeled vehicle ever driven on another planet.",
+    "Back on Earth, people followed along as pictures arrived from a rocky, rust-colored plain. The landing site, called Ares Vallis, was strewn with boulders, which gave the little explorer plenty to study. It was not fast. Its top speed was less than half an inch per second. It crept from rock to rock, giving them nicknames like Yogi, and pressed an instrument against them to learn what they were made of. In all, it covered about 330 feet and never strayed more than 39 feet from home.",
+    "Then trouble started. The lander's computer began resetting itself. Each reset cut short the day's work. The cause was a classic software trap called priority inversion. A low-priority job that handled weather data held a kind of lock. An urgent job needed that lock and had to wait. Meanwhile, medium-priority jobs kept running, so the low job could not finish and let go. The urgent work stalled, and the computer restarted. The team had actually glimpsed the problem before landing, but could not make it happen again.",
+    "Engineers at NASA's Jet Propulsion Laboratory had left a logging tool switched on. They reran the same activities on a copy of the system on Earth and triggered the failure in under 18 hours. The fix was a setting that lets the low job temporarily borrow the urgent job's priority, so it can finish and release the lock. They tested it, then sent the patch across space to Mars.",
+    "The resets stopped being a threat. Planned to work for one week, Sojourner explored for 83 days. The lander, built for a month, sent home more than 16,500 pictures.",
+    "Contact was lost on September 27, 1997. By then a machine you could carry in your arms had shown that a rover could roam Mars. Later rovers, much larger and far more capable, followed in its tracks."
+  ],
+  "gallery": [
+    {
+      "caption": "Sojourner roams among the rocks at Ares Vallis, seen from the Pathfinder lander.",
+      "photo": "/home/user/work/photos/space-mars-pathfinder-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA01120"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL"
+    },
+    {
+      "caption": "The rover still on the lander, with deflated airbags around it, soon after touchdown.",
+      "photo": "/home/user/work/photos/space-mars-pathfinder-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA00611"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL"
+    },
+    {
+      "caption": "Sojourner places its X-ray instrument against the rock nicknamed Yogi.",
+      "photo": "/home/user/work/photos/space-mars-pathfinder-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA00766"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL"
+    },
+    {
+      "caption": "A Delta II rocket lifts off carrying Mars Pathfinder, December 1996.",
+      "photo": "/home/user/work/photos/space-mars-pathfinder-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA04754"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}
