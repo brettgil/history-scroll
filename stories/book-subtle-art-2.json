@@ -1,0 +1,60 @@
+{
+  "id": "book-subtle-art-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Choose Your Struggle",
+  "hook": "Ask not only what you want, but which problems you are willing to have.",
+  "year": "2016",
+  "added": "2026-12-27",
+  "tags": [
+    "values",
+    "priorities",
+    "onoda",
+    "world war ii",
+    "loyalty",
+    "self-help"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Subtle Art: summary (SuperSummary)",
+      "url": "https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/summary"
+    },
+    {
+      "title": "Hiroo Onoda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hiroo_Onoda"
+    },
+    {
+      "title": "Onoda of the Jungle (US National Archives)",
+      "url": "https://text-message.blogs.archives.gov/2023/05/25/onoda-of-the-jungle/"
+    },
+    {
+      "title": "The killings on Lubang (HistoryNet)",
+      "url": "https://historynet.com/hiroo-onoda-serial-killer-documentary/"
+    }
+  ],
+  "claims": [
+    "Manson's book uses Onoda (https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/summary)",
+    "Sent to Lubang December 1944; distrusted leaflets; Suzuki found him February 1974; Major Taniguchi relieved him March 9; surrendered March 10; pardoned March 11; allegedly killed up to 30 people (https://en.wikipedia.org/wiki/Hiroo_Onoda)",
+    "Ordered never to surrender; preyed on islanders; surrendered when commanding officer relieved him; died 2014 (https://text-message.blogs.archives.gov/2023/05/25/onoda-of-the-jungle/)",
+    "Named Filipino victims; what Onoda knew about the war's end is disputed (https://historynet.com/hiroo-onoda-serial-killer-documentary/)"
+  ],
+  "book": {
+    "id": "subtle-art",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Choose Your Struggle",
+  "story": "The title sounds like advice to care about nothing. Manson means something close to the opposite. You have a limited supply of concern, and spending it on every slight, trend and comparison leaves little for what matters. The task is to choose.\n\nHis test is about pain. Every path carries some. Wanting a fit body includes dull, sore mornings. Wanting a close relationship includes awkward talks. Wanting your own business includes uncertainty. Since problems never stop, the better question is which ones you are willing to keep solving. People who enjoy the reward but hate the whole process often stall, and that may be a useful signal about what they really value.\n\nHe also separates better values from worse ones. Good ones, in his account, are grounded in reality, help others and lie within your control, such as honesty or learning. Weak ones depend on being liked, being right or being on top.\n\nThis is a philosophy, not a research finding, and much of it echoes Stoic and Buddhist thought. It has blind spots. Not all suffering is chosen. Illness, poverty and discrimination are not problems anyone picked, and putting up with a bad situation is not proof of commitment. Disliking a grind also does not always mean you lack desire; sometimes the grind is badly designed.\n\nStill, the question is a good filter. Before adopting a goal, picture an ordinary Tuesday of pursuing it. Then check whether the value behind it is one you would defend if nobody applauded.",
+  "lesson": "Every goal brings its own problems. Choose values worth the trouble, and be willing to question them when the facts change.",
+  "try": "Pick one goal. List the dull or uncomfortable parts, and decide honestly whether you will accept them.",
+  "art": "subtle-art/struggle",
+  "anecdote": {
+    "title": "The soldier who kept fighting",
+    "fromBook": true,
+    "text": "In December 1944, a young Japanese officer named Hiroo Onoda was sent to Lubang Island in the Philippines with orders to wage guerrilla war and never surrender. The war ended in August 1945. Onoda fought on for nearly three decades. He treated leaflets announcing peace as enemy tricks.\n\nIn February 1974 a young traveler, Norio Suzuki, found him. Onoda would not leave without orders from his commander. In March, his former superior flew to the island and relieved him. Onoda surrendered, and President Ferdinand Marcos pardoned him.\n\nManson uses him to show that a person can endure enormous hardship for a value, and that the value can be badly mistaken. Onoda was loyal to an empire that no longer existed in the form he imagined.\n\nThe fuller record is darker than a tale of devotion. The suffering was not only his. Onoda and his companions lived off the islanders, and accounts attribute up to about 30 killings to him over those years. Filipino families have named farmers and workers who were shot long after the war. How sincerely he believed the war continued has also been questioned. Admiring his stamina without counting his victims gets the lesson wrong. Commitment is only as good as what it serves."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

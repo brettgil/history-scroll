@@ -1,0 +1,95 @@
+{
+  "id": "animal-cher-ami",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Pigeon Behind the Legend",
+  "hook": "Cher Ami is famous for saving a lost battalion. The records are less certain.",
+  "year": "1918–2021",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "cher ami",
+    "carrier pigeon",
+    "world war i",
+    "lost battalion",
+    "myths"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Smithsonian Magazine / National Museum of American History: Cher Ami",
+      "url": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/"
+    },
+    {
+      "title": "Wikipedia: Cher Ami",
+      "url": "https://en.wikipedia.org/wiki/Cher_Ami"
+    },
+    {
+      "title": "National Archives Prologue: The Carrier Pigeons",
+      "url": "https://prologue.blogs.archives.gov/2023/04/05/unsung-heroes-of-world-war-i-the-carrier-pigeons-2/"
+    }
+  ],
+  "lesson": "A good story can be partly true. Keep what the evidence shows, say what it does not, and the real animal is still remarkable.",
+  "claims": [
+    "Armies used pigeons from airplanes, tanks and mobile lofts at the front (https://prologue.blogs.archives.gov/2023/04/05/unsung-heroes-of-world-war-i-the-carrier-pigeons-2/)",
+    "October 4, 1918: the Lost Battalion was surrounded and shelled by its own artillery; Major Charles Whittlesey's message read in part 'For heaven's sake stop it'; relief came the night of October 7 (https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/; https://en.wikipedia.org/wiki/Cher_Ami)",
+    "About 554 men, 194 of whom walked out; estimates vary (https://en.wikipedia.org/wiki/Cher_Ami)",
+    "Cher Ami's breast and leg wounds are documented; the bird died June 13, 1919, at Fort Monmouth (https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/; https://en.wikipedia.org/wiki/Cher_Ami)",
+    "No war record confirms Cher Ami carried the Lost Battalion message; a 1920 Signal Corps letter could not find one (https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/)",
+    "Some historians think the wounds came from a later flight, on October 21 or 27 (https://en.wikipedia.org/wiki/Cher_Ami)",
+    "Cher Ami was mounted and displayed at the Smithsonian from June 1921 (https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/)",
+    "Signal Corps had recorded a hen; 2021 DNA tests showed a male (https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/)"
+  ],
+  "body": [
+    "In October 1918, a small gray bird with a shattered leg became one of the most famous heroes of the First World War. The story you may have heard is stirring. The true one is a little stranger.",
+    "Armies in that war relied on homing pigeons. Telephone wires could be cut, and runners could be shot. A pigeon released from the front would simply fly home to its loft, carrying a note in a tiny capsule. Crews in airplanes released them to report what they had seen. Tank crews used them to say how far they had advanced. Near the front, they traveled with the troops in mobile lofts, some made from converted wagons or even double-decker buses.",
+    "Early that October, in the Argonne forest of France, a group of American soldiers under Major Charles Whittlesey was cut off and surrounded. It became known as the Lost Battalion. By one count there were about 554 men. Then, on October 4th, American artillery began falling on them by mistake.",
+    "Whittlesey sent word back by pigeon. The note gave their position and ended with a plea: \"For heaven's sake stop it.\" The shelling eventually stopped. Help reached the survivors on the night of October 7th, and only about 194 men walked out.",
+    "The legend says Cher Ami, French for \"dear friend,\" carried that note through a storm of fire, arriving shot through the breast with the capsule dangling from a ruined leg. The bird's wounds were real. Cher Ami lived through them for months and died in June 1919. The Signal Corps gave the body to the Smithsonian, where it was mounted and put on display in 1921. Generations of visitors have stopped to look at the little one-legged bird and heard how it saved nearly two hundred men.",
+    "But when historians looked for proof that this pigeon carried that message, they could not find it. Even in 1920, a Signal Corps officer admitted he had no record showing it. Some researchers think Cher Ami was wounded on a different flight later that month. Newspaper accounts after the war added dramatic details, and the deeds of other injured birds may have been folded into one. That does not mean anyone's courage was invented. The soldiers in the ravine were real, the friendly fire was real, and so was the message. The weak link is the name on the bird that carried it.",
+    "There was one more surprise. Army records had listed Cher Ami as a hen, yet the museum called the bird a male for a century. In 2021, scientists tested its DNA and settled it: Cher Ami was male.",
+    "So what is left? A commander's plea that really did fly out of that forest, and a pigeon that really did come home badly hurt. We cannot be sure they are the same flight. Both still happened. And far from the headlines, many other birds quietly did the same dangerous work, with no museum case and no name anyone remembers."
+  ],
+  "gallery": [
+    {
+      "caption": "Soldiers show a U.S. Army pigeon's wing with its identification stamp, 1918. Not Cher Ami.",
+      "photo": "/home/user/work/photos/animal-cher-ami-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016651603/"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    },
+    {
+      "caption": "French soldiers load baskets of carrier pigeons onto a train at Dunkirk.",
+      "photo": "/home/user/work/photos/animal-cher-ami-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2014697657/"
+      },
+      "license": "Public domain",
+      "author": "Bain News Service"
+    },
+    {
+      "caption": "A soldier tends a mobile pigeon loft built on a wagon.",
+      "photo": "/home/user/work/photos/animal-cher-ami-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2023637928/"
+      },
+      "license": "Public domain",
+      "author": "W. E. Troutman"
+    },
+    {
+      "caption": "Japanese army pigeon troops release birds beside their baskets, about 1922.",
+      "photo": "/home/user/work/photos/animal-cher-ami-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2014715433/"
+      },
+      "license": "Public domain",
+      "author": "Bain News Service"
+    }
+  ]
+}

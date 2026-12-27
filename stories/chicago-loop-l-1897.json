@@ -1,0 +1,108 @@
+{
+  "id": "chicago-loop-l-1897",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The Loop That Still Goes Around",
+  "hook": "In 1897 Chicago put a ring of train tracks in the sky. It is still running.",
+  "year": "1897",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "chicago",
+    "the loop",
+    "elevated train",
+    "yerkes",
+    "transit"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Library of Congress HAER: Union Elevated Railroad, Union Loop",
+      "url": "https://www.loc.gov/item/il0389/"
+    },
+    {
+      "title": "Encyclopedia of Chicago: Elevated Lines",
+      "url": "https://encyclopedia.chicagohistory.org/pages/1042.html"
+    },
+    {
+      "title": "WTTW: the Union Loop and Yerkes",
+      "url": "https://www.wttw.com/node/8124"
+    },
+    {
+      "title": "WTTW: how the Loop got its name",
+      "url": "https://www.wttw.com/node/68"
+    },
+    {
+      "title": "Wikipedia: The Loop (CTA)",
+      "url": "https://en.wikipedia.org/wiki/The_Loop_(CTA)"
+    }
+  ],
+  "lesson": "Connecting things that already exist can matter as much as building something new. Public works can also be useful and still have a messy history worth remembering.",
+  "claims": [
+    "Before 1897 the elevated lines stopped at separate terminals on the edge of downtown (https://encyclopedia.chicagohistory.org/pages/1042.html; https://www.wttw.com/node/8124)",
+    "The South Side line began running in 1892 ahead of the World's Columbian Exposition (https://www.loc.gov/item/il0389/)",
+    "In 1897 Charles T. Yerkes completed the Union Elevated Railroad, connecting the elevated lines in a downtown loop (https://encyclopedia.chicagohistory.org/pages/1042.html)",
+    "Tracks run above Lake, Wabash, Van Buren and Wells; construction dated 1896-1897; engineer John Alexander Low Waddell (https://www.loc.gov/item/il0389/; https://en.wikipedia.org/wiki/The_Loop_(CTA))",
+    "Owners of nearby property fought the plan; Yerkes got permission from landowners, using deception and bribery according to WTTW (https://www.wttw.com/node/8124; https://en.wikipedia.org/wiki/The_Loop_(CTA))",
+    "The name Loop is usually traced to cable car loops that came before the elevated; the elevated helped cement it (https://www.wttw.com/node/68; https://www.cbsnews.com/chicago/news/what-is-loop-chicago; https://www.loc.gov/item/il0389/)",
+    "The Loop is about 1.8 miles and is used today by the Brown, Orange, Pink, Purple Express and Green lines (https://en.wikipedia.org/wiki/The_Loop_(CTA))",
+    "Designed by John Alexander Low Waddell (https://www.loc.gov/item/il0389/)",
+    "Yerkes charged other lines a fee to use the Loop, which raised fares (https://en.wikipedia.org/wiki/The_Loop_(CTA))",
+    "The four companies were combined in 1911; through routing and transfers began in 1913 (https://encyclopedia.chicagohistory.org/pages/1042.html)",
+    "Twelve original stations, eight today; Quincy station dates to 1897 (https://en.wikipedia.org/wiki/The_Loop_(CTA); https://www.loc.gov/item/il0385/)",
+    "The HAER survey calls it one of the few transit systems of its kind in continuous operation for nearly a century (https://www.loc.gov/item/il0389/)"
+  ],
+  "body": [
+    "Every day, trains screech around a rectangle of steel above downtown Chicago. They have been doing it, in one form or another, since 1897.",
+    "Before then, getting downtown by elevated train was awkward. The first line, on the South Side, began running in 1892, in time to carry crowds headed to the World's Columbian Exposition. Other lines followed. But each one stopped short, at its own station on the edge of the business district. Riders climbed down and finished the trip on foot or by streetcar.",
+    "The obvious fix was to link them. The hard part was getting permission. Owners of buildings along downtown streets did not all want an iron structure, with rumbling trains, outside their windows. There were fights and lawsuits.",
+    "The man who pushed it through was Charles T. Yerkes, a financier who already controlled a large share of the city's streetcars and some of the elevated lines. He won over enough property owners, and the city, to build. His methods have a poor reputation. Accounts describe deception and bribery, and his dealings later helped drive him out of Chicago.",
+    "Still, the structure went up. Engineers ran tracks above Lake Street, Wabash Avenue, Van Buren Street and Wells Street, forming a box about 1.8 miles around. A bridge engineer named John Alexander Low Waddell is credited with the design: a long web of riveted steel standing on columns in the middle of busy streets, with stations perched above the traffic. In 1897, the Union Elevated Railroad opened. Trains from different parts of the city could now come in, circle the heart of downtown, and head back out. Four lines could finally deliver riders close to stores and offices. There was a catch. Yerkes charged the other companies to use his loop, and that cost found its way into fares.",
+    "Many people assume this is why downtown is called the Loop. The story is a little different. The name is usually traced to the loops made by cable cars that turned around downtown before the elevated existed. The big steel ring overhead then made the nickname stick, because you could see its edges just by looking up.",
+    "The new ring also shaped the city around it. The area inside it took its name, and the tracks still mark what many Chicagoans think of as downtown.",
+    "The separate companies did not stay separate forever. In 1911 they were brought together, and by 1913 riders could ride through downtown and transfer between routes. Over the years some stations were rebuilt or removed. There were once twelve on the Loop; now there are eight. Quincy is one of the originals. Today, five train lines use the tracks: Brown, Green, Orange, Pink and Purple.",
+    "More than a century later, the noise is the same complaint it always was. But look up at a train swinging around the corner, and you are watching an 1897 idea still doing its job."
+  ],
+  "gallery": [
+    {
+      "caption": "Elevated trains run above Wabash Avenue, looking north from Adams Street, about 1900.",
+      "photo": "/home/user/work/photos/chicago-loop-l-1897-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2008679500/"
+      },
+      "license": "Public domain",
+      "author": "Detroit Photographic Co."
+    },
+    {
+      "caption": "A junction of the elevated tracks seen from above, with trains turning.",
+      "photo": "/home/user/work/photos/chicago-loop-l-1897-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/il0389/"
+      },
+      "license": "Public domain",
+      "author": "Historic American Engineering Record"
+    },
+    {
+      "caption": "Quincy station on Wells Street, part of the Loop since 1897.",
+      "photo": "/home/user/work/photos/chicago-loop-l-1897-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/il0385/"
+      },
+      "license": "Public domain",
+      "author": "Historic American Engineering Record"
+    },
+    {
+      "caption": "Elevated tracks and a signal tower over Wabash Avenue, around 1900.",
+      "photo": "/home/user/work/photos/chicago-loop-l-1897-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016813808/"
+      },
+      "license": "Public domain",
+      "author": "Hans Behm / Detroit Publishing Co."
+    }
+  ]
+}

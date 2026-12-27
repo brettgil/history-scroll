@@ -1,0 +1,109 @@
+{
+  "id": "med-lind-scurvy",
+  "type": "text",
+  "category": "Medicine",
+  "title": "Two Sailors and a Bag of Oranges",
+  "hook": "A ship's surgeon tested six scurvy remedies. One worked. The Navy took 42 years.",
+  "year": "1747–1795",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "scurvy",
+    "james lind",
+    "clinical trial",
+    "vitamin c",
+    "royal navy"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "PubMed Central: James Lind and his trial on HMS Salisbury",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC539665"
+    },
+    {
+      "title": "U.S. Naval Institute, Naval History: Finding a Cure for Scurvy",
+      "url": "https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy"
+    },
+    {
+      "title": "Science History Institute: Albert Szent-Györgyi",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/albert-szent-gyorgyi/"
+    },
+    {
+      "title": "Wikipedia: James Lind",
+      "url": "https://en.wikipedia.org/wiki/James_Lind"
+    },
+    {
+      "title": "Royal College of Surgeons of England: The many forms of sea sickness",
+      "url": "https://rcseng.ac.uk/library-and-publications/library/blog/the-many-forms-of-sea-sickness/"
+    },
+    {
+      "title": "Literary Hub: scurvy, limes and the gimlet",
+      "url": "https://lithub.com/how-trying-to-find-a-cure-for-scurvy-led-to-the-gimlet"
+    }
+  ],
+  "lesson": "A good test is only half the job. The result also has to be understood, explained clearly and acted on.",
+  "claims": [
+    "Trial ran from May 20 to June 17, 1747, aboard the 50-gun HMS Salisbury in the Bay of Biscay, about eight weeks after leaving port (https://pmc.ncbi.nlm.nih.gov/articles/PMC539665)",
+    "Lind chose 12 men with similar symptoms from 30 or 40 with scurvy, living together on the same base diet (https://pmc.ncbi.nlm.nih.gov/articles/PMC539665)",
+    "Six pairs: cider, dilute sulfuric acid (elixir of vitriol), vinegar, sea water, a paste of plant ingredients, and two oranges and a lemon daily (https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy; https://pmc.ncbi.nlm.nih.gov/articles/PMC539665)",
+    "The citrus supply ran out after six days (https://en.wikipedia.org/wiki/James_Lind). The two men on citrus recovered quickly; one returned to duty and the other helped nurse the rest (https://pmc.ncbi.nlm.nih.gov/articles/PMC539665)",
+    "Lind's 1753 Treatise gave the experiment only a few paragraphs and listed poor diet as one of several causes; his boiled citrus concentrate lost its vitamin C (https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy)",
+    "From 1795 the Royal Navy issued three-quarters of an ounce of lemon juice daily; Gilbert Blane had it mixed into grog (https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy)",
+    "In 1804 the Navy sought 50,000 gallons of lemon juice (https://www.usni.org/magazines/naval-history/2021/february/finding-cure-scurvy)",
+    "The Navy later replaced lemons with West Indian limes, by the mid-1800s; limes have much less vitamin C (https://lithub.com/how-trying-to-find-a-cure-for-scurvy-led-to-the-gimlet; https://rcseng.ac.uk/library-and-publications/library/blog/the-many-forms-of-sea-sickness/)",
+    "Szent-Györgyi isolated the substance in 1928, identified as vitamin C in 1932; 1937 Nobel Prize (https://www.sciencehistory.org/education/scientific-biographies/albert-szent-gyorgyi/)"
+  ],
+  "body": [
+    "In the spring of 1747, sailors on a British warship were falling apart. Their gums swelled and bled. They were weak and exhausted. Scurvy was one of the great killers of long voyages, and nobody knew what caused it.",
+    "The ship was HMS Salisbury, patrolling the Bay of Biscay. Its surgeon, James Lind, decided to stop guessing and compare. About eight weeks after leaving port, he picked 12 men with similar cases of scurvy, out of the 30 or 40 who had it. He put them in the same part of the ship and fed them the same basic diet. That detail matters. If everything else matched, then a difference between the men was more likely to come from the one thing he changed.",
+    "Then he divided them into six pairs, and gave each pair something different. One got cider. Another got a weak dose of sulfuric acid, a popular medicine then. Others got vinegar, sea water, or a paste of spices and other ingredients. The last pair got two oranges and a lemon every day.",
+    "The difference was hard to miss, even though the fruit ran out after about six days. The two men eating fruit recovered quickly. One was soon fit for duty, and the other was well enough to help nurse the rest.",
+    "It looks like the end of the story. It wasn't. Lind published his Treatise on the scurvy in 1753, but the experiment took up only a few paragraphs of a very long book. He tried to fit the result into the medical theories of the day, and listed poor diet as just one cause among several. He also boiled citrus juice into a syrup that would keep. Heating destroyed much of the very thing that made it work, so the syrup disappointed.",
+    "The Royal Navy was slow, too. It was a cautious, top-down organization, and other remedies were cheaper. Not until 1795, 42 years after the book, did it order a daily ration of lemon juice for its sailors: three-quarters of an ounce. A physician named Gilbert Blane, who pushed for it, had it mixed into the men's grog so they would actually drink it.",
+    "Scurvy faded from the fleet. The demand was enormous. In 1804 alone, the Navy went looking for 50,000 gallons. By the mid-1800s it had switched from Mediterranean lemons to limes from its Caribbean colonies, which turned out to have much less vitamin C. For the men at sea, a little sour juice in the daily drink had become an ordinary part of life.",
+    "Why fruit worked stayed a mystery for a very long time. In 1928 the scientist Albert Szent-Györgyi isolated a mysterious acid, and by 1932 it was shown to be vitamin C. He received a Nobel Prize in 1937.",
+    "Lind's trial was tiny, with only two men eating the fruit. Yet it asked the right question in the right way: give similar people different things, and watch what happens. Medicine still works like that today."
+  ],
+  "gallery": [
+    {
+      "caption": "British warships and boats in the attack on Havana, 1762, fifteen years after Lind's trial.",
+      "photo": "/home/user/work/photos/med-lind-scurvy-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2009633680/"
+      },
+      "license": "Public domain",
+      "author": "Engraved by Mason after Serres"
+    },
+    {
+      "caption": "An 1854 cutaway of an American man-of-war: a crowded wooden world like the sailing navies.",
+      "photo": "/home/user/work/photos/med-lind-scurvy-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2015650323/"
+      },
+      "license": "Public domain",
+      "author": "Wade, for Gleason's Pictorial"
+    },
+    {
+      "caption": "Workers grading lemons by hand in Lamanda Park, California, 1923.",
+      "photo": "/home/user/work/photos/med-lind-scurvy-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2005691174/"
+      },
+      "license": "Public domain",
+      "author": "Philip Brigandi"
+    },
+    {
+      "caption": "Rodney's British fleet defeats a Spanish fleet off Cape St. Vincent, a print of 1780.",
+      "photo": "/home/user/work/photos/med-lind-scurvy-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2004670175/"
+      },
+      "license": "Public domain",
+      "author": "Unknown"
+    }
+  ]
+}

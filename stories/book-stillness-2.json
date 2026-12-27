@@ -1,0 +1,65 @@
+{
+  "id": "book-stillness-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Write to Yourself",
+  "hook": "A private page can hold the argument you would otherwise carry all day.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "stillness",
+    "journaling",
+    "marcus aurelius",
+    "stoicism",
+    "reflection",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Stillness Is the Key: notes (Sloww)",
+      "url": "https://www.sloww.co/stillness-is-the-key-ryan-holiday/"
+    },
+    {
+      "title": "Stillness Is the Key: summary (SuperSummary)",
+      "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+      "title": "Marcus Aurelius (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+    },
+    {
+      "title": "Meditations (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Meditations"
+    },
+    {
+      "title": "Frattaroli 2006, experimental disclosure meta-analysis (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17073523/"
+    }
+  ],
+  "claims": [
+    "Holiday recommends journaling, written for the writer (https://www.sloww.co/stillness-is-the-key-ryan-holiday/)",
+    "He also uses Anne Frank's journal (https://www.supersummary.com/stillness-is-the-key/summary/)",
+    "Marcus Aurelius ruled 161-180; war and plague; the work was written to himself, partly during his last campaigns (https://plato.stanford.edu/entries/marcus-aurelius/)",
+    "No official title; headings mention the Quadi and Carnuntum; written in Greek; first printed 1558-59 (https://en.wikipedia.org/wiki/Meditations)",
+    "Meta-analysis of 146 randomized studies found a positive but small average effect, r = .075 (https://pubmed.ncbi.nlm.nih.gov/17073523/)"
+  ],
+  "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Write to Yourself",
+  "story": "Among the habits Holiday recommends for quieting the mind, journaling is the plainest. You sit down, usually in the morning or at night, and write honestly to an audience of one.\n\nThe point is not to produce good prose or to record what you ate. It is to move a worry out of your head and onto something you can look at. A thought that circles for hours often turns out to be two sentences long. Once written, it can be questioned. Is it true? Is any of it in my control? What would I tell a friend who said this? A journal also lets you rehearse the kind of person you mean to be before the day tests you, and check afterward how it went. Holiday's examples include Anne Frank, who used her diary to work through fear and frustration in hiding.\n\nResearch on writing about feelings is encouraging but modest. A large review of 146 randomized experiments found that such writing helps on average, but the effect is small. Those studies mostly tested short, structured exercises, not a lifelong diary. So do not expect a notebook to fix a serious problem. It is no substitute for a doctor, a therapist or a hard conversation.\n\nIt can also turn sour. Rewriting the same grievance night after night may just polish it. If a page leaves you more stuck, change the question: end with one thing you can do, or one thing you are willing to let go. Five plain lines are enough to start.",
+  "lesson": "Writing can turn a looping worry into something you can examine. The benefit is usually modest, so keep it honest and low-pressure.",
+  "try": "Tonight, write five lines: what bothered you, what you control, and one thing you will do or drop.",
+  "art": "stillness/journal",
+  "anecdote": {
+    "title": "An emperor's private notes",
+    "fromBook": true,
+    "text": "Marcus Aurelius ruled Rome from 161 to 180. His reign was crowded with war on the frontiers, rebellion and a deadly outbreak of plague. In the middle of it he kept writing notes in Greek, addressed to himself. Some of them date from his military campaigns. Headings in the text place one book in the country of the Quadi, a people Rome was fighting, and another at Carnuntum, on the Danube.\n\nThe notes are not a tidy treatise. He returns again and again to the same troubles: how short life is, how irritating other people can be, and how to meet them without anger. The repetition is revealing. A man with enormous power still had to remind himself of things he already believed.\n\nHe gave the work no official title, and scholars generally doubt he meant it for publication. \"Meditations\" is a name attached later, and the first printed edition appeared more than 1,300 years after his death.\n\nThe record does not show that writing made him serene, or gentle in every act. He was an emperor waging brutal wars. What the pages do show is practice: a person trying, over and over, to talk himself back to his principles. That is a more useful model than a sage who never struggled."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

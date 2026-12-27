@@ -1,0 +1,65 @@
+{
+  "id": "book-stillness-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Rest by Doing Something Else",
+  "hook": "A tired mind may recover better through a walk or a craft than on the couch.",
+  "year": "2019",
+  "added": "2026-12-27",
+  "tags": [
+    "stillness",
+    "walking",
+    "hobbies",
+    "churchill",
+    "routine",
+    "creativity"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Stillness Is the Key: summary (SuperSummary)",
+      "url": "https://www.supersummary.com/stillness-is-the-key/summary/"
+    },
+    {
+      "title": "Painting as a distraction (International Churchill Society)",
+      "url": "https://winstonchurchill.org/the-life-of-churchill/life/artist/painting-as-a-distraction/"
+    },
+    {
+      "title": "Churchill as bricklayer (Finest Hour 157)",
+      "url": "https://winstonchurchill.org/publications/finest-hour/finest-hour-157/churchill-as-bricklayer/"
+    },
+    {
+      "title": "Kierkegaard's Copenhagen (University of Copenhagen)",
+      "url": "https://teol.ku.dk/skc/english/about-soeren-kierkegaard/the-global-dane-soeren-kierkegaard-teologian-philosopher-author/kierkegaards-copenhagen/"
+    },
+    {
+      "title": "Walking and creative thinking (Stanford News)",
+      "url": "https://news.stanford.edu/stories/2014/04/walking-vs-sitting-042414"
+    }
+  ],
+  "claims": [
+    "Holiday's body section covers Churchill's routines, painting and bricklaying, and Kierkegaard's walks (https://www.supersummary.com/stillness-is-the-key/summary/)",
+    "Churchill began painting in June 1915 at Hoe Farm after the Dardanelles setback, using his sister-in-law's suggestion and a child's paint box; painted for about forty years (https://winstonchurchill.org/the-life-of-churchill/life/artist/painting-as-a-distraction/)",
+    "1928: 200 bricks and 2,000 words a day; joined a building union, whose executive later ruled him ineligible (https://winstonchurchill.org/publications/finest-hour/finest-hour-157/churchill-as-bricklayer/)",
+    "Kierkegaard wrote in 1847 that he had walked himself into his best thoughts (https://teol.ku.dk/skc/english/about-soeren-kierkegaard/the-global-dane-soeren-kierkegaard-teologian-philosopher-author/kierkegaards-copenhagen/)",
+    "Stanford study of 176 people: walking helped idea generation, not single-answer thinking (https://news.stanford.edu/stories/2014/04/walking-vs-sitting-042414)"
+  ],
+  "book": {
+    "id": "stillness",
+    "title": "Stillness Is the Key",
+    "author": "Ryan Holiday",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Rest by Doing Something Else",
+  "story": "The last part of the book is about the body. Holiday's view is that you cannot think your way to calm while ignoring how you live. Sleep, routine, movement and time off all shape the mind.\n\nWalking is one of his favorites. It is rhythmic, cheap and hard to do while staring at a desk. The Danish philosopher Søren Kierkegaard walked the streets of Copenhagen constantly and wrote in 1847 that he had walked himself into his best thoughts. A Stanford study from 2014, with 176 participants, found that people produced more creative ideas while walking than while sitting. It did not help with problems that had one right answer, so walking is no all-purpose brain booster.\n\nHoliday also praises routine. When small choices such as when to rise or where to start are settled, less attention goes into them. And he recommends real leisure: an absorbing activity that uses a different part of you than your job does. Gardening, music, cooking or carpentry can occupy the mind just enough that the day's arguments stop replaying. He separates this from escape, which numbs you and leaves the problem exactly as heavy.\n\nThe advice is sensible, and much of its support is biography. A famous person's habit does not show what caused their success. Walking is not open to every body, and a rigid routine can become one more thing to fail at. Caregivers and shift workers may get only scraps of free time. Start small: a short stroll, a seated craft or a fixed bedtime.",
+  "lesson": "Rest can be active. A walk, a craft or a steady routine may quiet the mind, though no habit works for everyone.",
+  "try": "Take a 15-minute walk without headphones, or spend that time making something with your hands.",
+  "art": "stillness/walk",
+  "anecdote": {
+    "title": "Churchill picks up a brush",
+    "fromBook": true,
+    "text": "In 1915 Winston Churchill was in trouble. The Dardanelles and Gallipoli campaign, which he had championed, had gone badly, and he was pushed out of his post running the Royal Navy. He was 40, with plenty of worry and suddenly less to do.\n\nThat June, at a rented house in Surrey called Hoe Farm, he watched his sister-in-law Gwendoline painting in the garden. She suggested he try, using her young son's paint box. He was hooked. He went on painting for about 40 years and wrote about the Muse of Painting coming to his rescue.\n\nLater he added bricklaying at Chartwell, his country home. In 1928, while serving as finance minister, he told the prime minister he was managing 200 bricks and 2,000 words a day. He even joined a building workers' union, which soon ruled that he was not eligible.\n\nHoliday offers Churchill as proof that absorbing physical work can restore a restless mind. The example is good, with a catch. Churchill was hardly a picture of calm. He drove himself hard and lived a turbulent life, and he had a country house, staff and money that made leisure easier. Painting did not turn him into a monk. It gave him somewhere else to put his attention, which may be exactly what a hobby is for."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}
