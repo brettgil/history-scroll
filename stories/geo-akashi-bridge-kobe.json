@@ -1,0 +1,100 @@
+{
+  "id": "geo-akashi-bridge-kobe",
+  "type": "text",
+  "category": "Geography",
+  "title": "The Quake That Stretched a Bridge",
+  "hook": "The 1995 Kobe earthquake moved two towers and made a bridge about a meter longer.",
+  "year": "1988–1998",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "akashi-kaikyo",
+    "japan",
+    "kobe-earthquake",
+    "bridges",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: Akashi Kaikyo Bridge",
+      "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+    },
+    {
+      "title": "PBS Building Big: Akashi Kaikyo Bridge",
+      "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/akashi_kaikyo.html"
+    },
+    {
+      "title": "Wikipedia: Shiun Maru disaster",
+      "url": "https://en.wikipedia.org/wiki/Shiun_Maru_disaster"
+    },
+    {
+      "title": "Wikipedia: Great Hanshin earthquake",
+      "url": "https://en.wikipedia.org/wiki/Great_Hanshin_earthquake"
+    }
+  ],
+  "lesson": "Plans meet a moving world. When conditions change midway, measure again and adjust the design instead of pretending nothing happened.",
+  "claims": [
+    "January 17, 1995 earthquake moved the towers, the only structures then standing; central span increased by 1 m to 1,991 m; no substantial damage (https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge)",
+    "Stretched by about three feet (https://www.pbs.org/wgbh/buildingbig/wonder/structure/akashi_kaikyo.html)",
+    "Fault on Awaji Island moved in the quake (https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg); thousands killed (https://en.wikipedia.org/wiki/Great_Hanshin_earthquake)",
+    "1955 Shiun Maru ferry sinking killed 168, many schoolchildren, and spurred bridge plans (https://en.wikipedia.org/wiki/Shiun_Maru_disaster; https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge)",
+    "Construction began 1988; towers 282.8 m (928 ft) above sea level; clearance 65 m; anchorages 350,000 tonnes of concrete each; cables total 300,000 km (190,000 miles) of wire (https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge)",
+    "Rated for 286 km/h (178 mph) winds and magnitude 8.5 earthquakes; tuned mass dampers; deck can expand up to 2 m in a day (https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge; https://www.pbs.org/wgbh/buildingbig/wonder/structure/akashi_kaikyo.html)",
+    "Open truss lets wind pass; 180 mph (https://www.pbs.org/wgbh/buildingbig/wonder/structure/akashi_kaikyo.html)",
+    "Opened April 5, 1998; longest central span until Turkey's 1915 Canakkale Bridge in 2022 (https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge)"
+  ],
+  "body": [
+    "On January 17, 1995, an earthquake struck near the Japanese city of Kobe, and it moved two gigantic towers standing in the sea. They belonged to a bridge that was not finished yet. When the shaking stopped, the distance it had to cross was longer than before.",
+    "The bridge was the Akashi Kaikyo, built to link Kobe on Japan's main island with Awaji Island. The strait between them is deep, busy and often windy. For years, people crossed by boat. In 1955, a ferry sank elsewhere in the Inland Sea, killing 168 people, many of them schoolchildren. Public anger helped push the government to plan safer crossings, including one here.",
+    "Construction began in 1988. The plan was enormous: a suspension bridge with a main span of about 1,990 meters, well over a mile. Its two steel towers would rise about 928 feet above the sea. By early 1995, the towers were standing, but the roadway was not yet hung between them.",
+    "Anchoring such a thing is a job of its own. At each end, the great cables are held by a huge block, and each one took about 350,000 metric tons of concrete. The deck also had to sit about 213 feet above the water so that large ships could keep passing underneath. Then the ground broke. The Kobe earthquake was a disaster that killed thousands of people and wrecked homes, roads and railways. The fault ran close to the bridge. The towers survived without serious damage, but the ground beneath them had shifted. The gap between them had grown by about a meter, or roughly three feet.",
+    "Engineers did not have to tear anything down. They adjusted the design to fit the new shape of the land. The main span became 1,991 meters, about 6,532 feet. An extra meter that no one had planned is now part of the official length.",
+    "Everything about the bridge was made for a rough neighborhood. It was designed to stand up to winds of about 180 miles per hour and very large earthquakes. An open framework under the road lets wind pass through. Inside the towers, heavy weights called tuned mass dampers swing against the motion and calm it. Its two main cables contain about 190,000 miles of wire, enough to circle Earth more than seven times.",
+    "Even ordinary weather changes it. As the day warms and cools, the deck can grow and shrink by as much as about six feet. A structure this large is never completely still, and its designers had to plan for that motion instead of fighting it.",
+    "The bridge opened on April 5, 1998, a little over three years after the quake. It had the longest central span of any suspension bridge in the world, and it held that record for about 24 years. In 2022, a new bridge in Turkey finally passed it.",
+    "Drivers can now cross the strait in minutes. Few of them can feel that extra meter. But it is there, a quiet record of the morning the land itself changed, and of builders who measured again and kept going."
+  ],
+  "gallery": [
+    {
+      "caption": "The Akashi Kaikyo Bridge lit up at night.",
+      "photo": "/home/user/work/photos/geo-akashi-bridge-kobe-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge_Maiko_Hyogo_Japan_(19175872663).jpg"
+      },
+      "license": "Public domain",
+      "author": "Stingy Scoundrel"
+    },
+    {
+      "caption": "A preserved section of the Nojima Fault, which moved in the 1995 earthquake.",
+      "photo": "/home/user/work/photos/geo-akashi-bridge-kobe-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Sakurai Midori"
+    },
+    {
+      "caption": "The bridge from the air, with Kobe beyond, 2005.",
+      "photo": "/home/user/work/photos/geo-akashi-bridge-kobe-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG"
+      },
+      "license": "Public domain",
+      "author": "Tysto"
+    },
+    {
+      "caption": "Seen from space: the bridge links Awaji Island (bottom) and Kobe.",
+      "photo": "/home/user/work/photos/geo-akashi-bridge-kobe-4.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg"
+      },
+      "license": "Public domain",
+      "author": "NASA/METI/AIST/Japan Space Systems and U.S./Japan ASTER Science Team"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "prehistoric-otzi-iceman",
+  "type": "text",
+  "category": "Prehistoric",
+  "title": "The Iceman's 5,300-Year Secret",
+  "hook": "Hikers thought they had found a lost climber. He was about 5,300 years old.",
+  "year": "c. 3300 BC",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "otzi",
+    "iceman",
+    "copper-age",
+    "alps",
+    "archaeology"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "South Tyrol Museum of Archaeology: The discovery",
+      "url": "https://www.iceman.it/en/the-discovery/"
+    },
+    {
+      "title": "South Tyrol Museum of Archaeology: The mummy",
+      "url": "https://www.iceman.it/en/the-mummy/"
+    },
+    {
+      "title": "South Tyrol Museum of Archaeology: Research milestones",
+      "url": "https://www.iceman.it/en/the-research/milestones"
+    },
+    {
+      "title": "PBS NOVA: Who was Otzi the Iceman?",
+      "url": "https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/"
+    }
+  ],
+  "lesson": "A settled story can change when someone looks again with better tools. Keep evidence, and keep asking questions of it.",
+  "claims": [
+    "Found September 19, 1991 by Erika and Helmut Simon at 3,210 m near Tisenjoch; assumed an accident; freed with ice picks September 23; dated at first as at least 4,000 years old; quiver recovered September 25; 1992 steam excavation found cap; site 92.56 m inside Italy (https://www.iceman.it/en/the-discovery/)",
+    "Lived about 3350-3120 BCE, died about 46 (https://www.iceman.it/en/the-mummy/); about 45 (https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/)",
+    "Copper-bladed axe, flint knife, bow, quiver with 14 arrows, pouch with tools and two fungi (https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/)",
+    "61 tattoos made with charcoal, thought therapeutic; soot-blackened lungs; oldest known Lyme disease evidence; early summer death from pollen and maple leaves; cold cell at -6 C and 99% humidity since 1998 (https://www.iceman.it/en/the-mummy/)",
+    "2001 arrowhead found in left shoulder by radiologist; 2007 artery proof; 2018 stomach: deer, ibex, einkorn, bracken (https://www.iceman.it/en/the-research/milestones; https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/)",
+    "Cut on right hand from close combat days earlier; motive unknown (https://www.iceman.it/en/the-mummy/)"
+  ],
+  "body": [
+    "On September 19, 1991, two German hikers high in the Alps spotted a body sticking out of the ice, and they thought they had found an unlucky mountaineer. Erika and Helmut Simon were about 10,500 feet up, near the border between Austria and Italy. They reported what they saw. Nobody guessed how long the man had been waiting.",
+    "Recovering him was clumsy. Bad weather and a lack of a helicopter caused delays. Workers finally freed him with ice picks on September 23. The next day, an archaeologist at the University of Innsbruck looked at the body and its belongings and said it was at least 4,000 years old. Even that was too young.",
+    "Later searches of the site turned up more. His quiver was recovered that week. In 1992, a careful excavation used steam to melt the snow and ice, and it found his fur cap. The hollow where he lay had helped protect him from the moving glacier for thousands of years.",
+    "Science now puts him at about 5,300 years old. He lived in the Copper Age. He became known as Ötzi, after the Ötztal Alps. A later survey showed he had been lying just inside Italy.",
+    "He was about 46 years old when he died, and fairly short and wiry. He carried a remarkable kit: a copper-bladed axe, a flint knife, a bow and a quiver holding 14 arrows. A belt pouch held small tools and two kinds of fungus, likely used to start fires and perhaps as medicine. He wore clothes and shoes made from animal hides and plant fibers, and a bearskin cap.",
+    "His skin carried 61 tattoos, mostly simple lines and crosses, made by rubbing charcoal into small cuts. Many sit near joints and worn spots, so researchers think they may have been a kind of treatment for pain. His lungs were darkened by smoke from open fires. His DNA even holds the oldest known evidence of Lyme disease.",
+    "Studies of his stomach revealed food from near the end of his life: meat from deer and ibex, a wild mountain goat, along with einkorn, an early kind of wheat. There was also a little bracken fern, which is toxic. Pollen and maple leaves found with him suggest that he died in early summer, not in the depth of winter.",
+    "The biggest surprise came in 2001, ten years after the discovery. A radiologist studying X-ray images noticed a stone arrowhead lodged in his left shoulder. It had gone in from behind and cut a major artery. Ötzi had not simply frozen in a storm. He had been shot, and he likely bled to death quickly. A deep cut on his hand suggests he had been in a fight a few days earlier. Who attacked him, and why, is still unknown.",
+    "Today he rests in a cold chamber in Bolzano, Italy, kept near 21 degrees Fahrenheit and very high humidity. He has been studied for more than thirty years. The arrowhead was there the whole time. It took someone looking carefully, with new eyes, to see it."
+  ],
+  "gallery": [
+    {
+      "caption": "A reconstruction of the Iceman's clothing and gear.",
+      "photo": "/home/user/work/photos/prehistoric-otzi-iceman-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Otzi_museo.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Melotzi5713"
+    },
+    {
+      "caption": "The find site in the Ötztal Alps, marked with a red dot.",
+      "photo": "/home/user/work/photos/prehistoric-otzi-iceman-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Mai-Sachme"
+    },
+    {
+      "caption": "A modern reconstruction of the Iceman's copper axe.",
+      "photo": "/home/user/work/photos/prehistoric-otzi-iceman-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg"
+      },
+      "license": "CC BY 3.0",
+      "author": "Bullenwächter"
+    },
+    {
+      "caption": "A drawing of how one of the Iceman's shoes was made.",
+      "photo": "/home/user/work/photos/prehistoric-otzi-iceman-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:%C3%96tzischuh_2.jpg"
+      },
+      "license": "CC BY-SA 2.5",
+      "author": "Donja Malhotra"
+    }
+  ]
+}

@@ -195,5 +195,158 @@ module.exports = {
       [[230, 830], [300, 910], [380, 860], [540, 880], [620, 830], [670, 920], [450, 950]].forEach(([x, y], i) => o += `<path d="M${x} ${y - 36} Q${x + 24} ${y + 2} ${x} ${y + 14} Q${x - 24} ${y + 2} ${x} ${y - 36}Z" fill="${a}" opacity="${1 - i % 3 * .15}"/>`);
       o += `<path d="M230 1030 L670 1030 L600 1290 L300 1290Z" fill="${a}"/>` + rect(200, 1005, 500, 36, s, 1, 18);
       return o; },
+    // a glowing lantern on a pole with rings of small figures gathered round it
+    'law-27': ([, , m, a, s]) => { let o = '';
+      o += circ(450, 560, 330, m, .07) + circ(450, 560, 220, m, .12) + rect(438, 640, 24, 600, s) + circ(450, 560, 115, m) + circ(450, 560, 48, '#f3ead0');
+      [[5, 1020, 210, 26], [9, 1150, 330, 28], [13, 1300, 400, 30]].forEach(([n, y, w, r], k) => { for (let i = 0; i < n; i++) { const t = i / (n - 1), x = 450 - w + t * 2 * w, yy = y - Math.sin(t * Math.PI) * -60; if (Math.abs(x - 450) > 30) o += circ(x, yy, r, k === 0 ? a : s) ; } });
+      return o; },
+    // a bold arrow driving straight through a row of hesitant bars
+    'law-28': ([, , m, a, s]) => { let o = '';
+      for (let i = 0; i < 5; i++) { const x = 250 + i * 110; o += rect(x, 330, 46, 420, s, .95, 23) + rect(x, 940, 46, 420, s, .95, 23); }
+      o += `<polygon points="60,805 600,805 600,720 840,847 600,975 600,890 60,890" fill="${a}"/>`;
+      o += circ(120, 847, 75, m);
+      return o; },
+    // a stepped path that runs all the way to a flag
+    'law-29': ([, , m, a, s]) => { let o = '';
+      for (let i = 0; i < 6; i++) o += rect(110 + i * 115, 1260 - i * 130, 110, 100 + i * 130, s, .55 + i * .08, 8);
+      let pts = []; for (let i = 0; i < 6; i++) pts.push(`${165 + i * 115},${1215 - i * 130}`);
+      o += `<polyline points="${pts.join(' ')}" fill="none" stroke="${m}" stroke-width="12" stroke-dasharray="6 24" stroke-linecap="round"/>`;
+      o += rect(735, 380, 14, 230, m) + `<polygon points="749,380 860,425 749,470" fill="${a}"/>` + circ(165, 1215, 30, a);
+      return o; },
+    // a smooth bright curve above, a tangle of gears hidden below a line
+    'law-30': ([, , m, a, s]) => { let o = '';
+      o += `<path d="M90 700 C260 300 640 300 810 700" fill="none" stroke="${m}" stroke-width="34" stroke-linecap="round"/>` + circ(450, 400, 58, a);
+      o += rect(60, 880, 780, 22, m, .9, 11);
+      [[300, 1110, 130, 12], [545, 1210, 100, 10], [640, 1030, 70, 8]].forEach(([x, y, r, n]) => { for (let i = 0; i < n; i++) { const t = i / n * 360; o += `<rect x="${x - 17}" y="${y - r - 26}" width="34" height="40" rx="6" fill="${s}" transform="rotate(${t} ${x} ${y})"/>`; } o += circ(x, y, r, s) + circ(x, y, r * .35, '#060b0c'); });
+      return o; },
+    // three open doors that all lead to the same room
+    'law-31': ([, , m, a, s]) => { let o = '';
+      [180, 450, 720].forEach((x, i) => { o += `<path d="M${x - 100} 760 L${x - 100} 480 A100 100 0 0 1 ${x + 100} 480 L${x + 100} 760Z" fill="${s}"/><path d="M${x - 70} 760 L${x - 70} 490 A70 70 0 0 1 ${x + 70} 490 L${x + 70} 760Z" fill="${m}" opacity=".9"/>`;
+        o += `<path d="M${x} 780 Q${x} 1000 450 1120" fill="none" stroke="${m}" stroke-width="12" stroke-linecap="round"/>`; });
+      o += circ(450, 1220, 130, a) + circ(450, 1220, 55, '#060b0c') + circ(450, 260, 40, m);
+      return o; },
+    // a golden bubble floating above a plain grey stone
+    'law-32': ([, , m, a, s]) => { let o = '';
+      o += circ(450, 620, 290, m, .2) + `<circle cx="450" cy="620" r="290" fill="none" stroke="${m}" stroke-width="12"/>`;
+      o += `<polygon points="450,450 590,620 450,790 310,620" fill="${m}"/><polygon points="450,450 590,620 450,620" fill="#f3ead0"/>`;
+      o += `<path d="M300 480 Q340 400 420 375" fill="none" stroke="#f3ead0" stroke-width="18" stroke-linecap="round"/>`;
+      [[700, 950, 45], [240, 990, 28], [640, 1060, 18]].forEach(([x, y, r]) => o += `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${m}" stroke-width="7"/>`);
+      o += `<polygon points="300,1340 350,1190 500,1160 610,1240 590,1340" fill="${s}"/>` + rect(150, 1340, 600, 22, a, 1, 11);
+      return o; },
+    // a small keyhole-shaped soft spot found in a smooth shield
+    'law-33': ([, , m, a, s]) => { let o = '';
+      o += `<path d="M170 420 L730 420 L730 830 Q710 1110 450 1260 Q190 1110 170 830Z" fill="${s}"/>`;
+      o += circ(450, 760, 190, m, .12) + circ(450, 710, 78, a) + `<polygon points="415,750 485,750 525,920 375,920" fill="${a}"/>`;
+      o += `<g transform="rotate(-38 450 760)">${rect(510, 742, 330, 36, m, 1, 18)}${rect(560, 770, 30, 60, m)}${rect(620, 770, 30, 44, m)}<circle cx="870" cy="760" r="62" fill="none" stroke="${m}" stroke-width="30"/></g>`;
+      return o; },
+    // a simple seat raised on steps under a tall crown of light
+    'law-34': ([, , m, a, s]) => { let o = '';
+      o += `<polygon points="450,120 640,1000 260,1000" fill="${m}" opacity=".1"/>`;
+      o += `<polygon points="330,480 330,330 390,405 450,290 510,405 570,330 570,480" fill="${m}"/>`;
+      o += rect(320, 580, 260, 440, a, 1, 110) + rect(270, 880, 360, 80, m, 1, 14) + rect(290, 960, 44, 130, m) + rect(566, 960, 44, 130, m);
+      [0, 1, 2].forEach(i => o += rect(220 - i * 75, 1090 + i * 80, 460 + i * 150, 80, s, 1 - i * .22, 6));
+      return o; },
+    // an hourglass beside a pendulum caught at its highest point
+    'law-35': ([, , m, a, s]) => { let o = '';
+      o += `<polygon points="200,560 560,560 395,880 365,880" fill="${s}"/><polygon points="365,880 395,880 560,1200 200,1200" fill="${s}"/>`;
+      o += `<polygon points="290,690 470,690 395,850 365,850" fill="${m}"/><polygon points="380,1050 530,1200 230,1200" fill="${m}"/>` + rect(373, 870, 14, 220, m);
+      o += rect(160, 520, 440, 40, m, 1, 12) + rect(160, 1200, 440, 40, m, 1, 12);
+      o += `<line x1="620" y1="300" x2="780" y2="800" stroke="${s}" stroke-width="12"/>` + circ(620, 300, 24, m) + circ(780, 800, 62, a);
+      o += `<path d="M460 800 A525 525 0 0 0 780 800" fill="none" stroke="${a}" stroke-width="7" stroke-dasharray="14 20" opacity=".7"/>`;
+      return o; },
+    // a figure turned away while a small buzzing dot fades behind
+    'law-36': ([, , m, a, s]) => { let o = '';
+      o += circ(620, 640, 250, m, .1) + circ(620, 640, 130, m);
+      o += circ(400, 850, 88, s) + `<path d="M250 1240 Q270 960 400 960 Q530 960 550 1240Z" fill="${s}"/>`;
+      [[210, 700, 30, 1], [145, 610, 21, .7], [120, 500, 14, .45], [140, 410, 8, .25]].forEach(([x, y, r, op]) => o += circ(x, y, r, a, op));
+      o += rect(100, 1240, 700, 22, m, .8, 11);
+      return o; },
+    // a crescent moon over a staged arch in black and ivory
+    'law-37': ([, , m, a, s]) => { let o = '';
+      o += `<path d="M130 1240 L130 720 A320 320 0 0 1 770 720 L770 1240 L680 1240 L680 720 A230 230 0 0 0 220 720 L220 1240Z" fill="${s}"/>`;
+      o += `<path d="M520 500 A190 190 0 1 0 520 860 A150 150 0 1 1 520 500Z" fill="#e9e0c4"/>`;
+      for (let i = 0; i < 8; i++) o += rect(130 + i * 80, 1240, 80, 70, i % 2 ? '#e9e0c4' : '#060b0c');
+      o += `<polygon points="130,300 220,330 130,520" fill="${a}"/><polygon points="770,300 680,330 770,520" fill="${a}"/>`;
+      [[260, 400, 12], [450, 300, 16], [650, 420, 10]].forEach(([x, y, r]) => o += circ(x, y, r, m));
+      return o; },
+    // rows of matching pieces, one quietly holding a different colour inside
+    'law-38': ([, , m, a, s]) => { let o = '';
+      for (let r = 0; r < 6; r++) for (let c = 0; c < 5; c++) { const x = 170 + c * 140, y = 430 + r * 165;
+        o += circ(x, y, 54, s);
+        if (r === 3 && c === 2) o += circ(x, y, 100, m, .15) + circ(x, y, 22, a); }
+      o += rect(100, 1350, 700, 20, m, .8, 10);
+      return o; },
+    // ripples spreading through dark water around a struck point, a fish drawn up
+    'law-39': ([, , m, a, s]) => { let o = '';
+      [90, 180, 270, 360].forEach((r, i) => o += `<ellipse cx="450" cy="760" rx="${r}" ry="${r * .55}" fill="none" stroke="${s}" stroke-width="${18 - i * 3}" opacity="${1 - i * .16}"/>`);
+      o += circ(450, 760, 46, a);
+      [[260, 380, -20], [640, 430, 12], [450, 300, 0]].forEach(([x, y, r]) => o += `<g transform="rotate(${r} ${x} ${y})"><rect x="${x - 7}" y="${y}" width="14" height="110" rx="7" fill="${a}" opacity=".7"/></g>`);
+      o += `<g transform="translate(450 1160)"><ellipse cx="0" cy="0" rx="140" ry="66" fill="${m}"/><polygon points="115,0 215,-72 215,72" fill="${m}"/><circle cx="-80" cy="-14" r="13" fill="#060b0c"/></g>`;
+      return o; },
+    // a shining coin on a hook, the line leading away out of sight
+    'law-40': ([, , m, a, s]) => { let o = '';
+      o += `<line x1="450" y1="0" x2="450" y2="560" stroke="${s}" stroke-width="9"/>`;
+      o += circ(450, 840, 330, m, .08) + circ(450, 840, 230, m) + `<circle cx="450" cy="840" r="180" fill="none" stroke="#1d3033" stroke-width="12" opacity=".45"/>`;
+      o += `<polygon points="450,730 530,840 450,950 370,840" fill="#1d3033" opacity=".5"/>`;
+      o += `<path d="M450 560 L450 1120 C450 1260 640 1260 640 1110 L600 1150" fill="none" stroke="${a}" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>`;
+      o += rect(200, 1320, 500, 20, s, 1, 10);
+      return o; },
+    // a small new path leaving the line of large old footprints
+    'law-41': ([, , m, a, s]) => { let o = '';
+      [[250, 1330], [350, 1140], [250, 950], [350, 760], [250, 570], [350, 380]].forEach(([x, y], i) => o += `<ellipse cx="${x}" cy="${y}" rx="55" ry="85" fill="${s}" opacity="${1 - i * .09}"/>`);
+      [[470, 1130], [545, 1010], [600, 885], [660, 765], [700, 635], [750, 515]].forEach(([x, y]) => o += `<g transform="rotate(30 ${x} ${y})"><ellipse cx="${x}" cy="${y}" rx="25" ry="43" fill="${m}"/></g>`);
+      o += circ(790, 360, 110, a, .18) + circ(790, 360, 55, a);
+      return o; },
+    // one figure removed from a cluster, the others drifting apart
+    'law-42': ([, , m, a, s]) => { let o = '';
+      o += `<circle cx="450" cy="820" r="105" fill="none" stroke="${a}" stroke-width="9" stroke-dasharray="18 20"/>`;
+      for (let i = 0; i < 16; i++) { const t = i / 16 * Math.PI * 2, r = i % 2 ? 250 : 360; o += circ(450 + Math.cos(t) * r, 820 + Math.sin(t) * r, i % 2 ? 40 : 30, m, i % 2 ? .95 : .65); }
+      o += circ(720, 300, 76, a) + `<path d="M485 715 Q540 430 660 345" fill="none" stroke="${a}" stroke-width="10" stroke-linecap="round" opacity=".7"/>`;
+      o += rect(150, 1300, 600, 20, s, 1, 10);
+      return o; },
+    // a warm heart shape inside seven loosening rings
+    'law-43': ([, , m, a, s]) => { let o = '';
+      for (let i = 0; i < 7; i++) { const r = 160 + i * 40; o += `<circle cx="450" cy="780" r="${r}" fill="none" stroke="${s}" stroke-width="14" stroke-dasharray="${r * 5.2} ${r * 1.1}" transform="rotate(${i * 51} 450 780)" opacity="${1 - i * .08}"/>`; }
+      o += `<path d="M450 880 C300 790 310 660 390 660 C430 660 450 695 450 715 C450 695 470 660 510 660 C590 660 600 790 450 880Z" fill="${a}"/>`;
+      o += rect(250, 1280, 400, 18, m, .85, 9);
+      return o; },
+    // two facing shapes mirrored across a tall glass line
+    'law-44': ([, , m, a, s]) => { let o = '';
+      o += rect(438, 240, 24, 1100, s, 1, 12);
+      const half = (f, op) => circ(250, 620, 90, f, op) + `<polygon points="130,1080 250,740 370,1080" fill="${f}" opacity="${op}"/>`;
+      o += half(m, 1) + `<g transform="translate(900 0) scale(-1 1)">${half(a, .9)}</g>`;
+      o += `<path d="M250 500 Q450 330 650 500" fill="none" stroke="${m}" stroke-width="9" stroke-dasharray="4 24" stroke-linecap="round"/>`;
+      o += `<g opacity=".3"><g transform="translate(0 1750) scale(1 -.6)">${half(m, 1)}<g transform="translate(900 0) scale(-1 1)">${half(a, 1)}</g></g></g>`;
+      return o; },
+    // a staircase of small even steps climbing toward a new shape, old columns kept beneath
+    'law-45': ([, , m, a, s]) => { let o = '';
+      for (let i = 0; i < 6; i++) o += rect(110 + i * 115, 1000 - i * 90, 105, 90 + i * 90, i % 2 ? s : m, i % 2 ? 1 : .9, 8);
+      o += `<polygon points="737,300 807,420 667,420" fill="${a}"/>` + circ(737, 385, 130, a, .14);
+      for (let i = 0; i < 5; i++) o += rect(150 + i * 140, 1130, 50, 250, s, .9, 6);
+      o += rect(110, 1090, 690, 34, m, .85, 6) + rect(110, 1385, 690, 34, m, .85, 6);
+      return o; },
+    // a near perfect disc with one deliberate notch, watched from the dark
+    'law-46': ([, , m, a, s]) => { let o = '';
+      o += circ(450, 680, 390, m, .08) + `<path d="M450 680 L678 420 A346 346 0 1 1 560 352 Z" fill="${m}"/>`;
+      o += circ(450, 680, 210, 'none') + `<circle cx="450" cy="680" r="210" fill="none" stroke="#1d3033" stroke-width="8" opacity=".35"/>`;
+      o += circ(668, 340, 26, a);
+      [[170, 1200], [450, 1290], [730, 1200]].forEach(([x, y]) => o += `<path d="M${x - 70} ${y} Q${x} ${y - 55} ${x + 70} ${y} Q${x} ${y + 55} ${x - 70} ${y}Z" fill="${s}"/>` + circ(x, y, 17, a));
+      return o; },
+    // an arrow stopping exactly at a line, with a drop beyond it
+    'law-47': ([, , m, a, s]) => { let o = '';
+      o += `<polygon points="0,1060 640,1060 640,1600 0,1600" fill="${s}" opacity=".8"/>`;
+      o += `<polygon points="640,1060 900,1330 900,1600 640,1600" fill="#060b0c"/>`;
+      o += rect(626, 560, 14, 500, a, 1, 7) + `<polygon points="640,560 780,615 640,670" fill="${a}"/>`;
+      o += `<polygon points="90,870 420,870 420,800 590,925 420,1050 420,980 90,980" fill="${m}"/>`;
+      for (let i = 0; i < 4; i++) o += circ(690 + i * 45, 960 + i * i * 34, 20 - i * 3, m, .5 - i * .1);
+      o += circ(300, 380, 110, m, .9) + circ(300, 380, 170, m, .1);
+      return o; },
+    // flowing water-like bands slipping around a rigid square
+    'law-48': ([, , m, a, s]) => { let o = '';
+      for (let i = 0; i < 9; i++) { const x = 90 + i * 90, k = (i - 4), b = k === 0 ? 250 : Math.sign(k) * (270 - Math.abs(k) * 35);
+        if (k === 0) { o += `<path d="M450 0 C450 300 190 500 190 760 C190 1040 450 1220 450 1600" fill="none" stroke="${m}" stroke-width="22" opacity=".85"/>`; continue; }
+        o += `<path d="M${x} 0 C${x} 380 ${x + b} 520 ${x + b} 760 C${x + b} 1000 ${x} 1180 ${x} 1600" fill="none" stroke="${i % 2 ? s : m}" stroke-width="${30 - Math.abs(k) * 4}" opacity="${.95 - Math.abs(k) * .1}"/>`; }
+      o += `<rect x="370" y="680" width="160" height="160" fill="${a}"/>`;
+      return o; },
   },
 };

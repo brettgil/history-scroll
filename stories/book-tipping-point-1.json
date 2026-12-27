@@ -1,0 +1,59 @@
+{
+  "id": "book-tipping-point-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Law of the Few",
+  "hook": "Gladwell's claim: a handful of unusual people can push an idea over the edge.",
+  "year": "2000",
+  "added": "2026-12-26",
+  "tags": [
+    "networks",
+    "influence",
+    "ideas",
+    "american revolution",
+    "psychology",
+    "social science"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
+    },
+    {
+      "title": "Midnight riders (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/history/paul-revere-wasnt-the-only-midnight-rider-who-dashed-through-the-darkness-to-warn-the-patriots-that-the-british-were-coming-180986446/"
+    },
+    {
+      "title": "Paul Revere's ride, myths and realities (American Battlefield Trust)",
+      "url": "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities"
+    },
+    {
+      "title": "Watts and Dodds, Influentials (2007)",
+      "url": "https://pdodds.w3.uvm.edu/research/papers/years/2007/watts2007a.pdf"
+    }
+  ],
+  "claims": [
+    "Revere and Dawes rode by different routes; Fischer and Gladwell on Revere's ties; Prescott reached Concord (https://www.smithsonianmag.com/history/paul-revere-wasnt-the-only-midnight-rider-who-dashed-through-the-darkness-to-warn-the-patriots-that-the-british-were-coming-180986446/)",
+    "Revere was captured; the shout 'the British are coming' is a myth (https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities)",
+    "Watts and Dodds: large cascades usually depend on a mass of easily influenced people more than on influentials (https://pdodds.w3.uvm.edu/research/papers/years/2007/watts2007a.pdf)"
+  ],
+  "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "The Law of the Few",
+  "story": "Malcolm Gladwell's book asks why some ideas, products and behaviors sit quietly and then suddenly spread everywhere. He borrows the language of epidemics. The tipping point is the moment when slow growth turns into a rush. His first explanation is that not everyone counts equally in that process.\n\nHe calls this the Law of the Few and describes three types. Connectors know an unusual number of people, across many circles, so news passes through them into places it would not otherwise reach. Mavens collect information, especially about things worth buying or knowing, and love to share it. Salesmen are persuaders whose warmth and energy bring doubters around. Put a message in the hands of these people, Gladwell argues, and it can travel far.\n\nThe idea is appealing because it matches experience. Most of us know someone who seems to know everybody, and someone who has already researched the best washing machine. It also became popular with marketers hunting for \"influencers.\"\n\nThe evidence is weaker than the story. The network scientist Duncan Watts, working with Peter Dodds, used computer models to test whether influential people drive large cascades. In most cases they mattered only modestly more than average. Big spreads depended more on having enough people who were ready to be persuaded. These were models, not a final verdict, but they are a serious challenge. Timing, chance and the mood of the audience may matter as much as who speaks first.\n\nSo treat the three types as useful roles to notice, not a formula for making anything catch on.",
+  "lesson": "Who passes a message along can matter, but a receptive crowd matters too. Don't bet everything on finding a few magic people.",
+  "try": "Name one connector and one maven you know. Ask each what people around them are talking about.",
+  "art": "tipping-point/few",
+  "anecdote": {
+    "title": "Two riders, one famous",
+    "fromBook": true,
+    "text": "On the night of April 18, 1775, the Boston patriot Joseph Warren sent two men to warn that British troops were moving. Paul Revere crossed the Charles River and rode toward Lexington. William Dawes took a longer route by land over Boston Neck.\n\nRevere's warning set off a chain of alarms. Local leaders woke, and more riders carried the news. Gladwell argues that the difference between the two men was social. Revere knew a great many people, so he knew which doors to knock on. Dawes, in this telling, did not, and his route stirred far less response. The historian David Hackett Fischer also stressed how Revere and the riders north of Boston worked through local institutions.\n\nThe record calls for some care. Dawes left less evidence behind, and towns along different routes differed in their own organization, so his quietness is hard to judge. Revere did not shout that the British were coming; colonists still thought of themselves as British. And he never reached Concord. A patrol stopped him, and a young doctor, Samuel Prescott, got the alarm through.\n\nThe night was the work of a network with many links, planned in advance. Revere was an important one, not the only one."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

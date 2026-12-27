@@ -1,0 +1,54 @@
+{
+  "id": "book-48-laws-27",
+  "type": "idea",
+  "category": "Books",
+  "title": "Offer Something to Believe In",
+  "hook": "Greene shows how a following gets built. Read it as a field guide to spotting one.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "belief",
+    "cults",
+    "persuasion",
+    "science",
+    "france"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 27 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-27-play-on-peoples-need-to-believe-to-create-a-cultlike-following/"
+    },
+    {
+      "title": "The Franklin Commission (Public Domain Review)",
+      "url": "https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial/"
+    }
+  ],
+  "claims": [
+    "Law 27 lists five steps (vague promise, spectacle, borrowed religious forms, hidden income, enemies) and uses Mesmer as an example (https://www.shortform.com/blog/48-laws-of-power-law-27-play-on-peoples-need-to-believe-to-create-a-cultlike-following/)",
+    "1784 royal commission with Franklin and Lavoisier; baquet; tests with Deslon; apricot tree at Passy; boy of 12 collapsed at the fourth unmagnetized tree; effects attributed to imagination (https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 27,
+    "of": 48
+  },
+  "idea": "Offer Something to Believe In",
+  "story": "Greene's twenty-seventh law starts from a plain fact: people badly want something to believe in. Someone who offers a cause, a secret or a way out of ordinary troubles can gather followers quickly. His recipe runs roughly in five steps. Keep the promise large and vague. Put feeling and spectacle ahead of explanation. Borrow the trappings of religion, with ranks and rituals. Hide where the money comes from. Finally, name an enemy, so that doubting the group feels like joining the other side.\n\nWhy would this work? A vague promise lets each listener fill in their own hope. A crowd makes private doubt feel strange. Once people have paid, traveled or defended the group in public, admitting a mistake costs them a great deal. An enemy gives them a reason to close ranks instead of asking questions.\n\nRead as instructions, this is a manual for exploiting people, and it should not be followed. High-control groups and investment frauds can drain savings, cut members off from family and cause real harm. The leader also takes a risk. A following built on promises can turn angry when results never arrive.\n\nThe law is far more useful turned around. The steps make a good warning list. Is the promise specific enough to be tested? Can you ask where the money goes? Is doubt welcomed or punished? Can members leave without losing their friends?\n\nHonest causes can inspire too. The difference is that they say what they will do, show their books and let people walk away.",
+  "lesson": "Spectacle and vague promises can stand in for proof. Before joining anything, look for a testable claim, open accounts and an easy way out.",
+  "try": "Take one big promise you heard this week. Write down what evidence would show it is false.",
+  "art": "48-laws/law-27",
+  "anecdote": {
+    "title": "The tree that wasn't magnetized",
+    "fromBook": true,
+    "text": "In the late 1770s a physician named Franz Mesmer arrived in Paris with a striking claim. An invisible fluid, he said, flowed through the body, and he could direct it to cure illness. His sessions were theater. Patients gathered around a large wooden tub fitted with iron rods, joined hands and waited. Many ended in sobs, fits or fainting. Fashionable Paris flocked to him.\n\nBy 1784 the craze was large enough that the king appointed a commission to investigate. Its members included Benjamin Franklin and the chemist Antoine Lavoisier. Mesmer would not cooperate, so they tested the method of his leading follower, Charles Deslon.\n\nTheir idea was simple: separate the supposed fluid from the patient's expectations. In Franklin's garden, Deslon magnetized one apricot tree. A 12-year-old boy, not knowing which it was, embraced other trees in turn. At the fourth, an untreated one, he collapsed. One woman who was told she was being magnetized had a fit although no one was doing anything to her.\n\nThe commissioners concluded that imagination could produce the effects and that there was no sign of the fluid. Deslon still argued that the treatment helped people. The craze later revived, and its study fed into what became hypnosis. The patients' feelings were real. The explanation they were sold was not."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

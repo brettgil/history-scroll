@@ -9131,6 +9131,459 @@
    "secs": 191
   },
   {
+   "id": "history-hatteras-lighthouse-move",
+   "type": "text",
+   "category": "History",
+   "title": "The Lighthouse That Walked Inland",
+   "hook": "The sea was coming for America's tallest brick lighthouse. So they moved it.",
+   "year": "1870\u20131999",
+   "added": "2026-12-25",
+   "tags": [
+    "lighthouse",
+    "engineering",
+    "north-carolina",
+    "outer-banks",
+    "preservation"
+   ],
+   "sources": [
+    {
+     "title": "National Park Service: Moving the Cape Hatteras Lighthouse",
+     "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+    },
+    {
+     "title": "National Park Service: The Move FAQs",
+     "url": "https://www.nps.gov/caha/historyculture/themovefaqs.htm"
+    },
+    {
+     "title": "Coastal Review: the Cape Hatteras Lighthouse move, 20 years on",
+     "url": "https://coastalreview.org/?p=38849"
+    }
+   ],
+   "lesson": "Holding your ground is not the only way to protect something. Sometimes the wiser plan is to move it out of harm's way.",
+   "meta": {
+    "Story": "The Lighthouse That Walked Inland",
+    "ID": "history-hatteras-lighthouse-move",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017881574/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.color.582284c/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.color.361646c/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.photos.101892p/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "gallery": [
+    {
+     "src": "media/history-hatteras-lighthouse-move-0.jpg",
+     "caption": "Cape Hatteras Lighthouse on its new site, photographed in 2017.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017881574/"
+     }
+    },
+    {
+     "src": "media/history-hatteras-lighthouse-move-1.jpg",
+     "caption": "In 1989, before the move, the ocean shows just behind the lighthouse.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.582284c/"
+     }
+    },
+    {
+     "src": "media/history-hatteras-lighthouse-move-2.jpg",
+     "caption": "The tower at its old site among the dune grass, 1989.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.361646c/"
+     }
+    },
+    {
+     "src": "media/history-hatteras-lighthouse-move-3.jpg",
+     "caption": "The lighthouse seen from the beach at sunset, 1989.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.photos.101892p/"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1999, the tallest brick lighthouse in America began to travel. It did not fall, and it was not taken apart. Still standing upright, the Cape Hatteras Lighthouse crept across the sand of North Carolina's Outer Banks, a few feet at a time.",
+    "It had to go somewhere. When the tower was finished in 1870, about 1,500 feet of land lay between it and the ocean. But barrier islands do not stay put. Storms and currents push them slowly toward the mainland. By 1970, the surf was only about 120 feet away. The building that warned ships off a dangerous coast was now in danger itself. It was not only the tower at risk, either. The whole light station, with its keepers' houses and smaller buildings, stood in the path of the water.",
+    "People tried to hold back the sea. Walls of steel called groins were built to trap sand. Sand was pumped onto the beach, and sandbags were piled up. At one low point, in 1936, the government gave up on the tower and moved its light to a steel structure inland.",
+    "In 1988, the National Academy of Sciences studied ten options. Its advice sounded almost absurd: pick up the lighthouse and move it. Many local people hated the idea. They feared the old brick tower would crack or collapse on the way. Dare County fought the plan in court and lost. Engineers at North Carolina State University reviewed the study and agreed with it, and Congress began paying for the work. It was not a quick decision. Years of argument passed between the first advice and the first jack.",
+    "The tower had one strange advantage. It had never been anchored to bedrock. It rested on a mat of yellow pine timbers, soaked in fresh water, on top of packed sand. Crews from International Chimney Corporation and Expert House Movers cut the lighthouse free from its base and set it on a frame of steel. Hydraulic jacks lifted all 4,830 tons about six feet.",
+    "Then the pushing began, on June 17, 1999. Jacks shoved the tower along steel beams, five feet per push. After each push, crews reset the jacks and moved track from behind the lighthouse to the front. Sixty sensors and a weather station watched for trouble, because a tall column of brick does not forgive much tilting or twisting. Visitors came to watch a building that seemed to be going nowhere, and then noticed it had moved.",
+    "The trip took 23 days and covered 2,900 feet. On July 9, the lighthouse reached a thick new foundation of concrete, brick and rock. The keepers' houses and other buildings had already made the journey that spring. The National Park Service put the cost of the move at $11.8 million.",
+    "On November 13, 1999, the light came back on. The tower now stands roughly 1,500 feet or more from the water, about where it was in relation to the sea when it was new. The ocean has not stopped coming. The lighthouse has simply bought itself time, perhaps a century of it. The old foundation stones were not thrown away. Today they sit beside the lighthouse, arranged as a small amphitheater honoring the keepers who once climbed its stairs."
+   ],
+   "minutes": 2,
+   "audio": "media/history-hatteras-lighthouse-move.m4a",
+   "secs": 215
+  },
+  {
+   "id": "inv-first-barcode-scan",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Pack of Gum That Started the Beep",
+   "hook": "In 1974, a pack of Juicy Fruit became the first grocery item scanned by barcode.",
+   "year": "1949\u20131974",
+   "added": "2026-12-25",
+   "tags": [
+    "barcode",
+    "upc",
+    "retail",
+    "ohio",
+    "laser"
+   ],
+   "sources": [
+    {
+     "title": "Smithsonian Magazine: The History of the Bar Code",
+     "url": "https://www.smithsonianmag.com/innovation/history-bar-code-180956704/"
+    },
+    {
+     "title": "Smithsonian Magazine: The Supermarket Scanner",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/"
+    },
+    {
+     "title": "History.com: First item scanned with a barcode",
+     "url": "https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use"
+    },
+    {
+     "title": "Marketplace: The barcode patent at 70",
+     "url": "https://marketplace.org/2022/10/07/the-inventors-of-the-now-ubiquitous-bar-code-received-a-patent-70-years-ago"
+    }
+   ],
+   "lesson": "A good idea can arrive before the tools it needs. It may take other people, and other inventions, to make it work.",
+   "meta": {
+    "Story": "The Pack of Gum That Started the Beep",
+    "ID": "inv-first-barcode-scan",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:An_old_price_scanner_at_a_supermarket.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG); Library of Congress (https://www.loc.gov/item/2026162830/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-first-barcode-scan-0.jpg",
+     "caption": "A supermarket checkout scanner and display, photographed in 2009.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:An_old_price_scanner_at_a_supermarket.jpg"
+     }
+    },
+    {
+     "src": "media/inv-first-barcode-scan-1.jpg",
+     "caption": "A Universal Product Code: the pattern of bars that won out over the bull's-eye.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg"
+     }
+    },
+    {
+     "src": "media/inv-first-barcode-scan-2.jpg",
+     "caption": "A later price checker for shoppers, with its laser window.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG"
+     }
+    },
+    {
+     "src": "media/inv-first-barcode-scan-3.jpg",
+     "caption": "Groceries waiting at a checkout in 1980, when most stores still lacked scanners.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2026162830/"
+     }
+    }
+   ],
+   "body": [
+    "At about one minute past eight on the morning of June 26, 1974, a cashier in Troy, Ohio, passed a pack of chewing gum over a window in the checkout counter. A laser read a small block of stripes. There was no need to type anything. The price appeared. It was the first grocery item ever sold by scanning a Universal Product Code.",
+    "The cashier was Sharon Buchanan. The customer was Clyde Dawson, who led research for Marsh Supermarkets. The gum was Wrigley's Juicy Fruit. It was a tiny sale, and it had been a quarter of a century in the making.",
+    "The story begins in 1949, on a beach in Miami. A young engineering graduate named Joseph Woodland had been puzzling over how a store could capture information about a product automatically. He thought about Morse code, with its dots and dashes. Sitting in the sand, he drew lines with his fingers and saw that dots and dashes could be stretched into wide and narrow stripes.",
+    "Woodland and his partner, Bernard Silver, applied for a patent that year. It was granted in 1952. Their design did not look like today's barcode. It was a bull's-eye, a set of circles inside one another, so it could be read from any direction. It was a clever answer to a problem that shoppers did not yet know they had.",
+    "There was one big problem. The world did not yet have a practical way to read it. The laser was not unveiled until 1960, and computers were still large and costly. The idea waited.",
+    "By the 1970s, grocers were ready. Cashiers typed every price by hand, and lines were slow. Mistakes were easy to make, and stores had only a rough idea of what was leaving their shelves. An industry committee set out to choose one code that every product could carry. The Kroger chain tested a bull's-eye version in Cincinnati. But round codes tended to smear during printing. In 1973, the committee chose a rectangle of vertical bars, designed by IBM engineer George Laurer. A smear running along the bars did far less harm. The new mark was small, cheap to print and easy for a machine to read. Food makers could add it to their packages, and stores everywhere could use the same number for the same item.",
+    "Marsh installed ten new scanners at about $4,000 each. Even after that first beep, success was not certain. Some shoppers feared stores would cheat them on prices. By the end of the 1970s, only about one store in a hundred had scanners. Then the savings in time and record keeping won out. About ten years later, more than half of American grocery stores were scanning.",
+    "Woodland lived to see his sand drawing spread around the world. He received the National Medal of Technology in 1992 and died in 2012, at age 91. As for the famous gum, the Smithsonian never got the original pack. The one it displayed was a copy. The real change was never the gum. It was the quiet beep that followed it."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-first-barcode-scan.m4a",
+   "secs": 170
+  },
+  {
+   "id": "med-laennec-stethoscope",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Doctor Who Rolled Up Some Paper",
+   "hook": "A shy moment in a Paris hospital led to medicine's most familiar tool.",
+   "year": "1816\u20131826",
+   "added": "2026-12-25",
+   "tags": [
+    "stethoscope",
+    "laennec",
+    "paris",
+    "medical-history",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "PubMed Central: Laennec and the stethoscope",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491"
+    },
+    {
+     "title": "PBS NewsHour: A curious inspiration for the first stethoscope",
+     "url": "https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope"
+    },
+    {
+     "title": "University of Washington: history of heart examination",
+     "url": "https://depts.washington.edu/physdx/heart/history.html"
+    }
+   ],
+   "lesson": "An awkward problem can be worth a second look. Working around it may reveal something better than the old method.",
+   "meta": {
+    "Story": "The Doctor Who Rolled Up Some Paper",
+    "ID": "med-laennec-stethoscope",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_of_1819_Wellcome_M0016400.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014332EA.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014344EA.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/med-laennec-stethoscope-0.jpg",
+     "caption": "A later painting shows Laennec listening to a patient, stethoscope in hand.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg"
+     }
+    },
+    {
+     "src": "media/med-laennec-stethoscope-1.jpg",
+     "caption": "Drawings of Laennec's wooden stethoscope designs, taken apart and in section.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_of_1819_Wellcome_M0016400.jpg"
+     }
+    },
+    {
+     "src": "media/med-laennec-stethoscope-2.jpg",
+     "caption": "A one-ear wooden stethoscope from the 1800s.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014332EA.jpg"
+     }
+    },
+    {
+     "src": "media/med-laennec-stethoscope-3.jpg",
+     "caption": "Another one-ear stethoscope, with its parts separated.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014344EA.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In the fall of 1816, a doctor in Paris faced an awkward problem. A young woman had come to him with signs of heart disease, and he needed to hear what was going on inside her chest. The usual method was to press his ear against it. Ren\u00e9 Laennec did not want to do that.",
+    "Listening with the ear was an old practice, going back to the ancient Greeks. It had real limits. Sounds could be faint or muffled, especially in heavy patients. Many patients were not very clean. And with women, modesty made it uncomfortable for everyone. Doctors could also tap on the chest and listen to the echo, a skill Laennec was good at. But tapping could only tell them so much.",
+    "Laennec, who had just become a senior physician at the Necker Hospital, tried something else. He rolled sheets of paper into a tight cylinder, set one end on her chest and put his ear to the other. He was surprised and delighted. The heartbeat came through more clearly than he had ever heard it with his ear alone.",
+    "A popular story says he got the idea from watching children in the courtyard of the Louvre, scratching one end of a long piece of wood while another listened at the far end. It may or may not be true. Either way, he understood that a solid or hollow object could carry sound. A rolled quire of paper was simply the nearest thing to hand.",
+    "He kept experimenting. Paper gave way to wood, and the final model was a simple hollow tube about a foot long. He named it from the Greek words for chest and observe: the stethoscope.",
+    "The gadget was only half the achievement. Laennec spent the next few years listening to patients and comparing what he heard with what was later found in their bodies after death. A crackle, a gurgle or a murmur began to point to a particular disease. Slowly, a doctor could read the inside of a living chest without opening it. He described the sounds of the heart and its murmurs, and helped tell apart several lung illnesses that had been easy to confuse. In August 1819, he published the results in two volumes. The book cost 13 francs. For three francs more, a buyer could get a stethoscope with it.",
+    "At first, not many people noticed. But the book was translated into English in 1821, and over time doctors took up the tube. Later inventors added a second earpiece. An early version in 1843 used lead pipes. In the 1850s, George Cammann built one with flexible tubing, much closer to the stethoscope we know.",
+    "Laennec did not live to see that. He died of tuberculosis in 1826, at only 45, a disease whose sounds he had helped doctors recognize. In his will, he left his stethoscope to his nephew and called it the best part of his legacy. Two centuries later, it is still the first thing many people picture when they think of a doctor."
+   ],
+   "minutes": 2,
+   "audio": "media/med-laennec-stethoscope.m4a",
+   "secs": 196
+  },
+  {
+   "id": "animal-cicadas-2024",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Cicada Reunion 221 Years in the Making",
+   "hook": "In 2024, two buried armies of cicadas surfaced together for the first time since 1803.",
+   "year": "2024",
+   "added": "2026-12-25",
+   "tags": [
+    "cicadas",
+    "insects",
+    "illinois",
+    "prime-numbers",
+    "nature"
+   ],
+   "sources": [
+    {
+     "title": "University of Illinois Extension: Periodical cicadas in Illinois, 2024",
+     "url": "https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024"
+    },
+    {
+     "title": "Texas A&M: April's cicada double emergence",
+     "url": "https://stories.tamu.edu/news/2024/03/21/what-you-should-know-about-aprils-cicada-double-emergence/"
+    },
+    {
+     "title": "PNAS via PubMed Central: prime-numbered cicada cycles",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690011"
+    }
+   ],
+   "lesson": "Some patterns only show up if you watch for a very long time. A tidy explanation can still be a hypothesis waiting to be tested.",
+   "meta": {
+    "Story": "The Cicada Reunion 221 Years in the Making",
+    "ID": "animal-cicadas-2024",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Magicicada_species.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Periodical_Cicada_(34795762446).jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Magicicada_septendecim-female_ventral.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Snodgrass_Magicicada_septendecim.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-cicadas-2024-0.jpg",
+     "caption": "A 17-year cicada of Brood XIII, photographed in Lisle, Illinois, in 2007.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Magicicada_species.jpg"
+     }
+    },
+    {
+     "src": "media/animal-cicadas-2024-1.jpg",
+     "caption": "A periodical cicada straggler from another group, Brood X, in Washington, D.C.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Periodical_Cicada_(34795762446).jpg"
+     }
+    },
+    {
+     "src": "media/animal-cicadas-2024-2.jpg",
+     "caption": "A female Brood XIII cicada clinging to a twig in Naperville, Illinois.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Magicicada_septendecim-female_ventral.jpg"
+     }
+    },
+    {
+     "src": "media/animal-cicadas-2024-3.jpg",
+     "caption": "A periodical cicada painted by the entomologist R. E. Snodgrass.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Snodgrass_Magicicada_septendecim.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In the spring of 2024, the ground in parts of the United States began to open. Small, round holes appeared under trees. Out climbed insects that had not seen daylight in years, by the millions. Soon the trees were roaring. Sidewalks were littered with empty brown shells. For some people it was a nuisance. For scientists, and for anyone curious about nature's clocks, it was a rare event.",
+    "These were periodical cicadas. They are not locusts, which are a kind of grasshopper. A young cicada, called a nymph, spends nearly its whole life underground, feeding on tree roots. Then, on a strict schedule, a whole generation comes up at once. For years at a time, you might walk over them and never know they were there. Scientists call each of these generations a brood.",
+    "In 2024, two broods kept the same appointment. Brood XIII, on a 17-year cycle, appeared mostly in the upper Midwest, including northern Illinois. Brood XIX, on a 13-year cycle, rose across the South and up into southern Illinois. They had not emerged in the same spring since 1803, when Thomas Jefferson was president.",
+    "It was not one giant mixed swarm. Their ranges are mostly separate, and the places where they might meet are limited, mainly around Springfield in central Illinois. Still, one state got to host both. Brood XIII is made up of three species, and Brood XIX of four.",
+    "The signal to emerge comes from the soil. When the ground eight inches down warms to about 64 degrees, the nymphs start to climb. They shed their skins on trunks and fence posts, and the males begin to call. A chorus can top 90 decibels. The adults have only a few weeks to mate. Each female can lay around 500 or 600 eggs, and then the whole noisy crowd is gone. The next generation hatches, drops to the ground, burrows in and starts the long count again. Their egg-laying can damage small branches, but cicadas are no threat to people.",
+    "Why come out all at once? One strong idea is safety in numbers. Birds and other animals feast on them, but there are far too many to eat. In 1956, scientists near Chicago estimated as many as a million cicadas on a single acre in one floodplain forest. A hungry bird can only eat so much. By arriving together, the cicadas make sure that plenty survive.",
+    "And why 13 and 17? Both are prime numbers, which cannot be divided evenly by anything but one and themselves. One hypothesis says this helps broods with different schedules avoid meeting often, so they rarely interbreed and muddle their timing. Computer models support the idea, but it is still an explanation under study, not a proven fact.",
+    "The math also explains the long wait. Multiply 13 by 17 and you get 221. The next time these two broods surface together should be the year 2245. No one who heard them in 2024 will hear that reunion. Perhaps their distant descendants will."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-cicadas-2024.m4a",
+   "secs": 176
+  },
+  {
+   "id": "chicago-deep-tunnel",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Giant Tunnel Under Chicago",
+   "hook": "Chicago dug 110 miles of tunnels to hold its dirty water. The rain kept coming.",
+   "year": "1972\u2013today",
+   "added": "2026-12-25",
+   "tags": [
+    "chicago",
+    "deep-tunnel",
+    "sewers",
+    "flooding",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "MWRD: TARP fact sheet",
+     "url": "https://mwrd.org/sites/default/files/documents/FactSheet_TARP_230508.pdf"
+    },
+    {
+     "title": "MWRD: TARP at 50",
+     "url": "https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region"
+    },
+    {
+     "title": "WBEZ: raw sewage and the Deep Tunnel, October 2026",
+     "url": "https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change"
+    },
+    {
+     "title": "Chicago Sun-Times: Chicago's 50-year battle with flooding",
+     "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change"
+    }
+   ],
+   "lesson": "A huge project can do a great deal of good and still not finish the job. Conditions change while you build.",
+   "meta": {
+    "Story": "The Giant Tunnel Under Chicago",
+    "ID": "chicago-deep-tunnel",
+    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Thornton_Quarry_(27407239659).jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Thornton_Quarry.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:70cso_(4086346596).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-deep-tunnel-0.jpg",
+     "caption": "Thornton Quarry from the air. A huge reservoir for the Deep Tunnel was built at this quarry.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry_(27407239659).jpg"
+     }
+    },
+    {
+     "src": "media/chicago-deep-tunnel-1.jpg",
+     "caption": "The North Branch of the Chicago River winds through the city, seen from the air.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River.jpg"
+     }
+    },
+    {
+     "src": "media/chicago-deep-tunnel-2.jpg",
+     "caption": "Thornton Quarry seen from directly overhead by the U.S. Geological Survey.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry.jpg"
+     }
+    },
+    {
+     "src": "media/chicago-deep-tunnel-3.jpg",
+     "caption": "A combined sewer overflow outfall in Massachusetts, the kind of discharge the tunnels limit.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:70cso_(4086346596).jpg"
+     }
+    }
+   ],
+   "body": [
+    "Far below the streets of Chicago and its suburbs, there are tunnels big enough in places to swallow a three-story house. Most days, you would never guess they exist. After a hard rain, they fill with a mix of stormwater and sewage. It is one of the largest public works projects of its kind, and it has been under construction for about half a century.",
+    "The problem began with the pipes. In much of the area, one sewer carries both waste from homes and rain from streets. When a storm arrives, those pipes can overflow. By the 1960s, sewage was spilling into local rivers more than 100 days a year, and basements and streets kept flooding. Chicago had already reversed the flow of its river around 1900 to protect Lake Michigan. That did not stop dirty water from piling up during storms.",
+    "Engineers weighed many ideas. The winner was bold: instead of tearing up the city to lay new sewers, dig underneath it. Huge tunnels would catch the overflow and hold it until treatment plants could clean it. The plan was adopted in 1972, and digging began in 1975. Its official name is the Tunnel and Reservoir Plan. Nearly everyone calls it the Deep Tunnel. The idea is simple. When sewers are too full, the extra water drops down shafts into the rock instead of spilling into a river. Later, when the storm has passed, pumps lift it back up for cleaning.",
+    "The tunnels run roughly 150 to 300 feet down, and the biggest are about 35 feet across. The first stretch went into service in 1981. The tunnel system was finished in 2006, about 110 miles of it. Tunnels alone could not hold a great storm, so the second part of the plan added reservoirs, giant basins that take the overflow. Majewski opened in 1998, Thornton in 2015 and the first stage of McCook in 2017.",
+    "It has done a great deal. The Metropolitan Water Reclamation District says the tunnels cut pollution from sewer overflows by 85 percent. Over five decades, the system has captured more than a trillion gallons of combined sewage that might otherwise have reached waterways or backed up. Much of the benefit is invisible: the flood that did not happen, the sewage that never reached a riverbank.",
+    "But it has not ended flooding. Chicago's local sewers were designed for only about 2 inches of rain before trouble is likely, and storms now sometimes drop far more. In 2026, the big Thornton Reservoir filled for the first time. McCook filled ten times. Billions of gallons of untreated sewage still poured into the Chicago River.",
+    "More room is coming. McCook is being expanded to hold 10 billion gallons, but the target date has slipped from 2029 to 2032. The bill is large too: almost $4 billion so far, by one recent newspaper count.",
+    "So the Deep Tunnel is neither a failure nor a cure. It is a vast piece of hidden plumbing that keeps an enormous amount of filth out of the water. The question Chicago faces now is what else it needs to build, or plant, or change, when the rain outgrows the plan."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-deep-tunnel.m4a",
+   "secs": 222
+  },
+  {
    "id": "book-48-laws-1",
    "type": "idea",
    "category": "Books",
@@ -10391,6 +10844,204 @@
    "secs": 183
   },
   {
+   "id": "book-48-laws-27",
+   "type": "idea",
+   "category": "Books",
+   "title": "Offer Something to Believe In",
+   "hook": "Greene shows how a following gets built. Read it as a field guide to spotting one.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "belief",
+    "cults",
+    "persuasion",
+    "science",
+    "france"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 27 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-27-play-on-peoples-need-to-believe-to-create-a-cultlike-following/"
+    },
+    {
+     "title": "The Franklin Commission (Public Domain Review)",
+     "url": "https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial/"
+    }
+   ],
+   "lesson": "Spectacle and vague promises can stand in for proof. Before joining anything, look for a testable claim, open accounts and an easy way out.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 27,
+    "of": 48
+   },
+   "idea": "Offer Something to Believe In",
+   "story": "Greene's twenty-seventh law starts from a plain fact: people badly want something to believe in. Someone who offers a cause, a secret or a way out of ordinary troubles can gather followers quickly. His recipe runs roughly in five steps. Keep the promise large and vague. Put feeling and spectacle ahead of explanation. Borrow the trappings of religion, with ranks and rituals. Hide where the money comes from. Finally, name an enemy, so that doubting the group feels like joining the other side.\n\nWhy would this work? A vague promise lets each listener fill in their own hope. A crowd makes private doubt feel strange. Once people have paid, traveled or defended the group in public, admitting a mistake costs them a great deal. An enemy gives them a reason to close ranks instead of asking questions.\n\nRead as instructions, this is a manual for exploiting people, and it should not be followed. High-control groups and investment frauds can drain savings, cut members off from family and cause real harm. The leader also takes a risk. A following built on promises can turn angry when results never arrive.\n\nThe law is far more useful turned around. The steps make a good warning list. Is the promise specific enough to be tested? Can you ask where the money goes? Is doubt welcomed or punished? Can members leave without losing their friends?\n\nHonest causes can inspire too. The difference is that they say what they will do, show their books and let people walk away.",
+   "try": "Take one big promise you heard this week. Write down what evidence would show it is false.",
+   "anecdote": {
+    "title": "The tree that wasn't magnetized",
+    "fromBook": true,
+    "text": "In the late 1770s a physician named Franz Mesmer arrived in Paris with a striking claim. An invisible fluid, he said, flowed through the body, and he could direct it to cure illness. His sessions were theater. Patients gathered around a large wooden tub fitted with iron rods, joined hands and waited. Many ended in sobs, fits or fainting. Fashionable Paris flocked to him.\n\nBy 1784 the craze was large enough that the king appointed a commission to investigate. Its members included Benjamin Franklin and the chemist Antoine Lavoisier. Mesmer would not cooperate, so they tested the method of his leading follower, Charles Deslon.\n\nTheir idea was simple: separate the supposed fluid from the patient's expectations. In Franklin's garden, Deslon magnetized one apricot tree. A 12-year-old boy, not knowing which it was, embraced other trees in turn. At the fourth, an untreated one, he collapsed. One woman who was told she was being magnetized had a fit although no one was doing anything to her.\n\nThe commissioners concluded that imagination could produce the effects and that there was no sign of the fluid. Deslon still argued that the treatment helped people. The craze later revived, and its study fed into what became hypnosis. The patients' feelings were real. The explanation they were sold was not."
+   },
+   "image": "media/book-48-laws-27.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Offer Something to Believe In",
+    "ID": "book-48-laws-27",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 27 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-48-laws-27.m4a",
+   "secs": 172
+  },
+  {
+   "id": "book-48-laws-28",
+   "type": "idea",
+   "category": "Books",
+   "title": "Act Boldly or Not at All",
+   "hook": "Hesitation shows. Greene says a confident move often gets further than a careful half-step.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "confidence",
+    "satire",
+    "italy",
+    "renaissance",
+    "writing"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 28 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-28-enter-action-with-boldness/"
+    },
+    {
+     "title": "Pietro Aretino (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Pietro_Aretino"
+    },
+    {
+     "title": "Hanno the elephant (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Hanno_(elephant)"
+    }
+   ],
+   "lesson": "Confidence helps a sound case get heard, but it cannot rescue a false one. Do your doubting before you act, then commit.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 28,
+    "of": 48
+   },
+   "idea": "Act Boldly or Not at All",
+   "story": "Law twenty-eight is about nerve. If you doubt what you are about to do, Greene argues, others will sense it, and your doubt becomes their opening. A timid request invites a smaller offer. A half-hearted push invites resistance. A confident move can carry people along before they have thought of objections, and it draws the attention that helps power grow.\n\nHis examples of boldness are not all admirable. He praises the audacious bluff and even the big lie, on the theory that few people expect anyone to invent something so large. Here the advice crosses a clear line. A bold falsehood is still a falsehood, and confidence is the basic tool of the swindler. It can also collapse all at once when someone checks.\n\nThere is a fair version. Many people undersell themselves. They apologize before asking for a raise, bury a good idea under qualifiers or wait for permission nobody needs to give. Saying what you want, plainly and without shrinking, is honest and often effective.\n\nBoldness also has a price. It makes enemies, and it leaves little room to back away. Greene himself notes that it should be used as a tool, not worn all day. Confidence that outruns knowledge is how expensive mistakes get made. Other people may end up paying for them too.\n\nA sensible rule is to do your doubting early. Check the facts, weigh the risks and ask for criticism while you can still change course. Once you have decided on something honest, carry it out fully.",
+   "try": "Make one request you have been softening. State it in a single clear sentence, with no apology in front.",
+   "anecdote": {
+    "title": "The elephant's last will",
+    "fromBook": true,
+    "text": "In 1516 Rome lost a celebrity. Hanno, a white elephant given to Pope Leo X by the king of Portugal, fell ill and died. The pope was fond of the animal and was at its side.\n\nSoon a mock document was making the rounds: the last will and testament of the elephant. In it the dead beast handed out parts of its body to leading figures of the city, each gift a jab at the recipient's vices. The targets included powerful churchmen and the pope himself. The author is generally identified as Pietro Aretino, a young, little-known newcomer from Arezzo.\n\nInsulting the most powerful people in town could easily have ended him. Instead, it made his name. Rome enjoyed the wit, and he went on to find patrons, including members of the Medici family.\n\nHis boldness did not stay charming. Scandalous verses forced him to leave Rome for a time, and in 1525 he survived an attempt on his life. He settled in Venice and became known as the Scourge of Princes. Both King Francis I of France and Emperor Charles V paid him pensions. Much of his income depended on fear of what he might write, and historians have called parts of it plain extortion.\n\nSo the story shows both sides. Daring can lift an unknown into view. Used as a threat, it turns into something much uglier."
+   },
+   "image": "media/book-48-laws-28.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Act Boldly or Not at All",
+    "ID": "book-48-laws-28",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 28 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-48-laws-28.m4a",
+   "secs": 210
+  },
+  {
+   "id": "book-48-laws-29",
+   "type": "idea",
+   "category": "Books",
+   "title": "Plan Through to the Ending",
+   "hook": "Starting is the exciting part. Greene's advice is to decide how it finishes before you begin.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "planning",
+    "strategy",
+    "ancient greece",
+    "war",
+    "decisions"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 29 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-29-plan-all-the-way-to-the-end/"
+    },
+    {
+     "title": "The Sicilian Expedition (National Geographic)",
+     "url": "https://www.nationalgeographic.com/history/article/athens-military-mistake-the-sicilian-expedition"
+    },
+    {
+     "title": "Sicilian Expedition (Livius)",
+     "url": "https://www.livius.org/articles/concept/peloponnesian-war/sicilian-expedition/"
+    },
+    {
+     "title": "Nicias (World History Encyclopedia)",
+     "url": "https://www.worldhistory.org/Nicias/"
+    }
+   ],
+   "lesson": "Know what finished looks like, what would make you stop and how you would get out. Then update the plan as facts change.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 29,
+    "of": 48
+   },
+   "idea": "Plan Through to the Ending",
+   "story": "Greene's twenty-ninth law asks you to look past the first victory. Most plans, he observes, are vivid about the start and foggy about the finish. People picture the launch, the win and the applause, then improvise the rest. That is when new enemies appear, costs pile up and someone else collects the rewards.\n\nHis remedy is to work backward from an ending. Decide what finished looks like. List what could happen along the way, including other people's reactions. Decide in advance where you will stop, because success creates its own temptation to push further. Bismarck is one of his models: a statesman who, as Greene tells it, knew which gains he wanted and declined to grab more once he had them.\n\nThe idea has real strength. A clear end point protects you from drifting. It also gives you a way to tell progress from mere activity, and a reason to say no.\n\nThe limit is that nobody sees all the way to the end. Accidents, rivals and new information wreck detailed forecasts, and hindsight makes successful leaders look more farsighted than they were. A plan held too tightly can become a reason to ignore warning signs. Greene allows for adjustment, but the goal and the exits matter more than a perfect script. Treat the plan as a draft you expect to revise.\n\nThis is one of the less troubling laws, since foresight harms no one by itself. The ethics depend on the goal. Careful planning can serve a school budget or a war of conquest equally well.",
+   "try": "For one current project, write a sentence defining done and another naming the sign that would make you quit.",
+   "anecdote": {
+    "title": "Athens sails for Sicily",
+    "fromBook": true,
+    "text": "In 415 BC Athens voted to send an expedition to Sicily. Envoys from the city of Segesta had asked for help and promised money and local support. Both promises turned out to be badly inflated.\n\nThe general Nicias opposed the venture. When argument failed, he warned that conquering Syracuse would need an enormous force, apparently hoping to cool enthusiasm. It backfired. The assembly approved the larger force and sailed in high spirits.\n\nWhat came after showed how little had been settled. The three commanders disagreed on strategy. One of them, Alcibiades, was recalled to face a religious scandal. Another, Lamachus, was killed. That left Nicias, unwell and unconvinced, in sole charge. A Spartan commander, Gylippus, arrived and organized the defense.\n\nWhen the Athenians were at last ready to withdraw in 413, the moon went into eclipse. Nicias took it as a warning and delayed. The Syracusans closed the harbor and destroyed the fleet. Tens of thousands of men set off overland, and few ever got home. Nicias was captured and executed.\n\nAthens fought on for years but surrendered in 404. Historians rely heavily on one great ancient account, by Thucydides, and argue about how decisive Sicily was. It remains a sharp picture of a large beginning with no sound plan for trouble or retreat."
+   },
+   "image": "media/book-48-laws-29.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Plan Through to the Ending",
+    "ID": "book-48-laws-29",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 29 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-48-laws-29.m4a",
+   "secs": 213
+  },
+  {
    "id": "book-48-laws-3",
    "type": "idea",
    "category": "Books",
@@ -10455,6 +11106,196 @@
    },
    "audio": "media/book-48-laws-3.m4a",
    "secs": 209
+  },
+  {
+   "id": "book-48-laws-30",
+   "type": "idea",
+   "category": "Books",
+   "title": "Make It Look Easy",
+   "hook": "Greene says to hide the sweat. Audiences love grace, but hidden effort has costs.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "performance",
+    "practice",
+    "magic",
+    "houdini",
+    "london"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 30 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-30-make-your-accomplishments-seem-effortless/"
+    },
+    {
+     "title": "Harry Houdini (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Harry_Houdini"
+    },
+    {
+     "title": "Houdini's Mirror challenge (Wild About Houdini)",
+     "url": "https://www.wildabouthoudini.com/2020/08/houdinis-own-mirror-challenge.html"
+    }
+   ],
+   "lesson": "Polish is a courtesy to an audience. Honesty about effort is a gift to learners and teammates. Know which one the moment calls for.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 30,
+    "of": 48
+   },
+   "idea": "Make It Look Easy",
+   "story": "The thirtieth law is about the gap between work and show. Practice as long as it takes, Greene says, but let others see only the smooth result. A speech that sounds spontaneous or a feat done without visible strain suggests a gift that has no clear limit. People wonder what else you could do if you really tried.\n\nHe adds a second reason for keeping quiet. If you explain exactly how you do something, others can copy it, and some of the wonder goes. Performers have long guarded their methods for this reason.\n\nPart of this is simply good craft. A clear explanation, a calm presentation or a clean design often takes many drafts, and the audience does not need to sit through them. Spare them the struggle and give them the finished thing. That is consideration, not deceit.\n\nThe trouble starts when polish turns into pretense. Students who claim never to study make classmates feel slow. A colleague who hides that a task took two weekends will be handed the same deadline again. Teams cannot learn from work they never see, and beginners may give up because they think talent should feel easy. Claiming a result was effortless when others did much of the labor is worse, because it takes their credit.\n\nA useful split is between performance and teaching. On stage, let the work disappear. When someone wants to learn, or when your manager needs to budget time, open the workshop door and show the drafts, the failures and the hours.",
+   "try": "Tell someone who is learning how long something really took you, including one attempt that failed.",
+   "anecdote": {
+    "title": "Houdini and the Mirror handcuffs",
+    "fromBook": true,
+    "text": "Harry Houdini made escapes look like a kind of magic, though they rested on long study of locks and hard physical training.\n\nIn 1904 the London newspaper the Daily Mirror challenged him to get out of a special pair of handcuffs made by a locksmith named Nathaniel Hart. He accepted. On March 17, a reported 4,000 people filled the Hippodrome to watch.\n\nThis time it did not look easy at all. The minutes dragged past. About 56 minutes in, his wife, Bess, came onstage and kissed him. After an hour and ten minutes, Houdini was free, and the crowd had seen a thrilling struggle.\n\nStories grew around that kiss. One says Bess passed him a key with it. That is unlikely, since the key was about six inches long. Another claim has her slipping it to him in a glass of water, which has never been proved. Some biographers think the whole challenge was arranged with the newspaper and the long ordeal was showmanship. The question is still argued.\n\nThe episode complicates Greene's law. Houdini did hide his methods, but he did not always hide effort. A visible battle could be the act itself. What stayed out of sight was how much of it was preparation."
+   },
+   "image": "media/book-48-laws-30.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Make It Look Easy",
+    "ID": "book-48-laws-30",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 30 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-48-laws-30.m4a",
+   "secs": 162
+  },
+  {
+   "id": "book-48-laws-31",
+   "type": "idea",
+   "category": "Books",
+   "title": "Control the Choices",
+   "hook": "A person can feel free while picking from a menu someone else wrote.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "choice",
+    "persuasion",
+    "russia",
+    "ivan the terrible",
+    "politics"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 31 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-31-control-the-options-get-others-to-play-with-the-cards-you-deal/"
+    },
+    {
+     "title": "Oprichnina (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Oprichnina"
+    }
+   ],
+   "lesson": "Before choosing between options, ask who chose the options. When you set them for others, include a real way to say something else.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 31,
+    "of": 48
+   },
+   "idea": "Control the Choices",
+   "story": "Greene's thirty-first law is one of his sharpest observations. Forcing people breeds resentment. Letting them choose, from options you have arranged, gets the same result while they feel responsible for it. Having picked, they are slower to complain.\n\nHe describes several methods. Offer three courses, with yours plainly the best. Spin each one so your favorite looks safest. Argue for the thing you do not want, so that a contrary person rushes the other way. Make each delay more expensive. Or offer two options that both suit you.\n\nIt works because attention goes to comparing what is on the table, not to asking who set it. Shoppers meet this when a very costly item makes the next one look reasonable. Voters meet it when an agenda leaves out the alternative they might prefer.\n\nParents use a gentle form every day: the red cup or the blue one? The child gets a real say, and the milk still gets drunk. Narrowing choices can be kind when a long list would overwhelm someone, provided the options are honest and they can ask for something else.\n\nIt crosses a line when the frame hides a real alternative, invents urgency or traps people between harms. That is manipulation even without a single false sentence. It also breeds anger once people notice the trick, and they usually remember who built it.\n\nThe defense is to step back before picking. Ask what is missing, who wrote the list, what happens if you wait and whether \"none of these\" is allowed.",
+   "try": "Next time you face an either-or, write down at least one third option before you answer.",
+   "anecdote": {
+    "title": "The tsar who walked away",
+    "fromBook": true,
+    "text": "In December 1564 Tsar Ivan IV, later known as Ivan the Terrible, left Moscow with a large guard and the treasury, without making the usual arrangements for government. He settled at Aleksandrova Sloboda, a town outside the capital.\n\nOn January 3, 1565, two letters arrived. One accused the leading nobles and officials of theft and treason and announced that he was giving up the throne. The other assured the ordinary townspeople that he was not angry with them.\n\nThe capital now faced an ugly choice: a country without its ruler, with the elite blamed for his departure, or a tsar back on his own terms. A delegation went to plead with him. He agreed to return if he could punish anyone he judged a traitor, seizing property and ordering executions without interference.\n\nHe then created the oprichnina, a separate territory under his direct control, with its own armed servants. Terror followed, including a month of killing in Novgorod in 1570. The system was dissolved in 1572.\n\nGreene reads the departure as a masterful setting of options. Historians disagree about how calculated it was; some stress suspicion bordering on paranoia. Either way, the consent obtained that January was consent under pressure, and thousands paid for it."
+   },
+   "image": "media/book-48-laws-31.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Control the Choices",
+    "ID": "book-48-laws-31",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 31 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-48-laws-31.m4a",
+   "secs": 197
+  },
+  {
+   "id": "book-48-laws-32",
+   "type": "idea",
+   "category": "Books",
+   "title": "Sell the Dream",
+   "hook": "Greene says people pay for hope more readily than for truth. Scammers agree.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "fraud",
+    "alchemy",
+    "venice",
+    "germany",
+    "money"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 32 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-32-play-to-peoples-fantasies/"
+    },
+    {
+     "title": "Marco Bragadino (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Marco_Bragadino"
+    }
+   ],
+   "lesson": "The stronger your wish, the harder you should check. Honest visions come with costs and risks stated, not only the happy ending.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 32,
+    "of": 48
+   },
+   "idea": "Sell the Dream",
+   "story": "The thirty-second law says the truth is often dull or unwelcome, and that anyone who offers a bright fantasy will find an eager audience. Greene points to the dreams that sell best: sudden fortune, a fresh start, adventure, harmony, the return of something lost. He advises keeping the fantasy hazy and slightly out of reach, so it never has to be tested.\n\nThe observation is sound. Hope is strongest when life is hard. A person in debt is more likely to hear out a sure-thing investment. A sick person may try a miracle cure. The wish does part of the seller's work, because checking too closely would mean giving it up. Doubt feels like throwing away the one way out.\n\nAs advice, though, this is close to a description of fraud. Taking money for a result you know cannot happen harms people who can often least afford it. It also has a built-in weakness. Sooner or later someone asks for delivery, and the vaguer the dream, the angrier the awakening.\n\nThere is an honest cousin. Good leaders describe a better future to make hard work feel worthwhile. An architect's drawing or a founder's pitch asks people to imagine what does not yet exist. The difference lies in saying plainly what is hoped, what is known, what it will cost and what could go wrong.\n\nWhen an offer makes you feel that your troubles are about to vanish, slow down. Ask how it works, ask for proof you can check yourself and ask someone who wants nothing from you.",
+   "try": "Before paying for any big promise, ask one disinterested person to look for the catch.",
+   "anecdote": {
+    "title": "The man who would make Venice rich",
+    "fromBook": true,
+    "text": "Marco Bragadino was born around 1545, probably under the name Mamugna. He presented himself as the illegitimate son of a Venetian commander famous for his brutal death at the hands of the Turks, a borrowed pedigree that opened doors. His real specialty was alchemy, the promise of making gold.\n\nHe had already spent time in Florence offering wonders to the grand duchess. Later, having fled debts and a monastery, he again found powerful believers. In November 1589 Venice welcomed him as an official guest. The republic was past its richest days, and a source of endless gold was an attractive thought.\n\nThe gold did not appear in any serious quantity. By April 1590 he had left the city. That August he reached Bavaria, where Duke William V was burdened with debt. Bragadino offered to solve that, and to cure the duke's headaches too.\n\nPatience ran out again. On April 26, 1591, on the duke's order, he was beheaded in Munich. Some popular retellings say he was hanged; the biographical record says beheaded.\n\nHis dupes were not simple people. They were rulers with advisers, who badly wanted the thing he described. Greene presents Bragadino as a master of fantasy. The end of the story is a reminder of where that craft led him."
+   },
+   "image": "media/book-48-laws-32.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Sell the Dream",
+    "ID": "book-48-laws-32",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 32 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-48-laws-32.m4a",
+   "secs": 168
   },
   {
    "id": "book-48-laws-4",
@@ -13758,457 +14599,746 @@
    "secs": 86
   },
   {
-   "id": "history-hatteras-lighthouse-move",
-   "type": "text",
-   "category": "History",
-   "title": "The Lighthouse That Walked Inland",
-   "hook": "The sea was coming for America's tallest brick lighthouse. So they moved it.",
-   "year": "1870\u20131999",
-   "added": "2026-12-25",
+   "id": "book-tipping-point-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Law of the Few",
+   "hook": "Gladwell's claim: a handful of unusual people can push an idea over the edge.",
+   "year": "2000",
+   "added": "2026-12-26",
    "tags": [
-    "lighthouse",
-    "engineering",
-    "north-carolina",
-    "outer-banks",
-    "preservation"
+    "networks",
+    "influence",
+    "ideas",
+    "american revolution",
+    "psychology",
+    "social science"
    ],
    "sources": [
     {
-     "title": "National Park Service: Moving the Cape Hatteras Lighthouse",
-     "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+     "title": "The Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
     },
     {
-     "title": "National Park Service: The Move FAQs",
-     "url": "https://www.nps.gov/caha/historyculture/themovefaqs.htm"
+     "title": "Midnight riders (Smithsonian)",
+     "url": "https://www.smithsonianmag.com/history/paul-revere-wasnt-the-only-midnight-rider-who-dashed-through-the-darkness-to-warn-the-patriots-that-the-british-were-coming-180986446/"
     },
     {
-     "title": "Coastal Review: the Cape Hatteras Lighthouse move, 20 years on",
-     "url": "https://coastalreview.org/?p=38849"
+     "title": "Paul Revere's ride, myths and realities (American Battlefield Trust)",
+     "url": "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities"
+    },
+    {
+     "title": "Watts and Dodds, Influentials (2007)",
+     "url": "https://pdodds.w3.uvm.edu/research/papers/years/2007/watts2007a.pdf"
     }
    ],
-   "lesson": "Holding your ground is not the only way to protect something. Sometimes the wiser plan is to move it out of harm's way.",
+   "lesson": "Who passes a message along can matter, but a receptive crowd matters too. Don't bet everything on finding a few magic people.",
+   "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "The Law of the Few",
+   "story": "Malcolm Gladwell's book asks why some ideas, products and behaviors sit quietly and then suddenly spread everywhere. He borrows the language of epidemics. The tipping point is the moment when slow growth turns into a rush. His first explanation is that not everyone counts equally in that process.\n\nHe calls this the Law of the Few and describes three types. Connectors know an unusual number of people, across many circles, so news passes through them into places it would not otherwise reach. Mavens collect information, especially about things worth buying or knowing, and love to share it. Salesmen are persuaders whose warmth and energy bring doubters around. Put a message in the hands of these people, Gladwell argues, and it can travel far.\n\nThe idea is appealing because it matches experience. Most of us know someone who seems to know everybody, and someone who has already researched the best washing machine. It also became popular with marketers hunting for \"influencers.\"\n\nThe evidence is weaker than the story. The network scientist Duncan Watts, working with Peter Dodds, used computer models to test whether influential people drive large cascades. In most cases they mattered only modestly more than average. Big spreads depended more on having enough people who were ready to be persuaded. These were models, not a final verdict, but they are a serious challenge. Timing, chance and the mood of the audience may matter as much as who speaks first.\n\nSo treat the three types as useful roles to notice, not a formula for making anything catch on.",
+   "try": "Name one connector and one maven you know. Ask each what people around them are talking about.",
+   "anecdote": {
+    "title": "Two riders, one famous",
+    "fromBook": true,
+    "text": "On the night of April 18, 1775, the Boston patriot Joseph Warren sent two men to warn that British troops were moving. Paul Revere crossed the Charles River and rode toward Lexington. William Dawes took a longer route by land over Boston Neck.\n\nRevere's warning set off a chain of alarms. Local leaders woke, and more riders carried the news. Gladwell argues that the difference between the two men was social. Revere knew a great many people, so he knew which doors to knock on. Dawes, in this telling, did not, and his route stirred far less response. The historian David Hackett Fischer also stressed how Revere and the riders north of Boston worked through local institutions.\n\nThe record calls for some care. Dawes left less evidence behind, and towns along different routes differed in their own organization, so his quietness is hard to judge. Revere did not shout that the British were coming; colonists still thought of themselves as British. And he never reached Concord. A patrol stopped him, and a young doctor, Samuel Prescott, got the alarm through.\n\nThe night was the work of a network with many links, planned in advance. Revere was an important one, not the only one."
+   },
+   "image": "media/book-tipping-point-1.jpg",
+   "imageLabel": "Illustration",
    "meta": {
-    "Story": "The Lighthouse That Walked Inland",
-    "ID": "history-hatteras-lighthouse-move",
-    "Version": "v1 \u00b7 Dec 25, 2026",
+    "Story": "The Law of the Few",
+    "ID": "book-tipping-point-1",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Tipping Point by Malcolm Gladwell (2000), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-tipping-point-1.m4a",
+   "secs": 190
+  },
+  {
+   "id": "book-tipping-point-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Stickiness Factor",
+   "hook": "A message can reach everyone and still slide right off. Small changes may make it stay.",
+   "year": "2000",
+   "added": "2026-12-26",
+   "tags": [
+    "communication",
+    "memory",
+    "television",
+    "children",
+    "education",
+    "ideas"
+   ],
+   "sources": [
+    {
+     "title": "The Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
+    },
+    {
+     "title": "Why Blue's Clues repeated episodes (Mental Floss)",
+     "url": "https://www.mentalfloss.com/entertainment/tv/why-blues-clues-repeated-same-episode-five-days"
+    },
+    {
+     "title": "Crawley, repeated viewing of Blue's Clues (UMass thesis)",
+     "url": "https://core.ac.uk/download/32440728.pdf"
+    },
+    {
+     "title": "Research on preschool TV viewing (University of South Carolina)",
+     "url": "https://jerlab.sc.edu/wp-content/uploads/2018/07/ACDB2004.pdf"
+    },
+    {
+     "title": "Sesame Street research (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Sesame_Street_research"
+    }
+   ],
+   "lesson": "Don't assume a message landed. Test it on a real person, find where they drift and fix that spot.",
+   "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "The Stickiness Factor",
+   "story": "Gladwell's second ingredient is stickiness. Reaching people is not enough. The message has to lodge in memory and, ideally, change what someone does. An advertisement can be seen by millions and forgotten by lunch.\n\nHis surprising point is that stickiness often depends on small, practical details, not on volume or brilliance. A clearer layout, a concrete instruction or a chance to take part can matter more than a bigger budget. You find these details by testing, because creators are often poor judges of what their audience actually absorbs.\n\nChildren's television is his showcase. The makers of Sesame Street studied young viewers closely. The researcher Edward Palmer used a simple tool called the distractor: a child watched the program while a slide show changed nearby, and observers noted when eyes drifted. Segments that lost attention could be reworked.\n\nThe strength of this approach is its humility. Watch real people, see where they lose the thread and change one thing.\n\nThere are limits. Attention is not the same as understanding, and understanding is not the same as changed behavior. Something can be very memorable and also false, as any rumor shows. A feature that holds one age group may bore another. \"Stickiness\" can also become a circular label, applied after the fact to whatever happened to succeed. It is most useful when you decide beforehand what you want people to remember or do, then measure that.\n\nUsed to teach a safety step, it helps. Used to keep people scrolling against their own interest, the same skill deserves suspicion.",
+   "try": "Explain an idea to someone, then ask them to repeat it an hour later. Rewrite what got lost.",
+   "anecdote": {
+    "title": "The same episode, five days running",
+    "fromBook": true,
+    "text": "When Nickelodeon developed Blue's Clues in the 1990s, its creators built a slow, friendly puzzle. A host searched for paw prints, spoke straight to the camera and then waited for viewers to answer.\n\nThey also made a choice that sounded odd for television. The same episode would air five days in a row. The child psychologist Daniel Anderson had suggested it, expecting preschoolers to grow comfortable with the game and join in more as they learned it.\n\nAdults might expect boredom. Research by Anderson's group, showing one episode on five consecutive days, found a more interesting picture. Children talked to the screen, pointed and reacted more as the week went on. Attention held fairly steady among three- and four-year-olds. It did slip among five-year-olds, who may have mastered the material sooner.\n\nGladwell uses the show to argue that repetition and participation can make learning stick. A child who already knows the answer gets to be the expert and shout it out.\n\nThe lesson has bounds. It concerns young children and a program carefully designed to be replayed. Playing the same sales pitch to adults five times may simply annoy them. What carries over is the habit of testing with the actual audience instead of guessing what will bore them."
+   },
+   "image": "media/book-tipping-point-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Stickiness Factor",
+    "ID": "book-tipping-point-2",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Tipping Point by Malcolm Gladwell (2000), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-tipping-point-2.m4a",
+   "secs": 199
+  },
+  {
+   "id": "book-tipping-point-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Power of Context",
+   "hook": "Small features of a place may steer behavior. The book's biggest example is also its most disputed.",
+   "year": "2000",
+   "added": "2026-12-26",
+   "tags": [
+    "environment",
+    "behavior",
+    "crime",
+    "new york",
+    "policing",
+    "social science"
+   ],
+   "sources": [
+    {
+     "title": "The Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
+    },
+    {
+     "title": "Gladwell and broken windows (City Journal)",
+     "url": "https://www.city-journal.org/article/broken-windows-policing-crime-malcolm-gladwell"
+    },
+    {
+     "title": "Harcourt and Ludwig, Broken Windows (2006)",
+     "url": "https://harris.uchicago.edu/files/inline-files/Broken_windows_2006.pdf"
+    },
+    {
+     "title": "Reclaiming the subway (City Journal)",
+     "url": "https://www.city-journal.org/article/reclaiming-the-subway"
+    }
+   ],
+   "lesson": "Look at the setting before blaming the person. Then test your explanation, because big social changes rarely have one tidy cause.",
+   "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "The Power of Context",
+   "story": "Gladwell's third ingredient is context. We like to explain behavior by character: good people act well and bad people act badly. He argues that the immediate surroundings often matter more than we expect. Conditions such as disorder, crowding or group size can nudge many people the same way, and help an epidemic start or stop.\n\nHis headline case is New York, where violent crime fell sharply in the 1990s. He drew on the broken windows theory: visible neglect, such as a smashed window left unrepaired, signals that nobody is watching and invites worse. Police who pursued minor offenses, he suggested, helped tip the city away from serious crime.\n\nThis is where you need to be careful. Crime fell in many American cities, including ones that policed differently, and researchers still disagree about why. Bernard Harcourt and Jens Ludwig examined New York data and a five-city housing experiment and found no good support for a simple chain from disorder to crime. Aggressive enforcement of minor offenses also fell heavily on Black and Latino residents. In 2024, Gladwell himself said he had gotten that chapter wrong and apologized. Some writers disagree with his retreat and still think this style of policing reduced crime.\n\nThe broader insight survives in a more modest form. Surroundings do shape what people do. A well-placed reminder, good lighting or an easier default can change habits without changing anyone's character. But a neat story about one cause deserves suspicion, especially when the policy built on it affects people's liberty.",
+   "try": "Pick one habit you want. Change something in the room that makes it easier today.",
+   "anecdote": {
+    "title": "Cleaning the subway cars",
+    "fromBook": true,
+    "text": "In the early 1980s, New York's subway cars were covered in graffiti, inside and out. To many riders it said that no one was in charge down there.\n\nDavid Gunn, who came to run the transit system in 1984, made cleaning the trains a priority. The method was stubborn. Once a car had been cleaned, it was not to carry graffiti again. If it was tagged, crews had to remove the paint quickly or pull the car out of service. Clean trains were guarded in yards. A painter who had spent nights on a piece might never see it roll.\n\nOn May 12, 1989, the last graffiti-covered car was taken out of service. The campaign had worked at its direct goal.\n\nGladwell treats this as the first stage of a larger turnaround, followed by a crackdown on fare dodging and then citywide policing of minor offenses. He sees small signals being fixed and behavior tipping.\n\nThe first part is much easier to show than the rest. Cleaning cars plainly reduced graffiti on cars. Whether it, or the later enforcement, caused the great drop in serious crime is a separate and disputed question. Other changes were happening at the same time, and crime also fell elsewhere. Gladwell's own later doubts make that caution worth keeping."
+   },
+   "image": "media/book-tipping-point-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Power of Context",
+    "ID": "book-tipping-point-3",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Tipping Point by Malcolm Gladwell (2000), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "audio": "media/book-tipping-point-3.m4a",
+   "secs": 195
+  },
+  {
+   "id": "book-tipping-point-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Rule of 150",
+   "hook": "Gladwell suggests groups change character once they outgrow about 150 people. Is that a real limit?",
+   "year": "2000",
+   "added": "2026-12-26",
+   "tags": [
+    "groups",
+    "teams",
+    "organizations",
+    "business",
+    "anthropology",
+    "psychology"
+   ],
+   "sources": [
+    {
+     "title": "The Tipping Point (Hachette)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
+    },
+    {
+     "title": "The Rule of 150 (Shortform)",
+     "url": "https://www.shortform.com/blog/rule-of-150/"
+    },
+    {
+     "title": "Dunbar's number deconstructed (Biology Letters)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103230"
+    },
+    {
+     "title": "W. L. Gore case study (Deloitte Insights)",
+     "url": "https://www2.deloitte.com/uk/en/insights/topics/talent/w-l-gore.html"
+    }
+   ],
+   "lesson": "Familiarity helps groups cooperate, and it gets harder with size. Watch for that change instead of trusting an exact number.",
+   "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "The Rule of 150",
+   "story": "One piece of context Gladwell singles out is group size. He draws on the anthropologist Robin Dunbar, who compared the brains of primates with the size of their social groups and estimated that humans can manage about 150 meaningful relationships. This became known as Dunbar's number.\n\nThe idea is that in a group of that size, people can still know one another and how they relate. Reputation does much of the work of rules. You help a colleague because you will see them again. Beyond that point, Gladwell argues, strangers appear, cliques form and more formal management is needed. For an idea or a set of values to spread, several small, tight groups may carry it better than one large crowd.\n\nHe gathers examples, including religious communities such as the Hutterites, which tend to split as they grow, and military units.\n\nThe number itself is much debated. In 2021 the Swedish researcher Patrik Lindenfors and colleagues reran the kind of analysis behind it. Their estimates varied widely with the method, with ranges so broad that they concluded no single human limit could be derived that way. Dunbar and others defend the pattern using different kinds of evidence, so the argument is not closed. It is safer to say that relationships take time and attention, and both are limited.\n\nThat modest version is still useful. A team, club or school can become anonymous as it grows. Splitting into smaller units can restore familiarity, though it can also create walls between them. Treat 150 as a prompt to look, not a law.",
+   "try": "Count the people in your largest group. Learn the name and one interest of someone you don't know yet.",
+   "anecdote": {
+    "title": "Gore keeps its plants small",
+    "fromBook": true,
+    "text": "W. L. Gore and Associates, the company known for Gore-Tex fabric, was founded in 1958 by Bill Gore and his wife, Vieve. He wanted an unusual workplace with few layers of bosses, where people, called associates, could deal with one another directly.\n\nThat kind of organization depends on people knowing who does what. As Gladwell tells it, Gore found that things changed when a plant grew beyond roughly 150 people. The sense of shared responsibility weakened. So the company made a habit of limiting the size of its plants. When one filled up, it built another, sometimes close by.\n\nThe extra buildings cost something. Gore's bet was that peer pressure and personal trust inside a small plant would be worth more than the savings from one giant site. Associates could see how design, production and sales fit together, because the people doing them were nearby and familiar.\n\nThe story is a good illustration, but not an experiment. Gore differed from other firms in many ways, including its ownership and culture, so its success cannot be credited to a head count. The company has since grown to more than 10,000 people, and one firm's practice does not prove a biological ceiling. It does show a leader taking seriously that size changes how people treat each other."
+   },
+   "image": "media/book-tipping-point-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Rule of 150",
+    "ID": "book-tipping-point-4",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The Tipping Point by Malcolm Gladwell (2000), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-tipping-point-4.m4a",
+   "secs": 184
+  },
+  {
+   "id": "history-empire-state-410-days",
+   "type": "text",
+   "category": "History",
+   "title": "Up in About 410 Days",
+   "hook": "They built the world's tallest tower fast. Then it sat half empty.",
+   "year": "1930\u20131931",
+   "added": "2026-12-26",
+   "tags": [
+    "empire-state-building",
+    "new-york",
+    "construction",
+    "great-depression",
+    "lewis-hine"
+   ],
+   "sources": [
+    {
+     "title": "Engineering News-Record: The race into the sky that built the Empire State Building",
+     "url": "https://www.enr.com/articles/60722-the-race-into-the-sky-that-built-the-empire-state-building"
+    },
+    {
+     "title": "History.com: How the Empire State Building was built",
+     "url": "https://www.history.com/articles/empire-state-building-construction"
+    },
+    {
+     "title": "History.com: 10 surprising facts about the Empire State Building",
+     "url": "https://www.history.com/articles/10-surprising-facts-about-the-empire-state-building"
+    },
+    {
+     "title": "Propmodo: Why the Empire State Building was largely vacant",
+     "url": "https://propmodo.com/why-the-empire-state-building-was-largely-vacant-in-its-early-years/"
+    }
+   ],
+   "lesson": "Speed on the day often comes from decisions made long before. Plan the sequence, the deliveries and the handoffs, and the work can move fast without rushing.",
+   "meta": {
+    "Story": "Up in About 410 Days",
+    "ID": "history-empire-state-410-days",
+    "Version": "v1 \u00b7 Dec 26, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017881574/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.color.582284c/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.color.361646c/); Library of Congress (https://www.loc.gov/pictures/collection/hh/item/nc0432.photos.101892p/)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Photograph_of_a_Workman_on_the_Framework_of_the_Empire_State_Building_-_NARA_-_518290.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Lewis_Hine_Tri_nytovaci.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Empire_State_(The_Hoister)_LACMA_M.2008.40.1051.jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
    },
    "gallery": [
     {
-     "src": "media/history-hatteras-lighthouse-move-0.jpg",
-     "caption": "Cape Hatteras Lighthouse on its new site, photographed in 2017.",
+     "src": "media/history-empire-state-410-days-0.jpg",
+     "caption": "A worker on the Empire State frame, with the Chrysler Building behind, about 1930.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2017881574/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Workman_on_the_Framework_of_the_Empire_State_Building_-_NARA_-_518290.jpg"
      }
     },
     {
-     "src": "media/history-hatteras-lighthouse-move-1.jpg",
-     "caption": "In 1989, before the move, the ocean shows just behind the lighthouse.",
+     "src": "media/history-empire-state-410-days-1.jpg",
+     "caption": "Riveters at work on the steel frame, photographed by Lewis Hine.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.582284c/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_Tri_nytovaci.jpg"
      }
     },
     {
-     "src": "media/history-hatteras-lighthouse-move-2.jpg",
-     "caption": "The tower at its old site among the dune grass, 1989.",
+     "src": "media/history-empire-state-410-days-2.jpg",
+     "caption": "A worker rides a cable high above the city, about 1931.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.color.361646c/"
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg"
      }
     },
     {
-     "src": "media/history-hatteras-lighthouse-move-3.jpg",
-     "caption": "The lighthouse seen from the beach at sunset, 1989.",
+     "src": "media/history-empire-state-410-days-3.jpg",
+     "caption": "A worker guides a hoist line during construction, about 1931.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/pictures/collection/hh/item/nc0432.photos.101892p/"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Empire_State_(The_Hoister)_LACMA_M.2008.40.1051.jpg"
      }
     }
    ],
    "body": [
-    "In the summer of 1999, the tallest brick lighthouse in America began to travel. It did not fall, and it was not taken apart. Still standing upright, the Cape Hatteras Lighthouse crept across the sand of North Carolina's Outer Banks, a few feet at a time.",
-    "It had to go somewhere. When the tower was finished in 1870, about 1,500 feet of land lay between it and the ocean. But barrier islands do not stay put. Storms and currents push them slowly toward the mainland. By 1970, the surf was only about 120 feet away. The building that warned ships off a dangerous coast was now in danger itself. It was not only the tower at risk, either. The whole light station, with its keepers' houses and smaller buildings, stood in the path of the water.",
-    "People tried to hold back the sea. Walls of steel called groins were built to trap sand. Sand was pumped onto the beach, and sandbags were piled up. At one low point, in 1936, the government gave up on the tower and moved its light to a steel structure inland.",
-    "In 1988, the National Academy of Sciences studied ten options. Its advice sounded almost absurd: pick up the lighthouse and move it. Many local people hated the idea. They feared the old brick tower would crack or collapse on the way. Dare County fought the plan in court and lost. Engineers at North Carolina State University reviewed the study and agreed with it, and Congress began paying for the work. It was not a quick decision. Years of argument passed between the first advice and the first jack.",
-    "The tower had one strange advantage. It had never been anchored to bedrock. It rested on a mat of yellow pine timbers, soaked in fresh water, on top of packed sand. Crews from International Chimney Corporation and Expert House Movers cut the lighthouse free from its base and set it on a frame of steel. Hydraulic jacks lifted all 4,830 tons about six feet.",
-    "Then the pushing began, on June 17, 1999. Jacks shoved the tower along steel beams, five feet per push. After each push, crews reset the jacks and moved track from behind the lighthouse to the front. Sixty sensors and a weather station watched for trouble, because a tall column of brick does not forgive much tilting or twisting. Visitors came to watch a building that seemed to be going nowhere, and then noticed it had moved.",
-    "The trip took 23 days and covered 2,900 feet. On July 9, the lighthouse reached a thick new foundation of concrete, brick and rock. The keepers' houses and other buildings had already made the journey that spring. The National Park Service put the cost of the move at $11.8 million.",
-    "On November 13, 1999, the light came back on. The tower now stands roughly 1,500 feet or more from the water, about where it was in relation to the sea when it was new. The ocean has not stopped coming. The lighthouse has simply bought itself time, perhaps a century of it. The old foundation stones were not thrown away. Today they sit beside the lighthouse, arranged as a small amphitheater honoring the keepers who once climbed its stairs."
+    "In New York in 1930, a steel skeleton was climbing into the sky so fast that people could measure its progress by the week. It would become the Empire State Building. By the usual count, from the start of work in March 1930 to opening day, the great tower went up in about 410 days.",
+    "The owners had a hard deadline: May 1, 1931. The old Waldorf-Astoria hotel stood on the site, so it had to come down first. Demolition began on October 1, 1929, just weeks before the stock market crashed. Digging started in January 1930. By April, the first steel was in place.",
+    "It was also an age of height contests. In New York, builders were racing to own the tallest tower, and the new Chrysler Building had just topped out at 1,046 feet. The Empire State plan answered with a metal crown that lifted its roof to 1,250 feet. A mast rose above that. The secret was to treat a skyscraper like an assembly line that ran upward. There was no room to store anything on a busy Manhattan block. So steel arrived only as needed, about two floors' worth at a time. Each piece was marked to show which crane, called a derrick, would lift it. A beam could come off a truck and be swung into place almost at once.",
+    "Crews worked in a steady chain. Derricks raised the steel. Riveting gangs fastened it. Behind them came floors, walls and stone. Each group knew that another was right on its heels. In July 1930, the frame rose 22 stories in 22 working days.",
+    "At the busiest point, about 3,500 people worked on the job. The building used about 57,000 tons of structural steel. Some of the most famous pictures show ironworkers balanced on narrow beams with the city far below. The photographer Lewis Hine climbed up to record them. It was dangerous work, and five workers died during construction.",
+    "The pace was easy to see. Steel reached the 26th floor by late June 1930. On September 19, the frame topped out, only months after the first column went up. Trucks kept rolling in with stone, brick, cement and thousands of other pieces, each needed at its own moment.",
+    "The tower opened on May 1, 1931, right on time. There was only one problem. The Great Depression had arrived, and few companies wanted new offices. Huge stretches of the building sat empty. New Yorkers gave it a cruel nickname: the Empty State Building.",
+    "Help came from the view. People who could not rent an office could still buy a ride to the top. By one account, the observation deck was earning about as much as office rents by 1938. The building did not turn a profit for years, not until the 1940s or early 1950s, depending on who is counting.",
+    "Today it is hard to imagine New York without it. The lesson of its birth is not simply speed. The work went fast because so much was decided before each beam arrived. The hurry you see in the old photos rested on planning that no camera could capture."
    ],
    "minutes": 2,
-   "audio": "media/history-hatteras-lighthouse-move.m4a",
-   "secs": 215
+   "audio": "media/history-empire-state-410-days.m4a",
+   "secs": 223
   },
   {
-   "id": "inv-first-barcode-scan",
+   "id": "geo-akashi-bridge-kobe",
    "type": "text",
-   "category": "Inventions",
-   "title": "The Pack of Gum That Started the Beep",
-   "hook": "In 1974, a pack of Juicy Fruit became the first grocery item scanned by barcode.",
-   "year": "1949\u20131974",
-   "added": "2026-12-25",
+   "category": "Geography",
+   "title": "The Quake That Stretched a Bridge",
+   "hook": "The 1995 Kobe earthquake moved two towers and made a bridge about a meter longer.",
+   "year": "1988\u20131998",
+   "added": "2026-12-26",
    "tags": [
-    "barcode",
-    "upc",
-    "retail",
-    "ohio",
-    "laser"
+    "akashi-kaikyo",
+    "japan",
+    "kobe-earthquake",
+    "bridges",
+    "engineering"
    ],
    "sources": [
     {
-     "title": "Smithsonian Magazine: The History of the Bar Code",
-     "url": "https://www.smithsonianmag.com/innovation/history-bar-code-180956704/"
+     "title": "Wikipedia: Akashi Kaikyo Bridge",
+     "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
     },
     {
-     "title": "Smithsonian Magazine: The Supermarket Scanner",
-     "url": "https://www.smithsonianmag.com/smithsonian-institution/supermarket-scanner-changed-way-we-buy-groceries-forever-180984293/"
+     "title": "PBS Building Big: Akashi Kaikyo Bridge",
+     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/akashi_kaikyo.html"
     },
     {
-     "title": "History.com: First item scanned with a barcode",
-     "url": "https://history.com/this-day-in-history/June-26/barcode-scanner-invention-first-use"
+     "title": "Wikipedia: Shiun Maru disaster",
+     "url": "https://en.wikipedia.org/wiki/Shiun_Maru_disaster"
     },
     {
-     "title": "Marketplace: The barcode patent at 70",
-     "url": "https://marketplace.org/2022/10/07/the-inventors-of-the-now-ubiquitous-bar-code-received-a-patent-70-years-ago"
+     "title": "Wikipedia: Great Hanshin earthquake",
+     "url": "https://en.wikipedia.org/wiki/Great_Hanshin_earthquake"
     }
    ],
-   "lesson": "A good idea can arrive before the tools it needs. It may take other people, and other inventions, to make it work.",
+   "lesson": "Plans meet a moving world. When conditions change midway, measure again and adjust the design instead of pretending nothing happened.",
    "meta": {
-    "Story": "The Pack of Gum That Started the Beep",
-    "ID": "inv-first-barcode-scan",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Inventions",
+    "Story": "The Quake That Stretched a Bridge",
+    "ID": "geo-akashi-bridge-kobe",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:An_old_price_scanner_at_a_supermarket.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG); Library of Congress (https://www.loc.gov/item/2026162830/)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge_Maiko_Hyogo_Japan_(19175872663).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-akashi-bridge-kobe-0.jpg",
+     "caption": "The Akashi Kaikyo Bridge lit up at night.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge_Maiko_Hyogo_Japan_(19175872663).jpg"
+     }
+    },
+    {
+     "src": "media/geo-akashi-bridge-kobe-1.jpg",
+     "caption": "A preserved section of the Nojima Fault, which moved in the 1995 earthquake.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg"
+     }
+    },
+    {
+     "src": "media/geo-akashi-bridge-kobe-2.jpg",
+     "caption": "The bridge from the air, with Kobe beyond, 2005.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG"
+     }
+    },
+    {
+     "src": "media/geo-akashi-bridge-kobe-3.jpg",
+     "caption": "Seen from space: the bridge links Awaji Island (bottom) and Kobe.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg"
+     }
+    }
+   ],
+   "body": [
+    "On January 17, 1995, an earthquake struck near the Japanese city of Kobe, and it moved two gigantic towers standing in the sea. They belonged to a bridge that was not finished yet. When the shaking stopped, the distance it had to cross was longer than before.",
+    "The bridge was the Akashi Kaikyo, built to link Kobe on Japan's main island with Awaji Island. The strait between them is deep, busy and often windy. For years, people crossed by boat. In 1955, a ferry sank elsewhere in the Inland Sea, killing 168 people, many of them schoolchildren. Public anger helped push the government to plan safer crossings, including one here.",
+    "Construction began in 1988. The plan was enormous: a suspension bridge with a main span of about 1,990 meters, well over a mile. Its two steel towers would rise about 928 feet above the sea. By early 1995, the towers were standing, but the roadway was not yet hung between them.",
+    "Anchoring such a thing is a job of its own. At each end, the great cables are held by a huge block, and each one took about 350,000 metric tons of concrete. The deck also had to sit about 213 feet above the water so that large ships could keep passing underneath. Then the ground broke. The Kobe earthquake was a disaster that killed thousands of people and wrecked homes, roads and railways. The fault ran close to the bridge. The towers survived without serious damage, but the ground beneath them had shifted. The gap between them had grown by about a meter, or roughly three feet.",
+    "Engineers did not have to tear anything down. They adjusted the design to fit the new shape of the land. The main span became 1,991 meters, about 6,532 feet. An extra meter that no one had planned is now part of the official length.",
+    "Everything about the bridge was made for a rough neighborhood. It was designed to stand up to winds of about 180 miles per hour and very large earthquakes. An open framework under the road lets wind pass through. Inside the towers, heavy weights called tuned mass dampers swing against the motion and calm it. Its two main cables contain about 190,000 miles of wire, enough to circle Earth more than seven times.",
+    "Even ordinary weather changes it. As the day warms and cools, the deck can grow and shrink by as much as about six feet. A structure this large is never completely still, and its designers had to plan for that motion instead of fighting it.",
+    "The bridge opened on April 5, 1998, a little over three years after the quake. It had the longest central span of any suspension bridge in the world, and it held that record for about 24 years. In 2022, a new bridge in Turkey finally passed it.",
+    "Drivers can now cross the strait in minutes. Few of them can feel that extra meter. But it is there, a quiet record of the morning the land itself changed, and of builders who measured again and kept going."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-akashi-bridge-kobe.m4a",
+   "secs": 212
+  },
+  {
+   "id": "lesson-heathrow-t5",
+   "type": "text",
+   "category": "Lessons",
+   "title": "The Day Terminal 5 Lost the Bags",
+   "hook": "A gleaming new terminal opened on time. Within hours, the bags piled up.",
+   "year": "2008",
+   "added": "2026-12-26",
+   "tags": [
+    "heathrow",
+    "terminal-5",
+    "british-airways",
+    "testing",
+    "project-management"
+   ],
+   "sources": [
+    {
+     "title": "UK Parliament Transport Committee: The opening of Heathrow Terminal 5",
+     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54303.htm"
+    },
+    {
+     "title": "Transport Committee: training and testing",
+     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54304.htm"
+    },
+    {
+     "title": "Business Traveller: Terminal 5 disruption continues",
+     "url": "https://www.businesstraveller.com/news/2008/03/28/terminal-5-disruption-continues/"
+    },
+    {
+     "title": "Airport Technology: Terminal 5 feature",
+     "url": "https://www.airport-technology.com/features/feature41061/"
+    },
+    {
+     "title": "IEEE Spectrum: Thousands of bags miss flights at Terminal 5 again",
+     "url": "https://spectrum.ieee.org/thousands-of-bags-miss-flights-at-british-airways-heathrow-terminal-5-again"
+    }
+   ],
+   "lesson": "Test the whole system, including the people, under messy real conditions before opening day. Finishing the building is not the same as being ready.",
+   "meta": {
+    "Story": "The Day Terminal 5 Lost the Bags",
+    "ID": "lesson-heathrow-t5",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Lessons",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB1.JPG); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Baggage_Reclaim.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Departures.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:BA_Terminal_Heathrow_(6212176972).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/lesson-heathrow-t5-0.jpg",
+     "caption": "The Terminal 5 check-in hall with a British Airways welcome banner.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB1.JPG"
+     }
+    },
+    {
+     "src": "media/lesson-heathrow-t5-1.jpg",
+     "caption": "A baggage reclaim carousel at Terminal 5.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Baggage_Reclaim.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-heathrow-t5-2.jpg",
+     "caption": "The departures hall at Terminal 5, with rows of luggage carts.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Departures.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-heathrow-t5-3.jpg",
+     "caption": "British Airways planes parked at Terminal 5, seen from the air.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BA_Terminal_Heathrow_(6212176972).jpg"
+     }
+    }
+   ],
+   "body": [
+    "On March 27, 2008, one of the most modern airport terminals in the world opened its doors, and by the end of the day bags were piling up and flights were being cancelled. London had been waiting for Terminal 5 at Heathrow for years. It had cost about 4.3 billion pounds, and it had opened on time and on budget. On paper, it was a triumph.",
+    "British Airways was moving into the new building, with a baggage system designed to handle huge volumes of luggage. But the trouble started early. Staff had problems getting parked and through security. Some baggage handlers could not log in to the system they needed. Bags began to back up faster than people could clear them.",
+    "BA cancelled 68 flights on the first day. Some planes left without luggage. At one point, passengers could not check bags at all. The problem did not end that night. A showcase terminal had become a very public embarrassment within a matter of hours. Over the first ten days, more than 500 flights were cancelled, and about 28,000 bags failed to travel with their owners, by one widely cited count. Many suitcases had to be trucked away and sorted by hand.",
+    "For travelers, the numbers meant missed meetings, spoiled trips and long waits. The parliamentary report counted 36,584 passengers frustrated on the first day. British Airways said 23,205 bags had to be sorted by hand before they could be returned.",
+    "How could a brand new terminal fail so badly? A committee of the British Parliament investigated. It did not blame one broken part. It pointed to poor communication between the airport's owner and the airline, poor staff training, and poor testing of the systems.",
+    "The terminal had been tested. Thousands of volunteers took part in dozens of trials. But construction had run late in places, which squeezed the time to test and practice. The new chief executive of BAA, the airport's owner, also suggested that the test bags may have been too much alike. Real luggage comes in every size and shape.",
+    "Training had gaps too. One employee representative told the committee that staff got about three days to learn an area as big as Hyde Park, with little chance to practice hands on. Parts of the baggage area were still being built. British Airways later accepted that the training was not thorough enough, and that it should have delayed the move. Its chief executive called going ahead a calculated risk.",
+    "The committee concluded that the chaos could and should have been avoided. Heathrow and BA worked through the problems, and they set up closer joint teams to watch the baggage system and respond to trouble.",
+    "The lesson reaches far beyond airports. A system is more than its machines. It includes the person arriving for the first shift who needs a parking space, a password and the confidence to fix a jam. Test all of that, together, under messy real conditions, before the crowd arrives."
+   ],
+   "minutes": 2,
+   "audio": "media/lesson-heathrow-t5.m4a",
+   "secs": 213
+  },
+  {
+   "id": "prehistoric-otzi-iceman",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "The Iceman's 5,300-Year Secret",
+   "hook": "Hikers thought they had found a lost climber. He was about 5,300 years old.",
+   "year": "c. 3300 BC",
+   "added": "2026-12-26",
+   "tags": [
+    "otzi",
+    "iceman",
+    "copper-age",
+    "alps",
+    "archaeology"
+   ],
+   "sources": [
+    {
+     "title": "South Tyrol Museum of Archaeology: The discovery",
+     "url": "https://www.iceman.it/en/the-discovery/"
+    },
+    {
+     "title": "South Tyrol Museum of Archaeology: The mummy",
+     "url": "https://www.iceman.it/en/the-mummy/"
+    },
+    {
+     "title": "South Tyrol Museum of Archaeology: Research milestones",
+     "url": "https://www.iceman.it/en/the-research/milestones"
+    },
+    {
+     "title": "PBS NOVA: Who was Otzi the Iceman?",
+     "url": "https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/"
+    }
+   ],
+   "lesson": "A settled story can change when someone looks again with better tools. Keep evidence, and keep asking questions of it.",
+   "meta": {
+    "Story": "The Iceman's 5,300-Year Secret",
+    "ID": "prehistoric-otzi-iceman",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Otzi_museo.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg); Wikimedia \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg); Wikimedia \u00b7 CC BY-SA 2.5 (https://commons.wikimedia.org/wiki/File:%C3%96tzischuh_2.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/prehistoric-otzi-iceman-0.jpg",
+     "caption": "A reconstruction of the Iceman's clothing and gear.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Otzi_museo.jpg"
+     }
+    },
+    {
+     "src": "media/prehistoric-otzi-iceman-1.jpg",
+     "caption": "The find site in the \u00d6tztal Alps, marked with a red dot.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg"
+     }
+    },
+    {
+     "src": "media/prehistoric-otzi-iceman-2.jpg",
+     "caption": "A modern reconstruction of the Iceman's copper axe.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg"
+     }
+    },
+    {
+     "src": "media/prehistoric-otzi-iceman-3.jpg",
+     "caption": "A drawing of how one of the Iceman's shoes was made.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%96tzischuh_2.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On September 19, 1991, two German hikers high in the Alps spotted a body sticking out of the ice, and they thought they had found an unlucky mountaineer. Erika and Helmut Simon were about 10,500 feet up, near the border between Austria and Italy. They reported what they saw. Nobody guessed how long the man had been waiting.",
+    "Recovering him was clumsy. Bad weather and a lack of a helicopter caused delays. Workers finally freed him with ice picks on September 23. The next day, an archaeologist at the University of Innsbruck looked at the body and its belongings and said it was at least 4,000 years old. Even that was too young.",
+    "Later searches of the site turned up more. His quiver was recovered that week. In 1992, a careful excavation used steam to melt the snow and ice, and it found his fur cap. The hollow where he lay had helped protect him from the moving glacier for thousands of years.",
+    "Science now puts him at about 5,300 years old. He lived in the Copper Age. He became known as \u00d6tzi, after the \u00d6tztal Alps. A later survey showed he had been lying just inside Italy.",
+    "He was about 46 years old when he died, and fairly short and wiry. He carried a remarkable kit: a copper-bladed axe, a flint knife, a bow and a quiver holding 14 arrows. A belt pouch held small tools and two kinds of fungus, likely used to start fires and perhaps as medicine. He wore clothes and shoes made from animal hides and plant fibers, and a bearskin cap.",
+    "His skin carried 61 tattoos, mostly simple lines and crosses, made by rubbing charcoal into small cuts. Many sit near joints and worn spots, so researchers think they may have been a kind of treatment for pain. His lungs were darkened by smoke from open fires. His DNA even holds the oldest known evidence of Lyme disease.",
+    "Studies of his stomach revealed food from near the end of his life: meat from deer and ibex, a wild mountain goat, along with einkorn, an early kind of wheat. There was also a little bracken fern, which is toxic. Pollen and maple leaves found with him suggest that he died in early summer, not in the depth of winter.",
+    "The biggest surprise came in 2001, ten years after the discovery. A radiologist studying X-ray images noticed a stone arrowhead lodged in his left shoulder. It had gone in from behind and cut a major artery. \u00d6tzi had not simply frozen in a storm. He had been shot, and he likely bled to death quickly. A deep cut on his hand suggests he had been in a fight a few days earlier. Who attacked him, and why, is still unknown.",
+    "Today he rests in a cold chamber in Bolzano, Italy, kept near 21 degrees Fahrenheit and very high humidity. He has been studied for more than thirty years. The arrowhead was there the whole time. It took someone looking carefully, with new eyes, to see it."
+   ],
+   "minutes": 2,
+   "audio": "media/prehistoric-otzi-iceman.m4a",
+   "secs": 206
+  },
+  {
+   "id": "space-new-horizons-pluto",
+   "type": "text",
+   "category": "Space",
+   "title": "Nine Years to See Pluto",
+   "hook": "It flew for nine and a half years. Then Pluto showed us a heart.",
+   "year": "2006\u20132026",
+   "added": "2026-12-26",
+   "tags": [
+    "new-horizons",
+    "pluto",
+    "nasa",
+    "arrokoth",
+    "spacecraft"
+   ],
+   "sources": [
+    {
+     "title": "NASA Science: New Horizons mission",
+     "url": "https://science.nasa.gov/mission/new-horizons/"
+    },
+    {
+     "title": "NASA History: 15 years ago, New Horizons launched to Pluto",
+     "url": "https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/"
+    },
+    {
+     "title": "NASA: New Horizons wakes from hibernation (July 7, 2026)",
+     "url": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-spacecraft-wakes-from-hibernation-in-good-health/"
+    },
+    {
+     "title": "NASA image: Closer Look, Majestic Mountains and Frozen Plains",
+     "url": "https://images.nasa.gov/details/PIA19947"
+    }
+   ],
+   "lesson": "Some rewards take years of patient work before there is anything to show. Plan for the long wait, and get ready for the short moment when it pays off.",
+   "meta": {
+    "Story": "Nine Years to See Pluto",
+    "ID": "space-new-horizons-pluto",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA19952); NASA (https://images.nasa.gov/details/PIA19947); NASA (https://images.nasa.gov/details/KSC-05pd2578); NASA (https://images.nasa.gov/details/PIA21590)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
    },
    "gallery": [
     {
-     "src": "media/inv-first-barcode-scan-0.jpg",
-     "caption": "A supermarket checkout scanner and display, photographed in 2009.",
+     "src": "media/space-new-horizons-pluto-0.jpg",
+     "caption": "Pluto in enhanced color, July 14, 2015, with its bright heart-shaped region.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:An_old_price_scanner_at_a_supermarket.jpg"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA19952"
      }
     },
     {
-     "src": "media/inv-first-barcode-scan-1.jpg",
-     "caption": "A Universal Product Code: the pattern of bars that won out over the bull's-eye.",
+     "src": "media/space-new-horizons-pluto-1.jpg",
+     "caption": "Mountains, icy plains and haze layers, seen just after closest approach.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA19947"
      }
     },
     {
-     "src": "media/inv-first-barcode-scan-2.jpg",
-     "caption": "A later price checker for shoppers, with its laser window.",
+     "src": "media/space-new-horizons-pluto-2.jpg",
+     "caption": "Workers guide New Horizons before launch at Kennedy Space Center.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Barcode_scanner_for_customers_(supermarket).JPG"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-05pd2578"
      }
     },
     {
-     "src": "media/inv-first-barcode-scan-3.jpg",
-     "caption": "Groceries waiting at a checkout in 1980, when most stores still lacked scanners.",
+     "src": "media/space-new-horizons-pluto-3.jpg",
+     "caption": "Looking back: sunlight rings Pluto's hazy atmosphere in blue.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2026162830/"
-     }
-    }
-   ],
-   "body": [
-    "At about one minute past eight on the morning of June 26, 1974, a cashier in Troy, Ohio, passed a pack of chewing gum over a window in the checkout counter. A laser read a small block of stripes. There was no need to type anything. The price appeared. It was the first grocery item ever sold by scanning a Universal Product Code.",
-    "The cashier was Sharon Buchanan. The customer was Clyde Dawson, who led research for Marsh Supermarkets. The gum was Wrigley's Juicy Fruit. It was a tiny sale, and it had been a quarter of a century in the making.",
-    "The story begins in 1949, on a beach in Miami. A young engineering graduate named Joseph Woodland had been puzzling over how a store could capture information about a product automatically. He thought about Morse code, with its dots and dashes. Sitting in the sand, he drew lines with his fingers and saw that dots and dashes could be stretched into wide and narrow stripes.",
-    "Woodland and his partner, Bernard Silver, applied for a patent that year. It was granted in 1952. Their design did not look like today's barcode. It was a bull's-eye, a set of circles inside one another, so it could be read from any direction. It was a clever answer to a problem that shoppers did not yet know they had.",
-    "There was one big problem. The world did not yet have a practical way to read it. The laser was not unveiled until 1960, and computers were still large and costly. The idea waited.",
-    "By the 1970s, grocers were ready. Cashiers typed every price by hand, and lines were slow. Mistakes were easy to make, and stores had only a rough idea of what was leaving their shelves. An industry committee set out to choose one code that every product could carry. The Kroger chain tested a bull's-eye version in Cincinnati. But round codes tended to smear during printing. In 1973, the committee chose a rectangle of vertical bars, designed by IBM engineer George Laurer. A smear running along the bars did far less harm. The new mark was small, cheap to print and easy for a machine to read. Food makers could add it to their packages, and stores everywhere could use the same number for the same item.",
-    "Marsh installed ten new scanners at about $4,000 each. Even after that first beep, success was not certain. Some shoppers feared stores would cheat them on prices. By the end of the 1970s, only about one store in a hundred had scanners. Then the savings in time and record keeping won out. About ten years later, more than half of American grocery stores were scanning.",
-    "Woodland lived to see his sand drawing spread around the world. He received the National Medal of Technology in 1992 and died in 2012, at age 91. As for the famous gum, the Smithsonian never got the original pack. The one it displayed was a copy. The real change was never the gum. It was the quiet beep that followed it."
-   ],
-   "minutes": 2,
-   "audio": "media/inv-first-barcode-scan.m4a",
-   "secs": 170
-  },
-  {
-   "id": "med-laennec-stethoscope",
-   "type": "text",
-   "category": "Medicine",
-   "title": "The Doctor Who Rolled Up Some Paper",
-   "hook": "A shy moment in a Paris hospital led to medicine's most familiar tool.",
-   "year": "1816\u20131826",
-   "added": "2026-12-25",
-   "tags": [
-    "stethoscope",
-    "laennec",
-    "paris",
-    "medical-history",
-    "invention"
-   ],
-   "sources": [
-    {
-     "title": "PubMed Central: Laennec and the stethoscope",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570491"
-    },
-    {
-     "title": "PBS NewsHour: A curious inspiration for the first stethoscope",
-     "url": "https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope"
-    },
-    {
-     "title": "University of Washington: history of heart examination",
-     "url": "https://depts.washington.edu/physdx/heart/history.html"
-    }
-   ],
-   "lesson": "An awkward problem can be worth a second look. Working around it may reveal something better than the old method.",
-   "meta": {
-    "Story": "The Doctor Who Rolled Up Some Paper",
-    "ID": "med-laennec-stethoscope",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_of_1819_Wellcome_M0016400.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014332EA.jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014344EA.jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
-   },
-   "gallery": [
-    {
-     "src": "media/med-laennec-stethoscope-0.jpg",
-     "caption": "A later painting shows Laennec listening to a patient, stethoscope in hand.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg"
-     }
-    },
-    {
-     "src": "media/med-laennec-stethoscope-1.jpg",
-     "caption": "Drawings of Laennec's wooden stethoscope designs, taken apart and in section.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_of_1819_Wellcome_M0016400.jpg"
-     }
-    },
-    {
-     "src": "media/med-laennec-stethoscope-2.jpg",
-     "caption": "A one-ear wooden stethoscope from the 1800s.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014332EA.jpg"
-     }
-    },
-    {
-     "src": "media/med-laennec-stethoscope-3.jpg",
-     "caption": "Another one-ear stethoscope, with its parts separated.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Monaural_stethoscope._Wellcome_M0014344EA.jpg"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA21590"
      }
     }
    ],
    "body": [
-    "In the fall of 1816, a doctor in Paris faced an awkward problem. A young woman had come to him with signs of heart disease, and he needed to hear what was going on inside her chest. The usual method was to press his ear against it. Ren\u00e9 Laennec did not want to do that.",
-    "Listening with the ear was an old practice, going back to the ancient Greeks. It had real limits. Sounds could be faint or muffled, especially in heavy patients. Many patients were not very clean. And with women, modesty made it uncomfortable for everyone. Doctors could also tap on the chest and listen to the echo, a skill Laennec was good at. But tapping could only tell them so much.",
-    "Laennec, who had just become a senior physician at the Necker Hospital, tried something else. He rolled sheets of paper into a tight cylinder, set one end on her chest and put his ear to the other. He was surprised and delighted. The heartbeat came through more clearly than he had ever heard it with his ear alone.",
-    "A popular story says he got the idea from watching children in the courtyard of the Louvre, scratching one end of a long piece of wood while another listened at the far end. It may or may not be true. Either way, he understood that a solid or hollow object could carry sound. A rolled quire of paper was simply the nearest thing to hand.",
-    "He kept experimenting. Paper gave way to wood, and the final model was a simple hollow tube about a foot long. He named it from the Greek words for chest and observe: the stethoscope.",
-    "The gadget was only half the achievement. Laennec spent the next few years listening to patients and comparing what he heard with what was later found in their bodies after death. A crackle, a gurgle or a murmur began to point to a particular disease. Slowly, a doctor could read the inside of a living chest without opening it. He described the sounds of the heart and its murmurs, and helped tell apart several lung illnesses that had been easy to confuse. In August 1819, he published the results in two volumes. The book cost 13 francs. For three francs more, a buyer could get a stethoscope with it.",
-    "At first, not many people noticed. But the book was translated into English in 1821, and over time doctors took up the tube. Later inventors added a second earpiece. An early version in 1843 used lead pipes. In the 1850s, George Cammann built one with flexible tubing, much closer to the stethoscope we know.",
-    "Laennec did not live to see that. He died of tuberculosis in 1826, at only 45, a disease whose sounds he had helped doctors recognize. In his will, he left his stethoscope to his nephew and called it the best part of his legacy. Two centuries later, it is still the first thing many people picture when they think of a doctor."
+    "For 85 years, Pluto was little more than a point of light. Clyde Tombaugh discovered it in 1930. Telescopes could tell us it was there, far out past Neptune, but not what its ground looked like. Even the best pictures showed only a blurry dot with faint patches. To find out, someone had to go.",
+    "On January 19, 2006, an Atlas V rocket lifted off from Florida carrying a spacecraft called New Horizons. It left Earth at about 36,000 miles per hour, the fastest launch of its time. Even at that speed, the trip to Pluto would take about nine and a half years. The team had to build a machine that could coast through the cold for nearly a decade and still work perfectly on one particular day.",
+    "There would be no second chance. New Horizons was moving far too fast to stop or go into orbit. It would sweep past Pluto once and keep going. And it was so far away that a radio message out and back took about nine hours. Nobody could steer it through the big moment in real time. The spacecraft had to follow its instructions on its own.",
+    "On July 14, 2015, it passed about 4,800 miles above the surface. When the pictures arrived, Pluto was not a dull frozen ball. A huge bright region shaped like a heart spread across one side. Part of it, now called Sputnik Planitia, is a glacier of frozen nitrogen about 600 miles wide.",
+    "There was more. Mountains rose as high as 11,000 feet beside smooth icy plains. Looking back toward the Sun, the cameras caught more than a dozen layers of haze in Pluto's thin atmosphere. A small, distant world turned out to have weather, moving ice, and a complicated story of its own.",
+    "The data came home slowly. From that distance, sending everything from a few busy days took about 15 months. Scientists waited as the pictures and measurements trickled in, a little at a time.",
+    "Then New Horizons went on. On January 1, 2019, it flew about 2,200 miles from a small object in the Kuiper Belt, the ring of icy bodies beyond Neptune. Now called Arrokoth, it is about 22 miles long and shaped something like a snowman. NASA calls it the most distant object ever explored up close.",
+    "The traveler is still working. To save effort, it spends long stretches in hibernation, sending a short weekly signal about its health. In June 2026, it woke from a record 321-day sleep, about 5.9 billion miles from Earth. Its message took almost nine hours to arrive. Every report during the long nap had been green, and three instruments had kept collecting data the whole time.",
+    "Think about what that means. A spacecraft launched in 2006, designed for one quick pass, was still answering twenty years later. The heart on Pluto was there all along. It only took someone willing to wait nine and a half years to see it."
    ],
    "minutes": 2,
-   "audio": "media/med-laennec-stethoscope.m4a",
-   "secs": 196
-  },
-  {
-   "id": "animal-cicadas-2024",
-   "type": "text",
-   "category": "Animals",
-   "title": "The Cicada Reunion 221 Years in the Making",
-   "hook": "In 2024, two buried armies of cicadas surfaced together for the first time since 1803.",
-   "year": "2024",
-   "added": "2026-12-25",
-   "tags": [
-    "cicadas",
-    "insects",
-    "illinois",
-    "prime-numbers",
-    "nature"
-   ],
-   "sources": [
-    {
-     "title": "University of Illinois Extension: Periodical cicadas in Illinois, 2024",
-     "url": "https://extension.illinois.edu/blogs/good-growing/2024-02-22-cicadas-are-coming-periodical-cicadas-illinois-2024"
-    },
-    {
-     "title": "Texas A&M: April's cicada double emergence",
-     "url": "https://stories.tamu.edu/news/2024/03/21/what-you-should-know-about-aprils-cicada-double-emergence/"
-    },
-    {
-     "title": "PNAS via PubMed Central: prime-numbered cicada cycles",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690011"
-    }
-   ],
-   "lesson": "Some patterns only show up if you watch for a very long time. A tidy explanation can still be a hypothesis waiting to be tested.",
-   "meta": {
-    "Story": "The Cicada Reunion 221 Years in the Making",
-    "ID": "animal-cicadas-2024",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Animals",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Magicicada_species.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Periodical_Cicada_(34795762446).jpg); Wikimedia \u00b7 CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Magicicada_septendecim-female_ventral.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Snodgrass_Magicicada_septendecim.jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
-   },
-   "gallery": [
-    {
-     "src": "media/animal-cicadas-2024-0.jpg",
-     "caption": "A 17-year cicada of Brood XIII, photographed in Lisle, Illinois, in 2007.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Magicicada_species.jpg"
-     }
-    },
-    {
-     "src": "media/animal-cicadas-2024-1.jpg",
-     "caption": "A periodical cicada straggler from another group, Brood X, in Washington, D.C.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Periodical_Cicada_(34795762446).jpg"
-     }
-    },
-    {
-     "src": "media/animal-cicadas-2024-2.jpg",
-     "caption": "A female Brood XIII cicada clinging to a twig in Naperville, Illinois.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Magicicada_septendecim-female_ventral.jpg"
-     }
-    },
-    {
-     "src": "media/animal-cicadas-2024-3.jpg",
-     "caption": "A periodical cicada painted by the entomologist R. E. Snodgrass.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Snodgrass_Magicicada_septendecim.jpg"
-     }
-    }
-   ],
-   "body": [
-    "In the spring of 2024, the ground in parts of the United States began to open. Small, round holes appeared under trees. Out climbed insects that had not seen daylight in years, by the millions. Soon the trees were roaring. Sidewalks were littered with empty brown shells. For some people it was a nuisance. For scientists, and for anyone curious about nature's clocks, it was a rare event.",
-    "These were periodical cicadas. They are not locusts, which are a kind of grasshopper. A young cicada, called a nymph, spends nearly its whole life underground, feeding on tree roots. Then, on a strict schedule, a whole generation comes up at once. For years at a time, you might walk over them and never know they were there. Scientists call each of these generations a brood.",
-    "In 2024, two broods kept the same appointment. Brood XIII, on a 17-year cycle, appeared mostly in the upper Midwest, including northern Illinois. Brood XIX, on a 13-year cycle, rose across the South and up into southern Illinois. They had not emerged in the same spring since 1803, when Thomas Jefferson was president.",
-    "It was not one giant mixed swarm. Their ranges are mostly separate, and the places where they might meet are limited, mainly around Springfield in central Illinois. Still, one state got to host both. Brood XIII is made up of three species, and Brood XIX of four.",
-    "The signal to emerge comes from the soil. When the ground eight inches down warms to about 64 degrees, the nymphs start to climb. They shed their skins on trunks and fence posts, and the males begin to call. A chorus can top 90 decibels. The adults have only a few weeks to mate. Each female can lay around 500 or 600 eggs, and then the whole noisy crowd is gone. The next generation hatches, drops to the ground, burrows in and starts the long count again. Their egg-laying can damage small branches, but cicadas are no threat to people.",
-    "Why come out all at once? One strong idea is safety in numbers. Birds and other animals feast on them, but there are far too many to eat. In 1956, scientists near Chicago estimated as many as a million cicadas on a single acre in one floodplain forest. A hungry bird can only eat so much. By arriving together, the cicadas make sure that plenty survive.",
-    "And why 13 and 17? Both are prime numbers, which cannot be divided evenly by anything but one and themselves. One hypothesis says this helps broods with different schedules avoid meeting often, so they rarely interbreed and muddle their timing. Computer models support the idea, but it is still an explanation under study, not a proven fact.",
-    "The math also explains the long wait. Multiply 13 by 17 and you get 221. The next time these two broods surface together should be the year 2245. No one who heard them in 2024 will hear that reunion. Perhaps their distant descendants will."
-   ],
-   "minutes": 2,
-   "audio": "media/animal-cicadas-2024.m4a",
-   "secs": 176
-  },
-  {
-   "id": "chicago-deep-tunnel",
-   "type": "text",
-   "category": "Chicago",
-   "title": "The Giant Tunnel Under Chicago",
-   "hook": "Chicago dug 110 miles of tunnels to hold its dirty water. The rain kept coming.",
-   "year": "1972\u2013today",
-   "added": "2026-12-25",
-   "tags": [
-    "chicago",
-    "deep-tunnel",
-    "sewers",
-    "flooding",
-    "engineering"
-   ],
-   "sources": [
-    {
-     "title": "MWRD: TARP fact sheet",
-     "url": "https://mwrd.org/sites/default/files/documents/FactSheet_TARP_230508.pdf"
-    },
-    {
-     "title": "MWRD: TARP at 50",
-     "url": "https://www.mwrd.org/news/tarp-50-how-one-worlds-largest-public-works-projects-water-has-protected-chicago-region"
-    },
-    {
-     "title": "WBEZ: raw sewage and the Deep Tunnel, October 2026",
-     "url": "https://wbez.org/environment/2026/10/30/raw-sewage-chicago-river-deep-tunnel-storms-climate-change"
-    },
-    {
-     "title": "Chicago Sun-Times: Chicago's 50-year battle with flooding",
-     "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/22/chicago-flooding-weather-deep-tunnel-river-sewage-metropolitan-water-reclamation-district-climate-change"
-    }
-   ],
-   "lesson": "A huge project can do a great deal of good and still not finish the job. Conditions change while you build.",
-   "meta": {
-    "Story": "The Giant Tunnel Under Chicago",
-    "ID": "chicago-deep-tunnel",
-    "Version": "v1 \u00b7 Dec 25, 2026",
-    "Type": "Article + gallery \u00b7 Chicago",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Thornton_Quarry_(27407239659).jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Thornton_Quarry.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:70cso_(4086346596).jpg)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
-   },
-   "gallery": [
-    {
-     "src": "media/chicago-deep-tunnel-0.jpg",
-     "caption": "Thornton Quarry from the air. A huge reservoir for the Deep Tunnel was built at this quarry.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry_(27407239659).jpg"
-     }
-    },
-    {
-     "src": "media/chicago-deep-tunnel-1.jpg",
-     "caption": "The North Branch of the Chicago River winds through the city, seen from the air.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River.jpg"
-     }
-    },
-    {
-     "src": "media/chicago-deep-tunnel-2.jpg",
-     "caption": "Thornton Quarry seen from directly overhead by the U.S. Geological Survey.",
-     "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Thornton_Quarry.jpg"
-     }
-    },
-    {
-     "src": "media/chicago-deep-tunnel-3.jpg",
-     "caption": "A combined sewer overflow outfall in Massachusetts, the kind of discharge the tunnels limit.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:70cso_(4086346596).jpg"
-     }
-    }
-   ],
-   "body": [
-    "Far below the streets of Chicago and its suburbs, there are tunnels big enough in places to swallow a three-story house. Most days, you would never guess they exist. After a hard rain, they fill with a mix of stormwater and sewage. It is one of the largest public works projects of its kind, and it has been under construction for about half a century.",
-    "The problem began with the pipes. In much of the area, one sewer carries both waste from homes and rain from streets. When a storm arrives, those pipes can overflow. By the 1960s, sewage was spilling into local rivers more than 100 days a year, and basements and streets kept flooding. Chicago had already reversed the flow of its river around 1900 to protect Lake Michigan. That did not stop dirty water from piling up during storms.",
-    "Engineers weighed many ideas. The winner was bold: instead of tearing up the city to lay new sewers, dig underneath it. Huge tunnels would catch the overflow and hold it until treatment plants could clean it. The plan was adopted in 1972, and digging began in 1975. Its official name is the Tunnel and Reservoir Plan. Nearly everyone calls it the Deep Tunnel. The idea is simple. When sewers are too full, the extra water drops down shafts into the rock instead of spilling into a river. Later, when the storm has passed, pumps lift it back up for cleaning.",
-    "The tunnels run roughly 150 to 300 feet down, and the biggest are about 35 feet across. The first stretch went into service in 1981. The tunnel system was finished in 2006, about 110 miles of it. Tunnels alone could not hold a great storm, so the second part of the plan added reservoirs, giant basins that take the overflow. Majewski opened in 1998, Thornton in 2015 and the first stage of McCook in 2017.",
-    "It has done a great deal. The Metropolitan Water Reclamation District says the tunnels cut pollution from sewer overflows by 85 percent. Over five decades, the system has captured more than a trillion gallons of combined sewage that might otherwise have reached waterways or backed up. Much of the benefit is invisible: the flood that did not happen, the sewage that never reached a riverbank.",
-    "But it has not ended flooding. Chicago's local sewers were designed for only about 2 inches of rain before trouble is likely, and storms now sometimes drop far more. In 2026, the big Thornton Reservoir filled for the first time. McCook filled ten times. Billions of gallons of untreated sewage still poured into the Chicago River.",
-    "More room is coming. McCook is being expanded to hold 10 billion gallons, but the target date has slipped from 2029 to 2032. The bill is large too: almost $4 billion so far, by one recent newspaper count.",
-    "So the Deep Tunnel is neither a failure nor a cure. It is a vast piece of hidden plumbing that keeps an enormous amount of filth out of the water. The question Chicago faces now is what else it needs to build, or plant, or change, when the rain outgrows the plan."
-   ],
-   "minutes": 2,
-   "audio": "media/chicago-deep-tunnel.m4a",
-   "secs": 222
+   "audio": "media/space-new-horizons-pluto.m4a",
+   "secs": 168
   }
  ]
 }

@@ -1,0 +1,64 @@
+{
+  "id": "book-tipping-point-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Stickiness Factor",
+  "hook": "A message can reach everyone and still slide right off. Small changes may make it stay.",
+  "year": "2000",
+  "added": "2026-12-26",
+  "tags": [
+    "communication",
+    "memory",
+    "television",
+    "children",
+    "education",
+    "ideas"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
+    },
+    {
+      "title": "Why Blue's Clues repeated episodes (Mental Floss)",
+      "url": "https://www.mentalfloss.com/entertainment/tv/why-blues-clues-repeated-same-episode-five-days"
+    },
+    {
+      "title": "Crawley, repeated viewing of Blue's Clues (UMass thesis)",
+      "url": "https://core.ac.uk/download/32440728.pdf"
+    },
+    {
+      "title": "Research on preschool TV viewing (University of South Carolina)",
+      "url": "https://jerlab.sc.edu/wp-content/uploads/2018/07/ACDB2004.pdf"
+    },
+    {
+      "title": "Sesame Street research (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sesame_Street_research"
+    }
+  ],
+  "claims": [
+    "Edward Palmer's distractor method for Sesame Street (https://en.wikipedia.org/wiki/Sesame_Street_research)",
+    "Daniel Anderson suggested repeating the same Blue's Clues episode for five days (https://www.mentalfloss.com/entertainment/tv/why-blues-clues-repeated-same-episode-five-days)",
+    "In a study of five daily viewings, 3 and 4 year olds' attention stayed roughly steady and 5 year olds' attention dropped (https://core.ac.uk/download/32440728.pdf)",
+    "Children's overt interaction increased with repetition (https://jerlab.sc.edu/wp-content/uploads/2018/07/ACDB2004.pdf)"
+  ],
+  "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "The Stickiness Factor",
+  "story": "Gladwell's second ingredient is stickiness. Reaching people is not enough. The message has to lodge in memory and, ideally, change what someone does. An advertisement can be seen by millions and forgotten by lunch.\n\nHis surprising point is that stickiness often depends on small, practical details, not on volume or brilliance. A clearer layout, a concrete instruction or a chance to take part can matter more than a bigger budget. You find these details by testing, because creators are often poor judges of what their audience actually absorbs.\n\nChildren's television is his showcase. The makers of Sesame Street studied young viewers closely. The researcher Edward Palmer used a simple tool called the distractor: a child watched the program while a slide show changed nearby, and observers noted when eyes drifted. Segments that lost attention could be reworked.\n\nThe strength of this approach is its humility. Watch real people, see where they lose the thread and change one thing.\n\nThere are limits. Attention is not the same as understanding, and understanding is not the same as changed behavior. Something can be very memorable and also false, as any rumor shows. A feature that holds one age group may bore another. \"Stickiness\" can also become a circular label, applied after the fact to whatever happened to succeed. It is most useful when you decide beforehand what you want people to remember or do, then measure that.\n\nUsed to teach a safety step, it helps. Used to keep people scrolling against their own interest, the same skill deserves suspicion.",
+  "lesson": "Don't assume a message landed. Test it on a real person, find where they drift and fix that spot.",
+  "try": "Explain an idea to someone, then ask them to repeat it an hour later. Rewrite what got lost.",
+  "art": "tipping-point/stick",
+  "anecdote": {
+    "title": "The same episode, five days running",
+    "fromBook": true,
+    "text": "When Nickelodeon developed Blue's Clues in the 1990s, its creators built a slow, friendly puzzle. A host searched for paw prints, spoke straight to the camera and then waited for viewers to answer.\n\nThey also made a choice that sounded odd for television. The same episode would air five days in a row. The child psychologist Daniel Anderson had suggested it, expecting preschoolers to grow comfortable with the game and join in more as they learned it.\n\nAdults might expect boredom. Research by Anderson's group, showing one episode on five consecutive days, found a more interesting picture. Children talked to the screen, pointed and reacted more as the week went on. Attention held fairly steady among three- and four-year-olds. It did slip among five-year-olds, who may have mastered the material sooner.\n\nGladwell uses the show to argue that repetition and participation can make learning stick. A child who already knows the answer gets to be the expert and shout it out.\n\nThe lesson has bounds. It concerns young children and a program carefully designed to be replayed. Playing the same sales pitch to adults five times may simply annoy them. What carries over is the habit of testing with the actual audience instead of guessing what will bore them."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

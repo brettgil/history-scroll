@@ -1,0 +1,54 @@
+{
+  "id": "book-48-laws-32",
+  "type": "idea",
+  "category": "Books",
+  "title": "Sell the Dream",
+  "hook": "Greene says people pay for hope more readily than for truth. Scammers agree.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "fraud",
+    "alchemy",
+    "venice",
+    "germany",
+    "money"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 32 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-32-play-to-peoples-fantasies/"
+    },
+    {
+      "title": "Marco Bragadino (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marco_Bragadino"
+    }
+  ],
+  "claims": [
+    "Law 32 advises offering attractive fantasies and keeping them vague, and names Bragadino (https://www.shortform.com/blog/48-laws-of-power-law-32-play-to-peoples-fantasies/)",
+    "Born about 1545, probably as Mamugna; posed as son of Bragadin; Florence; invited to Venice November 26, 1589; left April 1590; Bavaria August 1590; beheaded in Munich April 26, 1591 (https://en.wikipedia.org/wiki/Marco_Bragadino)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 32,
+    "of": 48
+  },
+  "idea": "Sell the Dream",
+  "story": "The thirty-second law says the truth is often dull or unwelcome, and that anyone who offers a bright fantasy will find an eager audience. Greene points to the dreams that sell best: sudden fortune, a fresh start, adventure, harmony, the return of something lost. He advises keeping the fantasy hazy and slightly out of reach, so it never has to be tested.\n\nThe observation is sound. Hope is strongest when life is hard. A person in debt is more likely to hear out a sure-thing investment. A sick person may try a miracle cure. The wish does part of the seller's work, because checking too closely would mean giving it up. Doubt feels like throwing away the one way out.\n\nAs advice, though, this is close to a description of fraud. Taking money for a result you know cannot happen harms people who can often least afford it. It also has a built-in weakness. Sooner or later someone asks for delivery, and the vaguer the dream, the angrier the awakening.\n\nThere is an honest cousin. Good leaders describe a better future to make hard work feel worthwhile. An architect's drawing or a founder's pitch asks people to imagine what does not yet exist. The difference lies in saying plainly what is hoped, what is known, what it will cost and what could go wrong.\n\nWhen an offer makes you feel that your troubles are about to vanish, slow down. Ask how it works, ask for proof you can check yourself and ask someone who wants nothing from you.",
+  "lesson": "The stronger your wish, the harder you should check. Honest visions come with costs and risks stated, not only the happy ending.",
+  "try": "Before paying for any big promise, ask one disinterested person to look for the catch.",
+  "art": "48-laws/law-32",
+  "anecdote": {
+    "title": "The man who would make Venice rich",
+    "fromBook": true,
+    "text": "Marco Bragadino was born around 1545, probably under the name Mamugna. He presented himself as the illegitimate son of a Venetian commander famous for his brutal death at the hands of the Turks, a borrowed pedigree that opened doors. His real specialty was alchemy, the promise of making gold.\n\nHe had already spent time in Florence offering wonders to the grand duchess. Later, having fled debts and a monastery, he again found powerful believers. In November 1589 Venice welcomed him as an official guest. The republic was past its richest days, and a source of endless gold was an attractive thought.\n\nThe gold did not appear in any serious quantity. By April 1590 he had left the city. That August he reached Bavaria, where Duke William V was burdened with debt. Bragadino offered to solve that, and to cure the duke's headaches too.\n\nPatience ran out again. On April 26, 1591, on the duke's order, he was beheaded in Munich. Some popular retellings say he was hanged; the biographical record says beheaded.\n\nHis dupes were not simple people. They were rulers with advisers, who badly wanted the thing he described. Greene presents Bragadino as a master of fantasy. The end of the story is a reminder of where that craft led him."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

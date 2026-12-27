@@ -1,0 +1,59 @@
+{
+  "id": "book-48-laws-28",
+  "type": "idea",
+  "category": "Books",
+  "title": "Act Boldly or Not at All",
+  "hook": "Hesitation shows. Greene says a confident move often gets further than a careful half-step.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "confidence",
+    "satire",
+    "italy",
+    "renaissance",
+    "writing"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 28 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-28-enter-action-with-boldness/"
+    },
+    {
+      "title": "Pietro Aretino (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Aretino"
+    },
+    {
+      "title": "Hanno the elephant (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hanno_(elephant)"
+    }
+  ],
+  "claims": [
+    "Law 28 advises acting without hesitation, even lying boldly, and names Aretino's elephant pamphlet (https://www.shortform.com/blog/48-laws-of-power-law-28-enter-action-with-boldness/)",
+    "Hanno died in June 1516; the mock will made Aretino's name (https://en.wikipedia.org/wiki/Hanno_(elephant))",
+    "Aretino fled Rome, survived a 1525 assassination attempt, settled in Venice in 1527, was pensioned by both Francis I and Charles V, and was known for extortion (https://en.wikipedia.org/wiki/Pietro_Aretino)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 28,
+    "of": 48
+  },
+  "idea": "Act Boldly or Not at All",
+  "story": "Law twenty-eight is about nerve. If you doubt what you are about to do, Greene argues, others will sense it, and your doubt becomes their opening. A timid request invites a smaller offer. A half-hearted push invites resistance. A confident move can carry people along before they have thought of objections, and it draws the attention that helps power grow.\n\nHis examples of boldness are not all admirable. He praises the audacious bluff and even the big lie, on the theory that few people expect anyone to invent something so large. Here the advice crosses a clear line. A bold falsehood is still a falsehood, and confidence is the basic tool of the swindler. It can also collapse all at once when someone checks.\n\nThere is a fair version. Many people undersell themselves. They apologize before asking for a raise, bury a good idea under qualifiers or wait for permission nobody needs to give. Saying what you want, plainly and without shrinking, is honest and often effective.\n\nBoldness also has a price. It makes enemies, and it leaves little room to back away. Greene himself notes that it should be used as a tool, not worn all day. Confidence that outruns knowledge is how expensive mistakes get made. Other people may end up paying for them too.\n\nA sensible rule is to do your doubting early. Check the facts, weigh the risks and ask for criticism while you can still change course. Once you have decided on something honest, carry it out fully.",
+  "lesson": "Confidence helps a sound case get heard, but it cannot rescue a false one. Do your doubting before you act, then commit.",
+  "try": "Make one request you have been softening. State it in a single clear sentence, with no apology in front.",
+  "art": "48-laws/law-28",
+  "anecdote": {
+    "title": "The elephant's last will",
+    "fromBook": true,
+    "text": "In 1516 Rome lost a celebrity. Hanno, a white elephant given to Pope Leo X by the king of Portugal, fell ill and died. The pope was fond of the animal and was at its side.\n\nSoon a mock document was making the rounds: the last will and testament of the elephant. In it the dead beast handed out parts of its body to leading figures of the city, each gift a jab at the recipient's vices. The targets included powerful churchmen and the pope himself. The author is generally identified as Pietro Aretino, a young, little-known newcomer from Arezzo.\n\nInsulting the most powerful people in town could easily have ended him. Instead, it made his name. Rome enjoyed the wit, and he went on to find patrons, including members of the Medici family.\n\nHis boldness did not stay charming. Scandalous verses forced him to leave Rome for a time, and in 1525 he survived an attempt on his life. He settled in Venice and became known as the Scourge of Princes. Both King Francis I of France and Emperor Charles V paid him pensions. Much of his income depended on fear of what he might write, and historians have called parts of it plain extortion.\n\nSo the story shows both sides. Daring can lift an unknown into view. Used as a threat, it turns into something much uglier."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}
