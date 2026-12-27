@@ -1,0 +1,59 @@
+{
+ "id": "book-48-laws-39",
+ "type": "idea",
+ "category": "Books",
+ "title": "Stir Up Waters to Catch Fish",
+ "hook": "Greene says whoever loses their temper first has handed you the advantage.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "self-control",
+  "napoleon",
+  "anger",
+  "diplomacy",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 39 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-39-stir-up-waters-to-catch-fish/"
+  },
+  {
+   "title": "Talleyrand (Larousse, in French)",
+   "url": "https://www.larousse.fr/encyclopedie/personnage/Charles_Maurice_de_Talleyrand-P%C3%A9rigord/145853"
+  },
+  {
+   "title": "Charles Maurice de Talleyrand-Périgord (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Charles_Maurice_de_Talleyrand-P%C3%A9rigord"
+  }
+ ],
+ "claims": [
+  "Greene's Law 39 advises staying calm while provoking opponents, and presents Napoleon's outburst at Talleyrand as a sign of decline (https://www.shortform.com/blog/48-laws-of-power-law-39-stir-up-waters-to-catch-fish/)",
+  "In January 1809 Napoleon publicly humiliated Talleyrand at the Tuileries; Talleyrand lost the title of grand chamberlain, was left ill with emotion, and then sold French military information to Austria (https://www.larousse.fr/encyclopedie/personnage/Charles_Maurice_de_Talleyrand-P%C3%A9rigord/145853)",
+  "Talleyrand had worked against Napoleon at Erfurt in 1808, took money from Austria and Russia, and reportedly remarked that it was a pity so great a man had been so badly brought up (https://en.wikipedia.org/wiki/Charles_Maurice_de_Talleyrand-P%C3%A9rigord)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 39,
+  "of": 48
+ },
+ "idea": "Stir Up Waters to Catch Fish",
+ "story": "Greene's thirty-ninth law is about temper. An angry person, in his view, has lost control. They speak before thinking, show what frightens or wounds them, and look weak to everyone watching. The calm person keeps the ability to choose.\n\nSo the law has two halves. First, stay cool. When someone rages at you, remember that the outburst often comes from helplessness or old grievances more than from anything you did. Do not catch the mood. Second, and this is the darker half, Greene advises stirring up your rivals. Find the point of pride that stings, press it, and let them act foolishly.\n\nThe first half is sound and very old. Waiting before you answer costs little and saves a great deal. A manager who stays level during a shouting match often ends up with the room's trust, whether or not they planned it.\n\nThe second half is where the trouble starts. Deliberately baiting people is manipulation, and it can turn a disagreement into a feud. You cannot control what a provoked person does next. They may not blunder. They may simply hit back, harder than you expected, and remember it for years. Greene himself warns against stirring a fight you cannot manage.\n\nCalm also has limits. Some anger is a fair signal that something is wrong, and treating it as only a weakness means missing the message. The useful question is not how to use the other person's fury. It is what you want to be true when the shouting stops, and which reply gets you there.",
+ "lesson": "Keeping your temper protects your judgment. Provoking other people to lose theirs is a gamble that damages trust and can easily rebound.",
+ "try": "Next time a message angers you, wait an hour, then answer only the factual point in it.",
+ "art": "48-laws/law-39",
+ "anecdote": {
+  "title": "Napoleon loses his temper",
+  "fromBook": true,
+  "text": "In January 1809, Napoleon had rushed back to Paris from his war in Spain. He had heard that Talleyrand, once his foreign minister, was quietly talking with Joseph Fouché, the police chief. The two old rivals had been discussing who might rule if something happened to the emperor, who had no legitimate heir.\n\nAt the Tuileries palace, in front of other officials, Napoleon tore into Talleyrand. He insulted him at length and said he could break him like glass, though it was not worth the trouble. Talleyrand took it without answering back. Afterward he is said to have remarked that it was a pity so great a man had such bad manners.\n\nGreene treats the scene as a turning point: the calm man wins, and the emperor's rage shows that his grip is slipping.\n\nThe record is more tangled. Napoleon was not wrong to be suspicious. Talleyrand had already undermined him in private talks with the Russian tsar in 1808. Talleyrand also did not stay as untouched as the legend suggests. One French account says the scene left him ill. He lost his court title of grand chamberlain, and he went on to sell French military secrets to Austria.\n\nNapoleon's fall came years later and had many causes, above all war. The outburst did not bring it about. It did show a ruler humiliating a dangerous man while leaving him free to act."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

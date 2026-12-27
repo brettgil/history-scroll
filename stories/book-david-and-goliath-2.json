@@ -1,0 +1,60 @@
+{
+ "id": "book-david-and-goliath-2",
+ "type": "idea",
+ "category": "Books",
+ "title": "The Inverted U",
+ "hook": "More of a good thing helps, until it stops helping. Gladwell even says it of small classes.",
+ "year": "2013",
+ "added": "2026-12-26",
+ "tags": [
+  "education",
+  "class size",
+  "research",
+  "schools",
+  "connecticut",
+  "trade-offs"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "David and Goliath (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/David_and_Goliath_(book)"
+  },
+  {
+   "title": "Chapter 2 summary (LitCharts)",
+   "url": "https://www.litcharts.com/lit/david-and-goliath/chapter-2-teresa-debrito"
+  },
+  {
+   "title": "Class size policy brief, on Tennessee STAR (NEPC)",
+   "url": "https://nepc.colorado.edu/files/pb_-_class_size.pdf"
+  },
+  {
+   "title": "Reviewing the evidence on class size (Brookings)",
+   "url": "https://www.brookings.edu/articles/reviewing-the-evidence-on-class-size/"
+  }
+ ],
+ "claims": [
+  "Gladwell's chapter features Shepaug Valley Middle School in Connecticut, where enrollment fell, and principal Teresa DeBrito, who saw drawbacks to very small classes (https://www.litcharts.com/lit/david-and-goliath/chapter-2-teresa-debrito)",
+  "Tennessee STAR (1985-89) randomly assigned students to classes of 13-17 or 22-25; small classes raised scores about 0.15-0.20 standard deviations, with larger gains for Black and low-income students and later benefits (https://nepc.colorado.edu/files/pb_-_class_size.pdf)",
+  "Caroline Hoxby used natural population variation in Connecticut to study class size (https://www.nber.org/system/files/working_papers/w6869/w6869.pdf)",
+  "A rigorous Connecticut study found no benefit from smaller classes; the evidence overall is mixed (https://www.brookings.edu/articles/reviewing-the-evidence-on-class-size/)"
+ ],
+ "book": {
+  "id": "david-and-goliath",
+  "title": "David and Goliath",
+  "author": "Malcolm Gladwell",
+  "n": 2,
+  "of": 4
+ },
+ "idea": "The Inverted U",
+ "story": "Gladwell's second big idea is a shape. We tend to assume that if something is good, more of it is better. Often the truth looks like an upside-down U. At first, adding more helps a lot. Then the gains level off. Past a certain point, more starts to hurt.\n\nMoney in parenting is one of his examples. Too little makes raising children very hard. Enough helps enormously. Great wealth can bring new problems, such as teaching children why effort and limits still matter.\n\nHis most provocative case is class size. Shrinking a very crowded class should help. But in Gladwell's view, a very small one can also suffer: discussion goes flat, there are too few peers to learn from, and a difficult child can dominate the room.\n\nThe research is less tidy than the curve. Tennessee's large STAR experiment randomly assigned young children to classes of about 15 or about 23 students. The smaller classes did better, especially for Black children and those from low-income families, and some benefits lasted for years. A careful study in Connecticut, by contrast, found no gain from smaller classes. The evidence is mixed, and it says much less about whether tiny classes actually do harm.\n\nSo treat the inverted U as a good question rather than a law. Many things do have a sweet spot, including exercise, meetings and advice. You cannot find it by assuming where it lies. You have to watch what happens as you add more, and be willing to stop, or to spend the money on something that helps more.",
+ "lesson": "Check whether your next helping of a good thing still helps, and let evidence, not habit, mark the point to stop.",
+ "try": "Pick one thing you keep adding to, such as meetings, and try slightly less for a week.",
+ "art": "david-and-goliath/inverted-u",
+ "anecdote": {
+  "title": "The school that shrank",
+  "fromBook": true,
+  "text": "Shepaug Valley Middle School in Connecticut was built for the children of the baby boom. Over time the local population fell, and the classrooms that once overflowed grew sparse.\n\nMany parents would call that a gift. Smaller classes are among the most popular ideas in education, and private schools advertise them proudly. The principal, Teresa DeBrito, was not so sure. A former teacher, she remembered a class of 29 as hard work but lively. With more students, she found it easier to spark enthusiasm and get varied discussion going. She did not want every room that full, only not nearly empty either.\n\nGladwell uses her worry to draw his curve. Somewhere between packed and tiny lies a range where a class works best. He also points to research by the economist Caroline Hoxby, who used natural swings in the number of children from year to year in Connecticut and found no benefit from smaller classes.\n\nThat is one side of a real argument. Tennessee's STAR experiment, which assigned children to classes by chance, did find benefits from cutting classes from the low 20s to the mid-teens, particularly in the early grades.\n\nA principal's experience is worth hearing, but it is not a trial. The fair reading is that class size can matter, that its effect depends on age, students and teaching, and that extra teachers carry a cost that could be spent elsewhere."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

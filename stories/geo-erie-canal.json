@@ -1,0 +1,107 @@
+{
+  "id": "geo-erie-canal",
+  "type": "text",
+  "category": "Geography",
+  "title": "The Ditch That Made New York",
+  "hook": "Critics laughed at Clinton's Ditch. Then it rewired a whole country.",
+  "year": "1817–1825",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "erie-canal",
+    "new-york",
+    "canals",
+    "transportation",
+    "trade"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Erie Canalway National Heritage Corridor: History",
+      "url": "https://www.eriecanalway.org/learn/history-culture"
+    },
+    {
+      "title": "HISTORY: Erie Canal",
+      "url": "https://www.history.com/topics/landmarks/erie-canal"
+    },
+    {
+      "title": "HISTORY: How the Erie Canal was built",
+      "url": "https://www.history.com/articles/erie-canal-construction-engineering-labor"
+    },
+    {
+      "title": "EBSCO Research Starters: Erie Canal opens",
+      "url": "https://ebsco.com/research-starters/history/erie-canal-opens"
+    },
+    {
+      "title": "HISTORY: Erie Canal opens",
+      "url": "https://www.history.com/this-day-in-history/october-26/erie-canal-opens"
+    },
+    {"title": "Erie Canal Society pages: Lockport", "url": "https://mail.eriecanal.org/Lockport-1.html"}
+ ],
+  "lesson": "A link that makes moving things far cheaper can change where people live and which places grow. Projects mocked as folly deserve a look at the numbers.",
+  "claims": [
+    "Built 1817-1825, 363 miles Albany to Buffalo, originally 4 by 40 feet, 83 locks (https://www.eriecanalway.org/learn/history-culture; https://www.history.com/topics/landmarks/erie-canal)",
+    "Mocked as Clinton's Folly or Clinton's Ditch (https://www.history.com/topics/landmarks/erie-canal)",
+    "Self-taught engineers; stump puller; hand, animal and powder work; local hydraulic cement (https://www.history.com/articles/erie-canal-construction-engineering-labor)",
+    "Many Irish immigrant workers; malaria in the Montezuma swamps (https://www.history.com/articles/erie-canal-construction-engineering-labor)",
+    "Lockport: flight of five locks through the Niagara Escarpment, original lift about 60 feet (https://mail.eriecanal.org/Lockport-1.html); Erie Canalway gives 49 feet (https://www.eriecanalway.org/learn/history-culture)",
+    "Opened October 26, 1825; Seneca Chief; keg of Lake Erie water poured into the ocean November 4 (https://ebsco.com/research-starters/history/erie-canal-opens; https://www.history.com/this-day-in-history/october-26/erie-canal-opens)",
+    "Packet boat five days vs about two weeks by stagecoach (https://www.eriecanalway.org/learn/history-culture)",
+    "Cost more than $7 million; tolls over $1 million a year within a few years (https://ebsco.com/research-starters/history/erie-canal-opens)",
+    "Shipping cost fell to about one-tenth (https://www.history.com/topics/landmarks/erie-canal; https://www.history.com/this-day-in-history/october-26/erie-canal-opens); another source gives $100 to $6 a ton (https://ebsco.com/research-starters/history/erie-canal-opens)",
+    "New York City's population quadrupled 1820-1850 (https://www.history.com/topics/landmarks/erie-canal); became the nation's greatest commercial center (https://ebsco.com/research-starters/history/erie-canal-opens)"
+  ],
+  "body": [
+    "In 1817, New York State started digging a ditch 363 miles long. There were no power shovels, no dynamite, and almost no trained engineers in the whole country. Critics had a name for it: Clinton's Ditch.",
+    "The Clinton was DeWitt Clinton, the governor who pushed the idea. The problem he wanted to solve was the Appalachian Mountains. Farmers west of them could grow plenty of food, but hauling it east by wagon was slow and painfully expensive. New York had something rare: a mostly low path from the Hudson River to the Great Lakes. A canal along it could tie Albany to Buffalo on Lake Erie.",
+    "The men in charge learned as they went. Two of the chief engineers were lawyers who had picked up surveying. Workers cut through forests and swamps with axes, shovels, animals, and black powder. They invented tools along the way, including a crank that could pull down trees and a machine that ripped out stumps. Many later crews were Irish immigrants. In the swamps, malaria sickened and killed many of them. At the time it was called Genesee fever. Even so, the job was finished in eight years.",
+    "The canal was small by modern standards, just 4 feet deep and 40 feet wide. But it had to climb. It used 83 locks, water-filled chambers that raise and lower boats. Locks also needed mortar that would harden under water. Engineers found local limestone that did the job cheaply. The hardest spot was a high rock ridge near the western end, part of the same escarpment that Niagara Falls pours over. There, crews blasted through solid stone and built a stairway of five locks that lifted boats about 60 feet. The town that grew up around them is still called Lockport.",
+    "On October 26, 1825, a boat named the Seneca Chief left Buffalo with Governor Clinton aboard. Cannons placed along the route fired one after another to pass the news east. When the boat reached the Atlantic, Clinton poured in a keg of Lake Erie water. People called it the Wedding of the Waters.",
+    "Passengers noticed the change too. A packet boat could carry them from Albany to Buffalo in about five days, compared with roughly two weeks by stagecoach.",
+    "Then the money arrived. The canal had cost more than $7 million, an enormous sum then. Within a few years, tolls brought in over $1 million a year. The cost of shipping goods fell to about one-tenth of what it had been, by common estimates, and the trip took far less time.",
+    "Grain and timber flowed east. Tools, cloth, and settlers flowed west, helping to fill towns across the Great Lakes region. At the bottom of the route sat New York City, where river met ocean. Its population quadrupled between 1820 and 1850, and it became the country's great center of trade.",
+    "Railroads later took much of the freight, and today the canal mostly carries pleasure boats. But the map it shaped is still there. Look at the string of cities from New York to Buffalo, and you are looking at the line of Clinton's Ditch."
+  ],
+  "gallery": [
+    {
+      "caption": "The canal locks at Lockport, in an engraving from about 1855.",
+      "photo": "/home/user/work/photos/geo-erie-canal-1.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Erie_canal_lockport_c1855.jpg"
+      },
+      "license": "Public domain",
+      "author": "Herrmann J. Meyer (publisher)"
+    },
+    {
+      "caption": "The present route of the Erie Canal across New York.",
+      "photo": "/home/user/work/photos/geo-erie-canal-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:ErieCanalMap.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Rosemary Wardley"
+    },
+    {
+      "caption": "\"View on the Erie Canal,\" a watercolor by John William Hill, about 1830.",
+      "photo": "/home/user/work/photos/geo-erie-canal-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:(View_on_the_Erie_Canal.)_(3990756054).jpg"
+      },
+      "license": "No known copyright restrictions",
+      "author": "John William Hill / New York Public Library"
+    },
+    {
+      "caption": "Water spills down the old flight of five locks at Lockport today.",
+      "photo": "/home/user/work/photos/geo-erie-canal-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Flight_of_five_at_Lockport.JPG"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "Ad Meskens"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "history-pantheon",
+  "type": "text",
+  "category": "History",
+  "title": "The Concrete Dome That Never Fell",
+  "hook": "No steel holds up Rome's Pantheon. It has stood for about 1,900 years.",
+  "year": "c. 125 AD",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "pantheon",
+    "rome",
+    "roman-concrete",
+    "architecture",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Wikipedia: Pantheon, Rome",
+      "url": "https://en.wikipedia.org/wiki/The_Pantheon"
+    },
+    {
+      "title": "PBS Building Big: Pantheon",
+      "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html"
+    },
+    {
+      "title": "MIT News: Why was Roman concrete so durable?",
+      "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+    }
+  ],
+  "lesson": "Durable work often comes from small, patient choices, like putting strength where the load is and removing weight where it isn't needed.",
+  "claims": [
+    "Built under Hadrian, dedicated about 126-128; earlier temple by Agrippa; inscription names Agrippa (https://en.wikipedia.org/wiki/The_Pantheon; https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106)",
+    "Dome span and height to oculus both 142 feet (https://en.wikipedia.org/wiki/The_Pantheon; https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html)",
+    "World's largest unreinforced concrete dome (https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106)",
+    "Aggregate grades from travertine to tile to tufa and pumice; about 21 feet thick at base, about 4 feet at oculus (https://en.wikipedia.org/wiki/The_Pantheon); PBS gives 23 and 2 feet (https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html)",
+    "Oculus about 27-30 feet wide (https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html; https://en.wikipedia.org/wiki/The_Pantheon); floor slopes and drains (https://en.wikipedia.org/wiki/The_Pantheon)",
+    "140 coffers in five rows reduce weight (https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html; https://en.wikipedia.org/wiki/The_Pantheon)",
+    "Consecrated as a church in 609; bronze roof tiles taken 663; lead added to roof 731-741 (https://en.wikipedia.org/wiki/The_Pantheon)",
+    "2023 study: lime clasts allow self-healing; tested on Privernum sample and lab concrete, not the Pantheon (https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106)"
+  ],
+  "body": [
+    "In the middle of Rome there is a building with a hole in its roof, and when it rains, it rains inside. The hole is not damage. It was designed that way about 1,900 years ago, and the roof around it is still standing.",
+    "This is the Pantheon. A first temple with that name was put up by Marcus Agrippa, a close ally of the emperor Augustus. It later burned. The building you see today went up under the emperor Hadrian and was finished around 125 AD. Yet the words across the front still name Agrippa. Hadrian's builders kept Agrippa's name, so the front honors a man who had been dead for well over a century.",
+    "The wonder is overhead. The dome is 142 feet across. The distance from the floor to the top is also 142 feet, so a giant ball would fit neatly inside. It is made of concrete with no steel bars to hold it together. Today it is still the largest unreinforced concrete dome in the world.",
+    "Concrete like that should be in danger of crushing itself. The builders fought the weight step by step. Near the bottom, they made the dome very thick, about 20 feet, and mixed in heavy stone. Higher up they switched to broken tile and then to lighter volcanic rock, including pumice, which is so full of bubbles that some pieces can float. At the top, the shell is only a few feet thick.",
+    "They also carved away what they did not need. Five rings of square hollows, called coffers, cover the inside. They look like decoration, and they are, but they also remove weight. Then there is the oculus, the round opening at the top, about 30 feet wide. It takes away the heaviest possible spot to build, the very crown, and lets in a moving circle of sunlight. The floor below is gently sloped, with small drains for the rain.",
+    "Then there is the concrete itself. In 2023, a team led by researchers at MIT studied Roman concrete from an old town wall at Privernum, in Italy. Small white lumps of lime, long written off as sloppy mixing, turned out to be useful. When cracks formed and water got in, the lime could dissolve and reseal them. In lab tests, cracked samples made this way closed up within about two weeks. The team did not test the Pantheon's dome, so how much this helped it is still an open question.",
+    "Use helped too. In 609 the temple was consecrated as a Christian church, and a building in use tends to get repaired. It lost bronze and other treasures over the centuries. The bronze roof tiles were carried off in the 600s, and popes later added lead to protect the roof. The dome itself stayed put.",
+    "Other Roman buildings were quarried for stone or left to fall. This one kept a job. So stand under it on a rainy day and watch the water fall through the light. Nothing up there is holding the dome together except its shape, its materials, and some very careful thinking."
+  ],
+  "gallery": [
+    {
+      "caption": "Looking up at the coffered dome and the open oculus.",
+      "photo": "/home/user/work/photos/history-pantheon-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg"
+      },
+      "license": "CC0",
+      "author": "Wilfredo Rodríguez (Wilfredor)"
+    },
+    {
+      "caption": "The front still carries Agrippa's name. The dome rises behind it.",
+      "photo": "/home/user/work/photos/history-pantheon-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_facade_and_Piazza_della_Rotonda.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Nicholas Hartmann"
+    },
+    {
+      "caption": "An 18th century etching of the Pantheon by Piranesi.",
+      "photo": "/home/user/work/photos/history-pantheon-3.jpg",
+      "credit": {
+        "label": "Wikimedia · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Piranesi04.jpg"
+      },
+      "license": "Public domain",
+      "author": "Piranesi"
+    },
+    {
+      "caption": "The open oculus at the top, about 30 feet across.",
+      "photo": "/home/user/work/photos/history-pantheon-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "T. Le Berre"
+    }
+  ]
+}

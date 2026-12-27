@@ -1,0 +1,65 @@
+{
+ "id": "book-david-and-goliath-3",
+ "type": "idea",
+ "category": "Books",
+ "title": "Big Fish, Little Pond",
+ "hook": "Gladwell says how capable you feel depends on who is sitting next to you.",
+ "year": "2013",
+ "added": "2026-12-26",
+ "tags": [
+  "psychology",
+  "college",
+  "science",
+  "confidence",
+  "relative deprivation",
+  "choices"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The big-fish-little-pond effect (Marsh et al., 2023)",
+   "url": "https://repository.essex.ac.uk/33748/1/s10648-023-09726-4.pdf"
+  },
+  {
+   "title": "Chapter 3 summary (SparkNotes)",
+   "url": "https://www.sparknotes.com/lit/david-and-goliath/section3/"
+  },
+  {
+   "title": "Gladwell on Harvard and STEM degrees (Fortune)",
+   "url": "https://fortune.com/2025/12/27/malcolm-gladwell-dont-go-to-harvard-david-and-goliath-stem/"
+  },
+  {
+   "title": "University differences in STEM graduation (NBER)",
+   "url": "https://www.nber.org/papers/18799"
+  },
+  {
+   "title": "A counterargument on selective campuses and science (Brookings)",
+   "url": "https://www.brookings.edu/articles/redirecting-students-to-less-demanding-colleges-not-a-strategy-for-success-in-the-sciences/"
+  }
+ ],
+ "claims": [
+  "Students in high-achieving schools report lower academic self-concept than equally able peers elsewhere (https://repository.essex.ac.uk/33748/1/s10648-023-09726-4.pdf)",
+  "Caroline Sacks is a pseudonym; she chose Brown over the University of Maryland, struggled in chemistry and left science (https://www.sparknotes.com/lit/david-and-goliath/section3/)",
+  "Gladwell argues that at very different colleges the students with lower scores within each school leave STEM at higher rates (https://fortune.com/2025/12/27/malcolm-gladwell-dont-go-to-harvard-david-and-goliath-stem/)",
+  "Arcidiacono, Aucejo and Hotz found less-prepared students more likely to leave science, and most minority students in their UC data more likely to earn a science degree at a lower-ranked campus (https://www.nber.org/papers/18799)",
+  "A Brookings analysis disputed that conclusion and noted higher overall graduation at more selective schools (https://www.brookings.edu/articles/redirecting-students-to-less-demanding-colleges-not-a-strategy-for-success-in-the-sciences/)"
+ ],
+ "book": {
+  "id": "david-and-goliath",
+  "title": "David and Goliath",
+  "author": "Malcolm Gladwell",
+  "n": 3,
+  "of": 4
+ },
+ "idea": "Big Fish, Little Pond",
+ "story": "The third idea is that we judge ourselves mostly against the people around us, not against everyone. Social scientists call the feeling of falling short of your neighbors relative deprivation. A good student surrounded by brilliant ones can come to feel slow, even while being far ahead of most people their age.\n\nGladwell applies this to college science. He argues that students who rank near the bottom of their class in math tend to give up science degrees far more often than those near the top, and that this pattern shows up both at Harvard and at much less selective colleges. If so, what matters is partly where you stand in your own room. A strong applicant might be better off as a big fish in a smaller pond.\n\nEducation researchers have long documented a related big-fish-little-pond effect on students' academic self-confidence.\n\nThe advice to choose the easier school is more contested. One study of University of California students found that less prepared students were more likely to leave science, and that many would have had a better chance of a science degree elsewhere. Another analysis disputed that conclusion and pointed out that students at more selective campuses graduated at higher rates overall. A famous school can also bring networks, money and teaching that matter.\n\nSo the useful lesson is not to avoid strong company. It is to notice what comparison does to you. Before picking a school, job or team, ask where you are likely to stand there, how you have handled that before, and what support exists when you struggle.",
+ "lesson": "Weigh how a setting will make you feel about your own ability, not only how impressive its name sounds.",
+ "try": "Write down one way you have improved in the past year, measured against yourself, not your peers.",
+ "art": "david-and-goliath/pond",
+ "anecdote": {
+  "title": "Caroline's choice",
+  "fromBook": true,
+  "text": "Gladwell tells of a young woman he calls Caroline Sacks, a changed name. She had loved science since childhood, earned excellent grades in high school and was accepted to Brown University, one of the Ivy League schools. Her backup was the University of Maryland. She chose Brown without much doubt.\n\nThen came chemistry. Surrounded by classmates who seemed to grasp everything, she struggled. Her marks disappointed her, and she began to conclude that she simply was not good enough for science. Organic chemistry deepened the feeling. Eventually she left her science path for another major.\n\nWhat strikes Gladwell is that she was still a very able student by any wide measure. Her yardstick had become the unusually strong people in the same lecture hall. Looking back, she thought that at Maryland she might still have been in science.\n\nThat last part is something nobody can know. One person's hindsight cannot show what would have happened on the road not taken. Maryland's courses might have been hard too, or her interests might have changed.\n\nHer story still captures something many people recognize: moving up to a stronger group can turn yesterday's star into someone who feels average overnight. The feeling is real even when the conclusion, that you lack ability, is wrong. Knowing in advance that it may arrive could make it easier to stay, ask for help and judge progress by what you have learned."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

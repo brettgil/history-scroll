@@ -1,0 +1,65 @@
+{
+ "id": "book-david-and-goliath-1",
+ "type": "idea",
+ "category": "Books",
+ "title": "The Underdog's Advantage",
+ "hook": "Gladwell argues David was never the long shot. He just refused to fight Goliath's way.",
+ "year": "2013",
+ "added": "2026-12-26",
+ "tags": [
+  "strategy",
+  "underdog",
+  "basketball",
+  "bible",
+  "sports",
+  "war"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "David and Goliath (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/David_and_Goliath_(book)"
+  },
+  {
+   "title": "Gladwell on David and Goliath (NPR transcript)",
+   "url": "https://www.npr.org/transcripts/243294593"
+  },
+  {
+   "title": "The basketball press story (NPR transcript)",
+   "url": "https://www.npr.org/transcripts/103901546"
+  },
+  {
+   "title": "Chapter 1 summary (SparkNotes)",
+   "url": "https://www.sparknotes.com/lit/david-and-goliath/section1/"
+  },
+  {
+   "title": "How the Weak Win Wars, excerpt (Cambridge University Press)",
+   "url": "https://assets.cambridge.org/97805215/48694/excerpt/9780521548694_excerpt.pdf"
+  }
+ ],
+ "claims": [
+  "Gladwell argues the sling was a serious weapon and that Goliath likely had acromegaly affecting his sight (https://www.npr.org/transcripts/243294593)",
+  "In Arreguín-Toft's data for 200 lopsided conflicts, 1800-2003, the weaker side won 28.5% (https://assets.cambridge.org/97805215/48694/excerpt/9780521548694_excerpt.pdf)",
+  "Gladwell reports that underdogs using unconventional tactics won almost two-thirds of the time (https://www.sparknotes.com/lit/david-and-goliath/section1/)",
+  "Vivek Ranadivé, new to coaching, had his 12-year-olds press the whole game and reached the national championships (https://www.npr.org/transcripts/103901546)",
+  "The team won two games at nationals and lost the third after a referee called fouls on the press (https://www.sparknotes.com/lit/david-and-goliath/section1/)"
+ ],
+ "book": {
+  "id": "david-and-goliath",
+  "title": "David and Goliath",
+  "author": "Malcolm Gladwell",
+  "n": 1,
+  "of": 4
+ },
+ "idea": "The Underdog's Advantage",
+ "story": "Gladwell opens with the most famous upset there is, and argues that we read it backwards. Goliath was a giant in heavy armor, ready for a duel at arm's length. David never agreed to that duel. A sling in practiced hands was a deadly long-range weapon, and a shepherd who used one against predators was no helpless child. Once David chose to fight from a distance, the advantage moved to him.\n\nGladwell goes further and suggests Goliath may have had acromegaly, a pituitary disorder that causes great size and can damage sight. That is an intriguing guess, not a finding. There is no body to examine, only an ancient text.\n\nThe larger point is about rules. Strength is strength only in a particular kind of contest. Someone who cannot win the expected way has a reason to change the contest. Gladwell draws on the political scientist Ivan Arreguín-Toft, who studied very lopsided wars. The weaker side still won more than a quarter of them, and did far better when it refused to fight conventionally.\n\nThe limits matter. Better than expected is not the same as likely. Across that research, the stronger side won most of the time overall. Unusual tactics often demand more effort, and they may break social expectations that others resent. Stories also favor the underdogs who succeeded, while failed gambles are forgotten.\n\nStill, the question is useful: whose rules are you playing by, and do you have to? A small firm need not copy a giant's advertising. It may do better by answering every customer the same day.",
+ "lesson": "If you cannot win the usual contest, look for a fair and legal way to change what is being contested.",
+ "try": "Name one rule you follow only by habit, where a different approach would use your real strength.",
+ "art": "david-and-goliath/sling",
+ "anecdote": {
+  "title": "The girls who pressed all game",
+  "fromBook": true,
+  "text": "Vivek Ranadivé, a software executive, agreed to coach his daughter's basketball team of 12-year-olds in Redwood City, California. He had grown up in India and had never coached the game. His players were not especially tall or skilled.\n\nHe noticed something odd. After scoring, most teams ran back to their own end and waited. That let the opponents bring the ball up the court in comfort, so the better team got to use its skills. Why give away most of the floor?\n\nHis answer was the full-court press. His girls guarded the throw-in, swarmed the player with the ball and tried to force mistakes before the other side could set up. It required little fine shooting and a great deal of running. Easy baskets followed.\n\nThe team that had looked outmatched went all the way to the national championships. Opposing coaches became furious, because a full-time press on beginners struck them as bad form.\n\nThe ending is not a fairy tale. At nationals the girls won two games and lost the third. In the account Gladwell tells, a referee began calling fouls on their contact, they backed off the press, and without it they could not keep up.\n\nOne youth team is a vivid example, not proof. Many coaches also argue that at that age the aim is learning the whole game, and that winning by pressure can get in the way."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

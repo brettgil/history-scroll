@@ -1,0 +1,64 @@
+{
+ "id": "book-david-and-goliath-4",
+ "type": "idea",
+ "category": "Books",
+ "title": "Desirable Difficulty",
+ "hook": "Gladwell asks whether some struggles build strengths. The evidence is far shakier than the stories.",
+ "year": "2013",
+ "added": "2026-12-26",
+ "tags": [
+  "dyslexia",
+  "resilience",
+  "learning",
+  "entrepreneurs",
+  "law",
+  "research"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "David and Goliath (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/David_and_Goliath_(book)"
+  },
+  {
+   "title": "David Boies (Yale Center for Dyslexia and Creativity)",
+   "url": "https://dyslexia.yale.edu/david-boies-attorney/"
+  },
+  {
+   "title": "Mark Seidenberg's critique (Language Log)",
+   "url": "https://languagelog.ldc.upenn.edu/nll/?p=8123"
+  },
+  {
+   "title": "Experts criticize the dyslexia argument (Medical Daily)",
+   "url": "https://www.medicaldaily.com/malcolm-gladwells-david-and-goliath-experts-criticize-scientific-basis-his-dyslexia-argument-261257"
+  },
+  {
+   "title": "Disfluent fonts don't help (Meyer et al., 2015)",
+   "url": "https://digitalcommons.georgiasouthern.edu/psych-facpubs/85"
+  }
+ ],
+ "claims": [
+  "Boies did not learn to read until third grade, reads slowly, developed concentration and memory, and argued Bush v. Gore and the Microsoft antitrust case (https://dyslexia.yale.edu/david-boies-attorney/)",
+  "The entrepreneur dyslexia study drew a 7% response, 102 entrepreneurs and an unvalidated-for-diagnosis checklist; about 35% of entrepreneurs versus 8% of managers showed four or more traits (https://languagelog.ldc.upenn.edu/nll/?p=8123)",
+  "Seidenberg and Christopher Chabris criticized Gladwell's dyslexia argument (https://www.medicaldaily.com/malcolm-gladwells-david-and-goliath-experts-criticize-scientific-basis-his-dyslexia-argument-261257)",
+  "The hard-font reasoning result did not hold up across 16 replication attempts (https://digitalcommons.georgiasouthern.edu/psych-facpubs/85)"
+ ],
+ "book": {
+  "id": "david-and-goliath",
+  "title": "David and Goliath",
+  "author": "Malcolm Gladwell",
+  "n": 4,
+  "of": 4
+ },
+ "idea": "Desirable Difficulty",
+ "story": "Some obstacles, Gladwell suggests, push people to build skills they would otherwise never have developed. He borrows the phrase desirable difficulty from learning research, where certain kinds of effort, such as testing yourself instead of rereading, improve memory.\n\nHis boldest example is dyslexia. A child who finds reading painful may learn to listen closely, remember, ask for help, cope with failure and take risks. Gladwell notes a surprising number of successful entrepreneurs who report dyslexia and asks whether some succeeded partly because of it.\n\nThis is where caution is needed most. The entrepreneur figures come from a small survey that few recipients answered, using a short self-report checklist that cannot diagnose dyslexia. A study Gladwell uses, suggesting that hard-to-read type improves reasoning, was small, and the effect failed to appear when researchers tried many times to repeat it. Reading scientists, including Mark Seidenberg, sharply criticized the argument.\n\nSuccess stories also leave out most of the picture. We hear from the lawyer or founder who made it, not the many people for whom a reading disorder meant lost schooling, shame and fewer choices. Gladwell raises the uncomfortable question of whether anyone would wish it on their child. For most families the sensible answer is no, and early teaching and support are what help.\n\nWhat survives is more modest. People can sometimes develop real strengths while working around a weakness, especially when they have other advantages and someone in their corner. That is a reason for hope and for help, not a reason to think hardship is good for anyone.",
+ "lesson": "A hurdle can sometimes teach a skill, but struggle alone is not a gift. Support matters.",
+ "try": "Ask someone facing an obstacle what strategy they use, and what help would actually make a difference.",
+ "art": "david-and-goliath/difficulty",
+ "anecdote": {
+  "title": "The lawyer who reads slowly",
+  "fromBook": true,
+  "text": "David Boies became one of America's best-known trial lawyers. He led the federal government's antitrust case against Microsoft and argued for Al Gore in the fight over the 2000 presidential election. Yet he did not learn to read until third grade, and he has remained a slow reader.\n\nGladwell presents him as desirable difficulty in action. Because reading was hard, Boies leaned on listening and memory. In a courtroom, where a lawyer must catch every word a witness says and remember it, those habits became powerful. Boies has described skimming for the main points, then slowing down to examine those closely, and he built unusual powers of concentration. He did well in law school even though timed tests went badly for him.\n\nThe story is real, but what it proves is limited. No one can rerun his life without dyslexia to see whether he would have done worse or even better. His drive, his intelligence and other opportunities mattered too, and critics note that the traits Gladwell describes are not unique to dyslexic people. One remarkable career cannot show that a difficulty usually helps.\n\nIt also pays to separate courtroom skill from judgment about every case. Boies's later work, including for the blood-testing company Theranos and for Harvey Weinstein, drew serious criticism.\n\nThe most grounded takeaway is that there is more than one route to mastering a field. Reading speed is a poor measure of how well someone can think."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}
