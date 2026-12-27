@@ -1,0 +1,94 @@
+{
+  "id": "ocean-uss-monitor",
+  "type": "text",
+  "category": "Oceans",
+  "title": "The Iron Ship That Vanished",
+  "hook": "It fought one famous battle, sank within a year and stayed lost for over a century.",
+  "year": "1862–2002",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "uss-monitor",
+    "shipwreck",
+    "civil-war",
+    "ironclad",
+    "ocean"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "US Naval History and Heritage Command: Monitor",
+      "url": "https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html"
+    },
+    {
+      "title": "NOAA Sanctuaries: The USS Monitor, a feat of naval ingenuity",
+      "url": "https://sanctuaries.noaa.gov/news/dec17/uss-monitor-feat-of-naval-ingenuity-and-national-marine-sanctuary.html"
+    },
+    {
+      "title": "North Carolina DNCR: USS Monitor sank",
+      "url": "https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank"
+    }
+  ],
+  "lesson": "A bold design can be brilliant for one job and fragile in another. Ask not only whether something works, but where it will have to work.",
+  "claims": [
+    "John Ericsson contracted October 4, 1861; launched January 30, 1862; commissioned February 25, 1862 (https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html)",
+    "Built in 98 days of a 100-day allowance; very low freeboard, revolving turret; press called it a 'cheese box' (https://sanctuaries.noaa.gov/news/dec17/uss-monitor-feat-of-naval-ingenuity-and-national-marine-sanctuary.html)",
+    "Turret of eight layers of 1-inch iron plate (https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html); two 11-inch guns (https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank)",
+    "March 9, 1862, fought CSS Virginia (formerly Merrimack) at Hampton Roads for about four hours; first battle between ironclads; Virginia withdrew (https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html; https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank)",
+    "Sank in a storm off Cape Hatteras while under tow by Rhode Island, December 31, 1862; 16 of 62 died (https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html; https://sanctuaries.noaa.gov/news/dec17/uss-monitor-feat-of-naval-ingenuity-and-national-marine-sanctuary.html)",
+    "Found 1973 by a team from Duke University, North Carolina and MIT; upside down in about 240 feet of water; first National Marine Sanctuary 1975 (https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html; https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank)",
+    "Engine raised 2001, turret 2002; turret went to The Mariners' Museum in Newport News (https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html; https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank)"
+  ],
+  "body": [
+    "In March 1862, sailors at Hampton Roads, Virginia, saw something that hardly looked like a ship. It was low, dark and flat, and it looked more like a raft than a warship. Nothing about it matched the tall wooden ships around it. Its deck sat barely above the water. In the middle stood a round iron box. The press called it a cheese box, and it was about to change how navies fought.",
+    "The Civil War was in its first year, and the Confederacy had covered the hull of a former Union frigate, the Merrimack, with iron armor and renamed it Virginia. Iron armor could shrug off shots that would tear through oak. Wooden warships were in serious trouble. The Union needed an armored answer, fast.",
+    "The Swedish-born inventor John Ericsson had one. His design was strange. Nearly everything sat below the waterline, leaving little for an enemy to hit. On top was a turret, built of eight layers of inch-thick iron, holding two big guns. Instead of turning the whole ship to aim, the crew turned the turret. Builders finished in 98 days, inside the tight deadline of 100 that Ericsson had been given. It ran entirely on steam, with no sails at all.",
+    "The new ship was called Monitor. It arrived just in time. On March 8, Virginia destroyed Union wooden ships. The next morning, Monitor was waiting. The two ironclads pounded each other for about four hours. Shot after shot bounced away. Neither sank the other, and Virginia finally withdrew. It was the first battle between ironclads. Navies around the world now had a clear sign that the age of wooden warships was ending.",
+    "Monitor was made for calm, sheltered water. The open ocean was another matter. At the end of December 1862, it was being towed south when a storm caught it off Cape Hatteras. The low deck that protected it in battle let the sea wash over it. It foundered shortly after midnight on December 31. Sixteen of its 62 men died. The other 46 were rescued in the storm.",
+    "For more than a century, nobody knew exactly where it lay. In 1973 a research team from Duke University, the state of North Carolina and MIT found the wreck, upside down in about 240 feet of water. In 1975 the site became the first National Marine Sanctuary in the United States.",
+    "The sea had been hard on the iron, so rather than try to lift the whole wreck, divers and engineers went after key pieces. NOAA, the federal ocean agency, watches over the site. They raised the steam engine in 2001. In 2002, the famous turret broke the surface for the first time in 140 years. It went to The Mariners' Museum in Newport News, Virginia, not far from where it fought.",
+    "A ship that served for less than a year left behind an idea that lasted: put the guns in an armored, turning turret."
+  ],
+  "gallery": [
+    {
+      "caption": "A period print shows the Monitor, left, battling the armored Virginia in March 1862.",
+      "photo": "/home/user/work/photos/ocean-uss-monitor-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/90710608/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Officers beside the Monitor's turret on the James River, 1862.",
+      "photo": "/home/user/work/photos/ocean-uss-monitor-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011647352/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Members of the Monitor's crew at Hampton Roads, 1862.",
+      "photo": "/home/user/work/photos/ocean-uss-monitor-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011646197/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Another print of the first battle between iron warships.",
+      "photo": "/home/user/work/photos/ocean-uss-monitor-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2012647349/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown"
+    }
+  ]
+}

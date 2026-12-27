@@ -1,0 +1,100 @@
+{
+  "id": "med-typhoid-mary",
+  "type": "text",
+  "category": "Medicine",
+  "title": "The Cook Who Never Felt Sick",
+  "hook": "She felt perfectly well. Typhoid fever seemed to follow her from kitchen to kitchen.",
+  "year": "1906–1938",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "typhoid",
+    "mary-mallon",
+    "public-health",
+    "epidemiology",
+    "ethics"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "History.com: 10 Things You May Not Know About Typhoid Mary",
+      "url": "https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary"
+    },
+    {
+      "title": "National Geographic: Typhoid Mary's tragic tale",
+      "url": "https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders"
+    },
+    {
+      "title": "Library of Congress: The Evening World, April 1, 1907",
+      "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
+    },
+    {
+      "title": "Library of Congress: New-York Tribune, July 4, 1909",
+      "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
+    }
+  ],
+  "lesson": "Someone can cause harm without knowing it or feeling it. Protecting others is necessary, and so is treating that person fairly and giving them a real way to live.",
+  "claims": [
+    "Mallon born 1869 in Cookstown, Ireland; came to the US as a teenager; cooked for wealthy families (https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary)",
+    "1906 outbreak in Charles Warren's rented household at Oyster Bay led sanitary engineer George Soper to her; 6 of 11 in the house fell ill (https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary; https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders)",
+    "Soper found typhoid in seven families who had employed her since 1900: 22 sick, one girl died (https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary)",
+    "She resisted; Dr. S. Josephine Baker and police took her to hospital; tests showed she carried the bacteria without symptoms (https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders)",
+    "Confined on North Brother Island from 1907 in a small house at Riverside Hospital; sued 1909 and lost; released 1910 on condition she not cook (https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary; https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders)",
+    "1915 Sloane Maternity Hospital outbreak: 25 infected, 2 died; she was cooking as Mary Brown (https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary)",
+    "Returned to the island for the rest of her life; died November 11, 1938; about 26 years confined in total (https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary)",
+    "Presumed total 51 infected and 3 deaths (https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary); more than 400 other healthy carriers identified in New York by her death, none forcibly confined (https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders)",
+    "April 1, 1907 Evening World headline 'Woman \"Typhoid Factory\" Held as a Prisoner' called her Mary Ilverson (https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3)"
+  ],
+  "body": [
+    "In the summer of 1906, typhoid fever struck a rented house in Oyster Bay, a comfortable corner of Long Island. Six of the 11 people there fell ill. Typhoid usually spread through dirty water or food, and this was not where people expected to find it. A wealthy summer house did not seem like the place for a disease linked with filth.",
+    "George Soper, a sanitary engineer, was hired to find the source. He checked the obvious suspects, one possible source after another. Then his attention turned to someone who had left: the cook. Her name was Mary Mallon, an Irish immigrant in her thirties. She had arrived in America as a teenager and built a good career cooking for wealthy families.",
+    "Soper traced her earlier jobs. Typhoid had appeared in seven households that had employed her since 1900. Twenty-two people had become sick, and one girl had died. Yet Mallon had never seemed ill. He believed she was a healthy carrier, a person who carries the germ and passes it on without symptoms. That idea was still new to most people, and to Mallon it made no sense at all.",
+    "To her, the accusation sounded absurd and insulting. A stranger was telling a healthy working woman that she was making people sick, and asking for samples of her body waste. She refused, fiercely. In 1907 the city took her by force, with Dr. S. Josephine Baker and police officers. Tests showed that she did carry typhoid bacteria.",
+    "She was moved to a small house on North Brother Island, in the East River. The name Typhoid Mary soon followed her, and it stuck. She had been charged with no crime, and she had no trial. In 1909 she sued for her freedom and lost. In 1910 a new health commissioner let her go, on her promise to stop cooking.",
+    "She did not keep it. Cooking was her skill and her living, and other work paid poorly. In 1915 typhoid broke out at Sloane Maternity Hospital in Manhattan, infecting 25 people and killing two. The cook, calling herself Mary Brown, was Mallon. This time she was sent back to the island for good. She died there in 1938, having spent about 26 years confined.",
+    "Her return to cooking put people in real danger. But the treatment was uneven. By the time she died, officials knew of more than 400 other healthy carriers in New York, and none had been locked away like her. She was a single immigrant woman with little power, and her name became an insult.",
+    "Her case helped show that a person can look completely well and still spread disease. It also left a harder question that every outbreak brings back: how do you protect everyone without giving up on the one? A fair answer takes more than a locked door. It takes explaining the risk, offering a way to earn a living and treating a carrier as a person, not a threat with a nickname."
+  ],
+  "gallery": [
+    {
+      "caption": "A US Public Health Service chart shows how typhoid spreads, including through germ carriers.",
+      "photo": "/home/user/work/photos/med-typhoid-mary-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2017678722/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "US Public Health Service / American Red Cross"
+    },
+    {
+      "caption": "April 1907: The Evening World reports a cook held as a \"typhoid factory,\" misnaming her.",
+      "photo": "/home/user/work/photos/med-typhoid-mary-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
+      },
+      "license": "Public domain",
+      "author": "The Evening World"
+    },
+    {
+      "caption": "In 1909 the New-York Tribune asked how many healthy carriers were walking the city.",
+      "photo": "/home/user/work/photos/med-typhoid-mary-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
+      },
+      "license": "Public domain",
+      "author": "New-York Tribune"
+    },
+    {
+      "caption": "A worker prepares typhoid vaccine at the US Army Medical School.",
+      "photo": "/home/user/work/photos/med-typhoid-mary-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/resource/hec.09986/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Harris & Ewing"
+    }
+  ]
+}

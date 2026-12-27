@@ -1,0 +1,95 @@
+{
+  "id": "animal-ham-space-chimp",
+  "type": "text",
+  "category": "Animals",
+  "title": "The Chimp Who Flew Before Shepard",
+  "hook": "In 1961 a young chimpanzee rode a rocket, and kept doing his job when things broke.",
+  "year": "1961",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "ham",
+    "chimpanzee",
+    "mercury",
+    "spaceflight",
+    "animals"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA History: This New Ocean, MR-2: Ham Paves the Way",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm"
+    },
+    {
+      "title": "Smithsonian Air & Space: Ham the Astrochimp",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/ham-the-astrochimp-140718786/"
+    },
+    {
+      "title": "NASA Image Library: Liftoff of Mercury-Redstone 2",
+      "url": "https://images.nasa.gov/details/s63-22731"
+    }
+  ],
+  "lesson": "Ham's flight helped keep people safe, but he did not choose it. Progress can deserve pride and still ask us to be honest about who paid for it.",
+  "claims": [
+    "Born in Cameroon; known as Number 65; HAM from Holloman AeroMedical laboratory; one of six chimpanzees; training used shocks as punishment (https://www.smithsonianmag.com/air-space-magazine/ham-the-astrochimp-140718786/; https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)",
+    "Rewards banana pellets, punishments mild shocks; chosen the day before launch (https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)",
+    "Launched January 31, 1961; planned 115 miles up and 4,400 mph, reached 157 miles and 5,857 mph; landed 422 miles downrange instead of 290; 6.6 minutes weightless; flight 16.5 minutes (https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)",
+    "Cabin pressure fell from 5.5 to 1 psi; booster cut off early and escape system fired; reentry peaked at 14.7 g (https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)",
+    "About 50 right-lever presses with only two shocks; left lever score perfect; reaction time .82 vs .8 second preflight (https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)",
+    "Capsule punctured, capsized, took on about 800 pounds of seawater; helicopters picked it up; Ham accepted an apple and half an orange (https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)",
+    "Ham weighed 37 pounds; later showed no interest in cooperating when shown the spacecraft (https://images.nasa.gov/details/s63-22731)",
+    "National Zoo from 1963; North Carolina Zoo 1980; died 1983 of heart disease; remains at International Space Hall of Fame in New Mexico (https://www.smithsonianmag.com/air-space-magazine/ham-the-astrochimp-140718786/)"
+  ],
+  "body": [
+    "Before an American astronaut rode a rocket, a 37-pound chimpanzee did it first. On January 31, 1961, he was strapped into a small couch, sealed into a Mercury capsule at Cape Canaveral and fired into the sky. NASA needed to know whether a living creature could still think and act up there. No American had yet flown in space, and nobody could say for sure how a mind would hold up without weight.",
+    "He had been born in Cameroon and brought to the United States. At the start he was often called Number 65. The name Ham came from the Holloman aeromedical laboratory in New Mexico, where he was trained. He and five other chimpanzees were then sent to the Cape, and by late January they had completed more than two dozen practice sessions there. Ham was picked the day before the launch.",
+    "His job was to pull levers when lights came on. A correct response earned banana pellets or spared him a mild electric shock. That was the test: if he could still do it while weightless, a human pilot probably could work too. A rider who only sat still would prove that a body could survive, but not that a pilot could fly.",
+    "The countdown dragged on for hours, with a balky piece of electronics overheating. Then the flight went wrong in several ways. The rocket climbed faster and higher than planned. A valve shook open and the capsule's air pressure dropped, though Ham was protected inside his sealed couch. He reached 157 miles instead of 115, and about 5,857 miles an hour. On the way down he was squeezed by nearly 15 times the force of gravity.",
+    "Through it all, he worked the levers. He missed only twice in about 50 tries on one of them, and was perfect on the other. His reactions were nearly as quick as on the ground. He had spent about six and a half minutes weightless, longer than planned, and it had not stopped him from doing what he had learned.",
+    "Then came the water. The capsule splashed down more than 130 miles past its target. It was punctured, tipped over and began taking on seawater. By the time helicopters picked it up, it held about 800 pounds of it. When the hatch finally opened, Ham seemed to be in good shape, and he accepted an apple.",
+    "Later, when shown a spacecraft again, he wanted nothing to do with it. Who could blame him?",
+    "The problems sent engineers back to fix the rocket and the capsule, and they were not yet satisfied that the booster was ready to carry a person. In May, Alan Shepard made his own short flight. Ham moved to the National Zoo in Washington in 1963, and in 1980 to the North Carolina Zoo, where he could live with other chimpanzees. He died in 1983. He never knew why he had gone, but the people who followed him into space flew a little safer for it."
+  ],
+  "gallery": [
+    {
+      "caption": "Ham reaches for a treat after his recovery from the Atlantic, January 1961.",
+      "photo": "/home/user/work/photos/animal-ham-space-chimp-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/S63-18198"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Ham during preflight activity before his Mercury-Redstone flight.",
+      "photo": "/home/user/work/photos/animal-ham-space-chimp-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/g61-00337"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Mercury-Redstone 2 lifts off with Ham aboard, January 31, 1961.",
+      "photo": "/home/user/work/photos/animal-ham-space-chimp-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/s63-22731"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Recovery crew aboard USS Donner remove Ham from the capsule.",
+      "photo": "/home/user/work/photos/animal-ham-space-chimp-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/S61-00199"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    }
+  ]
+}

@@ -11016,6 +11016,537 @@
    "secs": 239
   },
   {
+   "id": "history-eastern-state-pen",
+   "type": "text",
+   "category": "History",
+   "title": "The Prison Built for Silence",
+   "hook": "Philadelphia tried to reform people by shutting each one away alone.",
+   "year": "1829\u20131971",
+   "added": "2026-12-27",
+   "tags": [
+    "prison",
+    "philadelphia",
+    "solitary-confinement",
+    "architecture",
+    "reform"
+   ],
+   "sources": [
+    {
+     "title": "Eastern State Penitentiary: History overview",
+     "url": "https://www.easternstate.org/sites/easternstate/files/inline-files/ESP-history-overview.pdf"
+    },
+    {
+     "title": "Smithsonian Magazine: Eastern State Penitentiary, A Prison With a Past",
+     "url": "https://www.smithsonianmag.com/history/eastern-state-penitentiary-a-prison-with-a-past-14274660/"
+    },
+    {
+     "title": "The Public Domain Review: The Silent Treatment",
+     "url": "https://publicdomainreview.org/essay/silent-treatment"
+    },
+    {
+     "title": "Victorian Web: Dickens on the Eastern Penitentiary",
+     "url": "https://victorianweb.org/victorian/authors/dickens/pva/pva344.html"
+    },
+    {
+     "title": "Eastern State: Al Capone's cell",
+     "url": "https://www.easternstate.org/node/358"
+    },
+    {
+     "title": "Smithsonian Magazine: Capone's cell and roommate",
+     "url": "https://www.smithsonianmag.com/smart-news/al-capones-philadelphia-prison-cell-complete-roommates-cot-opens-public-180972105/"
+    }
+   ],
+   "lesson": "Good intentions do not make a treatment kind. Judge a reform by what it does to the people inside it, not only by what its designers hoped.",
+   "meta": {
+    "Story": "The Prison Built for Silence",
+    "ID": "history-eastern-state-pen",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2019688808/); Library of Congress (https://www.loc.gov/item/2019689518/); Library of Congress (https://www.loc.gov/item/2019688804/); Library of Congress (https://www.loc.gov/item/2014648406/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/history-eastern-state-pen-0.jpg",
+     "caption": "Cellblock 7, with two tiers of cells under a vaulted, skylit ceiling.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2019688808/"
+     }
+    },
+    {
+     "src": "media/history-eastern-state-pen-1.jpg",
+     "caption": "From the air, the cellblocks spread from a central hub inside the walls.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2019689518/"
+     }
+    },
+    {
+     "src": "media/history-eastern-state-pen-2.jpg",
+     "caption": "A crumbling cell, lit by one narrow skylight.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2019688804/"
+     }
+    },
+    {
+     "src": "media/history-eastern-state-pen-3.jpg",
+     "caption": "The castle-like front of the new penitentiary, in an early 1830s lithograph.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2014648406/"
+     }
+    }
+   ],
+   "body": [
+    "In October 1829, a farmer named Charles Williams walked into a new prison in Philadelphia with a hood over his head. He had been sentenced to two years for theft. He could not see the halls or the other doors. He was Prisoner Number One at Eastern State Penitentiary, and the hood was part of the plan.",
+    "Most of what happened next was silence. Williams had his own cell, and he was meant to stay in it, apart from everyone else. He worked there, making shoes. This was called the Pennsylvania System, and it was shaped by Quaker ideas. The reformers hoped that a person left alone with work, a Bible and a quiet mind would think over the past and become sorry. The very word penitentiary comes from penitence.",
+    "In some ways the cells were remarkably advanced. They had central heating, running water and a flush toilet. A skylight in the ceiling, sometimes called the Eye of God, let in daylight. Early cells even had a private exercise yard, so a man could get fresh air without meeting his neighbor. But privacy went only so far. Guards wore socks over their boots to muffle their steps, and a peephole in each door meant a man never knew when someone was watching him.",
+    "The building was just as deliberate. A British-born architect, John Haviland, set seven long cellblocks around a central hub, like spokes on a wagon wheel. From the middle, a guard could look down the corridors. Outside, high walls and castle-like towers warned the city what lay within. The idea traveled. Over the next century, more than 300 prisons around the world were based on this plan.",
+    "Visitors came to see the experiment. One of them, in 1842, was the English novelist Charles Dickens. He did not admire it. The system, he wrote, was one of rigid and hopeless solitary confinement, and \"I believe it, in its effects, to be cruel and wrong.\" He accepted that the people running it might mean well. His point was that they did not understand what long isolation could do to a mind.",
+    "The pure version did not last. In time, prisoners shared cells and worked together. Group workshops crept in as well, and in 1913 the prison officially gave up the system of solitude.",
+    "The most famous inmate arrived later. Al Capone was arrested in Philadelphia in May 1929 for carrying an unlicensed revolver. He got a year, and served about eight months here. A newspaper described a luxurious cell with fine furniture and a radio playing. Another account said it was far from the fanciest in the building. The museum has recreated the cell, complete with a roommate's cot, but curators are not certain which cell was really his.",
+    "The prison closed in 1971. It sat empty for years while plaster fell and trees took root inside. Today it is a museum, open for tours since 1994. You can stand in a cell, look up at the narrow skylight, and ask the question its builders thought they had answered."
+   ],
+   "minutes": 2,
+   "audio": "media/history-eastern-state-pen.m4a",
+   "secs": 174
+  },
+  {
+   "id": "inv-mallard-record",
+   "type": "text",
+   "category": "Inventions",
+   "title": "Mallard's Two Miles a Minute",
+   "hook": "A brake test, a long downhill, and a steam record that still stands.",
+   "year": "1938",
+   "added": "2026-12-27",
+   "tags": [
+    "railways",
+    "steam",
+    "speed-record",
+    "gresley",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "Science Museum Group: Locomotive Mallard",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co205732"
+    },
+    {
+     "title": "Science Museum blog: Mallard 75",
+     "url": "https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record"
+    },
+    {
+     "title": "Wikipedia: LNER 4468 Mallard",
+     "url": "https://en.wikipedia.org/wiki/LNER_4468_Mallard"
+    }
+   ],
+   "lesson": "A record is often the sum of small improvements plus one well-chosen day. It also pays to be honest about what your instruments really showed.",
+   "meta": {
+    "Story": "Mallard's Two Miles a Minute",
+    "ID": "inv-mallard-record",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "1 real photo / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-mallard-record-0.jpg",
+     "caption": "Mallard, in its streamlined blue casing, outside the National Railway Museum in York.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On a summer Sunday in 1938, a blue locomotive came racing down a long English hill. Its crew were driving their coal-burning machine faster than anyone had ever recorded a steam engine going. By the time they eased off, something inside the engine had grown dangerously hot.",
+    "The locomotive was Mallard, built for the London and North Eastern Railway. Its designer, Sir Nigel Gresley, had created a class of engines called the A4, meant for fast express trains. They looked like nothing else. A smooth, curved casing covered the front, shaped to slip through the air. The design was tested in a wind tunnel, and a scale model helped engineers stop smoke from drifting into the driver's view. Mallard also had a newer double chimney, which helped the engine get rid of exhaust more freely. An engine that breathes easily can burn its fire harder, and a harder fire makes more steam.",
+    "On July 3, 1938, the railway was running brake tests on the line south of Grantham. Behind Mallard were seven coaches, one of them a dynamometer car, a rolling laboratory that traced speed on rolls of paper. At the controls was driver Joseph Duddington, with fireman Thomas Bray shoveling coal. This was hard, hot work. A steam engine at full effort is only as strong as the fire in front of the fireman, and only as fast as the crew can keep it fed.",
+    "The place was Stoke Bank, a long downhill stretch where a fast engine could gather itself. Gravity gave the train some help, which is worth remembering when comparing records. Speed climbed past 100 miles per hour and kept going. The target was a German locomotive that had reached 124.5 miles per hour two years earlier.",
+    "For a brief moment, the paper showed 126 miles per hour, more than two miles a minute. The railway at first claimed only 125, and Gresley did not trust the highest peak. Later readings, and the plaques fitted to the engine in 1948, settled on 126. Some modern analysts still argue that 124 is the safest figure for a sustained speed.",
+    "The cost showed quickly. A bearing on the middle connecting rod, called the big end, overheated. It carried a small capsule of aniseed oil that released its strong smell as a warning. The crew slowed down and nursed Mallard to Peterborough. The engine went on to Doncaster for repair.",
+    "Duddington believed it could have reached 130. Gresley reportedly planned another attempt for September 1939, but war broke out, and it never happened. So the Sunday run of 1938 became the last word.",
+    "No steam locomotive has officially beaten that mark. Mallard was one of 35 A4s, and only six survive. It now rests at the National Railway Museum in York, and a plaque on its side states the claim plainly. It marks the day when coal, water and careful design carried a train faster than steam had been recorded going."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-mallard-record.m4a",
+   "secs": 173
+  },
+  {
+   "id": "inv-rainhill-trials",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Race That Chose the Locomotive",
+   "hook": "In 1829, a railway held a contest to decide what should pull its trains.",
+   "year": "1829\u20131830",
+   "added": "2026-12-27",
+   "tags": [
+    "railways",
+    "steam",
+    "stephenson",
+    "engineering",
+    "competition"
+   ],
+   "sources": [
+    {
+     "title": "Science Museum Group: Stephenson's Rocket",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive"
+    },
+    {
+     "title": "Wikipedia: Rainhill trials",
+     "url": "https://en.wikipedia.org/wiki/Rainhill_trials"
+    },
+    {
+     "title": "Wikipedia: Stephenson's Rocket",
+     "url": "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket"
+    },
+    {
+     "title": "Wikipedia: Opening of the Liverpool and Manchester Railway",
+     "url": "https://en.wikipedia.org/wiki/Opening_of_the_Liverpool_and_Manchester_Railway"
+    }
+   ],
+   "lesson": "A fair test with clear rules can settle what argument cannot. The winner was not just fast; it was the one that kept going.",
+   "meta": {
+    "Story": "The Race That Chose the Locomotive",
+    "ID": "inv-rainhill-trials",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2021651324/); Library of Congress (https://www.loc.gov/item/2022647607/); Library of Congress (https://www.loc.gov/item/2006678627/); Library of Congress (https://www.loc.gov/item/2006678628/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-rainhill-trials-0.jpg",
+     "caption": "An old illustration of Rocket beside the road, drawing onlookers.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2021651324/"
+     }
+    },
+    {
+     "src": "media/inv-rainhill-trials-1.jpg",
+     "caption": "A later parade float carries a version of Rocket past a packed grandstand.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2022647607/"
+     }
+    },
+    {
+     "src": "media/inv-rainhill-trials-2.jpg",
+     "caption": "Passenger trains on the Liverpool and Manchester, in a German print of about 1831.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006678627/"
+     }
+    },
+    {
+     "src": "media/inv-rainhill-trials-3.jpg",
+     "caption": "Freight and livestock trains on the same line, in a companion print.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006678628/"
+     }
+    }
+   ],
+   "body": [
+    "In October 1829, thousands of people gathered beside a mile of new track near the English village of Rainhill. Bands played. They had come to watch machines compete for a job that did not yet really exist: hauling trains between two great cities.",
+    "The Liverpool and Manchester Railway was nearly built, but its directors had not settled what would move the cars. One plan was to use stationary engines that pulled them along with cables. George Stephenson argued for moving steam engines, called locomotives. So the company offered a prize of 500 pounds and set rules. An engine had to haul three times its own weight, cover 35 miles in repeated trips, and average at least 10 miles per hour.",
+    "Ten machines were entered, but only five were ready. One, the Cycloped, was powered by a horse walking inside it, and it soon dropped out. Perseverance had been damaged on the way and was too slow. The real contest came down to three.",
+    "Novelty, light and quick, was the crowd's favorite. It reached 28 miles per hour on the first day. Then a boiler pipe failed. Sans Pareil, built by Timothy Hackworth, was strong but over the weight limit, and it stopped when a cylinder cracked. The railway thought enough of it to buy it anyway.",
+    "That left Rocket, built by Robert Stephenson's works in Newcastle. It finished the test, the only entry that did, averaging about 12 miles per hour and reaching 30. Its secret was heat. Instead of one big flue, the boiler had 25 copper tubes carrying hot gas through the water, so much more heat got in. Around the fire itself sat a double-walled box filled with water, soaking up still more warmth. The exhaust steam was blown up the chimney, which pulled air hard through the fire. The faster the engine worked, the fiercer the fire burned. The railway's treasurer, Henry Booth, is believed to have suggested the tubes, and he shared the prize with the Stephensons.",
+    "The Stephensons won the contract to build engines for the line. Within a year, it opened.",
+    "The day, September 15, 1830, turned to tragedy. At a stop called Parkside, a member of Parliament named William Huskisson got down from the Duke of Wellington's train to greet the Duke. Rocket approached on the other track. Huskisson could not get clear, and his leg was crushed. He died that evening. It was a hard first lesson: people did not yet know how to judge the speed of a train. The trains went on to Manchester, and regular passenger service began the next afternoon.",
+    "Rocket was soon outclassed. It was heavily rebuilt within 18 months and set aside within ten years. In 1862, incomplete and worn, it went to a museum in London. The old winner survives, and you can see it today at the National Railway Museum. What remains is a reminder that the contest at Rainhill did more than pick one engine. It showed a watching crowd, and the companies that came after, that a machine carrying its own fire could do the work."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-rainhill-trials.m4a",
+   "secs": 176
+  },
+  {
+   "id": "book-12-rules-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Stand Up Straight",
+   "hook": "Peterson starts with posture, and a lobster. The biology is disputed.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "habits",
+    "confidence",
+    "posture",
+    "psychology",
+    "replication",
+    "science"
+   ],
+   "sources": [
+    {
+     "title": "12 Rules for Life, extract (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+     "title": "Lobsters and hierarchies (The Conversation)",
+     "url": "https://theconversation.com/psychologist-jordan-peterson-says-lobsters-help-to-explain-why-human-hierarchies-exist-do-they-90489"
+    },
+    {
+     "title": "Saccorhytus, early ancestor of humans (University of Cambridge)",
+     "url": "https://www.cam.ac.uk/research/news/bag-like-sea-creature-was-humans-oldest-known-ancestor"
+    },
+    {
+     "title": "Power posing (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Power_posing"
+    },
+    {
+     "title": "Carney's statement on power poses (UC Berkeley)",
+     "url": "https://faculty.haas.berkeley.edu/dana_carney/pdf_my%20position%20on%20power%20poses.pdf"
+    },
+    {
+     "title": "Ranehill et al. 2015 replication (Psychological Science)",
+     "url": "https://www.zne.uzh.ch/dam/jcr:e5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%20Science-2015-Ranehill-0956797614553946.pdf"
+    }
+   ],
+   "lesson": "Carry yourself as someone willing to face the day, but treat posture as a small nudge, not a cure or a proven piece of brain science.",
+   "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Stand up straight with your shoulders back",
+   "story": "Peterson's first rule is \"stand up straight with your shoulders back,\" and he gets there by way of lobsters. Lobsters fight over territory. Winners stretch out and look bigger, losers curl up, and the brain chemical serotonin is tied to the difference. Because the chemistry is so old, he argues, people also carry a deep system that tracks where they stand.\n\nThe practical point is a loop. Someone who feels defeated may slump. Others then treat them as defeated, and that makes them feel worse. Standing tall is meant to nudge the loop the other way. Peterson also means something broader than posture: face life's burdens openly, say what you think, and do not shrink from them.\n\nScientists dispute the biological part. A biologist writing in The Conversation noted that serotonin does different jobs in different animals, that lobsters lack brain structures central to human emotion, and that our last shared ancestor lived hundreds of millions of years ago. Low serotonin in people does not simply mean low rank. A lobster shows that hierarchies are old in nature. It does not show how human ones work, or how they should.\n\nThe advice survives in a modest form. Posture is one small signal to others, and possibly to yourself. It will not repair depression, bullying, poverty or a bad job, and slumping is not a character flaw. Some people cannot stand straight at all. Read the rule as an invitation to meet a hard moment openly, not as a law of nature.",
+   "try": "Before your next hard conversation, unclench, look up, take one slow breath, then say the first honest sentence.",
+   "anecdote": {
+    "title": "The power pose that shrank",
+    "fromBook": false,
+    "text": "In 2010, researchers Dana Carney, Amy Cuddy and Andy Yap published a striking result. People who held wide, expansive \"power poses\" briefly reported feeling more powerful. Their testosterone rose, their stress hormone cortisol fell, and they took more risks. Cuddy's 2012 TED talk carried the idea to millions, and people began striking poses in restroom stalls before job interviews.\n\nThe study was small, with 42 participants. In 2015 a team led by Eva Ranehill repeated it with 200 people. The poses still made people say they felt more powerful. The hormone changes and the bolder behavior did not appear.\n\nThen came something unusual. In 2016 Carney, the first author, posted a public statement saying she no longer believed the effects were real. She described choices in the original analysis that had made the results look stronger than they were.\n\nCuddy has continued to defend part of the finding, pointing to later research suggesting that expansive postures can affect how people say they feel. That narrower claim has better support than the hormone story.\n\nThis example comes from outside Peterson's book, but it is a useful test for his first rule. Standing tall may well help you feel a bit readier. Claims that it rewires your body chemistry deserve much more caution. A feeling is worth something, as long as you do not sell it as more."
+   },
+   "image": "media/book-12-rules-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Stand Up Straight",
+    "ID": "book-12-rules-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "12 Rules for Life by Jordan B. Peterson (2018), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-12-rules-1.m4a",
+   "secs": 208
+  },
+  {
+   "id": "book-12-rules-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Care for Yourself Like a Patient",
+   "hook": "Would you look after yourself as well as you look after your dog?",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "self-care",
+    "responsibility",
+    "health",
+    "psychology",
+    "habits",
+    "research"
+   ],
+   "sources": [
+    {
+     "title": "12 Rules for Life, extract (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+     "title": "Rule 2 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/treat-yourself-like-someone-you-are-responsible-for-helping-jordan-peterson-rule-2/"
+    },
+    {
+     "title": "Patients' health motivates workers to wash their hands (APS)",
+     "url": "https://www.psychologicalscience.org/news/releases/patients-health-motivates-workers-to-wash-their-hands.html"
+    },
+    {
+     "title": "Grant and Hofmann 2011 (PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22075239/"
+    }
+   ],
+   "lesson": "Look after yourself the way you would look after someone who depends on you: with kindness, and with standards.",
+   "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Treat yourself like someone you are responsible for helping",
+   "story": "Peterson's second rule begins with an odd observation. People often seem more careful about giving a sick dog its medicine than about taking their own. Why would anyone look after a pet better than themselves?\n\nHis answer is that we know ourselves too well. You have seen your own laziness, spite and broken promises up close. A dog looks innocent. You do not, so some part of you may conclude that you are not worth the trouble. Peterson connects this to the story of Adam and Eve and their sense of shame.\n\nHis remedy is to step outside yourself. Imagine you are in charge of someone you want to do well. You would not simply give that person whatever felt nice today. You would want them to sleep, eat, see the doctor, keep promises and have a future worth working toward. Caring is different from indulging. It can mean saying no, and it includes refusing to let other people mistreat you.\n\nThe limits matter. The pet comparison is Peterson's claim, and we found no study that compares the two directly. And his explanation rooted in shame and Genesis is an interpretation, not a tested finding. People skip medicine for many plainer reasons, including cost, side effects, forgetfulness and doubts about whether it works. Self-hatred is only one possibility.\n\nStill, the reframing is handy because it is easy to run. Ask what you would advise a friend in your exact position. Then notice whether you are willing to take that advice. If feelings of worthlessness are heavy or persistent, a rule in a book is not enough, and talking to a doctor or counselor is the caring step.",
+   "try": "Write the advice you would give a friend in your situation. Do one line of it today.",
+   "anecdote": {
+    "title": "The sign by the soap",
+    "fromBook": false,
+    "text": "Hospital staff know that clean hands protect people, yet they often skip washing. Two researchers, Adam Grant and David Hofmann, wondered which reason would move them more: protecting themselves or protecting patients.\n\nThey put signs near soap and gel dispensers. One said that hand hygiene keeps you from catching diseases. Another used nearly the same words but said it keeps patients from catching diseases. Then they measured how much soap and gel people used, and watched how often staff cleaned their hands.\n\nThe result was lopsided. The patient sign raised soap and gel use by about 33% per dispenser, and staff were about 10% more likely to wash. The sign about their own safety made no measurable difference. The researchers suggested that professionals may feel unlikely to get sick, but find it harder to shrug off a risk to someone in their care.\n\nThis study is not from Peterson's book, and it does not test his explanation about shame. It covered hospital workers over about two weeks, so it cannot tell us how people everywhere treat themselves, or how long a sign keeps working.\n\nIt does fit the puzzle behind his rule. Responsibility for another person can reach us when self-interest does not. Peterson's suggestion is to borrow that pull and point it inward, picturing yourself as the patient on the other side of the sign. Whether that trick works is something you can only test on yourself."
+   },
+   "image": "media/book-12-rules-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Care for Yourself Like a Patient",
+    "ID": "book-12-rules-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "12 Rules for Life by Jordan B. Peterson (2018), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-12-rules-2.m4a",
+   "secs": 218
+  },
+  {
+   "id": "book-12-rules-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Compare Yourself to Yesterday",
+   "hook": "There will always be someone better. Your past self is a fairer rival.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "comparison",
+    "progress",
+    "olympics",
+    "psychology",
+    "habits",
+    "research"
+   ],
+   "sources": [
+    {
+     "title": "12 Rules for Life, extract (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+     "title": "Rule 4 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/jordan-peterson-rule-4-compare-yourself-to-who-you-were-yesterday-not-to-who-someone-else-is-today/"
+    },
+    {
+     "title": "Why bronze medalists are happier than silver winners (Scientific American)",
+     "url": "https://www.scientificamerican.com/article/why-bronze-medalists-are-happier-than-silver-winners/"
+    },
+    {
+     "title": "Are bronze medallists really happier? (BPS Research Digest)",
+     "url": "https://bps.org.uk/research-digest/are-bronze-medallists-really-happier-silver-medallists"
+    }
+   ],
+   "lesson": "Use other people to learn what is possible, and your own past to judge whether you are moving.",
+   "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Compare yourself to who you were yesterday, not to who someone else is today",
+   "story": "Peterson's fourth rule takes aim at the inner critic. That voice picks a field, finds the person who is best at it, and holds you up beside them. However well you do, someone does better. Keep that up and you may stop trying, or start resenting the people ahead of you.\n\nHe says the contest is rigged. You compare your weakest area with another person's strongest, and you rarely see what their life costs them. A life also contains many games at once: work, health, friendship, family, craft. Losing one is not losing them all.\n\nSo change the opponent. Compare today with your own yesterday. Ask what is bothering you that you could fix, and that you actually would fix. Then pick something small enough to do. He suggests bargaining with yourself as you might with a reluctant colleague, offering a modest reward for keeping the deal. Small gains can stack up, and the target can rise as you do.\n\nThe advice has limits. Other people are useful information. They show what is possible, teach technique and reveal when your own standard has slipped. A surgeon or pilot cannot settle for being a bit better than last week if that is still unsafe. Progress is also uneven. Illness, age or grief can make today worse than yesterday through no fault of yours.\n\nThe sensible version uses both kinds of comparison. Learn from people ahead of you. Judge your effort and direction against your own starting point. The rule rests on argument and clinical experience more than on controlled trials, so keep it if it helps you move.",
+   "try": "Name one thing that went badly yesterday and one tiny fix you will really do today.",
+   "anecdote": {
+    "title": "The silver medal blues",
+    "fromBook": false,
+    "text": "Second place beats third. A famous study suggested it may not feel that way.\n\nPsychologists Victoria Medvec, Scott Madey and Thomas Gilovich collected footage from the 1992 Olympics in Barcelona. They showed students clips of athletes right after results came in, and later on the medal stand. The students rated how happy each one looked on a ten-point scale, from agony to ecstasy.\n\nBronze medalists came out ahead. Just after competing, they averaged 7.1, against 4.8 for silver medalists. On the podium the gap narrowed, to 5.7 against 4.3, but it remained.\n\nThe researchers' explanation was about which \"what if\" each athlete was running. A silver medalist may look up and think, I nearly won gold. A bronze medalist may look down and think, I nearly got nothing.\n\nThe picture is messier than the popular version. A study of the 2000 Games found silver medalists happier than bronze. Work on the 2004 Games again found silver winners smiling less, while an analysis of 2016 podium photos found only a trivial difference. So \"bronze beats silver\" is not a law.\n\nThe broader point is sturdier: how a result feels depends partly on what you set beside it. This example comes from outside Peterson's book. His rule suggests choosing that yardstick on purpose. An athlete can ask how this race compares with last season's, a question the person on the next step cannot answer for them."
+   },
+   "image": "media/book-12-rules-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Compare Yourself to Yesterday",
+    "ID": "book-12-rules-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "12 Rules for Life by Jordan B. Peterson (2018), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-12-rules-3.m4a",
+   "secs": 169
+  },
+  {
+   "id": "book-12-rules-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Set Your House in Order",
+   "hook": "Before blaming the world, fix what is in your own reach.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "responsibility",
+    "russia",
+    "history",
+    "solzhenitsyn",
+    "habits",
+    "ethics"
+   ],
+   "sources": [
+    {
+     "title": "12 Rules for Life, extract (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+     "title": "Rule 6 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/jordan-peterson-rule-6-set-your-house-in-perfect-order-before-you-criticize-the-world/"
+    },
+    {
+     "title": "Aleksandr Solzhenitsyn biography (Nobel Prize)",
+     "url": "https://www.nobelprize.org/nobel_prizes/literature/laureates/1970/solzhenitsyn-bio.html"
+    },
+    {
+     "title": "Solzhenitsyn on prison (The Gospel Coalition)",
+     "url": "https://www.thegospelcoalition.org/blogs/justin-taylor/aleksandr-solzhenitsyn-bless-you-prison/"
+    }
+   ],
+   "lesson": "Own your part first, without pretending that every harm done to you is your fault or that you must be flawless to speak up.",
+   "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Set your house in perfect order before you criticize the world",
+   "story": "Peterson's sixth rule starts from a dark place. Life brings real suffering, and some of it is badly unfair. A person who concludes that the world itself is to blame can slide into bitterness and then into a wish to make others pay.\n\nHis alternative is to begin close to home. Are you taking the chances you have? Are you doing your job honestly? Have you made peace where you could? Is there something you know is wrong that you keep doing anyway? He advises stopping those things first. You do not need a complete theory of right and wrong to drop a habit you already know is harmful.\n\nAs you clear up what is yours, he argues, you see more clearly. Some problems that looked like the world's turn out to be partly your own, and you gain the steadiness to tackle the rest.\n\nTaken literally, the rule goes too far. Nobody's house is ever in perfect order. If perfection were the entry fee for criticism, no one could report a dangerous workplace, protest an injustice or call for help. Some harm is simply done to people, and telling a victim to tidy up first would be cruel.\n\nA workable reading is about order of attention, not permission to speak. Deal honestly with your own part while you object to what is wrong outside it. The two can run side by side. A person who has admitted their own mistakes is often easier to believe, and less likely to mistake anger for a plan. Start with what you can actually change this week.",
+   "try": "Before your next complaint, list your own part in the problem and fix one item.",
+   "anecdote": {
+    "title": "A prisoner looks inward",
+    "fromBook": true,
+    "text": "In February 1945 Aleksandr Solzhenitsyn was an artillery officer serving in East Prussia. He was arrested. Censors had found disrespectful remarks about Stalin in his letters to a school friend. That July he was sentenced, without appearing before a court, to eight years in the camps.\n\nHe had every reason to see himself purely as a victim, and the injustice was real. In The Gulag Archipelago, though, he also turned the examination on himself. He recalled how, as an officer, having power had made him harsh, and how he had believed he was doing good even when behaving badly. Lying on prison straw, he wrote, he began to feel something better stir in him. He concluded that the line separating good and evil runs through every human heart.\n\nPeterson cites him as a man who faced his own part in a system he had supported, and then went on to expose it. Self-examination did not end in silence. His book became one of the most powerful accounts of the Soviet camp system ever written.\n\nThat detail answers the usual worry about this rule. Looking at your own faults need not excuse anyone else's. Solzhenitsyn never suggested that a sentence for private letters was deserved. He held two things together: a crime had been done to him, and he was also capable of wrong.\n\nHis case is extreme, and suffering does not reliably make people wiser. Many are simply broken by it. It shows what is possible, not what to expect."
+   },
+   "image": "media/book-12-rules-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Set Your House in Order",
+    "ID": "book-12-rules-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "12 Rules for Life by Jordan B. Peterson (2018), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "audio": "media/book-12-rules-4.m4a",
+   "secs": 168
+  },
+  {
    "id": "book-48-laws-1",
    "type": "idea",
    "category": "Books",
@@ -14184,6 +14715,290 @@
    },
    "audio": "media/book-48-laws-9.m4a",
    "secs": 168
+  },
+  {
+   "id": "book-5am-club-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "The 20/20/20 Formula",
+   "hook": "Move, reflect, grow: one hour in three blocks. No magic in the clock.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "mornings",
+    "habits",
+    "sleep",
+    "exercise",
+    "writing",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 5am Club (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+     "title": "The 5 AM Club summary (Readingraphics)",
+     "url": "https://readingraphics.com/book-summary-the-5-am-club/"
+    },
+    {
+     "title": "Review of The 5 AM Club (SFWA)",
+     "url": "https://sfwa.org/2019/07/01/waking-up-to-productivity-robin-sharmas-the-5-am-club/"
+    },
+    {
+     "title": "Chronotypes (Sleep Foundation)",
+     "url": "https://www.sleepfoundation.org/how-sleep-works/chronotypes"
+    },
+    {
+     "title": "An Autobiography of Anthony Trollope (Project Gutenberg, public domain)",
+     "url": "https://gutenberg.org/ebooks/5978"
+    }
+   ],
+   "lesson": "Protect a little time to move, think and learn, at an hour that leaves you a full night's sleep.",
+   "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Spend the first hour on movement, reflection and learning",
+   "story": "Robin Sharma's book is a fable. A struggling entrepreneur and a discouraged artist meet an eccentric billionaire, who teaches them to get up at five. Its best-known tool is the 20/20/20 formula. The first hour is split into three parts.\n\nFirst, move: twenty minutes of hard exercise, enough to sweat. Second, reflect: twenty minutes of quiet thought, journaling, planning or meditation. Third, grow: twenty minutes of learning, such as reading or listening to something worthwhile. Sharma's reasoning is that an early hour is hard for others to interrupt, and that what you do first colors the day.\n\nThe mix is sensible. Exercise is good for health, and regular time to think and learn is rarely wasted. The exact recipe is another matter. There is no good evidence that three equal blocks, in that order, beat other arrangements. The book's brain-chemistry explanations are much looser than its confident tone suggests.\n\nNor is five o'clock special. Each person has a chronotype, a natural tendency to sleep earlier or later, which appears to be partly genetic and is hard to change at will. Most adults need at least seven hours. Rising at five means being asleep by about ten. Cut the night short to join the club and you are likely to lose more than you gain.\n\nWhat you can safely borrow is the shape: a protected hour, or even half an hour, with some movement, some thought and some learning. Put it where your sleep and your responsibilities allow. A night-shift nurse or the parent of a newborn may need a very different plan.",
+   "try": "Try ten minutes each of walking, writing and reading tomorrow, without setting an earlier alarm than your sleep allows.",
+   "anecdote": {
+    "title": "Trollope's dawn shift",
+    "fromBook": false,
+    "text": "Anthony Trollope wrote dozens of novels while holding a demanding job with the British Post Office. His method, described in his Autobiography, was early and exact.\n\nHe was at his desk at half past five every morning. He did not trust willpower to get him there. A groom woke him and brought him coffee, and Trollope paid the man an extra five pounds a year for the duty. The groom, he said, was never late, and Trollope credited him with a good share of his success.\n\nThen came the work. With a watch in front of him, he aimed to produce 250 words every quarter of an hour, for three hours. That let him finish his writing before he dressed for breakfast, leaving the rest of the day for the Post Office and a busy life that included hunting and club dinners.\n\nTrollope's hour was not a 20/20/20 hour. There was no workout or journal in it. This example comes from outside Sharma's book, whose own characters are invented.\n\nIt shows the useful part of the idea: a fixed time, a clear task and help in keeping the appointment. It also shows what made it possible. Trollope had a servant to wake him and make coffee, and a household that handled much else. Someone who makes breakfast for children or works two jobs does not start from the same place. His results came from decades of steady practice, not from the number on the clock."
+   },
+   "image": "media/book-5am-club-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The 20/20/20 Formula",
+    "ID": "book-5am-club-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 5 AM Club by Robin Sharma (2018), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-5am-club-1.m4a",
+   "secs": 202
+  },
+  {
+   "id": "book-5am-club-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Victory Hour",
+   "hook": "Win the first hour, the book says. Willpower science is shakier.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "mornings",
+    "willpower",
+    "focus",
+    "writing",
+    "replication",
+    "habits"
+   ],
+   "sources": [
+    {
+     "title": "The 5am Club (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+     "title": "The 5 AM Club summary (Readingraphics)",
+     "url": "https://readingraphics.com/book-summary-the-5-am-club/"
+    },
+    {
+     "title": "Multilab replication of ego depletion (Utrecht University)",
+     "url": "https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/"
+    },
+    {
+     "title": "Chronotypes (Sleep Foundation)",
+     "url": "https://www.sleepfoundation.org/how-sleep-works/chronotypes"
+    },
+    {
+     "title": "Maya Angelou, The Art of Fiction No. 119 (Paris Review)",
+     "url": "https://www.theparisreview.org/interviews/2279/the-art-of-fiction-no-119-maya-angelou"
+    }
+   ],
+   "lesson": "Guard one stretch for what matters before other demands fill it. The best hour is the one you can keep while staying rested.",
+   "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Claim the first hour before the day claims you",
+   "story": "Sharma calls the hour from five to six the \"victory hour.\" The thought behind the name is that before messages, meetings and family needs arrive, you have a stretch that belongs to you. Use it well and you start the day having already kept a promise to yourself. That small win, the book argues, spills into what follows.\n\nHe adds a second reason: willpower is freshest early and drains as the day goes on. So the hardest, most valuable things should come first.\n\nThe first reason is easy to believe from ordinary experience. A quiet hour is quiet. The second is much shakier. The idea that self-control is a fuel tank that empties with use was popular in psychology for years. Then a large, preregistered test across many laboratories found an effect close to zero. Researchers still debate what fatigue does, but you should not treat \"morning willpower\" as settled science.\n\nTiming also varies between people. Some are sharp soon after waking. Others are foggy for hours and do their best work in the afternoon or evening. The Sleep Foundation notes that night owls often struggle with early schedules.\n\nSo keep the principle and move the clock as needed. A victory hour is any regular, protected stretch in which you do something that matters to you before reactive tasks take over. It could follow the school drop-off or come after dinner. Judge it by what you get done over a few weeks, and by whether you are still sleeping enough, not by how early your alarm rang.",
+   "try": "Pick your sharpest half hour tomorrow and give it to one important task before opening messages.",
+   "anecdote": {
+    "title": "A bare room at half past six",
+    "fromBook": false,
+    "text": "Maya Angelou, the author of I Know Why the Caged Bird Sings, did much of her writing away from home. In a Paris Review interview published in 1990, she described renting a hotel room in whatever town she was living in, and keeping it for months.\n\nShe left the house around six and tried to be at work by half past. She had the pictures and other things removed from the walls, because she wanted nothing in the room. She brought a dictionary, a thesaurus, a Bible, yellow writing pads and a bottle of sherry. She often wrote lying across the bed. The staff were asked not to change the sheets, since she never slept there, only to empty the wastebaskets.\n\nShe stayed until early afternoon. Later, at home, after a break and dinner, she read what she had produced and cut hard. Of nine pages she might keep two and a half or three.\n\nThis is not an example from Sharma's book, and Angelou was not following a five o'clock program. Nor was the sherry part of anyone's wellness plan.\n\nWhat her habit shows is that a protected block is partly about place. She did not rely on resisting distractions one by one. She went where there were few to resist. Most of us cannot rent a room, but a library desk, a parked car at lunch or a kitchen table with the phone elsewhere can serve. Notice, too, that the morning produced raw material. The judging came later."
+   },
+   "image": "media/book-5am-club-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Victory Hour",
+    "ID": "book-5am-club-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 5 AM Club by Robin Sharma (2018), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "audio": "media/book-5am-club-2.m4a",
+   "secs": 168
+  },
+  {
+   "id": "book-5am-club-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Guard Your Focus",
+   "hook": "Constant alerts break up deep work. Block them out on purpose.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "focus",
+    "distraction",
+    "attention",
+    "practice",
+    "music",
+    "work"
+   ],
+   "sources": [
+    {
+     "title": "The 5am Club (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+     "title": "The 5 AM Club summary (Readingraphics)",
+     "url": "https://readingraphics.com/book-summary-the-5-am-club/"
+    },
+    {
+     "title": "The first 90 minutes of your workday (Robin Sharma)",
+     "url": "https://robinsharma.com/spend-the-first-90-minutes-of-your-workday-doing-this-to-magnify-your-productivity/"
+    },
+    {
+     "title": "Review of The 5 AM Club (SFWA)",
+     "url": "https://sfwa.org/2019/07/01/waking-up-to-productivity-robin-sharmas-the-5-am-club/"
+    },
+    {
+     "title": "Macnamara and Maitra 2019 replication (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745"
+    },
+    {
+     "title": "Elite achievers' practice habits (Cal Newport)",
+     "url": "https://calnewport.com/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/"
+    }
+   ],
+   "lesson": "Decide what deserves your attention before the alerts decide for you, and protect a block of any size you can manage.",
+   "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Build a bubble around your most important work",
+   "story": "A recurring theme in The 5 AM Club is that attention is under siege. Phones, feeds, alerts and casual interruptions chop the day into scraps, and scraps rarely add up to anything excellent. Sharma's answer is to build what he calls a \"tight bubble of total focus\": fewer inputs, fewer obligations taken on by reflex, and long stretches spent on the work that counts.\n\nOne of his rules is called 90/90/1. For the next ninety days, spend the first ninety minutes of your workday on your single most important project. The appeal is that it removes a daily decision. You do not have to work out what deserves your best time, because you settled it in advance.\n\nThe broad advice is sound. Most people recognize that it takes a while to get back into a task after being pulled away. The precise numbers are a memorable package rather than a tested dose. There is no research showing that ninety days or ninety minutes is the right figure, and much of the book's support comes from its invented characters saying that it works.\n\nIt also assumes control that many jobs do not give. A receptionist, a parent with small children or an emergency nurse is paid, or needed, to be interruptible. Being reachable is not a moral weakness.\n\nWithin your limits, you can still shrink the noise. Put the phone in another room. Close the mail window. Tell people when you will be back, so they do not need to check. Start with twenty-five minutes if ninety is impossible. Then see whether the work gets further.",
+   "try": "Silence your phone, leave it in another room and give one project 25 uninterrupted minutes today.",
+   "anecdote": {
+    "title": "What the violinists did",
+    "fromBook": false,
+    "text": "In 1993 the psychologist K. Anders Ericsson and two colleagues studied thirty violinists at a Berlin music academy, sorted into three groups by skill. What set the stronger players apart was not just time spent playing, but time spent practicing alone, deliberately, on things they needed to improve.\n\nThe pattern of their days is striking. The top players did about three and a half hours of this work a day, mostly in two separate sessions, one in the morning and one in the afternoon. They also slept about an hour more than the average players. Concentrated effort came in limited blocks, with recovery around it.\n\nThe study became famous, and was later simplified into the \"10,000-hour rule.\" In 2019 Brooke Macnamara and Megha Maitra repeated it with thirty-nine violinists. Practice still mattered, especially in separating the less accomplished from the rest. But the best group had not practiced more than the good group, and practice explained much less of the difference than the original study suggested. Other things count too.\n\nThis research is not part of Sharma's fable, and it did not test five o'clock starts. It involved young classical musicians in one demanding field, using their own memories to estimate past practice.\n\nIt still supports a modest version of the focus bubble. A few hours of full attention, aimed at a weak spot, can be worth more than a long day of half-attention. It does not promise that anyone who concentrates hard enough will become the best."
+   },
+   "image": "media/book-5am-club-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Guard Your Focus",
+    "ID": "book-5am-club-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 5 AM Club by Robin Sharma (2018), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-5am-club-3.m4a",
+   "secs": 203
+  },
+  {
+   "id": "book-5am-club-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Work Hard, Then Refuel",
+   "hook": "Great work needs a second cycle that looks like doing very little.",
+   "year": "2018",
+   "added": "2026-12-27",
+   "tags": [
+    "rest",
+    "recovery",
+    "sleep",
+    "work",
+    "history",
+    "darwin"
+   ],
+   "sources": [
+    {
+     "title": "The 5am Club (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+     "title": "The High Excellence Cycle + The Deep Refuelling Cycle (Robin Sharma)",
+     "url": "https://robinsharma.com/the-high-excellence-cycle-the-deep-refuelling-cycle/"
+    },
+    {
+     "title": "The Twin Cycles of Elite Performance (Robin Sharma)",
+     "url": "https://robinsharma.com/the-twin-cycles-of-elite-performance/"
+    },
+    {
+     "title": "Chronotypes (Sleep Foundation)",
+     "url": "https://www.sleepfoundation.org/how-sleep-works/chronotypes"
+    },
+    {
+     "title": "Darwin and working from home (Darwin Correspondence Project)",
+     "url": "https://darwinproject.ac.uk/commentary/curious/darwin-and-working-home"
+    }
+   ],
+   "lesson": "Plan recovery as deliberately as effort, and never pay for an early start with sleep you need.",
+   "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "The twin cycles of elite performance",
+   "story": "A book about getting up early might seem to be about doing more. One of its central ideas points the other way. Sharma calls it the twin cycles of elite performance. One is a high excellence cycle: intense, focused, tightly scheduled work. The other is a deep refueling cycle: stepping back to sleep, spend time with people, walk outdoors, read and let ideas settle.\n\nHis argument borrows from sport. An athlete does not get stronger by training hard without pause. Effort and recovery work as a pair. Sharma says creative and professional work are the same, and that people should not feel guilty for the quiet half. Ideas often need room before they are ready.\n\nThis is the most grounded part of the book, though the sporting comparison is still a comparison. Muscles and minds are not identical, and there is no fixed ratio of work to rest that suits everyone. The book's explanations in terms of brain chemistry are looser than they sound.\n\nIt also sits awkwardly with the alarm clock. Sleep is the largest part of recovery, and most adults need at least seven hours. A five o'clock start that trims an hour from the night cuts into the very cycle the book says you need.\n\nRest is also unevenly shared. Someone juggling shifts or caring for a relative may not get to schedule it. Still, small forms count: a short walk, an evening without work messages, one free half day. Treat recovery as part of the job, and plan it with the same care as the work.",
+   "try": "Write one real rest period into this week's calendar and keep it like an appointment.",
+   "anecdote": {
+    "title": "Darwin's short working day",
+    "fromBook": false,
+    "text": "Charles Darwin produced a huge body of work from his home, Down House, in the English countryside. His days, as his son Francis described them, were not long stretches at the desk.\n\nHe rose about seven and took a short walk before breakfast. From eight to half past nine he worked in his study, which he considered his best time. Then came letters and family reading. A second spell from half past ten to about noon finished the main work of the day.\n\nAfter that he walked, often laps of a gravel path called the Sandwalk. He had lunch, read the newspaper and answered letters. In the middle of the afternoon he lay down while his wife, Emma, read him a novel. Another walk followed, then one more hour of work. Evenings held backgammon, music and books.\n\nIt is a neat picture of work and recovery taking turns, but it needs a caution. Darwin was often ill, and his walks and rests were shaped by that illness as much as by any theory. He also slept badly. And he had family money, servants and no employer.\n\nHis example comes from outside Sharma's fable, and he was no member of a five o'clock club. What it shows is that a few protected hours, repeated for decades, can carry enormous work, and that time away from the desk need not be time lost."
+   },
+   "image": "media/book-5am-club-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Work Hard, Then Refuel",
+    "ID": "book-5am-club-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 5 AM Club by Robin Sharma (2018), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-5am-club-4.m4a",
+   "secs": 160
   },
   {
    "id": "book-atomic-habits-1",
@@ -18463,263 +19278,642 @@
    "secs": 184
   },
   {
-   "id": "history-eastern-state-pen",
+   "id": "space-sputnik-1957",
    "type": "text",
-   "category": "History",
-   "title": "The Prison Built for Silence",
-   "hook": "Philadelphia tried to reform people by shutting each one away alone.",
-   "year": "1829\u20131971",
+   "category": "Space",
+   "title": "The Beep That Shook America",
+   "hook": "In 1957 a polished metal ball circled Earth, and you could hear it on the radio.",
+   "year": "1957\u20131958",
    "added": "2026-12-27",
    "tags": [
-    "prison",
-    "philadelphia",
-    "solitary-confinement",
-    "architecture",
-    "reform"
+    "sputnik",
+    "space-race",
+    "explorer-1",
+    "nasa",
+    "cold-war"
    ],
    "sources": [
     {
-     "title": "Eastern State Penitentiary: History overview",
-     "url": "https://www.easternstate.org/sites/easternstate/files/inline-files/ESP-history-overview.pdf"
+     "title": "NASA: 65 Years Ago, Sputnik Ushers in the Space Age",
+     "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age"
     },
     {
-     "title": "Smithsonian Magazine: Eastern State Penitentiary, A Prison With a Past",
-     "url": "https://www.smithsonianmag.com/history/eastern-state-penitentiary-a-prison-with-a-past-14274660/"
+     "title": "Scientific American: The Beep Heard Round the World",
+     "url": "https://www.scientificamerican.com/article/the-beep-heard-round-the/"
     },
     {
-     "title": "The Public Domain Review: The Silent Treatment",
-     "url": "https://publicdomainreview.org/essay/silent-treatment"
+     "title": "NASA Science: 10 Things to Know About Explorer 1",
+     "url": "https://science.nasa.gov/missions/explorer/10-things-to-know-about-explorer-1-americas-first-satellite"
     },
     {
-     "title": "Victorian Web: Dickens on the Eastern Penitentiary",
-     "url": "https://victorianweb.org/victorian/authors/dickens/pva/pva344.html"
-    },
-    {
-     "title": "Eastern State: Al Capone's cell",
-     "url": "https://www.easternstate.org/node/358"
-    },
-    {
-     "title": "Smithsonian Magazine: Capone's cell and roommate",
-     "url": "https://www.smithsonianmag.com/smart-news/al-capones-philadelphia-prison-cell-complete-roommates-cot-opens-public-180972105/"
+     "title": "US Senate: Sputnik Spurs Passage of the National Defense Education Act",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Sputnik_Spurs_Passage_of_National_Defense_Education_Act.htm"
     }
    ],
-   "lesson": "Good intentions do not make a treatment kind. Judge a reform by what it does to the people inside it, not only by what its designers hoped.",
+   "lesson": "A shock can be useful. What matters is turning the alarm into steady work, such as building, teaching and trying again after a public failure.",
    "meta": {
-    "Story": "The Prison Built for Silence",
-    "ID": "history-eastern-state-pen",
+    "Story": "The Beep That Shook America",
+    "ID": "space-sputnik-1957",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 History",
+    "Type": "Article + gallery \u00b7 Space",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2019688808/); Library of Congress (https://www.loc.gov/item/2019689518/); Library of Congress (https://www.loc.gov/item/2019688804/); Library of Congress (https://www.loc.gov/item/2014648406/)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/9248168); NASA (https://images.nasa.gov/details/0100074); NASA (https://images.nasa.gov/details/6414024); NASA (https://images.nasa.gov/details/5800245)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/space-sputnik-1957-0.jpg",
+     "caption": "Sputnik, the first artificial satellite, in an image from NASA's archive.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9248168"
+     }
+    },
+    {
+     "src": "media/space-sputnik-1957-1.jpg",
+     "caption": "A Jupiter-C rocket carries Explorer 1 aloft, January 31, 1958.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/0100074"
+     }
+    },
+    {
+     "src": "media/space-sputnik-1957-2.jpg",
+     "caption": "Explorer 1 being fitted to its launch vehicle, January 1958.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/6414024"
+     }
+    },
+    {
+     "src": "media/space-sputnik-1957-3.jpg",
+     "caption": "Inside the blockhouse during the Explorer 1 launch.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/5800245"
+     }
+    }
+   ],
+   "body": [
+    "On the night of October 4, 1957, the world got a new moon, and people had built it. The Soviet Union had launched a polished metal ball from a remote site in Kazakhstan, the place now known as Baikonur. It weighed 184 pounds and circled Earth about once every 96 minutes. Its name was Sputnik.",
+    "It did not do much. It carried no scientific instruments. What it had was a radio, and the radio went beep, beep, beep. Amateur radio operators could tune in and hear it. It was a simple, steady chirp from overhead, and anyone with the right receiver could check for themselves that it was real. That small sound carried a large message. A rocket powerful enough to put a satellite into orbit was a serious machine, and it belonged to America's Cold War rival.",
+    "Many Americans had assumed their country led the world in technology. Now they had reason to wonder. A month later, on November 3, the Soviets launched Sputnik 2. It was far heavier, and it carried a dog named Laika.",
+    "The United States hurried to answer. On December 6, a Navy Vanguard rocket stood ready in Florida with a satellite only 6 inches across. It rose about 4 feet. Then it lost thrust, settled back onto the pad and exploded. The failure was painfully public. A country that had expected to lead had not managed to leave the ground.",
+    "Another team was already at work. An Army rocket group that included Wernher von Braun had a launcher, and the Jet Propulsion Laboratory at Caltech built the satellite. On the night of January 31, 1958, less than four months after Sputnik, Explorer 1 lifted off from Cape Canaveral. It weighed just 30 pounds, far less than Sputnik.",
+    "But Explorer 1 carried science. It had a cosmic ray detector, temperature sensors and instruments to register tiny bits of space dust. Its readings, together with those from a later satellite, Explorer 3, led to the discovery of a belt of radiation trapped around Earth. Today it is one of the Van Allen belts, named for the physicist James Van Allen.",
+    "Washington kept moving. On July 29, 1958, President Dwight Eisenhower signed the law creating NASA, a civilian space agency. It opened for business on October 1. Less than a year had passed since the first beep, and spaceflight now had a permanent home in the government.",
+    "Classrooms changed too. For years, bills to give federal money to education had stalled in Congress. Sputnik gave supporters a new argument: schooling was a matter of national defense. The National Defense Education Act of 1958 paid for low-cost college loans and pushed science, math and foreign languages.",
+    "Sputnik itself did not last long. Its batteries died after about three weeks, and in January 1958 it fell back and burned up. The beeping stopped. What it started did not. Within about a dozen years, Americans were walking on the Moon, carried there by the agency that a small, noisy ball had helped bring into being."
+   ],
+   "minutes": 2,
+   "audio": "media/space-sputnik-1957.m4a",
+   "secs": 171
+  },
+  {
+   "id": "chicago-sears-tower",
+   "type": "text",
+   "category": "Chicago",
+   "title": "Nine Tubes Into the Sky",
+   "hook": "Chicago's giant black tower stands up to the wind by being nine towers at once.",
+   "year": "1970\u20132009",
+   "added": "2026-12-27",
+   "tags": [
+    "sears-tower",
+    "willis-tower",
+    "fazlur-khan",
+    "skyscraper",
+    "chicago"
+   ],
+   "sources": [
+    {
+     "title": "AISC Modern Steel: A pioneer in bundled-tube design",
+     "url": "https://www.aisc.org/modernsteel/news/2023/may/a-pioneer-in-bundled-tube-design-iconic-willis-tower-turns-50/"
+    },
+    {
+     "title": "PBS Building Big: Sears Tower",
+     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/sears_tower.html"
+    },
+    {
+     "title": "CBS News Chicago: Willis Tower fast facts",
+     "url": "https://www.cbsnews.com/chicago/news/willis-tower-fast-facts"
+    },
+    {
+     "title": "Skydeck Chicago: Facts about The Ledge",
+     "url": "https://theskydeck.com/the-tower/facts-about-the-ledge"
+    }
+   ],
+   "lesson": "A better structure can beat more material. Before adding weight or effort, ask whether the parts could be arranged to support one another.",
+   "meta": {
+    "Story": "Nine Tubes Into the Sky",
+    "ID": "chicago-sears-tower",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2011634494/); Library of Congress (https://www.loc.gov/resource/highsm.15717/); Library of Congress (https://www.loc.gov/item/2011634501/); Library of Congress (https://www.loc.gov/resource/highsm.13537/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-sears-tower-0.jpg",
+     "caption": "The Sears Tower, now Willis Tower, rising over the Chicago skyline.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011634494/"
+     }
+    },
+    {
+     "src": "media/chicago-sears-tower-1.jpg",
+     "caption": "An aerial view shows the tower's height above the city.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/highsm.15717/"
+     }
+    },
+    {
+     "src": "media/chicago-sears-tower-2.jpg",
+     "caption": "The tower seen from a downtown park, its upper tubes stepping back.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011634501/"
+     }
+    },
+    {
+     "src": "media/chicago-sears-tower-3.jpg",
+     "caption": "Looking north past the tower toward the lakefront.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/highsm.13537/"
+     }
+    }
+   ],
+   "body": [
+    "Chicago's tallest landmark is not really one tower. It is nine of them, standing shoulder to shoulder and holding each other up. From across the city you can see the trick: the great black shape steps inward as it climbs, as if some of its pieces simply stopped early. That is exactly what they did.",
+    "Sears, then a giant of American retail, wanted a huge new headquarters. Work began in 1970, and the building was finished in 1973. It rose 110 stories and 1,450 feet, a black steel frame wrapped in dark metal and more than 16,000 windows.",
+    "The hard part of a building that tall is not only holding up its own weight. It is the wind, pushing sideways all day, in a city famous for it. A very tall building behaves a little like a mast. If it sways too much, the people inside will feel it, and stiffening it the old way means piling on more and more steel.",
+    "The structural engineer Fazlur Khan had an elegant answer. A stiff tube, with strong columns around its outer walls, resists bending far better than an ordinary frame. Khan had used the idea before, including on the John Hancock Center. For Sears, he bundled nine square tubes together, each 75 feet on a side. Like a fistful of straws, they are stronger together than apart.",
+    "Then he let the tubes end at different heights. That broke up the force of the wind near the top. Even so, the top can drift about a foot in a strong wind, which is what a tower this size is designed to do. The plan also saved material. The tower used about 33 pounds of steel for each square foot, roughly half as much as the Empire State Building.",
+    "When it was done, it was the tallest building in the world. It held that title for more than 20 years, until the Petronas Towers in Malaysia passed it in the late 1990s, helped by their spires. That decorative detail started arguments about how a building's height should be measured, since the Chicago tower still had the higher roof at the time.",
+    "In 2009 the building got a new name. A tenant, the insurance broker Willis, gained the naming rights, and Sears Tower became Willis Tower. Plenty of Chicagoans still use the old one, and you will hear both names on the street.",
+    "That same summer, the Skydeck on the 103rd floor added The Ledge. These are glass boxes that stick out about 4.3 feet from the side of the building, roughly 1,353 feet above the ground. Visitors step out and look straight down past their own shoes. Each wall and floor is made of three layers of half-inch glass, and the boxes can be pulled back inside for cleaning.",
+    "The idea reportedly grew from something small: the forehead prints people left on the windows while trying to see down. Engineers gave them a better view. On a clear day, from up there, you can see four states."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-sears-tower.m4a",
+   "secs": 193
+  },
+  {
+   "id": "space-ingenuity-helicopter",
+   "type": "text",
+   "category": "Space",
+   "title": "The Little Helicopter on Mars",
+   "hook": "It was built to fly five times. It flew 72.",
+   "year": "2021\u20132024",
+   "added": "2026-12-27",
+   "tags": [
+    "ingenuity",
+    "mars",
+    "helicopter",
+    "perseverance",
+    "flight"
+   ],
+   "sources": [
+    {
+     "title": "NASA JPL: After Three Years on Mars, Ingenuity Helicopter Mission Ends",
+     "url": "https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/"
+    },
+    {
+     "title": "PBS NewsHour: NASA helicopter Ingenuity successfully flies on Mars",
+     "url": "https://www.pbs.org/newshour/science/nasa-helicopter-ingenuity-successfully-flies-on-mars"
+    },
+    {
+     "title": "NASA: First aircraft accident investigation on another world",
+     "url": "https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasa-performs-first-aircraft-accident-investigation-on-another-world/"
+    }
+   ],
+   "lesson": "A small test can prove far more than it was asked to. Start with a modest goal, then keep learning for as long as the thing keeps working.",
+   "meta": {
+    "Story": "The Little Helicopter on Mars",
+    "ID": "space-ingenuity-helicopter",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA24547); NASA (https://images.nasa.gov/details/PIA24584); NASA (https://images.nasa.gov/details/PIA25881); NASA (https://images.nasa.gov/details/PIA26243)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
    },
    "gallery": [
     {
-     "src": "media/history-eastern-state-pen-0.jpg",
-     "caption": "Cellblock 7, with two tiers of cells under a vaulted, skylit ceiling.",
+     "src": "media/space-ingenuity-helicopter-0.jpg",
+     "caption": "Ingenuity on the surface of Mars, seen by the Perseverance rover, April 2021.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2019688808/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA24547"
      }
     },
     {
-     "src": "media/history-eastern-state-pen-1.jpg",
-     "caption": "From the air, the cellblocks spread from a central hub inside the walls.",
+     "src": "media/space-ingenuity-helicopter-1.jpg",
+     "caption": "Ingenuity photographs its own shadow during the first flight, April 19, 2021.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2019689518/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA24584"
      }
     },
     {
-     "src": "media/history-eastern-state-pen-2.jpg",
-     "caption": "A crumbling cell, lit by one narrow skylight.",
+     "src": "media/space-ingenuity-helicopter-2.jpg",
+     "caption": "Ingenuity two years into its mission, seen by Perseverance in 2023.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2019688804/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA25881"
      }
     },
     {
-     "src": "media/history-eastern-state-pen-3.jpg",
-     "caption": "The castle-like front of the new penitentiary, in an early 1830s lithograph.",
+     "src": "media/space-ingenuity-helicopter-3.jpg",
+     "caption": "The shadow of a damaged rotor blade after the final flight, January 2024.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2014648406/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA26243"
      }
     }
    ],
    "body": [
-    "In October 1829, a farmer named Charles Williams walked into a new prison in Philadelphia with a hood over his head. He had been sentenced to two years for theft. He could not see the halls or the other doors. He was Prisoner Number One at Eastern State Penitentiary, and the hood was part of the plan.",
-    "Most of what happened next was silence. Williams had his own cell, and he was meant to stay in it, apart from everyone else. He worked there, making shoes. This was called the Pennsylvania System, and it was shaped by Quaker ideas. The reformers hoped that a person left alone with work, a Bible and a quiet mind would think over the past and become sorry. The very word penitentiary comes from penitence.",
-    "In some ways the cells were remarkably advanced. They had central heating, running water and a flush toilet. A skylight in the ceiling, sometimes called the Eye of God, let in daylight. Early cells even had a private exercise yard, so a man could get fresh air without meeting his neighbor. But privacy went only so far. Guards wore socks over their boots to muffle their steps, and a peephole in each door meant a man never knew when someone was watching him.",
-    "The building was just as deliberate. A British-born architect, John Haviland, set seven long cellblocks around a central hub, like spokes on a wagon wheel. From the middle, a guard could look down the corridors. Outside, high walls and castle-like towers warned the city what lay within. The idea traveled. Over the next century, more than 300 prisons around the world were based on this plan.",
-    "Visitors came to see the experiment. One of them, in 1842, was the English novelist Charles Dickens. He did not admire it. The system, he wrote, was one of rigid and hopeless solitary confinement, and \"I believe it, in its effects, to be cruel and wrong.\" He accepted that the people running it might mean well. His point was that they did not understand what long isolation could do to a mind.",
-    "The pure version did not last. In time, prisoners shared cells and worked together. Group workshops crept in as well, and in 1913 the prison officially gave up the system of solitude.",
-    "The most famous inmate arrived later. Al Capone was arrested in Philadelphia in May 1929 for carrying an unlicensed revolver. He got a year, and served about eight months here. A newspaper described a luxurious cell with fine furniture and a radio playing. Another account said it was far from the fanciest in the building. The museum has recreated the cell, complete with a roommate's cot, but curators are not certain which cell was really his.",
-    "The prison closed in 1971. It sat empty for years while plaster fell and trees took root inside. Today it is a museum, open for tours since 1994. You can stand in a cell, look up at the narrow skylight, and ask the question its builders thought they had answered."
+    "On April 19, 2021, a machine weighing about 4 pounds lifted itself off the surface of Mars. It rose 10 feet, hovered, snapped a picture of its own shadow and settled back down. The whole flight lasted 39 seconds. It was a short hop by any normal measure. Yet no aircraft had ever made a powered, controlled flight on another planet.",
+    "It was called Ingenuity, and it had ridden to Mars attached to the belly of NASA's Perseverance rover, which landed in February 2021. Tucked aboard was a small piece of fabric from the Wright brothers' 1903 airplane, a nod to another short flight that mattered.",
+    "Flying there is hard. The air on Mars is only about 1 percent as thick as the air on Earth, so there is very little for a rotor to push against. Ingenuity's answer was to stay light and spin its blades fast, around 2,500 times a minute.",
+    "No one could steer it by hand. Mars was more than 170 million miles away that April. Engineers sent instructions, the helicopter flew by itself, and the team waited hours to find out how it had gone. An earlier try had been stopped by a software problem. This time the data showed success. The picture of a small shadow on the sand was enough to tell them that the machine had truly been off the ground.",
+    "The plan was modest: up to five test flights over 30 days, simply to show that it could be done. Then Ingenuity kept working. Each new flight taught engineers a little more about how a machine behaves in thin air, far from any mechanic. It went on to fly 72 times over almost three years, logging more than two hours in the air and traveling more than 14 times farther than planned.",
+    "It was not a smooth ride. It made three emergency landings, and no one could walk over to check on it or fix a part. It ran on parts you might not expect in space, including the kind of processor made for cellphones.",
+    "The end came on January 18, 2024. The team sent it on a short, straight up and down flight to check its position. Near the ground, contact was lost. It returned the next day, and then a picture showed the shadow of a damaged rotor blade.",
+    "NASA's later investigation pointed to the ground itself. Ingenuity steered partly by tracking features below it, and it was over smooth sand ripples with very little to see. It likely misjudged its speed, landed hard and broke its blades.",
+    "It will never fly again. But it was still able to send weather and test data to the rover. A project meant to answer one question, whether we can fly on Mars, answered it 72 times, and kept handing back lessons long after the original month was over. The most useful one may be how to build a better flyer. Engineers are now studying bigger machines that could follow."
    ],
    "minutes": 2,
-   "audio": "media/history-eastern-state-pen.m4a",
-   "secs": 174
+   "audio": "media/space-ingenuity-helicopter.m4a",
+   "secs": 172
   },
   {
-   "id": "inv-mallard-record",
+   "id": "med-typhoid-mary",
    "type": "text",
-   "category": "Inventions",
-   "title": "Mallard's Two Miles a Minute",
-   "hook": "A brake test, a long downhill, and a steam record that still stands.",
-   "year": "1938",
+   "category": "Medicine",
+   "title": "The Cook Who Never Felt Sick",
+   "hook": "She felt perfectly well. Typhoid fever seemed to follow her from kitchen to kitchen.",
+   "year": "1906\u20131938",
    "added": "2026-12-27",
    "tags": [
-    "railways",
-    "steam",
-    "speed-record",
-    "gresley",
-    "engineering"
+    "typhoid",
+    "mary-mallon",
+    "public-health",
+    "epidemiology",
+    "ethics"
    ],
    "sources": [
     {
-     "title": "Science Museum Group: Locomotive Mallard",
-     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co205732"
+     "title": "History.com: 10 Things You May Not Know About Typhoid Mary",
+     "url": "https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary"
     },
     {
-     "title": "Science Museum blog: Mallard 75",
-     "url": "https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record"
+     "title": "National Geographic: Typhoid Mary's tragic tale",
+     "url": "https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders"
     },
     {
-     "title": "Wikipedia: LNER 4468 Mallard",
-     "url": "https://en.wikipedia.org/wiki/LNER_4468_Mallard"
+     "title": "Library of Congress: The Evening World, April 1, 1907",
+     "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
+    },
+    {
+     "title": "Library of Congress: New-York Tribune, July 4, 1909",
+     "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
     }
    ],
-   "lesson": "A record is often the sum of small improvements plus one well-chosen day. It also pays to be honest about what your instruments really showed.",
+   "lesson": "Someone can cause harm without knowing it or feeling it. Protecting others is necessary, and so is treating that person fairly and giving them a real way to live.",
    "meta": {
-    "Story": "Mallard's Two Miles a Minute",
-    "ID": "inv-mallard-record",
+    "Story": "The Cook Who Never Felt Sick",
+    "ID": "med-typhoid-mary",
     "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Inventions",
+    "Type": "Article + gallery \u00b7 Medicine",
     "Image style": "Real photographs and archival images (credited)",
-    "Images": "1 real photo / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017678722/); Library of Congress (https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3); Library of Congress (https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47); Library of Congress (https://www.loc.gov/resource/hec.09986/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/med-typhoid-mary-0.jpg",
+     "caption": "A US Public Health Service chart shows how typhoid spreads, including through germ carriers.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017678722/"
+     }
+    },
+    {
+     "src": "media/med-typhoid-mary-1.jpg",
+     "caption": "April 1907: The Evening World reports a cook held as a \"typhoid factory,\" misnaming her.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
+     }
+    },
+    {
+     "src": "media/med-typhoid-mary-2.jpg",
+     "caption": "In 1909 the New-York Tribune asked how many healthy carriers were walking the city.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
+     }
+    },
+    {
+     "src": "media/med-typhoid-mary-3.jpg",
+     "caption": "A worker prepares typhoid vaccine at the US Army Medical School.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/hec.09986/"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1906, typhoid fever struck a rented house in Oyster Bay, a comfortable corner of Long Island. Six of the 11 people there fell ill. Typhoid usually spread through dirty water or food, and this was not where people expected to find it. A wealthy summer house did not seem like the place for a disease linked with filth.",
+    "George Soper, a sanitary engineer, was hired to find the source. He checked the obvious suspects, one possible source after another. Then his attention turned to someone who had left: the cook. Her name was Mary Mallon, an Irish immigrant in her thirties. She had arrived in America as a teenager and built a good career cooking for wealthy families.",
+    "Soper traced her earlier jobs. Typhoid had appeared in seven households that had employed her since 1900. Twenty-two people had become sick, and one girl had died. Yet Mallon had never seemed ill. He believed she was a healthy carrier, a person who carries the germ and passes it on without symptoms. That idea was still new to most people, and to Mallon it made no sense at all.",
+    "To her, the accusation sounded absurd and insulting. A stranger was telling a healthy working woman that she was making people sick, and asking for samples of her body waste. She refused, fiercely. In 1907 the city took her by force, with Dr. S. Josephine Baker and police officers. Tests showed that she did carry typhoid bacteria.",
+    "She was moved to a small house on North Brother Island, in the East River. The name Typhoid Mary soon followed her, and it stuck. She had been charged with no crime, and she had no trial. In 1909 she sued for her freedom and lost. In 1910 a new health commissioner let her go, on her promise to stop cooking.",
+    "She did not keep it. Cooking was her skill and her living, and other work paid poorly. In 1915 typhoid broke out at Sloane Maternity Hospital in Manhattan, infecting 25 people and killing two. The cook, calling herself Mary Brown, was Mallon. This time she was sent back to the island for good. She died there in 1938, having spent about 26 years confined.",
+    "Her return to cooking put people in real danger. But the treatment was uneven. By the time she died, officials knew of more than 400 other healthy carriers in New York, and none had been locked away like her. She was a single immigrant woman with little power, and her name became an insult.",
+    "Her case helped show that a person can look completely well and still spread disease. It also left a harder question that every outbreak brings back: how do you protect everyone without giving up on the one? A fair answer takes more than a locked door. It takes explaining the risk, offering a way to earn a living and treating a carrier as a person, not a threat with a nickname."
+   ],
+   "minutes": 2,
+   "audio": "media/med-typhoid-mary.m4a",
+   "secs": 192
+  },
+  {
+   "id": "animal-ham-space-chimp",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Chimp Who Flew Before Shepard",
+   "hook": "In 1961 a young chimpanzee rode a rocket, and kept doing his job when things broke.",
+   "year": "1961",
+   "added": "2026-12-27",
+   "tags": [
+    "ham",
+    "chimpanzee",
+    "mercury",
+    "spaceflight",
+    "animals"
+   ],
+   "sources": [
+    {
+     "title": "NASA History: This New Ocean, MR-2: Ham Paves the Way",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm"
+    },
+    {
+     "title": "Smithsonian Air & Space: Ham the Astrochimp",
+     "url": "https://www.smithsonianmag.com/air-space-magazine/ham-the-astrochimp-140718786/"
+    },
+    {
+     "title": "NASA Image Library: Liftoff of Mercury-Redstone 2",
+     "url": "https://images.nasa.gov/details/s63-22731"
+    }
+   ],
+   "lesson": "Ham's flight helped keep people safe, but he did not choose it. Progress can deserve pride and still ask us to be honest about who paid for it.",
+   "meta": {
+    "Story": "The Chimp Who Flew Before Shepard",
+    "ID": "animal-ham-space-chimp",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/S63-18198); NASA (https://images.nasa.gov/details/g61-00337); NASA (https://images.nasa.gov/details/s63-22731); NASA (https://images.nasa.gov/details/S61-00199)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-ham-space-chimp-0.jpg",
+     "caption": "Ham reaches for a treat after his recovery from the Atlantic, January 1961.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S63-18198"
+     }
+    },
+    {
+     "src": "media/animal-ham-space-chimp-1.jpg",
+     "caption": "Ham during preflight activity before his Mercury-Redstone flight.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/g61-00337"
+     }
+    },
+    {
+     "src": "media/animal-ham-space-chimp-2.jpg",
+     "caption": "Mercury-Redstone 2 lifts off with Ham aboard, January 31, 1961.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/s63-22731"
+     }
+    },
+    {
+     "src": "media/animal-ham-space-chimp-3.jpg",
+     "caption": "Recovery crew aboard USS Donner remove Ham from the capsule.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S61-00199"
+     }
+    }
+   ],
+   "body": [
+    "Before an American astronaut rode a rocket, a 37-pound chimpanzee did it first. On January 31, 1961, he was strapped into a small couch, sealed into a Mercury capsule at Cape Canaveral and fired into the sky. NASA needed to know whether a living creature could still think and act up there. No American had yet flown in space, and nobody could say for sure how a mind would hold up without weight.",
+    "He had been born in Cameroon and brought to the United States. At the start he was often called Number 65. The name Ham came from the Holloman aeromedical laboratory in New Mexico, where he was trained. He and five other chimpanzees were then sent to the Cape, and by late January they had completed more than two dozen practice sessions there. Ham was picked the day before the launch.",
+    "His job was to pull levers when lights came on. A correct response earned banana pellets or spared him a mild electric shock. That was the test: if he could still do it while weightless, a human pilot probably could work too. A rider who only sat still would prove that a body could survive, but not that a pilot could fly.",
+    "The countdown dragged on for hours, with a balky piece of electronics overheating. Then the flight went wrong in several ways. The rocket climbed faster and higher than planned. A valve shook open and the capsule's air pressure dropped, though Ham was protected inside his sealed couch. He reached 157 miles instead of 115, and about 5,857 miles an hour. On the way down he was squeezed by nearly 15 times the force of gravity.",
+    "Through it all, he worked the levers. He missed only twice in about 50 tries on one of them, and was perfect on the other. His reactions were nearly as quick as on the ground. He had spent about six and a half minutes weightless, longer than planned, and it had not stopped him from doing what he had learned.",
+    "Then came the water. The capsule splashed down more than 130 miles past its target. It was punctured, tipped over and began taking on seawater. By the time helicopters picked it up, it held about 800 pounds of it. When the hatch finally opened, Ham seemed to be in good shape, and he accepted an apple.",
+    "Later, when shown a spacecraft again, he wanted nothing to do with it. Who could blame him?",
+    "The problems sent engineers back to fix the rocket and the capsule, and they were not yet satisfied that the booster was ready to carry a person. In May, Alan Shepard made his own short flight. Ham moved to the National Zoo in Washington in 1963, and in 1980 to the North Carolina Zoo, where he could live with other chimpanzees. He died in 1983. He never knew why he had gone, but the people who followed him into space flew a little safer for it."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-ham-space-chimp.m4a",
+   "secs": 165
+  },
+  {
+   "id": "ocean-uss-monitor",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The Iron Ship That Vanished",
+   "hook": "It fought one famous battle, sank within a year and stayed lost for over a century.",
+   "year": "1862\u20132002",
+   "added": "2026-12-27",
+   "tags": [
+    "uss-monitor",
+    "shipwreck",
+    "civil-war",
+    "ironclad",
+    "ocean"
+   ],
+   "sources": [
+    {
+     "title": "US Naval History and Heritage Command: Monitor",
+     "url": "https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html"
+    },
+    {
+     "title": "NOAA Sanctuaries: The USS Monitor, a feat of naval ingenuity",
+     "url": "https://sanctuaries.noaa.gov/news/dec17/uss-monitor-feat-of-naval-ingenuity-and-national-marine-sanctuary.html"
+    },
+    {
+     "title": "North Carolina DNCR: USS Monitor sank",
+     "url": "https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank"
+    }
+   ],
+   "lesson": "A bold design can be brilliant for one job and fragile in another. Ask not only whether something works, but where it will have to work.",
+   "meta": {
+    "Story": "The Iron Ship That Vanished",
+    "ID": "ocean-uss-monitor",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/90710608/); Library of Congress (https://www.loc.gov/item/2011647352/); Library of Congress (https://www.loc.gov/item/2011646197/); Library of Congress (https://www.loc.gov/item/2012647349/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-uss-monitor-0.jpg",
+     "caption": "A period print shows the Monitor, left, battling the armored Virginia in March 1862.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/90710608/"
+     }
+    },
+    {
+     "src": "media/ocean-uss-monitor-1.jpg",
+     "caption": "Officers beside the Monitor's turret on the James River, 1862.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011647352/"
+     }
+    },
+    {
+     "src": "media/ocean-uss-monitor-2.jpg",
+     "caption": "Members of the Monitor's crew at Hampton Roads, 1862.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011646197/"
+     }
+    },
+    {
+     "src": "media/ocean-uss-monitor-3.jpg",
+     "caption": "Another print of the first battle between iron warships.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2012647349/"
+     }
+    }
+   ],
+   "body": [
+    "In March 1862, sailors at Hampton Roads, Virginia, saw something that hardly looked like a ship. It was low, dark and flat, and it looked more like a raft than a warship. Nothing about it matched the tall wooden ships around it. Its deck sat barely above the water. In the middle stood a round iron box. The press called it a cheese box, and it was about to change how navies fought.",
+    "The Civil War was in its first year, and the Confederacy had covered the hull of a former Union frigate, the Merrimack, with iron armor and renamed it Virginia. Iron armor could shrug off shots that would tear through oak. Wooden warships were in serious trouble. The Union needed an armored answer, fast.",
+    "The Swedish-born inventor John Ericsson had one. His design was strange. Nearly everything sat below the waterline, leaving little for an enemy to hit. On top was a turret, built of eight layers of inch-thick iron, holding two big guns. Instead of turning the whole ship to aim, the crew turned the turret. Builders finished in 98 days, inside the tight deadline of 100 that Ericsson had been given. It ran entirely on steam, with no sails at all.",
+    "The new ship was called Monitor. It arrived just in time. On March 8, Virginia destroyed Union wooden ships. The next morning, Monitor was waiting. The two ironclads pounded each other for about four hours. Shot after shot bounced away. Neither sank the other, and Virginia finally withdrew. It was the first battle between ironclads. Navies around the world now had a clear sign that the age of wooden warships was ending.",
+    "Monitor was made for calm, sheltered water. The open ocean was another matter. At the end of December 1862, it was being towed south when a storm caught it off Cape Hatteras. The low deck that protected it in battle let the sea wash over it. It foundered shortly after midnight on December 31. Sixteen of its 62 men died. The other 46 were rescued in the storm.",
+    "For more than a century, nobody knew exactly where it lay. In 1973 a research team from Duke University, the state of North Carolina and MIT found the wreck, upside down in about 240 feet of water. In 1975 the site became the first National Marine Sanctuary in the United States.",
+    "The sea had been hard on the iron, so rather than try to lift the whole wreck, divers and engineers went after key pieces. NOAA, the federal ocean agency, watches over the site. They raised the steam engine in 2001. In 2002, the famous turret broke the surface for the first time in 140 years. It went to The Mariners' Museum in Newport News, Virginia, not far from where it fought.",
+    "A ship that served for less than a year left behind an idea that lasted: put the guns in an armored, turning turret."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-uss-monitor.m4a",
+   "secs": 192
+  },
+  {
+   "id": "prehistoric-doggerland",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "The Land Under the North Sea",
+   "hook": "A fishing net hauled up a lump of peat. Inside was a hunter's barbed point.",
+   "year": "c. 12,000\u20135000 BC",
+   "added": "2026-12-27",
+   "tags": [
+    "doggerland",
+    "north-sea",
+    "mesolithic",
+    "sea-level",
+    "archaeology"
+   ],
+   "sources": [
+    {
+     "title": "Archaeology Magazine: Mapping a Vanished Landscape",
+     "url": "https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/"
+    },
+    {
+     "title": "Lowestoft Journal: Pointer to a land link with the continent",
+     "url": "https://www.lowestoftjournal.co.uk/news/22918177.pointer-land-link-continent/"
+    },
+    {
+     "title": "Smithsonian Magazine: Tiny islands may have survived tsunami",
+     "url": "https://www.smithsonianmag.com/smart-news/tiny-islands-survived-tsunami-almost-separated-britain-europe-study-finds-180976430/"
+    }
+   ],
+   "lesson": "One odd object can point to a whole missing world. When something does not fit what you believe, keep it and test it before explaining it away.",
+   "meta": {
+    "Story": "The Land Under the North Sea",
+    "ID": "prehistoric-doggerland",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/iss065e083895); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001772); Library of Congress (https://www.loc.gov/item/2002696973/); NASA (https://images.nasa.gov/details/iss063e002730)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
    },
    "gallery": [
     {
-     "src": "media/inv-mallard-record-0.jpg",
-     "caption": "Mallard, in its streamlined blue casing, outside the National Railway Museum in York.",
+     "src": "media/prehistoric-doggerland-0.jpg",
+     "caption": "Sunglint on the sea between England and the Low Countries, where dry land once stretched.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss065e083895"
+     }
+    },
+    {
+     "src": "media/prehistoric-doggerland-1.jpg",
+     "caption": "Great Britain and Ireland from space, March 2012.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001772"
+     }
+    },
+    {
+     "src": "media/prehistoric-doggerland-2.jpg",
+     "caption": "Lowestoft harbor around the 1890s. The Colinda was a Lowestoft trawler.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2002696973/"
+     }
+    },
+    {
+     "src": "media/prehistoric-doggerland-3.jpg",
+     "caption": "The low, watery Dutch coast from the space station, April 2020.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss063e002730"
      }
     }
    ],
    "body": [
-    "On a summer Sunday in 1938, a blue locomotive came racing down a long English hill. Its crew were driving their coal-burning machine faster than anyone had ever recorded a steam engine going. By the time they eased off, something inside the engine had grown dangerously hot.",
-    "The locomotive was Mallard, built for the London and North Eastern Railway. Its designer, Sir Nigel Gresley, had created a class of engines called the A4, meant for fast express trains. They looked like nothing else. A smooth, curved casing covered the front, shaped to slip through the air. The design was tested in a wind tunnel, and a scale model helped engineers stop smoke from drifting into the driver's view. Mallard also had a newer double chimney, which helped the engine get rid of exhaust more freely. An engine that breathes easily can burn its fire harder, and a harder fire makes more steam.",
-    "On July 3, 1938, the railway was running brake tests on the line south of Grantham. Behind Mallard were seven coaches, one of them a dynamometer car, a rolling laboratory that traced speed on rolls of paper. At the controls was driver Joseph Duddington, with fireman Thomas Bray shoveling coal. This was hard, hot work. A steam engine at full effort is only as strong as the fire in front of the fireman, and only as fast as the crew can keep it fed.",
-    "The place was Stoke Bank, a long downhill stretch where a fast engine could gather itself. Gravity gave the train some help, which is worth remembering when comparing records. Speed climbed past 100 miles per hour and kept going. The target was a German locomotive that had reached 124.5 miles per hour two years earlier.",
-    "For a brief moment, the paper showed 126 miles per hour, more than two miles a minute. The railway at first claimed only 125, and Gresley did not trust the highest peak. Later readings, and the plaques fitted to the engine in 1948, settled on 126. Some modern analysts still argue that 124 is the safest figure for a sustained speed.",
-    "The cost showed quickly. A bearing on the middle connecting rod, called the big end, overheated. It carried a small capsule of aniseed oil that released its strong smell as a warning. The crew slowed down and nursed Mallard to Peterborough. The engine went on to Doncaster for repair.",
-    "Duddington believed it could have reached 130. Gresley reportedly planned another attempt for September 1939, but war broke out, and it never happened. So the Sunday run of 1938 became the last word.",
-    "No steam locomotive has officially beaten that mark. Mallard was one of 35 A4s, and only six survive. It now rests at the National Railway Museum in York, and a plaque on its side states the claim plainly. It marks the day when coal, water and careful design carried a train faster than steam had been recorded going."
+    "In September 1931, a fishing boat from Lowestoft called the Colinda was trawling the North Sea, about 25 miles off the coast of Norfolk. Up came a lump of peat from around 120 feet down. It held a surprise: a slim, barbed point about 8 and a half inches long, made of antler or bone. Skipper Pilgrim Lockwood found it when his shovel struck something hard in the peat, and it later made its way to a museum in Norwich.",
+    "A harpoon or spear point at the bottom of the sea could easily be explained away. Perhaps some ancient fisher had dropped it from a boat far from shore, and that was the first guess. The peat told a different story. The following year, scientists studied it. The pollen and other traces showed it had formed in fresh water, not on the sea floor. This patch of seabed had once been land, with marshes where someone could walk, hunt and lose a weapon.",
+    "Radiocarbon dating has since placed the point deep in the Stone Age, roughly 14,000 years ago. Fishermen kept hauling up more odd things in their nets, including bones and stone tools. The sea floor was not empty. It was keeping a record, scattered and jumbled, of people nobody had written about.",
+    "In the late 1990s the archaeologist Bryony Coles gave the lost country a name: Doggerland, after the Dogger Bank, a shallow stretch of the North Sea. It once joined Britain to mainland Europe. You could have walked from one to the other, and people surely did. This was not just a narrow bridge to cross. It was a wide country with its own coasts and wetlands.",
+    "Then came a new way to see it. Oil and gas companies had bounced sound waves through the seabed while searching for fuel. Archaeologists borrowed that data and found the outlines of hills, valleys and rivers buried under the mud. The mapped landscape covers more than 17,000 square miles.",
+    "It drowned because the world was warming after the last Ice Age. Melting ice raised the oceans, century after century. The change was slow by the measure of one life, yet families would have heard stories of places their grandparents knew that were now under water. By about 9,000 years ago, Doggerland had shrunk to a scatter of islands.",
+    "Around 8,200 years ago came a shock. A huge underwater landslide off Norway, called the Storegga slide, sent a tsunami across the North Sea. It may have killed many people. It was long suspected of finishing Doggerland. A 2020 study argued that some islands survived the wave, and that the steadily rising sea was what finally took them. By about 7,000 years ago, the land was gone.",
+    "Traces still surface. In the Netherlands, sand pumped from the seabed to protect beaches has brought ancient tools and barbed points ashore. Walkers pick them up, a reminder of how much is still down there. The next chapter of this lost world might be lying at someone's feet."
    ],
    "minutes": 2,
-   "audio": "media/inv-mallard-record.m4a",
-   "secs": 173
-  },
-  {
-   "id": "inv-rainhill-trials",
-   "type": "text",
-   "category": "Inventions",
-   "title": "The Race That Chose the Locomotive",
-   "hook": "In 1829, a railway held a contest to decide what should pull its trains.",
-   "year": "1829\u20131830",
-   "added": "2026-12-27",
-   "tags": [
-    "railways",
-    "steam",
-    "stephenson",
-    "engineering",
-    "competition"
-   ],
-   "sources": [
-    {
-     "title": "Science Museum Group: Stephenson's Rocket",
-     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive"
-    },
-    {
-     "title": "Wikipedia: Rainhill trials",
-     "url": "https://en.wikipedia.org/wiki/Rainhill_trials"
-    },
-    {
-     "title": "Wikipedia: Stephenson's Rocket",
-     "url": "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket"
-    },
-    {
-     "title": "Wikipedia: Opening of the Liverpool and Manchester Railway",
-     "url": "https://en.wikipedia.org/wiki/Opening_of_the_Liverpool_and_Manchester_Railway"
-    }
-   ],
-   "lesson": "A fair test with clear rules can settle what argument cannot. The winner was not just fast; it was the one that kept going.",
-   "meta": {
-    "Story": "The Race That Chose the Locomotive",
-    "ID": "inv-rainhill-trials",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Inventions",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2021651324/); Library of Congress (https://www.loc.gov/item/2022647607/); Library of Congress (https://www.loc.gov/item/2006678627/); Library of Congress (https://www.loc.gov/item/2006678628/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
-   },
-   "gallery": [
-    {
-     "src": "media/inv-rainhill-trials-0.jpg",
-     "caption": "An old illustration of Rocket beside the road, drawing onlookers.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2021651324/"
-     }
-    },
-    {
-     "src": "media/inv-rainhill-trials-1.jpg",
-     "caption": "A later parade float carries a version of Rocket past a packed grandstand.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2022647607/"
-     }
-    },
-    {
-     "src": "media/inv-rainhill-trials-2.jpg",
-     "caption": "Passenger trains on the Liverpool and Manchester, in a German print of about 1831.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2006678627/"
-     }
-    },
-    {
-     "src": "media/inv-rainhill-trials-3.jpg",
-     "caption": "Freight and livestock trains on the same line, in a companion print.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2006678628/"
-     }
-    }
-   ],
-   "body": [
-    "In October 1829, thousands of people gathered beside a mile of new track near the English village of Rainhill. Bands played. They had come to watch machines compete for a job that did not yet really exist: hauling trains between two great cities.",
-    "The Liverpool and Manchester Railway was nearly built, but its directors had not settled what would move the cars. One plan was to use stationary engines that pulled them along with cables. George Stephenson argued for moving steam engines, called locomotives. So the company offered a prize of 500 pounds and set rules. An engine had to haul three times its own weight, cover 35 miles in repeated trips, and average at least 10 miles per hour.",
-    "Ten machines were entered, but only five were ready. One, the Cycloped, was powered by a horse walking inside it, and it soon dropped out. Perseverance had been damaged on the way and was too slow. The real contest came down to three.",
-    "Novelty, light and quick, was the crowd's favorite. It reached 28 miles per hour on the first day. Then a boiler pipe failed. Sans Pareil, built by Timothy Hackworth, was strong but over the weight limit, and it stopped when a cylinder cracked. The railway thought enough of it to buy it anyway.",
-    "That left Rocket, built by Robert Stephenson's works in Newcastle. It finished the test, the only entry that did, averaging about 12 miles per hour and reaching 30. Its secret was heat. Instead of one big flue, the boiler had 25 copper tubes carrying hot gas through the water, so much more heat got in. Around the fire itself sat a double-walled box filled with water, soaking up still more warmth. The exhaust steam was blown up the chimney, which pulled air hard through the fire. The faster the engine worked, the fiercer the fire burned. The railway's treasurer, Henry Booth, is believed to have suggested the tubes, and he shared the prize with the Stephensons.",
-    "The Stephensons won the contract to build engines for the line. Within a year, it opened.",
-    "The day, September 15, 1830, turned to tragedy. At a stop called Parkside, a member of Parliament named William Huskisson got down from the Duke of Wellington's train to greet the Duke. Rocket approached on the other track. Huskisson could not get clear, and his leg was crushed. He died that evening. It was a hard first lesson: people did not yet know how to judge the speed of a train. The trains went on to Manchester, and regular passenger service began the next afternoon.",
-    "Rocket was soon outclassed. It was heavily rebuilt within 18 months and set aside within ten years. In 1862, incomplete and worn, it went to a museum in London. The old winner survives, and you can see it today at the National Railway Museum. What remains is a reminder that the contest at Rainhill did more than pick one engine. It showed a watching crowd, and the companies that came after, that a machine carrying its own fire could do the work."
-   ],
-   "minutes": 2,
-   "audio": "media/inv-rainhill-trials.m4a",
-   "secs": 176
+   "audio": "media/prehistoric-doggerland.m4a",
+   "secs": 162
   }
  ]
 }

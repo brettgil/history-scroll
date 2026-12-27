@@ -1,0 +1,64 @@
+{
+  "id": "book-5am-club-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "The 20/20/20 Formula",
+  "hook": "Move, reflect, grow: one hour in three blocks. No magic in the clock.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "mornings",
+    "habits",
+    "sleep",
+    "exercise",
+    "writing",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 5am Club (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+      "title": "The 5 AM Club summary (Readingraphics)",
+      "url": "https://readingraphics.com/book-summary-the-5-am-club/"
+    },
+    {
+      "title": "Review of The 5 AM Club (SFWA)",
+      "url": "https://sfwa.org/2019/07/01/waking-up-to-productivity-robin-sharmas-the-5-am-club/"
+    },
+    {
+      "title": "Chronotypes (Sleep Foundation)",
+      "url": "https://www.sleepfoundation.org/how-sleep-works/chronotypes"
+    },
+    {
+      "title": "An Autobiography of Anthony Trollope (Project Gutenberg, public domain)",
+      "url": "https://gutenberg.org/ebooks/5978"
+    }
+  ],
+  "claims": [
+    "Fictional story; the 20/20/20 formula splits the first hour into exercise, reflection and learning (https://en.wikipedia.org/wiki/The_5am_Club)",
+    "Most adults need at least seven hours; chronotype likely has a strong genetic component and is hard to change on purpose (https://www.sleepfoundation.org/how-sleep-works/chronotypes)",
+    "Trollope was at his desk at 5:30 and paid a groom £5 a year extra to wake him (https://gutenberg.org/ebooks/5978)",
+    "He aimed at 250 words every quarter hour for three hours (https://gutenberg.org/ebooks/5978)"
+  ],
+  "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Spend the first hour on movement, reflection and learning",
+  "story": "Robin Sharma's book is a fable. A struggling entrepreneur and a discouraged artist meet an eccentric billionaire, who teaches them to get up at five. Its best-known tool is the 20/20/20 formula. The first hour is split into three parts.\n\nFirst, move: twenty minutes of hard exercise, enough to sweat. Second, reflect: twenty minutes of quiet thought, journaling, planning or meditation. Third, grow: twenty minutes of learning, such as reading or listening to something worthwhile. Sharma's reasoning is that an early hour is hard for others to interrupt, and that what you do first colors the day.\n\nThe mix is sensible. Exercise is good for health, and regular time to think and learn is rarely wasted. The exact recipe is another matter. There is no good evidence that three equal blocks, in that order, beat other arrangements. The book's brain-chemistry explanations are much looser than its confident tone suggests.\n\nNor is five o'clock special. Each person has a chronotype, a natural tendency to sleep earlier or later, which appears to be partly genetic and is hard to change at will. Most adults need at least seven hours. Rising at five means being asleep by about ten. Cut the night short to join the club and you are likely to lose more than you gain.\n\nWhat you can safely borrow is the shape: a protected hour, or even half an hour, with some movement, some thought and some learning. Put it where your sleep and your responsibilities allow. A night-shift nurse or the parent of a newborn may need a very different plan.",
+  "lesson": "Protect a little time to move, think and learn, at an hour that leaves you a full night's sleep.",
+  "try": "Try ten minutes each of walking, writing and reading tomorrow, without setting an earlier alarm than your sleep allows.",
+  "art": "5am-club/formula",
+  "anecdote": {
+    "title": "Trollope's dawn shift",
+    "fromBook": false,
+    "text": "Anthony Trollope wrote dozens of novels while holding a demanding job with the British Post Office. His method, described in his Autobiography, was early and exact.\n\nHe was at his desk at half past five every morning. He did not trust willpower to get him there. A groom woke him and brought him coffee, and Trollope paid the man an extra five pounds a year for the duty. The groom, he said, was never late, and Trollope credited him with a good share of his success.\n\nThen came the work. With a watch in front of him, he aimed to produce 250 words every quarter of an hour, for three hours. That let him finish his writing before he dressed for breakfast, leaving the rest of the day for the Post Office and a busy life that included hunting and club dinners.\n\nTrollope's hour was not a 20/20/20 hour. There was no workout or journal in it. This example comes from outside Sharma's book, whose own characters are invented.\n\nIt shows the useful part of the idea: a fixed time, a clear task and help in keeping the appointment. It also shows what made it possible. Trollope had a servant to wake him and make coffee, and a household that handled much else. Someone who makes breakfast for children or works two jobs does not start from the same place. His results came from decades of steady practice, not from the number on the clock."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "chicago-sears-tower",
+  "type": "text",
+  "category": "Chicago",
+  "title": "Nine Tubes Into the Sky",
+  "hook": "Chicago's giant black tower stands up to the wind by being nine towers at once.",
+  "year": "1970–2009",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "sears-tower",
+    "willis-tower",
+    "fazlur-khan",
+    "skyscraper",
+    "chicago"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "AISC Modern Steel: A pioneer in bundled-tube design",
+      "url": "https://www.aisc.org/modernsteel/news/2023/may/a-pioneer-in-bundled-tube-design-iconic-willis-tower-turns-50/"
+    },
+    {
+      "title": "PBS Building Big: Sears Tower",
+      "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/sears_tower.html"
+    },
+    {
+      "title": "CBS News Chicago: Willis Tower fast facts",
+      "url": "https://www.cbsnews.com/chicago/news/willis-tower-fast-facts"
+    },
+    {
+      "title": "Skydeck Chicago: Facts about The Ledge",
+      "url": "https://theskydeck.com/the-tower/facts-about-the-ledge"
+    }
+  ],
+  "lesson": "A better structure can beat more material. Before adding weight or effort, ask whether the parts could be arranged to support one another.",
+  "claims": [
+    "Construction began 1970; completed 1973; Skydeck opened 1974 (https://www.cbsnews.com/chicago/news/willis-tower-fast-facts)",
+    "110 stories, 1,450 feet; 76,000 tons of steel, about 33 lb per square foot, roughly half the Empire State Building's (https://www.aisc.org/modernsteel/news/2023/may/a-pioneer-in-bundled-tube-design-iconic-willis-tower-turns-50/)",
+    "Bundled tube of nine tubes, each 75 feet on a side; first building to use the system; Fazlur Khan was lead structural engineer and also designed the John Hancock Center (https://www.aisc.org/modernsteel/news/2023/may/a-pioneer-in-bundled-tube-design-iconic-willis-tower-turns-50/)",
+    "Tubes drop off as the building rises, reducing wind force; maximum drift at top about 1 foot; 16,100 windows; four states visible on a clear day (https://www.pbs.org/wgbh/buildingbig/wonder/structure/sears_tower.html)",
+    "World's tallest until Petronas Towers passed it: 1996 per CBS (https://www.cbsnews.com/chicago/news/willis-tower-fast-facts), 1998 per PBS (https://www.pbs.org/wgbh/buildingbig/wonder/structure/sears_tower.html); 22 years per AISC (https://www.aisc.org/modernsteel/news/2023/may/a-pioneer-in-bundled-tube-design-iconic-willis-tower-turns-50/)",
+    "Name changed to Willis Tower in 2009 after tenant Willis Group Holdings (https://www.cbsnews.com/chicago/news/willis-tower-fast-facts)",
+    "The Ledge opened July 2009 on the 103rd floor, about 1,353 feet up, extending about 4.3 feet; three half-inch glass layers; boxes retract; idea inspired by forehead prints on windows (https://theskydeck.com/the-tower/facts-about-the-ledge)"
+  ],
+  "body": [
+    "Chicago's tallest landmark is not really one tower. It is nine of them, standing shoulder to shoulder and holding each other up. From across the city you can see the trick: the great black shape steps inward as it climbs, as if some of its pieces simply stopped early. That is exactly what they did.",
+    "Sears, then a giant of American retail, wanted a huge new headquarters. Work began in 1970, and the building was finished in 1973. It rose 110 stories and 1,450 feet, a black steel frame wrapped in dark metal and more than 16,000 windows.",
+    "The hard part of a building that tall is not only holding up its own weight. It is the wind, pushing sideways all day, in a city famous for it. A very tall building behaves a little like a mast. If it sways too much, the people inside will feel it, and stiffening it the old way means piling on more and more steel.",
+    "The structural engineer Fazlur Khan had an elegant answer. A stiff tube, with strong columns around its outer walls, resists bending far better than an ordinary frame. Khan had used the idea before, including on the John Hancock Center. For Sears, he bundled nine square tubes together, each 75 feet on a side. Like a fistful of straws, they are stronger together than apart.",
+    "Then he let the tubes end at different heights. That broke up the force of the wind near the top. Even so, the top can drift about a foot in a strong wind, which is what a tower this size is designed to do. The plan also saved material. The tower used about 33 pounds of steel for each square foot, roughly half as much as the Empire State Building.",
+    "When it was done, it was the tallest building in the world. It held that title for more than 20 years, until the Petronas Towers in Malaysia passed it in the late 1990s, helped by their spires. That decorative detail started arguments about how a building's height should be measured, since the Chicago tower still had the higher roof at the time.",
+    "In 2009 the building got a new name. A tenant, the insurance broker Willis, gained the naming rights, and Sears Tower became Willis Tower. Plenty of Chicagoans still use the old one, and you will hear both names on the street.",
+    "That same summer, the Skydeck on the 103rd floor added The Ledge. These are glass boxes that stick out about 4.3 feet from the side of the building, roughly 1,353 feet above the ground. Visitors step out and look straight down past their own shoes. Each wall and floor is made of three layers of half-inch glass, and the boxes can be pulled back inside for cleaning.",
+    "The idea reportedly grew from something small: the forehead prints people left on the windows while trying to see down. Engineers gave them a better view. On a clear day, from up there, you can see four states."
+  ],
+  "gallery": [
+    {
+      "caption": "The Sears Tower, now Willis Tower, rising over the Chicago skyline.",
+      "photo": "/home/user/work/photos/chicago-sears-tower-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011634494/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "An aerial view shows the tower's height above the city.",
+      "photo": "/home/user/work/photos/chicago-sears-tower-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/resource/highsm.15717/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "The tower seen from a downtown park, its upper tubes stepping back.",
+      "photo": "/home/user/work/photos/chicago-sears-tower-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2011634501/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    },
+    {
+      "caption": "Looking north past the tower toward the lakefront.",
+      "photo": "/home/user/work/photos/chicago-sears-tower-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/resource/highsm.13537/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "book-12-rules-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "Set Your House in Order",
+  "hook": "Before blaming the world, fix what is in your own reach.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "responsibility",
+    "russia",
+    "history",
+    "solzhenitsyn",
+    "habits",
+    "ethics"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "12 Rules for Life, extract (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+      "title": "Rule 6 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/jordan-peterson-rule-6-set-your-house-in-perfect-order-before-you-criticize-the-world/"
+    },
+    {
+      "title": "Aleksandr Solzhenitsyn biography (Nobel Prize)",
+      "url": "https://www.nobelprize.org/nobel_prizes/literature/laureates/1970/solzhenitsyn-bio.html"
+    },
+    {
+      "title": "Solzhenitsyn on prison (The Gospel Coalition)",
+      "url": "https://www.thegospelcoalition.org/blogs/justin-taylor/aleksandr-solzhenitsyn-bless-you-prison/"
+    }
+  ],
+  "claims": [
+    "Rule 6: fix what you can, stop doing what you know is wrong; Solzhenitsyn is one of the examples (https://www.shortform.com/blog/jordan-peterson-rule-6-set-your-house-in-perfect-order-before-you-criticize-the-world/)",
+    "Arrested February 1945 over remarks about Stalin in letters; sentenced in absentia in July 1945 to eight years (https://www.nobelprize.org/nobel_prizes/literature/laureates/1970/solzhenitsyn-bio.html)",
+    "Gulag Archipelago: the line between good and evil runs through every human heart (https://www.thegospelcoalition.org/blogs/justin-taylor/aleksandr-solzhenitsyn-bless-you-prison/)"
+  ],
+  "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "Set your house in perfect order before you criticize the world",
+  "story": "Peterson's sixth rule starts from a dark place. Life brings real suffering, and some of it is badly unfair. A person who concludes that the world itself is to blame can slide into bitterness and then into a wish to make others pay.\n\nHis alternative is to begin close to home. Are you taking the chances you have? Are you doing your job honestly? Have you made peace where you could? Is there something you know is wrong that you keep doing anyway? He advises stopping those things first. You do not need a complete theory of right and wrong to drop a habit you already know is harmful.\n\nAs you clear up what is yours, he argues, you see more clearly. Some problems that looked like the world's turn out to be partly your own, and you gain the steadiness to tackle the rest.\n\nTaken literally, the rule goes too far. Nobody's house is ever in perfect order. If perfection were the entry fee for criticism, no one could report a dangerous workplace, protest an injustice or call for help. Some harm is simply done to people, and telling a victim to tidy up first would be cruel.\n\nA workable reading is about order of attention, not permission to speak. Deal honestly with your own part while you object to what is wrong outside it. The two can run side by side. A person who has admitted their own mistakes is often easier to believe, and less likely to mistake anger for a plan. Start with what you can actually change this week.",
+  "lesson": "Own your part first, without pretending that every harm done to you is your fault or that you must be flawless to speak up.",
+  "try": "Before your next complaint, list your own part in the problem and fix one item.",
+  "art": "12-rules/house",
+  "anecdote": {
+    "title": "A prisoner looks inward",
+    "fromBook": true,
+    "text": "In February 1945 Aleksandr Solzhenitsyn was an artillery officer serving in East Prussia. He was arrested. Censors had found disrespectful remarks about Stalin in his letters to a school friend. That July he was sentenced, without appearing before a court, to eight years in the camps.\n\nHe had every reason to see himself purely as a victim, and the injustice was real. In The Gulag Archipelago, though, he also turned the examination on himself. He recalled how, as an officer, having power had made him harsh, and how he had believed he was doing good even when behaving badly. Lying on prison straw, he wrote, he began to feel something better stir in him. He concluded that the line separating good and evil runs through every human heart.\n\nPeterson cites him as a man who faced his own part in a system he had supported, and then went on to expose it. Self-examination did not end in silence. His book became one of the most powerful accounts of the Soviet camp system ever written.\n\nThat detail answers the usual worry about this rule. Looking at your own faults need not excuse anyone else's. Solzhenitsyn never suggested that a sentence for private letters was deserved. He held two things together: a crime had been done to him, and he was also capable of wrong.\n\nHis case is extreme, and suffering does not reliably make people wiser. Many are simply broken by it. It shows what is possible, not what to expect."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

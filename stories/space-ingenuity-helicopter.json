@@ -1,0 +1,95 @@
+{
+  "id": "space-ingenuity-helicopter",
+  "type": "text",
+  "category": "Space",
+  "title": "The Little Helicopter on Mars",
+  "hook": "It was built to fly five times. It flew 72.",
+  "year": "2021–2024",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "ingenuity",
+    "mars",
+    "helicopter",
+    "perseverance",
+    "flight"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA JPL: After Three Years on Mars, Ingenuity Helicopter Mission Ends",
+      "url": "https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/"
+    },
+    {
+      "title": "PBS NewsHour: NASA helicopter Ingenuity successfully flies on Mars",
+      "url": "https://www.pbs.org/newshour/science/nasa-helicopter-ingenuity-successfully-flies-on-mars"
+    },
+    {
+      "title": "NASA: First aircraft accident investigation on another world",
+      "url": "https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasa-performs-first-aircraft-accident-investigation-on-another-world/"
+    }
+  ],
+  "lesson": "A small test can prove far more than it was asked to. Start with a modest goal, then keep learning for as long as the thing keeps working.",
+  "claims": [
+    "Ingenuity landed on Mars February 18, 2021, attached to Perseverance (https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/)",
+    "Weighed about 4 pounds; carried fabric from the 1903 Wright Flyer; Martian atmosphere about 1% as dense as Earth's; rotors about 2,500 rpm (https://www.pbs.org/newshour/science/nasa-helicopter-ingenuity-successfully-flies-on-mars)",
+    "First flight April 19, 2021: 39 seconds, 10 feet; a software problem delayed the first attempt; controllers more than 170 million miles away waited hours for data (https://www.pbs.org/newshour/science/nasa-helicopter-ingenuity-successfully-flies-on-mars)",
+    "Planned up to 5 test flights over 30 days; flew 72 flights, more than 2 hours total, more than 14 times farther than planned, almost 3 years (https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/)",
+    "Three emergency landings; last flight January 18, 2024; lost contact about 3 feet above ground; rotor blade damaged; mission end announced January 25, 2024 (https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/)",
+    "Likely cause: navigation had too few surface features over sand ripples; hard landing broke blades (https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasa-performs-first-aircraft-accident-investigation-on-another-world/)",
+    "First use of commercial cellphone processors in deep space; still sends weather and test data about weekly (as of the investigation report) (https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasa-performs-first-aircraft-accident-investigation-on-another-world/)"
+  ],
+  "body": [
+    "On April 19, 2021, a machine weighing about 4 pounds lifted itself off the surface of Mars. It rose 10 feet, hovered, snapped a picture of its own shadow and settled back down. The whole flight lasted 39 seconds. It was a short hop by any normal measure. Yet no aircraft had ever made a powered, controlled flight on another planet.",
+    "It was called Ingenuity, and it had ridden to Mars attached to the belly of NASA's Perseverance rover, which landed in February 2021. Tucked aboard was a small piece of fabric from the Wright brothers' 1903 airplane, a nod to another short flight that mattered.",
+    "Flying there is hard. The air on Mars is only about 1 percent as thick as the air on Earth, so there is very little for a rotor to push against. Ingenuity's answer was to stay light and spin its blades fast, around 2,500 times a minute.",
+    "No one could steer it by hand. Mars was more than 170 million miles away that April. Engineers sent instructions, the helicopter flew by itself, and the team waited hours to find out how it had gone. An earlier try had been stopped by a software problem. This time the data showed success. The picture of a small shadow on the sand was enough to tell them that the machine had truly been off the ground.",
+    "The plan was modest: up to five test flights over 30 days, simply to show that it could be done. Then Ingenuity kept working. Each new flight taught engineers a little more about how a machine behaves in thin air, far from any mechanic. It went on to fly 72 times over almost three years, logging more than two hours in the air and traveling more than 14 times farther than planned.",
+    "It was not a smooth ride. It made three emergency landings, and no one could walk over to check on it or fix a part. It ran on parts you might not expect in space, including the kind of processor made for cellphones.",
+    "The end came on January 18, 2024. The team sent it on a short, straight up and down flight to check its position. Near the ground, contact was lost. It returned the next day, and then a picture showed the shadow of a damaged rotor blade.",
+    "NASA's later investigation pointed to the ground itself. Ingenuity steered partly by tracking features below it, and it was over smooth sand ripples with very little to see. It likely misjudged its speed, landed hard and broke its blades.",
+    "It will never fly again. But it was still able to send weather and test data to the rover. A project meant to answer one question, whether we can fly on Mars, answered it 72 times, and kept handing back lessons long after the original month was over. The most useful one may be how to build a better flyer. Engineers are now studying bigger machines that could follow."
+  ],
+  "gallery": [
+    {
+      "caption": "Ingenuity on the surface of Mars, seen by the Perseverance rover, April 2021.",
+      "photo": "/home/user/work/photos/space-ingenuity-helicopter-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA24547"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/ASU"
+    },
+    {
+      "caption": "Ingenuity photographs its own shadow during the first flight, April 19, 2021.",
+      "photo": "/home/user/work/photos/space-ingenuity-helicopter-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA24584"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
+    },
+    {
+      "caption": "Ingenuity two years into its mission, seen by Perseverance in 2023.",
+      "photo": "/home/user/work/photos/space-ingenuity-helicopter-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA25881"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech/ASU/MSSS"
+    },
+    {
+      "caption": "The shadow of a damaged rotor blade after the final flight, January 2024.",
+      "photo": "/home/user/work/photos/space-ingenuity-helicopter-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA26243"
+      },
+      "license": "Public domain",
+      "author": "NASA/JPL-Caltech"
+    }
+  ]
+}

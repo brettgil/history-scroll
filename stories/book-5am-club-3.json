@@ -1,0 +1,68 @@
+{
+  "id": "book-5am-club-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Guard Your Focus",
+  "hook": "Constant alerts break up deep work. Block them out on purpose.",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "focus",
+    "distraction",
+    "attention",
+    "practice",
+    "music",
+    "work"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 5am Club (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_5am_Club"
+    },
+    {
+      "title": "The 5 AM Club summary (Readingraphics)",
+      "url": "https://readingraphics.com/book-summary-the-5-am-club/"
+    },
+    {
+      "title": "The first 90 minutes of your workday (Robin Sharma)",
+      "url": "https://robinsharma.com/spend-the-first-90-minutes-of-your-workday-doing-this-to-magnify-your-productivity/"
+    },
+    {
+      "title": "Review of The 5 AM Club (SFWA)",
+      "url": "https://sfwa.org/2019/07/01/waking-up-to-productivity-robin-sharmas-the-5-am-club/"
+    },
+    {
+      "title": "Macnamara and Maitra 2019 replication (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745"
+    },
+    {
+      "title": "Elite achievers' practice habits (Cal Newport)",
+      "url": "https://calnewport.com/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/"
+    }
+  ],
+  "claims": [
+    "Book concepts include a 'tight bubble of total focus' and the 90/90/1 rule (https://readingraphics.com/book-summary-the-5-am-club/)",
+    "1993 violin study: 30 violinists; best and good practiced alone far more than the less accomplished group (https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745)",
+    "Elite players practiced about 3.5 hours a day in two sessions and slept about an hour more than average players (https://calnewport.com/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/)",
+    "2019 replication (39 violinists): the best group had not practiced more than the good group (https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745)"
+  ],
+  "book": {
+    "id": "5am-club",
+    "title": "The 5 AM Club",
+    "author": "Robin Sharma",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Build a bubble around your most important work",
+  "story": "A recurring theme in The 5 AM Club is that attention is under siege. Phones, feeds, alerts and casual interruptions chop the day into scraps, and scraps rarely add up to anything excellent. Sharma's answer is to build what he calls a \"tight bubble of total focus\": fewer inputs, fewer obligations taken on by reflex, and long stretches spent on the work that counts.\n\nOne of his rules is called 90/90/1. For the next ninety days, spend the first ninety minutes of your workday on your single most important project. The appeal is that it removes a daily decision. You do not have to work out what deserves your best time, because you settled it in advance.\n\nThe broad advice is sound. Most people recognize that it takes a while to get back into a task after being pulled away. The precise numbers are a memorable package rather than a tested dose. There is no research showing that ninety days or ninety minutes is the right figure, and much of the book's support comes from its invented characters saying that it works.\n\nIt also assumes control that many jobs do not give. A receptionist, a parent with small children or an emergency nurse is paid, or needed, to be interruptible. Being reachable is not a moral weakness.\n\nWithin your limits, you can still shrink the noise. Put the phone in another room. Close the mail window. Tell people when you will be back, so they do not need to check. Start with twenty-five minutes if ninety is impossible. Then see whether the work gets further.",
+  "lesson": "Decide what deserves your attention before the alerts decide for you, and protect a block of any size you can manage.",
+  "try": "Silence your phone, leave it in another room and give one project 25 uninterrupted minutes today.",
+  "art": "5am-club/bubble",
+  "anecdote": {
+    "title": "What the violinists did",
+    "fromBook": false,
+    "text": "In 1993 the psychologist K. Anders Ericsson and two colleagues studied thirty violinists at a Berlin music academy, sorted into three groups by skill. What set the stronger players apart was not just time spent playing, but time spent practicing alone, deliberately, on things they needed to improve.\n\nThe pattern of their days is striking. The top players did about three and a half hours of this work a day, mostly in two separate sessions, one in the morning and one in the afternoon. They also slept about an hour more than the average players. Concentrated effort came in limited blocks, with recovery around it.\n\nThe study became famous, and was later simplified into the \"10,000-hour rule.\" In 2019 Brooke Macnamara and Megha Maitra repeated it with thirty-nine violinists. Practice still mattered, especially in separating the less accomplished from the rest. But the best group had not practiced more than the good group, and practice explained much less of the difference than the original study suggested. Other things count too.\n\nThis research is not part of Sharma's fable, and it did not test five o'clock starts. It involved young classical musicians in one demanding field, using their own memories to estimate past practice.\n\nIt still supports a modest version of the focus bubble. A few hours of full attention, aimed at a weak spot, can be worth more than a long day of half-attention. It does not promise that anyone who concentrates hard enough will become the best."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

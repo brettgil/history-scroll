@@ -1,0 +1,58 @@
+{
+  "id": "book-12-rules-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Care for Yourself Like a Patient",
+  "hook": "Would you look after yourself as well as you look after your dog?",
+  "year": "2018",
+  "added": "2026-12-27",
+  "tags": [
+    "self-care",
+    "responsibility",
+    "health",
+    "psychology",
+    "habits",
+    "research"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "12 Rules for Life, extract (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/Extract_12%20Rules%20for%20Life.PDF"
+    },
+    {
+      "title": "Rule 2 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/treat-yourself-like-someone-you-are-responsible-for-helping-jordan-peterson-rule-2/"
+    },
+    {
+      "title": "Patients' health motivates workers to wash their hands (APS)",
+      "url": "https://www.psychologicalscience.org/news/releases/patients-health-motivates-workers-to-wash-their-hands.html"
+    },
+    {
+      "title": "Grant and Hofmann 2011 (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22075239/"
+    }
+  ],
+  "claims": [
+    "Peterson contrasts how readily people fill prescriptions for dogs with how they treat their own; he says to care for yourself as someone you are responsible for (https://www.shortform.com/blog/treat-yourself-like-someone-you-are-responsible-for-helping-jordan-peterson-rule-2/)",
+    "Patient-focused signs raised soap and gel use 33% per dispenser and made staff 10% more likely to wash; the self-focused sign had no measurable effect; two-week studies (https://www.psychologicalscience.org/news/releases/patients-health-motivates-workers-to-wash-their-hands.html)"
+  ],
+  "book": {
+    "id": "12-rules",
+    "title": "12 Rules for Life",
+    "author": "Jordan B. Peterson",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Treat yourself like someone you are responsible for helping",
+  "story": "Peterson's second rule begins with an odd observation. People often seem more careful about giving a sick dog its medicine than about taking their own. Why would anyone look after a pet better than themselves?\n\nHis answer is that we know ourselves too well. You have seen your own laziness, spite and broken promises up close. A dog looks innocent. You do not, so some part of you may conclude that you are not worth the trouble. Peterson connects this to the story of Adam and Eve and their sense of shame.\n\nHis remedy is to step outside yourself. Imagine you are in charge of someone you want to do well. You would not simply give that person whatever felt nice today. You would want them to sleep, eat, see the doctor, keep promises and have a future worth working toward. Caring is different from indulging. It can mean saying no, and it includes refusing to let other people mistreat you.\n\nThe limits matter. The pet comparison is Peterson's claim, and we found no study that compares the two directly. And his explanation rooted in shame and Genesis is an interpretation, not a tested finding. People skip medicine for many plainer reasons, including cost, side effects, forgetfulness and doubts about whether it works. Self-hatred is only one possibility.\n\nStill, the reframing is handy because it is easy to run. Ask what you would advise a friend in your exact position. Then notice whether you are willing to take that advice. If feelings of worthlessness are heavy or persistent, a rule in a book is not enough, and talking to a doctor or counselor is the caring step.",
+  "lesson": "Look after yourself the way you would look after someone who depends on you: with kindness, and with standards.",
+  "try": "Write the advice you would give a friend in your situation. Do one line of it today.",
+  "art": "12-rules/care",
+  "anecdote": {
+    "title": "The sign by the soap",
+    "fromBook": false,
+    "text": "Hospital staff know that clean hands protect people, yet they often skip washing. Two researchers, Adam Grant and David Hofmann, wondered which reason would move them more: protecting themselves or protecting patients.\n\nThey put signs near soap and gel dispensers. One said that hand hygiene keeps you from catching diseases. Another used nearly the same words but said it keeps patients from catching diseases. Then they measured how much soap and gel people used, and watched how often staff cleaned their hands.\n\nThe result was lopsided. The patient sign raised soap and gel use by about 33% per dispenser, and staff were about 10% more likely to wash. The sign about their own safety made no measurable difference. The researchers suggested that professionals may feel unlikely to get sick, but find it harder to shrug off a risk to someone in their care.\n\nThis study is not from Peterson's book, and it does not test his explanation about shame. It covered hospital workers over about two weeks, so it cannot tell us how people everywhere treat themselves, or how long a sign keeps working.\n\nIt does fit the puzzle behind his rule. Responsibility for another person can reach us when self-interest does not. Peterson's suggestion is to borrow that pull and point it inward, picturing yourself as the patient on the other side of the sign. Whether that trick works is something you can only test on yourself."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}
