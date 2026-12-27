@@ -1,0 +1,100 @@
+{
+  "id": "inv-rainhill-trials",
+  "type": "text",
+  "category": "Inventions",
+  "title": "The Race That Chose the Locomotive",
+  "hook": "In 1829, a railway held a contest to decide what should pull its trains.",
+  "year": "1829–1830",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "railways",
+    "steam",
+    "stephenson",
+    "engineering",
+    "competition"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Science Museum Group: Stephenson's Rocket",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive"
+    },
+    {
+      "title": "Wikipedia: Rainhill trials",
+      "url": "https://en.wikipedia.org/wiki/Rainhill_trials"
+    },
+    {
+      "title": "Wikipedia: Stephenson's Rocket",
+      "url": "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket"
+    },
+    {
+      "title": "Wikipedia: Opening of the Liverpool and Manchester Railway",
+      "url": "https://en.wikipedia.org/wiki/Opening_of_the_Liverpool_and_Manchester_Railway"
+    }
+  ],
+  "lesson": "A fair test with clear rules can settle what argument cannot. The winner was not just fast; it was the one that kept going.",
+  "claims": [
+    "Trials held 6–14 October 1829 at Rainhill on a level mile of the Liverpool and Manchester Railway; directors had planned on stationary engines with cables (https://en.wikipedia.org/wiki/Rainhill_trials)",
+    "Prize £500; loads three times the engine's weight; 35 miles per run; minimum average 10 mph; 10,000 to 15,000 spectators (https://en.wikipedia.org/wiki/Rainhill_trials)",
+    "Ten entered, five ready: Cycloped (horse-powered), Novelty, Perseverance, Sans Pareil, Rocket (https://en.wikipedia.org/wiki/Rainhill_trials; https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive)",
+    "Novelty was the crowd favorite, hit 28 mph on day one, then a boiler pipe failed; Sans Pareil was overweight and cracked a cylinder, and the railway bought it anyway (https://en.wikipedia.org/wiki/Rainhill_trials)",
+    "Rocket was the only one to complete the trials, averaging 12 mph with a top speed of 30 mph; the Stephensons won the contract (https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive; https://en.wikipedia.org/wiki/Rainhill_trials)",
+    "Firebox double-walled with a water jacket; 25 copper fire tubes; exhaust steam into the chimney drew air through the fire; treasurer Henry Booth is believed to have suggested the multi-tube boiler; prize shared by Booth and the Stephensons (https://en.wikipedia.org/wiki/Stephenson%27s_Rocket)",
+    "On 15 September 1830, MP William Huskisson left the Duke of Wellington's train at Parkside, was struck by Rocket, and died that evening; the trains went on to Manchester (https://en.wikipedia.org/wiki/Opening_of_the_Liverpool_and_Manchester_Railway; https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive)",
+    "Regular passenger service began the next afternoon (https://en.wikipedia.org/wiki/Opening_of_the_Liverpool_and_Manchester_Railway)",
+    "Rocket was rebuilt within 18 months, set aside within 10 years, and donated to the museum in 1862; it is displayed at the National Railway Museum (https://collection.sciencemuseumgroup.org.uk/objects/co26704/rocket-locomotive)"
+  ],
+  "body": [
+    "In October 1829, thousands of people gathered beside a mile of new track near the English village of Rainhill. Bands played. They had come to watch machines compete for a job that did not yet really exist: hauling trains between two great cities.",
+    "The Liverpool and Manchester Railway was nearly built, but its directors had not settled what would move the cars. One plan was to use stationary engines that pulled them along with cables. George Stephenson argued for moving steam engines, called locomotives. So the company offered a prize of 500 pounds and set rules. An engine had to haul three times its own weight, cover 35 miles in repeated trips, and average at least 10 miles per hour.",
+    "Ten machines were entered, but only five were ready. One, the Cycloped, was powered by a horse walking inside it, and it soon dropped out. Perseverance had been damaged on the way and was too slow. The real contest came down to three.",
+    "Novelty, light and quick, was the crowd's favorite. It reached 28 miles per hour on the first day. Then a boiler pipe failed. Sans Pareil, built by Timothy Hackworth, was strong but over the weight limit, and it stopped when a cylinder cracked. The railway thought enough of it to buy it anyway.",
+    "That left Rocket, built by Robert Stephenson's works in Newcastle. It finished the test, the only entry that did, averaging about 12 miles per hour and reaching 30. Its secret was heat. Instead of one big flue, the boiler had 25 copper tubes carrying hot gas through the water, so much more heat got in. Around the fire itself sat a double-walled box filled with water, soaking up still more warmth. The exhaust steam was blown up the chimney, which pulled air hard through the fire. The faster the engine worked, the fiercer the fire burned. The railway's treasurer, Henry Booth, is believed to have suggested the tubes, and he shared the prize with the Stephensons.",
+    "The Stephensons won the contract to build engines for the line. Within a year, it opened.",
+    "The day, September 15, 1830, turned to tragedy. At a stop called Parkside, a member of Parliament named William Huskisson got down from the Duke of Wellington's train to greet the Duke. Rocket approached on the other track. Huskisson could not get clear, and his leg was crushed. He died that evening. It was a hard first lesson: people did not yet know how to judge the speed of a train. The trains went on to Manchester, and regular passenger service began the next afternoon.",
+    "Rocket was soon outclassed. It was heavily rebuilt within 18 months and set aside within ten years. In 1862, incomplete and worn, it went to a museum in London. The old winner survives, and you can see it today at the National Railway Museum. What remains is a reminder that the contest at Rainhill did more than pick one engine. It showed a watching crowd, and the companies that came after, that a machine carrying its own fire could do the work."
+  ],
+  "gallery": [
+    {
+      "caption": "An old illustration of Rocket beside the road, drawing onlookers.",
+      "photo": "/home/user/work/photos/inv-rainhill-trials-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2021651324/"
+      },
+      "license": "No known restrictions",
+      "author": "Unknown (The Leadenhall Press)"
+    },
+    {
+      "caption": "A later parade float carries a version of Rocket past a packed grandstand.",
+      "photo": "/home/user/work/photos/inv-rainhill-trials-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2022647607/"
+      },
+      "license": "No known restrictions",
+      "author": "Keystone View Company"
+    },
+    {
+      "caption": "Passenger trains on the Liverpool and Manchester, in a German print of about 1831.",
+      "photo": "/home/user/work/photos/inv-rainhill-trials-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2006678627/"
+      },
+      "license": "No known restrictions",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Freight and livestock trains on the same line, in a companion print.",
+      "photo": "/home/user/work/photos/inv-rainhill-trials-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2006678628/"
+      },
+      "license": "No known restrictions",
+      "author": "Unknown"
+    }
+  ]
+}

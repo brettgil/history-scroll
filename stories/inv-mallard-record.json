@@ -1,0 +1,67 @@
+{
+  "id": "inv-mallard-record",
+  "type": "text",
+  "category": "Inventions",
+  "title": "Mallard's Two Miles a Minute",
+  "hook": "A brake test, a long downhill, and a steam record that still stands.",
+  "year": "1938",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "railways",
+    "steam",
+    "speed-record",
+    "gresley",
+    "engineering"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Science Museum Group: Locomotive Mallard",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co205732"
+    },
+    {
+      "title": "Science Museum blog: Mallard 75",
+      "url": "https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record"
+    },
+    {
+      "title": "Wikipedia: LNER 4468 Mallard",
+      "url": "https://en.wikipedia.org/wiki/LNER_4468_Mallard"
+    }
+  ],
+  "lesson": "A record is often the sum of small improvements plus one well-chosen day. It also pays to be honest about what your instruments really showed.",
+  "claims": [
+    "3 July 1938, Mallard reached 126 mph; the steam record still stands (https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record; https://collection.sciencemuseumgroup.org.uk/objects/co205732)",
+    "Designed by Sir Nigel Gresley as a streamlined A4 Pacific (https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record)",
+    "Streamlining was wind-tunnel tested, with a model used to fix smoke drift; new double Kylchap chimney and blastpipe (https://en.wikipedia.org/wiki/LNER_4468_Mallard)",
+    "Driver Joseph Duddington, fireman Thomas Bray (https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record; https://en.wikipedia.org/wiki/LNER_4468_Mallard)",
+    "Run during brake tests on Stoke Bank, south of Grantham; seven coaches including a dynamometer car recording on paper rolls (https://collection.sciencemuseumgroup.org.uk/objects/co205732; https://en.wikipedia.org/wiki/LNER_4468_Mallard)",
+    "Previous record 124.5 mph by German 05 002 in 1936 (https://collection.sciencemuseumgroup.org.uk/objects/co205732; https://en.wikipedia.org/wiki/LNER_4468_Mallard)",
+    "126 mph shown only briefly; LNER first claimed 125; later reappraisal and 1948 plaques gave 126; a later study argued for a sustained 124 (https://collection.sciencemuseumgroup.org.uk/objects/co205732; https://en.wikipedia.org/wiki/LNER_4468_Mallard)",
+    "Middle big end overheated, releasing aniseed warning; engine slowed, reached Peterborough, repaired at Doncaster (https://en.wikipedia.org/wiki/LNER_4468_Mallard)",
+    "Duddington believed 130 was possible; Gresley reportedly planned another try in September 1939, stopped by war (https://collection.sciencemuseumgroup.org.uk/objects/co205732)",
+    "35 A4s built at Doncaster; six survived; Mallard at National Railway Museum, York (https://blog.sciencemuseum.org.uk/mallard-75-celebrating-britains-steam-record; https://en.wikipedia.org/wiki/LNER_4468_Mallard)"
+  ],
+  "body": [
+    "On a summer Sunday in 1938, a blue locomotive came racing down a long English hill. Its crew were driving their coal-burning machine faster than anyone had ever recorded a steam engine going. By the time they eased off, something inside the engine had grown dangerously hot.",
+    "The locomotive was Mallard, built for the London and North Eastern Railway. Its designer, Sir Nigel Gresley, had created a class of engines called the A4, meant for fast express trains. They looked like nothing else. A smooth, curved casing covered the front, shaped to slip through the air. The design was tested in a wind tunnel, and a scale model helped engineers stop smoke from drifting into the driver's view. Mallard also had a newer double chimney, which helped the engine get rid of exhaust more freely. An engine that breathes easily can burn its fire harder, and a harder fire makes more steam.",
+    "On July 3, 1938, the railway was running brake tests on the line south of Grantham. Behind Mallard were seven coaches, one of them a dynamometer car, a rolling laboratory that traced speed on rolls of paper. At the controls was driver Joseph Duddington, with fireman Thomas Bray shoveling coal. This was hard, hot work. A steam engine at full effort is only as strong as the fire in front of the fireman, and only as fast as the crew can keep it fed.",
+    "The place was Stoke Bank, a long downhill stretch where a fast engine could gather itself. Gravity gave the train some help, which is worth remembering when comparing records. Speed climbed past 100 miles per hour and kept going. The target was a German locomotive that had reached 124.5 miles per hour two years earlier.",
+    "For a brief moment, the paper showed 126 miles per hour, more than two miles a minute. The railway at first claimed only 125, and Gresley did not trust the highest peak. Later readings, and the plaques fitted to the engine in 1948, settled on 126. Some modern analysts still argue that 124 is the safest figure for a sustained speed.",
+    "The cost showed quickly. A bearing on the middle connecting rod, called the big end, overheated. It carried a small capsule of aniseed oil that released its strong smell as a warning. The crew slowed down and nursed Mallard to Peterborough. The engine went on to Doncaster for repair.",
+    "Duddington believed it could have reached 130. Gresley reportedly planned another attempt for September 1939, but war broke out, and it never happened. So the Sunday run of 1938 became the last word.",
+    "No steam locomotive has officially beaten that mark. Mallard was one of 35 A4s, and only six survive. It now rests at the National Railway Museum in York, and a plaque on its side states the claim plainly. It marks the day when coal, water and careful design carried a train faster than steam had been recorded going."
+  ],
+  "gallery": [
+    {
+      "caption": "Mallard, in its streamlined blue casing, outside the National Railway Museum in York.",
+      "photo": "/home/user/work/photos/inv-mallard-record-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
+      },
+      "license": "CC BY-SA 3.0",
+      "author": "PTG Dudva"
+    }
+  ]
+}

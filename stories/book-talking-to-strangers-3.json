@@ -1,0 +1,64 @@
+{
+  "id": "book-talking-to-strangers-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "Coupling",
+  "hook": "Some behavior that seems to come purely from within is tied closely to a place and a means.",
+  "year": "2019",
+  "added": "2026-12-26",
+  "tags": [
+    "strangers",
+    "mental health",
+    "prevention",
+    "britain",
+    "psychology",
+    "public health"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Talking to Strangers, chapter on Sylvia Plath (LitCharts)",
+      "url": "https://www.litcharts.com/lit/talking-to-strangers/chapter-ten-sylvia-plath"
+    },
+    {
+      "title": "Kreitman, The coal gas story, 1976",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/478945/"
+    },
+    {
+      "title": "The Golden Gate Bridge net is saving lives (Psychology Today)",
+      "url": "https://www.psychologytoday.com/us/blog/through-the-fire/202601/the-golden-gate-bridge-net-is-saving-lives"
+    },
+    {
+      "title": "Golden Gate deaths down after net (ABC7)",
+      "url": "https://abc7news.com/post/golden-gate-bridge-deaths-suicide-down-87-installation-prevention-nets-latest-report-says/18445105/"
+    },
+    {
+      "title": "988 Suicide & Crisis Lifeline",
+      "url": "https://988lifeline.org/"
+    }
+  ],
+  "claims": [
+    "1962: 5,588 suicides in England and Wales, about 44.2% by carbon monoxide; Gladwell cites a survey on barrier skepticism (https://www.litcharts.com/lit/talking-to-strangers/chapter-ten-sylvia-plath)",
+    "Gas suicides fell as carbon monoxide content of coal gas fell; some compensation in some groups (https://pmc.ncbi.nlm.nih.gov/articles/478945/)",
+    "Of 515 restrained jumpers about 6% later died by suicide; about 30 deaths a year before the net; net completed early 2024 (https://www.psychologytoday.com/us/blog/through-the-fire/202601/the-golden-gate-bridge-net-is-saving-lives)",
+    "8 deaths in 2024, 4 in 2025, none June-December 2025; cost $224 million (https://abc7news.com/post/golden-gate-bridge-deaths-suicide-down-87-installation-prevention-nets-latest-report-says/18445105/)"
+  ],
+  "book": {
+    "id": "talking-to-strangers",
+    "title": "Talking to Strangers",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "Coupling",
+  "story": "This lesson discusses suicide. If you are struggling, in the US you can call or text 988.\n\nGladwell's third idea is coupling: some behaviors are linked to particular circumstances far more tightly than we expect. We imagine that a person set on self-harm will simply find another way. Often that is not so. A crisis can be bound up with one method or one place, and it can pass.\n\nHis example is Britain. In the early 1960s many homes burned town gas, which contained poisonous carbon monoxide, and in 1962 it accounted for roughly 44% of suicides in England and Wales. The poet Sylvia Plath was among those who died this way, in 1963. Gladwell asks readers not to treat her death as fixed by her art or her character alone.\n\nOver the following years the country changed its gas supply. The psychiatrist Norman Kreitman found that gas suicides fell steeply as the carbon monoxide content fell. Some groups turned to other means, but for many there was no full replacement, and lives were saved.\n\nThe finding is well supported, and it matters: making a dangerous means harder to reach is a recognized form of prevention. Gladwell stretches coupling further, to crime that clusters on a few city blocks. The general point holds, but each case needs its own evidence, and policing tactics cannot be justified by the idea alone.\n\nFor anyone who knows someone in trouble, the lesson is hopeful. Asking directly, staying close and putting distance between a person and danger can make a real difference. So can getting professional help early.",
+  "lesson": "A crisis can pass. Putting distance between a person and danger saves lives, and asking someone directly is worth doing.",
+  "try": "Save the 988 Lifeline (US) or your local crisis number in your phone, so it is there for you or a friend.",
+  "art": "talking-to-strangers/coupling",
+  "anecdote": {
+    "title": "A barrier at the Golden Gate",
+    "fromBook": true,
+    "text": "For decades suicide was a grave, recurring problem at the Golden Gate Bridge. Calls for a barrier were turned down again and again. Critics objected to the cost and the look, and many argued that it would be pointless, because people would just go elsewhere.\n\nThe psychologist Richard Seiden had tested that belief. He traced 515 people who had been stopped from jumping between 1937 and 1971. By 1978 only about 6% had died by suicide or in ways that suggested it. The great majority had not. For most, the crisis had not been a permanent state.\n\nOfficials eventually approved steel nets below the walkways, at a total cost of about $224 million. The work was finished in early 2024. The bridge had averaged about 30 deaths a year. There were 8 in 2024, the first full year with the net, and 4 in 2025, with none from June through December.\n\nThose numbers cover a short period, and a few deaths more or less can move the percentages a lot. Follow-up over many years will matter. The direction, though, matches what Britain saw with household gas.\n\nWe are quick to read a single act as the whole truth of a person. A barrier is built on a kinder guess: that someone at their worst moment may well want to be alive later. If that is you, call or text 988 in the US."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

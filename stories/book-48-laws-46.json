@@ -1,0 +1,65 @@
+{
+  "id": "book-48-laws-46",
+  "type": "idea",
+  "category": "Books",
+  "title": "Don't Look Flawless",
+  "hook": "Greene warns that a spotless record can make enemies who never say a word to your face.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "envy",
+    "humility",
+    "florence",
+    "renaissance",
+    "history"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 46 summary (Shortform)",
+      "url": "https://shortform.com/blog/48-laws-of-power-law-46-never-appear-too-perfect"
+    },
+    {
+      "title": "Cosimo de' Medici (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cosimo_de%27_Medici"
+    },
+    {
+      "title": "Palazzo Medici Riccardi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Palazzo_Medici_Riccardi"
+    },
+    {
+      "title": "The death of Cosimo de' Medici (History Today)",
+      "url": "https://www.historytoday.com/archive/months-past/death-cosimo-de-medici"
+    }
+  ],
+  "claims": [
+    "Law 46 advises admitting small flaws, crediting luck and watching for envy (https://shortform.com/blog/48-laws-of-power-law-46-never-appear-too-perfect)",
+    "Greene's examples include Cosimo de' Medici",
+    "Cosimo exiled 1433, returned 1434; seldom held office; Pius II called him king in all but name (https://en.wikipedia.org/wiki/Cosimo_de%27_Medici)",
+    "Manner was simple; gave to churches and religious orders; opponents banished (https://www.historytoday.com/archive/months-past/death-cosimo-de-medici)",
+    "Brunelleschi's design judged too sumptuous; Michelozzo chosen; critics said the palace was built with others' money (https://en.wikipedia.org/wiki/Palazzo_Medici_Riccardi)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 46,
+    "of": 48
+  },
+  "idea": "Don't Look Flawless",
+  "story": "Greene's forty-sixth law is about envy. Looking better than the people around you is risky, he argues, but looking as if you have no weak spot is the riskiest of all. Admiration can sour quietly. Hardly anyone announces that they are jealous, so the damage arrives as a cold shoulder, a doubt planted with a boss or praise with a hook in it.\n\nHis advice is to take the edge off your shine. Admit a harmless flaw, give credit to luck and to other people, and do not rub a success in anyone's face. Watch for envy early, because once it hardens it is very hard to talk away.\n\nParts of this match ordinary decency. Thanking the people who helped, being frank about what you found difficult and not boasting make you easier to work with. They are also usually true, since few successes are solo.\n\nThe law goes wrong when humility becomes theater. Inventing weaknesses to disarm someone is manipulation, and people often sense it. A false modesty can irritate more than plain pride. Hiding real ability has its own price too: you may be passed over by people who never learned what you can do. And some envy cannot be soothed at all. It is not your job to shrink so that another person can feel comfortable.\n\nThere is a limit to what this law can explain. When a rival attacks you, envy is one possible motive, not the automatic one. Sometimes criticism is simply correct. Before filing a complaint under jealousy, it is worth asking whether there is something in it.",
+  "lesson": "Share credit and be honest about your struggles because both are true, not as a trick. Envy is easier to prevent than repair.",
+  "try": "Next time you are praised, name one person who helped and one part you found hard. Keep both true.",
+  "art": "48-laws/law-46",
+  "anecdote": {
+    "title": "Cosimo keeps a low roof",
+    "fromBook": true,
+    "text": "Cosimo de' Medici ran one of the richest banks in fifteenth-century Europe, in a city proud of being a republic. That was a dangerous combination. In 1433 a rival faction had him jailed and then banished. Florence soon felt the loss of his money, and in 1434 he was called back. His opponents were the ones sent away.\n\nAfter that he was careful about appearances. He rarely held high office. He kept a plain, direct manner and spent heavily on churches and religious orders, gifts the whole city could see. Behind this, his influence over who held office was enormous. A contemporary, the future Pope Pius II, described him as king in all but name.\n\nThe best-known example is his house. The story goes that the great architect Filippo Brunelleschi offered a design, and Cosimo judged it too lavish. He gave the job to Michelozzo, whose building has a sober, heavy stone front. A grand palace, the reasoning ran, would invite envy.\n\nTwo cautions are in order. The tale of the rejected design comes from later telling, and Cosimo's mind cannot be checked. Also, the modest palace is still enormous, and critics at the time accused him of building it with money that was not his.\n\nHis restraint seems to have helped him hold power for three decades. It did not make that power democratic. A quiet manner can calm envy, and it can also hide how much one family controls."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}
