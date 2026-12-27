@@ -1,0 +1,63 @@
+{
+  "id": "book-168-hours-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "Log the week",
+  "hook": "Before you say you have no time, find out where it goes.",
+  "year": "2010",
+  "added": "2026-12-27",
+  "tags": [
+    "time management",
+    "productivity",
+    "work",
+    "self-tracking",
+    "research"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "168 Hours, book excerpt (TODAY)",
+      "url": "https://www.today.com/popculture/make-most-your-week-s-168-hours-wbna37927684"
+    },
+    {
+      "title": "Build the life you want in the hours you have (NIH Record)",
+      "url": "https://nihrecord.nih.gov/2024/07/19/build-life-you-want-hours-you-have-says-time-management-expert"
+    },
+    {
+      "title": "The overestimated workweek revisited (Monthly Labor Review, 2011)",
+      "url": "https://www.bls.gov/opub/mlr/2011/06/art3full.pdf"
+    },
+    {
+      "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+      "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    },
+    {
+      "title": "Is the workweek really overestimated? (Monthly Labor Review, 2014)",
+      "url": "https://www.bls.gov/opub/mlr/2014/article/is-the-workweek-really-overestimated.htm"
+    }
+  ],
+  "claims": [
+    "Vanderkam advises logging time for about a week and reviewing what you want more and less of (https://nihrecord.nih.gov/2024/07/19/build-life-you-want-hours-you-have-says-time-management-expert)",
+    "Employed people's estimates of paid hours ran about 5 to 10 percent above their diaries (https://www.bls.gov/opub/mlr/2011/06/art3full.pdf)",
+    "The author has tracked her own time continuously since 2015 (https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/)",
+    "Frazis and Stewart found the 2011 main table internally inconsistent and a 0.2-hour weekly gap between previous-week reported hours and diary hours (https://www.bls.gov/opub/mlr/2014/article/is-the-workweek-really-overestimated.htm)"
+  ],
+  "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "Log the week",
+  "story": "A week has 168 hours. Work 40 of them and sleep eight a night, and 72 are still unaccounted for. That sum is the starting point of Laura Vanderkam's book. If it feels impossible, she says, do not argue with it from memory. Keep a log.\n\nThe method is plain. For about a week, write down what you are doing as you go, in a notebook, spreadsheet or app. Then add up the big categories: work, sleep, travel, chores, family, screens. Look at the totals and ask what you want more of and what you want less of.\n\nVanderkam thinks this works because memory is a poor bookkeeper. We remember the late night at the office and forget the slow Friday. We notice the dull chores and lose track of an hour on the phone. A log replaces a story about your life with a record of it, and a record can be changed. She leans on time-diary research, which suggests that people, especially those claiming very long weeks, tend to overstate how much they work.\n\nThere are limits. Logging is tedious, and writing things down can change what you do that week. One week may also be unusual, with a deadline or a sick child. The research on overestimating hours is disputed too, as the story below explains. And a log can show that someone really is stretched. A parent caring for a newborn or a person holding two jobs may find very little slack. The log is a way to look, not a verdict that you have been wasting your life.",
+  "lesson": "Measure before you judge. Trust your own log more than any average, including the ones that flatter a book's argument.",
+  "try": "Log tomorrow in half-hour blocks. At night, circle one block you would spend differently.",
+  "art": "168-hours/log",
+  "anecdote": {
+    "title": "Do we really overwork as much as we say?",
+    "fromBook": false,
+    "text": "In 2011 the sociologist John Robinson and three colleagues published a study in the Monthly Labor Review, a journal of the U.S. Bureau of Labor Statistics. They compared what people said about their working hours with time diaries, in which respondents walk through a single day activity by activity.\n\nOn the whole, employed people's estimates ran about 5 to 10 percent high. The gap was far bigger at the top. Vanderkam, summarizing the study, noted that people who reported weeks of 75 hours or more were off by about 25 hours. An 80-hour claim might mean something closer to 55. It is a memorable finding, and it fits the message of her book, which draws on this line of research.\n\nIt did not go unchallenged. In 2014 Harley Frazis and Jay Stewart, writing in the same journal, said a key table in the study had serious internal inconsistencies and could not be relied on. When they reran the analysis using the stated method, the average gap between hours reported for the previous week and diary hours almost vanished, at about 0.2 hours a week. They also argued that people who report extreme hours will naturally include the biggest overestimators, which does not prove that truly hard workers exaggerate.\n\nThe fair conclusion is modest. Your guess about your week may be wrong, in either direction. A week of notes will tell you more than the argument will."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

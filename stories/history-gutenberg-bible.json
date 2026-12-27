@@ -1,0 +1,100 @@
+{
+  "id": "history-gutenberg-bible",
+  "type": "text",
+  "category": "History",
+  "title": "The Bible That Came Off a Press",
+  "hook": "Around 1455, a shop in Mainz made books no scribe could match for speed.",
+  "year": "c. 1455",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "gutenberg",
+    "printing",
+    "mainz",
+    "books",
+    "invention"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "Morgan Library: The Invention of Printing",
+      "url": "https://www.themorgan.org/collections/works/gutenberg/invention-of-printing"
+    },
+    {
+      "title": "HISTORY: 7 Things You May Not Know About the Gutenberg Bible",
+      "url": "https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible"
+    },
+    {
+      "title": "Library of Congress blog: The Man Behind the Bible",
+      "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/"
+    },
+    {
+      "title": "Library of Congress Information Bulletin: the Library's Gutenberg Bible",
+      "url": "https://loc.gov/loc/lcib/9621/bible.html"
+    }
+  ],
+  "lesson": "A breakthrough can change the world and still leave its maker broke. Building something is one job. Keeping control of it is another.",
+  "claims": [
+    "Gutenberg is believed to have printed the Bible in Mainz around 1455 (https://www.themorgan.org/collections/works/gutenberg/invention-of-printing)",
+    "He cast types and composed them letter by letter; the font had about 270 characters (https://www.themorgan.org/collections/works/gutenberg/invention-of-printing)",
+    "He used oil-based ink, unlike manuscript water-based ink; he likely used a screw press like those in winemaking and papermaking (https://www.themorgan.org/collections/works/gutenberg/invention-of-printing)",
+    "Piccolomini, the future Pope Pius II, saw sample sheets and praised the script (https://www.themorgan.org/collections/works/gutenberg/invention-of-printing; https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible)",
+    "About 180 copies, about 135 on paper and the rest on vellum; 49 survive, fewer than half complete (https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible)",
+    "A vellum copy needed about 170 calfskins; most copies ran 1,286 pages in two volumes (https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible)",
+    "1455: Johann Fust sued to recover his loan; Gutenberg lost equipment to Fust (https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible; https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/)",
+    "Library of Congress copy is one of only three perfect vellum copies; bought from Otto Vollbehr in 1930 by act of Congress (https://loc.gov/loc/lcib/9621/bible.html)",
+    "The Korean Jikji was printed with metal type in 1377, decades earlier (https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible)"
+  ],
+  "body": [
+    "Around 1455, something strange went on display in Germany. It was a set of sample pages from a Bible. The letters were sharp, black and remarkably even. No tired scribe had copied them by hand. A man named Johannes Gutenberg had printed them in the city of Mainz. A visitor who saw the sheets, the future Pope Pius II, wrote to a cardinal to praise how clean and correct they were.",
+    "Until then, a book in Europe was usually copied one letter at a time. A single large Bible could take a very long time to finish. Every new copy meant starting over, with fresh chances for mistakes. A skipped line or a wrong word could travel from one copy to the next. Books were slow to make and costly to own.",
+    "Gutenberg's answer was to break the page into pieces. He cast small metal letters, one character to a piece, and set them side by side into lines and columns. His set ran to about 270 different characters, with joined letters and abbreviations so the page would look like fine handwriting. When a page was done, the pieces could be sorted and used again.",
+    "Metal type was only part of it. The watery ink of scribes did not suit the job, so he used an oil-based ink. And to push paper against the type, he most likely used a screw press, a machine already familiar to winemakers and papermakers. None of these was enough alone. The achievement was making type, ink and press work together, page after page.",
+    "He was not the first person anywhere to print with metal type. A Korean book called the Jikji was printed that way in 1377. But Gutenberg's system spread through Europe and changed how knowledge moved there. Once a page was set in type, a shop could pull sheet after sheet from it, each one matching the last.",
+    "His great Bible was a huge undertaking. Most copies ran 1,286 pages, bound in two volumes. Historians estimate he made about 180 copies, most on paper and the rest on vellum, which is prepared animal skin. A single vellum copy took the skins of roughly 170 calves. Yet the printed pages still looked much like a manuscript. Initials and other decoration could be added by hand, so that each copy had a character of its own.",
+    "Then came the hard part. Gutenberg had borrowed heavily from a businessman named Johann Fust. In 1455, Fust sued to get his money back and won. Gutenberg had to give up printing equipment to him. Fust now had tools that Gutenberg had built his hopes on. The man behind one of the most famous books on Earth came out of the project in deep financial trouble.",
+    "Today only 49 copies are known to survive, and fewer than half are complete. The Library of Congress owns one on vellum, one of just three perfect vellum copies known. Congress voted to buy it in 1930. You can still see it in Washington, its black ink still dark on pages more than five centuries old. The shop's work outlasted the quarrel over who would be paid for it."
+  ],
+  "gallery": [
+    {
+      "caption": "The Library of Congress's vellum Gutenberg Bible, printed in Mainz around 1455.",
+      "photo": "/home/user/work/photos/history-gutenberg-bible-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/52002339/"
+      },
+      "license": "Public domain",
+      "author": "Johann Gutenberg (printer); Library of Congress scan"
+    },
+    {
+      "caption": "A passage from the first printed Bible, reproduced on a British Museum postcard.",
+      "photo": "/home/user/work/photos/history-gutenberg-bible-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2025704881/"
+      },
+      "license": "Public domain",
+      "author": "British Museum / Oxford University Press"
+    },
+    {
+      "caption": "The opening of Genesis in the Library of Congress's copy.",
+      "photo": "/home/user/work/photos/history-gutenberg-bible-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/52002339/"
+      },
+      "license": "Public domain",
+      "author": "Johann Gutenberg (printer); Library of Congress scan"
+    },
+    {
+      "caption": "\"The Printing Press,\" John W. Alexander's 1896 mural at the Library of Congress.",
+      "photo": "/home/user/work/photos/history-gutenberg-bible-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2016817890/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "John W. Alexander (mural); Detroit Publishing Co. (photo)"
+    }
+  ]
+}

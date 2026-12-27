@@ -1,0 +1,101 @@
+{
+  "id": "chicago-pile-1",
+  "type": "text",
+  "category": "Chicago",
+  "title": "The Reactor Under the Bleachers",
+  "hook": "Under a college football stand, a pile of black bricks began a chain reaction.",
+  "year": "1942",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "chicago",
+    "fermi",
+    "nuclear",
+    "manhattan-project",
+    "university-of-chicago"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "U.S. Department of Energy: The First Reactor",
+      "url": "https://www.energy.gov/ne/articles/first-reactor"
+    },
+    {
+      "title": "University of Chicago News: The first nuclear reactor, explained",
+      "url": "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained"
+    },
+    {
+      "title": "Argonne National Laboratory: 7 things about the first reactor",
+      "url": "https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor"
+    },
+    {
+      "title": "Library of Congress: B Reactor, Historic American Engineering Record",
+      "url": "https://www.loc.gov/item/wa0703/"
+    }
+  ],
+  "lesson": "Careful preparation makes room for bold steps. The team went forward slowly, with more than one way to stop.",
+  "claims": [
+    "December 2, 1942: first controlled, self-sustaining nuclear chain reaction, in a squash (racquets) court under the west stands of Stagg Field (https://www.energy.gov/ne/articles/first-reactor; https://news.uchicago.edu/explainer/first-nuclear-reactor-explained)",
+    "Pile of graphite blocks and uranium, built in 57 layers, about 20 feet tall (https://news.uchicago.edu/explainer/first-nuclear-reactor-explained)",
+    "About 380 tons of graphite and 22,000 uranium slugs (https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor)",
+    "Enrico Fermi led; team of 49 including one woman, Leona Woods (https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor; https://news.uchicago.edu/explainer/first-nuclear-reactor-explained)",
+    "Control rods, emergency safety rod and a squad ready to flood the pile with cadmium solution; a man stood ready to cut the safety rope with an axe (https://www.energy.gov/ne/articles/first-reactor)",
+    "Ran about 28 minutes; rod reinserted at 3:53 p.m. (https://www.energy.gov/ne/articles/first-reactor; https://news.uchicago.edu/explainer/first-nuclear-reactor-explained)",
+    "Compton told Conant by phone: The Italian navigator has landed in the New World; Conant asked how the natives were (https://www.energy.gov/ne/articles/first-reactor)",
+    "Wigner brought a bottle of Chianti that the scientists signed (https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor)",
+    "Pile was dismantled and moved to a forest preserve; larger reactors followed at Hanford and Oak Ridge (https://news.uchicago.edu/explainer/first-nuclear-reactor-explained)",
+    "Henry Moore's bronze Nuclear Energy was dedicated December 2, 1967, at the site on Ellis Avenue (https://news.uchicago.edu/explainer/first-nuclear-reactor-explained)"
+  ],
+  "body": [
+    "On December 2, 1942, one of the most important experiments of the century took place in a squash court. The court sat beneath the west stands of Stagg Field, the old football stadium at the University of Chicago. Outside, the city went about its wartime business. It was an odd place for such work, a room meant for a game, in the middle of a large city. Inside, a team led by the Italian physicist Enrico Fermi was trying to do something no one had done.",
+    "Before them stood a great stack of black graphite blocks with uranium set inside. It rose about 20 feet, in 57 layers. All told, it held some 380 tons of graphite and 22,000 uranium slugs. Workers had raised it in a matter of weeks. They called it simply the pile, because that is what it looked like: layer upon layer of blocks, stacked into a great rounded mound.",
+    "The idea was a chain reaction. When a uranium atom splits, it releases neutrons, which can split more atoms. Graphite slows the neutrons so they are more likely to do it. One split could lead to another, and that to more, each releasing energy. The question was whether the reaction could keep itself going, and whether people could control it. Theory said it should. No one had yet shown that it would.",
+    "Control came from rods that soaked up neutrons. With the rods in, the pile stayed quiet. Pull them out a little and the activity rose. The team also had backups. An emergency rod was ready to drop, held by a rope that a man could cut with an axe. Another group stood ready to flood the pile with a solution that would stop the reaction.",
+    "Fermi moved patiently. Each time a rod came out a little farther, he checked the instruments and compared them with what he expected before going on. The room waited. Then, in the afternoon, the neutron count kept climbing on its own. The pile had gone critical. It was the first controlled, self-sustaining nuclear chain reaction. It did not explode or glow. The signs were on the dials. For everyone watching, a line of readings had just turned an idea into a fact.",
+    "After about 28 minutes, the control rod went back in, at 3:53 p.m. Eugene Wigner produced a bottle of Chianti, and most of those present signed its label. The team numbered 49 people, including one woman, Leona Woods.",
+    "The news had to travel in secret. Arthur Compton telephoned a fellow leader of the war research effort, James Conant, and said, \"The Italian navigator has landed in the New World.\" Conant asked, \"How were the natives?\" It was a way of asking how things had gone without saying anything a stranger on the line could follow.",
+    "The pile was soon taken apart and moved outside the city, and far larger reactors rose at places like Hanford, Washington. The squash court and stands are gone now. A bronze sculpture by Henry Moore, called Nuclear Energy, marks the spot on Ellis Avenue, dedicated exactly 25 years after that quiet afternoon. People walking past on their way to the library cross ground where the atomic age began under a set of bleachers."
+  ],
+  "gallery": [
+    {
+      "caption": "Workers stack a graphite reactor core at Hanford, about 1944, a larger successor to Chicago's pile.",
+      "photo": "/home/user/work/photos/chicago-pile-1-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/wa0703/"
+      },
+      "license": "Public domain (U.S. government work)",
+      "author": "U.S. government (HAER WA-164)"
+    },
+    {
+      "caption": "A 1945 cutaway view of the graphite pile inside Hanford's B Reactor.",
+      "photo": "/home/user/work/photos/chicago-pile-1-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/wa0703/"
+      },
+      "license": "Public domain (U.S. government work)",
+      "author": "U.S. government (HAER WA-164)"
+    },
+    {
+      "caption": "The front face of a Hanford reactor, 1945, with its rows of process tubes.",
+      "photo": "/home/user/work/photos/chicago-pile-1-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/wa0703/"
+      },
+      "license": "Public domain (U.S. government work)",
+      "author": "U.S. government (HAER WA-164)"
+    },
+    {
+      "caption": "A Hanford reactor control panel, 1945, where one operator set the rods.",
+      "photo": "/home/user/work/photos/chicago-pile-1-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/wa0703/"
+      },
+      "license": "Public domain (U.S. government work)",
+      "author": "U.S. government (HAER WA-164)"
+    }
+  ]
+}

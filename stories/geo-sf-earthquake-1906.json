@@ -1,0 +1,103 @@
+{
+  "id": "geo-sf-earthquake-1906",
+  "type": "text",
+  "category": "Geography",
+  "title": "The Quake Was Only the Start",
+  "hook": "Before dawn the ground broke. Then San Francisco burned for three days.",
+  "year": "1906",
+  "added": "2026-12-27",
+  "_version": "v1 · Dec 27, 2026",
+  "tags": [
+    "earthquake",
+    "san-francisco",
+    "san-andreas-fault",
+    "fire",
+    "geology"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "UC Berkeley Seismology Lab: The 1906 Earthquake",
+      "url": "https://earthquakes.berkeley.edu/eqInfo/1906_quake.html"
+    },
+    {
+      "title": "USGS: Casualties and damage after the 1906 earthquake",
+      "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php"
+    },
+    {
+      "title": "USGS: Reid's elastic rebound theory",
+      "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/reid.php"
+    },
+    {
+      "title": "Exploratorium: Faultline, the science of the 1906 quake",
+      "url": "https://annex.exploratorium.edu/fault-line/great/science2.html"
+    },
+    {
+      "title": "California Geological Survey: The 1906 earthquake",
+      "url": "https://conservation.ca.gov/cgs/earthquakes/san-francisco"
+    }
+  ],
+  "lesson": "The first blow is not always the worst one. Planning for what follows a disaster matters as much as surviving the start of it.",
+  "claims": [
+    "Broken water mains left the city without water to fight the fires; the Crystal Springs main was pulled apart (https://conservation.ca.gov/cgs/earthquakes/san-francisco)",
+    "Quake and fire property loss about $400 million in 1906 dollars (https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php)",
+    "Quake struck April 18, 1906, 5:12 a.m.; magnitude about 7.9; about 430 km (about 270 miles) of the San Andreas fault ruptured, from San Juan Bautista to Cape Mendocino (https://earthquakes.berkeley.edu/eqInfo/1906_quake.html)",
+    "Mainly sideways (right-lateral) motion, peak about 6 meters (about 20 feet) near Olema (https://earthquakes.berkeley.edu/eqInfo/1906_quake.html)",
+    "Three-day fire caused substantially more damage than the quake; burned about 4.7 square miles (https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php)",
+    "About 28,000 buildings destroyed; about 225,000 homeless of about 400,000 people (https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php)",
+    "Deaths: Army counted 498 in San Francisco; later research estimates over 3,000 (https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php; https://earthquakes.berkeley.edu/eqInfo/1906_quake.html)",
+    "Harry Fielding Reid based elastic rebound theory on ground displacement measured from the 1906 quake; published 1910 (https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/reid.php; https://annex.exploratorium.edu/fault-line/great/science2.html)"
+  ],
+  "body": [
+    "At 5:12 in the morning on April 18, 1906, much of San Francisco was still asleep. It was a Wednesday, and daylight had barely arrived. Then the ground began to heave. Walls cracked, chimneys toppled and brick fronts fell into the streets. It was one of the most violent earthquakes in American history, with a magnitude of about 7.9.",
+    "The break was enormous. About 270 miles of the San Andreas fault ripped, from San Juan Bautista in the south to Cape Mendocino far to the north. The two sides slid past each other. Near the town of Olema, the ground shifted about 20 feet. Fences and roads that had lined up the day before no longer met. A crack in the earth had become a measuring stick, and every broken fence line showed how far each side had traveled.",
+    "People who survived the shaking stepped outside to a damaged city. Many must have thought the worst was over. It was not.",
+    "Fires broke out, and the city had a terrible problem. The quake had broken the water mains. A major line bringing water from Crystal Springs had been pulled apart. With little water to fight them, the fires spread. For three days they moved through the city, block after block. The flames did far more damage than the earthquake itself. They burned about 4.7 square miles. Smoke rose so high and wide that photographs show the whole skyline disappearing into it. A city that had withstood the shaking in many places could not withstand the heat.",
+    "By the end, about 28,000 buildings were gone. Roughly 225,000 people had no home, out of a population of about 400,000. Families camped wherever they could find open ground, with what they had managed to carry, and waited to see what was left of their streets. Losses from the quake and fire together were estimated at about $400 million in 1906 dollars.",
+    "Counting the dead proved harder than counting buildings. The death toll is still uncertain. An Army report counted 498 dead in San Francisco, and for years the accepted figures stayed far lower than the truth. Later researchers combed records and estimated more than 3,000 deaths across the region, directly or indirectly. Even that may not be complete.",
+    "While people cleared the rubble, scientists went to work. They traced the broken ground and compared surveys of the land made before and after. A geologist named Harry Fielding Reid studied how much the ground had moved, and in what direction. He argued that the rock on each side of the fault had been slowly bending for years, storing strain like a stretched spring. When the fault finally gave way, the rock snapped back and released it.",
+    "He called the idea elastic rebound, and it became a foundation of modern earthquake science. The city rebuilt. The fault is still there, and the plates that loaded it are still moving. What Reid understood in 1910 is why Californians are told to prepare, not to wonder whether it can happen again."
+  ],
+  "gallery": [
+    {
+      "caption": "Lincoln School and the Metropolitan Temple burn on Fifth Street, April 18, 1906.",
+      "photo": "/home/user/work/photos/geo-sf-earthquake-1906-1.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2025662826/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Rieder, Cardinell & Co."
+    },
+    {
+      "caption": "Smoke covers San Francisco on April 18, seen from the St. Francis Hotel.",
+      "photo": "/home/user/work/photos/geo-sf-earthquake-1906-2.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2007661285/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Unknown"
+    },
+    {
+      "caption": "Ruins from Russian Hill to Telegraph Hill, published July 1906.",
+      "photo": "/home/user/work/photos/geo-sf-earthquake-1906-3.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2018695357/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "San Francisco Examiner"
+    },
+    {
+      "caption": "The San Andreas fault seen from the air in California, photographed in 2012 or 2013.",
+      "photo": "/home/user/work/photos/geo-sf-earthquake-1906-4.jpg",
+      "credit": {
+        "label": "Library of Congress",
+        "url": "https://www.loc.gov/item/2013631261/"
+      },
+      "license": "No known restrictions on publication",
+      "author": "Carol M. Highsmith"
+    }
+  ]
+}

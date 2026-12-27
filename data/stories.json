@@ -11275,6 +11275,644 @@
    "secs": 176
   },
   {
+   "id": "space-sputnik-1957",
+   "type": "text",
+   "category": "Space",
+   "title": "The Beep That Shook America",
+   "hook": "In 1957 a polished metal ball circled Earth, and you could hear it on the radio.",
+   "year": "1957\u20131958",
+   "added": "2026-12-27",
+   "tags": [
+    "sputnik",
+    "space-race",
+    "explorer-1",
+    "nasa",
+    "cold-war"
+   ],
+   "sources": [
+    {
+     "title": "NASA: 65 Years Ago, Sputnik Ushers in the Space Age",
+     "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age"
+    },
+    {
+     "title": "Scientific American: The Beep Heard Round the World",
+     "url": "https://www.scientificamerican.com/article/the-beep-heard-round-the/"
+    },
+    {
+     "title": "NASA Science: 10 Things to Know About Explorer 1",
+     "url": "https://science.nasa.gov/missions/explorer/10-things-to-know-about-explorer-1-americas-first-satellite"
+    },
+    {
+     "title": "US Senate: Sputnik Spurs Passage of the National Defense Education Act",
+     "url": "https://www.senate.gov/artandhistory/history/minute/Sputnik_Spurs_Passage_of_National_Defense_Education_Act.htm"
+    }
+   ],
+   "lesson": "A shock can be useful. What matters is turning the alarm into steady work, such as building, teaching and trying again after a public failure.",
+   "meta": {
+    "Story": "The Beep That Shook America",
+    "ID": "space-sputnik-1957",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/9248168); NASA (https://images.nasa.gov/details/0100074); NASA (https://images.nasa.gov/details/6414024); NASA (https://images.nasa.gov/details/5800245)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
+   },
+   "gallery": [
+    {
+     "src": "media/space-sputnik-1957-0.jpg",
+     "caption": "Sputnik, the first artificial satellite, in an image from NASA's archive.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9248168"
+     }
+    },
+    {
+     "src": "media/space-sputnik-1957-1.jpg",
+     "caption": "A Jupiter-C rocket carries Explorer 1 aloft, January 31, 1958.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/0100074"
+     }
+    },
+    {
+     "src": "media/space-sputnik-1957-2.jpg",
+     "caption": "Explorer 1 being fitted to its launch vehicle, January 1958.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/6414024"
+     }
+    },
+    {
+     "src": "media/space-sputnik-1957-3.jpg",
+     "caption": "Inside the blockhouse during the Explorer 1 launch.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/5800245"
+     }
+    }
+   ],
+   "body": [
+    "On the night of October 4, 1957, the world got a new moon, and people had built it. The Soviet Union had launched a polished metal ball from a remote site in Kazakhstan, the place now known as Baikonur. It weighed 184 pounds and circled Earth about once every 96 minutes. Its name was Sputnik.",
+    "It did not do much. It carried no scientific instruments. What it had was a radio, and the radio went beep, beep, beep. Amateur radio operators could tune in and hear it. It was a simple, steady chirp from overhead, and anyone with the right receiver could check for themselves that it was real. That small sound carried a large message. A rocket powerful enough to put a satellite into orbit was a serious machine, and it belonged to America's Cold War rival.",
+    "Many Americans had assumed their country led the world in technology. Now they had reason to wonder. A month later, on November 3, the Soviets launched Sputnik 2. It was far heavier, and it carried a dog named Laika.",
+    "The United States hurried to answer. On December 6, a Navy Vanguard rocket stood ready in Florida with a satellite only 6 inches across. It rose about 4 feet. Then it lost thrust, settled back onto the pad and exploded. The failure was painfully public. A country that had expected to lead had not managed to leave the ground.",
+    "Another team was already at work. An Army rocket group that included Wernher von Braun had a launcher, and the Jet Propulsion Laboratory at Caltech built the satellite. On the night of January 31, 1958, less than four months after Sputnik, Explorer 1 lifted off from Cape Canaveral. It weighed just 30 pounds, far less than Sputnik.",
+    "But Explorer 1 carried science. It had a cosmic ray detector, temperature sensors and instruments to register tiny bits of space dust. Its readings, together with those from a later satellite, Explorer 3, led to the discovery of a belt of radiation trapped around Earth. Today it is one of the Van Allen belts, named for the physicist James Van Allen.",
+    "Washington kept moving. On July 29, 1958, President Dwight Eisenhower signed the law creating NASA, a civilian space agency. It opened for business on October 1. Less than a year had passed since the first beep, and spaceflight now had a permanent home in the government.",
+    "Classrooms changed too. For years, bills to give federal money to education had stalled in Congress. Sputnik gave supporters a new argument: schooling was a matter of national defense. The National Defense Education Act of 1958 paid for low-cost college loans and pushed science, math and foreign languages.",
+    "Sputnik itself did not last long. Its batteries died after about three weeks, and in January 1958 it fell back and burned up. The beeping stopped. What it started did not. Within about a dozen years, Americans were walking on the Moon, carried there by the agency that a small, noisy ball had helped bring into being."
+   ],
+   "minutes": 2,
+   "audio": "media/space-sputnik-1957.m4a",
+   "secs": 171
+  },
+  {
+   "id": "chicago-sears-tower",
+   "type": "text",
+   "category": "Chicago",
+   "title": "Nine Tubes Into the Sky",
+   "hook": "Chicago's giant black tower stands up to the wind by being nine towers at once.",
+   "year": "1970\u20132009",
+   "added": "2026-12-27",
+   "tags": [
+    "sears-tower",
+    "willis-tower",
+    "fazlur-khan",
+    "skyscraper",
+    "chicago"
+   ],
+   "sources": [
+    {
+     "title": "AISC Modern Steel: A pioneer in bundled-tube design",
+     "url": "https://www.aisc.org/modernsteel/news/2023/may/a-pioneer-in-bundled-tube-design-iconic-willis-tower-turns-50/"
+    },
+    {
+     "title": "PBS Building Big: Sears Tower",
+     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/sears_tower.html"
+    },
+    {
+     "title": "CBS News Chicago: Willis Tower fast facts",
+     "url": "https://www.cbsnews.com/chicago/news/willis-tower-fast-facts"
+    },
+    {
+     "title": "Skydeck Chicago: Facts about The Ledge",
+     "url": "https://theskydeck.com/the-tower/facts-about-the-ledge"
+    }
+   ],
+   "lesson": "A better structure can beat more material. Before adding weight or effort, ask whether the parts could be arranged to support one another.",
+   "meta": {
+    "Story": "Nine Tubes Into the Sky",
+    "ID": "chicago-sears-tower",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2011634494/); Library of Congress (https://www.loc.gov/resource/highsm.15717/); Library of Congress (https://www.loc.gov/item/2011634501/); Library of Congress (https://www.loc.gov/resource/highsm.13537/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-sears-tower-0.jpg",
+     "caption": "The Sears Tower, now Willis Tower, rising over the Chicago skyline.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011634494/"
+     }
+    },
+    {
+     "src": "media/chicago-sears-tower-1.jpg",
+     "caption": "An aerial view shows the tower's height above the city.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/highsm.15717/"
+     }
+    },
+    {
+     "src": "media/chicago-sears-tower-2.jpg",
+     "caption": "The tower seen from a downtown park, its upper tubes stepping back.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011634501/"
+     }
+    },
+    {
+     "src": "media/chicago-sears-tower-3.jpg",
+     "caption": "Looking north past the tower toward the lakefront.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/highsm.13537/"
+     }
+    }
+   ],
+   "body": [
+    "Chicago's tallest landmark is not really one tower. It is nine of them, standing shoulder to shoulder and holding each other up. From across the city you can see the trick: the great black shape steps inward as it climbs, as if some of its pieces simply stopped early. That is exactly what they did.",
+    "Sears, then a giant of American retail, wanted a huge new headquarters. Work began in 1970, and the building was finished in 1973. It rose 110 stories and 1,450 feet, a black steel frame wrapped in dark metal and more than 16,000 windows.",
+    "The hard part of a building that tall is not only holding up its own weight. It is the wind, pushing sideways all day, in a city famous for it. A very tall building behaves a little like a mast. If it sways too much, the people inside will feel it, and stiffening it the old way means piling on more and more steel.",
+    "The structural engineer Fazlur Khan had an elegant answer. A stiff tube, with strong columns around its outer walls, resists bending far better than an ordinary frame. Khan had used the idea before, including on the John Hancock Center. For Sears, he bundled nine square tubes together, each 75 feet on a side. Like a fistful of straws, they are stronger together than apart.",
+    "Then he let the tubes end at different heights. That broke up the force of the wind near the top. Even so, the top can drift about a foot in a strong wind, which is what a tower this size is designed to do. The plan also saved material. The tower used about 33 pounds of steel for each square foot, roughly half as much as the Empire State Building.",
+    "When it was done, it was the tallest building in the world. It held that title for more than 20 years, until the Petronas Towers in Malaysia passed it in the late 1990s, helped by their spires. That decorative detail started arguments about how a building's height should be measured, since the Chicago tower still had the higher roof at the time.",
+    "In 2009 the building got a new name. A tenant, the insurance broker Willis, gained the naming rights, and Sears Tower became Willis Tower. Plenty of Chicagoans still use the old one, and you will hear both names on the street.",
+    "That same summer, the Skydeck on the 103rd floor added The Ledge. These are glass boxes that stick out about 4.3 feet from the side of the building, roughly 1,353 feet above the ground. Visitors step out and look straight down past their own shoes. Each wall and floor is made of three layers of half-inch glass, and the boxes can be pulled back inside for cleaning.",
+    "The idea reportedly grew from something small: the forehead prints people left on the windows while trying to see down. Engineers gave them a better view. On a clear day, from up there, you can see four states."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-sears-tower.m4a",
+   "secs": 193
+  },
+  {
+   "id": "space-ingenuity-helicopter",
+   "type": "text",
+   "category": "Space",
+   "title": "The Little Helicopter on Mars",
+   "hook": "It was built to fly five times. It flew 72.",
+   "year": "2021\u20132024",
+   "added": "2026-12-27",
+   "tags": [
+    "ingenuity",
+    "mars",
+    "helicopter",
+    "perseverance",
+    "flight"
+   ],
+   "sources": [
+    {
+     "title": "NASA JPL: After Three Years on Mars, Ingenuity Helicopter Mission Ends",
+     "url": "https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/"
+    },
+    {
+     "title": "PBS NewsHour: NASA helicopter Ingenuity successfully flies on Mars",
+     "url": "https://www.pbs.org/newshour/science/nasa-helicopter-ingenuity-successfully-flies-on-mars"
+    },
+    {
+     "title": "NASA: First aircraft accident investigation on another world",
+     "url": "https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasa-performs-first-aircraft-accident-investigation-on-another-world/"
+    }
+   ],
+   "lesson": "A small test can prove far more than it was asked to. Start with a modest goal, then keep learning for as long as the thing keeps working.",
+   "meta": {
+    "Story": "The Little Helicopter on Mars",
+    "ID": "space-ingenuity-helicopter",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA24547); NASA (https://images.nasa.gov/details/PIA24584); NASA (https://images.nasa.gov/details/PIA25881); NASA (https://images.nasa.gov/details/PIA26243)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/space-ingenuity-helicopter-0.jpg",
+     "caption": "Ingenuity on the surface of Mars, seen by the Perseverance rover, April 2021.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA24547"
+     }
+    },
+    {
+     "src": "media/space-ingenuity-helicopter-1.jpg",
+     "caption": "Ingenuity photographs its own shadow during the first flight, April 19, 2021.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA24584"
+     }
+    },
+    {
+     "src": "media/space-ingenuity-helicopter-2.jpg",
+     "caption": "Ingenuity two years into its mission, seen by Perseverance in 2023.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA25881"
+     }
+    },
+    {
+     "src": "media/space-ingenuity-helicopter-3.jpg",
+     "caption": "The shadow of a damaged rotor blade after the final flight, January 2024.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA26243"
+     }
+    }
+   ],
+   "body": [
+    "On April 19, 2021, a machine weighing about 4 pounds lifted itself off the surface of Mars. It rose 10 feet, hovered, snapped a picture of its own shadow and settled back down. The whole flight lasted 39 seconds. It was a short hop by any normal measure. Yet no aircraft had ever made a powered, controlled flight on another planet.",
+    "It was called Ingenuity, and it had ridden to Mars attached to the belly of NASA's Perseverance rover, which landed in February 2021. Tucked aboard was a small piece of fabric from the Wright brothers' 1903 airplane, a nod to another short flight that mattered.",
+    "Flying there is hard. The air on Mars is only about 1 percent as thick as the air on Earth, so there is very little for a rotor to push against. Ingenuity's answer was to stay light and spin its blades fast, around 2,500 times a minute.",
+    "No one could steer it by hand. Mars was more than 170 million miles away that April. Engineers sent instructions, the helicopter flew by itself, and the team waited hours to find out how it had gone. An earlier try had been stopped by a software problem. This time the data showed success. The picture of a small shadow on the sand was enough to tell them that the machine had truly been off the ground.",
+    "The plan was modest: up to five test flights over 30 days, simply to show that it could be done. Then Ingenuity kept working. Each new flight taught engineers a little more about how a machine behaves in thin air, far from any mechanic. It went on to fly 72 times over almost three years, logging more than two hours in the air and traveling more than 14 times farther than planned.",
+    "It was not a smooth ride. It made three emergency landings, and no one could walk over to check on it or fix a part. It ran on parts you might not expect in space, including the kind of processor made for cellphones.",
+    "The end came on January 18, 2024. The team sent it on a short, straight up and down flight to check its position. Near the ground, contact was lost. It returned the next day, and then a picture showed the shadow of a damaged rotor blade.",
+    "NASA's later investigation pointed to the ground itself. Ingenuity steered partly by tracking features below it, and it was over smooth sand ripples with very little to see. It likely misjudged its speed, landed hard and broke its blades.",
+    "It will never fly again. But it was still able to send weather and test data to the rover. A project meant to answer one question, whether we can fly on Mars, answered it 72 times, and kept handing back lessons long after the original month was over. The most useful one may be how to build a better flyer. Engineers are now studying bigger machines that could follow."
+   ],
+   "minutes": 2,
+   "audio": "media/space-ingenuity-helicopter.m4a",
+   "secs": 172
+  },
+  {
+   "id": "med-typhoid-mary",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Cook Who Never Felt Sick",
+   "hook": "She felt perfectly well. Typhoid fever seemed to follow her from kitchen to kitchen.",
+   "year": "1906\u20131938",
+   "added": "2026-12-27",
+   "tags": [
+    "typhoid",
+    "mary-mallon",
+    "public-health",
+    "epidemiology",
+    "ethics"
+   ],
+   "sources": [
+    {
+     "title": "History.com: 10 Things You May Not Know About Typhoid Mary",
+     "url": "https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary"
+    },
+    {
+     "title": "National Geographic: Typhoid Mary's tragic tale",
+     "url": "https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders"
+    },
+    {
+     "title": "Library of Congress: The Evening World, April 1, 1907",
+     "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
+    },
+    {
+     "title": "Library of Congress: New-York Tribune, July 4, 1909",
+     "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
+    }
+   ],
+   "lesson": "Someone can cause harm without knowing it or feeling it. Protecting others is necessary, and so is treating that person fairly and giving them a real way to live.",
+   "meta": {
+    "Story": "The Cook Who Never Felt Sick",
+    "ID": "med-typhoid-mary",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017678722/); Library of Congress (https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3); Library of Congress (https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47); Library of Congress (https://www.loc.gov/resource/hec.09986/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/med-typhoid-mary-0.jpg",
+     "caption": "A US Public Health Service chart shows how typhoid spreads, including through germ carriers.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2017678722/"
+     }
+    },
+    {
+     "src": "media/med-typhoid-mary-1.jpg",
+     "caption": "April 1907: The Evening World reports a cook held as a \"typhoid factory,\" misnaming her.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
+     }
+    },
+    {
+     "src": "media/med-typhoid-mary-2.jpg",
+     "caption": "In 1909 the New-York Tribune asked how many healthy carriers were walking the city.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
+     }
+    },
+    {
+     "src": "media/med-typhoid-mary-3.jpg",
+     "caption": "A worker prepares typhoid vaccine at the US Army Medical School.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/resource/hec.09986/"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1906, typhoid fever struck a rented house in Oyster Bay, a comfortable corner of Long Island. Six of the 11 people there fell ill. Typhoid usually spread through dirty water or food, and this was not where people expected to find it. A wealthy summer house did not seem like the place for a disease linked with filth.",
+    "George Soper, a sanitary engineer, was hired to find the source. He checked the obvious suspects, one possible source after another. Then his attention turned to someone who had left: the cook. Her name was Mary Mallon, an Irish immigrant in her thirties. She had arrived in America as a teenager and built a good career cooking for wealthy families.",
+    "Soper traced her earlier jobs. Typhoid had appeared in seven households that had employed her since 1900. Twenty-two people had become sick, and one girl had died. Yet Mallon had never seemed ill. He believed she was a healthy carrier, a person who carries the germ and passes it on without symptoms. That idea was still new to most people, and to Mallon it made no sense at all.",
+    "To her, the accusation sounded absurd and insulting. A stranger was telling a healthy working woman that she was making people sick, and asking for samples of her body waste. She refused, fiercely. In 1907 the city took her by force, with Dr. S. Josephine Baker and police officers. Tests showed that she did carry typhoid bacteria.",
+    "She was moved to a small house on North Brother Island, in the East River. The name Typhoid Mary soon followed her, and it stuck. She had been charged with no crime, and she had no trial. In 1909 she sued for her freedom and lost. In 1910 a new health commissioner let her go, on her promise to stop cooking.",
+    "She did not keep it. Cooking was her skill and her living, and other work paid poorly. In 1915 typhoid broke out at Sloane Maternity Hospital in Manhattan, infecting 25 people and killing two. The cook, calling herself Mary Brown, was Mallon. This time she was sent back to the island for good. She died there in 1938, having spent about 26 years confined.",
+    "Her return to cooking put people in real danger. But the treatment was uneven. By the time she died, officials knew of more than 400 other healthy carriers in New York, and none had been locked away like her. She was a single immigrant woman with little power, and her name became an insult.",
+    "Her case helped show that a person can look completely well and still spread disease. It also left a harder question that every outbreak brings back: how do you protect everyone without giving up on the one? A fair answer takes more than a locked door. It takes explaining the risk, offering a way to earn a living and treating a carrier as a person, not a threat with a nickname."
+   ],
+   "minutes": 2,
+   "audio": "media/med-typhoid-mary.m4a",
+   "secs": 192
+  },
+  {
+   "id": "animal-ham-space-chimp",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Chimp Who Flew Before Shepard",
+   "hook": "In 1961 a young chimpanzee rode a rocket, and kept doing his job when things broke.",
+   "year": "1961",
+   "added": "2026-12-27",
+   "tags": [
+    "ham",
+    "chimpanzee",
+    "mercury",
+    "spaceflight",
+    "animals"
+   ],
+   "sources": [
+    {
+     "title": "NASA History: This New Ocean, MR-2: Ham Paves the Way",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm"
+    },
+    {
+     "title": "Smithsonian Air & Space: Ham the Astrochimp",
+     "url": "https://www.smithsonianmag.com/air-space-magazine/ham-the-astrochimp-140718786/"
+    },
+    {
+     "title": "NASA Image Library: Liftoff of Mercury-Redstone 2",
+     "url": "https://images.nasa.gov/details/s63-22731"
+    }
+   ],
+   "lesson": "Ham's flight helped keep people safe, but he did not choose it. Progress can deserve pride and still ask us to be honest about who paid for it.",
+   "meta": {
+    "Story": "The Chimp Who Flew Before Shepard",
+    "ID": "animal-ham-space-chimp",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/S63-18198); NASA (https://images.nasa.gov/details/g61-00337); NASA (https://images.nasa.gov/details/s63-22731); NASA (https://images.nasa.gov/details/S61-00199)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-ham-space-chimp-0.jpg",
+     "caption": "Ham reaches for a treat after his recovery from the Atlantic, January 1961.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S63-18198"
+     }
+    },
+    {
+     "src": "media/animal-ham-space-chimp-1.jpg",
+     "caption": "Ham during preflight activity before his Mercury-Redstone flight.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/g61-00337"
+     }
+    },
+    {
+     "src": "media/animal-ham-space-chimp-2.jpg",
+     "caption": "Mercury-Redstone 2 lifts off with Ham aboard, January 31, 1961.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/s63-22731"
+     }
+    },
+    {
+     "src": "media/animal-ham-space-chimp-3.jpg",
+     "caption": "Recovery crew aboard USS Donner remove Ham from the capsule.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/S61-00199"
+     }
+    }
+   ],
+   "body": [
+    "Before an American astronaut rode a rocket, a 37-pound chimpanzee did it first. On January 31, 1961, he was strapped into a small couch, sealed into a Mercury capsule at Cape Canaveral and fired into the sky. NASA needed to know whether a living creature could still think and act up there. No American had yet flown in space, and nobody could say for sure how a mind would hold up without weight.",
+    "He had been born in Cameroon and brought to the United States. At the start he was often called Number 65. The name Ham came from the Holloman aeromedical laboratory in New Mexico, where he was trained. He and five other chimpanzees were then sent to the Cape, and by late January they had completed more than two dozen practice sessions there. Ham was picked the day before the launch.",
+    "His job was to pull levers when lights came on. A correct response earned banana pellets or spared him a mild electric shock. That was the test: if he could still do it while weightless, a human pilot probably could work too. A rider who only sat still would prove that a body could survive, but not that a pilot could fly.",
+    "The countdown dragged on for hours, with a balky piece of electronics overheating. Then the flight went wrong in several ways. The rocket climbed faster and higher than planned. A valve shook open and the capsule's air pressure dropped, though Ham was protected inside his sealed couch. He reached 157 miles instead of 115, and about 5,857 miles an hour. On the way down he was squeezed by nearly 15 times the force of gravity.",
+    "Through it all, he worked the levers. He missed only twice in about 50 tries on one of them, and was perfect on the other. His reactions were nearly as quick as on the ground. He had spent about six and a half minutes weightless, longer than planned, and it had not stopped him from doing what he had learned.",
+    "Then came the water. The capsule splashed down more than 130 miles past its target. It was punctured, tipped over and began taking on seawater. By the time helicopters picked it up, it held about 800 pounds of it. When the hatch finally opened, Ham seemed to be in good shape, and he accepted an apple.",
+    "Later, when shown a spacecraft again, he wanted nothing to do with it. Who could blame him?",
+    "The problems sent engineers back to fix the rocket and the capsule, and they were not yet satisfied that the booster was ready to carry a person. In May, Alan Shepard made his own short flight. Ham moved to the National Zoo in Washington in 1963, and in 1980 to the North Carolina Zoo, where he could live with other chimpanzees. He died in 1983. He never knew why he had gone, but the people who followed him into space flew a little safer for it."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-ham-space-chimp.m4a",
+   "secs": 165
+  },
+  {
+   "id": "ocean-uss-monitor",
+   "type": "text",
+   "category": "Oceans",
+   "title": "The Iron Ship That Vanished",
+   "hook": "It fought one famous battle, sank within a year and stayed lost for over a century.",
+   "year": "1862\u20132002",
+   "added": "2026-12-27",
+   "tags": [
+    "uss-monitor",
+    "shipwreck",
+    "civil-war",
+    "ironclad",
+    "ocean"
+   ],
+   "sources": [
+    {
+     "title": "US Naval History and Heritage Command: Monitor",
+     "url": "https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html"
+    },
+    {
+     "title": "NOAA Sanctuaries: The USS Monitor, a feat of naval ingenuity",
+     "url": "https://sanctuaries.noaa.gov/news/dec17/uss-monitor-feat-of-naval-ingenuity-and-national-marine-sanctuary.html"
+    },
+    {
+     "title": "North Carolina DNCR: USS Monitor sank",
+     "url": "https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank"
+    }
+   ],
+   "lesson": "A bold design can be brilliant for one job and fragile in another. Ask not only whether something works, but where it will have to work.",
+   "meta": {
+    "Story": "The Iron Ship That Vanished",
+    "ID": "ocean-uss-monitor",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Oceans",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/90710608/); Library of Congress (https://www.loc.gov/item/2011647352/); Library of Congress (https://www.loc.gov/item/2011646197/); Library of Congress (https://www.loc.gov/item/2012647349/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/ocean-uss-monitor-0.jpg",
+     "caption": "A period print shows the Monitor, left, battling the armored Virginia in March 1862.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/90710608/"
+     }
+    },
+    {
+     "src": "media/ocean-uss-monitor-1.jpg",
+     "caption": "Officers beside the Monitor's turret on the James River, 1862.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011647352/"
+     }
+    },
+    {
+     "src": "media/ocean-uss-monitor-2.jpg",
+     "caption": "Members of the Monitor's crew at Hampton Roads, 1862.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011646197/"
+     }
+    },
+    {
+     "src": "media/ocean-uss-monitor-3.jpg",
+     "caption": "Another print of the first battle between iron warships.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2012647349/"
+     }
+    }
+   ],
+   "body": [
+    "In March 1862, sailors at Hampton Roads, Virginia, saw something that hardly looked like a ship. It was low, dark and flat, and it looked more like a raft than a warship. Nothing about it matched the tall wooden ships around it. Its deck sat barely above the water. In the middle stood a round iron box. The press called it a cheese box, and it was about to change how navies fought.",
+    "The Civil War was in its first year, and the Confederacy had covered the hull of a former Union frigate, the Merrimack, with iron armor and renamed it Virginia. Iron armor could shrug off shots that would tear through oak. Wooden warships were in serious trouble. The Union needed an armored answer, fast.",
+    "The Swedish-born inventor John Ericsson had one. His design was strange. Nearly everything sat below the waterline, leaving little for an enemy to hit. On top was a turret, built of eight layers of inch-thick iron, holding two big guns. Instead of turning the whole ship to aim, the crew turned the turret. Builders finished in 98 days, inside the tight deadline of 100 that Ericsson had been given. It ran entirely on steam, with no sails at all.",
+    "The new ship was called Monitor. It arrived just in time. On March 8, Virginia destroyed Union wooden ships. The next morning, Monitor was waiting. The two ironclads pounded each other for about four hours. Shot after shot bounced away. Neither sank the other, and Virginia finally withdrew. It was the first battle between ironclads. Navies around the world now had a clear sign that the age of wooden warships was ending.",
+    "Monitor was made for calm, sheltered water. The open ocean was another matter. At the end of December 1862, it was being towed south when a storm caught it off Cape Hatteras. The low deck that protected it in battle let the sea wash over it. It foundered shortly after midnight on December 31. Sixteen of its 62 men died. The other 46 were rescued in the storm.",
+    "For more than a century, nobody knew exactly where it lay. In 1973 a research team from Duke University, the state of North Carolina and MIT found the wreck, upside down in about 240 feet of water. In 1975 the site became the first National Marine Sanctuary in the United States.",
+    "The sea had been hard on the iron, so rather than try to lift the whole wreck, divers and engineers went after key pieces. NOAA, the federal ocean agency, watches over the site. They raised the steam engine in 2001. In 2002, the famous turret broke the surface for the first time in 140 years. It went to The Mariners' Museum in Newport News, Virginia, not far from where it fought.",
+    "A ship that served for less than a year left behind an idea that lasted: put the guns in an armored, turning turret."
+   ],
+   "minutes": 2,
+   "audio": "media/ocean-uss-monitor.m4a",
+   "secs": 192
+  },
+  {
+   "id": "prehistoric-doggerland",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "The Land Under the North Sea",
+   "hook": "A fishing net hauled up a lump of peat. Inside was a hunter's barbed point.",
+   "year": "c. 12,000\u20135000 BC",
+   "added": "2026-12-27",
+   "tags": [
+    "doggerland",
+    "north-sea",
+    "mesolithic",
+    "sea-level",
+    "archaeology"
+   ],
+   "sources": [
+    {
+     "title": "Archaeology Magazine: Mapping a Vanished Landscape",
+     "url": "https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/"
+    },
+    {
+     "title": "Lowestoft Journal: Pointer to a land link with the continent",
+     "url": "https://www.lowestoftjournal.co.uk/news/22918177.pointer-land-link-continent/"
+    },
+    {
+     "title": "Smithsonian Magazine: Tiny islands may have survived tsunami",
+     "url": "https://www.smithsonianmag.com/smart-news/tiny-islands-survived-tsunami-almost-separated-britain-europe-study-finds-180976430/"
+    }
+   ],
+   "lesson": "One odd object can point to a whole missing world. When something does not fit what you believe, keep it and test it before explaining it away.",
+   "meta": {
+    "Story": "The Land Under the North Sea",
+    "ID": "prehistoric-doggerland",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/iss065e083895); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001772); Library of Congress (https://www.loc.gov/item/2002696973/); NASA (https://images.nasa.gov/details/iss063e002730)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/prehistoric-doggerland-0.jpg",
+     "caption": "Sunglint on the sea between England and the Low Countries, where dry land once stretched.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss065e083895"
+     }
+    },
+    {
+     "src": "media/prehistoric-doggerland-1.jpg",
+     "caption": "Great Britain and Ireland from space, March 2012.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001772"
+     }
+    },
+    {
+     "src": "media/prehistoric-doggerland-2.jpg",
+     "caption": "Lowestoft harbor around the 1890s. The Colinda was a Lowestoft trawler.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2002696973/"
+     }
+    },
+    {
+     "src": "media/prehistoric-doggerland-3.jpg",
+     "caption": "The low, watery Dutch coast from the space station, April 2020.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/iss063e002730"
+     }
+    }
+   ],
+   "body": [
+    "In September 1931, a fishing boat from Lowestoft called the Colinda was trawling the North Sea, about 25 miles off the coast of Norfolk. Up came a lump of peat from around 120 feet down. It held a surprise: a slim, barbed point about 8 and a half inches long, made of antler or bone. Skipper Pilgrim Lockwood found it when his shovel struck something hard in the peat, and it later made its way to a museum in Norwich.",
+    "A harpoon or spear point at the bottom of the sea could easily be explained away. Perhaps some ancient fisher had dropped it from a boat far from shore, and that was the first guess. The peat told a different story. The following year, scientists studied it. The pollen and other traces showed it had formed in fresh water, not on the sea floor. This patch of seabed had once been land, with marshes where someone could walk, hunt and lose a weapon.",
+    "Radiocarbon dating has since placed the point deep in the Stone Age, roughly 14,000 years ago. Fishermen kept hauling up more odd things in their nets, including bones and stone tools. The sea floor was not empty. It was keeping a record, scattered and jumbled, of people nobody had written about.",
+    "In the late 1990s the archaeologist Bryony Coles gave the lost country a name: Doggerland, after the Dogger Bank, a shallow stretch of the North Sea. It once joined Britain to mainland Europe. You could have walked from one to the other, and people surely did. This was not just a narrow bridge to cross. It was a wide country with its own coasts and wetlands.",
+    "Then came a new way to see it. Oil and gas companies had bounced sound waves through the seabed while searching for fuel. Archaeologists borrowed that data and found the outlines of hills, valleys and rivers buried under the mud. The mapped landscape covers more than 17,000 square miles.",
+    "It drowned because the world was warming after the last Ice Age. Melting ice raised the oceans, century after century. The change was slow by the measure of one life, yet families would have heard stories of places their grandparents knew that were now under water. By about 9,000 years ago, Doggerland had shrunk to a scatter of islands.",
+    "Around 8,200 years ago came a shock. A huge underwater landslide off Norway, called the Storegga slide, sent a tsunami across the North Sea. It may have killed many people. It was long suspected of finishing Doggerland. A 2020 study argued that some islands survived the wave, and that the steadily rising sea was what finally took them. By about 7,000 years ago, the land was gone.",
+    "Traces still surface. In the Netherlands, sand pumped from the seabed to protect beaches has brought ancient tools and barbed points ashore. Walkers pick them up, a reminder of how much is still down there. The next chapter of this lost world might be lying at someone's feet."
+   ],
+   "minutes": 2,
+   "audio": "media/prehistoric-doggerland.m4a",
+   "secs": 162
+  },
+  {
    "id": "book-12-rules-1",
    "type": "idea",
    "category": "Books",
@@ -11545,6 +12183,270 @@
    },
    "audio": "media/book-12-rules-4.m4a",
    "secs": 168
+  },
+  {
+   "id": "book-168-hours-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Log the week",
+   "hook": "Before you say you have no time, find out where it goes.",
+   "year": "2010",
+   "added": "2026-12-27",
+   "tags": [
+    "time management",
+    "productivity",
+    "work",
+    "self-tracking",
+    "research"
+   ],
+   "sources": [
+    {
+     "title": "168 Hours, book excerpt (TODAY)",
+     "url": "https://www.today.com/popculture/make-most-your-week-s-168-hours-wbna37927684"
+    },
+    {
+     "title": "Build the life you want in the hours you have (NIH Record)",
+     "url": "https://nihrecord.nih.gov/2024/07/19/build-life-you-want-hours-you-have-says-time-management-expert"
+    },
+    {
+     "title": "The overestimated workweek revisited (Monthly Labor Review, 2011)",
+     "url": "https://www.bls.gov/opub/mlr/2011/06/art3full.pdf"
+    },
+    {
+     "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+     "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    },
+    {
+     "title": "Is the workweek really overestimated? (Monthly Labor Review, 2014)",
+     "url": "https://www.bls.gov/opub/mlr/2014/article/is-the-workweek-really-overestimated.htm"
+    }
+   ],
+   "lesson": "Measure before you judge. Trust your own log more than any average, including the ones that flatter a book's argument.",
+   "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Log the week",
+   "story": "A week has 168 hours. Work 40 of them and sleep eight a night, and 72 are still unaccounted for. That sum is the starting point of Laura Vanderkam's book. If it feels impossible, she says, do not argue with it from memory. Keep a log.\n\nThe method is plain. For about a week, write down what you are doing as you go, in a notebook, spreadsheet or app. Then add up the big categories: work, sleep, travel, chores, family, screens. Look at the totals and ask what you want more of and what you want less of.\n\nVanderkam thinks this works because memory is a poor bookkeeper. We remember the late night at the office and forget the slow Friday. We notice the dull chores and lose track of an hour on the phone. A log replaces a story about your life with a record of it, and a record can be changed. She leans on time-diary research, which suggests that people, especially those claiming very long weeks, tend to overstate how much they work.\n\nThere are limits. Logging is tedious, and writing things down can change what you do that week. One week may also be unusual, with a deadline or a sick child. The research on overestimating hours is disputed too, as the story below explains. And a log can show that someone really is stretched. A parent caring for a newborn or a person holding two jobs may find very little slack. The log is a way to look, not a verdict that you have been wasting your life.",
+   "try": "Log tomorrow in half-hour blocks. At night, circle one block you would spend differently.",
+   "anecdote": {
+    "title": "Do we really overwork as much as we say?",
+    "fromBook": false,
+    "text": "In 2011 the sociologist John Robinson and three colleagues published a study in the Monthly Labor Review, a journal of the U.S. Bureau of Labor Statistics. They compared what people said about their working hours with time diaries, in which respondents walk through a single day activity by activity.\n\nOn the whole, employed people's estimates ran about 5 to 10 percent high. The gap was far bigger at the top. Vanderkam, summarizing the study, noted that people who reported weeks of 75 hours or more were off by about 25 hours. An 80-hour claim might mean something closer to 55. It is a memorable finding, and it fits the message of her book, which draws on this line of research.\n\nIt did not go unchallenged. In 2014 Harley Frazis and Jay Stewart, writing in the same journal, said a key table in the study had serious internal inconsistencies and could not be relied on. When they reran the analysis using the stated method, the average gap between hours reported for the previous week and diary hours almost vanished, at about 0.2 hours a week. They also argued that people who report extreme hours will naturally include the biggest overestimators, which does not prove that truly hard workers exaggerate.\n\nThe fair conclusion is modest. Your guess about your week may be wrong, in either direction. A week of notes will tell you more than the argument will."
+   },
+   "image": "media/book-168-hours-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Log the week",
+    "ID": "book-168-hours-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "168 Hours by Laura Vanderkam (2010), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-168-hours-1.m4a",
+   "secs": 204
+  },
+  {
+   "id": "book-168-hours-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Core competencies",
+   "hook": "Spend your best hours on the things only you can do well.",
+   "year": "2010",
+   "added": "2026-12-27",
+   "tags": [
+    "time management",
+    "career",
+    "priorities",
+    "family",
+    "work"
+   ],
+   "sources": [
+    {
+     "title": "168 Hours chapter outline (Laura Vanderkam)",
+     "url": "https://lauravanderkam.com/?p=36"
+    },
+    {
+     "title": "168 Hours, book excerpt (TODAY)",
+     "url": "https://www.today.com/popculture/make-most-your-week-s-168-hours-wbna37927684"
+    },
+    {
+     "title": "Building a business (The Washington Times, 2008)",
+     "url": "https://www.washingtontimes.com/news/2008/jun/30/building-a-business/"
+    },
+    {
+     "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+     "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    }
+   ],
+   "lesson": "Name the few things only you can do, then protect time for them before the rest of the week fills up.",
+   "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Core competencies",
+   "story": "Companies talk about their core competencies, the few things they do better than others, and Vanderkam borrows the phrase for a life. Your core competencies are the activities that matter most to you, that you do well, and that other people cannot easily do in your place.\n\nFor many of the people she profiles, the list is short: doing excellent work, being close to family and friends, and looking after their own body and mind. Someone else can fold your towels. Nobody else can be your child's parent, get your sleep, or train for your race.\n\nThe reason it works, in her view, is that time cannot be stored or made. If you do not choose what comes first, small requests and habits choose for you. Once you name the few things that count, you can give them more hours and judge everything else by a harder test. Does it need doing at all? If so, does it need doing by me, or to this standard?\n\nThe same test applies at work. A meeting, report or email chain that does nothing for your main goals is a candidate to shorten, hand on or drop. Vanderkam argues that the right job makes heavy use of what you do best, and that you often have to shape it that way yourself.\n\nThe limits are real. Choosing your tasks is far easier for a manager or business owner than for a cashier on a fixed shift. Caring for a relative may not feel like a strength, yet it still has to be done. And life includes duties that no framework removes. Treat the idea as a guide for the hours you do control, not a license to leave every dull job to somebody else.",
+   "try": "Write three things only you can do well. Put one hour for each on next week's calendar.",
+   "anecdote": {
+    "title": "A builder's full week",
+    "fromBook": true,
+    "text": "One of the people Vanderkam holds up is Theresa Daytner, who runs a construction management firm in Maryland. On paper she looks like someone with no spare time at all. She has six children, including a pair of twins, and a business to lead.\n\nYet in the book she still hikes, reads and gets at least seven hours of sleep. She describes three priorities: nurturing her business, her family and herself. The point of the portrait is that she treats those as her own jobs and is careful about what else gets in.\n\nAn independent newspaper profile from 2008 fills in the business side. Daytner had founded Daytner Construction Group in 2003, when her twin boys were still toddlers. The firm oversaw multimillion-dollar projects around Maryland, Virginia and Washington, including work at George Mason University. It reached $1 million in revenue in 2007, and she hoped to grow it much further. Her husband worked with her as a business partner.\n\nThose details matter. The newspaper confirms the company and the large family. It cannot check how her hours are spent or how much she sleeps, which rest on her own account. She also had advantages that many parents lack: she owned the business, could shape her schedule and had a partner involved in it.\n\nSo read her as an example of what is possible with control and clear priorities, not as proof that everyone with six children can do the same."
+   },
+   "image": "media/book-168-hours-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Core competencies",
+    "ID": "book-168-hours-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "168 Hours by Laura Vanderkam (2010), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-168-hours-2.m4a",
+   "secs": 204
+  },
+  {
+   "id": "book-168-hours-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Shrink the rest",
+   "hook": "Not every task deserves your own hands, or to be done at all.",
+   "year": "2010",
+   "added": "2026-12-27",
+   "tags": [
+    "time management",
+    "chores",
+    "money",
+    "happiness",
+    "family"
+   ],
+   "sources": [
+    {
+     "title": "168 Hours chapter outline (Laura Vanderkam)",
+     "url": "https://lauravanderkam.com/?p=36"
+    },
+    {
+     "title": "Spend some money on avoiding household chores (HBS Working Knowledge)",
+     "url": "https://www.library.hbs.edu/working-knowledge/want-to-be-happier-spend-some-money-on-avoiding-household-chores"
+    },
+    {
+     "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+     "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    },
+    {
+     "title": "168 Hours, book excerpt (TODAY)",
+     "url": "https://www.today.com/popculture/make-most-your-week-s-168-hours-wbna37927684"
+    }
+   ],
+   "lesson": "Drop or lower what you can before you pay for it, and share the load fairly. Saved time needs a destination.",
+   "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Shrink the rest",
+   "story": "Once you know what matters most, Vanderkam asks what to do about everything else. Her answer is to ignore it, shrink it or hand it to someone else. One chapter title puts it bluntly: don't do your own laundry.\n\nThe argument is about trade. If a cleaner, a laundry service or grocery delivery frees three hours, and you use those hours for sleep, your children or work that pays more than the service costs, you come out ahead. She points out that mothers found more time for their children even as more of them took paid jobs, partly by doing less housework. Standards are choices too. A house can be clean enough, and dinner can be simple.\n\nWhy does it work? Chores expand to fill the space they are given. Deciding in advance that some will be done less often, or by others, stops them from quietly eating the evening. The freed time only helps if you give it a purpose. Otherwise it can drain into scrolling or more tidying.\n\nThis is the part of the book that draws the sharpest complaint: it sounds like advice for people with money. Paid help is out of reach for many households, and the workers who do the outsourced chores have 168 hours too, often with less pay and less choice. Cheaper versions exist, such as sharing tasks more fairly at home, trading favors with neighbors, batching errands or simply dropping a task. Fair sharing matters most where one partner has been carrying the load unseen. Before paying anyone, check whether the job needs doing, and whether you would pay a decent rate for it.",
+   "try": "Pick one chore to do less often, share or drop this week, and decide now what the time is for.",
+   "anecdote": {
+    "title": "Forty dollars to buy back time",
+    "fromBook": false,
+    "text": "Does paying to avoid a chore make anyone happier? Researchers including Ashley Whillans, then studying in Vancouver, and Elizabeth Dunn of the University of British Columbia tested the question, publishing their results in 2017, seven years after Vanderkam's book.\n\nFirst they surveyed more than 6,000 people in North America and Europe. Those who spent money to save time reported higher life satisfaction. A survey cannot show cause, though. Happier or richer people might simply buy more help.\n\nSo the team ran an experiment with 60 working adults in Vancouver over two weekends. On one weekend each person received $40 to spend on something that would save time, such as grocery delivery, housecleaning or paying a neighbor to run errands. On the other they received $40 for a material purchase, such as clothes, board games or wine.\n\nPeople felt somewhat better after buying time. On a five-point scale of happiness, the time-saving purchases averaged 4.0 and the material ones 3.7. The researchers linked part of the benefit to feeling less pressed for time.\n\nKeep the size of this in view. The difference was small, the group was small, and it covered only two weekends in one city. It does not show that a permanent cleaner will change your life, and it says nothing for someone who cannot spare the $40. It does suggest that when you have a little money to spend, an hour back may be worth more than another object."
+   },
+   "image": "media/book-168-hours-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Shrink the rest",
+    "ID": "book-168-hours-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "168 Hours by Laura Vanderkam (2010), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-168-hours-3.m4a",
+   "secs": 184
+  },
+  {
+   "id": "book-168-hours-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Plan the whole week",
+   "hook": "A day can look hopelessly full while the week still has room.",
+   "year": "2010",
+   "added": "2026-12-27",
+   "tags": [
+    "time management",
+    "planning",
+    "leisure",
+    "work",
+    "family"
+   ],
+   "sources": [
+    {
+     "title": "Build the life you want in the hours you have (NIH Record)",
+     "url": "https://nihrecord.nih.gov/2024/07/19/build-life-you-want-hours-you-have-says-time-management-expert"
+    },
+    {
+     "title": "15 reflections on 15 years of 168 Hours (Laura Vanderkam)",
+     "url": "https://lauravanderkam.com/2025/05/15-reflections-on-15-years-of-168-hours/"
+    },
+    {
+     "title": "American Time Use Survey technical note (BLS)",
+     "url": "https://www.bls.gov/news.release/atus.tn.htm"
+    },
+    {
+     "title": "168 Hours chapter outline (Laura Vanderkam)",
+     "url": "https://lauravanderkam.com/?p=36"
+    }
+   ],
+   "lesson": "Plan by the week and you gain room to trade. Keep slack, and be honest about weeks that truly have none.",
+   "book": {
+    "id": "168-hours",
+    "title": "168 Hours",
+    "author": "Laura Vanderkam",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Plan the whole week",
+   "story": "Most advice plans the day. Vanderkam plans the week, and the change of scale is perhaps her most useful idea. Seen one day at a time, a late meeting means you failed your family, and a missed run means you are not a runner. Seen across 168 hours, there is another evening, a free lunch hour and a weekend.\n\nIn talks since the book, she suggests a short session each Friday. List what you want to do next week in three columns: career, relationships and self. Put the most important items on the calendar, ideally early in the week, before surprises pile up. Leave open space, because things take longer than expected.\n\nA weekly view also allows trades. A parent might leave early on two afternoons and catch up one evening. Three runs a week can count as a habit even if they never fall on the same days. Weekends and leisure get planned too, so they are not handed over to whatever is nearest. She argues that many people have more free time than they think and that much of it goes to television, or today, a phone.\n\nThe limits: a weekly puzzle needs flexibility. Workers with rotating shifts posted at short notice, single parents without backup and people with health problems may not be able to move the pieces. Energy matters as well as hours; a free slot at 10 p.m. after a hard shift is not the same as a free Saturday morning. And planning every gap can turn rest into another job. Plan the few things you would regret missing, and let some hours stay empty.",
+   "try": "On Friday, list one career, one relationship and one personal priority for next week. Schedule all three.",
+   "anecdote": {
+    "title": "What a national time survey can't tell you",
+    "fromBook": false,
+    "text": "Claims that people have plenty of free time often lean on the American Time Use Survey, run by the U.S. Bureau of Labor Statistics. It is a serious, careful source. It helps to know what it actually measures.\n\nInterviewers phone one person age 15 or older in a sampled household and ask them to go through the previous day, from 4 a.m. to 4 a.m., activity by activity. About 6,100 people were interviewed in 2025. Because each person reports only one day, the survey does not watch anyone's whole week. Weekly figures are built from many different people's days.\n\nIt also mostly records one activity at a time. Someone who cooks while answering work messages and keeping an eye on a toddler is logged mainly as doing one of those things. The survey asks separately about childcare done on the side, but other overlapping activities are not collected.\n\nAverages hide people, too. A retiree with long free afternoons and a parent with two jobs can average out to a comfortable-looking figure that describes neither of them. And anyone who never takes the call is missing from the picture altogether.\n\nNone of this makes the data wrong. It shows that a large average of free hours is not a promise about your own. Vanderkam's weekly view is best treated as a question to test: take your own week, with its real shifts and duties, and see what room is there."
+   },
+   "image": "media/book-168-hours-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Plan the whole week",
+    "ID": "book-168-hours-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "168 Hours by Laura Vanderkam (2010), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-168-hours-4.m4a",
+   "secs": 199
   },
   {
    "id": "book-48-laws-1",
@@ -17946,6 +18848,278 @@
    "secs": 177
   },
   {
+   "id": "book-power-hour-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "The hour is yours",
+   "hook": "Give yourself one hour before the world starts asking for things.",
+   "year": "2020",
+   "added": "2026-12-27",
+   "tags": [
+    "morning routine",
+    "productivity",
+    "habits",
+    "wellbeing",
+    "goals"
+   ],
+   "sources": [
+    {
+     "title": "Power Hour (Penguin)",
+     "url": "https://www.penguin.co.uk/books/442467/power-hour-by-adrienne-herbert/9781529159011"
+    },
+    {
+     "title": "Power Hour summary (Blinkist)",
+     "url": "https://www.blinkist.com/en/books/power-hour-en"
+    },
+    {
+     "title": "Could waking 60 minutes earlier get you through the day? (Irish Examiner)",
+     "url": "https://www.irishexaminer.com/lifestyle/healthandwellbeing/arid-40244702.html"
+    },
+    {
+     "title": "Adrienne Herbert on the Power Hour (Vestpod)",
+     "url": "https://www.vestpod.com/news/2021/1/7how-to-take-action-to-stay-motivated-in-2021-with-adrienne-herbert"
+    },
+    {
+     "title": "The power of performance wellbeing (Sage)",
+     "url": "https://www.sage.com/en-gb/blog/the-power-of-performance-wellbeing/"
+    },
+    {
+     "title": "Meets: Adrienne Herbert (SheerLuxe)",
+     "url": "https://sheerluxe.com/life/sl-meets-adrienne-herbert-motivational-speaker-mentor-podcaster"
+    }
+   ],
+   "lesson": "Reserve time for yourself at whatever hour you can defend without stealing from sleep or from people who depend on you.",
+   "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "The hour is yours",
+   "story": "Adrienne Herbert, a British fitness professional and podcast host, builds her book around a simple offer. Take the first hour of your day and spend it on something that matters to you, before email, news and other people's needs take over.\n\nWhat goes in the hour is open. It might be a run, a few pages of a novel you are writing, study for a qualification, stretching or quiet. The test is that you chose it. Herbert has said the Power Hour is about shaping your mindset, and that its benefits can be had at other times of day. Her own starts early, but a night worker or new parent might need a different slot.\n\nWhy should it help? The early hour is often the least interrupted. Doing something for yourself first means it cannot be crowded out later, and keeping a small promise can give the rest of the day some momentum. Herbert also presents it as permission: spending time on your own goals is not selfish.\n\nThe book then moves through mindset, habits, movement, sleep, people and purpose, mixing her own experience with interviews from her podcast and some research. Much of the case for the hour itself rests on anecdote. I found no study showing that a first hour spent this way beats the same hour at another time.\n\nThere are costs to weigh. An extra hour taken from sleep is a bad trade. Some people are naturally sharper at night. Carers may be woken whenever someone else decides. And a routine held too rigidly can become one more way to feel you have failed. The useful core is modest: reserve regular time for what you care about.",
+   "try": "Choose one thing you want to do for yourself. Give it 20 minutes tomorrow before checking your phone.",
+   "anecdote": {
+    "title": "Fourteen weeks to a marathon",
+    "fromBook": true,
+    "text": "Herbert has described her own hard stretch. She and her husband had been longing for a second child, and in the middle of that effort she suffered a miscarriage. She has written and spoken about feeling stuck in negative thinking.\n\nThen, in 2017, she was offered a place in the London Marathon through Adidas. The race was about 14 weeks away. She had never run farther than 10 kilometers, and a marathon is a little over 42. She was coaching eight clients a week, writing and raising a young son, so there was no obvious gap for training.\n\nHer solution was to get up an hour earlier, before her son woke, and use that time for herself. She ran the London Marathon that April, and in an interview she called it her biggest achievement. She ran it for Epilepsy Research UK and for her husband, Rob, who had survived a brain hemorrhage early in their marriage. Later came the Power Hour podcast and, after that, the book.\n\nIt is a moving story, and it is one person's. She was already a trainer and former professional dancer, far from a complete beginner at physical work. Fourteen weeks is also a short build for a first marathon, and increasing distance quickly raises the risk of injury, so it is not a training plan to copy.\n\nWhat the story fairly shows is narrower. During a period when much was outside her control, a regular hour gave her one thing she could decide for herself."
+   },
+   "image": "media/book-power-hour-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The hour is yours",
+    "ID": "book-power-hour-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Power Hour by Adrienne Herbert (2020), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-power-hour-1.m4a",
+   "secs": 200
+  },
+  {
+   "id": "book-power-hour-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "Build it small",
+   "hook": "An hour you repeat beats a heroic morning you try once.",
+   "year": "2020",
+   "added": "2026-12-27",
+   "tags": [
+    "habits",
+    "behavior change",
+    "psychology",
+    "morning routine",
+    "research"
+   ],
+   "sources": [
+    {
+     "title": "Could waking 60 minutes earlier get you through the day? (Irish Examiner)",
+     "url": "https://www.irishexaminer.com/lifestyle/healthandwellbeing/arid-40244702.html"
+    },
+    {
+     "title": "Introducing the power hour (Marie Claire)",
+     "url": "https://www.marieclaire.co.uk/life/health-fitness/power-hour-adrienne-herbert-725052"
+    },
+    {
+     "title": "How to form a habit (British Psychological Society)",
+     "url": "https://bps.org.uk/research-digest/how-form-habit"
+    },
+    {
+     "title": "How long does it take to form a habit? (UCL)",
+     "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+    }
+   ],
+   "lesson": "Make the first step tiny and obvious, and expect months rather than days. A missed morning is not a reason to quit.",
+   "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "Build it small",
+   "story": "The second idea is that the hour has to become ordinary. Herbert separates useful habits, which move you toward a goal, from powerful ones, whose effects build on each other over time. A walk is useful. A walk that leads to better sleep, which makes the next morning easier, is doing more.\n\nHer practical advice is friendly and familiar. Start with a small step, perhaps 20 minutes, and build from there. Set things out the night before so you are not making decisions while half asleep: shoes by the door, notebook on the table. Add friction to the habits that pull you off course, for instance by switching off phone notifications or leaving the phone outside the bedroom. If you miss a day, begin again the next one.\n\nThis works, the reasoning goes, because willpower is unreliable at dawn. A prepared cue and an easy first action do some of the work for you. Repeat them in the same setting and the behavior starts to need less argument.\n\nThe evidence here is stronger than for the magic of early mornings, but it is still limited. Studies support repetition in a stable context, yet the time needed varies hugely between people and tasks. Popular promises of a new habit in 21 days are not supported. Harder actions, such as exercise, tend to be tougher to make automatic than simple ones, such as drinking a glass of water.\n\nAlso, not everything worth doing should be automatic. Creative work and training need attention and change. Let the habit be showing up, and leave room inside the hour for what you do there to vary.",
+   "try": "Tonight, lay out what your first ten minutes need. Do only those ten minutes tomorrow.",
+   "anecdote": {
+    "title": "How long does a habit take?",
+    "fromBook": false,
+    "text": "You may have heard that a habit takes 21 days. A study led by Phillippa Lally at University College London, published in 2010, shows why that is too neat.\n\nThe researchers recruited 96 volunteers. Each picked a new daily behavior connected to eating, drinking or activity, and tied it to a regular cue, such as after breakfast. For 84 days they reported whether they had done it and how automatic it felt. Of the 96, 82 completed the study.\n\nThe figure that traveled around the world is 66 days, the average time it took to get close to peak automaticity. Behind that average was enormous spread, from 18 days to a predicted 254, which is longer than the study itself ran. The 66-day figure also comes from the participants whose results fitted the researchers' curve well. About half the group had not reached a level that would count as a habit by the end.\n\nOne finding is kind to anyone with a messy life. Missing a single opportunity made little real difference to the process. Missing many times was another matter.\n\nThe study was small, relied on people's own reports and looked at simple actions, not a full hour-long routine. So treat 66 as a rough marker rather than a deadline. If your new morning still takes effort after two months, that does not mean you are doing it wrong. It may just be a harder habit, or yours may be on the slower end."
+   },
+   "image": "media/book-power-hour-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Build it small",
+    "ID": "book-power-hour-2",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Power Hour by Adrienne Herbert (2020), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-power-hour-2.m4a",
+   "secs": 197
+  },
+  {
+   "id": "book-power-hour-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "Pay for it with an early night",
+   "hook": "An extra hour in the morning has to come from somewhere.",
+   "year": "2020",
+   "added": "2026-12-27",
+   "tags": [
+    "sleep",
+    "health",
+    "exercise",
+    "morning routine",
+    "chronotype"
+   ],
+   "sources": [
+    {
+     "title": "Introducing the power hour (Marie Claire)",
+     "url": "https://www.marieclaire.co.uk/life/health-fitness/power-hour-adrienne-herbert-725052"
+    },
+    {
+     "title": "Recommended amount of sleep for a healthy adult (AASM/SRS)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/"
+    },
+    {
+     "title": "COVID-19-mandated social restrictions unveil the impact of social time pressure on sleep (Scientific Reports, 2020)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7746700"
+    },
+    {
+     "title": "Every move counts towards better health (WHO)",
+     "url": "https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who"
+    },
+    {
+     "title": "Power Hour summary (Blinkist)",
+     "url": "https://www.blinkist.com/en/books/power-hour-en"
+    }
+   ],
+   "lesson": "Never fund a morning routine with lost sleep. Move the hour to another time if your body or your life needs it.",
+   "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "Pay for it with an early night",
+   "story": "Herbert gives movement and sleep their own chapters, and the two have to be read together. A Power Hour is meant to add energy. If it is carved out of the night, it takes energy away.\n\nOn movement, her message is broad: it does not have to mean hard training. Walking the dog, Pilates, lifting weights or stretching all count, and the morning is a handy time because nothing has yet had a chance to cancel it. Health agencies agree on the value of moving. The World Health Organization advises adults to get at least 150 to 300 minutes of moderate to vigorous activity a week, and it need not be done before sunrise.\n\nOn sleep, her advice is to make it a priority: go to bed early, keep screens out of the bedroom and skip late-night news. She suggests before 10 p.m. The exact bedtime matters less than the total. A joint statement from American sleep experts says adults should regularly get at least seven hours. Someone who sleeps at midnight and wakes at five to be productive falls well short.\n\nBodies also differ. Some people are built to wake early and others to stay up late, and that tendency shifts with age; teenagers and young adults often run late. Forcing a night owl into a dawn routine can leave them foggy and short of rest. Evening or lunchtime may serve them better.\n\nSo work backward. Choose the wake time, count at least seven hours back, then add time to fall asleep. If that bedtime is impossible with your shift, children or health, change the hour, not the sleep.",
+   "try": "Count back seven and a half hours from your wake time and set a bedtime reminder for tonight.",
+   "anecdote": {
+    "title": "When the alarms went quiet",
+    "fromBook": false,
+    "text": "In spring 2020, pandemic restrictions changed daily schedules almost overnight. Many people stopped commuting and could wake later. For sleep researchers, it was an unplanned experiment.\n\nA team including Till Roenneberg of Germany analyzed responses from 7,517 adults in 40 countries and compared sleep before and during the restrictions. The results appeared in Scientific Reports that year.\n\nWith looser schedules, people's sleep moved later, especially on workdays, when the midpoint of sleep shifted by about 50 minutes. Workday sleep grew by about 26 minutes, while free-day sleep fell slightly, as there was less to catch up on. The gap between workday and weekend timing, sometimes called social jetlag, narrowed. Use of alarm clocks on workdays dropped from 84 percent to 56 percent. The authors argued that alarms often work against the body clock rather than with it.\n\nThis does not mean that every early riser is harming themselves. The study relied on people's own memory and reports, took place during a stressful and unusual time, and was not designed to test morning routines. Respondents also may not represent everyone.\n\nIt does offer a useful warning. A lot of people were apparently being woken before their bodies were ready even before anyone suggested getting up an hour sooner. If you need an alarm to drag you out and you crash on weekends, adding a Power Hour at dawn may deepen the debt. Fix the sleep first, then decide where the hour goes."
+   },
+   "image": "media/book-power-hour-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Pay for it with an early night",
+    "ID": "book-power-hour-3",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Power Hour by Adrienne Herbert (2020), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-power-hour-3.m4a",
+   "secs": 220
+  },
+  {
+   "id": "book-power-hour-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "People and purpose",
+   "hook": "The hour is for you, but you are not living it alone.",
+   "year": "2020",
+   "added": "2026-12-27",
+   "tags": [
+    "relationships",
+    "purpose",
+    "social networks",
+    "happiness",
+    "research"
+   ],
+   "sources": [
+    {
+     "title": "Power Hour summary (Blinkist)",
+     "url": "https://www.blinkist.com/en/books/power-hour-en"
+    },
+    {
+     "title": "Meets: Adrienne Herbert (SheerLuxe)",
+     "url": "https://sheerluxe.com/life/sl-meets-adrienne-herbert-motivational-speaker-mentor-podcaster"
+    },
+    {
+     "title": "Dynamic spread of happiness in a large social network (BMJ, 2008)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2600606/"
+    },
+    {
+     "title": "Detecting implausible social network effects (BMJ, 2008)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2600605"
+    }
+   ],
+   "lesson": "Share the goal with someone who will cheer honestly, give the same back, and let the hour serve something you care about.",
+   "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "People and purpose",
+   "story": "A book about a solitary morning hour ends up spending a good deal of time on other people and on why you got up at all. Herbert argues that the people around us shape how we feel and what we attempt, and that a routine needs a reason bigger than the routine.\n\nOn people, the practical questions are simple. Who leaves you with more energy after you have seen them? Who would notice if you gave up on a goal? A running partner, a study group or a friend who asks how the writing is going can turn a private intention into something shared. Herbert's own project grew through conversation, with a podcast on which she interviews guests.\n\nOn purpose, she encourages readers to look at what they keep returning to, and at what stops them. Time, money and fear are the familiar barriers. The hour is offered as a small, low-cost way to test an interest before betting your job or savings on it. Twenty minutes on a business idea each morning will tell you whether you enjoy the dull parts too.\n\nThe limits are plain. Much of this rests on personal stories, including those of guests who succeeded, and we hear less from people who rose early, tried hard and got nowhere. Not everyone has a grand calling, and it is fine for the hour to hold something that is merely enjoyable. Nor should people be sorted only by how useful they are to your goals. Friends going through a bad patch may lower your energy. That can be exactly when you should show up.",
+   "try": "Tell one friend what you are using your hour for, and ask what they are working on.",
+   "anecdote": {
+    "title": "Is happiness catching?",
+    "fromBook": false,
+    "text": "In 2008 James Fowler and Nicholas Christakis published a striking analysis in the BMJ. They traced 4,739 people in the long-running Framingham Heart Study in Massachusetts from 1983 to 2003, using records of who was connected to whom.\n\nHappy people tended to cluster. A friend living within a mile who became happy was linked to about a 25 percent higher chance that a person was happy too, though the uncertainty around that number was wide. The pattern seemed to reach three steps out, to friends of friends of friends. Coworkers showed no significant effect. The finding made headlines around the world.\n\nThe same journal issue carried a challenge. Economists Ethan Cohen-Cole and Jason Fletcher used similar methods on data about American teenagers and found apparent network effects for acne, headaches and height. Friends cannot plausibly make each other taller. Once they accounted for shared school surroundings, those effects shrank and were no longer significant.\n\nThe problem is that friends are alike for many reasons. People choose others like themselves, and they share neighborhoods, events and pressures. Separating that from true contagion is very hard with observation alone, and Fowler and Christakis acknowledged that their data could not identify the mechanism.\n\nSo the sensible reading is that moods and habits may well pass between people, but the size of the effect is uncertain. You do not need a percentage to act on it. Spending time with people who encourage you, and being one of them, is a reasonable bet."
+   },
+   "image": "media/book-power-hour-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "People and purpose",
+    "ID": "book-power-hour-4",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Power Hour by Adrienne Herbert (2020), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-power-hour-4.m4a",
+   "secs": 174
+  },
+  {
    "id": "book-psychology-of-money-1",
    "type": "idea",
    "category": "Books",
@@ -19278,642 +20452,667 @@
    "secs": 184
   },
   {
-   "id": "space-sputnik-1957",
+   "id": "history-gutenberg-bible",
    "type": "text",
-   "category": "Space",
-   "title": "The Beep That Shook America",
-   "hook": "In 1957 a polished metal ball circled Earth, and you could hear it on the radio.",
-   "year": "1957\u20131958",
+   "category": "History",
+   "title": "The Bible That Came Off a Press",
+   "hook": "Around 1455, a shop in Mainz made books no scribe could match for speed.",
+   "year": "c. 1455",
    "added": "2026-12-27",
    "tags": [
-    "sputnik",
-    "space-race",
-    "explorer-1",
+    "gutenberg",
+    "printing",
+    "mainz",
+    "books",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "Morgan Library: The Invention of Printing",
+     "url": "https://www.themorgan.org/collections/works/gutenberg/invention-of-printing"
+    },
+    {
+     "title": "HISTORY: 7 Things You May Not Know About the Gutenberg Bible",
+     "url": "https://history.com/news/7-things-you-may-not-know-about-the-gutenberg-bible"
+    },
+    {
+     "title": "Library of Congress blog: The Man Behind the Bible",
+     "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/"
+    },
+    {
+     "title": "Library of Congress Information Bulletin: the Library's Gutenberg Bible",
+     "url": "https://loc.gov/loc/lcib/9621/bible.html"
+    }
+   ],
+   "lesson": "A breakthrough can change the world and still leave its maker broke. Building something is one job. Keeping control of it is another.",
+   "meta": {
+    "Story": "The Bible That Came Off a Press",
+    "ID": "history-gutenberg-bible",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/52002339/); Library of Congress (https://www.loc.gov/item/2025704881/); Library of Congress (https://www.loc.gov/item/52002339/); Library of Congress (https://www.loc.gov/item/2016817890/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/history-gutenberg-bible-0.jpg",
+     "caption": "The Library of Congress's vellum Gutenberg Bible, printed in Mainz around 1455.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/52002339/"
+     }
+    },
+    {
+     "src": "media/history-gutenberg-bible-1.jpg",
+     "caption": "A passage from the first printed Bible, reproduced on a British Museum postcard.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2025704881/"
+     }
+    },
+    {
+     "src": "media/history-gutenberg-bible-2.jpg",
+     "caption": "The opening of Genesis in the Library of Congress's copy.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/52002339/"
+     }
+    },
+    {
+     "src": "media/history-gutenberg-bible-3.jpg",
+     "caption": "\"The Printing Press,\" John W. Alexander's 1896 mural at the Library of Congress.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016817890/"
+     }
+    }
+   ],
+   "body": [
+    "Around 1455, something strange went on display in Germany. It was a set of sample pages from a Bible. The letters were sharp, black and remarkably even. No tired scribe had copied them by hand. A man named Johannes Gutenberg had printed them in the city of Mainz. A visitor who saw the sheets, the future Pope Pius II, wrote to a cardinal to praise how clean and correct they were.",
+    "Until then, a book in Europe was usually copied one letter at a time. A single large Bible could take a very long time to finish. Every new copy meant starting over, with fresh chances for mistakes. A skipped line or a wrong word could travel from one copy to the next. Books were slow to make and costly to own.",
+    "Gutenberg's answer was to break the page into pieces. He cast small metal letters, one character to a piece, and set them side by side into lines and columns. His set ran to about 270 different characters, with joined letters and abbreviations so the page would look like fine handwriting. When a page was done, the pieces could be sorted and used again.",
+    "Metal type was only part of it. The watery ink of scribes did not suit the job, so he used an oil-based ink. And to push paper against the type, he most likely used a screw press, a machine already familiar to winemakers and papermakers. None of these was enough alone. The achievement was making type, ink and press work together, page after page.",
+    "He was not the first person anywhere to print with metal type. A Korean book called the Jikji was printed that way in 1377. But Gutenberg's system spread through Europe and changed how knowledge moved there. Once a page was set in type, a shop could pull sheet after sheet from it, each one matching the last.",
+    "His great Bible was a huge undertaking. Most copies ran 1,286 pages, bound in two volumes. Historians estimate he made about 180 copies, most on paper and the rest on vellum, which is prepared animal skin. A single vellum copy took the skins of roughly 170 calves. Yet the printed pages still looked much like a manuscript. Initials and other decoration could be added by hand, so that each copy had a character of its own.",
+    "Then came the hard part. Gutenberg had borrowed heavily from a businessman named Johann Fust. In 1455, Fust sued to get his money back and won. Gutenberg had to give up printing equipment to him. Fust now had tools that Gutenberg had built his hopes on. The man behind one of the most famous books on Earth came out of the project in deep financial trouble.",
+    "Today only 49 copies are known to survive, and fewer than half are complete. The Library of Congress owns one on vellum, one of just three perfect vellum copies known. Congress voted to buy it in 1930. You can still see it in Washington, its black ink still dark on pages more than five centuries old. The shop's work outlasted the quarrel over who would be paid for it."
+   ],
+   "minutes": 2,
+   "audio": "media/history-gutenberg-bible.m4a",
+   "secs": 215
+  },
+  {
+   "id": "space-apollo-11-landing",
+   "type": "text",
+   "category": "Space",
+   "title": "Apollo 11: Seconds to Spare",
+   "hook": "Alarms were flashing and fuel was running low as Eagle searched for a place to land.",
+   "year": "1969",
+   "added": "2026-12-27",
+   "tags": [
+    "apollo-11",
+    "moon-landing",
     "nasa",
-    "cold-war"
+    "armstrong",
+    "aldrin"
    ],
    "sources": [
     {
-     "title": "NASA: 65 Years Ago, Sputnik Ushers in the Space Age",
-     "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age"
+     "title": "NASA: Apollo 11 Lunar Surface Journal, The First Lunar Landing",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html"
     },
     {
-     "title": "Scientific American: The Beep Heard Round the World",
-     "url": "https://www.scientificamerican.com/article/the-beep-heard-round-the/"
+     "title": "NASA: Apollo Expeditions to the Moon, chapter 11",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html"
     },
     {
-     "title": "NASA Science: 10 Things to Know About Explorer 1",
-     "url": "https://science.nasa.gov/missions/explorer/10-things-to-know-about-explorer-1-americas-first-satellite"
+     "title": "HISTORY: Armstrong walks on the moon",
+     "url": "https://www.history.com/this-day-in-history/July-20/armstrong-walks-on-moon"
     },
     {
-     "title": "US Senate: Sputnik Spurs Passage of the National Defense Education Act",
-     "url": "https://www.senate.gov/artandhistory/history/minute/Sputnik_Spurs_Passage_of_National_Defense_Education_Act.htm"
+     "title": "PBS NewsHour: Apollo 11's message of peace",
+     "url": "https://www.pbs.org/newshour/science/apollo-11-carried-a-message-of-peace-to-the-moon-but-neil-and-buzz-almost-forgot-to-leave-it-behind"
+    },
+    {
+     "title": "NASA JPL: Apollo 11 experiment still going",
+     "url": "https://www.jpl.nasa.gov/news/apollo-11-experiment-still-going-strong-after-35-years/"
     }
    ],
-   "lesson": "A shock can be useful. What matters is turning the alarm into steady work, such as building, teaching and trying again after a public failure.",
+   "lesson": "Alarms are not all equal. A team that has studied them in advance can tell which one means stop and which one means keep going.",
    "meta": {
-    "Story": "The Beep That Shook America",
-    "ID": "space-sputnik-1957",
+    "Story": "Apollo 11: Seconds to Spare",
+    "ID": "space-apollo-11-landing",
     "Version": "v1 \u00b7 Dec 27, 2026",
     "Type": "Article + gallery \u00b7 Space",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/9248168); NASA (https://images.nasa.gov/details/0100074); NASA (https://images.nasa.gov/details/6414024); NASA (https://images.nasa.gov/details/5800245)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
-   },
-   "gallery": [
-    {
-     "src": "media/space-sputnik-1957-0.jpg",
-     "caption": "Sputnik, the first artificial satellite, in an image from NASA's archive.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/9248168"
-     }
-    },
-    {
-     "src": "media/space-sputnik-1957-1.jpg",
-     "caption": "A Jupiter-C rocket carries Explorer 1 aloft, January 31, 1958.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/0100074"
-     }
-    },
-    {
-     "src": "media/space-sputnik-1957-2.jpg",
-     "caption": "Explorer 1 being fitted to its launch vehicle, January 1958.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/6414024"
-     }
-    },
-    {
-     "src": "media/space-sputnik-1957-3.jpg",
-     "caption": "Inside the blockhouse during the Explorer 1 launch.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/5800245"
-     }
-    }
-   ],
-   "body": [
-    "On the night of October 4, 1957, the world got a new moon, and people had built it. The Soviet Union had launched a polished metal ball from a remote site in Kazakhstan, the place now known as Baikonur. It weighed 184 pounds and circled Earth about once every 96 minutes. Its name was Sputnik.",
-    "It did not do much. It carried no scientific instruments. What it had was a radio, and the radio went beep, beep, beep. Amateur radio operators could tune in and hear it. It was a simple, steady chirp from overhead, and anyone with the right receiver could check for themselves that it was real. That small sound carried a large message. A rocket powerful enough to put a satellite into orbit was a serious machine, and it belonged to America's Cold War rival.",
-    "Many Americans had assumed their country led the world in technology. Now they had reason to wonder. A month later, on November 3, the Soviets launched Sputnik 2. It was far heavier, and it carried a dog named Laika.",
-    "The United States hurried to answer. On December 6, a Navy Vanguard rocket stood ready in Florida with a satellite only 6 inches across. It rose about 4 feet. Then it lost thrust, settled back onto the pad and exploded. The failure was painfully public. A country that had expected to lead had not managed to leave the ground.",
-    "Another team was already at work. An Army rocket group that included Wernher von Braun had a launcher, and the Jet Propulsion Laboratory at Caltech built the satellite. On the night of January 31, 1958, less than four months after Sputnik, Explorer 1 lifted off from Cape Canaveral. It weighed just 30 pounds, far less than Sputnik.",
-    "But Explorer 1 carried science. It had a cosmic ray detector, temperature sensors and instruments to register tiny bits of space dust. Its readings, together with those from a later satellite, Explorer 3, led to the discovery of a belt of radiation trapped around Earth. Today it is one of the Van Allen belts, named for the physicist James Van Allen.",
-    "Washington kept moving. On July 29, 1958, President Dwight Eisenhower signed the law creating NASA, a civilian space agency. It opened for business on October 1. Less than a year had passed since the first beep, and spaceflight now had a permanent home in the government.",
-    "Classrooms changed too. For years, bills to give federal money to education had stalled in Congress. Sputnik gave supporters a new argument: schooling was a matter of national defense. The National Defense Education Act of 1958 paid for low-cost college loans and pushed science, math and foreign languages.",
-    "Sputnik itself did not last long. Its batteries died after about three weeks, and in January 1958 it fell back and burned up. The beeping stopped. What it started did not. Within about a dozen years, Americans were walking on the Moon, carried there by the agency that a small, noisy ball had helped bring into being."
-   ],
-   "minutes": 2,
-   "audio": "media/space-sputnik-1957.m4a",
-   "secs": 171
-  },
-  {
-   "id": "chicago-sears-tower",
-   "type": "text",
-   "category": "Chicago",
-   "title": "Nine Tubes Into the Sky",
-   "hook": "Chicago's giant black tower stands up to the wind by being nine towers at once.",
-   "year": "1970\u20132009",
-   "added": "2026-12-27",
-   "tags": [
-    "sears-tower",
-    "willis-tower",
-    "fazlur-khan",
-    "skyscraper",
-    "chicago"
-   ],
-   "sources": [
-    {
-     "title": "AISC Modern Steel: A pioneer in bundled-tube design",
-     "url": "https://www.aisc.org/modernsteel/news/2023/may/a-pioneer-in-bundled-tube-design-iconic-willis-tower-turns-50/"
-    },
-    {
-     "title": "PBS Building Big: Sears Tower",
-     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/sears_tower.html"
-    },
-    {
-     "title": "CBS News Chicago: Willis Tower fast facts",
-     "url": "https://www.cbsnews.com/chicago/news/willis-tower-fast-facts"
-    },
-    {
-     "title": "Skydeck Chicago: Facts about The Ledge",
-     "url": "https://theskydeck.com/the-tower/facts-about-the-ledge"
-    }
-   ],
-   "lesson": "A better structure can beat more material. Before adding weight or effort, ask whether the parts could be arranged to support one another.",
-   "meta": {
-    "Story": "Nine Tubes Into the Sky",
-    "ID": "chicago-sears-tower",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Chicago",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2011634494/); Library of Congress (https://www.loc.gov/resource/highsm.15717/); Library of Congress (https://www.loc.gov/item/2011634501/); Library of Congress (https://www.loc.gov/resource/highsm.13537/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
-   },
-   "gallery": [
-    {
-     "src": "media/chicago-sears-tower-0.jpg",
-     "caption": "The Sears Tower, now Willis Tower, rising over the Chicago skyline.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011634494/"
-     }
-    },
-    {
-     "src": "media/chicago-sears-tower-1.jpg",
-     "caption": "An aerial view shows the tower's height above the city.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/resource/highsm.15717/"
-     }
-    },
-    {
-     "src": "media/chicago-sears-tower-2.jpg",
-     "caption": "The tower seen from a downtown park, its upper tubes stepping back.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011634501/"
-     }
-    },
-    {
-     "src": "media/chicago-sears-tower-3.jpg",
-     "caption": "Looking north past the tower toward the lakefront.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/resource/highsm.13537/"
-     }
-    }
-   ],
-   "body": [
-    "Chicago's tallest landmark is not really one tower. It is nine of them, standing shoulder to shoulder and holding each other up. From across the city you can see the trick: the great black shape steps inward as it climbs, as if some of its pieces simply stopped early. That is exactly what they did.",
-    "Sears, then a giant of American retail, wanted a huge new headquarters. Work began in 1970, and the building was finished in 1973. It rose 110 stories and 1,450 feet, a black steel frame wrapped in dark metal and more than 16,000 windows.",
-    "The hard part of a building that tall is not only holding up its own weight. It is the wind, pushing sideways all day, in a city famous for it. A very tall building behaves a little like a mast. If it sways too much, the people inside will feel it, and stiffening it the old way means piling on more and more steel.",
-    "The structural engineer Fazlur Khan had an elegant answer. A stiff tube, with strong columns around its outer walls, resists bending far better than an ordinary frame. Khan had used the idea before, including on the John Hancock Center. For Sears, he bundled nine square tubes together, each 75 feet on a side. Like a fistful of straws, they are stronger together than apart.",
-    "Then he let the tubes end at different heights. That broke up the force of the wind near the top. Even so, the top can drift about a foot in a strong wind, which is what a tower this size is designed to do. The plan also saved material. The tower used about 33 pounds of steel for each square foot, roughly half as much as the Empire State Building.",
-    "When it was done, it was the tallest building in the world. It held that title for more than 20 years, until the Petronas Towers in Malaysia passed it in the late 1990s, helped by their spires. That decorative detail started arguments about how a building's height should be measured, since the Chicago tower still had the higher roof at the time.",
-    "In 2009 the building got a new name. A tenant, the insurance broker Willis, gained the naming rights, and Sears Tower became Willis Tower. Plenty of Chicagoans still use the old one, and you will hear both names on the street.",
-    "That same summer, the Skydeck on the 103rd floor added The Ledge. These are glass boxes that stick out about 4.3 feet from the side of the building, roughly 1,353 feet above the ground. Visitors step out and look straight down past their own shoes. Each wall and floor is made of three layers of half-inch glass, and the boxes can be pulled back inside for cleaning.",
-    "The idea reportedly grew from something small: the forehead prints people left on the windows while trying to see down. Engineers gave them a better view. On a clear day, from up there, you can see four states."
-   ],
-   "minutes": 2,
-   "audio": "media/chicago-sears-tower.m4a",
-   "secs": 193
-  },
-  {
-   "id": "space-ingenuity-helicopter",
-   "type": "text",
-   "category": "Space",
-   "title": "The Little Helicopter on Mars",
-   "hook": "It was built to fly five times. It flew 72.",
-   "year": "2021\u20132024",
-   "added": "2026-12-27",
-   "tags": [
-    "ingenuity",
-    "mars",
-    "helicopter",
-    "perseverance",
-    "flight"
-   ],
-   "sources": [
-    {
-     "title": "NASA JPL: After Three Years on Mars, Ingenuity Helicopter Mission Ends",
-     "url": "https://www.jpl.nasa.gov/news/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/"
-    },
-    {
-     "title": "PBS NewsHour: NASA helicopter Ingenuity successfully flies on Mars",
-     "url": "https://www.pbs.org/newshour/science/nasa-helicopter-ingenuity-successfully-flies-on-mars"
-    },
-    {
-     "title": "NASA: First aircraft accident investigation on another world",
-     "url": "https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasa-performs-first-aircraft-accident-investigation-on-another-world/"
-    }
-   ],
-   "lesson": "A small test can prove far more than it was asked to. Start with a modest goal, then keep learning for as long as the thing keeps working.",
-   "meta": {
-    "Story": "The Little Helicopter on Mars",
-    "ID": "space-ingenuity-helicopter",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Space",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/PIA24547); NASA (https://images.nasa.gov/details/PIA24584); NASA (https://images.nasa.gov/details/PIA25881); NASA (https://images.nasa.gov/details/PIA26243)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
-   },
-   "gallery": [
-    {
-     "src": "media/space-ingenuity-helicopter-0.jpg",
-     "caption": "Ingenuity on the surface of Mars, seen by the Perseverance rover, April 2021.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA24547"
-     }
-    },
-    {
-     "src": "media/space-ingenuity-helicopter-1.jpg",
-     "caption": "Ingenuity photographs its own shadow during the first flight, April 19, 2021.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA24584"
-     }
-    },
-    {
-     "src": "media/space-ingenuity-helicopter-2.jpg",
-     "caption": "Ingenuity two years into its mission, seen by Perseverance in 2023.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA25881"
-     }
-    },
-    {
-     "src": "media/space-ingenuity-helicopter-3.jpg",
-     "caption": "The shadow of a damaged rotor blade after the final flight, January 2024.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA26243"
-     }
-    }
-   ],
-   "body": [
-    "On April 19, 2021, a machine weighing about 4 pounds lifted itself off the surface of Mars. It rose 10 feet, hovered, snapped a picture of its own shadow and settled back down. The whole flight lasted 39 seconds. It was a short hop by any normal measure. Yet no aircraft had ever made a powered, controlled flight on another planet.",
-    "It was called Ingenuity, and it had ridden to Mars attached to the belly of NASA's Perseverance rover, which landed in February 2021. Tucked aboard was a small piece of fabric from the Wright brothers' 1903 airplane, a nod to another short flight that mattered.",
-    "Flying there is hard. The air on Mars is only about 1 percent as thick as the air on Earth, so there is very little for a rotor to push against. Ingenuity's answer was to stay light and spin its blades fast, around 2,500 times a minute.",
-    "No one could steer it by hand. Mars was more than 170 million miles away that April. Engineers sent instructions, the helicopter flew by itself, and the team waited hours to find out how it had gone. An earlier try had been stopped by a software problem. This time the data showed success. The picture of a small shadow on the sand was enough to tell them that the machine had truly been off the ground.",
-    "The plan was modest: up to five test flights over 30 days, simply to show that it could be done. Then Ingenuity kept working. Each new flight taught engineers a little more about how a machine behaves in thin air, far from any mechanic. It went on to fly 72 times over almost three years, logging more than two hours in the air and traveling more than 14 times farther than planned.",
-    "It was not a smooth ride. It made three emergency landings, and no one could walk over to check on it or fix a part. It ran on parts you might not expect in space, including the kind of processor made for cellphones.",
-    "The end came on January 18, 2024. The team sent it on a short, straight up and down flight to check its position. Near the ground, contact was lost. It returned the next day, and then a picture showed the shadow of a damaged rotor blade.",
-    "NASA's later investigation pointed to the ground itself. Ingenuity steered partly by tracking features below it, and it was over smooth sand ripples with very little to see. It likely misjudged its speed, landed hard and broke its blades.",
-    "It will never fly again. But it was still able to send weather and test data to the rover. A project meant to answer one question, whether we can fly on Mars, answered it 72 times, and kept handing back lessons long after the original month was over. The most useful one may be how to build a better flyer. Engineers are now studying bigger machines that could follow."
-   ],
-   "minutes": 2,
-   "audio": "media/space-ingenuity-helicopter.m4a",
-   "secs": 172
-  },
-  {
-   "id": "med-typhoid-mary",
-   "type": "text",
-   "category": "Medicine",
-   "title": "The Cook Who Never Felt Sick",
-   "hook": "She felt perfectly well. Typhoid fever seemed to follow her from kitchen to kitchen.",
-   "year": "1906\u20131938",
-   "added": "2026-12-27",
-   "tags": [
-    "typhoid",
-    "mary-mallon",
-    "public-health",
-    "epidemiology",
-    "ethics"
-   ],
-   "sources": [
-    {
-     "title": "History.com: 10 Things You May Not Know About Typhoid Mary",
-     "url": "https://www.history.com/articles/10-things-you-may-not-know-about-typhoid-mary"
-    },
-    {
-     "title": "National Geographic: Typhoid Mary's tragic tale",
-     "url": "https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders"
-    },
-    {
-     "title": "Library of Congress: The Evening World, April 1, 1907",
-     "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
-    },
-    {
-     "title": "Library of Congress: New-York Tribune, July 4, 1909",
-     "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
-    }
-   ],
-   "lesson": "Someone can cause harm without knowing it or feeling it. Protecting others is necessary, and so is treating that person fairly and giving them a real way to live.",
-   "meta": {
-    "Story": "The Cook Who Never Felt Sick",
-    "ID": "med-typhoid-mary",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Medicine",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/2017678722/); Library of Congress (https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3); Library of Congress (https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47); Library of Congress (https://www.loc.gov/resource/hec.09986/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
-   },
-   "gallery": [
-    {
-     "src": "media/med-typhoid-mary-0.jpg",
-     "caption": "A US Public Health Service chart shows how typhoid spreads, including through germ carriers.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2017678722/"
-     }
-    },
-    {
-     "src": "media/med-typhoid-mary-1.jpg",
-     "caption": "April 1907: The Evening World reports a cook held as a \"typhoid factory,\" misnaming her.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/resource/sn83030193/1907-04-01/ed-1/?sp=3"
-     }
-    },
-    {
-     "src": "media/med-typhoid-mary-2.jpg",
-     "caption": "In 1909 the New-York Tribune asked how many healthy carriers were walking the city.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/resource/sn83030214/1909-07-04/ed-1/?sp=47"
-     }
-    },
-    {
-     "src": "media/med-typhoid-mary-3.jpg",
-     "caption": "A worker prepares typhoid vaccine at the US Army Medical School.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/resource/hec.09986/"
-     }
-    }
-   ],
-   "body": [
-    "In the summer of 1906, typhoid fever struck a rented house in Oyster Bay, a comfortable corner of Long Island. Six of the 11 people there fell ill. Typhoid usually spread through dirty water or food, and this was not where people expected to find it. A wealthy summer house did not seem like the place for a disease linked with filth.",
-    "George Soper, a sanitary engineer, was hired to find the source. He checked the obvious suspects, one possible source after another. Then his attention turned to someone who had left: the cook. Her name was Mary Mallon, an Irish immigrant in her thirties. She had arrived in America as a teenager and built a good career cooking for wealthy families.",
-    "Soper traced her earlier jobs. Typhoid had appeared in seven households that had employed her since 1900. Twenty-two people had become sick, and one girl had died. Yet Mallon had never seemed ill. He believed she was a healthy carrier, a person who carries the germ and passes it on without symptoms. That idea was still new to most people, and to Mallon it made no sense at all.",
-    "To her, the accusation sounded absurd and insulting. A stranger was telling a healthy working woman that she was making people sick, and asking for samples of her body waste. She refused, fiercely. In 1907 the city took her by force, with Dr. S. Josephine Baker and police officers. Tests showed that she did carry typhoid bacteria.",
-    "She was moved to a small house on North Brother Island, in the East River. The name Typhoid Mary soon followed her, and it stuck. She had been charged with no crime, and she had no trial. In 1909 she sued for her freedom and lost. In 1910 a new health commissioner let her go, on her promise to stop cooking.",
-    "She did not keep it. Cooking was her skill and her living, and other work paid poorly. In 1915 typhoid broke out at Sloane Maternity Hospital in Manhattan, infecting 25 people and killing two. The cook, calling herself Mary Brown, was Mallon. This time she was sent back to the island for good. She died there in 1938, having spent about 26 years confined.",
-    "Her return to cooking put people in real danger. But the treatment was uneven. By the time she died, officials knew of more than 400 other healthy carriers in New York, and none had been locked away like her. She was a single immigrant woman with little power, and her name became an insult.",
-    "Her case helped show that a person can look completely well and still spread disease. It also left a harder question that every outbreak brings back: how do you protect everyone without giving up on the one? A fair answer takes more than a locked door. It takes explaining the risk, offering a way to earn a living and treating a carrier as a person, not a threat with a nickname."
-   ],
-   "minutes": 2,
-   "audio": "media/med-typhoid-mary.m4a",
-   "secs": 192
-  },
-  {
-   "id": "animal-ham-space-chimp",
-   "type": "text",
-   "category": "Animals",
-   "title": "The Chimp Who Flew Before Shepard",
-   "hook": "In 1961 a young chimpanzee rode a rocket, and kept doing his job when things broke.",
-   "year": "1961",
-   "added": "2026-12-27",
-   "tags": [
-    "ham",
-    "chimpanzee",
-    "mercury",
-    "spaceflight",
-    "animals"
-   ],
-   "sources": [
-    {
-     "title": "NASA History: This New Ocean, MR-2: Ham Paves the Way",
-     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm"
-    },
-    {
-     "title": "Smithsonian Air & Space: Ham the Astrochimp",
-     "url": "https://www.smithsonianmag.com/air-space-magazine/ham-the-astrochimp-140718786/"
-    },
-    {
-     "title": "NASA Image Library: Liftoff of Mercury-Redstone 2",
-     "url": "https://images.nasa.gov/details/s63-22731"
-    }
-   ],
-   "lesson": "Ham's flight helped keep people safe, but he did not choose it. Progress can deserve pride and still ask us to be honest about who paid for it.",
-   "meta": {
-    "Story": "The Chimp Who Flew Before Shepard",
-    "ID": "animal-ham-space-chimp",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Animals",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/S63-18198); NASA (https://images.nasa.gov/details/g61-00337); NASA (https://images.nasa.gov/details/s63-22731); NASA (https://images.nasa.gov/details/S61-00199)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
-   },
-   "gallery": [
-    {
-     "src": "media/animal-ham-space-chimp-0.jpg",
-     "caption": "Ham reaches for a treat after his recovery from the Atlantic, January 1961.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/S63-18198"
-     }
-    },
-    {
-     "src": "media/animal-ham-space-chimp-1.jpg",
-     "caption": "Ham during preflight activity before his Mercury-Redstone flight.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/g61-00337"
-     }
-    },
-    {
-     "src": "media/animal-ham-space-chimp-2.jpg",
-     "caption": "Mercury-Redstone 2 lifts off with Ham aboard, January 31, 1961.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/s63-22731"
-     }
-    },
-    {
-     "src": "media/animal-ham-space-chimp-3.jpg",
-     "caption": "Recovery crew aboard USS Donner remove Ham from the capsule.",
-     "credit": {
-      "label": "NASA",
-      "url": "https://images.nasa.gov/details/S61-00199"
-     }
-    }
-   ],
-   "body": [
-    "Before an American astronaut rode a rocket, a 37-pound chimpanzee did it first. On January 31, 1961, he was strapped into a small couch, sealed into a Mercury capsule at Cape Canaveral and fired into the sky. NASA needed to know whether a living creature could still think and act up there. No American had yet flown in space, and nobody could say for sure how a mind would hold up without weight.",
-    "He had been born in Cameroon and brought to the United States. At the start he was often called Number 65. The name Ham came from the Holloman aeromedical laboratory in New Mexico, where he was trained. He and five other chimpanzees were then sent to the Cape, and by late January they had completed more than two dozen practice sessions there. Ham was picked the day before the launch.",
-    "His job was to pull levers when lights came on. A correct response earned banana pellets or spared him a mild electric shock. That was the test: if he could still do it while weightless, a human pilot probably could work too. A rider who only sat still would prove that a body could survive, but not that a pilot could fly.",
-    "The countdown dragged on for hours, with a balky piece of electronics overheating. Then the flight went wrong in several ways. The rocket climbed faster and higher than planned. A valve shook open and the capsule's air pressure dropped, though Ham was protected inside his sealed couch. He reached 157 miles instead of 115, and about 5,857 miles an hour. On the way down he was squeezed by nearly 15 times the force of gravity.",
-    "Through it all, he worked the levers. He missed only twice in about 50 tries on one of them, and was perfect on the other. His reactions were nearly as quick as on the ground. He had spent about six and a half minutes weightless, longer than planned, and it had not stopped him from doing what he had learned.",
-    "Then came the water. The capsule splashed down more than 130 miles past its target. It was punctured, tipped over and began taking on seawater. By the time helicopters picked it up, it held about 800 pounds of it. When the hatch finally opened, Ham seemed to be in good shape, and he accepted an apple.",
-    "Later, when shown a spacecraft again, he wanted nothing to do with it. Who could blame him?",
-    "The problems sent engineers back to fix the rocket and the capsule, and they were not yet satisfied that the booster was ready to carry a person. In May, Alan Shepard made his own short flight. Ham moved to the National Zoo in Washington in 1963, and in 1980 to the North Carolina Zoo, where he could live with other chimpanzees. He died in 1983. He never knew why he had gone, but the people who followed him into space flew a little safer for it."
-   ],
-   "minutes": 2,
-   "audio": "media/animal-ham-space-chimp.m4a",
-   "secs": 165
-  },
-  {
-   "id": "ocean-uss-monitor",
-   "type": "text",
-   "category": "Oceans",
-   "title": "The Iron Ship That Vanished",
-   "hook": "It fought one famous battle, sank within a year and stayed lost for over a century.",
-   "year": "1862\u20132002",
-   "added": "2026-12-27",
-   "tags": [
-    "uss-monitor",
-    "shipwreck",
-    "civil-war",
-    "ironclad",
-    "ocean"
-   ],
-   "sources": [
-    {
-     "title": "US Naval History and Heritage Command: Monitor",
-     "url": "https://history.navy.mil/research/histories/ship-histories/danfs/m/monitor-i.html"
-    },
-    {
-     "title": "NOAA Sanctuaries: The USS Monitor, a feat of naval ingenuity",
-     "url": "https://sanctuaries.noaa.gov/news/dec17/uss-monitor-feat-of-naval-ingenuity-and-national-marine-sanctuary.html"
-    },
-    {
-     "title": "North Carolina DNCR: USS Monitor sank",
-     "url": "https://www.dncr.nc.gov/blog/2016/12/31/uss-monitor-sank"
-    }
-   ],
-   "lesson": "A bold design can be brilliant for one job and fragile in another. Ask not only whether something works, but where it will have to work.",
-   "meta": {
-    "Story": "The Iron Ship That Vanished",
-    "ID": "ocean-uss-monitor",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Oceans",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Library of Congress (https://www.loc.gov/item/90710608/); Library of Congress (https://www.loc.gov/item/2011647352/); Library of Congress (https://www.loc.gov/item/2011646197/); Library of Congress (https://www.loc.gov/item/2012647349/)",
-    "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
-   },
-   "gallery": [
-    {
-     "src": "media/ocean-uss-monitor-0.jpg",
-     "caption": "A period print shows the Monitor, left, battling the armored Virginia in March 1862.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/90710608/"
-     }
-    },
-    {
-     "src": "media/ocean-uss-monitor-1.jpg",
-     "caption": "Officers beside the Monitor's turret on the James River, 1862.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011647352/"
-     }
-    },
-    {
-     "src": "media/ocean-uss-monitor-2.jpg",
-     "caption": "Members of the Monitor's crew at Hampton Roads, 1862.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2011646197/"
-     }
-    },
-    {
-     "src": "media/ocean-uss-monitor-3.jpg",
-     "caption": "Another print of the first battle between iron warships.",
-     "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2012647349/"
-     }
-    }
-   ],
-   "body": [
-    "In March 1862, sailors at Hampton Roads, Virginia, saw something that hardly looked like a ship. It was low, dark and flat, and it looked more like a raft than a warship. Nothing about it matched the tall wooden ships around it. Its deck sat barely above the water. In the middle stood a round iron box. The press called it a cheese box, and it was about to change how navies fought.",
-    "The Civil War was in its first year, and the Confederacy had covered the hull of a former Union frigate, the Merrimack, with iron armor and renamed it Virginia. Iron armor could shrug off shots that would tear through oak. Wooden warships were in serious trouble. The Union needed an armored answer, fast.",
-    "The Swedish-born inventor John Ericsson had one. His design was strange. Nearly everything sat below the waterline, leaving little for an enemy to hit. On top was a turret, built of eight layers of inch-thick iron, holding two big guns. Instead of turning the whole ship to aim, the crew turned the turret. Builders finished in 98 days, inside the tight deadline of 100 that Ericsson had been given. It ran entirely on steam, with no sails at all.",
-    "The new ship was called Monitor. It arrived just in time. On March 8, Virginia destroyed Union wooden ships. The next morning, Monitor was waiting. The two ironclads pounded each other for about four hours. Shot after shot bounced away. Neither sank the other, and Virginia finally withdrew. It was the first battle between ironclads. Navies around the world now had a clear sign that the age of wooden warships was ending.",
-    "Monitor was made for calm, sheltered water. The open ocean was another matter. At the end of December 1862, it was being towed south when a storm caught it off Cape Hatteras. The low deck that protected it in battle let the sea wash over it. It foundered shortly after midnight on December 31. Sixteen of its 62 men died. The other 46 were rescued in the storm.",
-    "For more than a century, nobody knew exactly where it lay. In 1973 a research team from Duke University, the state of North Carolina and MIT found the wreck, upside down in about 240 feet of water. In 1975 the site became the first National Marine Sanctuary in the United States.",
-    "The sea had been hard on the iron, so rather than try to lift the whole wreck, divers and engineers went after key pieces. NOAA, the federal ocean agency, watches over the site. They raised the steam engine in 2001. In 2002, the famous turret broke the surface for the first time in 140 years. It went to The Mariners' Museum in Newport News, Virginia, not far from where it fought.",
-    "A ship that served for less than a year left behind an idea that lasted: put the guns in an armored, turning turret."
-   ],
-   "minutes": 2,
-   "audio": "media/ocean-uss-monitor.m4a",
-   "secs": 192
-  },
-  {
-   "id": "prehistoric-doggerland",
-   "type": "text",
-   "category": "Prehistoric",
-   "title": "The Land Under the North Sea",
-   "hook": "A fishing net hauled up a lump of peat. Inside was a hunter's barbed point.",
-   "year": "c. 12,000\u20135000 BC",
-   "added": "2026-12-27",
-   "tags": [
-    "doggerland",
-    "north-sea",
-    "mesolithic",
-    "sea-level",
-    "archaeology"
-   ],
-   "sources": [
-    {
-     "title": "Archaeology Magazine: Mapping a Vanished Landscape",
-     "url": "https://archaeology.org/issues/march-april-2022/letters-from/doggerland-mesolithic-submerged-landscape/"
-    },
-    {
-     "title": "Lowestoft Journal: Pointer to a land link with the continent",
-     "url": "https://www.lowestoftjournal.co.uk/news/22918177.pointer-land-link-continent/"
-    },
-    {
-     "title": "Smithsonian Magazine: Tiny islands may have survived tsunami",
-     "url": "https://www.smithsonianmag.com/smart-news/tiny-islands-survived-tsunami-almost-separated-britain-europe-study-finds-180976430/"
-    }
-   ],
-   "lesson": "One odd object can point to a whole missing world. When something does not fit what you believe, keep it and test it before explaining it away.",
-   "meta": {
-    "Story": "The Land Under the North Sea",
-    "ID": "prehistoric-doggerland",
-    "Version": "v1 \u00b7 Dec 27, 2026",
-    "Type": "Article + gallery \u00b7 Prehistoric",
-    "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/iss065e083895); NASA (https://images.nasa.gov/details/GSFC_20171208_Archive_e001772); Library of Congress (https://www.loc.gov/item/2002696973/); NASA (https://images.nasa.gov/details/iss063e002730)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/as11-40-5877); NASA (https://images.nasa.gov/details/as11-44-6581); NASA (https://images.nasa.gov/details/as11-40-5927); NASA (https://images.nasa.gov/details/as11-40-5948)",
     "Research": "Written by Claude research agents; independently fact-checked",
     "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
    },
    "gallery": [
     {
-     "src": "media/prehistoric-doggerland-0.jpg",
-     "caption": "Sunglint on the sea between England and the Low Countries, where dry land once stretched.",
+     "src": "media/space-apollo-11-landing-0.jpg",
+     "caption": "An astronaut's bootprint in the lunar soil, July 20, 1969.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/iss065e083895"
+      "url": "https://images.nasa.gov/details/as11-40-5877"
      }
     },
     {
-     "src": "media/prehistoric-doggerland-1.jpg",
-     "caption": "Great Britain and Ireland from space, March 2012.",
+     "src": "media/space-apollo-11-landing-1.jpg",
+     "caption": "The lunar module Eagle in flight, seen from the command ship.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001772"
+      "url": "https://images.nasa.gov/details/as11-44-6581"
      }
     },
     {
-     "src": "media/prehistoric-doggerland-2.jpg",
-     "caption": "Lowestoft harbor around the 1890s. The Colinda was a Lowestoft trawler.",
+     "src": "media/space-apollo-11-landing-2.jpg",
+     "caption": "Aldrin unpacks experiments from Eagle's descent stage.",
      "credit": {
-      "label": "Library of Congress",
-      "url": "https://www.loc.gov/item/2002696973/"
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/as11-40-5927"
      }
     },
     {
-     "src": "media/prehistoric-doggerland-3.jpg",
-     "caption": "The low, watery Dutch coast from the space station, April 2020.",
+     "src": "media/space-apollo-11-landing-3.jpg",
+     "caption": "Experiments set out on the Sea of Tranquility, with Eagle behind.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/iss063e002730"
+      "url": "https://images.nasa.gov/details/as11-40-5948"
      }
     }
    ],
    "body": [
-    "In September 1931, a fishing boat from Lowestoft called the Colinda was trawling the North Sea, about 25 miles off the coast of Norfolk. Up came a lump of peat from around 120 feet down. It held a surprise: a slim, barbed point about 8 and a half inches long, made of antler or bone. Skipper Pilgrim Lockwood found it when his shovel struck something hard in the peat, and it later made its way to a museum in Norwich.",
-    "A harpoon or spear point at the bottom of the sea could easily be explained away. Perhaps some ancient fisher had dropped it from a boat far from shore, and that was the first guess. The peat told a different story. The following year, scientists studied it. The pollen and other traces showed it had formed in fresh water, not on the sea floor. This patch of seabed had once been land, with marshes where someone could walk, hunt and lose a weapon.",
-    "Radiocarbon dating has since placed the point deep in the Stone Age, roughly 14,000 years ago. Fishermen kept hauling up more odd things in their nets, including bones and stone tools. The sea floor was not empty. It was keeping a record, scattered and jumbled, of people nobody had written about.",
-    "In the late 1990s the archaeologist Bryony Coles gave the lost country a name: Doggerland, after the Dogger Bank, a shallow stretch of the North Sea. It once joined Britain to mainland Europe. You could have walked from one to the other, and people surely did. This was not just a narrow bridge to cross. It was a wide country with its own coasts and wetlands.",
-    "Then came a new way to see it. Oil and gas companies had bounced sound waves through the seabed while searching for fuel. Archaeologists borrowed that data and found the outlines of hills, valleys and rivers buried under the mud. The mapped landscape covers more than 17,000 square miles.",
-    "It drowned because the world was warming after the last Ice Age. Melting ice raised the oceans, century after century. The change was slow by the measure of one life, yet families would have heard stories of places their grandparents knew that were now under water. By about 9,000 years ago, Doggerland had shrunk to a scatter of islands.",
-    "Around 8,200 years ago came a shock. A huge underwater landslide off Norway, called the Storegga slide, sent a tsunami across the North Sea. It may have killed many people. It was long suspected of finishing Doggerland. A 2020 study argued that some islands survived the wave, and that the steadily rising sea was what finally took them. By about 7,000 years ago, the land was gone.",
-    "Traces still surface. In the Netherlands, sand pumped from the seabed to protect beaches has brought ancient tools and barbed points ashore. Walkers pick them up, a reminder of how much is still down there. The next chapter of this lost world might be lying at someone's feet."
+    "On July 20, 1969, with two men descending toward the Moon, the computer on their spacecraft raised an alarm. The code was 1202. Neil Armstrong and Buzz Aldrin were inside the lunar module, Eagle, and the ground was coming up. Michael Collins circled overhead in the command ship. There was no runway below, no one to help, and very little room for a mistake.",
+    "The number meant the computer had more work than it could finish in time. That sounds like a reason to quit. But the computer was built to drop less urgent jobs and keep doing the vital ones. In Houston, guidance officer Steve Bales and his support team judged that the landing was not in danger. The answer went up: go.",
+    "Then it happened again. Another overflow code, 1201, appeared, along with more alarms. Each time, Houston said to continue. The people on the ground had to decide in seconds, while the lander kept falling toward the surface. A wrong call one way could have ended the attempt for nothing. A wrong call the other way could have cost two lives.",
+    "There was a second problem, and it was outside the window. The automatic system was steering Eagle toward a large crater ringed with boulders. Armstrong took over and flew by hand, skimming past the rocks in search of smoother ground. That used extra time, and time meant fuel. There was no extra fuel to be had and no way to circle back for another try.",
+    "Mission Control began counting down what was left. Shortly before touchdown came the call: 30 seconds. Later analysis showed a low-fuel sensor had tripped early, so there was somewhat more in the tanks. The crew and controllers did not know that then. At last Armstrong's voice came through: \"Houston, Tranquility Base here. The Eagle has landed.\"",
+    "Hours later, at about 10:56 p.m. Eastern time, Armstrong stepped off the ladder. \"That's one small step for man, one giant leap for mankind,\" listeners heard. He later said he meant \"a man.\" Aldrin soon joined him. Hundreds of millions of people watched the grainy television pictures.",
+    "The two worked quickly. They planted a flag, gathered rocks and set out experiments, moving through a gray landscape under a black sky. When they left, much of their gear stayed behind. A plaque on Eagle's lower stage reads in part, \"We came in peace for all mankind.\" A small silicon disc carried messages from leaders around the world. They also brought mementos honoring astronauts and cosmonauts who had died, along with a tiny gold olive branch.",
+    "One item is still working. It is a panel of 100 small prisms that bounces light back the way it came. It needs no power. Observatories on Earth fire lasers at it and time the return, measuring the distance to the Moon to within about an inch. More than half a century later, long after the alarms went quiet, that small panel is still answering."
    ],
    "minutes": 2,
-   "audio": "media/prehistoric-doggerland.m4a",
+   "audio": "media/space-apollo-11-landing.m4a",
    "secs": 162
+  },
+  {
+   "id": "chicago-pile-1",
+   "type": "text",
+   "category": "Chicago",
+   "title": "The Reactor Under the Bleachers",
+   "hook": "Under a college football stand, a pile of black bricks began a chain reaction.",
+   "year": "1942",
+   "added": "2026-12-27",
+   "tags": [
+    "chicago",
+    "fermi",
+    "nuclear",
+    "manhattan-project",
+    "university-of-chicago"
+   ],
+   "sources": [
+    {
+     "title": "U.S. Department of Energy: The First Reactor",
+     "url": "https://www.energy.gov/ne/articles/first-reactor"
+    },
+    {
+     "title": "University of Chicago News: The first nuclear reactor, explained",
+     "url": "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained"
+    },
+    {
+     "title": "Argonne National Laboratory: 7 things about the first reactor",
+     "url": "https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor"
+    },
+    {
+     "title": "Library of Congress: B Reactor, Historic American Engineering Record",
+     "url": "https://www.loc.gov/item/wa0703/"
+    }
+   ],
+   "lesson": "Careful preparation makes room for bold steps. The team went forward slowly, with more than one way to stop.",
+   "meta": {
+    "Story": "The Reactor Under the Bleachers",
+    "ID": "chicago-pile-1",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Chicago",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/); Library of Congress (https://www.loc.gov/item/wa0703/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/chicago-pile-1-0.jpg",
+     "caption": "Workers stack a graphite reactor core at Hanford, about 1944, a larger successor to Chicago's pile.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    },
+    {
+     "src": "media/chicago-pile-1-1.jpg",
+     "caption": "A 1945 cutaway view of the graphite pile inside Hanford's B Reactor.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    },
+    {
+     "src": "media/chicago-pile-1-2.jpg",
+     "caption": "The front face of a Hanford reactor, 1945, with its rows of process tubes.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    },
+    {
+     "src": "media/chicago-pile-1-3.jpg",
+     "caption": "A Hanford reactor control panel, 1945, where one operator set the rods.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/wa0703/"
+     }
+    }
+   ],
+   "body": [
+    "On December 2, 1942, one of the most important experiments of the century took place in a squash court. The court sat beneath the west stands of Stagg Field, the old football stadium at the University of Chicago. Outside, the city went about its wartime business. It was an odd place for such work, a room meant for a game, in the middle of a large city. Inside, a team led by the Italian physicist Enrico Fermi was trying to do something no one had done.",
+    "Before them stood a great stack of black graphite blocks with uranium set inside. It rose about 20 feet, in 57 layers. All told, it held some 380 tons of graphite and 22,000 uranium slugs. Workers had raised it in a matter of weeks. They called it simply the pile, because that is what it looked like: layer upon layer of blocks, stacked into a great rounded mound.",
+    "The idea was a chain reaction. When a uranium atom splits, it releases neutrons, which can split more atoms. Graphite slows the neutrons so they are more likely to do it. One split could lead to another, and that to more, each releasing energy. The question was whether the reaction could keep itself going, and whether people could control it. Theory said it should. No one had yet shown that it would.",
+    "Control came from rods that soaked up neutrons. With the rods in, the pile stayed quiet. Pull them out a little and the activity rose. The team also had backups. An emergency rod was ready to drop, held by a rope that a man could cut with an axe. Another group stood ready to flood the pile with a solution that would stop the reaction.",
+    "Fermi moved patiently. Each time a rod came out a little farther, he checked the instruments and compared them with what he expected before going on. The room waited. Then, in the afternoon, the neutron count kept climbing on its own. The pile had gone critical. It was the first controlled, self-sustaining nuclear chain reaction. It did not explode or glow. The signs were on the dials. For everyone watching, a line of readings had just turned an idea into a fact.",
+    "After about 28 minutes, the control rod went back in, at 3:53 p.m. Eugene Wigner produced a bottle of Chianti, and most of those present signed its label. The team numbered 49 people, including one woman, Leona Woods.",
+    "The news had to travel in secret. Arthur Compton telephoned a fellow leader of the war research effort, James Conant, and said, \"The Italian navigator has landed in the New World.\" Conant asked, \"How were the natives?\" It was a way of asking how things had gone without saying anything a stranger on the line could follow.",
+    "The pile was soon taken apart and moved outside the city, and far larger reactors rose at places like Hanford, Washington. The squash court and stands are gone now. A bronze sculpture by Henry Moore, called Nuclear Energy, marks the spot on Ellis Avenue, dedicated exactly 25 years after that quiet afternoon. People walking past on their way to the library cross ground where the atomic age began under a set of bleachers."
+   ],
+   "minutes": 2,
+   "audio": "media/chicago-pile-1.m4a",
+   "secs": 180
+  },
+  {
+   "id": "med-roentgen-xray",
+   "type": "text",
+   "category": "Medicine",
+   "title": "The Glow Across the Room",
+   "hook": "A screen lit up where nothing should have. Weeks later, we could see inside ourselves.",
+   "year": "1895\u20131901",
+   "added": "2026-12-27",
+   "tags": [
+    "x-rays",
+    "roentgen",
+    "radiation",
+    "medical-discovery",
+    "nobel"
+   ],
+   "sources": [
+    {
+     "title": "Linda Hall Library: Wilhelm R\u00f6ntgen",
+     "url": "https://lindahall.org/about/news/scientist-of-the-day/wilhelm-rontgen-2"
+    },
+    {
+     "title": "HISTORY: German scientist discovers X-rays",
+     "url": "https://www.history.com/this-day-in-history/november-8/german-scientist-discovers-x-rays"
+    },
+    {
+     "title": "PubMed Central: early X-ray use and injuries",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/3520298"
+    }
+   ],
+   "lesson": "A new tool can spread faster than the knowledge of its dangers. Enthusiasm is not the same as safety.",
+   "meta": {
+    "Story": "The Glow Across the Room",
+    "ID": "med-roentgen-xray",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Medicine",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/92519048/); Library of Congress (https://www.loc.gov/item/2007680190/); Library of Congress (https://www.loc.gov/item/2022631910/); Library of Congress (https://www.loc.gov/item/2006685434/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "gallery": [
+    {
+     "src": "media/med-roentgen-xray-0.jpg",
+     "caption": "X-ray of anatomist Albert von K\u00f6lliker's hand, made by R\u00f6ntgen in January 1896.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/92519048/"
+     }
+    },
+    {
+     "src": "media/med-roentgen-xray-1.jpg",
+     "caption": "\"Look pleasant, please\": an 1896 cartoon about R\u00f6ntgen's new photography.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2007680190/"
+     }
+    },
+    {
+     "src": "media/med-roentgen-xray-2.jpg",
+     "caption": "A comic stereo card, \"Our Latest in X Rays,\" plays with the craze.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2022631910/"
+     }
+    },
+    {
+     "src": "media/med-roentgen-xray-3.jpg",
+     "caption": "A novelty \"X-Ray Photo\" card from the 1890s, pairing a woman with a skeleton view.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2006685434/"
+     }
+    }
+   ],
+   "body": [
+    "On the evening of November 8, 1895, a German physicist named Wilhelm R\u00f6ntgen saw something glow where nothing should have. He was working with a glass tube that fired electric discharges, and he had covered it with cardboard. Yet across the room, a screen coated with a fluorescent chemical began to shine. The cardboard should have kept any light from the tube out of the room.",
+    "Something invisible was getting out of the covered tube and crossing the room. R\u00f6ntgen did not know what it was. So he gave it the name scientists use for an unknown: X. A less careful person might have shrugged and moved on. He stayed with the puzzle.",
+    "He tested it carefully over the following weeks. The rays passed through paper and other materials, but some things blocked them more than others. On December 22, he aimed them at his wife's hand. The picture showed her bones, ghostly and clear, with her ring around one finger. It was a startling thing to see. The inside of a living body had appeared on a plate without anyone cutting it open.",
+    "On December 28, R\u00f6ntgen submitted a short paper about \"a new kind of rays.\" The news moved fast. In January 1896 he made an image of the hand of a colleague, the anatomist Albert von K\u00f6lliker, in front of an audience. K\u00f6lliker proposed calling them R\u00f6ntgen rays, and the room cheered.",
+    "Doctors and experimenters grabbed the idea almost at once. A dental X-ray was taken only about two weeks after the announcement, with an exposure of 25 minutes. By 1897, the rays were being used to help care for wounded soldiers. Surgeons could look for a bullet or a broken bone before picking up a knife. For a doctor, that was the difference between searching blindly and knowing where to go. Entertainers and cartoonists seized on them too.",
+    "But nobody yet understood what the rays did to living tissue. People sat under them for long stretches, because early pictures could need long exposures. The rays could not be seen or felt as they passed, so there was nothing to warn anyone to stop. In 1896, one experimenter at Vanderbilt lost a patch of hair about three weeks after an hour-long exposure. Others suffered burns and skin damage, sometimes showing up long after the exposure, which made the cause easy to miss. A later review counted 88 published injuries, 55 of them from 1896 alone.",
+    "Some paid far more. Clarence Dally, who worked with Thomas Edison's X-ray equipment, suffered terrible damage from heavy exposure and died of cancer in 1904.",
+    "In 1901, R\u00f6ntgen received the very first Nobel Prize in physics. His discovery remains one of medicine's most useful tools. Hospitals around the world rely on X-ray images every day. Today we use them with shields, short exposures and dose limits, lessons learned the hard way by the people who first looked inside. The same glow that surprised one man in a dark laboratory still helps find the break, the swallowed coin and the shadow in a lung."
+   ],
+   "minutes": 2,
+   "audio": "media/med-roentgen-xray.m4a",
+   "secs": 196
+  },
+  {
+   "id": "animal-skylab-spiders",
+   "type": "text",
+   "category": "Animals",
+   "title": "The Spider That Learned to Spin in Space",
+   "hook": "A teenager's question sent two spiders into orbit. Could they still build a web?",
+   "year": "1973",
+   "added": "2026-12-27",
+   "tags": [
+    "spiders",
+    "skylab",
+    "nasa",
+    "student-science",
+    "animals-in-space"
+   ],
+   "sources": [
+    {
+     "title": "NASA: Judith's Web, student experiment aboard Skylab 3",
+     "url": "https://www.nasa.gov/image-article/judiths-web-student-experiment-aboard-skylab-3"
+    },
+    {
+     "title": "NASA image: Arabella and her web (SL3-108-1307)",
+     "url": "https://images.nasa.gov/details/sl3-108-1307"
+    },
+    {
+     "title": "NASA image: Arabella's first attempt (9513727)",
+     "url": "https://images.nasa.gov/details/9513727"
+    },
+    {
+     "title": "Smithsonian Education: Spiders in Space",
+     "url": "https://smithsonianeducation.org/students/secrets_of_the_smithsonian/spiders_in_space.html"
+    },
+    {
+     "title": "Atlas Obscura: The spiders who spun in space",
+     "url": "https://atlasobscura.com/articles/objects-of-intrigue-the-spiders-who-spun-in-space"
+    }
+   ],
+   "lesson": "A clumsy first try is not the verdict. Living things, including us, often need a little time to learn a new place.",
+   "meta": {
+    "Story": "The Spider That Learned to Spin in Space",
+    "ID": "animal-skylab-spiders",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Animals",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/sl3-108-1307); NASA (https://images.nasa.gov/details/9513727); NASA (https://images.nasa.gov/details/s73-34206); NASA (https://images.nasa.gov/details/0102080)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "gallery": [
+    {
+     "src": "media/animal-skylab-spiders-0.jpg",
+     "caption": "Arabella at the center of a web she spun aboard Skylab, August 1973.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/sl3-108-1307"
+     }
+    },
+    {
+     "src": "media/animal-skylab-spiders-1.jpg",
+     "caption": "Arabella's first, uneven attempt at a web in weightlessness.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/9513727"
+     }
+    },
+    {
+     "src": "media/animal-skylab-spiders-2.jpg",
+     "caption": "A close view of Arabella, taken from Skylab's television camera.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/s73-34206"
+     }
+    },
+    {
+     "src": "media/animal-skylab-spiders-3.jpg",
+     "caption": "NASA's chart for student experiment ED52, Web Formation.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/0102080"
+     }
+    }
+   ],
+   "body": [
+    "In the summer of 1973, a spider named Arabella found herself in a place no spider had ever had to understand. She was aboard Skylab, America's first space station, circling Earth. There was no up and no down. The crew had a whole laboratory to run, with the Sun and Earth to study. And the question riding on her eight legs had come from a high school student.",
+    "Judith Miles, 17, of Lexington, Massachusetts, had read a magazine article about spider behavior. NASA was inviting students to suggest experiments for Skylab. She asked whether a spider could spin a web without gravity. Her idea was one of just 25 chosen from more than 3,400 proposals. Science advisors at NASA's Marshall Space Flight Center helped turn it into hardware that could fly. One of them, Dr. Ray Gause, served as her advisor and even fed a housefly to Arabella before the mission.",
+    "It was a clever test. Orb-weaving spiders use gravity to get oriented, and a spider senses its own weight when deciding how thick to make its thread. The shape of the web also offers clues to how well the spider's nervous system is working. Researchers on Earth had already used webs to study how drugs affect spiders, because a troubled nervous system can show up as a troubled web. So the web would work like a report card. Take away weight, and what happens?",
+    "Two common cross spiders made the trip: Arabella and a second spider named Anita. They lived in a box fitted with cameras, so their work could be recorded. Each had been chosen for the same skill that garden spiders show every evening, turning loose threads into a neat wheel. A spider does this without lessons or plans. It follows habits shaped on a planet where a falling thread always falls the same way.",
+    "Arabella's first effort was a mess. The threads were uneven and tangled in places, the work of an animal that seemed thoroughly confused. Arabella had no way to know why her old habits were suddenly failing her. If the experiment had stopped there, the answer might have looked like no.",
+    "It did not stop there. By about her third day in space, Arabella was building webs that looked much like the ones spiders make on the ground. The pattern was back. One difference remained. Her thread was finer. Anita adapted too, and both spiders ended up spinning nearly Earth-like webs.",
+    "Neither spider made it home alive. Anita died during the last week of the 59-day mission. Their bodies are preserved in museum collections, small reminders of an unusual crew.",
+    "Judith's question got a clear answer. A spider does not need gravity to remember what a web should look like. It needs a little time to work out how to build one somewhere new. That answer came from a student who was curious enough to ask, and from a spider that kept spinning."
+   ],
+   "minutes": 2,
+   "audio": "media/animal-skylab-spiders.m4a",
+   "secs": 168
+  },
+  {
+   "id": "geo-sf-earthquake-1906",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Quake Was Only the Start",
+   "hook": "Before dawn the ground broke. Then San Francisco burned for three days.",
+   "year": "1906",
+   "added": "2026-12-27",
+   "tags": [
+    "earthquake",
+    "san-francisco",
+    "san-andreas-fault",
+    "fire",
+    "geology"
+   ],
+   "sources": [
+    {
+     "title": "UC Berkeley Seismology Lab: The 1906 Earthquake",
+     "url": "https://earthquakes.berkeley.edu/eqInfo/1906_quake.html"
+    },
+    {
+     "title": "USGS: Casualties and damage after the 1906 earthquake",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php"
+    },
+    {
+     "title": "USGS: Reid's elastic rebound theory",
+     "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/reid.php"
+    },
+    {
+     "title": "Exploratorium: Faultline, the science of the 1906 quake",
+     "url": "https://annex.exploratorium.edu/fault-line/great/science2.html"
+    },
+    {
+     "title": "California Geological Survey: The 1906 earthquake",
+     "url": "https://conservation.ca.gov/cgs/earthquakes/san-francisco"
+    }
+   ],
+   "lesson": "The first blow is not always the worst one. Planning for what follows a disaster matters as much as surviving the start of it.",
+   "meta": {
+    "Story": "The Quake Was Only the Start",
+    "ID": "geo-sf-earthquake-1906",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2025662826/); Library of Congress (https://www.loc.gov/item/2007661285/); Library of Congress (https://www.loc.gov/item/2018695357/); Library of Congress (https://www.loc.gov/item/2013631261/)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-sf-earthquake-1906-0.jpg",
+     "caption": "Lincoln School and the Metropolitan Temple burn on Fifth Street, April 18, 1906.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2025662826/"
+     }
+    },
+    {
+     "src": "media/geo-sf-earthquake-1906-1.jpg",
+     "caption": "Smoke covers San Francisco on April 18, seen from the St. Francis Hotel.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2007661285/"
+     }
+    },
+    {
+     "src": "media/geo-sf-earthquake-1906-2.jpg",
+     "caption": "Ruins from Russian Hill to Telegraph Hill, published July 1906.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2018695357/"
+     }
+    },
+    {
+     "src": "media/geo-sf-earthquake-1906-3.jpg",
+     "caption": "The San Andreas fault seen from the air in California, photographed in 2012 or 2013.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2013631261/"
+     }
+    }
+   ],
+   "body": [
+    "At 5:12 in the morning on April 18, 1906, much of San Francisco was still asleep. It was a Wednesday, and daylight had barely arrived. Then the ground began to heave. Walls cracked, chimneys toppled and brick fronts fell into the streets. It was one of the most violent earthquakes in American history, with a magnitude of about 7.9.",
+    "The break was enormous. About 270 miles of the San Andreas fault ripped, from San Juan Bautista in the south to Cape Mendocino far to the north. The two sides slid past each other. Near the town of Olema, the ground shifted about 20 feet. Fences and roads that had lined up the day before no longer met. A crack in the earth had become a measuring stick, and every broken fence line showed how far each side had traveled.",
+    "People who survived the shaking stepped outside to a damaged city. Many must have thought the worst was over. It was not.",
+    "Fires broke out, and the city had a terrible problem. The quake had broken the water mains. A major line bringing water from Crystal Springs had been pulled apart. With little water to fight them, the fires spread. For three days they moved through the city, block after block. The flames did far more damage than the earthquake itself. They burned about 4.7 square miles. Smoke rose so high and wide that photographs show the whole skyline disappearing into it. A city that had withstood the shaking in many places could not withstand the heat.",
+    "By the end, about 28,000 buildings were gone. Roughly 225,000 people had no home, out of a population of about 400,000. Families camped wherever they could find open ground, with what they had managed to carry, and waited to see what was left of their streets. Losses from the quake and fire together were estimated at about $400 million in 1906 dollars.",
+    "Counting the dead proved harder than counting buildings. The death toll is still uncertain. An Army report counted 498 dead in San Francisco, and for years the accepted figures stayed far lower than the truth. Later researchers combed records and estimated more than 3,000 deaths across the region, directly or indirectly. Even that may not be complete.",
+    "While people cleared the rubble, scientists went to work. They traced the broken ground and compared surveys of the land made before and after. A geologist named Harry Fielding Reid studied how much the ground had moved, and in what direction. He argued that the rock on each side of the fault had been slowly bending for years, storing strain like a stretched spring. When the fault finally gave way, the rock snapped back and released it.",
+    "He called the idea elastic rebound, and it became a foundation of modern earthquake science. The city rebuilt. The fault is still there, and the plates that loaded it are still moving. What Reid understood in 1910 is why Californians are told to prepare, not to wonder whether it can happen again."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-sf-earthquake-1906.m4a",
+   "secs": 169
+  },
+  {
+   "id": "inv-transistor-1947",
+   "type": "text",
+   "category": "Inventions",
+   "title": "The Crude Little Triangle",
+   "hook": "A plastic wedge and some gold at Bell Labs ended the reign of the vacuum tube.",
+   "year": "1947\u20131956",
+   "added": "2026-12-27",
+   "tags": [
+    "transistor",
+    "bell-labs",
+    "electronics",
+    "vacuum-tube",
+    "invention"
+   ],
+   "sources": [
+    {
+     "title": "Computer History Museum: Invention of the point-contact transistor",
+     "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+     "title": "Computer History Museum: Conception of the junction transistor",
+     "url": "https://www.computerhistory.org/siliconengine/conception-of-the-junction-transistor/"
+    },
+    {
+     "title": "APS News: This Month in Physics History",
+     "url": "https://www.aps.org/apsnews/2000/11/this-month-in-physics-history"
+    },
+    {
+     "title": "IEEE Spectrum: Honoring the trailblazing transistor",
+     "url": "https://spectrum.ieee.org/honoring-the-trailblazing-transistor"
+    },
+    {
+     "title": "Computer History Museum: What happened on December 23rd",
+     "url": "https://www.computerhistory.org/tdih/december/23/"
+    }
+   ],
+   "lesson": "A first version is allowed to be clumsy. What matters is that it shows the thing can be done, so others can make it better.",
+   "meta": {
+    "Story": "The Crude Little Triangle",
+    "ID": "inv-transistor-1947",
+    "Version": "v1 \u00b7 Dec 27, 2026",
+    "Type": "Article + gallery \u00b7 Inventions",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg); Library of Congress (https://www.loc.gov/item/2016885631/); NASA (https://images.nasa.gov/details/GRC-1955-C-39782); NASA (https://images.nasa.gov/details/GRC-2011-C-03754)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "gallery": [
+    {
+     "src": "media/inv-transistor-1947-0.jpg",
+     "caption": "A replica of the first transistor, at a computer museum in Paderborn, Germany.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg"
+     }
+    },
+    {
+     "src": "media/inv-transistor-1947-1.jpg",
+     "caption": "A vacuum tube marked as property of American Telephone and Telegraph, about 1921.",
+     "credit": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2016885631/"
+     }
+    },
+    {
+     "src": "media/inv-transistor-1947-2.jpg",
+     "caption": "Operators at a vacuum-tube computer, the ERA 1103, in 1955.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GRC-1955-C-39782"
+     }
+    },
+    {
+     "src": "media/inv-transistor-1947-3.jpg",
+     "caption": "Two modern semiconductor wafers held at NASA's Glenn Research Center.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/GRC-2011-C-03754"
+     }
+    }
+   ],
+   "body": [
+    "In December 1947, two scientists at Bell Labs built something that looked like a school project. It was a small plastic triangle with strips of gold foil, pressed against a lump of germanium. John Bardeen and Walter Brattain's crude little device could make an electric signal stronger. That simple trick, making a small signal into a bigger one, would reshape the modern world. Nothing about the gadget on the bench suggested it.",
+    "Until then, the job belonged to the vacuum tube. A tube is a glass bulb with metal parts inside, and it controls electricity by sending it through empty space. Tubes made radios, long-distance telephone calls and early computers possible. For the telephone company that owned Bell Labs, boosting weak signals over long wires was everyday business.",
+    "But they were a headache. They were bulky and fragile. They needed a heated part to work, so they swallowed power and gave off heat. And that heated part eventually burned out. A machine filled with tubes was only as dependable as its weakest bulb, and every dead one had to be found and replaced.",
+    "Bell Labs wanted something better, something solid. Germanium is a semiconductor, a material that lets electricity through only under the right conditions. Bardeen and Brattain pressed two gold contacts very close together on its surface, held in place by the plastic wedge. By December 16, they had a working amplifier. It could boost a signal and send it out stronger. On December 23, they demonstrated it to the lab's officials, speaking into a microphone and letting the device make their voices louder. It had no vacuum tube, no glass bulb and no glowing filament. The work was done inside a small solid piece of material.",
+    "The news stayed private for months. Bell Labs announced the invention at a press conference in New York on June 30, 1948.",
+    "William Shockley, who led the research group, was not satisfied. The point-contact design was delicate and hard to manufacture reliably. In January 1948, he worked out a different idea: a sandwich of semiconductor layers, with no fragile points touching the surface. It was called the junction transistor. Turning it into a practical product took until 1951, when Bell Labs found processes that could make it in quantity.",
+    "The junction design became the basis of the bipolar transistors still used today, and other kinds of transistors followed. The change did not happen overnight, but the advantages were plain. Transistors had no heated part to burn out. They could be made very small, and they used far less power. That meant electronics could leave the big cabinet and go into a pocket, a car or a spacecraft.",
+    "In 1956, Bardeen, Brattain and Shockley shared the Nobel Prize in Physics. Today a single computer chip can hold billions of transistors. They are far smaller and work differently from the first one, but the family line runs straight back to a crude plastic triangle on a lab bench, just before Christmas."
+   ],
+   "minutes": 2,
+   "audio": "media/inv-transistor-1947.m4a",
+   "secs": 183
   }
  ]
 }

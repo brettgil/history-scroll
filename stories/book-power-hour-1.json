@@ -1,0 +1,70 @@
+{
+  "id": "book-power-hour-1",
+  "type": "idea",
+  "category": "Books",
+  "title": "The hour is yours",
+  "hook": "Give yourself one hour before the world starts asking for things.",
+  "year": "2020",
+  "added": "2026-12-27",
+  "tags": [
+    "morning routine",
+    "productivity",
+    "habits",
+    "wellbeing",
+    "goals"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Power Hour (Penguin)",
+      "url": "https://www.penguin.co.uk/books/442467/power-hour-by-adrienne-herbert/9781529159011"
+    },
+    {
+      "title": "Power Hour summary (Blinkist)",
+      "url": "https://www.blinkist.com/en/books/power-hour-en"
+    },
+    {
+      "title": "Could waking 60 minutes earlier get you through the day? (Irish Examiner)",
+      "url": "https://www.irishexaminer.com/lifestyle/healthandwellbeing/arid-40244702.html"
+    },
+    {
+      "title": "Adrienne Herbert on the Power Hour (Vestpod)",
+      "url": "https://www.vestpod.com/news/2021/1/7how-to-take-action-to-stay-motivated-in-2021-with-adrienne-herbert"
+    },
+    {
+      "title": "The power of performance wellbeing (Sage)",
+      "url": "https://www.sage.com/en-gb/blog/the-power-of-performance-wellbeing/"
+    },
+    {
+      "title": "Meets: Adrienne Herbert (SheerLuxe)",
+      "url": "https://sheerluxe.com/life/sl-meets-adrienne-herbert-motivational-speaker-mentor-podcaster"
+    }
+  ],
+  "claims": [
+    "The book is about using the first hour of the day for goals such as starting a business or getting fit (https://www.penguin.co.uk/books/442467/power-hour-by-adrienne-herbert/9781529159011)",
+    "Herbert's own start is 5:30 a.m., and the article notes it is not one-size-fits-all (https://www.irishexaminer.com/lifestyle/healthandwellbeing/arid-40244702.html)",
+    "Herbert says the Power Hour is about shaping your mindset and its benefits can be had at any point in the day (https://www.vestpod.com/news/2021/1/7how-to-take-action-to-stay-motivated-in-2021-with-adrienne-herbert)",
+    "Offered a London Marathon place 14 weeks ahead; coached eight clients a week and had a young son; got up an hour earlier (https://www.sage.com/en-gb/blog/the-power-of-performance-wellbeing/)",
+    "Miscarriage while longing for a second child, Adidas invitation in 2017, never more than 10 km before (https://www.irishexaminer.com/lifestyle/healthandwellbeing/arid-40244702.html)",
+    "Former professional dancer and trainer; ran London for Epilepsy Research UK and for husband Rob, who had a brain hemorrhage; calls it Herbert's biggest achievement (https://sheerluxe.com/life/sl-meets-adrienne-herbert-motivational-speaker-mentor-podcaster)",
+    "Book ideas cover mindset, habits, movement, sleep, people and purpose (https://www.blinkist.com/en/books/power-hour-en)"
+  ],
+  "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 1,
+    "of": 4
+  },
+  "idea": "The hour is yours",
+  "story": "Adrienne Herbert, a British fitness professional and podcast host, builds her book around a simple offer. Take the first hour of your day and spend it on something that matters to you, before email, news and other people's needs take over.\n\nWhat goes in the hour is open. It might be a run, a few pages of a novel you are writing, study for a qualification, stretching or quiet. The test is that you chose it. Herbert has said the Power Hour is about shaping your mindset, and that its benefits can be had at other times of day. Her own starts early, but a night worker or new parent might need a different slot.\n\nWhy should it help? The early hour is often the least interrupted. Doing something for yourself first means it cannot be crowded out later, and keeping a small promise can give the rest of the day some momentum. Herbert also presents it as permission: spending time on your own goals is not selfish.\n\nThe book then moves through mindset, habits, movement, sleep, people and purpose, mixing her own experience with interviews from her podcast and some research. Much of the case for the hour itself rests on anecdote. I found no study showing that a first hour spent this way beats the same hour at another time.\n\nThere are costs to weigh. An extra hour taken from sleep is a bad trade. Some people are naturally sharper at night. Carers may be woken whenever someone else decides. And a routine held too rigidly can become one more way to feel you have failed. The useful core is modest: reserve regular time for what you care about.",
+  "lesson": "Reserve time for yourself at whatever hour you can defend without stealing from sleep or from people who depend on you.",
+  "try": "Choose one thing you want to do for yourself. Give it 20 minutes tomorrow before checking your phone.",
+  "art": "power-hour/hour",
+  "anecdote": {
+    "title": "Fourteen weeks to a marathon",
+    "fromBook": true,
+    "text": "Herbert has described her own hard stretch. She and her husband had been longing for a second child, and in the middle of that effort she suffered a miscarriage. She has written and spoken about feeling stuck in negative thinking.\n\nThen, in 2017, she was offered a place in the London Marathon through Adidas. The race was about 14 weeks away. She had never run farther than 10 kilometers, and a marathon is a little over 42. She was coaching eight clients a week, writing and raising a young son, so there was no obvious gap for training.\n\nHer solution was to get up an hour earlier, before her son woke, and use that time for herself. She ran the London Marathon that April, and in an interview she called it her biggest achievement. She ran it for Epilepsy Research UK and for her husband, Rob, who had survived a brain hemorrhage early in their marriage. Later came the Power Hour podcast and, after that, the book.\n\nIt is a moving story, and it is one person's. She was already a trainer and former professional dancer, far from a complete beginner at physical work. Fourteen weeks is also a short build for a first marathon, and increasing distance quickly raises the risk of injury, so it is not a training plan to copy.\n\nWhat the story fairly shows is narrower. During a period when much was outside her control, a regular hour gave her one thing she could decide for herself."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}

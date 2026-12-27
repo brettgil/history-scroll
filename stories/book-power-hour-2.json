@@ -1,0 +1,59 @@
+{
+  "id": "book-power-hour-2",
+  "type": "idea",
+  "category": "Books",
+  "title": "Build it small",
+  "hook": "An hour you repeat beats a heroic morning you try once.",
+  "year": "2020",
+  "added": "2026-12-27",
+  "tags": [
+    "habits",
+    "behavior change",
+    "psychology",
+    "morning routine",
+    "research"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "Could waking 60 minutes earlier get you through the day? (Irish Examiner)",
+      "url": "https://www.irishexaminer.com/lifestyle/healthandwellbeing/arid-40244702.html"
+    },
+    {
+      "title": "Introducing the power hour (Marie Claire)",
+      "url": "https://www.marieclaire.co.uk/life/health-fitness/power-hour-adrienne-herbert-725052"
+    },
+    {
+      "title": "How to form a habit (British Psychological Society)",
+      "url": "https://bps.org.uk/research-digest/how-form-habit"
+    },
+    {
+      "title": "How long does it take to form a habit? (UCL)",
+      "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+    }
+  ],
+  "claims": [
+    "Herbert separates useful habits from powerful habits that compound, and suggests creating friction against bad ones (https://www.irishexaminer.com/lifestyle/healthandwellbeing/arid-40244702.html)",
+    "Advice from Herbert: start with micro-steps such as 20 minutes, prepare the night before, and resume after a missed day (https://www.marieclaire.co.uk/life/health-fitness/power-hour-adrienne-herbert-725052)",
+    "Lally study: 96 recruited, 82 completed, 84 days; 18 to a predicted 254 days, average 66 (https://bps.org.uk/research-digest/how-form-habit)",
+    "Missing one opportunity did not significantly affect habit formation (https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit)"
+  ],
+  "book": {
+    "id": "power-hour",
+    "title": "Power Hour",
+    "author": "Adrienne Herbert",
+    "n": 2,
+    "of": 4
+  },
+  "idea": "Build it small",
+  "story": "The second idea is that the hour has to become ordinary. Herbert separates useful habits, which move you toward a goal, from powerful ones, whose effects build on each other over time. A walk is useful. A walk that leads to better sleep, which makes the next morning easier, is doing more.\n\nHer practical advice is friendly and familiar. Start with a small step, perhaps 20 minutes, and build from there. Set things out the night before so you are not making decisions while half asleep: shoes by the door, notebook on the table. Add friction to the habits that pull you off course, for instance by switching off phone notifications or leaving the phone outside the bedroom. If you miss a day, begin again the next one.\n\nThis works, the reasoning goes, because willpower is unreliable at dawn. A prepared cue and an easy first action do some of the work for you. Repeat them in the same setting and the behavior starts to need less argument.\n\nThe evidence here is stronger than for the magic of early mornings, but it is still limited. Studies support repetition in a stable context, yet the time needed varies hugely between people and tasks. Popular promises of a new habit in 21 days are not supported. Harder actions, such as exercise, tend to be tougher to make automatic than simple ones, such as drinking a glass of water.\n\nAlso, not everything worth doing should be automatic. Creative work and training need attention and change. Let the habit be showing up, and leave room inside the hour for what you do there to vary.",
+  "lesson": "Make the first step tiny and obvious, and expect months rather than days. A missed morning is not a reason to quit.",
+  "try": "Tonight, lay out what your first ten minutes need. Do only those ten minutes tomorrow.",
+  "art": "power-hour/steps",
+  "anecdote": {
+    "title": "How long does a habit take?",
+    "fromBook": false,
+    "text": "You may have heard that a habit takes 21 days. A study led by Phillippa Lally at University College London, published in 2010, shows why that is too neat.\n\nThe researchers recruited 96 volunteers. Each picked a new daily behavior connected to eating, drinking or activity, and tied it to a regular cue, such as after breakfast. For 84 days they reported whether they had done it and how automatic it felt. Of the 96, 82 completed the study.\n\nThe figure that traveled around the world is 66 days, the average time it took to get close to peak automaticity. Behind that average was enormous spread, from 18 days to a predicted 254, which is longer than the study itself ran. The 66-day figure also comes from the participants whose results fitted the researchers' curve well. About half the group had not reached a level that would count as a habit by the end.\n\nOne finding is kind to anyone with a messy life. Missing a single opportunity made little real difference to the process. Missing many times was another matter.\n\nThe study was small, relied on people's own reports and looked at simple actions, not a full hour-long routine. So treat 66 as a rough marker rather than a deadline. If your new morning still takes effort after two months, that does not mean you are doing it wrong. It may just be a harder habit, or yours may be on the slower end."
+  },
+  "_version": "v1 · Dec 27, 2026"
+}
