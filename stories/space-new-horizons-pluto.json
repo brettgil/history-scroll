@@ -1,0 +1,100 @@
+{
+  "id": "space-new-horizons-pluto",
+  "type": "text",
+  "category": "Space",
+  "title": "Nine Years to See Pluto",
+  "hook": "It flew for nine and a half years. Then Pluto showed us a heart.",
+  "year": "2006–2026",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "new-horizons",
+    "pluto",
+    "nasa",
+    "arrokoth",
+    "spacecraft"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "NASA Science: New Horizons mission",
+      "url": "https://science.nasa.gov/mission/new-horizons/"
+    },
+    {
+      "title": "NASA History: 15 years ago, New Horizons launched to Pluto",
+      "url": "https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/"
+    },
+    {
+      "title": "NASA: New Horizons wakes from hibernation (July 7, 2026)",
+      "url": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-spacecraft-wakes-from-hibernation-in-good-health/"
+    },
+    {
+      "title": "NASA image: Closer Look, Majestic Mountains and Frozen Plains",
+      "url": "https://images.nasa.gov/details/PIA19947"
+    }
+  ],
+  "lesson": "Some rewards take years of patient work before there is anything to show. Plan for the long wait, and get ready for the short moment when it pays off.",
+  "claims": [
+    "Launched January 19, 2006, on an Atlas V from Florida, at about 36,000 mph (https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/; https://science.nasa.gov/mission/new-horizons/)",
+    "Closest approach July 14, 2015, about 7,800 km (4,800 miles) above the surface (https://science.nasa.gov/mission/new-horizons/)",
+    "Clyde Tombaugh discovered Pluto in 1930 (https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/)",
+    "Round-trip radio time at Pluto about nine hours; Pluto data took about 15 months to send back (https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/)",
+    "Sputnik Planitia is a heart-shaped nitrogen glacier about 600 miles wide (https://science.nasa.gov/mission/new-horizons/)",
+    "Mountains up to 11,000 feet and more than a dozen haze layers (https://images.nasa.gov/details/PIA19947)",
+    "Arrokoth flyby January 1, 2019, about 2,200 miles away; about 22 miles long, snowman-shaped; most distant object explored up close (https://science.nasa.gov/mission/new-horizons/; https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/)",
+    "Woke June 23, 2026, after 321 days of hibernation, about 5.9 billion miles from Earth; signal took about 8 hours 52 minutes; status reports green; three instruments collected data while asleep (https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-spacecraft-wakes-from-hibernation-in-good-health/)"
+  ],
+  "body": [
+    "For 85 years, Pluto was little more than a point of light. Clyde Tombaugh discovered it in 1930. Telescopes could tell us it was there, far out past Neptune, but not what its ground looked like. Even the best pictures showed only a blurry dot with faint patches. To find out, someone had to go.",
+    "On January 19, 2006, an Atlas V rocket lifted off from Florida carrying a spacecraft called New Horizons. It left Earth at about 36,000 miles per hour, the fastest launch of its time. Even at that speed, the trip to Pluto would take about nine and a half years. The team had to build a machine that could coast through the cold for nearly a decade and still work perfectly on one particular day.",
+    "There would be no second chance. New Horizons was moving far too fast to stop or go into orbit. It would sweep past Pluto once and keep going. And it was so far away that a radio message out and back took about nine hours. Nobody could steer it through the big moment in real time. The spacecraft had to follow its instructions on its own.",
+    "On July 14, 2015, it passed about 4,800 miles above the surface. When the pictures arrived, Pluto was not a dull frozen ball. A huge bright region shaped like a heart spread across one side. Part of it, now called Sputnik Planitia, is a glacier of frozen nitrogen about 600 miles wide.",
+    "There was more. Mountains rose as high as 11,000 feet beside smooth icy plains. Looking back toward the Sun, the cameras caught more than a dozen layers of haze in Pluto's thin atmosphere. A small, distant world turned out to have weather, moving ice, and a complicated story of its own.",
+    "The data came home slowly. From that distance, sending everything from a few busy days took about 15 months. Scientists waited as the pictures and measurements trickled in, a little at a time.",
+    "Then New Horizons went on. On January 1, 2019, it flew about 2,200 miles from a small object in the Kuiper Belt, the ring of icy bodies beyond Neptune. Now called Arrokoth, it is about 22 miles long and shaped something like a snowman. NASA calls it the most distant object ever explored up close.",
+    "The traveler is still working. To save effort, it spends long stretches in hibernation, sending a short weekly signal about its health. In June 2026, it woke from a record 321-day sleep, about 5.9 billion miles from Earth. Its message took almost nine hours to arrive. Every report during the long nap had been green, and three instruments had kept collecting data the whole time.",
+    "Think about what that means. A spacecraft launched in 2006, designed for one quick pass, was still answering twenty years later. The heart on Pluto was there all along. It only took someone willing to wait nine and a half years to see it."
+  ],
+  "gallery": [
+    {
+      "caption": "Pluto in enhanced color, July 14, 2015, with its bright heart-shaped region.",
+      "photo": "/home/user/work/photos/space-new-horizons-pluto-1.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA19952"
+      },
+      "license": "Public domain",
+      "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute"
+    },
+    {
+      "caption": "Mountains, icy plains and haze layers, seen just after closest approach.",
+      "photo": "/home/user/work/photos/space-new-horizons-pluto-2.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA19947"
+      },
+      "license": "Public domain",
+      "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute"
+    },
+    {
+      "caption": "Workers guide New Horizons before launch at Kennedy Space Center.",
+      "photo": "/home/user/work/photos/space-new-horizons-pluto-3.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-05pd2578"
+      },
+      "license": "Public domain",
+      "author": "NASA"
+    },
+    {
+      "caption": "Looking back: sunlight rings Pluto's hazy atmosphere in blue.",
+      "photo": "/home/user/work/photos/space-new-horizons-pluto-4.jpg",
+      "credit": {
+        "label": "NASA",
+        "url": "https://images.nasa.gov/details/PIA21590"
+      },
+      "license": "Public domain",
+      "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute"
+    }
+  ]
+}

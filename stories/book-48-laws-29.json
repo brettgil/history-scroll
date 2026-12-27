@@ -1,0 +1,64 @@
+{
+  "id": "book-48-laws-29",
+  "type": "idea",
+  "category": "Books",
+  "title": "Plan Through to the Ending",
+  "hook": "Starting is the exciting part. Greene's advice is to decide how it finishes before you begin.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "planning",
+    "strategy",
+    "ancient greece",
+    "war",
+    "decisions"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 29 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-29-plan-all-the-way-to-the-end/"
+    },
+    {
+      "title": "The Sicilian Expedition (National Geographic)",
+      "url": "https://www.nationalgeographic.com/history/article/athens-military-mistake-the-sicilian-expedition"
+    },
+    {
+      "title": "Sicilian Expedition (Livius)",
+      "url": "https://www.livius.org/articles/concept/peloponnesian-war/sicilian-expedition/"
+    },
+    {
+      "title": "Nicias (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Nicias/"
+    }
+  ],
+  "claims": [
+    "Law 29 advises planning to a clear end and uses Athens in Sicily and Bismarck as examples (https://www.shortform.com/blog/48-laws-of-power-law-29-plan-all-the-way-to-the-end/)",
+    "415 BC expedition; Segesta exaggerated its funds and support; 5,100 hoplites; about 40,000 began the retreat; generals executed (https://www.nationalgeographic.com/history/article/athens-military-mistake-the-sicilian-expedition)",
+    "Nicias's warning of the huge force required led the assembly to vote a bigger campaign; lunar eclipse delay (https://www.worldhistory.org/Nicias/)",
+    "Alcibiades recalled, Lamachus killed, Gylippus arrived; Athens surrendered in 404 (https://www.livius.org/articles/concept/peloponnesian-war/sicilian-expedition/)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 29,
+    "of": 48
+  },
+  "idea": "Plan Through to the Ending",
+  "story": "Greene's twenty-ninth law asks you to look past the first victory. Most plans, he observes, are vivid about the start and foggy about the finish. People picture the launch, the win and the applause, then improvise the rest. That is when new enemies appear, costs pile up and someone else collects the rewards.\n\nHis remedy is to work backward from an ending. Decide what finished looks like. List what could happen along the way, including other people's reactions. Decide in advance where you will stop, because success creates its own temptation to push further. Bismarck is one of his models: a statesman who, as Greene tells it, knew which gains he wanted and declined to grab more once he had them.\n\nThe idea has real strength. A clear end point protects you from drifting. It also gives you a way to tell progress from mere activity, and a reason to say no.\n\nThe limit is that nobody sees all the way to the end. Accidents, rivals and new information wreck detailed forecasts, and hindsight makes successful leaders look more farsighted than they were. A plan held too tightly can become a reason to ignore warning signs. Greene allows for adjustment, but the goal and the exits matter more than a perfect script. Treat the plan as a draft you expect to revise.\n\nThis is one of the less troubling laws, since foresight harms no one by itself. The ethics depend on the goal. Careful planning can serve a school budget or a war of conquest equally well.",
+  "lesson": "Know what finished looks like, what would make you stop and how you would get out. Then update the plan as facts change.",
+  "try": "For one current project, write a sentence defining done and another naming the sign that would make you quit.",
+  "art": "48-laws/law-29",
+  "anecdote": {
+    "title": "Athens sails for Sicily",
+    "fromBook": true,
+    "text": "In 415 BC Athens voted to send an expedition to Sicily. Envoys from the city of Segesta had asked for help and promised money and local support. Both promises turned out to be badly inflated.\n\nThe general Nicias opposed the venture. When argument failed, he warned that conquering Syracuse would need an enormous force, apparently hoping to cool enthusiasm. It backfired. The assembly approved the larger force and sailed in high spirits.\n\nWhat came after showed how little had been settled. The three commanders disagreed on strategy. One of them, Alcibiades, was recalled to face a religious scandal. Another, Lamachus, was killed. That left Nicias, unwell and unconvinced, in sole charge. A Spartan commander, Gylippus, arrived and organized the defense.\n\nWhen the Athenians were at last ready to withdraw in 413, the moon went into eclipse. Nicias took it as a warning and delayed. The Syracusans closed the harbor and destroyed the fleet. Tens of thousands of men set off overland, and few ever got home. Nicias was captured and executed.\n\nAthens fought on for years but surrendered in 404. Historians rely heavily on one great ancient account, by Thucydides, and argue about how decisive Sicily was. It remains a sharp picture of a large beginning with no sound plan for trouble or retreat."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "book-48-laws-30",
+  "type": "idea",
+  "category": "Books",
+  "title": "Make It Look Easy",
+  "hook": "Greene says to hide the sweat. Audiences love grace, but hidden effort has costs.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "performance",
+    "practice",
+    "magic",
+    "houdini",
+    "london"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 30 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-30-make-your-accomplishments-seem-effortless/"
+    },
+    {
+      "title": "Harry Houdini (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Harry_Houdini"
+    },
+    {
+      "title": "Houdini's Mirror challenge (Wild About Houdini)",
+      "url": "https://www.wildabouthoudini.com/2020/08/houdinis-own-mirror-challenge.html"
+    }
+  ],
+  "claims": [
+    "Law 30 advises concealing the work behind accomplishments and names Houdini (https://www.shortform.com/blog/48-laws-of-power-law-30-make-your-accomplishments-seem-effortless/)",
+    "Daily Mirror challenge, handcuffs by Nathaniel Hart, March 17, 1904, Hippodrome, about 4,000 people, wife's kiss at about 56 minutes, escape after 70 minutes, six-inch key, arranged-challenge theory, glass-of-water claim unproven (https://en.wikipedia.org/wiki/Harry_Houdini)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 30,
+    "of": 48
+  },
+  "idea": "Make It Look Easy",
+  "story": "The thirtieth law is about the gap between work and show. Practice as long as it takes, Greene says, but let others see only the smooth result. A speech that sounds spontaneous or a feat done without visible strain suggests a gift that has no clear limit. People wonder what else you could do if you really tried.\n\nHe adds a second reason for keeping quiet. If you explain exactly how you do something, others can copy it, and some of the wonder goes. Performers have long guarded their methods for this reason.\n\nPart of this is simply good craft. A clear explanation, a calm presentation or a clean design often takes many drafts, and the audience does not need to sit through them. Spare them the struggle and give them the finished thing. That is consideration, not deceit.\n\nThe trouble starts when polish turns into pretense. Students who claim never to study make classmates feel slow. A colleague who hides that a task took two weekends will be handed the same deadline again. Teams cannot learn from work they never see, and beginners may give up because they think talent should feel easy. Claiming a result was effortless when others did much of the labor is worse, because it takes their credit.\n\nA useful split is between performance and teaching. On stage, let the work disappear. When someone wants to learn, or when your manager needs to budget time, open the workshop door and show the drafts, the failures and the hours.",
+  "lesson": "Polish is a courtesy to an audience. Honesty about effort is a gift to learners and teammates. Know which one the moment calls for.",
+  "try": "Tell someone who is learning how long something really took you, including one attempt that failed.",
+  "art": "48-laws/law-30",
+  "anecdote": {
+    "title": "Houdini and the Mirror handcuffs",
+    "fromBook": true,
+    "text": "Harry Houdini made escapes look like a kind of magic, though they rested on long study of locks and hard physical training.\n\nIn 1904 the London newspaper the Daily Mirror challenged him to get out of a special pair of handcuffs made by a locksmith named Nathaniel Hart. He accepted. On March 17, a reported 4,000 people filled the Hippodrome to watch.\n\nThis time it did not look easy at all. The minutes dragged past. About 56 minutes in, his wife, Bess, came onstage and kissed him. After an hour and ten minutes, Houdini was free, and the crowd had seen a thrilling struggle.\n\nStories grew around that kiss. One says Bess passed him a key with it. That is unlikely, since the key was about six inches long. Another claim has her slipping it to him in a glass of water, which has never been proved. Some biographers think the whole challenge was arranged with the newspaper and the long ordeal was showmanship. The question is still argued.\n\nThe episode complicates Greene's law. Houdini did hide his methods, but he did not always hide effort. A visible battle could be the act itself. What stayed out of sight was how much of it was preparation."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "book-tipping-point-4",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Rule of 150",
+  "hook": "Gladwell suggests groups change character once they outgrow about 150 people. Is that a real limit?",
+  "year": "2000",
+  "added": "2026-12-26",
+  "tags": [
+    "groups",
+    "teams",
+    "organizations",
+    "business",
+    "anthropology",
+    "psychology"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
+    },
+    {
+      "title": "The Rule of 150 (Shortform)",
+      "url": "https://www.shortform.com/blog/rule-of-150/"
+    },
+    {
+      "title": "Dunbar's number deconstructed (Biology Letters)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103230"
+    },
+    {
+      "title": "W. L. Gore case study (Deloitte Insights)",
+      "url": "https://www2.deloitte.com/uk/en/insights/topics/talent/w-l-gore.html"
+    }
+  ],
+  "claims": [
+    "Gore built plants for up to about 150 and opened another nearby as one filled (https://www.shortform.com/blog/rule-of-150/)",
+    "Lindenfors and colleagues (2021) found very wide intervals and said a limit cannot be derived this way (https://pmc.ncbi.nlm.nih.gov/articles/PMC8103230)",
+    "Gore was founded in 1958 by Bill and Vieve Gore and has grown past 10,000 employees (https://www2.deloitte.com/uk/en/insights/topics/talent/w-l-gore.html)"
+  ],
+  "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+  },
+  "idea": "The Rule of 150",
+  "story": "One piece of context Gladwell singles out is group size. He draws on the anthropologist Robin Dunbar, who compared the brains of primates with the size of their social groups and estimated that humans can manage about 150 meaningful relationships. This became known as Dunbar's number.\n\nThe idea is that in a group of that size, people can still know one another and how they relate. Reputation does much of the work of rules. You help a colleague because you will see them again. Beyond that point, Gladwell argues, strangers appear, cliques form and more formal management is needed. For an idea or a set of values to spread, several small, tight groups may carry it better than one large crowd.\n\nHe gathers examples, including religious communities such as the Hutterites, which tend to split as they grow, and military units.\n\nThe number itself is much debated. In 2021 the Swedish researcher Patrik Lindenfors and colleagues reran the kind of analysis behind it. Their estimates varied widely with the method, with ranges so broad that they concluded no single human limit could be derived that way. Dunbar and others defend the pattern using different kinds of evidence, so the argument is not closed. It is safer to say that relationships take time and attention, and both are limited.\n\nThat modest version is still useful. A team, club or school can become anonymous as it grows. Splitting into smaller units can restore familiarity, though it can also create walls between them. Treat 150 as a prompt to look, not a law.",
+  "lesson": "Familiarity helps groups cooperate, and it gets harder with size. Watch for that change instead of trusting an exact number.",
+  "try": "Count the people in your largest group. Learn the name and one interest of someone you don't know yet.",
+  "art": "tipping-point/rule-150",
+  "anecdote": {
+    "title": "Gore keeps its plants small",
+    "fromBook": true,
+    "text": "W. L. Gore and Associates, the company known for Gore-Tex fabric, was founded in 1958 by Bill Gore and his wife, Vieve. He wanted an unusual workplace with few layers of bosses, where people, called associates, could deal with one another directly.\n\nThat kind of organization depends on people knowing who does what. As Gladwell tells it, Gore found that things changed when a plant grew beyond roughly 150 people. The sense of shared responsibility weakened. So the company made a habit of limiting the size of its plants. When one filled up, it built another, sometimes close by.\n\nThe extra buildings cost something. Gore's bet was that peer pressure and personal trust inside a small plant would be worth more than the savings from one giant site. Associates could see how design, production and sales fit together, because the people doing them were nearby and familiar.\n\nThe story is a good illustration, but not an experiment. Gore differed from other firms in many ways, including its ownership and culture, so its success cannot be credited to a head count. The company has since grown to more than 10,000 people, and one firm's practice does not prove a biological ceiling. It does show a leader taking seriously that size changes how people treat each other."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

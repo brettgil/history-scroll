@@ -1,0 +1,101 @@
+{
+  "id": "lesson-heathrow-t5",
+  "type": "text",
+  "category": "Lessons",
+  "title": "The Day Terminal 5 Lost the Bags",
+  "hook": "A gleaming new terminal opened on time. Within hours, the bags piled up.",
+  "year": "2008",
+  "added": "2026-12-26",
+  "_version": "v1 · Dec 26, 2026",
+  "tags": [
+    "heathrow",
+    "terminal-5",
+    "british-airways",
+    "testing",
+    "project-management"
+  ],
+  "style": "Real photographs and archival images (credited)",
+  "sources": [
+    {
+      "title": "UK Parliament Transport Committee: The opening of Heathrow Terminal 5",
+      "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54303.htm"
+    },
+    {
+      "title": "Transport Committee: training and testing",
+      "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54304.htm"
+    },
+    {
+      "title": "Business Traveller: Terminal 5 disruption continues",
+      "url": "https://www.businesstraveller.com/news/2008/03/28/terminal-5-disruption-continues/"
+    },
+    {
+      "title": "Airport Technology: Terminal 5 feature",
+      "url": "https://www.airport-technology.com/features/feature41061/"
+    },
+    {
+      "title": "IEEE Spectrum: Thousands of bags miss flights at Terminal 5 again",
+      "url": "https://spectrum.ieee.org/thousands-of-bags-miss-flights-at-british-airways-heathrow-terminal-5-again"
+    }
+  ],
+  "lesson": "Test the whole system, including the people, under messy real conditions before opening day. Finishing the building is not the same as being ready.",
+  "claims": [
+    "Opened March 27, 2008, on time and on budget, cost 4.3 billion pounds; 36,584 passengers frustrated; 23,205 bags sorted manually, trucked off site; causes poor communication, staff training and system testing (https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54303.htm)",
+    "68 flights cancelled on day one; flights left without luggage; bag check-in suspended for a time; car park, security and handler log-in problems (https://www.businesstraveller.com/news/2008/03/28/terminal-5-disruption-continues/)",
+    "About 28,000 bags missed their owners; over 500 flights cancelled in the first ten days (https://www.airport-technology.com/features/feature41061/); more than 28,000 bags piled up (https://spectrum.ieee.org/thousands-of-bags-miss-flights-at-british-airways-heathrow-terminal-5-again)",
+    "66 trials with about 15,000 volunteers; building delays compromised testing; test bags may have been too uniform; three days of training for an area as big as Hyde Park; BA accepted training was not thorough and it should have delayed; Walsh: calculated risk; chaos could and should have been avoided (https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54304.htm)",
+    "Joint BA/BAA crisis team and linked baggage teams with early warning among lessons (https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54306.htm)"
+  ],
+  "body": [
+    "On March 27, 2008, one of the most modern airport terminals in the world opened its doors, and by the end of the day bags were piling up and flights were being cancelled. London had been waiting for Terminal 5 at Heathrow for years. It had cost about 4.3 billion pounds, and it had opened on time and on budget. On paper, it was a triumph.",
+    "British Airways was moving into the new building, with a baggage system designed to handle huge volumes of luggage. But the trouble started early. Staff had problems getting parked and through security. Some baggage handlers could not log in to the system they needed. Bags began to back up faster than people could clear them.",
+    "BA cancelled 68 flights on the first day. Some planes left without luggage. At one point, passengers could not check bags at all. The problem did not end that night. A showcase terminal had become a very public embarrassment within a matter of hours. Over the first ten days, more than 500 flights were cancelled, and about 28,000 bags failed to travel with their owners, by one widely cited count. Many suitcases had to be trucked away and sorted by hand.",
+    "For travelers, the numbers meant missed meetings, spoiled trips and long waits. The parliamentary report counted 36,584 passengers frustrated on the first day. British Airways said 23,205 bags had to be sorted by hand before they could be returned.",
+    "How could a brand new terminal fail so badly? A committee of the British Parliament investigated. It did not blame one broken part. It pointed to poor communication between the airport's owner and the airline, poor staff training, and poor testing of the systems.",
+    "The terminal had been tested. Thousands of volunteers took part in dozens of trials. But construction had run late in places, which squeezed the time to test and practice. The new chief executive of BAA, the airport's owner, also suggested that the test bags may have been too much alike. Real luggage comes in every size and shape.",
+    "Training had gaps too. One employee representative told the committee that staff got about three days to learn an area as big as Hyde Park, with little chance to practice hands on. Parts of the baggage area were still being built. British Airways later accepted that the training was not thorough enough, and that it should have delayed the move. Its chief executive called going ahead a calculated risk.",
+    "The committee concluded that the chaos could and should have been avoided. Heathrow and BA worked through the problems, and they set up closer joint teams to watch the baggage system and respond to trouble.",
+    "The lesson reaches far beyond airports. A system is more than its machines. It includes the person arriving for the first shift who needs a parking space, a password and the confidence to fix a jam. Test all of that, together, under messy real conditions, before the crowd arrives."
+  ],
+  "gallery": [
+    {
+      "caption": "The Terminal 5 check-in hall with a British Airways welcome banner.",
+      "photo": "/home/user/work/photos/lesson-heathrow-t5-1.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB1.JPG"
+      },
+      "license": "CC BY-SA 4.0",
+      "author": "Adambro"
+    },
+    {
+      "caption": "A baggage reclaim carousel at Terminal 5.",
+      "photo": "/home/user/work/photos/lesson-heathrow-t5-2.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Baggage_Reclaim.jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Terminal 5 Insider"
+    },
+    {
+      "caption": "The departures hall at Terminal 5, with rows of luggage carts.",
+      "photo": "/home/user/work/photos/lesson-heathrow-t5-3.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Departures.jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Terminal 5 Insider"
+    },
+    {
+      "caption": "British Airways planes parked at Terminal 5, seen from the air.",
+      "photo": "/home/user/work/photos/lesson-heathrow-t5-4.jpg",
+      "credit": {
+        "label": "Wikimedia · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:BA_Terminal_Heathrow_(6212176972).jpg"
+      },
+      "license": "CC BY 2.0",
+      "author": "Tony Hisgett"
+    }
+  ]
+}

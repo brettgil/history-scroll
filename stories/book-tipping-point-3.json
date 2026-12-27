@@ -1,0 +1,59 @@
+{
+  "id": "book-tipping-point-3",
+  "type": "idea",
+  "category": "Books",
+  "title": "The Power of Context",
+  "hook": "Small features of a place may steer behavior. The book's biggest example is also its most disputed.",
+  "year": "2000",
+  "added": "2026-12-26",
+  "tags": [
+    "environment",
+    "behavior",
+    "crime",
+    "new york",
+    "policing",
+    "social science"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The Tipping Point (Hachette)",
+      "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/the-tipping-point/9780316346627/"
+    },
+    {
+      "title": "Gladwell and broken windows (City Journal)",
+      "url": "https://www.city-journal.org/article/broken-windows-policing-crime-malcolm-gladwell"
+    },
+    {
+      "title": "Harcourt and Ludwig, Broken Windows (2006)",
+      "url": "https://harris.uchicago.edu/files/inline-files/Broken_windows_2006.pdf"
+    },
+    {
+      "title": "Reclaiming the subway (City Journal)",
+      "url": "https://www.city-journal.org/article/reclaiming-the-subway"
+    }
+  ],
+  "claims": [
+    "Graffiti program under David Gunn from about 1984; last graffiti car removed May 12, 1989 (https://www.city-journal.org/article/reclaiming-the-subway)",
+    "Harcourt and Ludwig found New York data and a five-city experiment did not support a simple disorder-crime link (https://harris.uchicago.edu/files/inline-files/Broken_windows_2006.pdf)",
+    "In 2024 Gladwell said he got the crime chapter wrong; City Journal's author disagrees with his retraction (https://www.city-journal.org/article/broken-windows-policing-crime-malcolm-gladwell)"
+  ],
+  "book": {
+    "id": "tipping-point",
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+  },
+  "idea": "The Power of Context",
+  "story": "Gladwell's third ingredient is context. We like to explain behavior by character: good people act well and bad people act badly. He argues that the immediate surroundings often matter more than we expect. Conditions such as disorder, crowding or group size can nudge many people the same way, and help an epidemic start or stop.\n\nHis headline case is New York, where violent crime fell sharply in the 1990s. He drew on the broken windows theory: visible neglect, such as a smashed window left unrepaired, signals that nobody is watching and invites worse. Police who pursued minor offenses, he suggested, helped tip the city away from serious crime.\n\nThis is where you need to be careful. Crime fell in many American cities, including ones that policed differently, and researchers still disagree about why. Bernard Harcourt and Jens Ludwig examined New York data and a five-city housing experiment and found no good support for a simple chain from disorder to crime. Aggressive enforcement of minor offenses also fell heavily on Black and Latino residents. In 2024, Gladwell himself said he had gotten that chapter wrong and apologized. Some writers disagree with his retreat and still think this style of policing reduced crime.\n\nThe broader insight survives in a more modest form. Surroundings do shape what people do. A well-placed reminder, good lighting or an easier default can change habits without changing anyone's character. But a neat story about one cause deserves suspicion, especially when the policy built on it affects people's liberty.",
+  "lesson": "Look at the setting before blaming the person. Then test your explanation, because big social changes rarely have one tidy cause.",
+  "try": "Pick one habit you want. Change something in the room that makes it easier today.",
+  "art": "tipping-point/context",
+  "anecdote": {
+    "title": "Cleaning the subway cars",
+    "fromBook": true,
+    "text": "In the early 1980s, New York's subway cars were covered in graffiti, inside and out. To many riders it said that no one was in charge down there.\n\nDavid Gunn, who came to run the transit system in 1984, made cleaning the trains a priority. The method was stubborn. Once a car had been cleaned, it was not to carry graffiti again. If it was tagged, crews had to remove the paint quickly or pull the car out of service. Clean trains were guarded in yards. A painter who had spent nights on a piece might never see it roll.\n\nOn May 12, 1989, the last graffiti-covered car was taken out of service. The campaign had worked at its direct goal.\n\nGladwell treats this as the first stage of a larger turnaround, followed by a crackdown on fare dodging and then citywide policing of minor offenses. He sees small signals being fixed and behavior tipping.\n\nThe first part is much easier to show than the rest. Cleaning cars plainly reduced graffiti on cars. Whether it, or the later enforcement, caused the great drop in serious crime is a separate and disputed question. Other changes were happening at the same time, and crime also fell elsewhere. Gladwell's own later doubts make that caution worth keeping."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}

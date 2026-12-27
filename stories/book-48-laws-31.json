@@ -1,0 +1,54 @@
+{
+  "id": "book-48-laws-31",
+  "type": "idea",
+  "category": "Books",
+  "title": "Control the Choices",
+  "hook": "A person can feel free while picking from a menu someone else wrote.",
+  "year": "1998",
+  "added": "2026-12-26",
+  "tags": [
+    "power",
+    "choice",
+    "persuasion",
+    "russia",
+    "ivan the terrible",
+    "politics"
+  ],
+  "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+  "sources": [
+    {
+      "title": "The 48 Laws of Power (Penguin Random House)",
+      "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+      "title": "Law 31 summary (Shortform)",
+      "url": "https://www.shortform.com/blog/48-laws-of-power-law-31-control-the-options-get-others-to-play-with-the-cards-you-deal/"
+    },
+    {
+      "title": "Oprichnina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oprichnina"
+    }
+  ],
+  "claims": [
+    "Law 31 describes framing and narrowing options, including two bad alternatives, and names Ivan the Terrible (https://www.shortform.com/blog/48-laws-of-power-law-31-control-the-options-get-others-to-play-with-the-cards-you-deal/)",
+    "Ivan left Moscow December 3, 1564; two letters January 3, 1565; envoys begged him to return; conditions; oprichnina; Novgorod 1570; dissolved 1572; historians disagree on motives (https://en.wikipedia.org/wiki/Oprichnina)"
+  ],
+  "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 31,
+    "of": 48
+  },
+  "idea": "Control the Choices",
+  "story": "Greene's thirty-first law is one of his sharpest observations. Forcing people breeds resentment. Letting them choose, from options you have arranged, gets the same result while they feel responsible for it. Having picked, they are slower to complain.\n\nHe describes several methods. Offer three courses, with yours plainly the best. Spin each one so your favorite looks safest. Argue for the thing you do not want, so that a contrary person rushes the other way. Make each delay more expensive. Or offer two options that both suit you.\n\nIt works because attention goes to comparing what is on the table, not to asking who set it. Shoppers meet this when a very costly item makes the next one look reasonable. Voters meet it when an agenda leaves out the alternative they might prefer.\n\nParents use a gentle form every day: the red cup or the blue one? The child gets a real say, and the milk still gets drunk. Narrowing choices can be kind when a long list would overwhelm someone, provided the options are honest and they can ask for something else.\n\nIt crosses a line when the frame hides a real alternative, invents urgency or traps people between harms. That is manipulation even without a single false sentence. It also breeds anger once people notice the trick, and they usually remember who built it.\n\nThe defense is to step back before picking. Ask what is missing, who wrote the list, what happens if you wait and whether \"none of these\" is allowed.",
+  "lesson": "Before choosing between options, ask who chose the options. When you set them for others, include a real way to say something else.",
+  "try": "Next time you face an either-or, write down at least one third option before you answer.",
+  "art": "48-laws/law-31",
+  "anecdote": {
+    "title": "The tsar who walked away",
+    "fromBook": true,
+    "text": "In December 1564 Tsar Ivan IV, later known as Ivan the Terrible, left Moscow with a large guard and the treasury, without making the usual arrangements for government. He settled at Aleksandrova Sloboda, a town outside the capital.\n\nOn January 3, 1565, two letters arrived. One accused the leading nobles and officials of theft and treason and announced that he was giving up the throne. The other assured the ordinary townspeople that he was not angry with them.\n\nThe capital now faced an ugly choice: a country without its ruler, with the elite blamed for his departure, or a tsar back on his own terms. A delegation went to plead with him. He agreed to return if he could punish anyone he judged a traitor, seizing property and ordering executions without interference.\n\nHe then created the oprichnina, a separate territory under his direct control, with its own armed servants. Terror followed, including a month of killing in Novgorod in 1570. The system was dissolved in 1572.\n\nGreene reads the departure as a masterful setting of options. Historians disagree about how calculated it was; some stress suspicion bordering on paranoia. Either way, the consent obtained that January was consent under pressure, and thousands paid for it."
+  },
+  "_version": "v1 · Dec 26, 2026"
+}
