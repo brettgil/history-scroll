@@ -1,0 +1,59 @@
+{
+ "id": "book-blink-1",
+ "type": "idea",
+ "category": "Books",
+ "title": "Thin-Slicing",
+ "hook": "Gladwell argues a brief glimpse can sometimes reveal as much as months of study.",
+ "year": "2005",
+ "added": "2026-12-26",
+ "tags": [
+  "intuition",
+  "decision making",
+  "psychology",
+  "art",
+  "forgery",
+  "relationships"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "Blink (Hachette / Little, Brown)",
+   "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+  },
+  {
+   "title": "Getty kouros (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Getty_kouros"
+  },
+  {
+   "title": "Getty kouros (Trafficking Culture)",
+   "url": "https://traffickingculture.org/encyclopedia/case-studies/getty-kouros/"
+  },
+  {
+   "title": "A dissection of Gottman's love lab (Slate)",
+   "url": "https://slate.com/human-interest/2010/03/a-dissection-of-john-gottman-s-love-lab.html"
+  }
+ ],
+ "claims": [
+  "Getty kouros: bought 1985 for about $10 million; Zeri objected; label 'Greek, about 530 B.C., or modern forgery'; removed from display 2018 (https://en.wikipedia.org/wiki/Getty_kouros)",
+  "Purchase approved January 1985; marble surface test later shown unreliable; provenance letters forged; 1992 Athens colloquium reached no consensus (https://traffickingculture.org/encyclopedia/case-studies/getty-kouros/)",
+  "Criticism of Gottman's prediction accuracy: formulas fitted after outcomes were known, not tested on a fresh sample (https://slate.com/human-interest/2010/03/a-dissection-of-john-gottman-s-love-lab.html)"
+ ],
+ "book": {
+  "id": "blink",
+  "title": "Blink",
+  "author": "Malcolm Gladwell",
+  "n": 1,
+  "of": 4
+ },
+ "idea": "Thin-Slicing",
+ "story": "Gladwell's word for it is thin-slicing: pulling a reliable judgment out of a very small sample of experience. A nurse senses that a patient is getting worse before the numbers move. A tennis coach sees a fault coming before the ball is struck. They often cannot say what they noticed.\n\nHis explanation is that a practiced mind picks up patterns quickly and ignores much of the noise. More information is not always better. Past a point, extra detail can bury the few clues that count and make us surer without making us more accurate.\n\nHis star example is the psychologist John Gottman, who studied videos of couples talking about a sore subject. By coding small signals, especially contempt, Gottman's team reported that it could predict with striking accuracy which marriages would end.\n\nThat claim needs care. Critics have pointed out that some of the best-known figures came from formulas built after researchers already knew which couples had split, and were not then tested on fresh couples. That tends to inflate accuracy. The finding that contempt is a bad sign is more believable than any promise to forecast a particular marriage from a few minutes of talk.\n\nThe limits of thin-slicing follow. It works best where someone has had long practice and quick, clear feedback, so they learn when they are wrong. It works poorly when the situation is new or the judge has a stake in the answer. A fast hunch is a good reason to look closer. It is not yet a verdict.",
+ "lesson": "A quick judgment is most trustworthy when built on long practice and honest feedback. Treat it as a lead to check, not proof.",
+ "try": "Write down your first impression in your own field, then check it later. Keeping score shows where your instincts are good.",
+ "art": "blink/kouros",
+ "anecdote": {
+  "title": "The statue that felt wrong",
+  "fromBook": true,
+  "text": "In the early 1980s the J. Paul Getty Museum was offered a kouros, a marble statue of a standing young man in the ancient Greek style. Complete examples are rare. The museum studied the documents and had the stone analyzed. Surface changes in the marble seemed to point to great age, and in 1985 it approved the purchase for a price usually given as around $10 million.\n\nGladwell tells how several art experts reacted differently. They looked, and something bothered them at once. It seemed too fresh, or simply off, though some struggled to explain why. Federico Zeri, one of the museum's own trustees, had already argued against buying it.\n\nLater events gave the doubters support. Letters meant to show that the statue had been in a Swiss collection for decades turned out to be forged. Scientists also learned that the kind of surface change once taken as proof of age could be produced artificially. A suspicious torso with similar features surfaced too.\n\nStill, the case is not closed. Many specialists examined the statue, and a conference in Athens in 1992 ended without agreement. For years the museum's label read \"Greek, about 530 B.C., or modern forgery.\" It was taken off display in 2018.\n\nSo the story does not prove that first impressions beat science. It shows that a trained eye's unease deserved attention, and that careful checking was still needed. Even now, nobody can say with certainty who carved it, or when."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

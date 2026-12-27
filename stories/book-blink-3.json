@@ -1,0 +1,59 @@
+{
+ "id": "book-blink-3",
+ "type": "idea",
+ "category": "Books",
+ "title": "When Snap Judgments Fail",
+ "hook": "The same speed that helps an expert can carry prejudice and panic straight into action.",
+ "year": "2005",
+ "added": "2026-12-26",
+ "tags": [
+  "bias",
+  "decision making",
+  "politics",
+  "policing",
+  "psychology",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "Blink (Hachette / Little, Brown)",
+   "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+  },
+  {
+   "title": "Harry M. Daugherty (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Harry_M._Daugherty"
+  },
+  {
+   "title": "Harding's reputation (Ohio History Connection)",
+   "url": "https://www.ohiohistory.org/hardings-reputation-deserves-a-rebound/"
+  },
+  {
+   "title": "Amadou Diallo killed by police (History.com)",
+   "url": "https://www.history.com/this-day-in-history/february-4/amadou-diallo-killed-by-police-new-york-city"
+  }
+ ],
+ "claims": [
+  "Daugherty knew Harding from 1899; managed 1920 nomination and campaign (https://en.wikipedia.org/wiki/Harry_M._Daugherty)",
+  "Harding's scandals and achievements (https://www.ohiohistory.org/hardings-reputation-deserves-a-rebound/)",
+  "February 4, 1999: 41 shots, 19 hit; officers acquitted February 25, 2000; $3 million settlement (https://www.history.com/this-day-in-history/february-4/amadou-diallo-killed-by-police-new-york-city)"
+ ],
+ "book": {
+  "id": "blink",
+  "title": "Blink",
+  "author": "Malcolm Gladwell",
+  "n": 3,
+  "of": 4
+ },
+ "idea": "When Snap Judgments Fail",
+ "story": "The other half of Gladwell's argument is a warning. A first impression can latch onto the wrong feature, such as height, a voice or skin color, and feel exactly as convincing as real insight. He calls one version the Warren Harding error: letting an impressive appearance stand in for ability.\n\nStudies of implicit associations are part of his case. People can link groups with good or bad qualities faster than they intend to, even while sincerely rejecting prejudice. How well such tests predict any one person's behavior is still disputed.\n\nHis gravest example is the death of Amadou Diallo. On February 4, 1999, four New York police officers confronted Diallo, a young immigrant from Guinea, at the entrance to his apartment building. He was unarmed. When he took out his wallet, officers apparently believed it was a gun. They fired 41 shots, and 19 struck him. He died there.\n\nA jury acquitted the officers in February 2000, and the city later paid Diallo's family $3 million to settle their lawsuit. Many people saw race at the center of the killing. Gladwell reads it as a failure to read another person's mind under extreme stress, when a few seconds left no room to correct a first belief. That is one interpretation, and it should not be taken to excuse what happened.\n\nHis remedy is to change the conditions rather than trust willpower: more training, more time and distance, and fewer chances for irrelevant cues to enter. When a judgment can hurt someone, slowing down is part of judging well.",
+ "lesson": "Appearance and fear can pose as insight. Where a mistake can harm someone, build in time, training and checks instead of trusting reflex.",
+ "try": "When rating people, set your criteria before meeting them, then score each one against the same list.",
+ "art": "blink/harding",
+ "anecdote": {
+  "title": "He looked like a president",
+  "fromBook": true,
+  "text": "Gladwell tells how Harry Daugherty, a political operator from Ohio, met a newspaper publisher named Warren Harding in 1899. Harding was tall, handsome and warm-voiced. As the story goes, Daugherty was struck at once by how much he looked like someone who should lead.\n\nDaugherty's help mattered greatly later. In 1920 the Republican convention in Chicago deadlocked between stronger contenders, and party figures turned to Harding. Daugherty managed the campaign. Harding won and then made Daugherty attorney general.\n\nThe presidency is remembered largely for scandal. In the Teapot Dome affair, government oil reserves were leased to insiders, and a cabinet officer went to prison for taking bribes. The head of the Veterans' Bureau stole from it. Harding died in office in 1923. Historians have often ranked him near the bottom, and Gladwell uses him as the model of a choice made on looks.\n\nThe record is fuller than that. Defenders point to the Washington Naval Conference, which limited warship building, the creation of a federal budget bureau and public support for an anti-lynching bill. Harding was also a capable newspaper owner who had served as Ohio's lieutenant governor and U.S. senator. He was not shown to have profited from Teapot Dome.\n\nLooks surely helped him, as they help many candidates. But an election has many causes, including a party deadlock and a country tired of war. The fair warning is narrower: when someone seems perfect for a role, ask what they have actually done."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

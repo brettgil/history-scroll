@@ -9584,6 +9584,480 @@
    "secs": 222
   },
   {
+   "id": "history-empire-state-410-days",
+   "type": "text",
+   "category": "History",
+   "title": "Up in About 410 Days",
+   "hook": "They built the world's tallest tower fast. Then it sat half empty.",
+   "year": "1930\u20131931",
+   "added": "2026-12-26",
+   "tags": [
+    "empire-state-building",
+    "new-york",
+    "construction",
+    "great-depression",
+    "lewis-hine"
+   ],
+   "sources": [
+    {
+     "title": "Engineering News-Record: The race into the sky that built the Empire State Building",
+     "url": "https://www.enr.com/articles/60722-the-race-into-the-sky-that-built-the-empire-state-building"
+    },
+    {
+     "title": "History.com: How the Empire State Building was built",
+     "url": "https://www.history.com/articles/empire-state-building-construction"
+    },
+    {
+     "title": "History.com: 10 surprising facts about the Empire State Building",
+     "url": "https://www.history.com/articles/10-surprising-facts-about-the-empire-state-building"
+    },
+    {
+     "title": "Propmodo: Why the Empire State Building was largely vacant",
+     "url": "https://propmodo.com/why-the-empire-state-building-was-largely-vacant-in-its-early-years/"
+    }
+   ],
+   "lesson": "Speed on the day often comes from decisions made long before. Plan the sequence, the deliveries and the handoffs, and the work can move fast without rushing.",
+   "meta": {
+    "Story": "Up in About 410 Days",
+    "ID": "history-empire-state-410-days",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 History",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Photograph_of_a_Workman_on_the_Framework_of_the_Empire_State_Building_-_NARA_-_518290.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Lewis_Hine_Tri_nytovaci.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Empire_State_(The_Hoister)_LACMA_M.2008.40.1051.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/history-empire-state-410-days-0.jpg",
+     "caption": "A worker on the Empire State frame, with the Chrysler Building behind, about 1930.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Workman_on_the_Framework_of_the_Empire_State_Building_-_NARA_-_518290.jpg"
+     }
+    },
+    {
+     "src": "media/history-empire-state-410-days-1.jpg",
+     "caption": "Riveters at work on the steel frame, photographed by Lewis Hine.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_Tri_nytovaci.jpg"
+     }
+    },
+    {
+     "src": "media/history-empire-state-410-days-2.jpg",
+     "caption": "A worker rides a cable high above the city, about 1931.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg"
+     }
+    },
+    {
+     "src": "media/history-empire-state-410-days-3.jpg",
+     "caption": "A worker guides a hoist line during construction, about 1931.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Empire_State_(The_Hoister)_LACMA_M.2008.40.1051.jpg"
+     }
+    }
+   ],
+   "body": [
+    "In New York in 1930, a steel skeleton was climbing into the sky so fast that people could measure its progress by the week. It would become the Empire State Building. By the usual count, from the start of work in March 1930 to opening day, the great tower went up in about 410 days.",
+    "The owners had a hard deadline: May 1, 1931. The old Waldorf-Astoria hotel stood on the site, so it had to come down first. Demolition began on October 1, 1929, just weeks before the stock market crashed. Digging started in January 1930. By April, the first steel was in place.",
+    "It was also an age of height contests. In New York, builders were racing to own the tallest tower, and the new Chrysler Building had just topped out at 1,046 feet. The Empire State plan answered with a metal crown that lifted its roof to 1,250 feet. A mast rose above that. The secret was to treat a skyscraper like an assembly line that ran upward. There was no room to store anything on a busy Manhattan block. So steel arrived only as needed, about two floors' worth at a time. Each piece was marked to show which crane, called a derrick, would lift it. A beam could come off a truck and be swung into place almost at once.",
+    "Crews worked in a steady chain. Derricks raised the steel. Riveting gangs fastened it. Behind them came floors, walls and stone. Each group knew that another was right on its heels. In July 1930, the frame rose 22 stories in 22 working days.",
+    "At the busiest point, about 3,500 people worked on the job. The building used about 57,000 tons of structural steel. Some of the most famous pictures show ironworkers balanced on narrow beams with the city far below. The photographer Lewis Hine climbed up to record them. It was dangerous work, and five workers died during construction.",
+    "The pace was easy to see. Steel reached the 26th floor by late June 1930. On September 19, the frame topped out, only months after the first column went up. Trucks kept rolling in with stone, brick, cement and thousands of other pieces, each needed at its own moment.",
+    "The tower opened on May 1, 1931, right on time. There was only one problem. The Great Depression had arrived, and few companies wanted new offices. Huge stretches of the building sat empty. New Yorkers gave it a cruel nickname: the Empty State Building.",
+    "Help came from the view. People who could not rent an office could still buy a ride to the top. By one account, the observation deck was earning about as much as office rents by 1938. The building did not turn a profit for years, not until the 1940s or early 1950s, depending on who is counting.",
+    "Today it is hard to imagine New York without it. The lesson of its birth is not simply speed. The work went fast because so much was decided before each beam arrived. The hurry you see in the old photos rested on planning that no camera could capture."
+   ],
+   "minutes": 2,
+   "audio": "media/history-empire-state-410-days.m4a",
+   "secs": 223
+  },
+  {
+   "id": "geo-akashi-bridge-kobe",
+   "type": "text",
+   "category": "Geography",
+   "title": "The Quake That Stretched a Bridge",
+   "hook": "The 1995 Kobe earthquake moved two towers and made a bridge about a meter longer.",
+   "year": "1988\u20131998",
+   "added": "2026-12-26",
+   "tags": [
+    "akashi-kaikyo",
+    "japan",
+    "kobe-earthquake",
+    "bridges",
+    "engineering"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akashi Kaikyo Bridge",
+     "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+    },
+    {
+     "title": "PBS Building Big: Akashi Kaikyo Bridge",
+     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/akashi_kaikyo.html"
+    },
+    {
+     "title": "Wikipedia: Shiun Maru disaster",
+     "url": "https://en.wikipedia.org/wiki/Shiun_Maru_disaster"
+    },
+    {
+     "title": "Wikipedia: Great Hanshin earthquake",
+     "url": "https://en.wikipedia.org/wiki/Great_Hanshin_earthquake"
+    }
+   ],
+   "lesson": "Plans meet a moving world. When conditions change midway, measure again and adjust the design instead of pretending nothing happened.",
+   "meta": {
+    "Story": "The Quake That Stretched a Bridge",
+    "ID": "geo-akashi-bridge-kobe",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Geography",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge_Maiko_Hyogo_Japan_(19175872663).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "gallery": [
+    {
+     "src": "media/geo-akashi-bridge-kobe-0.jpg",
+     "caption": "The Akashi Kaikyo Bridge lit up at night.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge_Maiko_Hyogo_Japan_(19175872663).jpg"
+     }
+    },
+    {
+     "src": "media/geo-akashi-bridge-kobe-1.jpg",
+     "caption": "A preserved section of the Nojima Fault, which moved in the 1995 earthquake.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg"
+     }
+    },
+    {
+     "src": "media/geo-akashi-bridge-kobe-2.jpg",
+     "caption": "The bridge from the air, with Kobe beyond, 2005.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG"
+     }
+    },
+    {
+     "src": "media/geo-akashi-bridge-kobe-3.jpg",
+     "caption": "Seen from space: the bridge links Awaji Island (bottom) and Kobe.",
+     "credit": {
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg"
+     }
+    }
+   ],
+   "body": [
+    "On January 17, 1995, an earthquake struck near the Japanese city of Kobe, and it moved two gigantic towers standing in the sea. They belonged to a bridge that was not finished yet. When the shaking stopped, the distance it had to cross was longer than before.",
+    "The bridge was the Akashi Kaikyo, built to link Kobe on Japan's main island with Awaji Island. The strait between them is deep, busy and often windy. For years, people crossed by boat. In 1955, a ferry sank elsewhere in the Inland Sea, killing 168 people, many of them schoolchildren. Public anger helped push the government to plan safer crossings, including one here.",
+    "Construction began in 1988. The plan was enormous: a suspension bridge with a main span of about 1,990 meters, well over a mile. Its two steel towers would rise about 928 feet above the sea. By early 1995, the towers were standing, but the roadway was not yet hung between them.",
+    "Anchoring such a thing is a job of its own. At each end, the great cables are held by a huge block, and each one took about 350,000 metric tons of concrete. The deck also had to sit about 213 feet above the water so that large ships could keep passing underneath. Then the ground broke. The Kobe earthquake was a disaster that killed thousands of people and wrecked homes, roads and railways. The fault ran close to the bridge. The towers survived without serious damage, but the ground beneath them had shifted. The gap between them had grown by about a meter, or roughly three feet.",
+    "Engineers did not have to tear anything down. They adjusted the design to fit the new shape of the land. The main span became 1,991 meters, about 6,532 feet. An extra meter that no one had planned is now part of the official length.",
+    "Everything about the bridge was made for a rough neighborhood. It was designed to stand up to winds of about 180 miles per hour and very large earthquakes. An open framework under the road lets wind pass through. Inside the towers, heavy weights called tuned mass dampers swing against the motion and calm it. Its two main cables contain about 190,000 miles of wire, enough to circle Earth more than seven times.",
+    "Even ordinary weather changes it. As the day warms and cools, the deck can grow and shrink by as much as about six feet. A structure this large is never completely still, and its designers had to plan for that motion instead of fighting it.",
+    "The bridge opened on April 5, 1998, a little over three years after the quake. It had the longest central span of any suspension bridge in the world, and it held that record for about 24 years. In 2022, a new bridge in Turkey finally passed it.",
+    "Drivers can now cross the strait in minutes. Few of them can feel that extra meter. But it is there, a quiet record of the morning the land itself changed, and of builders who measured again and kept going."
+   ],
+   "minutes": 2,
+   "audio": "media/geo-akashi-bridge-kobe.m4a",
+   "secs": 212
+  },
+  {
+   "id": "lesson-heathrow-t5",
+   "type": "text",
+   "category": "Lessons",
+   "title": "The Day Terminal 5 Lost the Bags",
+   "hook": "A gleaming new terminal opened on time. Within hours, the bags piled up.",
+   "year": "2008",
+   "added": "2026-12-26",
+   "tags": [
+    "heathrow",
+    "terminal-5",
+    "british-airways",
+    "testing",
+    "project-management"
+   ],
+   "sources": [
+    {
+     "title": "UK Parliament Transport Committee: The opening of Heathrow Terminal 5",
+     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54303.htm"
+    },
+    {
+     "title": "Transport Committee: training and testing",
+     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54304.htm"
+    },
+    {
+     "title": "Business Traveller: Terminal 5 disruption continues",
+     "url": "https://www.businesstraveller.com/news/2008/03/28/terminal-5-disruption-continues/"
+    },
+    {
+     "title": "Airport Technology: Terminal 5 feature",
+     "url": "https://www.airport-technology.com/features/feature41061/"
+    },
+    {
+     "title": "IEEE Spectrum: Thousands of bags miss flights at Terminal 5 again",
+     "url": "https://spectrum.ieee.org/thousands-of-bags-miss-flights-at-british-airways-heathrow-terminal-5-again"
+    }
+   ],
+   "lesson": "Test the whole system, including the people, under messy real conditions before opening day. Finishing the building is not the same as being ready.",
+   "meta": {
+    "Story": "The Day Terminal 5 Lost the Bags",
+    "ID": "lesson-heathrow-t5",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Lessons",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB1.JPG); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Baggage_Reclaim.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Departures.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:BA_Terminal_Heathrow_(6212176972).jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/lesson-heathrow-t5-0.jpg",
+     "caption": "The Terminal 5 check-in hall with a British Airways welcome banner.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB1.JPG"
+     }
+    },
+    {
+     "src": "media/lesson-heathrow-t5-1.jpg",
+     "caption": "A baggage reclaim carousel at Terminal 5.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Baggage_Reclaim.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-heathrow-t5-2.jpg",
+     "caption": "The departures hall at Terminal 5, with rows of luggage carts.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Departures.jpg"
+     }
+    },
+    {
+     "src": "media/lesson-heathrow-t5-3.jpg",
+     "caption": "British Airways planes parked at Terminal 5, seen from the air.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BA_Terminal_Heathrow_(6212176972).jpg"
+     }
+    }
+   ],
+   "body": [
+    "On March 27, 2008, one of the most modern airport terminals in the world opened its doors, and by the end of the day bags were piling up and flights were being cancelled. London had been waiting for Terminal 5 at Heathrow for years. It had cost about 4.3 billion pounds, and it had opened on time and on budget. On paper, it was a triumph.",
+    "British Airways was moving into the new building, with a baggage system designed to handle huge volumes of luggage. But the trouble started early. Staff had problems getting parked and through security. Some baggage handlers could not log in to the system they needed. Bags began to back up faster than people could clear them.",
+    "BA cancelled 68 flights on the first day. Some planes left without luggage. At one point, passengers could not check bags at all. The problem did not end that night. A showcase terminal had become a very public embarrassment within a matter of hours. Over the first ten days, more than 500 flights were cancelled, and about 28,000 bags failed to travel with their owners, by one widely cited count. Many suitcases had to be trucked away and sorted by hand.",
+    "For travelers, the numbers meant missed meetings, spoiled trips and long waits. The parliamentary report counted 36,584 passengers frustrated on the first day. British Airways said 23,205 bags had to be sorted by hand before they could be returned.",
+    "How could a brand new terminal fail so badly? A committee of the British Parliament investigated. It did not blame one broken part. It pointed to poor communication between the airport's owner and the airline, poor staff training, and poor testing of the systems.",
+    "The terminal had been tested. Thousands of volunteers took part in dozens of trials. But construction had run late in places, which squeezed the time to test and practice. The new chief executive of BAA, the airport's owner, also suggested that the test bags may have been too much alike. Real luggage comes in every size and shape.",
+    "Training had gaps too. One employee representative told the committee that staff got about three days to learn an area as big as Hyde Park, with little chance to practice hands on. Parts of the baggage area were still being built. British Airways later accepted that the training was not thorough enough, and that it should have delayed the move. Its chief executive called going ahead a calculated risk.",
+    "The committee concluded that the chaos could and should have been avoided. Heathrow and BA worked through the problems, and they set up closer joint teams to watch the baggage system and respond to trouble.",
+    "The lesson reaches far beyond airports. A system is more than its machines. It includes the person arriving for the first shift who needs a parking space, a password and the confidence to fix a jam. Test all of that, together, under messy real conditions, before the crowd arrives."
+   ],
+   "minutes": 2,
+   "audio": "media/lesson-heathrow-t5.m4a",
+   "secs": 213
+  },
+  {
+   "id": "prehistoric-otzi-iceman",
+   "type": "text",
+   "category": "Prehistoric",
+   "title": "The Iceman's 5,300-Year Secret",
+   "hook": "Hikers thought they had found a lost climber. He was about 5,300 years old.",
+   "year": "c. 3300 BC",
+   "added": "2026-12-26",
+   "tags": [
+    "otzi",
+    "iceman",
+    "copper-age",
+    "alps",
+    "archaeology"
+   ],
+   "sources": [
+    {
+     "title": "South Tyrol Museum of Archaeology: The discovery",
+     "url": "https://www.iceman.it/en/the-discovery/"
+    },
+    {
+     "title": "South Tyrol Museum of Archaeology: The mummy",
+     "url": "https://www.iceman.it/en/the-mummy/"
+    },
+    {
+     "title": "South Tyrol Museum of Archaeology: Research milestones",
+     "url": "https://www.iceman.it/en/the-research/milestones"
+    },
+    {
+     "title": "PBS NOVA: Who was Otzi the Iceman?",
+     "url": "https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/"
+    }
+   ],
+   "lesson": "A settled story can change when someone looks again with better tools. Keep evidence, and keep asking questions of it.",
+   "meta": {
+    "Story": "The Iceman's 5,300-Year Secret",
+    "ID": "prehistoric-otzi-iceman",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Otzi_museo.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg); Wikimedia \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg); Wikimedia \u00b7 CC BY-SA 2.5 (https://commons.wikimedia.org/wiki/File:%C3%96tzischuh_2.jpg)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "gallery": [
+    {
+     "src": "media/prehistoric-otzi-iceman-0.jpg",
+     "caption": "A reconstruction of the Iceman's clothing and gear.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Otzi_museo.jpg"
+     }
+    },
+    {
+     "src": "media/prehistoric-otzi-iceman-1.jpg",
+     "caption": "The find site in the \u00d6tztal Alps, marked with a red dot.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg"
+     }
+    },
+    {
+     "src": "media/prehistoric-otzi-iceman-2.jpg",
+     "caption": "A modern reconstruction of the Iceman's copper axe.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg"
+     }
+    },
+    {
+     "src": "media/prehistoric-otzi-iceman-3.jpg",
+     "caption": "A drawing of how one of the Iceman's shoes was made.",
+     "credit": {
+      "label": "Wikimedia \u00b7 CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%96tzischuh_2.jpg"
+     }
+    }
+   ],
+   "body": [
+    "On September 19, 1991, two German hikers high in the Alps spotted a body sticking out of the ice, and they thought they had found an unlucky mountaineer. Erika and Helmut Simon were about 10,500 feet up, near the border between Austria and Italy. They reported what they saw. Nobody guessed how long the man had been waiting.",
+    "Recovering him was clumsy. Bad weather and a lack of a helicopter caused delays. Workers finally freed him with ice picks on September 23. The next day, an archaeologist at the University of Innsbruck looked at the body and its belongings and said it was at least 4,000 years old. Even that was too young.",
+    "Later searches of the site turned up more. His quiver was recovered that week. In 1992, a careful excavation used steam to melt the snow and ice, and it found his fur cap. The hollow where he lay had helped protect him from the moving glacier for thousands of years.",
+    "Science now puts him at about 5,300 years old. He lived in the Copper Age. He became known as \u00d6tzi, after the \u00d6tztal Alps. A later survey showed he had been lying just inside Italy.",
+    "He was about 46 years old when he died, and fairly short and wiry. He carried a remarkable kit: a copper-bladed axe, a flint knife, a bow and a quiver holding 14 arrows. A belt pouch held small tools and two kinds of fungus, likely used to start fires and perhaps as medicine. He wore clothes and shoes made from animal hides and plant fibers, and a bearskin cap.",
+    "His skin carried 61 tattoos, mostly simple lines and crosses, made by rubbing charcoal into small cuts. Many sit near joints and worn spots, so researchers think they may have been a kind of treatment for pain. His lungs were darkened by smoke from open fires. His DNA even holds the oldest known evidence of Lyme disease.",
+    "Studies of his stomach revealed food from near the end of his life: meat from deer and ibex, a wild mountain goat, along with einkorn, an early kind of wheat. There was also a little bracken fern, which is toxic. Pollen and maple leaves found with him suggest that he died in early summer, not in the depth of winter.",
+    "The biggest surprise came in 2001, ten years after the discovery. A radiologist studying X-ray images noticed a stone arrowhead lodged in his left shoulder. It had gone in from behind and cut a major artery. \u00d6tzi had not simply frozen in a storm. He had been shot, and he likely bled to death quickly. A deep cut on his hand suggests he had been in a fight a few days earlier. Who attacked him, and why, is still unknown.",
+    "Today he rests in a cold chamber in Bolzano, Italy, kept near 21 degrees Fahrenheit and very high humidity. He has been studied for more than thirty years. The arrowhead was there the whole time. It took someone looking carefully, with new eyes, to see it."
+   ],
+   "minutes": 2,
+   "audio": "media/prehistoric-otzi-iceman.m4a",
+   "secs": 206
+  },
+  {
+   "id": "space-new-horizons-pluto",
+   "type": "text",
+   "category": "Space",
+   "title": "Nine Years to See Pluto",
+   "hook": "It flew for nine and a half years. Then Pluto showed us a heart.",
+   "year": "2006\u20132026",
+   "added": "2026-12-26",
+   "tags": [
+    "new-horizons",
+    "pluto",
+    "nasa",
+    "arrokoth",
+    "spacecraft"
+   ],
+   "sources": [
+    {
+     "title": "NASA Science: New Horizons mission",
+     "url": "https://science.nasa.gov/mission/new-horizons/"
+    },
+    {
+     "title": "NASA History: 15 years ago, New Horizons launched to Pluto",
+     "url": "https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/"
+    },
+    {
+     "title": "NASA: New Horizons wakes from hibernation (July 7, 2026)",
+     "url": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-spacecraft-wakes-from-hibernation-in-good-health/"
+    },
+    {
+     "title": "NASA image: Closer Look, Majestic Mountains and Frozen Plains",
+     "url": "https://images.nasa.gov/details/PIA19947"
+    }
+   ],
+   "lesson": "Some rewards take years of patient work before there is anything to show. Plan for the long wait, and get ready for the short moment when it pays off.",
+   "meta": {
+    "Story": "Nine Years to See Pluto",
+    "ID": "space-new-horizons-pluto",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Article + gallery \u00b7 Space",
+    "Image style": "Real photographs and archival images (credited)",
+    "Images": "4 real photos / archival images (credited), no AI",
+    "Photo sources": "NASA (https://images.nasa.gov/details/PIA19952); NASA (https://images.nasa.gov/details/PIA19947); NASA (https://images.nasa.gov/details/KSC-05pd2578); NASA (https://images.nasa.gov/details/PIA21590)",
+    "Research": "Written by Claude research agents; independently fact-checked",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+   },
+   "gallery": [
+    {
+     "src": "media/space-new-horizons-pluto-0.jpg",
+     "caption": "Pluto in enhanced color, July 14, 2015, with its bright heart-shaped region.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA19952"
+     }
+    },
+    {
+     "src": "media/space-new-horizons-pluto-1.jpg",
+     "caption": "Mountains, icy plains and haze layers, seen just after closest approach.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA19947"
+     }
+    },
+    {
+     "src": "media/space-new-horizons-pluto-2.jpg",
+     "caption": "Workers guide New Horizons before launch at Kennedy Space Center.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/KSC-05pd2578"
+     }
+    },
+    {
+     "src": "media/space-new-horizons-pluto-3.jpg",
+     "caption": "Looking back: sunlight rings Pluto's hazy atmosphere in blue.",
+     "credit": {
+      "label": "NASA",
+      "url": "https://images.nasa.gov/details/PIA21590"
+     }
+    }
+   ],
+   "body": [
+    "For 85 years, Pluto was little more than a point of light. Clyde Tombaugh discovered it in 1930. Telescopes could tell us it was there, far out past Neptune, but not what its ground looked like. Even the best pictures showed only a blurry dot with faint patches. To find out, someone had to go.",
+    "On January 19, 2006, an Atlas V rocket lifted off from Florida carrying a spacecraft called New Horizons. It left Earth at about 36,000 miles per hour, the fastest launch of its time. Even at that speed, the trip to Pluto would take about nine and a half years. The team had to build a machine that could coast through the cold for nearly a decade and still work perfectly on one particular day.",
+    "There would be no second chance. New Horizons was moving far too fast to stop or go into orbit. It would sweep past Pluto once and keep going. And it was so far away that a radio message out and back took about nine hours. Nobody could steer it through the big moment in real time. The spacecraft had to follow its instructions on its own.",
+    "On July 14, 2015, it passed about 4,800 miles above the surface. When the pictures arrived, Pluto was not a dull frozen ball. A huge bright region shaped like a heart spread across one side. Part of it, now called Sputnik Planitia, is a glacier of frozen nitrogen about 600 miles wide.",
+    "There was more. Mountains rose as high as 11,000 feet beside smooth icy plains. Looking back toward the Sun, the cameras caught more than a dozen layers of haze in Pluto's thin atmosphere. A small, distant world turned out to have weather, moving ice, and a complicated story of its own.",
+    "The data came home slowly. From that distance, sending everything from a few busy days took about 15 months. Scientists waited as the pictures and measurements trickled in, a little at a time.",
+    "Then New Horizons went on. On January 1, 2019, it flew about 2,200 miles from a small object in the Kuiper Belt, the ring of icy bodies beyond Neptune. Now called Arrokoth, it is about 22 miles long and shaped something like a snowman. NASA calls it the most distant object ever explored up close.",
+    "The traveler is still working. To save effort, it spends long stretches in hibernation, sending a short weekly signal about its health. In June 2026, it woke from a record 321-day sleep, about 5.9 billion miles from Earth. Its message took almost nine hours to arrive. Every report during the long nap had been green, and three instruments had kept collecting data the whole time.",
+    "Think about what that means. A spacecraft launched in 2006, designed for one quick pass, was still answering twenty years later. The heart on Pluto was there all along. It only took someone willing to wait nine and a half years to see it."
+   ],
+   "minutes": 2,
+   "audio": "media/space-new-horizons-pluto.m4a",
+   "secs": 168
+  },
+  {
    "id": "book-48-laws-1",
    "type": "idea",
    "category": "Books",
@@ -11298,6 +11772,410 @@
    "secs": 168
   },
   {
+   "id": "book-48-laws-33",
+   "type": "idea",
+   "category": "Books",
+   "title": "Discover Each Man's Thumbscrew",
+   "hook": "Greene says everyone has a soft spot. Knowing it can help you serve people, or use them.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "persuasion",
+    "manipulation",
+    "france",
+    "women in history",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 33 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-33-discover-each-mans-thumbscrew/"
+    },
+    {
+     "title": "Escadron volant (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Escadron_volant"
+    },
+    {
+     "title": "Scandal and reputation at the court of Catherine de Medici (Queen Mary University of London)",
+     "url": "https://qmro.qmul.ac.uk/xmlui/handle/123456789/453"
+    }
+   ],
+   "lesson": "People move for what they want and fear, not only for good arguments. Use that knowledge to meet real needs, never to corner anyone.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 33,
+    "of": 48
+   },
+   "idea": "Discover Each Man's Thumbscrew",
+   "story": "Greene's thirty-third law says that everyone has a weak point, something that moves them more than reason does. It may be a need for approval, an old insecurity, vanity, greed or a private pleasure they cannot resist. Find it, he argues, and you have a lever.\n\nHis advice on finding it is mostly about attention. Listen for what people bring up again and again. Notice what they get defensive about, what they envy and what they brag about, since a loud boast can cover a doubt. Small slips and offhand remarks often reveal more than prepared statements. He also suggests looking at what someone lacked earlier in life. His historical examples include Bismarck playing on a Prussian king's wish to be seen as brave, and an art dealer flattering a rich collector's unease about humble beginnings.\n\nThe observation underneath is sound. People rarely decide on logic alone, and a proposal that ignores what someone cares about or fears usually fails. A good manager learns that one colleague wants public credit while another wants a quiet afternoon to do careful work. Knowing that helps you treat them well.\n\nThe line is crossed when the soft spot becomes a handle. Feeding someone's loneliness to get money, or using a secret to force their hand, is manipulation, and sometimes blackmail or fraud. It also tends to end badly. People who discover they were worked rarely forgive it, and they warn others.\n\nThe law is perhaps most useful turned inward. Ask what makes you say yes too quickly. Flattery, fear of missing out, or wanting to seem generous? Once you can name your own lever, it gets much harder to pull.",
+   "try": "Name one thing that makes you say yes too fast. Next time it appears, wait a day before answering.",
+   "anecdote": {
+    "title": "The queen and her flying squadron",
+    "fromBook": true,
+    "text": "Catherine de' Medici ruled France through some of its most dangerous years, as mother to three kings, while Catholic and Protestant nobles fought each other. Greene tells how she managed troublesome men through a so-called flying squadron: attractive women at court who drew them into affairs and passed on their plans. In his telling, she had found their weakness and built a system around it.\n\nIt is a memorable story, and much of it is doubtful. The nickname and the darkest version of the tale come largely from hostile writers, especially Protestants who wanted to paint the royal court as corrupt. Historians who have examined the record, including Una McIlvenna, treat the idea of an organized troop of seductresses as slander, sharpened by suspicion of a powerful foreign-born woman.\n\nWhat is real is more ordinary. Catherine kept an unusually large household of ladies-in-waiting. Love affairs happened at court, as they did elsewhere, and she may sometimes have made political use of one that already existed. Charlotte de Sauve's affair with Henry of Navarre is the example often given. She also dismissed women whose behavior caused scandal, which sits awkwardly with the legend.\n\nSo the story teaches two things. Rivals do look for one another's weak points. And a tale about a scheming woman can spread because it presses on readers' own soft spot for intrigue."
+   },
+   "image": "media/book-48-laws-33.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Discover Each Man's Thumbscrew",
+    "ID": "book-48-laws-33",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 33 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_fable"
+   },
+   "audio": "media/book-48-laws-33.m4a",
+   "secs": 173
+  },
+  {
+   "id": "book-48-laws-34",
+   "type": "idea",
+   "category": "Books",
+   "title": "Be Royal in Your Own Fashion",
+   "hook": "Greene argues that people often take you at the value you set on yourself.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "confidence",
+    "negotiation",
+    "exploration",
+    "columbus",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 34 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-34-be-royal-in-your-own-fashion-act-like-a-king-to-be-treated-like-one/"
+    },
+    {
+     "title": "Christopher Columbus (World History Encyclopedia)",
+     "url": "https://www.worldhistory.org/Christopher_Columbus/"
+    },
+    {
+     "title": "Capitulations of Santa Fe (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Capitulations_of_Santa_Fe"
+    },
+    {
+     "title": "1492: An Ongoing Voyage (Library of Congress)",
+     "url": "https://loc.gov/exhibits/1492/columbus.html"
+    }
+   ],
+   "lesson": "Self-respect shapes how others respond, so ask for fair worth without apology. Presence cannot replace competence or decent treatment of people.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 34,
+    "of": 48
+   },
+   "idea": "Be Royal in Your Own Fashion",
+   "story": "Greene's thirty-fourth law holds that the way you carry yourself teaches others how to treat you. If you act as though you expect little, apologize for taking up room and accept the first offer, people tend to conclude that little is what you are worth. If you behave with calm self-respect and ask for something substantial, they may assume you have reasons.\n\nHe is not mainly talking about luxury or noise. The royal bearing he describes is composure. Such a person does not beg, does not sulk when refused and does not rush to fill a silence. Greene suggests making a bold request without sounding anxious about the answer, and dealing with people at the top as a peer. He contrasts this with a ruler who tries so hard to seem ordinary that he loses the respect his position needs.\n\nThere is support for part of this. In negotiation research, an opening number often pulls the final result toward it, and confident speakers are frequently judged more capable, sometimes more than their record justifies. That last point is also the danger. Confidence is easy to mistake for competence, by listeners and by the confident person.\n\nThe law backfires when the bearing has nothing behind it. A grand manner plus thin results reads as arrogance, and invented credentials can end a career or break the law. Treating others as subjects rather than equals loses allies quickly.\n\nA decent version is still useful. Know what your work is worth, state your request plainly and do not shrink while you wait. Dignity does not require anyone else to be smaller. You can be steady about your own value and generous about theirs.",
+   "try": "Before your next request, write the number or outcome you actually want. Say it once, plainly, then stay quiet.",
+   "anecdote": {
+    "title": "Columbus names his price",
+    "fromBook": true,
+    "text": "Christopher Columbus, the son of a weaver from Genoa, spent years trying to sell a plan to reach Asia by sailing west. King John II of Portugal turned him down in the mid-1480s. Ferdinand and Isabella of Spain also hesitated for a long time, though they kept him on a retainer.\n\nGreene's point is what Columbus asked for. He did not present himself as a grateful job seeker. He wanted to be an admiral, to govern whatever lands he claimed, and to keep a tenth of the wealth gained. In April 1492, after Granada fell, the monarchs signed an agreement granting him those titles and that share.\n\nThe story needs two cautions. Columbus was no landsman bluffing about the sea. He had sailed for years, in the Atlantic and along West Africa. And boldness did not make him right. His estimate of the distance to Asia was far too small, which is one reason experts doubted him. Had the Americas not been in the way, his crews would probably not have survived.\n\nHis grand manner also did not make him a good ruler. His government in the Caribbean was harsh, including the enslavement of Indigenous people, and complaints from colonists piled up. In 1500 a royal investigator arrested him and sent him back to Spain in chains. The crown never restored all the powers it had promised. A high price can be won with presence. Keeping it takes conduct."
+   },
+   "image": "media/book-48-laws-34.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Be Royal in Your Own Fashion",
+    "ID": "book-48-laws-34",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 34 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-48-laws-34.m4a",
+   "secs": 212
+  },
+  {
+   "id": "book-48-laws-35",
+   "type": "idea",
+   "category": "Books",
+   "title": "Master the Art of Timing",
+   "hook": "Greene's advice: never look hurried, read the moment, and move firmly when it comes.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "timing",
+    "patience",
+    "french revolution",
+    "napoleon",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 35 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/?p=1369"
+    },
+    {
+     "title": "Joseph Fouch\u00e9 (Fondation Napol\u00e9on, napoleon.org)",
+     "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/fouche-joseph-duc-dotrante-1759-1820/"
+    },
+    {
+     "title": "Joseph Fouch\u00e9 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Fouch%C3%A9"
+    }
+   ],
+   "lesson": "Haste clouds judgment, and patience often reveals the opening. But waiting is no virtue when someone needs help, and endless repositioning costs trust.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 35,
+    "of": 48
+   },
+   "idea": "Master the Art of Timing",
+   "story": "Greene's thirty-fifth law is about time as much as action. Hurry, he argues, gives you away. It tells people you are not in control, and it pushes you into mistakes that create new hurries. Patience suggests that you expect events to come round your way.\n\nHe describes three kinds of timing. The first is long: reading where things are heading and waiting through a bad season without forcing it. The second is the clock you set for others, for example by delaying an answer until an impatient opponent offers more, or by setting a deadline so someone else must decide. The third is the finish. When the moment arrives, act quickly and completely, because long patience is wasted by a hesitant ending.\n\nMuch of this is plain good sense. A request made the week after a team loses its budget will likely fail, however good it is. An angry reply written at midnight usually reads worse at nine. Waiting can bring information that no amount of effort would.\n\nThe limits are real too. Hindsight makes timing look like genius, since we remember the patient person who won and forget the one who waited until the chance was gone. Waiting can also be an excuse for avoiding a hard choice. And some things should not be timed at all. If someone is being harmed, the right moment to speak up is now.\n\nManufactured pressure deserves suspicion. A false deadline is a common sales trick, and using one is dishonest. When someone else insists you must decide this instant, that is often the best reason to slow down.",
+   "try": "Pick one reply you are itching to send. Draft it, wait until tomorrow morning, then reread before sending.",
+   "anecdote": {
+    "title": "The man who outlasted them all",
+    "fromBook": true,
+    "text": "Joseph Fouch\u00e9 began as a teacher in church-run schools and became one of the great survivors of French politics. Elected to the revolutionary Convention in 1792, he voted to execute Louis XVI. In 1793 he helped carry out a brutal repression in Lyon, where many people were killed.\n\nBy 1794 he was at odds with Robespierre, a dangerous place to be. Fouch\u00e9 worked quietly among frightened deputies, and Robespierre fell that July. Fouch\u00e9's own past then caught up with him, and he spent a lean stretch out of favor. In 1799 he became minister of police, backed Napoleon's seizure of power that November and kept his post. Napoleon removed him, brought him back, then removed him again in 1810 after learning of his secret contacts with England.\n\nIn 1815 he served Napoleon once more during the Hundred Days, then pressed him to abdicate after Waterloo while opening lines to Louis XVIII. Remarkably, the brother of the king he had voted to kill took him on as a minister.\n\nGreene admires the sense of when to lie low and when to switch. But look at the ending. The royalists had not forgotten. Within months Fouch\u00e9 was pushed out, and in early 1816 he was banished as a regicide. He died in Trieste in 1820. His timing bought him many years, yet it could not buy trust. People who change sides at exactly the right moment are often useful and seldom loved."
+   },
+   "image": "media/book-48-laws-35.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Master the Art of Timing",
+    "ID": "book-48-laws-35",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 35 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
+   },
+   "audio": "media/book-48-laws-35.m4a",
+   "secs": 210
+  },
+  {
+   "id": "book-48-laws-36",
+   "type": "idea",
+   "category": "Books",
+   "title": "Disdain Things You Cannot Have",
+   "hook": "Greene says the attention you give a problem can be the very thing that makes it grow.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "attention",
+    "self-control",
+    "mexico",
+    "military history",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 36 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-36-disdain-things-you-cannot-have-ignoring-them-is-the-best-revenge/"
+    },
+    {
+     "title": "Mexican Punitive Expedition (National Archives, Prologue)",
+     "url": "https://www.archives.gov/publications/prologue/1997/winter/mexican-punitive-expedition-2.html"
+    },
+    {
+     "title": "Pancho Villa Expedition (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Villa_Expedition"
+    },
+    {
+     "title": "Pershing's Punitive Expedition (Harding University)",
+     "url": "https://scholarworks.harding.edu/cgi/viewcontent.cgi?article=1277&context=tenor"
+    }
+   ],
+   "lesson": "Not every slight deserves your energy, and chasing can enlarge what you chase. Real harm and fair complaints still need a direct answer.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 36,
+    "of": 48
+   },
+   "idea": "Disdain Things You Cannot Have",
+   "story": "Greene's thirty-sixth law warns that attention is a kind of fuel. Chase something you cannot get, and you show that it matters and that you lack it. Attack a minor critic, and you introduce them to a much larger audience. Fuss over a small mistake, and it becomes the thing people remember.\n\nHis advice is to treat such things with cool indifference. If you cannot have it, act as though you do not want it. If an irritation cannot be fixed, or an opponent is small, do not dignify them with a fight. Silence leaves them with nothing to push against, while a public struggle puts you on the same level.\n\nAnyone who has watched an online quarrel knows the pattern. A rude comment seen by a dozen people gets a furious reply and is soon seen by thousands. There is even a popular name for the effect, the Streisand effect, after an attempt to suppress a photo of the singer's house drew huge attention to it.\n\nThe law also has a sour side. Pretending to scorn what you secretly want can turn into self-deception, and you may stop working for something that was actually within reach. Indifference can also be cruel when it is aimed at a person with a fair complaint.\n\nAnd some problems do not fade when ignored. A safety fault, a real accusation or a bully who keeps escalating needs a calm, direct response. The skill lies in sorting them. Ask whether this will grow by itself, or only if you feed it. Then spend your energy accordingly, on the things you can actually change.",
+   "try": "List one irritation you keep feeding. For one week, give it no replies and no retelling, then judge its size.",
+   "anecdote": {
+    "title": "The hunt for Pancho Villa",
+    "fromBook": true,
+    "text": "Before dawn on March 9, 1916, Pancho Villa's fighters attacked the town of Columbus, New Mexico, and the army camp beside it. Eighteen Americans were killed. Villa had recently been badly weakened in Mexico's civil war.\n\nPresident Woodrow Wilson sent troops across the border under General John J. Pershing. The force eventually numbered around 11,000 regulars, with trucks and even a few airplanes. Its quarry knew the country, and most local people who might have helped resented the invaders more than they disliked him. Clashes did cost Villa many men early on, but Pershing never caught him. Tension with the Mexican government nearly led to war. By early February 1917 the Americans had marched home.\n\nGreene presents this as a failure to follow the law. A great power poured its attention onto one raider and made him look like a giant who had defied it and survived. Historians note that the raid and its aftermath helped restore Villa's image as a hero, and his following recovered strongly once the pressure eased.\n\nThe case is less tidy than the lesson. A government cannot simply shrug when its citizens are killed, and the expedition did scatter Villa's forces for a time. It also gave the army field experience shortly before the United States entered the First World War. The fair question is not whether to respond, but what kind of response matches the goal, and what a very public chase does if it fails."
+   },
+   "image": "media/book-48-laws-36.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Disdain Things You Cannot Have",
+    "ID": "book-48-laws-36",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 36 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
+   },
+   "audio": "media/book-48-laws-36.m4a",
+   "secs": 206
+  },
+  {
+   "id": "book-48-laws-37",
+   "type": "idea",
+   "category": "Books",
+   "title": "Create Compelling Spectacles",
+   "hook": "A striking image can say in a second what a speech cannot, Greene argues.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "image",
+    "symbols",
+    "france",
+    "renaissance",
+    "women in history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 37 notes (bjpcjp)",
+     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/37-spectacles.pdf"
+    },
+    {
+     "title": "Diane de Poitiers (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Diane_de_Poitiers"
+    },
+    {
+     "title": "Diane de Poitiers (Encyclopedia.com)",
+     "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/diane-de-poitiers-1499-1566"
+    }
+   ],
+   "lesson": "Images persuade before reason gets involved. Use them to make true things clear, and question any display that asks you to feel without checking.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 37,
+    "of": 48
+   },
+   "idea": "Create Compelling Spectacles",
+   "story": "Greene's thirty-seventh law is about the eye. Words invite people to argue, he says, while a powerful image is felt before it is examined. A grand entrance, a simple emblem, a carefully staged scene or a repeated color can tie you to ideas far bigger than anything you could claim out loud. Call yourself wise and people may smirk. Surround yourself with symbols of wisdom and the thought arrives on its own.\n\nHis examples run from Cleopatra gliding up a river on a golden barge to meet Mark Antony, to Louis XIV choosing the sun as his emblem. The common thread is that the picture does the persuading. Because no sentence has been spoken, there is nothing obvious to disagree with.\n\nThis is why it works, and why it deserves care. Modern life is full of staged images: product launches, campaign backdrops, a company photograph of smiling staff planting trees. A good visual can honestly make an idea clear. A chart that shows a rising cost, or a simple demonstration of how a safety catch works, helps people understand.\n\nThe same tool can stand in for substance. When the show is larger than the facts, the gap eventually shows, and the audience feels tricked. Spectacle also costs money and sets an expectation that the next one must be bigger. Plenty of grand displays have been mocked.\n\nThe practical reading is twofold. When you have something true to say, give people a clear picture to hold. When someone shows you a dazzling picture, ask what sentence it is trying to plant, and whether you would accept that sentence if it were simply said.",
+   "try": "Turn one important point into a simple picture or demonstration, and make sure it claims no more than the facts do.",
+   "anecdote": {
+    "title": "Diane, goddess of her own court",
+    "fromBook": true,
+    "text": "Diane de Poitiers was a French noblewoman, widowed in 1531, who became the longtime companion of King Henry II. She was about twenty years older than he was. At court, where youth and alliances mattered, that might have looked like a weak position.\n\nShe had a strong image to work with. Her name echoed Diana, the Roman goddess of the hunt and the moon. After her husband died she dressed in black and white, which were accepted mourning colors and also suggested the light and dark of the moon. She kept to them for the rest of her life. At her ch\u00e2teau of Anet, rebuilt in high style, a great fountain showed the goddess reclining with a stag and hounds. Henry embraced the imagery too.\n\nGreene sees a woman who turned herself into a living emblem and so seemed to stand above ordinary rivals. The symbols surely added to her aura. But they were not the source of her power. That rested on the king's deep and lasting attachment, along with her own ability in managing property and politics.\n\nThe limit showed in 1559. Henry was badly injured in a joust and died. The spectacle remained, but the support behind it was gone. His widow, Catherine de' Medici, took charge and made Diane give up the beautiful ch\u00e2teau of Chenonceau in exchange for Chaumont. Diane withdrew to Anet and lived quietly until her death in 1566. A brilliant image can magnify a position. It cannot hold one up alone."
+   },
+   "image": "media/book-48-laws-37.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Create Compelling Spectacles",
+    "ID": "book-48-laws-37",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 37 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+   },
+   "audio": "media/book-48-laws-37.m4a",
+   "secs": 223
+  },
+  {
+   "id": "book-48-laws-38",
+   "type": "idea",
+   "category": "Books",
+   "title": "Think as You Like, Behave Like Others",
+   "hook": "Greene counsels discretion: flaunting your difference can read as contempt.",
+   "year": "1998",
+   "added": "2026-12-26",
+   "tags": [
+    "power",
+    "discretion",
+    "dissent",
+    "philosophy",
+    "italy",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "The 48 Laws of Power (Penguin Random House)",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+    },
+    {
+     "title": "Law 38 summary (Shortform)",
+     "url": "https://www.shortform.com/blog/48-laws-of-power-law-38-think-as-you-like-but-behave-like-others/"
+    },
+    {
+     "title": "Law 38 notes (bjpcjp)",
+     "url": "https://bjpcjp.github.io/pdfs/behavior/48-laws-power/38-think-vs-behave.pdf"
+    },
+    {
+     "title": "Tommaso Campanella (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/campanella/"
+    }
+   ],
+   "lesson": "Tact and local manners help ideas get a hearing. Silence has limits: speak up when others are being harmed or safety is at stake.",
+   "book": {
+    "id": "48-laws",
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "n": 38,
+    "of": 48
+   },
+   "idea": "Think as You Like, Behave Like Others",
+   "story": "Greene's thirty-eighth law says you may hold any opinion you like, but parading unconventional ones can cost you dearly. People who feel their customs mocked tend to hear contempt: you think you are better than they are. They may not argue with you. They may simply find a reason to get rid of you.\n\nSo he advises blending in. Follow the ordinary manners of the group, keep your sharpest views for trusted friends, and choose your moments. One of his warnings is the Spartan commander Pausanias, who took to Persian dress and habits after his victories and fell under suspicion at home, where he was later accused of dealing with the enemy.\n\nThere is wisdom here that has nothing to do with scheming. You need not announce every disagreement at a family dinner or a new job. Learning local customs shows respect, and people listen more readily to someone who seems to be one of them. Timing a dissenting view well can be what gets it heard.\n\nThe danger is that discretion slides into cowardice. If everyone behaves like everyone else, bad practices go unchallenged. Staying quiet while a colleague is mistreated, or nodding along with something you know is unsafe, is not cleverness. Many advances began with people who said the unpopular thing openly and paid for it.\n\nContext matters enormously. Under a regime or in a setting where honesty can get someone jailed or hurt, concealment may be the only sensible choice, and no one should judge it lightly. Where the cost is merely awkwardness, ask whether your silence protects anything more important than your comfort.",
+   "try": "Before voicing a disagreement, first state what you respect about the group's way, then make your point once.",
+   "anecdote": {
+    "title": "Campanella plays the madman",
+    "fromBook": true,
+    "text": "Tommaso Campanella was a Dominican friar from southern Italy with bold ideas and a talent for attracting trouble. In 1599 he was arrested after two fellow plotters exposed a planned revolt in Calabria against Spanish rule. He faced charges of rebellion and heresy, and execution was a real possibility.\n\nCampanella began acting insane. Under the law of the time, a man out of his mind could not repent, so he was not to be put to death in that state. His judges suspected a performance and tested it with a torture that kept him painfully awake for many hours. He did not break character. He escaped execution and was held instead, for about 27 years, in prisons in Naples.\n\nHe kept thinking there. Among many works, he wrote The City of the Sun, a picture of an ideal society very unlike the one that had locked him up. He also wrote pieces designed to show his loyalty and religious correctness. Readers still debate how sincere some of them were. He left the Naples prisons in 1626, was held in Rome until 1629, later fled to France, was welcomed at the royal court and died in Paris in 1639.\n\nGreene treats him as someone who learned to say safe things on the surface while keeping his own mind. That is a fair reading, with a warning attached. This was survival under torture, not office politics. It also shows the price of early boldness. Discretion helped him live, but it could not give back the lost decades."
+   },
+   "image": "media/book-48-laws-38.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Think as You Like, Behave Like Others",
+    "ID": "book-48-laws-38",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "The 48 Laws of Power by Robert Greene (1998), lesson 38 of 48",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_isabella"
+   },
+   "audio": "media/book-48-laws-38.m4a",
+   "secs": 191
+  },
+  {
    "id": "book-48-laws-4",
    "type": "idea",
    "category": "Books",
@@ -11958,6 +12836,266 @@
    },
    "audio": "media/book-atomic-habits-4.m4a",
    "secs": 75
+  },
+  {
+   "id": "book-blink-1",
+   "type": "idea",
+   "category": "Books",
+   "title": "Thin-Slicing",
+   "hook": "Gladwell argues a brief glimpse can sometimes reveal as much as months of study.",
+   "year": "2005",
+   "added": "2026-12-26",
+   "tags": [
+    "intuition",
+    "decision making",
+    "psychology",
+    "art",
+    "forgery",
+    "relationships"
+   ],
+   "sources": [
+    {
+     "title": "Blink (Hachette / Little, Brown)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+    },
+    {
+     "title": "Getty kouros (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Getty_kouros"
+    },
+    {
+     "title": "Getty kouros (Trafficking Culture)",
+     "url": "https://traffickingculture.org/encyclopedia/case-studies/getty-kouros/"
+    },
+    {
+     "title": "A dissection of Gottman's love lab (Slate)",
+     "url": "https://slate.com/human-interest/2010/03/a-dissection-of-john-gottman-s-love-lab.html"
+    }
+   ],
+   "lesson": "A quick judgment is most trustworthy when built on long practice and honest feedback. Treat it as a lead to check, not proof.",
+   "book": {
+    "id": "blink",
+    "title": "Blink",
+    "author": "Malcolm Gladwell",
+    "n": 1,
+    "of": 4
+   },
+   "idea": "Thin-Slicing",
+   "story": "Gladwell's word for it is thin-slicing: pulling a reliable judgment out of a very small sample of experience. A nurse senses that a patient is getting worse before the numbers move. A tennis coach sees a fault coming before the ball is struck. They often cannot say what they noticed.\n\nHis explanation is that a practiced mind picks up patterns quickly and ignores much of the noise. More information is not always better. Past a point, extra detail can bury the few clues that count and make us surer without making us more accurate.\n\nHis star example is the psychologist John Gottman, who studied videos of couples talking about a sore subject. By coding small signals, especially contempt, Gottman's team reported that it could predict with striking accuracy which marriages would end.\n\nThat claim needs care. Critics have pointed out that some of the best-known figures came from formulas built after researchers already knew which couples had split, and were not then tested on fresh couples. That tends to inflate accuracy. The finding that contempt is a bad sign is more believable than any promise to forecast a particular marriage from a few minutes of talk.\n\nThe limits of thin-slicing follow. It works best where someone has had long practice and quick, clear feedback, so they learn when they are wrong. It works poorly when the situation is new or the judge has a stake in the answer. A fast hunch is a good reason to look closer. It is not yet a verdict.",
+   "try": "Write down your first impression in your own field, then check it later. Keeping score shows where your instincts are good.",
+   "anecdote": {
+    "title": "The statue that felt wrong",
+    "fromBook": true,
+    "text": "In the early 1980s the J. Paul Getty Museum was offered a kouros, a marble statue of a standing young man in the ancient Greek style. Complete examples are rare. The museum studied the documents and had the stone analyzed. Surface changes in the marble seemed to point to great age, and in 1985 it approved the purchase for a price usually given as around $10 million.\n\nGladwell tells how several art experts reacted differently. They looked, and something bothered them at once. It seemed too fresh, or simply off, though some struggled to explain why. Federico Zeri, one of the museum's own trustees, had already argued against buying it.\n\nLater events gave the doubters support. Letters meant to show that the statue had been in a Swiss collection for decades turned out to be forged. Scientists also learned that the kind of surface change once taken as proof of age could be produced artificially. A suspicious torso with similar features surfaced too.\n\nStill, the case is not closed. Many specialists examined the statue, and a conference in Athens in 1992 ended without agreement. For years the museum's label read \"Greek, about 530 B.C., or modern forgery.\" It was taken off display in 2018.\n\nSo the story does not prove that first impressions beat science. It shows that a trained eye's unease deserved attention, and that careful checking was still needed. Even now, nobody can say with certainty who carved it, or when."
+   },
+   "image": "media/book-blink-1.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Thin-Slicing",
+    "ID": "book-blink-1",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Blink by Malcolm Gladwell (2005), lesson 1 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-blink-1.m4a",
+   "secs": 183
+  },
+  {
+   "id": "book-blink-2",
+   "type": "idea",
+   "category": "Books",
+   "title": "The Unconscious at Work",
+   "hook": "Much of your thinking happens out of sight. How much it steers you is hotly argued.",
+   "year": "2005",
+   "added": "2026-12-26",
+   "tags": [
+    "psychology",
+    "unconscious mind",
+    "priming",
+    "science",
+    "replication",
+    "habits"
+   ],
+   "sources": [
+    {
+     "title": "Blink (Hachette / Little, Brown)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+    },
+    {
+     "title": "Behavioral priming: it's all in the mind, but whose mind? (PLOS ONE)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261136"
+    },
+    {
+     "title": "A failed replication (National Geographic)",
+     "url": "https://www.nationalgeographic.com/science/article/failed-replication-bargh-psychology-study-doyen"
+    }
+   ],
+   "lesson": "Your quick mind absorbs cues from habits and surroundings. Be curious about that, and check bold claims about hidden influence before building on them.",
+   "book": {
+    "id": "blink",
+    "title": "Blink",
+    "author": "Malcolm Gladwell",
+    "n": 2,
+    "of": 4
+   },
+   "idea": "The Unconscious at Work",
+   "story": "Gladwell calls it the adaptive unconscious: the part of the mind that sizes things up quickly and quietly while you attend to something else. It is not the dark cellar of buried wishes that Freud described. It is more like an autopilot that reads faces, judges distances and notices danger, so that you do not have to reason through every step.\n\nThat much is widely accepted. You can drive a familiar route while holding a conversation, or sense a friend's mood from one word on the phone. Gladwell also stresses that people are often poor at explaining these judgments. Asked why, we produce a tidy reason that may have little to do with what moved us.\n\nHe goes further with priming, the idea that words or objects you barely register can change how you act. Volunteers exposed to words about rudeness or politeness, he reports, then behaved accordingly.\n\nHere the ground has shifted since the book appeared in 2005. Several striking experiments on behavioral priming have failed when other researchers repeated them, and many psychologists now doubt that the large effects are real or dependable. Simple priming, such as recognizing a word faster after a related one, is on much firmer footing.\n\nSo keep the broad point and hold the dramatic version loosely. Your quick mind is shaped by surroundings and habits, often without telling you. That is a reason to shape the things it learns from and to slow down when a choice matters. It is not evidence that a few planted words can run your life.",
+   "try": "Change one cue in your surroundings to support a habit, such as leaving a book where your phone usually sits.",
+   "anecdote": {
+    "title": "The words that slowed walkers, or did they?",
+    "fromBook": true,
+    "text": "In 1996 the psychologist John Bargh and colleagues published an experiment that became famous. Students were asked to build sentences from scrambled words. For some, the lists included words linked with old age, though not the idea of slowness itself. Afterward, as each student left and walked down a hallway, someone timed them. Those who had seen the old-age words walked more slowly. Gladwell presents it as a vivid sign of how the unconscious takes hints and acts on them.\n\nIn 2012 St\u00e9phane Doyen and colleagues tried it again. They timed walkers with infrared sensors instead of relying on a person with a stopwatch, and the experimenters did not know who had received which words. With 120 students, the slowing disappeared.\n\nThen they tried something clever. In a second round, with 50 new participants, the experimenters were told what to expect. Some believed primed students would walk slower. Others believed they would walk faster. A slowdown showed up on the sensors only when the experimenter expected it. The testers' beliefs seemed to matter, perhaps through cues they gave without meaning to.\n\nBargh disputed the replication and pointed to other studies supporting priming. One failed repeat cannot settle a whole field. But it was part of a larger wave of doubts that pushed psychology to demand bigger samples and stricter methods. The irony is neat: the people running the study may have been influenced without noticing, which is a kind of unconscious effect after all."
+   },
+   "image": "media/book-blink-2.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "The Unconscious at Work",
+    "ID": "book-blink-2",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Blink by Malcolm Gladwell (2005), lesson 2 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+   },
+   "audio": "media/book-blink-2.m4a",
+   "secs": 215
+  },
+  {
+   "id": "book-blink-3",
+   "type": "idea",
+   "category": "Books",
+   "title": "When Snap Judgments Fail",
+   "hook": "The same speed that helps an expert can carry prejudice and panic straight into action.",
+   "year": "2005",
+   "added": "2026-12-26",
+   "tags": [
+    "bias",
+    "decision making",
+    "politics",
+    "policing",
+    "psychology",
+    "history"
+   ],
+   "sources": [
+    {
+     "title": "Blink (Hachette / Little, Brown)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+    },
+    {
+     "title": "Harry M. Daugherty (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Harry_M._Daugherty"
+    },
+    {
+     "title": "Harding's reputation (Ohio History Connection)",
+     "url": "https://www.ohiohistory.org/hardings-reputation-deserves-a-rebound/"
+    },
+    {
+     "title": "Amadou Diallo killed by police (History.com)",
+     "url": "https://www.history.com/this-day-in-history/february-4/amadou-diallo-killed-by-police-new-york-city"
+    }
+   ],
+   "lesson": "Appearance and fear can pose as insight. Where a mistake can harm someone, build in time, training and checks instead of trusting reflex.",
+   "book": {
+    "id": "blink",
+    "title": "Blink",
+    "author": "Malcolm Gladwell",
+    "n": 3,
+    "of": 4
+   },
+   "idea": "When Snap Judgments Fail",
+   "story": "The other half of Gladwell's argument is a warning. A first impression can latch onto the wrong feature, such as height, a voice or skin color, and feel exactly as convincing as real insight. He calls one version the Warren Harding error: letting an impressive appearance stand in for ability.\n\nStudies of implicit associations are part of his case. People can link groups with good or bad qualities faster than they intend to, even while sincerely rejecting prejudice. How well such tests predict any one person's behavior is still disputed.\n\nHis gravest example is the death of Amadou Diallo. On February 4, 1999, four New York police officers confronted Diallo, a young immigrant from Guinea, at the entrance to his apartment building. He was unarmed. When he took out his wallet, officers apparently believed it was a gun. They fired 41 shots, and 19 struck him. He died there.\n\nA jury acquitted the officers in February 2000, and the city later paid Diallo's family $3 million to settle their lawsuit. Many people saw race at the center of the killing. Gladwell reads it as a failure to read another person's mind under extreme stress, when a few seconds left no room to correct a first belief. That is one interpretation, and it should not be taken to excuse what happened.\n\nHis remedy is to change the conditions rather than trust willpower: more training, more time and distance, and fewer chances for irrelevant cues to enter. When a judgment can hurt someone, slowing down is part of judging well.",
+   "try": "When rating people, set your criteria before meeting them, then score each one against the same list.",
+   "anecdote": {
+    "title": "He looked like a president",
+    "fromBook": true,
+    "text": "Gladwell tells how Harry Daugherty, a political operator from Ohio, met a newspaper publisher named Warren Harding in 1899. Harding was tall, handsome and warm-voiced. As the story goes, Daugherty was struck at once by how much he looked like someone who should lead.\n\nDaugherty's help mattered greatly later. In 1920 the Republican convention in Chicago deadlocked between stronger contenders, and party figures turned to Harding. Daugherty managed the campaign. Harding won and then made Daugherty attorney general.\n\nThe presidency is remembered largely for scandal. In the Teapot Dome affair, government oil reserves were leased to insiders, and a cabinet officer went to prison for taking bribes. The head of the Veterans' Bureau stole from it. Harding died in office in 1923. Historians have often ranked him near the bottom, and Gladwell uses him as the model of a choice made on looks.\n\nThe record is fuller than that. Defenders point to the Washington Naval Conference, which limited warship building, the creation of a federal budget bureau and public support for an anti-lynching bill. Harding was also a capable newspaper owner who had served as Ohio's lieutenant governor and U.S. senator. He was not shown to have profited from Teapot Dome.\n\nLooks surely helped him, as they help many candidates. But an election has many causes, including a party deadlock and a country tired of war. The fair warning is narrower: when someone seems perfect for a role, ask what they have actually done."
+   },
+   "image": "media/book-blink-3.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "When Snap Judgments Fail",
+    "ID": "book-blink-3",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Blink by Malcolm Gladwell (2005), lesson 3 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice bf_emma"
+   },
+   "audio": "media/book-blink-3.m4a",
+   "secs": 192
+  },
+  {
+   "id": "book-blink-4",
+   "type": "idea",
+   "category": "Books",
+   "title": "Less Can Be More",
+   "hook": "When attention is scarce, a few well-chosen facts may beat a mountain of data.",
+   "year": "2005",
+   "added": "2026-12-26",
+   "tags": [
+    "decision making",
+    "medicine",
+    "checklists",
+    "military",
+    "chicago",
+    "intuition"
+   ],
+   "sources": [
+    {
+     "title": "Blink (Hachette / Little, Brown)",
+     "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+    },
+    {
+     "title": "Clinical decision rule and chest pain triage, JAMA 2002 abstract",
+     "url": "https://read.qxmd.com/read/12117399/impact-of-a-clinical-decision-rule-on-hospital-triage-of-patients-with-suspected-acute-cardiac-ischemia-in-the-emergency-department"
+    },
+    {
+     "title": "Millennium Challenge: the real story (War on the Rocks)",
+     "url": "https://warontherocks.com/2015/11/millennium-challenge-the-real-story-of-a-corrupted-military-exercise-and-its-legacy/"
+    },
+    {
+     "title": "Decision rule improves cardiac triage (Clinical Advisor)",
+     "url": "https://www.clinician.com/articles/28110-decision-rule-improves-cardiac-triage"
+    }
+   ],
+   "lesson": "Decide in calm moments which few facts matter most, test that rule against results, and stay alert for cases it misses.",
+   "book": {
+    "id": "blink",
+    "title": "Blink",
+    "author": "Malcolm Gladwell",
+    "n": 4,
+    "of": 4
+   },
+   "idea": "Less Can Be More",
+   "story": "Gladwell's last lesson here is about helping good judgment along. In a crisis or a crowded room, people can drown in information. Each extra item seems useful, yet together they blur what matters. The better course may be to find the few signals that carry most of the weight and act on those.\n\nHe pairs a hospital with a war game. The war game was Millennium Challenge 2002, a large American military exercise. A retired Marine general, Paul Van Riper, led the opposing side. While the favored team relied on elaborate analysis, he gave his commanders room to act, struck suddenly and sank much of the simulated fleet.\n\nThe exercise was then restarted with the ships restored and limits placed on his side, which led to his protest. Officials denied that it was rigged and said it had to test particular plans within fixed schedules and safety rules. A later official report acknowledged that the opposing force had been constrained so far that the outcome was effectively scripted. It was also a messy, artificial event, so it cannot prove that instinct beats analysis.\n\nThe broader idea has support when the simple rule comes from careful research. That is the key. A short checklist built from many cases is not the same as a gut feeling. It is slow thinking done in advance, so that fast decisions go better.\n\nIt can also go wrong. Leave out a fact that matters and a simple rule fails confidently. Rules need testing on real outcomes, room for unusual cases and someone willing to say that this one does not fit.",
+   "try": "For a decision you repeat, write the three facts that matter most and check them first.",
+   "anecdote": {
+    "title": "Chest pain at Cook County",
+    "fromBook": true,
+    "text": "Cook County Hospital in Chicago was a crowded public hospital with limited money and beds. Patients arrived with chest pain, and doctors had to decide quickly who might be having a heart attack. Judgments varied widely, and intensive care space was scarce.\n\nBrendan Reilly, who led the department of medicine, turned to work by the physician Lee Goldman. Goldman's rule combined the electrocardiogram with three questions: Is the pain unstable angina? Is there fluid in the lungs? Is the top blood pressure reading below 100? The answers sorted patients into levels of risk.\n\nSome doctors resisted the idea that so short a list could rival their own assessment. The hospital tried it and measured the results. Reilly's team published them in 2002, comparing 207 patients seen before the change with 1,008 seen afterward.\n\nThe clearest gain was in efficiency, a measure of how well intensive beds were kept for those who needed them. It rose from 21 percent to 36 percent, mainly because very low-risk patients were handled differently. Safety, the share of patients with serious complications who got cardiac care beds, went from 89 to 94 percent. That difference was too small to rule out chance.\n\nSo the honest summary is that the rule saved resources without evident harm. It did not replace doctors, who still had to examine patients, gather the answers and watch for the unusual case. It was one hospital, compared before and after, not a randomized trial. Even so, it shows how a few good questions can steady a rushed decision."
+   },
+   "image": "media/book-blink-4.jpg",
+   "imageLabel": "Illustration",
+   "meta": {
+    "Story": "Less Can Be More",
+    "ID": "book-blink-4",
+    "Version": "v1 \u00b7 Dec 26, 2026",
+    "Type": "Lesson card \u00b7 Books",
+    "Book": "Blink by Malcolm Gladwell (2005), lesson 4 of 4",
+    "Image style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+    "Images": "Original illustration drawn in code (SVG), no AI",
+    "Research": "Original summary of the book's ideas, no copied text; checked against the sources",
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
+   },
+   "audio": "media/book-blink-4.m4a",
+   "secs": 215
   },
   {
    "id": "book-deep-work-1",
@@ -14867,478 +16005,484 @@
    "secs": 184
   },
   {
-   "id": "history-empire-state-410-days",
+   "id": "history-roebling-brooklyn-bridge",
    "type": "text",
    "category": "History",
-   "title": "Up in About 410 Days",
-   "hook": "They built the world's tallest tower fast. Then it sat half empty.",
-   "year": "1930\u20131931",
+   "title": "The Woman Who Finished Brooklyn's Bridge",
+   "hook": "Her husband was too sick to reach the site. So Emily Roebling learned the job.",
+   "year": "1869\u20131883",
    "added": "2026-12-26",
    "tags": [
-    "empire-state-building",
+    "brooklyn-bridge",
+    "emily-roebling",
+    "engineering",
     "new-york",
-    "construction",
-    "great-depression",
-    "lewis-hine"
+    "perseverance"
    ],
    "sources": [
     {
-     "title": "Engineering News-Record: The race into the sky that built the Empire State Building",
-     "url": "https://www.enr.com/articles/60722-the-race-into-the-sky-that-built-the-empire-state-building"
+     "title": "HISTORY: Emily Roebling and the Brooklyn Bridge",
+     "url": "https://www.history.com/articles/brooklyn-bridge-emily-roebling"
     },
     {
-     "title": "History.com: How the Empire State Building was built",
-     "url": "https://www.history.com/articles/empire-state-building-construction"
+     "title": "HISTORY: Brooklyn Bridge",
+     "url": "https://www.history.com/articles/brooklyn-bridge"
     },
     {
-     "title": "History.com: 10 surprising facts about the Empire State Building",
-     "url": "https://www.history.com/articles/10-surprising-facts-about-the-empire-state-building"
+     "title": "IEEE-USA: Famous Women Engineers in History, Emily Roebling",
+     "url": "https://ieeeusa.org/wp-content/uploads/2026/01/Famous_Women_Engineers_in_History_Book_12_-Emily_Roebling.pdf"
     },
     {
-     "title": "Propmodo: Why the Empire State Building was largely vacant",
-     "url": "https://propmodo.com/why-the-empire-state-building-was-largely-vacant-in-its-early-years/"
+     "title": "Wikipedia: Emily Warren Roebling",
+     "url": "https://en.wikipedia.org/wiki/Emily_Warren_Roebling"
+    },
+    {
+     "title": "Linda Hall Library: Emily Warren Roebling",
+     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/emily-warren-roebling/"
     }
    ],
-   "lesson": "Speed on the day often comes from decisions made long before. Plan the sequence, the deliveries and the handoffs, and the work can move fast without rushing.",
+   "lesson": "You can learn a hard job from where you stand. Emily Roebling had no engineering degree, but she studied, asked questions, and kept showing up for years.",
    "meta": {
-    "Story": "Up in About 410 Days",
-    "ID": "history-empire-state-410-days",
+    "Story": "The Woman Who Finished Brooklyn's Bridge",
+    "ID": "history-roebling-brooklyn-bridge",
     "Version": "v1 \u00b7 Dec 26, 2026",
     "Type": "Article + gallery \u00b7 History",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Photograph_of_a_Workman_on_the_Framework_of_the_Empire_State_Building_-_NARA_-_518290.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Lewis_Hine_Tri_nytovaci.jpg); Wikimedia \u00b7 CC0 (https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Empire_State_(The_Hoister)_LACMA_M.2008.40.1051.jpg)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/2001704259/); Library of Congress (https://www.loc.gov/item/90715542/); Library of Congress (https://www.loc.gov/item/ny1234/); Library of Congress (https://www.loc.gov/item/93500215/)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
    },
    "gallery": [
     {
-     "src": "media/history-empire-state-410-days-0.jpg",
-     "caption": "A worker on the Empire State frame, with the Chrysler Building behind, about 1930.",
+     "src": "media/history-roebling-brooklyn-bridge-0.jpg",
+     "caption": "An 1877 lithograph shows the Great East River Bridge as planned, years before it was finished.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Workman_on_the_Framework_of_the_Empire_State_Building_-_NARA_-_518290.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2001704259/"
      }
     },
     {
-     "src": "media/history-empire-state-410-days-1.jpg",
-     "caption": "Riveters at work on the steel frame, photographed by Lewis Hine.",
+     "src": "media/history-roebling-brooklyn-bridge-1.jpg",
+     "caption": "Construction in 1877: clearing buildings for the New York approach, with a tower behind.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_Tri_nytovaci.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/90715542/"
      }
     },
     {
-     "src": "media/history-empire-state-410-days-2.jpg",
-     "caption": "A worker rides a cable high above the city, about 1931.",
+     "src": "media/history-roebling-brooklyn-bridge-2.jpg",
+     "caption": "A worker walks a main cable near the top of the Brooklyn tower, 1982.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/ny1234/"
      }
     },
     {
-     "src": "media/history-empire-state-410-days-3.jpg",
-     "caption": "A worker guides a hoist line during construction, about 1931.",
+     "src": "media/history-roebling-brooklyn-bridge-3.jpg",
+     "caption": "A bird's-eye view of the finished bridge and New York Harbor, about 1892.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Empire_State_(The_Hoister)_LACMA_M.2008.40.1051.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/93500215/"
      }
     }
    ],
    "body": [
-    "In New York in 1930, a steel skeleton was climbing into the sky so fast that people could measure its progress by the week. It would become the Empire State Building. By the usual count, from the start of work in March 1930 to opening day, the great tower went up in about 410 days.",
-    "The owners had a hard deadline: May 1, 1931. The old Waldorf-Astoria hotel stood on the site, so it had to come down first. Demolition began on October 1, 1929, just weeks before the stock market crashed. Digging started in January 1930. By April, the first steel was in place.",
-    "It was also an age of height contests. In New York, builders were racing to own the tallest tower, and the new Chrysler Building had just topped out at 1,046 feet. The Empire State plan answered with a metal crown that lifted its roof to 1,250 feet. A mast rose above that. The secret was to treat a skyscraper like an assembly line that ran upward. There was no room to store anything on a busy Manhattan block. So steel arrived only as needed, about two floors' worth at a time. Each piece was marked to show which crane, called a derrick, would lift it. A beam could come off a truck and be swung into place almost at once.",
-    "Crews worked in a steady chain. Derricks raised the steel. Riveting gangs fastened it. Behind them came floors, walls and stone. Each group knew that another was right on its heels. In July 1930, the frame rose 22 stories in 22 working days.",
-    "At the busiest point, about 3,500 people worked on the job. The building used about 57,000 tons of structural steel. Some of the most famous pictures show ironworkers balanced on narrow beams with the city far below. The photographer Lewis Hine climbed up to record them. It was dangerous work, and five workers died during construction.",
-    "The pace was easy to see. Steel reached the 26th floor by late June 1930. On September 19, the frame topped out, only months after the first column went up. Trucks kept rolling in with stone, brick, cement and thousands of other pieces, each needed at its own moment.",
-    "The tower opened on May 1, 1931, right on time. There was only one problem. The Great Depression had arrived, and few companies wanted new offices. Huge stretches of the building sat empty. New Yorkers gave it a cruel nickname: the Empty State Building.",
-    "Help came from the view. People who could not rent an office could still buy a ride to the top. By one account, the observation deck was earning about as much as office rents by 1938. The building did not turn a profit for years, not until the 1940s or early 1950s, depending on who is counting.",
-    "Today it is hard to imagine New York without it. The lesson of its birth is not simply speed. The work went fast because so much was decided before each beam arrived. The hurry you see in the old photos rested on planning that no camera could capture."
+    "In the spring of 1872, the man building the longest suspension bridge in the world could barely move. Washington Roebling, chief engineer of the Brooklyn Bridge, had been struck by caisson disease, the illness divers call the bends. It damaged his sight and hearing and left him partly paralyzed. The bridge was nowhere near finished, and the East River still separated the cities of New York and Brooklyn. Someone had to keep the work moving.",
+    "The bridge had already taken one Roebling. Washington's father, John, designed it. In 1869, before construction began, a boat crushed John's foot while he was surveying. He died of tetanus about three weeks later, and his son took over.",
+    "The danger lay under the river. To set the towers, workers sank giant airtight boxes, called caissons, to the riverbed. Compressed air held the water out while men dug inside. On the Manhattan side, they reached 78 feet. Coming back up too fast could cripple or kill, and nobody yet understood it well. Washington spent long hours down there, sharing the risk with his crews. His body paid for it.",
+    "His wife, Emily Warren Roebling, stepped in. She had married him in 1865, and she had no formal engineering training. At first she wrote his letters and kept his notebooks. She asked her husband and his assistants one question after another. She studied mathematics and bridge engineering, reviewed plans, visited the site and met with contractors. Instructions went from Washington, through Emily, to the assistant engineers. Questions and reports came back the same way. It only worked because she understood what she was carrying.",
+    "Year after year, her role grew. She dealt with officials and engineers. Many people who study the story believe that in the final years, she was in practice running much of the work. She also had a gift for diplomacy, which mattered on a project watched over by officials and boards.",
+    "Critics wondered whether a man who never appeared at the site should still be in charge. There were moves to replace him. Emily lobbied engineers and politicians, and Washington kept his title. The man who knew the design best stayed in charge, and the woman who could explain it stayed at the center.",
+    "In May 1883, shortly before the official opening, Emily became the first person to ride across the finished bridge. She traveled by horse-drawn carriage, holding a live rooster as a sign of victory. Accounts differ on whether that was the day before the opening or about a week earlier.",
+    "The bridge opened on May 24. It had taken 14 years, cost about $15 million and claimed at least 20 lives. Its main span stretched about 1,600 feet. In a speech that day, Congressman Abram Hewitt honored the devotion of the woman who had helped carry it through.",
+    "Emily did not stop learning. In 1899, at 55, she completed a law course for women at New York University. She died in 1903. The bridge her family built still carries New Yorkers across the East River, and a plaque on it now names Emily alongside her husband and his father."
    ],
    "minutes": 2,
-   "audio": "media/history-empire-state-410-days.m4a",
-   "secs": 223
+   "audio": "media/history-roebling-brooklyn-bridge.m4a",
+   "secs": 207
   },
   {
-   "id": "geo-akashi-bridge-kobe",
+   "id": "inv-spruce-goose",
    "type": "text",
-   "category": "Geography",
-   "title": "The Quake That Stretched a Bridge",
-   "hook": "The 1995 Kobe earthquake moved two towers and made a bridge about a meter longer.",
-   "year": "1988\u20131998",
+   "category": "Inventions",
+   "title": "The Spruce Goose Flew Just Once",
+   "hook": "A giant wooden flying boat, a skeptical Congress, and one very short flight.",
+   "year": "1942\u20132001",
    "added": "2026-12-26",
    "tags": [
-    "akashi-kaikyo",
-    "japan",
-    "kobe-earthquake",
-    "bridges",
-    "engineering"
+    "spruce-goose",
+    "howard-hughes",
+    "aviation",
+    "flying-boat",
+    "wood"
    ],
    "sources": [
     {
-     "title": "Wikipedia: Akashi Kaikyo Bridge",
-     "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+     "title": "ASME Landmark: Howard Hughes Flying Boat",
+     "url": "https://www.asme.org/about-asme/engineering-history/landmarks/219-howard-hughes-flying-boat-hk-1"
     },
     {
-     "title": "PBS Building Big: Akashi Kaikyo Bridge",
-     "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/akashi_kaikyo.html"
+     "title": "HISTORY: Spruce Goose flies",
+     "url": "https://www.history.com/this-day-in-history/november-2/spruce-goose-flies"
     },
     {
-     "title": "Wikipedia: Shiun Maru disaster",
-     "url": "https://en.wikipedia.org/wiki/Shiun_Maru_disaster"
+     "title": "Evergreen Aviation & Space Museum: The Spruce Goose",
+     "url": "https://evergreenmuseum.org/exhibit/the-spruce-goose/"
     },
     {
-     "title": "Wikipedia: Great Hanshin earthquake",
-     "url": "https://en.wikipedia.org/wiki/Great_Hanshin_earthquake"
+     "title": "Wikipedia: Hughes H-4 Hercules",
+     "url": "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
     }
    ],
-   "lesson": "Plans meet a moving world. When conditions change midway, measure again and adjust the design instead of pretending nothing happened.",
+   "lesson": "A project can arrive too late for its original job and still teach something. Be honest about which problem it solved and which it did not.",
    "meta": {
-    "Story": "The Quake That Stretched a Bridge",
-    "ID": "geo-akashi-bridge-kobe",
+    "Story": "The Spruce Goose Flew Just Once",
+    "ID": "inv-spruce-goose",
     "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Geography",
+    "Type": "Article + gallery \u00b7 Inventions",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge_Maiko_Hyogo_Japan_(19175872663).jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg)",
+    "Photo sources": "Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg); Wikimedia \u00b7 Public domain (https://commons.wikimedia.org/wiki/File:Spruce_Goose.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(%22Spruce_Goose%22).jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(6586539971).jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice bm_lewis"
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_heart"
    },
    "gallery": [
     {
-     "src": "media/geo-akashi-bridge-kobe-0.jpg",
-     "caption": "The Akashi Kaikyo Bridge lit up at night.",
+     "src": "media/inv-spruce-goose-0.jpg",
+     "caption": "The Hughes H-4 Hercules on the water.",
      "credit": {
       "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge_Maiko_Hyogo_Japan_(19175872663).jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg"
      }
     },
     {
-     "src": "media/geo-akashi-bridge-kobe-1.jpg",
-     "caption": "A preserved section of the Nojima Fault, which moved in the 1995 earthquake.",
+     "src": "media/inv-spruce-goose-1.jpg",
+     "caption": "The giant flying boat being assembled at the water's edge.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Nojima_fault_side_view.jpg"
+      "label": "Wikimedia \u00b7 Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Spruce_Goose.jpg"
      }
     },
     {
-     "src": "media/geo-akashi-bridge-kobe-2.jpg",
-     "caption": "The bridge from the air, with Kobe beyond, 2005.",
+     "src": "media/inv-spruce-goose-2.jpg",
+     "caption": "Four of its eight engines, at the Evergreen museum in Oregon.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG"
+      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(%22Spruce_Goose%22).jpg"
      }
     },
     {
-     "src": "media/geo-akashi-bridge-kobe-3.jpg",
-     "caption": "Seen from space: the bridge links Awaji Island (bottom) and Kobe.",
+     "src": "media/inv-spruce-goose-3.jpg",
+     "caption": "Visitors and smaller aircraft sit beneath its wing and tail.",
      "credit": {
-      "label": "Wikimedia \u00b7 Public domain",
-      "url": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg"
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hughes_H-4_Hercules_(6586539971).jpg"
      }
     }
    ],
    "body": [
-    "On January 17, 1995, an earthquake struck near the Japanese city of Kobe, and it moved two gigantic towers standing in the sea. They belonged to a bridge that was not finished yet. When the shaking stopped, the distance it had to cross was longer than before.",
-    "The bridge was the Akashi Kaikyo, built to link Kobe on Japan's main island with Awaji Island. The strait between them is deep, busy and often windy. For years, people crossed by boat. In 1955, a ferry sank elsewhere in the Inland Sea, killing 168 people, many of them schoolchildren. Public anger helped push the government to plan safer crossings, including one here.",
-    "Construction began in 1988. The plan was enormous: a suspension bridge with a main span of about 1,990 meters, well over a mile. Its two steel towers would rise about 928 feet above the sea. By early 1995, the towers were standing, but the roadway was not yet hung between them.",
-    "Anchoring such a thing is a job of its own. At each end, the great cables are held by a huge block, and each one took about 350,000 metric tons of concrete. The deck also had to sit about 213 feet above the water so that large ships could keep passing underneath. Then the ground broke. The Kobe earthquake was a disaster that killed thousands of people and wrecked homes, roads and railways. The fault ran close to the bridge. The towers survived without serious damage, but the ground beneath them had shifted. The gap between them had grown by about a meter, or roughly three feet.",
-    "Engineers did not have to tear anything down. They adjusted the design to fit the new shape of the land. The main span became 1,991 meters, about 6,532 feet. An extra meter that no one had planned is now part of the official length.",
-    "Everything about the bridge was made for a rough neighborhood. It was designed to stand up to winds of about 180 miles per hour and very large earthquakes. An open framework under the road lets wind pass through. Inside the towers, heavy weights called tuned mass dampers swing against the motion and calm it. Its two main cables contain about 190,000 miles of wire, enough to circle Earth more than seven times.",
-    "Even ordinary weather changes it. As the day warms and cools, the deck can grow and shrink by as much as about six feet. A structure this large is never completely still, and its designers had to plan for that motion instead of fighting it.",
-    "The bridge opened on April 5, 1998, a little over three years after the quake. It had the longest central span of any suspension bridge in the world, and it held that record for about 24 years. In 2022, a new bridge in Turkey finally passed it.",
-    "Drivers can now cross the strait in minutes. Few of them can feel that extra meter. But it is there, a quiet record of the morning the land itself changed, and of builders who measured again and kept going."
+    "On November 2, 1947, a flying boat with wings wider than a football field is long lifted off the water at Long Beach, California. Howard Hughes was at the controls. It stayed up for less than a minute. It never flew again.",
+    "The idea came from wartime. German submarines were sinking Allied ships in the Atlantic. Henry Kaiser, famous for building Liberty ships, proposed flying cargo over the danger instead. A flying ship could cross the ocean where no torpedo could reach it. He teamed up with Hughes, and in November 1942 they signed a design contract. Kaiser later left the project.",
+    "The plane was enormous. It was designed to carry about 750 troops or two Sherman tanks. Its wingspan reached almost 320 feet, and eight engines of 3,000 horsepower each drove it. Because metal was precious in wartime, it was built of thin layers of wood glued together. The process shaped plywood with resin into strong, curved parts. It saved aluminum, but building something this large from wood meant solving problems few engineers had faced.",
+    "Critics called it the Spruce Goose. The name stuck, though it was mostly birch, not spruce. The nickname was catchy enough to outlive the correction, and many people still know the plane only by it.",
+    "Time worked against it. The war ended before the plane was ready. Development cost about $23 million, and a Senate committee wanted to know what the public had paid for. The question was fair. Public money had gone into an aircraft that had missed its war. In August 1947, Hughes told senators his reputation was wrapped up in the machine.",
+    "That November, he ran taxi tests in the harbor. Then, without announcing it, he took off. By most accounts, the giant rose about 70 feet, flew about a mile and settled back onto the water. The museum that holds it today gives smaller figures, so treat the exact numbers with care. Either way, it did fly. There were 36 people aboard, according to later accounts. The flight lasted under a minute, and for Hughes it answered the critics who said it would never leave the water.",
+    "Hughes did not let it go. A crew kept it ready to fly in a climate-controlled hangar until he died in 1976, at a cost of about $1 million a year. It never carried a soldier or a tank. No second and third aircraft followed. Aviation moved on, with metal airframes and more runways around the world.",
+    "Later it was shown in a dome beside the ocean liner Queen Mary. In the early 1990s it traveled north by barge and truck to McMinnville, Oregon. The Evergreen museum opened its new building around it in 2001. You can walk under its wings there today. The plane failed at the job it was designed for. It survives as proof that a huge wooden aircraft could get into the air, and as a reminder that timing matters as much as engineering."
    ],
    "minutes": 2,
-   "audio": "media/geo-akashi-bridge-kobe.m4a",
-   "secs": 212
+   "audio": "media/inv-spruce-goose.m4a",
+   "secs": 192
   },
   {
-   "id": "lesson-heathrow-t5",
+   "id": "lesson-piper-alpha",
    "type": "text",
    "category": "Lessons",
-   "title": "The Day Terminal 5 Lost the Bags",
-   "hook": "A gleaming new terminal opened on time. Within hours, the bags piled up.",
-   "year": "2008",
+   "title": "Piper Alpha: The Note That Got Lost",
+   "hook": "A missing piece of paperwork helped turn a night shift into Britain's worst rig disaster.",
+   "year": "1988\u20131992",
    "added": "2026-12-26",
    "tags": [
-    "heathrow",
-    "terminal-5",
-    "british-airways",
-    "testing",
-    "project-management"
+    "piper-alpha",
+    "safety",
+    "north-sea",
+    "handover",
+    "checklists"
    ],
    "sources": [
     {
-     "title": "UK Parliament Transport Committee: The opening of Heathrow Terminal 5",
-     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54303.htm"
+     "title": "The Chemical Engineer: Piper Alpha, the disaster in detail",
+     "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
     },
     {
-     "title": "Transport Committee: training and testing",
-     "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmtran/543/54304.htm"
+     "title": "Wikipedia: Piper Alpha",
+     "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
     },
     {
-     "title": "Business Traveller: Terminal 5 disruption continues",
-     "url": "https://www.businesstraveller.com/news/2008/03/28/terminal-5-disruption-continues/"
+     "title": "Journal of Petroleum Technology: 30 years after Piper Alpha",
+     "url": "https://jpt.spe.org/process-safety-thirty-years-after-piper-alpha-disaster"
     },
     {
-     "title": "Airport Technology: Terminal 5 feature",
-     "url": "https://www.airport-technology.com/features/feature41061/"
-    },
-    {
-     "title": "IEEE Spectrum: Thousands of bags miss flights at Terminal 5 again",
-     "url": "https://spectrum.ieee.org/thousands-of-bags-miss-flights-at-british-airways-heathrow-terminal-5-again"
+     "title": "UK Parliament (Hansard): Piper Alpha, November 12, 1990",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1990/nov/12/piper-alpha"
     }
    ],
-   "lesson": "Test the whole system, including the people, under messy real conditions before opening day. Finishing the building is not the same as being ready.",
+   "lesson": "When work passes from one person to the next, say the dangerous part out loud and make it impossible to miss. Do not assume the paperwork will carry it.",
    "meta": {
-    "Story": "The Day Terminal 5 Lost the Bags",
-    "ID": "lesson-heathrow-t5",
+    "Story": "Piper Alpha: The Note That Got Lost",
+    "ID": "lesson-piper-alpha",
     "Version": "v1 \u00b7 Dec 26, 2026",
     "Type": "Article + gallery \u00b7 Lessons",
     "Image style": "Real photographs and archival images (credited)",
-    "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB1.JPG); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Baggage_Reclaim.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Departures.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:BA_Terminal_Heathrow_(6212176972).jpg)",
+    "Images": "3 real photos / archival images (credited), no AI",
+    "Photo sources": "Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Beryl_alpha_from_air.jpg); Wikimedia \u00b7 CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_SeaPros.jpg); Wikimedia \u00b7 CC BY 2.0 (https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_daniel"
    },
    "gallery": [
     {
-     "src": "media/lesson-heathrow-t5-0.jpg",
-     "caption": "The Terminal 5 check-in hall with a British Airways welcome banner.",
+     "src": "media/lesson-piper-alpha-0.jpg",
+     "caption": "A North Sea oil and gas installation, Beryl Alpha, seen from the air. This is not Piper Alpha.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB1.JPG"
+      "label": "Wikimedia \u00b7 CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Beryl_alpha_from_air.jpg"
      }
     },
     {
-     "src": "media/lesson-heathrow-t5-1.jpg",
-     "caption": "A baggage reclaim carousel at Terminal 5.",
+     "src": "media/lesson-piper-alpha-1.jpg",
+     "caption": "A drilling rig working in the North Sea, photographed years later.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Baggage_Reclaim.jpg"
+      "label": "Wikimedia \u00b7 CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oil_platform_in_the_North_SeaPros.jpg"
      }
     },
     {
-     "src": "media/lesson-heathrow-t5-2.jpg",
-     "caption": "The departures hall at Terminal 5, with rows of luggage carts.",
+     "src": "media/lesson-piper-alpha-2.jpg",
+     "caption": "Offshore platforms are workplaces and homes far from shore.",
      "credit": {
       "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_-_Departures.jpg"
-     }
-    },
-    {
-     "src": "media/lesson-heathrow-t5-3.jpg",
-     "caption": "British Airways planes parked at Terminal 5, seen from the air.",
-     "credit": {
-      "label": "Wikimedia \u00b7 CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:BA_Terminal_Heathrow_(6212176972).jpg"
+      "url": "https://commons.wikimedia.org/wiki/File:North_Sea_Oil_Rig_(7573694644).jpg"
      }
     }
    ],
    "body": [
-    "On March 27, 2008, one of the most modern airport terminals in the world opened its doors, and by the end of the day bags were piling up and flights were being cancelled. London had been waiting for Terminal 5 at Heathrow for years. It had cost about 4.3 billion pounds, and it had opened on time and on budget. On paper, it was a triumph.",
-    "British Airways was moving into the new building, with a baggage system designed to handle huge volumes of luggage. But the trouble started early. Staff had problems getting parked and through security. Some baggage handlers could not log in to the system they needed. Bags began to back up faster than people could clear them.",
-    "BA cancelled 68 flights on the first day. Some planes left without luggage. At one point, passengers could not check bags at all. The problem did not end that night. A showcase terminal had become a very public embarrassment within a matter of hours. Over the first ten days, more than 500 flights were cancelled, and about 28,000 bags failed to travel with their owners, by one widely cited count. Many suitcases had to be trucked away and sorted by hand.",
-    "For travelers, the numbers meant missed meetings, spoiled trips and long waits. The parliamentary report counted 36,584 passengers frustrated on the first day. British Airways said 23,205 bags had to be sorted by hand before they could be returned.",
-    "How could a brand new terminal fail so badly? A committee of the British Parliament investigated. It did not blame one broken part. It pointed to poor communication between the airport's owner and the airline, poor staff training, and poor testing of the systems.",
-    "The terminal had been tested. Thousands of volunteers took part in dozens of trials. But construction had run late in places, which squeezed the time to test and practice. The new chief executive of BAA, the airport's owner, also suggested that the test bags may have been too much alike. Real luggage comes in every size and shape.",
-    "Training had gaps too. One employee representative told the committee that staff got about three days to learn an area as big as Hyde Park, with little chance to practice hands on. Parts of the baggage area were still being built. British Airways later accepted that the training was not thorough enough, and that it should have delayed the move. Its chief executive called going ahead a calculated risk.",
-    "The committee concluded that the chaos could and should have been avoided. Heathrow and BA worked through the problems, and they set up closer joint teams to watch the baggage system and respond to trouble.",
-    "The lesson reaches far beyond airports. A system is more than its machines. It includes the person arriving for the first shift who needs a parking space, a password and the confidence to fix a jam. Test all of that, together, under messy real conditions, before the crowd arrives."
+    "On the evening of July 6, 1988, the night shift on Piper Alpha did something ordinary. A pump had stopped, so they tried to start the spare one. They did not know that a safety valve was missing from it. Within minutes, the platform was on fire.",
+    "Piper Alpha stood in the North Sea off Scotland, run by Occidental. At the time it produced about a tenth of the North Sea's oil and gas. It had been built for oil and later changed to handle gas as well. On board that night were 226 people. It was a workplace and a home at once, far from shore. Pipes linked it to other platforms, so oil and gas from neighbors flowed through the same system.",
+    "Earlier that day, the spare pump, called Pump A, had been shut down for maintenance. In a separate job, its pressure safety valve was taken off. The open pipe was closed with a flat metal cover, which was not leak tested. The work was not finished when the shift ended. It was left to be finished later.",
+    "The platform used written permits to control risky jobs. But permits were filed by the type of work, not by the piece of equipment. At the evening handover, the person in charge of permits was not told about the valve. The paper describing its removal went missing among others. The next crew saw one permit for Pump A and not the other. From where they stood, starting the spare looked like a reasonable thing to do.",
+    "At about 9:45 p.m., the working pump tripped. The crew turned to Pump A. The public inquiry concluded that the most likely cause of what followed was gas condensate leaking from the loosely secured cover. At about 10 p.m., it exploded. The blast knocked out the control room, the place that was supposed to direct the response.",
+    "Other defenses failed too. The walls between sections were not built to stop a blast. The fire pumps were usually set to manual while divers were in the water, and no water from the platform reached the flames. Nearby platforms kept sending fuel for a time, and large gas lines later burst.",
+    "Smoke filled the living quarters and cut off the lifeboats. Many men had gathered there to wait for instructions. No lifeboat or life raft was successfully launched. Men who survived did so by jumping into the sea or climbing down ropes. Only 61 lived. In all, 167 people died, including two rescue boat crew.",
+    "A judge, Lord Cullen, led a public inquiry. His 1990 report made 106 recommendations, and the government accepted them. The biggest change was the safety case. Operators now had to show, in advance and in writing, that they understood their major hazards and had reduced the risks. Oversight moved to the Health and Safety Executive. A rule on the safety case followed in 1992.",
+    "The deeper lesson fits far from any oil rig. A warning only protects people if it reaches the one who is about to act. Before you hand over a task, name what is unfinished, what is unsafe and who needs to know. Then check that they heard you."
    ],
    "minutes": 2,
-   "audio": "media/lesson-heathrow-t5.m4a",
-   "secs": 213
+   "audio": "media/lesson-piper-alpha.m4a",
+   "secs": 169
   },
   {
-   "id": "prehistoric-otzi-iceman",
+   "id": "chicago-union-stock-yards",
    "type": "text",
-   "category": "Prehistoric",
-   "title": "The Iceman's 5,300-Year Secret",
-   "hook": "Hikers thought they had found a lost climber. He was about 5,300 years old.",
-   "year": "c. 3300 BC",
+   "category": "Chicago",
+   "title": "The City Built on a Stockyard",
+   "hook": "It opened on Christmas Day, 1865, and changed how America ate and how it worked.",
+   "year": "1865\u20131971",
    "added": "2026-12-26",
    "tags": [
-    "otzi",
-    "iceman",
-    "copper-age",
-    "alps",
-    "archaeology"
+    "chicago",
+    "stock-yards",
+    "meatpacking",
+    "assembly-line",
+    "the-jungle"
    ],
    "sources": [
     {
-     "title": "South Tyrol Museum of Archaeology: The discovery",
-     "url": "https://www.iceman.it/en/the-discovery/"
+     "title": "Encyclopedia of Chicago: Union Stock Yard",
+     "url": "https://encyclopedia.chicagohistory.org/pages/2218.html"
     },
     {
-     "title": "South Tyrol Museum of Archaeology: The mummy",
-     "url": "https://www.iceman.it/en/the-mummy/"
+     "title": "Wikipedia: Union Stock Yards",
+     "url": "https://en.wikipedia.org/wiki/Union_Stock_Yards"
     },
     {
-     "title": "South Tyrol Museum of Archaeology: Research milestones",
-     "url": "https://www.iceman.it/en/the-research/milestones"
+     "title": "History of Information: Ford and the assembly line",
+     "url": "https://historyofinformation.com/detail.php?entryid=3568"
     },
     {
-     "title": "PBS NOVA: Who was Otzi the Iceman?",
-     "url": "https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/"
+     "title": "HISTORY: 7 Things You May Not Know About The Jungle",
+     "url": "https://www.history.com/articles/7-things-you-may-not-know-about-the-jungle"
+    },
+    {
+     "title": "HISTORY: Upton Sinclair and US food safety reforms",
+     "url": "https://www.history.com/articles/upton-sinclair-the-jungle-us-food-safety-reforms"
+    },
+    {
+     "title": "National Park Service: Carl Sandburg and Chicago",
+     "url": "https://www.nps.gov/articles/000/carl-sandburg-and-chicago.htm"
     }
    ],
-   "lesson": "A settled story can change when someone looks again with better tools. Keep evidence, and keep asking questions of it.",
+   "lesson": "A system that is brilliant at speed can still fail the people inside it and the people it serves. Measure more than output.",
    "meta": {
-    "Story": "The Iceman's 5,300-Year Secret",
-    "ID": "prehistoric-otzi-iceman",
+    "Story": "The City Built on a Stockyard",
+    "ID": "chicago-union-stock-yards",
     "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Prehistoric",
+    "Type": "Article + gallery \u00b7 Chicago",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Otzi_museo.jpg); Wikimedia \u00b7 CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg); Wikimedia \u00b7 CC BY 3.0 (https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg); Wikimedia \u00b7 CC BY-SA 2.5 (https://commons.wikimedia.org/wiki/File:%C3%96tzischuh_2.jpg)",
+    "Photo sources": "Library of Congress (https://www.loc.gov/item/89711602/); Library of Congress (https://www.loc.gov/item/2007660844/); Library of Congress (https://www.loc.gov/item/2025665533/); Library of Congress (https://www.loc.gov/item/2011630451/)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_michael"
+    "Recorded audio": "Kokoro-82M (free, open source), voice af_bella"
    },
    "gallery": [
     {
-     "src": "media/prehistoric-otzi-iceman-0.jpg",
-     "caption": "A reconstruction of the Iceman's clothing and gear.",
+     "src": "media/chicago-union-stock-yards-0.jpg",
+     "caption": "Cattle fill the pens of the Union Stock Yards, with the packing houses behind.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Otzi_museo.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/89711602/"
      }
     },
     {
-     "src": "media/prehistoric-otzi-iceman-1.jpg",
-     "caption": "The find site in the \u00d6tztal Alps, marked with a red dot.",
+     "src": "media/chicago-union-stock-yards-1.jpg",
+     "caption": "A panorama of the pens and walkways, about 1907.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2007660844/"
      }
     },
     {
-     "src": "media/prehistoric-otzi-iceman-2.jpg",
-     "caption": "A modern reconstruction of the Iceman's copper axe.",
+     "src": "media/chicago-union-stock-yards-2.jpg",
+     "caption": "Beef cattle in a pen at the yards, on a postcard dated 1908.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2025665533/"
      }
     },
     {
-     "src": "media/prehistoric-otzi-iceman-3.jpg",
-     "caption": "A drawing of how one of the Iceman's shoes was made.",
+     "src": "media/chicago-union-stock-yards-3.jpg",
+     "caption": "The stone entrance gate that survives today.",
      "credit": {
-      "label": "Wikimedia \u00b7 CC BY-SA 2.5",
-      "url": "https://commons.wikimedia.org/wiki/File:%C3%96tzischuh_2.jpg"
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/item/2011630451/"
      }
     }
    ],
    "body": [
-    "On September 19, 1991, two German hikers high in the Alps spotted a body sticking out of the ice, and they thought they had found an unlucky mountaineer. Erika and Helmut Simon were about 10,500 feet up, near the border between Austria and Italy. They reported what they saw. Nobody guessed how long the man had been waiting.",
-    "Recovering him was clumsy. Bad weather and a lack of a helicopter caused delays. Workers finally freed him with ice picks on September 23. The next day, an archaeologist at the University of Innsbruck looked at the body and its belongings and said it was at least 4,000 years old. Even that was too young.",
-    "Later searches of the site turned up more. His quiver was recovered that week. In 1992, a careful excavation used steam to melt the snow and ice, and it found his fur cap. The hollow where he lay had helped protect him from the moving glacier for thousands of years.",
-    "Science now puts him at about 5,300 years old. He lived in the Copper Age. He became known as \u00d6tzi, after the \u00d6tztal Alps. A later survey showed he had been lying just inside Italy.",
-    "He was about 46 years old when he died, and fairly short and wiry. He carried a remarkable kit: a copper-bladed axe, a flint knife, a bow and a quiver holding 14 arrows. A belt pouch held small tools and two kinds of fungus, likely used to start fires and perhaps as medicine. He wore clothes and shoes made from animal hides and plant fibers, and a bearskin cap.",
-    "His skin carried 61 tattoos, mostly simple lines and crosses, made by rubbing charcoal into small cuts. Many sit near joints and worn spots, so researchers think they may have been a kind of treatment for pain. His lungs were darkened by smoke from open fires. His DNA even holds the oldest known evidence of Lyme disease.",
-    "Studies of his stomach revealed food from near the end of his life: meat from deer and ibex, a wild mountain goat, along with einkorn, an early kind of wheat. There was also a little bracken fern, which is toxic. Pollen and maple leaves found with him suggest that he died in early summer, not in the depth of winter.",
-    "The biggest surprise came in 2001, ten years after the discovery. A radiologist studying X-ray images noticed a stone arrowhead lodged in his left shoulder. It had gone in from behind and cut a major artery. \u00d6tzi had not simply frozen in a storm. He had been shot, and he likely bled to death quickly. A deep cut on his hand suggests he had been in a fight a few days earlier. Who attacked him, and why, is still unknown.",
-    "Today he rests in a cold chamber in Bolzano, Italy, kept near 21 degrees Fahrenheit and very high humidity. He has been studied for more than thirty years. The arrowhead was there the whole time. It took someone looking carefully, with new eyes, to see it."
+    "On Christmas Day in 1865, Chicago opened a new kind of town. Its streets were lined with wooden pens, and most of its visitors arrived on four legs. This was the Union Stock Yard, built to gather the city's scattered small cattle yards into one giant market beside the railroads.",
+    "Animals rode in from the farms and ranges of the West. Buyers walked the raised walkways and looked down on a sea of backs. Cattle, hogs and sheep were sorted, fed, watered, sold and moved on, day after day. The yards grew to about 475 acres. At their height the pens could hold 75,000 hogs, 21,000 cattle and 22,000 sheep at once.",
+    "In the mid-1870s, big meatpackers began settling next door. By 1890, about nine million animals a year passed through. In the early 1900s, about 25,000 people worked there. Many were immigrants, and many lived in the crowded neighborhoods nearby. In 1914 the poet Carl Sandburg gave Chicago a nickname that stuck: \"Hog Butcher for the World.\"",
+    "Inside the packing houses, speed came from a simple idea. Instead of one butcher handling a whole animal, the carcass moved along on overhead rails. Each worker made the same cut, again and again. The job that once took a skilled hand from start to finish was broken into small steps that a newcomer could learn quickly. It was an assembly line running in reverse.",
+    "Carmakers noticed. Henry Ford later said the idea for his moving assembly line came, in a general way, from the overhead trolley that Chicago packers used to dress beef. In 1913 his Detroit line began building cars piece by piece as they rolled past the workers. The car and the side of beef had something surprising in common: in both places, the work came to the worker.",
+    "The speed had a cost. A young writer named Upton Sinclair spent seven weeks around the yards, then wrote a novel called The Jungle. He meant to expose how immigrant workers suffered. Readers fixed instead on the filth in their food. The book appeared first as a serial in 1905, then as a book in 1906, and it caused an uproar.",
+    "President Theodore Roosevelt sent investigators, and they confirmed unsanitary conditions. On June 30, 1906, he signed the Meat Inspection Act and the Pure Food and Drug Act. Sinclair later said he had aimed at the public's heart and by accident hit it in the stomach.",
+    "The yards did not last forever. The big packers left by the late 1950s, and the pens closed in the summer of 1971, after handling more than a billion animals. The land became an industrial park. The wooden pens and raised walkways that once covered it are gone.",
+    "One piece still stands. A limestone gate, with a steer's head carved above its arch, rises over the old entrance. Drive past it today and you are passing the front door of a place that helped teach the modern world how to work on a line."
    ],
    "minutes": 2,
-   "audio": "media/prehistoric-otzi-iceman.m4a",
-   "secs": 206
+   "audio": "media/chicago-union-stock-yards.m4a",
+   "secs": 199
   },
   {
-   "id": "space-new-horizons-pluto",
+   "id": "recent-jwst-first-images",
    "type": "text",
-   "category": "Space",
-   "title": "Nine Years to See Pluto",
-   "hook": "It flew for nine and a half years. Then Pluto showed us a heart.",
-   "year": "2006\u20132026",
+   "category": "Recent",
+   "title": "The Christmas Telescope's First Look",
+   "hook": "Five years ago it left Earth folded up. Then it showed us thousands of galaxies.",
+   "year": "2021\u20132026",
    "added": "2026-12-26",
    "tags": [
-    "new-horizons",
-    "pluto",
+    "james-webb",
+    "space-telescope",
     "nasa",
-    "arrokoth",
-    "spacecraft"
+    "galaxies",
+    "exoplanets"
    ],
    "sources": [
     {
-     "title": "NASA Science: New Horizons mission",
-     "url": "https://science.nasa.gov/mission/new-horizons/"
+     "title": "NASA: Webb's first images",
+     "url": "https://nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe"
     },
     {
-     "title": "NASA History: 15 years ago, New Horizons launched to Pluto",
-     "url": "https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/"
+     "title": "NASA: Webb fact sheet",
+     "url": "https://science.nasa.gov/mission/webb/fact-sheet"
     },
     {
-     "title": "NASA: New Horizons wakes from hibernation (July 7, 2026)",
-     "url": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-spacecraft-wakes-from-hibernation-in-good-health/"
+     "title": "NASA: Webb's First Deep Field",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet"
     },
     {
-     "title": "NASA image: Closer Look, Majestic Mountains and Frozen Plains",
-     "url": "https://images.nasa.gov/details/PIA19947"
+     "title": "NASA: Cosmic Cliffs",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+    },
+    {
+     "title": "NASA: carbon dioxide in an exoplanet atmosphere",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere"
+    },
+    {
+     "title": "STScI: MoM-z14 release, January 2026",
+     "url": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107"
     }
    ],
-   "lesson": "Some rewards take years of patient work before there is anything to show. Plan for the long wait, and get ready for the short moment when it pays off.",
+   "lesson": "Patient, careful work before launch is what makes the spectacular moment possible. Build for the view you cannot yet see.",
    "meta": {
-    "Story": "Nine Years to See Pluto",
-    "ID": "space-new-horizons-pluto",
+    "Story": "The Christmas Telescope's First Look",
+    "ID": "recent-jwst-first-images",
     "Version": "v1 \u00b7 Dec 26, 2026",
-    "Type": "Article + gallery \u00b7 Space",
+    "Type": "Article + gallery \u00b7 Recent",
     "Image style": "Real photographs and archival images (credited)",
     "Images": "4 real photos / archival images (credited), no AI",
-    "Photo sources": "NASA (https://images.nasa.gov/details/PIA19952); NASA (https://images.nasa.gov/details/PIA19947); NASA (https://images.nasa.gov/details/KSC-05pd2578); NASA (https://images.nasa.gov/details/PIA21590)",
+    "Photo sources": "NASA (https://images.nasa.gov/details/carina_nebula); NASA (https://images.nasa.gov/details/webb_first_deep_field); NASA (https://images.nasa.gov/details/NHQ202112250008); NASA (https://images.nasa.gov/details/southern_ring_nebula)",
     "Research": "Written by Claude research agents; independently fact-checked",
-    "Recorded audio": "Kokoro-82M (free, open source), voice am_puck"
+    "Recorded audio": "Kokoro-82M (free, open source), voice bm_george"
    },
    "gallery": [
     {
-     "src": "media/space-new-horizons-pluto-0.jpg",
-     "caption": "Pluto in enhanced color, July 14, 2015, with its bright heart-shaped region.",
+     "src": "media/recent-jwst-first-images-0.jpg",
+     "caption": "The \"Cosmic Cliffs\" in the Carina Nebula, one of Webb's first images.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA19952"
+      "url": "https://images.nasa.gov/details/carina_nebula"
      }
     },
     {
-     "src": "media/space-new-horizons-pluto-1.jpg",
-     "caption": "Mountains, icy plains and haze layers, seen just after closest approach.",
+     "src": "media/recent-jwst-first-images-1.jpg",
+     "caption": "Webb's First Deep Field: galaxy cluster SMACS 0723.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA19947"
+      "url": "https://images.nasa.gov/details/webb_first_deep_field"
      }
     },
     {
-     "src": "media/space-new-horizons-pluto-2.jpg",
-     "caption": "Workers guide New Horizons before launch at Kennedy Space Center.",
+     "src": "media/recent-jwst-first-images-2.jpg",
+     "caption": "Webb lifts off on an Ariane 5 from French Guiana, December 25, 2021.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/KSC-05pd2578"
+      "url": "https://images.nasa.gov/details/NHQ202112250008"
      }
     },
     {
-     "src": "media/space-new-horizons-pluto-3.jpg",
-     "caption": "Looking back: sunlight rings Pluto's hazy atmosphere in blue.",
+     "src": "media/recent-jwst-first-images-3.jpg",
+     "caption": "The Southern Ring Nebula in near-infrared and mid-infrared light.",
      "credit": {
       "label": "NASA",
-      "url": "https://images.nasa.gov/details/PIA21590"
+      "url": "https://images.nasa.gov/details/southern_ring_nebula"
      }
     }
    ],
    "body": [
-    "For 85 years, Pluto was little more than a point of light. Clyde Tombaugh discovered it in 1930. Telescopes could tell us it was there, far out past Neptune, but not what its ground looked like. Even the best pictures showed only a blurry dot with faint patches. To find out, someone had to go.",
-    "On January 19, 2006, an Atlas V rocket lifted off from Florida carrying a spacecraft called New Horizons. It left Earth at about 36,000 miles per hour, the fastest launch of its time. Even at that speed, the trip to Pluto would take about nine and a half years. The team had to build a machine that could coast through the cold for nearly a decade and still work perfectly on one particular day.",
-    "There would be no second chance. New Horizons was moving far too fast to stop or go into orbit. It would sweep past Pluto once and keep going. And it was so far away that a radio message out and back took about nine hours. Nobody could steer it through the big moment in real time. The spacecraft had to follow its instructions on its own.",
-    "On July 14, 2015, it passed about 4,800 miles above the surface. When the pictures arrived, Pluto was not a dull frozen ball. A huge bright region shaped like a heart spread across one side. Part of it, now called Sputnik Planitia, is a glacier of frozen nitrogen about 600 miles wide.",
-    "There was more. Mountains rose as high as 11,000 feet beside smooth icy plains. Looking back toward the Sun, the cameras caught more than a dozen layers of haze in Pluto's thin atmosphere. A small, distant world turned out to have weather, moving ice, and a complicated story of its own.",
-    "The data came home slowly. From that distance, sending everything from a few busy days took about 15 months. Scientists waited as the pictures and measurements trickled in, a little at a time.",
-    "Then New Horizons went on. On January 1, 2019, it flew about 2,200 miles from a small object in the Kuiper Belt, the ring of icy bodies beyond Neptune. Now called Arrokoth, it is about 22 miles long and shaped something like a snowman. NASA calls it the most distant object ever explored up close.",
-    "The traveler is still working. To save effort, it spends long stretches in hibernation, sending a short weekly signal about its health. In June 2026, it woke from a record 321-day sleep, about 5.9 billion miles from Earth. Its message took almost nine hours to arrive. Every report during the long nap had been green, and three instruments had kept collecting data the whole time.",
-    "Think about what that means. A spacecraft launched in 2006, designed for one quick pass, was still answering twenty years later. The heart on Pluto was there all along. It only took someone willing to wait nine and a half years to see it."
+    "On Christmas morning in 2021, a rocket rose from a jungle coast in French Guiana carrying a telescope folded up like a paper puzzle. The James Webb Space Telescope was headed about a million miles from Earth, far beyond the reach of any astronaut repair crew. If it failed to open, there would be no easy second chance. Scientists and engineers had spent decades building it, and now they could only watch and send commands.",
+    "Once in space, it had to unfold. Its gold-coated mirror, about 21 feet across, is made of 18 segments. Its sunshield, five thin layers about the size of a tennis court, keeps the instruments cold. That cold matters, because Webb looks mainly in infrared light, the kind we feel as heat. Infrared can slip through clouds of dust that block ordinary light. It can also catch light from very distant galaxies, stretched by the expanding universe.",
+    "On July 12, 2022, NASA unveiled Webb's first set of full-color images. One showed a cluster of galaxies called SMACS 0723, seen as it was 4.6 billion years ago. The patch of sky is about the size of a grain of sand held at arm's length. It is crowded with thousands of galaxies. Some appear as smears and arcs, bent out of shape.",
+    "The cluster's gravity acts like a lens, magnifying objects far behind it. Light from one of those galaxies had traveled for 13.1 billion years. Webb gathered the whole picture in 12.5 hours. Hubble's deepest views had taken weeks.",
+    "Another image looked like mountains at night. These \"Cosmic Cliffs\" are the edge of a cavity of gas and dust in the Carina Nebula, about 7,600 light-years away. The tallest peaks are about 7 light-years high. Fierce light from young stars is carving them, and Webb's infrared eyes reveal stars still hidden inside. What looks like solid rock is thin gas and dust on a scale almost impossible to picture.",
+    "There was more: a ring of gas thrown off by a dying star, about 2,000 light-years away, and signs of water in the atmosphere of a planet orbiting another star. A month later, scientists reported the first clear evidence of carbon dioxide in an exoplanet's atmosphere, on a world called WASP-39 b. It is a puffy giant about 700 light-years away. Webb read the gas from the starlight that filtered through the planet's air.",
+    "Webb also keeps looking deeper. In January 2026, astronomers reported a galaxy called MoM-z14, seen as it was about 280 million years after the big bang. It belongs to a surprising group of early galaxies that look brighter than scientists expected. Astronomers are still working out why. It is the kind of puzzle a new instrument is built to find.",
+    "So the telescope that left on Christmas has done what good tools do. It answered some questions and raised better ones. Much of the sky it can reach has not been studied yet. And every picture began with engineers making sure, long before launch, that a folded machine would open in the dark."
    ],
    "minutes": 2,
-   "audio": "media/space-new-horizons-pluto.m4a",
-   "secs": 168
+   "audio": "media/recent-jwst-first-images.m4a",
+   "secs": 202
   }
  ]
 }

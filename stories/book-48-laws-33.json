@@ -1,0 +1,59 @@
+{
+ "id": "book-48-laws-33",
+ "type": "idea",
+ "category": "Books",
+ "title": "Discover Each Man's Thumbscrew",
+ "hook": "Greene says everyone has a soft spot. Knowing it can help you serve people, or use them.",
+ "year": "1998",
+ "added": "2026-12-26",
+ "tags": [
+  "power",
+  "persuasion",
+  "manipulation",
+  "france",
+  "women in history",
+  "history"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "The 48 Laws of Power (Penguin Random House)",
+   "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/9780140280197/"
+  },
+  {
+   "title": "Law 33 summary (Shortform)",
+   "url": "https://www.shortform.com/blog/48-laws-of-power-law-33-discover-each-mans-thumbscrew/"
+  },
+  {
+   "title": "Escadron volant (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Escadron_volant"
+  },
+  {
+   "title": "Scandal and reputation at the court of Catherine de Medici (Queen Mary University of London)",
+   "url": "https://qmro.qmul.ac.uk/xmlui/handle/123456789/453"
+  }
+ ],
+ "claims": [
+  "Law 33 examples include Catherine de' Medici's flying squadron, Bismarck and King William, and Duveen and Arabella Huntington (https://www.shortform.com/blog/48-laws-of-power-law-33-discover-each-mans-thumbscrew/)",
+  "Historical truth of the flying squadron is doubtful; term used by Huguenot critics; historians including McIlvenna treat it as slander; Charlotte de Sauve's affair with Henry of Navarre (https://en.wikipedia.org/wiki/Escadron_volant)",
+  "Scholarship on scandal and reputation at Catherine's court (https://qmro.qmul.ac.uk/xmlui/handle/123456789/453)"
+ ],
+ "book": {
+  "id": "48-laws",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "n": 33,
+  "of": 48
+ },
+ "idea": "Discover Each Man's Thumbscrew",
+ "story": "Greene's thirty-third law says that everyone has a weak point, something that moves them more than reason does. It may be a need for approval, an old insecurity, vanity, greed or a private pleasure they cannot resist. Find it, he argues, and you have a lever.\n\nHis advice on finding it is mostly about attention. Listen for what people bring up again and again. Notice what they get defensive about, what they envy and what they brag about, since a loud boast can cover a doubt. Small slips and offhand remarks often reveal more than prepared statements. He also suggests looking at what someone lacked earlier in life. His historical examples include Bismarck playing on a Prussian king's wish to be seen as brave, and an art dealer flattering a rich collector's unease about humble beginnings.\n\nThe observation underneath is sound. People rarely decide on logic alone, and a proposal that ignores what someone cares about or fears usually fails. A good manager learns that one colleague wants public credit while another wants a quiet afternoon to do careful work. Knowing that helps you treat them well.\n\nThe line is crossed when the soft spot becomes a handle. Feeding someone's loneliness to get money, or using a secret to force their hand, is manipulation, and sometimes blackmail or fraud. It also tends to end badly. People who discover they were worked rarely forgive it, and they warn others.\n\nThe law is perhaps most useful turned inward. Ask what makes you say yes too quickly. Flattery, fear of missing out, or wanting to seem generous? Once you can name your own lever, it gets much harder to pull.",
+ "lesson": "People move for what they want and fear, not only for good arguments. Use that knowledge to meet real needs, never to corner anyone.",
+ "try": "Name one thing that makes you say yes too fast. Next time it appears, wait a day before answering.",
+ "art": "48-laws/law-33",
+ "anecdote": {
+  "title": "The queen and her flying squadron",
+  "fromBook": true,
+  "text": "Catherine de' Medici ruled France through some of its most dangerous years, as mother to three kings, while Catholic and Protestant nobles fought each other. Greene tells how she managed troublesome men through a so-called flying squadron: attractive women at court who drew them into affairs and passed on their plans. In his telling, she had found their weakness and built a system around it.\n\nIt is a memorable story, and much of it is doubtful. The nickname and the darkest version of the tale come largely from hostile writers, especially Protestants who wanted to paint the royal court as corrupt. Historians who have examined the record, including Una McIlvenna, treat the idea of an organized troop of seductresses as slander, sharpened by suspicion of a powerful foreign-born woman.\n\nWhat is real is more ordinary. Catherine kept an unusually large household of ladies-in-waiting. Love affairs happened at court, as they did elsewhere, and she may sometimes have made political use of one that already existed. Charlotte de Sauve's affair with Henry of Navarre is the example often given. She also dismissed women whose behavior caused scandal, which sits awkwardly with the legend.\n\nSo the story teaches two things. Rivals do look for one another's weak points. And a tale about a scheming woman can spread because it presses on readers' own soft spot for intrigue."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "book-blink-2",
+ "type": "idea",
+ "category": "Books",
+ "title": "The Unconscious at Work",
+ "hook": "Much of your thinking happens out of sight. How much it steers you is hotly argued.",
+ "year": "2005",
+ "added": "2026-12-26",
+ "tags": [
+  "psychology",
+  "unconscious mind",
+  "priming",
+  "science",
+  "replication",
+  "habits"
+ ],
+ "style": "Original flat geometric illustration drawn in code (SVG), no AI, no text.",
+ "sources": [
+  {
+   "title": "Blink (Hachette / Little, Brown)",
+   "url": "https://www.hachettebookgroup.com/titles/malcolm-gladwell/blink/9780316172325/?lens=little-brown"
+  },
+  {
+   "title": "Behavioral priming: it's all in the mind, but whose mind? (PLOS ONE)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261136"
+  },
+  {
+   "title": "A failed replication (National Geographic)",
+   "url": "https://www.nationalgeographic.com/science/article/failed-replication-bargh-psychology-study-doyen"
+  }
+ ],
+ "claims": [
+  "Doyen et al.: 120 students, no walking difference; second study with 50 participants, sensor slowdown only when experimenters expected it (https://pmc.ncbi.nlm.nih.gov/articles/PMC3261136)",
+  "Bargh's 1996 study; 2012 failed replication and Bargh's response (https://www.nationalgeographic.com/science/article/failed-replication-bargh-psychology-study-doyen)"
+ ],
+ "book": {
+  "id": "blink",
+  "title": "Blink",
+  "author": "Malcolm Gladwell",
+  "n": 2,
+  "of": 4
+ },
+ "idea": "The Unconscious at Work",
+ "story": "Gladwell calls it the adaptive unconscious: the part of the mind that sizes things up quickly and quietly while you attend to something else. It is not the dark cellar of buried wishes that Freud described. It is more like an autopilot that reads faces, judges distances and notices danger, so that you do not have to reason through every step.\n\nThat much is widely accepted. You can drive a familiar route while holding a conversation, or sense a friend's mood from one word on the phone. Gladwell also stresses that people are often poor at explaining these judgments. Asked why, we produce a tidy reason that may have little to do with what moved us.\n\nHe goes further with priming, the idea that words or objects you barely register can change how you act. Volunteers exposed to words about rudeness or politeness, he reports, then behaved accordingly.\n\nHere the ground has shifted since the book appeared in 2005. Several striking experiments on behavioral priming have failed when other researchers repeated them, and many psychologists now doubt that the large effects are real or dependable. Simple priming, such as recognizing a word faster after a related one, is on much firmer footing.\n\nSo keep the broad point and hold the dramatic version loosely. Your quick mind is shaped by surroundings and habits, often without telling you. That is a reason to shape the things it learns from and to slow down when a choice matters. It is not evidence that a few planted words can run your life.",
+ "lesson": "Your quick mind absorbs cues from habits and surroundings. Be curious about that, and check bold claims about hidden influence before building on them.",
+ "try": "Change one cue in your surroundings to support a habit, such as leaving a book where your phone usually sits.",
+ "art": "blink/priming",
+ "anecdote": {
+  "title": "The words that slowed walkers, or did they?",
+  "fromBook": true,
+  "text": "In 1996 the psychologist John Bargh and colleagues published an experiment that became famous. Students were asked to build sentences from scrambled words. For some, the lists included words linked with old age, though not the idea of slowness itself. Afterward, as each student left and walked down a hallway, someone timed them. Those who had seen the old-age words walked more slowly. Gladwell presents it as a vivid sign of how the unconscious takes hints and acts on them.\n\nIn 2012 Stéphane Doyen and colleagues tried it again. They timed walkers with infrared sensors instead of relying on a person with a stopwatch, and the experimenters did not know who had received which words. With 120 students, the slowing disappeared.\n\nThen they tried something clever. In a second round, with 50 new participants, the experimenters were told what to expect. Some believed primed students would walk slower. Others believed they would walk faster. A slowdown showed up on the sensors only when the experimenter expected it. The testers' beliefs seemed to matter, perhaps through cues they gave without meaning to.\n\nBargh disputed the replication and pointed to other studies supporting priming. One failed repeat cannot settle a whole field. But it was part of a larger wave of doubts that pushed psychology to demand bigger samples and stricter methods. The irony is neat: the people running the study may have been influenced without noticing, which is a kind of unconscious effect after all."
+ },
+ "_version": "v1 · Dec 26, 2026"
+}
