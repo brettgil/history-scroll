@@ -153,7 +153,7 @@ function cardHTML(s) {
     <div class="shade"></div>
     ${label}
     <div class="meta">${kicker}<h2 class="title">${esc(s.type === 'idea' ? s.idea : s.title)}</h2>${bookLine(s)}<p class="hook">${esc(s.hook)}</p>
-      <div class="row-btns"><span class="playbadge">${icons.play}${durLabel(s)}</span>${saveBtn(s, 'pill')}</div>
+      <div class="row-btns"><span class="playbadge">${icons.play}${durLabel(s)}</span><button class="pill play3" data-act="play3" aria-label="Play three stories in a row, starting here">${icons.play}Play ${SET}</button>${saveBtn(s, 'pill')}</div>
     </div>
   </article>`;
 }
@@ -178,6 +178,7 @@ feed.addEventListener('click', e => {
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (act === 'unread') return setRead(s.id, false);
   if (act === 'details') return showDetails(s);
+  if (act === 'play3') return playSet([s, ...pickNext(s.id, SET - 1, new Set([s.id]))]);
   openReader(s);
 });
 
@@ -213,7 +214,7 @@ function openSheet(id) {
 }
 function closeSheet(sh) {
   sh.hidden = true;
-  if (sh.id === 'reader') stopPlayer();
+  if (sh.id === 'reader') { stopPlayer(); queue = null; }
   stopSpeaking();
 }
 // Android back button / back swipe closes the open panel instead of leaving the app
@@ -263,8 +264,9 @@ function heroHTML(s) {
     <div class="dots">${s.gallery.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div><p class="cap">${esc(s.gallery[0].caption || '')}</p>`;
 }
 const kick = s => `<div class="kicker" style="--c:var(--cat-${esc(s.category)})">${esc(s.category)} · ${esc(s.year)}</div>`;
-function openReader(s) {
+function openReader(s, set = null) {   // set: the autoplay queue this story belongs to; opening a story any other way ends autoplay
   stopPlayer();
+  queue = set;
   hold.delete(s.id);
   const sc = $('#readerScroll');
   let body;
@@ -294,9 +296,52 @@ function openReader(s) {
   sc.innerHTML = heroHTML(s) + `<div class="article">${kick(s)}${body}</div>`;
   openSheet('#reader');
   setupPlayer(s, sc);
+  if (queue) P.hero.insertAdjacentHTML('beforeend', `<div class="qbar"><span>Story ${queue.i + 1} of ${queue.list.length}</span><button data-q="skip">Skip ›</button></div>`);
   const end = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { markRead(s.id); end.disconnect(); } }, { root: sc, threshold: 0.5 });
   end.observe(sc.querySelector('#endmark'));
 }
+
+// ---- autoplay: an opt-in run of three stories, then a stop with "Play 3 more"
+const SET = 3;
+let queue = null;   // {list, i, seen}; seen = ids already played in this run, so "more" never repeats them
+const nameOf = s => s.type === 'idea' ? s.idea : s.title;
+function pickNext(fromId, n, seen) {   // the next stories in the feed after this one, unread first, wrapping at the end
+  const at = view.findIndex(s => s.id === fromId) + 1;
+  const rest = [...view.slice(at), ...view.slice(0, at)].filter(s => !seen.has(s.id) && (s.audio || s.video));
+  return [...rest.filter(s => !read.has(s.id)), ...rest.filter(s => read.has(s.id))].slice(0, n);
+}
+function playSet(list, seen = new Set()) {   // must run inside a tap
+  list.forEach(s => seen.add(s.id));
+  // iPhone only lets a media element start by itself after a tap has loaded or played it. Reels and narration use
+  // two elements, so the tap also loads the one the first story doesn't use (which buffers that later story too).
+  const isReel = s => s.type === 'video';
+  const other = list.find(s => isReel(s) !== isReel(list[0]));
+  if (other) { const m = isReel(other) ? video : narr; m.src = isReel(other) ? other.video.src : other.audio; m.load(); }
+  playAt({ list, i: 0, seen });
+}
+function playAt(set) {
+  const s = set.list[set.i];
+  openReader(s, set);
+  feed.querySelector(`.card[data-id="${s.id}"]`)?.scrollIntoView({ behavior: 'instant' });   // closing lands on the story you were on
+  toggle();
+}
+function advance() {
+  if (queue.i + 1 < queue.list.length) return playAt({ ...queue, i: queue.i + 1 });
+  if (P.media) P.media.pause();
+  const next = pickNext(P.s.id, SET, queue.seen);
+  P.hero.querySelector('.qend')?.remove();
+  P.hero.insertAdjacentHTML('beforeend', `<div class="qend">
+    ${next.length ? `<b>Up next</b><ul>${next.map(s => `<li>${esc(nameOf(s))}</li>`).join('')}</ul>
+    <button class="pill primary" data-q="more">Play ${next.length} more</button>` : '<b>That’s everything in this list</b>'}
+    <button class="pill" data-q="done">Done</button></div>`);
+  queue.next = next;
+}
+$('#reader').addEventListener('click', e => {
+  const a = e.target.closest('[data-q]')?.dataset.q; if (!a || !queue) return;
+  if (a === 'skip') advance();
+  if (a === 'more') playSet(queue.next, queue.seen);
+  if (a === 'done') $('#reader [data-close]').click();
+});
 
 // ---- the player
 const narr = new Audio(); narr.preload = 'none';
@@ -391,9 +436,9 @@ function paint() {
 }
 function loop() { paint(); if (playing()) P.raf = requestAnimationFrame(loop); }
 [video, narr].forEach(m => {
-  m.addEventListener('play', () => { if (P && P.media === m) { cancelAnimationFrame(P.raf); loop(); } });
+  m.addEventListener('play', () => { if (P && P.media === m) { P.hero.querySelector('.qend')?.remove(); cancelAnimationFrame(P.raf); loop(); } });
   ['pause', 'ended', 'loadedmetadata', 'seeked'].forEach(ev => m.addEventListener(ev, () => { if (P && P.media === m) paint(); }));
-  m.addEventListener('ended', () => { if (P && P.media === m) delete positions[P.s.id]; });
+  m.addEventListener('ended', () => { if (P && P.media === m) { delete positions[P.s.id]; if (queue) advance(); } });
 });
 $('#reader').addEventListener('click', e => {
   const b = e.target.closest('[data-pl]'); if (!b || !P || e.target.closest('a')) return;
@@ -406,6 +451,7 @@ $('#reader').addEventListener('pointerdown', e => {
   const bar = e.target.closest('.seek'); if (!bar || !P || !P.media || !(P.media.duration || P.s.secs)) return;
   e.preventDefault(); P.dragging = true;
   const seek = ev => {
+    if (!bar.isConnected) return;   // autoplay moved on to the next story mid-drag
     const r = bar.getBoundingClientRect(), p = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
     try { P.media.currentTime = p * (P.media.duration || P.s.secs); } catch {}
     paint();
