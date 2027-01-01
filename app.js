@@ -300,12 +300,13 @@ function openReader(s) {
 
 // ---- the player
 const narr = new Audio(); narr.preload = 'none';
-let P = null;   // {s, hero, media, kind, n, slide, raf}
+const SWIPE_HOLD = 8000;   // ms a photo you swiped to stays up before narration may move it
+let P = null;   // {s, hero, media, kind, n, slide, auto, target, touching, holdUntil, raf}; auto = photo the narration last asked for
 const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 const rate = () => +store.get('trueline.rate', 1);
 function setupPlayer(s, sc) {
   const hero = sc.querySelector('.hero');
-  P = { s, hero, kind: hero.dataset.kind, slide: 0, raf: 0, n: s.gallery ? s.gallery.length : 1 };
+  P = { s, hero, kind: hero.dataset.kind, slide: 0, auto: 0, target: null, touching: false, holdUntil: 0, raf: 0, n: s.gallery ? s.gallery.length : 1 };
   if (P.kind === 'video') {
     P.media = video;
     if (video.getAttribute('src') !== s.video.src) video.src = s.video.src;
@@ -323,7 +324,15 @@ function setupPlayer(s, sc) {
   }
   if (P.kind === 'slides') {
     const gal = hero.querySelector('.gallery');
-    gal.addEventListener('scroll', () => showSlide(Math.round(gal.scrollLeft / gal.clientWidth), false), { passive: true });
+    const me = P;
+    gal.addEventListener('scroll', () => {
+      const i = Math.round(gal.scrollLeft / gal.clientWidth);
+      if (me.target != null && i !== me.target) return;   // passing other photos on the way to an automatic slide
+      me.target = null; showSlide(i, false);
+    }, { passive: true });
+    // a swipe wins over the automatic slides: they wait for the finger to lift, plus SWIPE_HOLD
+    const hand = e => { me.target = null; me.touching = !!(e.touches && e.touches.length); me.holdUntil = Date.now() + SWIPE_HOLD; };
+    ['touchstart', 'touchend', 'touchcancel', 'wheel'].forEach(ev => gal.addEventListener(ev, hand, { passive: true }));
   }
   paint();
 }
@@ -361,7 +370,7 @@ function showSlide(i, scroll) {
   gal.querySelectorAll('figure').forEach((f, k) => f.classList.toggle('on', k === i));
   $('#readerScroll').querySelectorAll('.dots i').forEach((d, k) => d.classList.toggle('on', k === i));
   const cap = $('#readerScroll').querySelector('.cap'); if (cap) cap.textContent = P.s.gallery[i].caption || '';
-  if (scroll) gal.scrollTo({ left: i * gal.clientWidth, behavior: 'smooth' });
+  if (scroll) { P.target = i; gal.scrollTo({ left: i * gal.clientWidth, behavior: 'smooth' }); }
 }
 function paint() {
   if (!P) return;
@@ -374,7 +383,10 @@ function paint() {
   h.querySelector('.seek i').style.width = (p * 100) + '%';
   h.querySelector('.time').textContent = on || t ? `${fmt(t)} / ${fmt(d)}` : fmt(d);
   if (P.kind === 'kb') h.querySelector('.kb').style.transform = `scale(${1.02 + 0.16 * p}) translate(${-3 * p}%, ${-2.5 * p}%)`;
-  if (P.kind === 'slides' && on && !P.dragging) { const i = Math.floor(p * P.n); if (i !== P.slide) showSlide(i, true); }
+  if (P.kind === 'slides' && on && !P.dragging && !P.touching && Date.now() >= P.holdUntil) {
+    const i = Math.min(P.n - 1, Math.floor(p * P.n));
+    if (i !== P.auto) { P.auto = i; showSlide(i, true); }   // only when narration reaches a new photo, so a swiped-to photo stays
+  }
   if (p >= 0.5) markRead(P.s.id);
 }
 function loop() { paint(); if (playing()) P.raf = requestAnimationFrame(loop); }
@@ -387,7 +399,7 @@ $('#reader').addEventListener('click', e => {
   const b = e.target.closest('[data-pl]'); if (!b || !P || e.target.closest('a')) return;
   const a = b.dataset.pl;
   if (a === 'toggle' || a === 'tap') toggle();
-  if (a === 'back' && P.media) { P.media.currentTime = Math.max(0, P.media.currentTime - 10); paint(); }
+  if (a === 'back' && P.media) { P.holdUntil = 0; P.media.currentTime = Math.max(0, P.media.currentTime - 10); paint(); }
 });
 // drag along the bar to seek
 $('#reader').addEventListener('pointerdown', e => {
@@ -397,7 +409,7 @@ $('#reader').addEventListener('pointerdown', e => {
     const r = bar.getBoundingClientRect(), p = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
     try { P.media.currentTime = p * (P.media.duration || P.s.secs); } catch {}
     paint();
-    if (P.kind === 'slides') showSlide(Math.floor(p * P.n), true);
+    if (P.kind === 'slides') { P.holdUntil = 0; P.auto = Math.min(P.n - 1, Math.floor(p * P.n)); showSlide(P.auto, true); }
   };
   seek(e); bar.classList.add('drag');
   const up = () => { bar.classList.remove('drag'); if (P) P.dragging = false; window.removeEventListener('pointermove', seek); window.removeEventListener('pointerup', up); };
